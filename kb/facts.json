@@ -1,8 +1,8 @@
 {
-  "version": "11.90",
-  "kb_version": "11.90",
+  "version": "11.91",
+  "kb_version": "11.91",
   "migrated_from": "3.3",
-  "fact_count": 5844,
+  "fact_count": 5849,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -36481,7 +36481,7 @@
     },
     {
       "fact_id": "f_2144",
-      "claim": "NAMES FILLING THE 1902-1920 DIRECTORIAL GAP, from the annual reports (season years): 1908 Junior Camp under W. J. Holliday; 1910 Kanawana opens under W. J. HOLLIDAY of Central Branch; 1913 \"in charge of Messrs. D. J. EVANS, HAROLD CROSS, and H. A. LORDLY for successive portions of the season\"; 1915 T. HICKS MILLER (Physical Director, Westmount) in July and JOHN McKINNON (Boys' Work Secretary, Central) in August; 1916 \"Mr. MacKinnon acted as Leader throughout\"; 1917 supervised by J. G. MacKINNON with Jos. DALLEY and John BRADFORD; 1918 John MacKinnon to 3 August, G. D. BRANDON relieving to 17 August; 1919 \"Mr. MacKinnon has been appointed Director for this season\". NOTE the 1913 entry: Harold Cross running part of the 1913 season predates by a decade the c.1925-1928 directorship the wiki records for him.",
+      "claim": "NAMES FILLING THE 1902-1920 DIRECTORIAL GAP, from the annual reports (season years): 1908 Junior Camp under W. J. Holliday; 1910 Kanawana opens under W. J. HOLLIDAY of Central Branch; 1913 \"in charge of Messrs. D. J. EVANS, HAROLD CROSS, and H. A. LORDLY for successive portions of the season\"; 1915 T. HICKS MILLER (Physical Director, Westmount) in July and JOHN McKINNON (Boys' Work Secretary, Central) in August; 1916 \"Mr. MacKinnon acted as Leader throughout\"; 1917 supervised by J. G. MacKINNON with Jos. DALLEY and John BRADFORD; 1918 John MacKinnon to 3 August, G. D. BRANDON relieving to 17 August; 1919 \"Mr. MacKinnon has been appointed Director for this season\". NOTE the 1913 entry: Harold Cross running part of the 1913 season predates by a decade the c.1925-1928 directorship the wiki records for him. [CORRECTED 2026-12-22: the quoted 'this season' is 1920, not 1919; see f_5883. No report names a 1919 director.]",
       "sources": [
         "src_ia_ymca_montreal_annual_reports_collection"
       ],
@@ -92333,7 +92333,7 @@
         "G. A. Robertson",
         "Kamp Kanawana"
       ],
-      "claim": "J. G. MacKINNON RAN CAMP OTOREKE IN 1923, AFTER RUNNING KANAWANA. The 1924 annual report: 'CAMP OTOREKE, on Lac St. Joseph, was in operation for FIVE WEEKS under the direction of MR. J. G. MacKINNON, and enrolled 71 CAMPERS as compared with 36 IN 1922. Improvements were made to both WHARF AND BOAT HOUSE. The programme conducted was much the same as in former years, and the Camp spirit was excellent. In addition to being SELF-SUPPORTING, THE DEFICIT OF $95.96 OF THE PREVIOUS YEAR WAS ABSORBED.' people/directors-index.md has MacKinnon leading KANAWANA in 1916, 1917, part of 1918 and 1919, so this places the same man at the association's other camp four years later and nearly doubles Otoreke's enrolment in a year. ALSO FROM THE SAME REPORT: 'Mr. G. A. ROBERTSON who has recently APPRAISED OUR BUILDINGS AND EQUIPMENT FOR INSURANCE PURPOSES' -- a named appraisal of the camps' physical plant in 1923, which would be a valuation document if it survives, and a name that appears nowhere else in this project.",
+      "claim": "J. G. MacKINNON RAN CAMP OTOREKE IN 1923, AFTER RUNNING KANAWANA. The 1924 annual report: 'CAMP OTOREKE, on Lac St. Joseph, was in operation for FIVE WEEKS under the direction of MR. J. G. MacKINNON, and enrolled 71 CAMPERS as compared with 36 IN 1922. Improvements were made to both WHARF AND BOAT HOUSE. The programme conducted was much the same as in former years, and the Camp spirit was excellent. In addition to being SELF-SUPPORTING, THE DEFICIT OF $95.96 OF THE PREVIOUS YEAR WAS ABSORBED.' people/directors-index.md has MacKinnon leading KANAWANA in 1916, 1917, part of 1918 and 1919, so this places the same man at the association's other camp four years later and nearly doubles Otoreke's enrolment in a year. ALSO FROM THE SAME REPORT: 'Mr. G. A. ROBERTSON who has recently APPRAISED OUR BUILDINGS AND EQUIPMENT FOR INSURANCE PURPOSES' -- a named appraisal of the camps' physical plant in 1923, which would be a valuation document if it survives, and a name that appears nowhere else in this project. [CORRECTED 2026-12-22: MacKinnon's last stated Kanawana season is 1920, not 1919; see f_5883.]",
       "sources": [
         "src_ymf_sgw_ymca_annual_report_1924"
       ],
@@ -92506,7 +92506,7 @@
         "YMCA of Montreal",
         "Pointe-aux-Trembles"
       ],
-      "claim": "WHERE J. G. MACKINNON WAS IN JULY 1921, AFTER HIS KANAWANA YEARS. The 1921-22 annual report: 'CADET CAMP, POINTE AUX TREMBLES -- During the month of JULY, the Association conducted a programme for the boys in the MILITIA CADET CAMP at Pointe aux Trembles. MR. J.G. MACKINNON WAS IN CHARGE, and this service was greatly appreciated and generously acknowledged by the GENERAL OFFICER COMMANDING DISTRICT NO. 4.' MacKinnon ran Kanawana in 1916, 1917, part of 1918 and 1919, and is the first man the record calls Director (people/directors-index.md). This places him, two summers after that last Kanawana season, running the association's work at a MILITIA camp instead -- and it is a THIRD Montreal YMCA camp operation for the summer of 1921: the report's 'Camps' section has exactly three entries -- Kanawana, Otoreke, and this. [CORRECTED 2026-09-06, before the claim was used anywhere: this first said FOURTH, counting a 'Camp Lewis' named elsewhere in the report. That passage does not belong to the Camps section and does not say the association operated a camp of that name -- it lists 'many agencies ... used for our Boys' Work, including Churches, the Macdonald Playground, Fletcher's Field, tennis courts, Maisonneuve Protestant School, and Camp Lewis', which is a list of venues, and the branch it sits under is not identifiable from the OCR. WHAT CAMP LEWIS WAS REMAINS AN OPEN QUESTION and nothing else in this project mentions it.] It also fits the Year Book evidence already in directors-index.md that MacKinnon was Industrial Secretary in 1921 and moved to Cote St. Paul by 1922: he was doing association work across the city, not camp work.",
+      "claim": "WHERE J. G. MACKINNON WAS IN JULY 1921, AFTER HIS KANAWANA YEARS. The 1921-22 annual report: 'CADET CAMP, POINTE AUX TREMBLES -- During the month of JULY, the Association conducted a programme for the boys in the MILITIA CADET CAMP at Pointe aux Trembles. MR. J.G. MACKINNON WAS IN CHARGE, and this service was greatly appreciated and generously acknowledged by the GENERAL OFFICER COMMANDING DISTRICT NO. 4.' MacKinnon ran Kanawana in 1916, 1917, part of 1918 and 1919, and is the first man the record calls Director (people/directors-index.md). This places him, two summers after that last Kanawana season, running the association's work at a MILITIA camp instead -- and it is a THIRD Montreal YMCA camp operation for the summer of 1921: the report's 'Camps' section has exactly three entries -- Kanawana, Otoreke, and this. [CORRECTED 2026-09-06, before the claim was used anywhere: this first said FOURTH, counting a 'Camp Lewis' named elsewhere in the report. That passage does not belong to the Camps section and does not say the association operated a camp of that name -- it lists 'many agencies ... used for our Boys' Work, including Churches, the Macdonald Playground, Fletcher's Field, tennis courts, Maisonneuve Protestant School, and Camp Lewis', which is a list of venues, and the branch it sits under is not identifiable from the OCR. WHAT CAMP LEWIS WAS REMAINS AN OPEN QUESTION and nothing else in this project mentions it.] It also fits the Year Book evidence already in directors-index.md that MacKinnon was Industrial Secretary in 1921 and moved to Cote St. Paul by 1922: he was doing association work across the city, not camp work. [CORRECTED 2026-12-22: MacKinnon's last stated Kanawana season is 1920, so July 1921 is the next summer, not two summers after; see f_5883.]",
       "sources": [
         "src_ymf_sgw_ymca_annual_report_1921_1922"
       ],
@@ -94501,7 +94501,7 @@
         "Kamp Kanawana",
         "YMCA of Montreal"
       ],
-      "claim": "THE CAMP'S DIRECTOR AND MONTREAL'S CENTRAL BRANCH BOYS' WORKER WERE THE SAME MAN FROM 1916 TO 1919, AND TWO INDEPENDENT RECORDS SAY SO. directors-index.md already had J. G. MacKinnon directing Kanawana in 1916, 1917, 1918 (to 3 August) and 1919 -- 'Mr. MacKinnon acted as Leader throughout' in 1916, 'Mr. MacKinnon has been appointed Director for this season' in 1919 -- all of it from the YMCA of Montreal's own annual reports. The Year Book's Directory of Associations, a separate publication, gives 'Central Br. ... Boys, John G. MacKinnon' in the 1915-16, 1916-17, 1917-18 AND 1918-19 volumes, and by the 1920-21 volume the post has passed to R. E. G. Davis while MacKinnon has moved up to Industrial Secretary. THE TWO RUNS COINCIDE ALMOST EXACTLY. THIS QUALIFIES THE CAUTION IN f_5268, WHICH SAID IT WAS NOT SETTLED WHETHER THE MAN OVER THE CAMP WAS THE CENTRAL BRANCH'S BOYS' WORKER: for 1916-1919 it is settled, by the two records agreeing on one man. It does not settle the earlier years -- Hollinshead in 1910-12 and D. J. Evans in 1912-14 hold the same post with no camp record attached to either -- but it makes the Central Branch boys' post the first place to look for them, rather than one possibility among several.",
+      "claim": "THE CAMP'S DIRECTOR AND MONTREAL'S CENTRAL BRANCH BOYS' WORKER WERE THE SAME MAN FROM 1916 TO 1919, AND TWO INDEPENDENT RECORDS SAY SO. directors-index.md already had J. G. MacKinnon directing Kanawana in 1916, 1917, 1918 (to 3 August) and 1919 -- 'Mr. MacKinnon acted as Leader throughout' in 1916, 'Mr. MacKinnon has been appointed Director for this season' in 1919 -- all of it from the YMCA of Montreal's own annual reports. The Year Book's Directory of Associations, a separate publication, gives 'Central Br. ... Boys, John G. MacKinnon' in the 1915-16, 1916-17, 1917-18 AND 1918-19 volumes, and by the 1920-21 volume the post has passed to R. E. G. Davis while MacKinnon has moved up to Industrial Secretary. THE TWO RUNS COINCIDE ALMOST EXACTLY. THIS QUALIFIES THE CAUTION IN f_5268, WHICH SAID IT WAS NOT SETTLED WHETHER THE MAN OVER THE CAMP WAS THE CENTRAL BRANCH'S BOYS' WORKER: for 1916-1919 it is settled, by the two records agreeing on one man. It does not settle the earlier years -- Hollinshead in 1910-12 and D. J. Evans in 1912-14 hold the same post with no camp record attached to either -- but it makes the Central Branch boys' post the first place to look for them, rather than one possibility among several. [CORRECTED 2026-12-22: the 'this season' appointment is for 1920, not 1919; see f_5883. The overlap with the Central boys' post is therefore stated for 1916-1918 only.]",
       "sources": [
         "src_umedia_ymca_yearbook_series"
       ],
@@ -100805,7 +100805,7 @@
     },
     {
       "fact_id": "f_5633",
-      "claim": "THE SENIOR CAMP SERIES 1912-1921 COMPLETE, AND THE NAMING RAN IN THREE STAGES NOT TWO. This corrects and extends f_5632, written an hour earlier the same day. f_5632 counted the names 'Men's Camp' and 'Otoreke' across the annual reports and concluded the association 'described the men's camp by function' until 1921. TRUE BUT INCOMPLETE, AND INCOMPLETE FOR THE USUAL REASON: MY SEARCH TERMS WERE THE LIMIT. From the report of 1918 the label changes to 'SENIOR CAMP', which f_5632's count did not look for, so the years 1918, 1919 and 1920 were recorded as reports where neither name appeared when in fact a third name did.\n\nTHE THREE STAGES, counted across every report held for 1910-1924. 'Men's Camp': 1913, 1914, 1916, 1917, and once more in 1920. 'Senior Camp': once in 1910, then 1918, 1919 and 1920. 'Otoreke': ZERO before the 1921-1922 volume, then 3, 4 and 5 times in 1921-22, 1922-23 and 1924. THE 1920 REPORT USES BOTH OLD LABELS AT ONCE, and the split is worth seeing: its NARRATIVE says 'The Senior Camp Committee has been entirely reorganized' while its BALANCE SHEET still heads a column 'Men's Camp'. The bookkeeping kept the old name after the prose had dropped it, which is how institutional vocabulary usually changes.\n\nTHE SERIES, dating by meta/attendance-series.md's Dating note. 1912: 123 ('Last summer 123 men and 187 boys', already noted in that article). 1913: 160, 5 July to 2 September, H. C. Patterson. 1914: 160. 1915: 141, 9 July to 23 August, Patterson. 1916: 131 by the 1917 report's own count and branch breakdown, but 130 by the 1918 report's retrospective 'as compared with 130, last year' -- A ONE-CAMPER DISCREPANCY BETWEEN TWO REPORTS ON THE SAME SEASON, recorded and not resolved. 1917: 90, under W. H. Henderson, W. A. MacLaren and M. F. Furey. 1918: 72, and the season collapsed to TWO WEEKS -- '13 to 29 July, 1918 ... also during week-ends and holidays in May, June and August', balance $73. 1919: 106, with 'Mr. Herb Patterson released to take charge'. 1920: 216. 1921: 126.\n\nTHE WAR IS NAMED, IN THE ASSOCIATION'S OWN WORDS: 'THE ENLISTMENT FOR OVERSEAS' SERVICE FROM OUR MEMBERSHIP GREATLY INTERFERED WITH THE OPERATION OF THE SENIOR CAMP THIS YEAR.' 90 in 1917 and 72 in 1918 against 160 in 1913 and 1914, with the season cut from nine weeks to two -- and the boys' camp in the same summers went 168 then 223, 'a record season'. THE TWO CAMPS MOVED IN OPPOSITE DIRECTIONS THROUGH THE WAR, which is exactly what one would expect when one camp's clientele was of enlistment age and the other's was not, and it is the plainest statement of the war's effect on the association's camping in this project.\n\nFOUR NAMES GAIN INITIALS OR A FORENAME. 'Mr. Henderson' of 1916 is W. H. HENDERSON. 'Mr. MacLaren' is W. A. MacLAREN. M. F. FUREY, third in charge of the 1917 senior camp, is the M. F. Furey the 1913 Gazette names as the association's physical director, speaking as the boys left for Kanawana. And 'MR. HERB PATTERSON', released to take charge for 1919, is very probably the H. C. PATTERSON who ran the camp in 1913 and 1915 -- same surname, same camp, same role, six years apart -- which would give that man a forename. Stated as probable, not proved: no document here writes the name out in full.\n\nWHAT THIS DOES NOT CHANGE: attendance-series.md already carried the 1918 senior figure of seventy-two, the enlistment sentence and the boys' figures for all these years. What it did not carry is the senior camp as a SERIES, and camp-otoreke.md carried none of it.",
+      "claim": "THE SENIOR CAMP SERIES 1912-1921 COMPLETE, AND THE NAMING RAN IN THREE STAGES NOT TWO. This corrects and extends f_5632, written an hour earlier the same day. f_5632 counted the names 'Men's Camp' and 'Otoreke' across the annual reports and concluded the association 'described the men's camp by function' until 1921. TRUE BUT INCOMPLETE, AND INCOMPLETE FOR THE USUAL REASON: MY SEARCH TERMS WERE THE LIMIT. From the report of 1918 the label changes to 'SENIOR CAMP', which f_5632's count did not look for, so the years 1918, 1919 and 1920 were recorded as reports where neither name appeared when in fact a third name did.\n\nTHE THREE STAGES, counted across every report held for 1910-1924. 'Men's Camp': 1913, 1914, 1916, 1917, and once more in 1920. 'Senior Camp': once in 1910, then 1918, 1919 and 1920. 'Otoreke': ZERO before the 1921-1922 volume, then 3, 4 and 5 times in 1921-22, 1922-23 and 1924. THE 1920 REPORT USES BOTH OLD LABELS AT ONCE, and the split is worth seeing: its NARRATIVE says 'The Senior Camp Committee has been entirely reorganized' while its BALANCE SHEET still heads a column 'Men's Camp'. The bookkeeping kept the old name after the prose had dropped it, which is how institutional vocabulary usually changes.\n\nTHE SERIES, dating by meta/attendance-series.md's Dating note. 1912: 123 ('Last summer 123 men and 187 boys', already noted in that article). 1913: 160, 5 July to 2 September, H. C. Patterson. 1914: 160. 1915: 141, 9 July to 23 August, Patterson. 1916: 131 by the 1917 report's own count and branch breakdown, but 130 by the 1918 report's retrospective 'as compared with 130, last year' -- A ONE-CAMPER DISCREPANCY BETWEEN TWO REPORTS ON THE SAME SEASON, recorded and not resolved. 1917: 90, under W. H. Henderson, W. A. MacLaren and M. F. Furey. 1918: 72, and the season collapsed to TWO WEEKS -- '13 to 29 July, 1918 ... also during week-ends and holidays in May, June and August', balance $73. 1919: 106, with 'Mr. Herb Patterson released to take charge'. 1920: 216. 1921: 126.\n\nTHE WAR IS NAMED, IN THE ASSOCIATION'S OWN WORDS: 'THE ENLISTMENT FOR OVERSEAS' SERVICE FROM OUR MEMBERSHIP GREATLY INTERFERED WITH THE OPERATION OF THE SENIOR CAMP THIS YEAR.' 90 in 1917 and 72 in 1918 against 160 in 1913 and 1914, with the season cut from nine weeks to two -- and the boys' camp in the same summers went 168 then 223, 'a record season'. THE TWO CAMPS MOVED IN OPPOSITE DIRECTIONS THROUGH THE WAR, which is exactly what one would expect when one camp's clientele was of enlistment age and the other's was not, and it is the plainest statement of the war's effect on the association's camping in this project.\n\nFOUR NAMES GAIN INITIALS OR A FORENAME. 'Mr. Henderson' of 1916 is W. H. HENDERSON. 'Mr. MacLaren' is W. A. MacLAREN. M. F. FUREY, third in charge of the 1917 senior camp, is the M. F. Furey the 1913 Gazette names as the association's physical director, speaking as the boys left for Kanawana. And 'MR. HERB PATTERSON', released to take charge for 1919, is very probably the H. C. PATTERSON who ran the camp in 1913 and 1915 -- same surname, same camp, same role, six years apart -- which would give that man a forename. Stated as probable, not proved: no document here writes the name out in full.\n\nWHAT THIS DOES NOT CHANGE: attendance-series.md already carried the 1918 senior figure of seventy-two, the enlistment sentence and the boys' figures for all these years. What it did not carry is the senior camp as a SERIES, and camp-otoreke.md carried none of it. [CORRECTED 2026-12-22: Patterson's appointment is for 1920, not 1919; see f_5884.]",
       "sources": [
         "src_ymf_sgw_ymca_annual_report_1918",
         "src_ymf_sgw_ymca_annual_report_1919_montreal_men",
@@ -105550,7 +105550,7 @@
     },
     {
       "fact_id": "f_5882",
-      "claim": "WHICH Y.M.C.A. CAMP DID F.M. VAN WAGNER DIRECT, 1920-1924? THE OPERATOR'S 'WAGNER' LEAD IS OPEN AGAIN. In July 2026 an unmerged research branch closed the operator's recollection of a Kanawana-affiliated 'Wagner' in the 1920s-30s who went on to found Camp Nominingue as 'no link found', arguing that Van Wagner's career left no gap. The Canadian Camping run, read later, contradicts the reasoning: G.H. Merrill, then Director of Camp Nominingue, wrote in February 1963 that Van Wagner 'was Director of the Y.M.C.A. camp from 1920 until 1924' (f_3040). The camp is not named. As overall director of Kanawana the claim does not fit: Brandon (1921), Ereaux (1922) and Paterson (1923, 1924) are documented. Untested readings: Kanawana in 1920, whose director this project does not have; a Kanawana post below director; the association's men's camp, Otoreke; or another city's YMCA camp.",
+      "claim": "WHICH Y.M.C.A. CAMP DID F.M. VAN WAGNER DIRECT, 1920-1924? THE OPERATOR'S 'WAGNER' LEAD IS OPEN AGAIN. In July 2026 an unmerged research branch closed the operator's recollection of a Kanawana-affiliated 'Wagner' in the 1920s-30s who went on to found Camp Nominingue as 'no link found', arguing that Van Wagner's career left no gap. The Canadian Camping run, read later, contradicts the reasoning: G.H. Merrill, then Director of Camp Nominingue, wrote in February 1963 that Van Wagner 'was Director of the Y.M.C.A. camp from 1920 until 1924' (f_3040). The camp is not named. As overall director of Kanawana the claim does not fit: Brandon (1921), Ereaux (1922) and Paterson (1923, 1924) are documented. Untested readings: Kanawana in 1920, whose director this project does not have; a Kanawana post below director; the association's men's camp, Otoreke; or another city's YMCA camp. [CORRECTED 2026-12-22: narrowed the same day by f_5885: Kanawana's 1920 director is documented as MacKinnon.]",
       "sources": [
         "src_ia_canadian_camping_collection",
         "src_oral_aronson"
@@ -105567,6 +105567,97 @@
       "conflicts_with": [],
       "added_version": "11.90",
       "added_by": "manual"
+    },
+    {
+      "fact_id": "f_5883",
+      "claim": "J. G. MacKINNON WAS APPOINTED KANAWANA'S DIRECTOR FOR THE SUMMER OF 1920, NOT 1919. The sentence 'Mr. MacKinnon has been appointed Director for this season' is in the Sixty-Ninth Annual Report, for the year ending 30 April 1920, whose accounts are signed in May 1920. The same paragraph reports last summer's 289 boys (1919) in the past tense, says new buildings 'will be in readiness for the opening of the Camp this year', and then names MacKinnon for 'this season' and says he 'has been successful in securing splendid assistants'. 'This season' is therefore 1920. No annual report read so far names who ran Kanawana in 1919; MacKinnon held the Central Branch boys' post that year and had run the three seasons before, so he is likely but unstated.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1920"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "J. G. MacKinnon",
+        "Kamp Kanawana"
+      ],
+      "date_ref": "1920",
+      "conflicts_with": [],
+      "added_version": "11.91",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5884",
+      "claim": "HERB PATTERSON WAS RELEASED TO RUN THE MONTREAL YMCA'S MEN'S CAMP FOR THE SUMMER OF 1920. The report for the year ending 30 April 1920: 'The Senior Camp Committee has been entirely re-organized and is pushing its plans vigorously. Mr. Herb Patterson has been released to take charge. Last year we had a total attendance of 106 men.' The 106 men are 1919; the plans and the appointment look ahead to 1920, when attendance was 216.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1920"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Herb Patterson",
+        "Camp Otoreke"
+      ],
+      "date_ref": "1920",
+      "conflicts_with": [],
+      "added_version": "11.91",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5885",
+      "claim": "VAN WAGNER DID NOT HEAD EITHER MONTREAL YMCA SUMMER CAMP IN 1920, SO THE 1963 PROFILE CANNOT MEAN AN UNBROKEN 1920-24 DIRECTORSHIP OF ONE. The report for the year ending 30 April 1920 names MacKinnon for Kanawana and Patterson for the men's camp that summer. Kanawana is then documented under Brandon (1921), Ereaux (1922) and Paterson (1923, 1924), and Otoreke under MacKinnon in 1923. What remains for 'Director of the Y.M.C.A. camp from 1920 until 1924' (f_3040): a post below director, Otoreke in 1921, 1922 or 1924 only, a YMCA camp elsewhere, or a mistake in a profile written some forty years later.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1920",
+        "src_ia_canadian_camping_collection",
+        "src_ymf_sgw_ymca_annual_report_1924"
+      ],
+      "confidence": "inferred",
+      "category": "people",
+      "entities": [
+        "F.M. Van Wagner",
+        "Kamp Kanawana",
+        "Camp Otoreke"
+      ],
+      "date_ref": "1920-1924",
+      "conflicts_with": [],
+      "added_version": "11.91",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5886",
+      "claim": "JAMES ORBINSKI WAS KNOWN TO KANAWANA'S STAFF BY JANUARY 1979. Derek Walsh, writing to the staff in Ka-News for February 1979 after a trip west: 'I saw James Orbinski and John Lawrence while visiting in the Banff area. Both are doing well. Actually there are a number of former staff there: Suzanne Dunn, Bill Underwood, Nancy Lester and Terry Lamb.' The newsletter reports on staff and introduces Orbinski to its readers without explanation, beside John Lawrence, whose address it had printed in October 1978 as a staff forwarding address. That implies Orbinski was on staff by the summer of 1978, at about eighteen, though the letter does not state a post. The '1980s-1990s' given by later sources starts too late.",
+      "sources": [
+        "src_ymf_ka_news_1979_02",
+        "src_ymf_ka_news_1978_10"
+      ],
+      "confidence": "inferred",
+      "category": "people",
+      "entities": [
+        "James Orbinski",
+        "John Lawrence",
+        "Derek Walsh"
+      ],
+      "date_ref": "1978-1979",
+      "conflicts_with": [],
+      "added_version": "11.91",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5887",
+      "claim": "A UNIVERSITY PAPER ABOUT KANAWANA WAS BEING WRITTEN AT McMASTER IN DECEMBER 1978. Ka-News for December 1978: 'Dave O'D is busy studying at McMaster U. in Hamilton - also doing a paper on Kanawana.' The October 1978 issue gives the full name and address: David O'Donnell, McMaster University. O'Donnell was still on the camp's staff in 1980 (f_0111). Neither the paper's subject nor its survival is known.",
+      "sources": [
+        "src_ymf_ka_news_1978_12",
+        "src_ymf_ka_news_1978_10"
+      ],
+      "confidence": "stated",
+      "category": "documents",
+      "entities": [
+        "David O'Donnell",
+        "McMaster University"
+      ],
+      "date_ref": "1978-12",
+      "conflicts_with": [],
+      "added_version": "11.91",
+      "added_by": "ralph_loop"
     }
   ]
 }

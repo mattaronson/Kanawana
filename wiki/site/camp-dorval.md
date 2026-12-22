@@ -37,8 +37,8 @@ noticing the contrast and choosing to print it.
 
 "An **over-night camp** was organized and maintained at Dorval during the warm summer months **for the
 boys of Côte St. Paul**, and **due entirely to the initiative of Mr. J. G. MacKinnon**."^1 That is the
-same **J. G. MacKinnon** who was Boys' Work Secretary at Central and ran Kanawana through the 1917, 1918
-and 1919 seasons; see [[people/directors-index|Directors and Staff]].
+same **J. G. MacKinnon** who was Boys' Work Secretary at Central and ran Kanawana in 1916, 1917, 1918
+and 1920; see [[people/directors-index|Directors and Staff]].
 
 ## 1928: the camp asked to continue and its association proposed to close it
 
