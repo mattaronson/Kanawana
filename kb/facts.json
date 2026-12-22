@@ -1,8 +1,8 @@
 {
-  "version": "11.89",
-  "kb_version": "11.89",
+  "version": "11.90",
+  "kb_version": "11.90",
   "migrated_from": "3.3",
-  "fact_count": 5820,
+  "fact_count": 5844,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -28929,7 +28929,7 @@
     },
     {
       "fact_id": "f_1704",
-      "claim": "A 'The Staff of 1990' plaque (birchbark-style 'KK' logo, real dried leaves affixed) lists roughly 90 names across four columns, including Sophie Caisse, Barbara Goddard, Bruce Netherwood, Julian Tassé, and Rieke Webster. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from staff-1990.jpg): col1: Chris Adam, Caroline Allard, Misha Artsy, Jade Azzaria, Jodi Bacchiochi, Cassandra Bardo, Steve Barkman, Don Beverly, Eric Boghen, Odilia Bonebakker, Shannon Bradley, James Caddell, Sophie Caisse, Denis-Luc Charbonneau, Aaron Chase, Diana Camiani, Antonio Chaves, David Clark, Patricia Cloutier, Henry Curtis, Paula Cussen, Stephany Dean, Colette Delisle, Peter de Schulthess, Toby Desjardins, Jennifer Drapeau | col2: Chris Dube, Mark Eastwood, Andrew 'Hippo' Elridge, Zosia Enriquez, Robert Evis, Kelly Fahey, Ian Ferguson, Tamara Fitch, Tracy Frost, Tom Fullerton, Jill Gardner, Francois Gascon, Donald Gillies, Tamar Glooberman, Barbara Goddard, Jubal Graham, Mitch Graham, Myles Hainsworth, Sarah Harries, Steven Hart, Geoff Hawker, J.J. Hessler, Simon Hiller, Jason Henle, Steve Henle | col3: Jesse Hoey, Eric Jabal, Pauline Jackson, Sacha Johnston, Karen Kaushansky, Alisa Kenny, Lori Kershaw, Astrid Kihl, Jonathan Kovesses, Hector Lamoreux, Danielle Lorne, Laura Lazzara, Shawn Leggett, Matthew Lella, Alison Leslie, Patrick Levesque, Jeremy Levine, Catherine Lipscombe, Doug Loerick, Heidi Loerick, Peter Lopata, Jared MacTavish, Charles Mayer, Sarah M'Kinnon, Lynda Marosziuk | col4: Darcy Matamora, Bruce Netherwood, Mark O'Brien, Timothy Patten, Stephen Peacock, Dominique Ritter, Genevieve Sabourin, Liane Dickinson, Claudia Schreier, Laurie Semill, Carol Sharman, Greg Shevchenko, Kim Smith, Janine Sylvestre, Julien Tasse, Yves Tasse, Lyon Tellier, Francois Thivet, Nick Tjorbojes, Carolyn Unger, Leilani Wainwright, Siobhan Wallace, Rieke Webster, Bruce Weihs, Ken Wilson, Sharron Woloshen. This fact previously carried 5 of the 102 names on the object. READINGS HELD AT REDUCED CONFIDENCE: Cassandra Bardo/Bards; Zosia/Zuza Enriquez; Robert Evis/Evix; Simon Hiller (may be Heller); Danielle Lorne/Loraie; Jared MacTavish; Darcy Matamora; Laurie Semill/Sewill; Francois Thivet/Thivierge; Nick Tjorbojes; Liane Dickinson (out of alphabetical slot). The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'The Staff of 1990' plaque (birchbark-style 'KK' logo, real dried leaves affixed) lists roughly 90 names across four columns, including Sophie Caisse, Barbara Goddard, Bruce Netherwood, Julian Tassé, and Rieke Webster. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from staff-1990.jpg): col1: Chris Adam, Caroline Allard, Misha Artsy, Jade Azzaria, Jodi Bacchiochi, Cassandra Bardo, Steve Barkman, Don Beverly, Eric Boghen, Odilia Bonebakker, Shannon Bradley, James Caddell, Sophie Caisse, Denis-Luc Charbonneau, Aaron Chase, Diana Camiani, Antonio Chaves, David Clark, Patricia Cloutier, Henry Curtis, Paula Cussen, Stephany Dean, Colette Delisle, Peter de Schulthess, Toby Desjardins, Jennifer Drapeau | col2: Chris Dube, Mark Eastwood, Andrew 'Hippo' Elridge, Zosia Enriquez, Robert Evis, Kelly Fahey, Ian Ferguson, Tamara Fitch, Tracy Frost, Tom Fullerton, Jill Gardner, Francois Gascon, Donald Gillies, Tamar Glooberman, Barbara Goddard, Jubal Graham, Mitch Graham, Myles Hainsworth, Sarah Harries, Steven Hart, Geoff Hawker, J.J. Hessler, Simon Hiller, Jason Henle, Steve Henle | col3: Jesse Hoey, Eric Jabal, Pauline Jackson, Sacha Johnston, Karen Kaushansky, Alisa Kenny, Lori Kershaw, Astrid Kihl, Jonathan Kovesses, Hector Lamoreux, Danielle Lorne, Laura Lazzara, Shawn Leggett, Matthew Lella, Alison Leslie, Patrick Levesque, Jeremy Levine, Catherine Lipscombe, Doug Loerick, Heidi Loerick, Peter Lopata, Jared MacTavish, Charles Mayer, Sarah M'Kinnon, Lynda Marosziuk | col4: Darcy Matamora, Bruce Netherwood, Mark O'Brien, Timothy Patten, Stephen Peacock, Dominique Ritter, Genevieve Sabourin, Liane Dickinson, Claudia Schreier, Laurie Semill, Carol Sharman, Greg Shevchenko, Kim Smith, Janine Sylvestre, Julien Tasse, Yves Tasse, Lyon Tellier, Francois Thivet, Nick Tjorbojes, Carolyn Unger, Leilani Wainwright, Siobhan Wallace, Rieke Webster, Bruce Weihs, Ken Wilson, Sharron Woloshen. This fact previously carried 5 of the 102 names on the object. READINGS HELD AT REDUCED CONFIDENCE: Cassandra Bardo/Bards; Zosia/Zuza Enriquez; Robert Evis/Evix; Simon Hiller (may be Heller); Danielle Lorne/Loraie; Jared MacTavish; Darcy Matamora; Laurie Semill/Sewill; Francois Thivet/Thivierge; Nick Tjorbojes; Liane Dickinson (out of alphabetical slot). The text before this marker is the original record and is preserved unchanged. CORRECTED 2026-12-22 from an enlargement: 'Jared MacTavish' reads JARED MACSWEEN (f_5881) and 'Robert Evis/Evix' reads ROBERT EVIS (f_5880). Other readings on this board also look doubtful at that size and are queued for a re-read as p_507.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -105145,6 +105145,427 @@
         "f_5848"
       ],
       "added_version": "11.88",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_5859",
+      "claim": "Paddlefoot is an Ontario-based wilderness adventure/canoe-tripping organization based at Baysville, ON, described on its own site as 'originally a summer camp for youth,' now offering canoe trips, wilderness education, and safety training for youth, adults, families and groups.",
+      "sources": [
+        "src_paddlefoot_home"
+      ],
+      "confidence": "stated",
+      "category": "programs",
+      "entities": [
+        "Paddlefoot"
+      ],
+      "date_ref": null,
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5860",
+      "claim": "Paddlefoot was founded in 1996 by 'Robb and Sue,' who had studied International Development Studies and traveled internationally before returning to Canada; wilderness education/training programs (whitewater rescue, first aid, paddling courses) began in 1997.",
+      "sources": [
+        "src_paddlefoot_history"
+      ],
+      "confidence": "stated",
+      "category": "programs",
+      "entities": [
+        "Paddlefoot",
+        "Rob Evis"
+      ],
+      "date_ref": "1996",
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5861",
+      "claim": "Robert 'Robb' Evis is a founding member and Director/Head Instructor of Paddlefoot Inc. and its affiliate Wilderness Safety Systems. He grew up in Montreal, Quebec, holds a Bachelor's degree from the University of Western Ontario, is a certified Ontario paramedic (part-time, Muskoka Ambulance Service), and holds instructor certifications with Rescue 3 International, Wilderness Medical Associates International, the Canadian Heart and Stroke Foundation, and Raven Rescue.",
+      "sources": [
+        "src_paddlefoot_director"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Rob Evis",
+        "Paddlefoot",
+        "Wilderness Safety Systems"
+      ],
+      "date_ref": null,
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5862",
+      "claim": "Paddlefoot Inc. is registered with Corporations Canada (federal corporation #3378454, Business Number 887266674), incorporated May 28, 1997, registered at Baysville, ON; director of record is Robert Charles Evis. The corporation was dissolved June 10, 2004, then revived June 6, 2007.",
+      "sources": [
+        "src_corp_registry_paddlefoot"
+      ],
+      "confidence": "stated",
+      "category": "programs",
+      "entities": [
+        "Paddlefoot",
+        "Rob Evis"
+      ],
+      "date_ref": "1997-05-28",
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5863",
+      "claim": "Camp YMCA Kanawana's own Facebook page posted on 2011-05-27 that Steve Leckman, seen in the TOU.TV film 'Chercher le courant', 'will be working at camp next summer'. DATE CAUTION: posted in late May 2011, 'next summer' can mean the season about to open (2011) or the one after it (2012). The post announces an intention; no source yet records Leckman on staff in either year.",
+      "sources": [
+        "src_leckman_fb_ykanawana2011"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Steve Leckman",
+        "Camp Kanawana"
+      ],
+      "date_ref": "2011-2012",
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5864",
+      "claim": "Steve Leckman founded 'The Coyote Club,' described as a monthly nature-connection program operated through the YMCAs of Quebec, meeting in the forests of a Mohawk reserve, for children ages 7-13; he has led nature-connection/mentoring programs in the Montreal area since 2011, and as of ~2020 was coordinating his first-ever week-long sleep-away camp (40 children enrolled).",
+      "sources": [
+        "src_leckman_wilderness_awareness"
+      ],
+      "confidence": "stated",
+      "category": "programs",
+      "entities": [
+        "Steve Leckman",
+        "The Coyote Club"
+      ],
+      "date_ref": "2011-2020",
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5865",
+      "claim": "Steve Leckman's organization currently operates as 'Programmes Coyote'/'Coyote Programs,' running week-long day camps (not sleep-away) at Parc Angrignon, Montreal (3400 Trinitaires Blvd), for children ages 6-12, with weekly visits from Kanien'kehaka (Mohawk) knowledge keepers.",
+      "sources": [
+        "src_programmescoyote_campsquebec"
+      ],
+      "confidence": "stated",
+      "category": "programs",
+      "entities": [
+        "Steve Leckman",
+        "Programmes Coyote"
+      ],
+      "date_ref": null,
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5866",
+      "claim": "Steve Leckman is described in a 2020-06-26 social media post as 'director of Coyote Programs in Montreal,' offering foraging and nature-connection workshops.",
+      "sources": [
+        "src_leckman_fb_resiliencendg2020"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Steve Leckman",
+        "Coyote Programs"
+      ],
+      "date_ref": "2020",
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5867",
+      "claim": "No source found anywhere uses the exact name 'Coyote Camp' for Steve Leckman's organization -- every source consistently names it 'The Coyote Club' or 'Programmes Coyote'/'Coyote Programs.' No source connects Leckman to Kanawana's own unrelated internal 2017 'Coyote Camp' session (f_0617, the Emma Anders song). The most likely explanation for the operator's recollection of 'Steve Leckman founded Coyote Camp' is a name-blend of two separately true memories: Leckman's announced Kanawana staff job, and the name of Kanawana's own unrelated 2017 internal session.",
+      "sources": [
+        "src_web_search_exhausted"
+      ],
+      "confidence": "inferred",
+      "category": "programs",
+      "entities": [
+        "Steve Leckman",
+        "Coyote Camp",
+        "The Coyote Club",
+        "Camp Kanawana"
+      ],
+      "date_ref": null,
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5868",
+      "claim": "F.M. Van Wagner was born Floyd Marcellus Van Wagner on March 27, 1894 in Hyde Park, New York, and died in Montreal on June 15, 1989.",
+      "sources": [
+        "src_mcgill_hof_vanwagner"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "F.M. Van Wagner"
+      ],
+      "date_ref": "1894-1989",
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5869",
+      "claim": "McGill Athletics' Hall of Fame profile gives F.M. Van Wagner a B.P.E. from Springfield College in 1920, then McGill service as assistant physical education director and track coach from September 1920 until 1944, and as a professor until 1954. An academic-year post does not exclude summer camp work, and f_3040 quotes a 1963 profile saying Van Wagner directed 'the Y.M.C.A. camp from 1920 until 1924'.",
+      "sources": [
+        "src_mcgill_hof_vanwagner"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "F.M. Van Wagner",
+        "McGill University",
+        "Springfield College"
+      ],
+      "date_ref": "1920-1954",
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5870",
+      "claim": "An obituary for F.M. Van Wagner was published in the Montreal Gazette on July 9, 1989 (existence confirmed via Newspapers.com listing; full text not accessible to automated fetch -- paywalled).",
+      "sources": [
+        "src_newspapers_gazette_vanwagner_obit_1989"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "F.M. Van Wagner"
+      ],
+      "date_ref": "1989-07-09",
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5871",
+      "claim": "Robb Evis (also spelled 'Rob' informally) was a Camp Kanawana staff member in at least the 1993 and 1994 seasons, per the operator's direct personal account of having worked alongside him at camp those years.",
+      "sources": [
+        "src_oral_aronson"
+      ],
+      "confidence": "user_knowledge",
+      "category": "people",
+      "entities": [
+        "Robb Evis",
+        "Camp Kanawana",
+        "Matt Aronson"
+      ],
+      "date_ref": "1993-1994",
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_5872",
+      "claim": "The operator independently recalled the spelling 'Robb' (double-b) for Evis's name, matching the spelling already documented in Paddlefoot's own bio (f_5861, 'Robert \"Robb\" Evis') -- corroborating detail supporting that this is the same person, on top of the biographical plausibility of a Montreal-raised camp counsellor in his early-to-mid 20s founding an outdoor-education company (Paddlefoot, 1996) two to three years after a 1993-94 camp staff role.",
+      "sources": [
+        "src_oral_aronson"
+      ],
+      "confidence": "user_knowledge",
+      "category": "people",
+      "entities": [
+        "Robb Evis",
+        "Paddlefoot"
+      ],
+      "date_ref": null,
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_5873",
+      "claim": "Susan 'Sue' O'Rorke Evis, Paddlefoot's co-founder, states in her own bio that she 'began her canoe tripping life as a camper at Taylor Statten Camps' -- a different camp from Camp Kanawana.",
+      "sources": [
+        "src_wss_our_staff"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Sue O'Rorke Evis",
+        "Taylor Statten Camps",
+        "Paddlefoot"
+      ],
+      "date_ref": null,
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5874",
+      "claim": "Paddlefoot and Wilderness Safety Systems' own current site pages name only Robert 'Robb' Evis and Susan 'Sue' O'Rorke Evis as founders/directors, plus staff Brad Davies, Marty Pomerleau, and Jamie Rosen -- no 'Van Dam' appears among any current founder, director, or staff listing.",
+      "sources": [
+        "src_wss_our_staff",
+        "src_wss_about",
+        "src_paddlefoot_wss2"
+      ],
+      "confidence": "stated",
+      "category": "programs",
+      "entities": [
+        "Paddlefoot",
+        "Wilderness Safety Systems",
+        "Robb Evis"
+      ],
+      "date_ref": null,
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5875",
+      "claim": "A person named Tim Van Dam appears alongside Robb Evis (and, in a second photo, Jake May and Bonnie Anderson) in wilderness-rescue training photographs posted by the Wilderness Safety Systems Flickr account, titled 'Live Bait -Tandem Rescue (Robb Evis, Tim Van Dam)' and 'Line Rescue (Rob Evis, Tim Van Dam, Jake May, Bonnie Anderson),' both dated 2009-01-20.",
+      "sources": [
+        "src_flickr_wss_live_bait",
+        "src_flickr_wss_line_rescue"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Tim Van Dam",
+        "Robb Evis",
+        "Wilderness Safety Systems",
+        "Jake May",
+        "Bonnie Anderson"
+      ],
+      "date_ref": "2009",
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5876",
+      "claim": "A Tim Van Dam is Interim Executive Director of the Northwest Territories Recreation and Parks Association, founder of 'South Slave Safety,' moved to the NWT in 2003, with a career described as 'in camps, aquatics, wilderness guiding, and outdoor and experiential education.' No source found confirms this is the same person as the Tim Van Dam in the Wilderness Safety Systems photographs (f_5875) -- the resemblance in career shape is circumstantial only, not a sourced identity match.",
+      "sources": [
+        "src_nwtrpa_tim_van_dam"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Tim Van Dam",
+        "Northwest Territories Recreation and Parks Association"
+      ],
+      "date_ref": "2003",
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5877",
+      "claim": "Despite 33 queries across 10+ search surfaces (general web, Flickr, Paddlefoot's and Wilderness Safety Systems' own sites, NWTRPA's site, LinkedIn, Facebook, Instagram, TikTok, Quebec/federal business registries, canoe-tripping forums), no source connects any Tim Van Dam to Camp Kanawana in any capacity. Wayback Machine access, which might have surfaced an older Paddlefoot/WSS staff bio page, was blocked in this research environment -- a genuine tooling gap rather than a fully exhausted result.",
+      "sources": [
+        "src_web_search_exhausted"
+      ],
+      "confidence": "inferred",
+      "category": "people",
+      "entities": [
+        "Tim Van Dam",
+        "Camp Kanawana"
+      ],
+      "date_ref": null,
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5878",
+      "claim": "A YMCA of Montreal fonds item titled 'Camp leaders' training class' is dated [193-] (1930s), filed under committee studies/activity reports in sub-series 12A.",
+      "sources": [
+        "src_concordia_ymca_fonds_12a"
+      ],
+      "confidence": "inferred",
+      "category": "documents",
+      "entities": [
+        "YMCA of Montreal"
+      ],
+      "date_ref": "1930s",
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5879",
+      "claim": "Concordia's directly-downloadable YMCA of Montreal fonds master finding-aid PDF confirms P0145/12B05 ('Staff, counsellors') is a genuine, cataloged sub-sub-series in the Kamp Kanawana classification plan, with an explicit restriction note: 'Some files in sub-sub-series P0145/12B5 - Staff and counselors are restricted.' No item-level file listing (names, dates, roles) appears anywhere in the exported finding aid, and the legacy concordia.ca box-listing webpage for this sub-series now returns HTTP 404 (the site has migrated fully to the AtoM platform).",
+      "sources": [
+        "src_concordia_finding_aid_master_pdf"
+      ],
+      "confidence": "stated",
+      "category": "documents",
+      "entities": [
+        "Camp Kanawana"
+      ],
+      "date_ref": null,
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_5880",
+      "claim": "ROBERT EVIS IS PAINTED ON KANAWANA'S 'STAFF OF 1990' BOARD, second column, fifth name, between Zina (?) Enriquez and Kelly Fahey. Read directly from an enlargement of staff-1990.jpg on 2026-12-22; the August 2026 audit had it at reduced confidence as 'Evis/Evix' and the final letter is an s. Robb Evis's formal name is Robert Charles Evis (federal corporate registry). The surname is rare, Evis's own biography gives a Montreal upbringing, and the operator worked alongside Evis at camp in 1993-94, so this is very probably the same person. If so, Evis was on staff by 1990, three years earlier than the oral account reaches, and the connection no longer rests on oral history alone.",
+      "sources": [
+        "src_flickr_kanawana_plaque_album",
+        "src_corp_registry_paddlefoot",
+        "src_oral_aronson"
+      ],
+      "confidence": "inferred",
+      "category": "staff",
+      "entities": [
+        "Robb Evis",
+        "Camp Kanawana"
+      ],
+      "date_ref": "1990",
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_5881",
+      "claim": "JARED MACSWEEN IS PAINTED ON KANAWANA'S 'STAFF OF 1990' BOARD, third column, between Peter Lopata and Charles Mayor (?). The August 2026 transcription read the name as 'Jared MacTavish' and flagged it as low confidence; an enlargement of staff-1990.jpg on 2026-12-22 reads MacSween. That is physical evidence, independent of the 2026 Pip release, for one of the staff years 1987-1991 the release gives.",
+      "sources": [
+        "src_flickr_kanawana_plaque_album"
+      ],
+      "confidence": "stated",
+      "category": "staff",
+      "entities": [
+        "Jared MacSween",
+        "Camp Kanawana"
+      ],
+      "date_ref": "1990",
+      "conflicts_with": [],
+      "added_version": "11.90",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_5882",
+      "claim": "WHICH Y.M.C.A. CAMP DID F.M. VAN WAGNER DIRECT, 1920-1924? THE OPERATOR'S 'WAGNER' LEAD IS OPEN AGAIN. In July 2026 an unmerged research branch closed the operator's recollection of a Kanawana-affiliated 'Wagner' in the 1920s-30s who went on to found Camp Nominingue as 'no link found', arguing that Van Wagner's career left no gap. The Canadian Camping run, read later, contradicts the reasoning: G.H. Merrill, then Director of Camp Nominingue, wrote in February 1963 that Van Wagner 'was Director of the Y.M.C.A. camp from 1920 until 1924' (f_3040). The camp is not named. As overall director of Kanawana the claim does not fit: Brandon (1921), Ereaux (1922) and Paterson (1923, 1924) are documented. Untested readings: Kanawana in 1920, whose director this project does not have; a Kanawana post below director; the association's men's camp, Otoreke; or another city's YMCA camp.",
+      "sources": [
+        "src_ia_canadian_camping_collection",
+        "src_oral_aronson"
+      ],
+      "confidence": "inferred",
+      "category": "people",
+      "entities": [
+        "F.M. Van Wagner",
+        "Camp Nominingue",
+        "Camp Kanawana",
+        "Otoreke"
+      ],
+      "date_ref": "1920-1924",
+      "conflicts_with": [],
+      "added_version": "11.90",
       "added_by": "manual"
     }
   ]

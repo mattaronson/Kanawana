@@ -1,7 +1,7 @@
 # The Canadian Camping Movement
 
-*Status: E1-reviewed | Sources: 22*
-*Last Updated: 2026-09-07 (the Commodore identified: A. W. Forgie, boys' work, both his wars, and Madras)*
+*Status: E1-reviewed | Sources: 23*
+*Last Updated: 2026-12-22 (Van Wagner's unnamed YMCA camp, 1920-24)*
 
 ## Overview
 
@@ -261,6 +261,8 @@ The **Camper's Health Certificate is reproduced in full** in the same issue, and
 ### Kanawana in the camping organizations' archives
 
 **The one named individual on both sides of the Kanawana-Nominingue connection was Hay Finlay**, Kanawana's senior section director of 1922, who co-founded Camp Nominingue with F. M. Van Wagner two or three years later and was the Canadian Camping Association's Secretary-Treasurer by February 1949. A McGill memoir anthology names the two of them developing Nominingue in the off season and records that the district called it "Camp McGill"; Finlay was the university's gymnastics and soccer coach.^15 His career is at [[people/hay-finlay|Hay Finlay]]. It answers the open question this article carried through several revisions, which had recorded that Camp Nominingue's counsellor Marc Beique was checked specifically and produced nothing — the answer was in this project's own knowledge base the whole time, and nobody had put the pieces beside each other.
+
+**Van Wagner may have been a second.** G. H. Merrill, signing as Director of Camp Nominingue, wrote in February 1963 that Van Wagner "was Director of the Y.M.C.A. camp from 1920 until 1924."^23 The camp is not named. He cannot have been Kanawana's overall director for most of that span: G. D. Brandon is documented for 1921, Lemuel Ereaux for 1922 and Philip Paterson for 1923 and 1924 (see [[people/directors-index|Directors and Staff]]). That leaves Kanawana in 1920, whose director is unknown, a lesser post at Kanawana, the association's men's camp at Otoreke, or a YMCA camp in another city. The operator independently recalls a "Wagner" at Kanawana in the 1920s or 1930s who went on to found Nominingue. [f_5882]
 
 **The CCA's national office was in Montreal from 1958 to 1961**, for the length of Van Wagner's presidency.^8x And the association's **annual meeting of October 1974 was held in Montreal** — stated twice in the same issue, in the tributes to Van Wagner and to Charles Plewman.^8x Both are periods and events for which minutes would name Quebec camps and camp people.
 
@@ -532,6 +534,7 @@ The CCA published *Canadian Camping* magazine from 1949 to 1988; digitized issue
 5. [Largely resolved 2026-07-09] What is in the OCA "Kanawana (1940)" brochure file at Trent? The file's precise physical location is now confirmed: Box 1, Folder 5 of the "Camp Brochures and Photographs" series (OCA fonds 72-007), alphabetically between "Glen Mohr" and "Kiawa." No content description exists online beyond this catalog entry — confirmed as a genuine physical-archive-access requirement, not an online research gap.
 6. [Partially resolved] Philip D. Fagans, executive secretary of Ernest Thompson Seton's Woodcraft League of America (headquartered at 13 West 29th St, NYC), visited Camp Kanawana in July 1918 as reported in the *Montreal Gazette* (July 11, 1918).^8q This is the earliest documented Woodcraft League connection. Fagans was previously a YMCA camp director at Trenton NJ and West Side YMCA NYC, and later founded Greenkill Camp in Kingston NY. A Woodcraft League charter cost $3.00 annually; it "certif[ied] that the Tribe is registered at Headquarters" and entitled the tribe to recognize achievements per the *Birch Bark Roll of Woodcraft* and wear League badges.^8q "Almost all [Woodcraft] tribes operated within the YMCA" — the YMCA was the primary institutional host for Woodcraft Indian tribes.^8q The League peaked at ~5,000 members in the 1920s-1930s and dissolved after Seton's death in 1946.^8q The 1923 Kanawana brochure mentions "a large Council Ring where woodcraft meetings are held" but does not explicitly reference the charter, possibly indicating the formal affiliation was being de-emphasized by 1923.^8q
 7. [Important, **new 2026-09-07**] **Should there be a core-folder article on Kanawana and the national camping movement?** Under the hub-and-spoke rule in CLAUDE.md, Kanawana's own story belongs in `history/`, `traditions/` or `site/`, and this article is a spoke about another institution. Yet the camp's relationship to the movement is real and documented — the 1983 National Camping Day poster mailing it took on for the whole country, Derek Walsh as Quebec's regional vice-president, the accreditation regime it worked under, the Ball textbook's claim — and at present that material is scattered across this article, [[history/oldest-camp-question|the oldest-camp question]] and [[connections/institutional-lineage/quebec-camping-association|the Quebec association]]. The question is whether gathering it would produce an article or only a fourth copy; the answer needs the destinations read first, per `project-docs/spinout-rule.md`, not a decision made from this note.
+8. [Important, **new 2026-12-22**] Which YMCA camp did F. M. Van Wagner direct from 1920 to 1924? See the passage above; queued as p_506.
 
 ## Related Articles
 
@@ -627,6 +630,7 @@ The CCA published *Canadian Camping* magazine from 1949 to 1988; digitized issue
 20. J. Harry Ebbs, "Wallace Forgie, International Camper, 1883-1967," *Canadian Camping Magazine* Vol. 20 No. 2, Winter 1968 [src_cache_canadiancampingmagazine_vol20_no2_1968winter], cached here since before this session. Its headline is OCR'd "WALLACE FOKBIE." See [f_5327].
 21. *YMCA Year Book and Official Rosters*, the volumes for **1932, 1933, 1935, 1939 and 1940** [src_umedia_ymca_yearbook_series], read in the University of Minnesota Libraries' digitized run (ContentDM collection p16022coll351). The alphabetical list of employed officers, with its unchanging entry-year figure, and the war-service list of 1939-40. See [f_5344].
 22. *The C.S.E.T. Manual for Tuxis Boys* (1918) [src_cset_manual_tuxis_1918] and *The Boy's Own Book* (1929) [src_boys_own_book_1929]; *The International Council of Religious Education Yearbook, 1924* [src_icre_yearbook_1924]. All three found 2026-09-07 by a quoted book-corpus sweep and downloaded in full. See [f_5349], [f_5350], [f_5352], and [[connections/institutional-lineage/wallace-forgie|A. Wallace Forgie]].
+23. G. H. Merrill, profile of F. M. Van Wagner, *Canadian Camping* Vol. 15 No. 2, February 1963 [src_ia_canadian_camping_collection]. See [f_3040].
 
 ## Research Notes
 

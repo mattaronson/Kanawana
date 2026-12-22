@@ -1942,7 +1942,7 @@
         "geoffrey-guiton"
       ],
       "file_id": null,
-      "word_count": 31116,
+      "word_count": 31142,
       "notes": "v4.75: Peter Goddard confirmed (Peter Gilling Goddard 1953-2016, obituary condolence). Nelson McEwen tenure extended c.1927-1947. Derek Walsh exhausted. Gap periods updated. | 2026-07-07: applied operator's standing conflict-resolution policy (documented sources take precedence over oral history) to resolve c_004, c_015, c_016, c_017 -- Gary White's Kanawana tenure narrowed to FY2001-2002, Sean Day's start corrected to 2008, Nicolas Garcia's spelling/end-date corrected to March 2014, Rossy Foundation corrected to Tyndale St-Georges. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- standardized header, moved dated correction narrative from table cells into a new visible Revision History section, corrected open_questions count (was stale at 7, actual count is and remains 14). No facts, citations, or open questions dropped; status unchanged. | 2026-07-11: Added wiki-links to Howie Langille and Ross Bannerman table rows and Related Articles, pointing to their new standalone Workstream C1 articles. | 2026-07-11: Added wiki-links to Bruce Netherwood (Camp Directors table, Pip Award table, Related Articles) pointing to the new standalone article. | 2026-07-11: Added wiki-links to Gary White, David Leduc, Kate Taylor, Marie-Pierre Lacasse table rows and Related Articles, pointing to new standalone institutional-role-director articles. | 2026-07-11: Added wiki-links to Greig Macdiarmid, Francois Dauphin, Nicolas Garcia, Morgan Carter, Arleen Boyer, Justin Caldwell (Two-Tier Era + Staff by Era tables) and Matt/Dan Aronson (Related Articles), per the operator's revised C5 policy.",
       "tags": {
         "era": [
@@ -2821,7 +2821,9 @@
         "f_5349",
         "f_5350",
         "f_5352",
-        "f_5358"
+        "f_5358",
+        "f_3040",
+        "f_5882"
       ],
       "sources_cited": [
         "src_acq_about_page",
@@ -2841,7 +2843,7 @@
         "src_boys_own_book_1929",
         "src_icre_yearbook_1924"
       ],
-      "open_questions": 6,
+      "open_questions": 7,
       "cross_links": [
         "canoe-trips",
         "centennial-1967",
@@ -2860,7 +2862,7 @@
         "wallace-forgie"
       ],
       "file_id": null,
-      "word_count": 20117,
+      "word_count": 20274,
       "notes": "v4.75: McEwen as CCA co-founder with Taylor Statten added. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- added the standardized two-line header (previously had only the old-style HTML-comment header), moved the c_020 (OCA founding-date reconciliation) editorial-resolution narrative into a new visible Revision History section. Corrected open_questions count (was stale at 5, actual is 6). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -12180,7 +12182,7 @@
         "f_4805",
         "f_4806",
         "f_4810",
-        "f_4850"
+        "f_5881"
       ],
       "sources_cited": [
         "src_ymca_quebec_pip_macsween_2026",
@@ -12195,7 +12197,7 @@
         "connections/related-camps/points-of-contact"
       ],
       "file_id": null,
-      "word_count": 992,
+      "word_count": 1005,
       "tags": [
         "people",
         "pip-award",
@@ -13117,7 +13119,98 @@
       ],
       "file_id": null,
       "word_count": 3435
+    },
+    {
+      "article_id": "robb-evis",
+      "title": "Robb Evis",
+      "wiki_folder": "people",
+      "status": "stub",
+      "status_history": [
+        {
+          "status": "stub",
+          "at": "2026-12-22T00:00:00Z",
+          "by": "auto",
+          "task": "RESEARCH"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_1568",
+        "f_5859",
+        "f_5860",
+        "f_5861",
+        "f_5862",
+        "f_5871",
+        "f_5872",
+        "f_5873",
+        "f_5875",
+        "f_5877",
+        "f_5880"
+      ],
+      "sources_cited": [
+        "src_oral_aronson",
+        "src_paddlefoot_history",
+        "src_flickr_kanawana_plaque_album",
+        "src_corp_registry_paddlefoot",
+        "src_paddlefoot_director",
+        "src_paddlefoot_home",
+        "src_wss_our_staff"
+      ],
+      "open_questions": 3,
+      "cross_links": [
+        "people/directors-index",
+        "people/jared-macsween",
+        "connections/institutional-lineage/taylor-statten",
+        "people/notable-alumni/notable-alumni"
+      ],
+      "file_id": null,
+      "word_count": 596,
+      "tags": [
+        "people"
+      ],
+      "notes": "Ported 2026-12-22 from PR #5 and rewritten around the 1990 staff board (p_505)."
+    },
+    {
+      "article_id": "steve-leckman",
+      "title": "Steve Leckman",
+      "wiki_folder": "people",
+      "status": "stub",
+      "status_history": [
+        {
+          "status": "stub",
+          "at": "2026-12-22T00:00:00Z",
+          "by": "auto",
+          "task": "RESEARCH"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_0617",
+        "f_5863",
+        "f_5864",
+        "f_5865",
+        "f_5866",
+        "f_5867"
+      ],
+      "sources_cited": [
+        "src_leckman_fb_ykanawana2011",
+        "src_leckman_wilderness_awareness",
+        "src_programmescoyote_campsquebec",
+        "src_leckman_fb_resiliencendg2020"
+      ],
+      "open_questions": 3,
+      "cross_links": [
+        "people/directors-index",
+        "people/notable-alumni/notable-alumni",
+        "history/modern-era"
+      ],
+      "file_id": null,
+      "word_count": 485,
+      "tags": [
+        "people"
+      ],
+      "notes": "Ported 2026-12-22 from PR #5 (p_505)."
     }
   ],
-  "article_count": 128
+  "article_count": 130
 }

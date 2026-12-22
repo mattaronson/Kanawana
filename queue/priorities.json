@@ -6140,6 +6140,47 @@
       "weight": 6,
       "status": "pending",
       "description": "IDENTIFY THE DESIGNER OF THE 2019 KANAWANA LINE-ART DESIGN (f_5856). Operator's lead: a camp alumnus who had previously worked for Hudson's Bay on the designs used for Canada's merchandise at a recent Olympic Games. No name recalled. Eight web searches on 2026-09-27 returned nothing: HBC's Olympic collections are credited in every press release and article to 'Hudson's Bay's in-house team of designers' with no individual named, so the lead describes someone the Olympic record will not identify (f_5857). HBC outfitted Team Canada through Tokyo 2020, replaced by Lululemon from 2022, so the Games in question is Sochi 2014, Rio 2016 or PyeongChang 2018. WHERE TO GO NEXT, none attempted: the camp's own 2019 staff list; the camp's Instagram and Facebook posts from 2019, which may credit the artist; LinkedIn filtered on Hudson's Bay plus Montreal plus graphic design for people with Kanawana in their experience; the L&V team shirts of the same year, which the operator still has to supply and which may carry a signature; and the operator's own alumni network. Do not name anyone without a source. ALSO PENDING FROM THE SAME CONVERSATION: the 2019 L&V team shirts, to be supplied; and c_075, which needs the operator, not research."
+    },
+    {
+      "priority_id": "p_505",
+      "rank": 505,
+      "type": "RESEARCH",
+      "weight": 5,
+      "status": "completed",
+      "description": "PORT PR #5 (July 2026: Evis, Leckman, Van Wagner, Van Dam). Its priorities p_218-p_224 and facts f_1986-f_2014 collided with ids main had since assigned.",
+      "created": "2026-12-22",
+      "result": "All 29 facts checked against the current KB; 21 ported, 8 dropped. Ported as f_5859-f_5879, 3 new findings added. Dropped: f_1990 (duplicates the team page already held), f_1991 and f_2001 (null results overtaken by f_5880 and f_5882), f_2000 and f_2007 (archive entries already held), f_2002 (claim absent from the cached Taylor Statten page), f_2004-f_2005 and the CIT 'national context' section (built on a 1960 start that f_2461 moved to 1941).",
+      "completed_at": "2026-12-22"
+    },
+    {
+      "priority_id": "p_506",
+      "rank": 506,
+      "type": "RESEARCH",
+      "weight": 8,
+      "status": "pending",
+      "description": "WHICH Y.M.C.A. CAMP DID F.M. VAN WAGNER DIRECT, 1920-1924 (f_5882)? Work first from what is on disk: the 1920 season in the annual reports and Year Book rosters, and the men's camp Otoreke's leadership 1920-1923. Then Springfield College alumni notes for the class of 1920, the Gazette obituary of 9 July 1989 (paywalled), and the Van Wagner papers at Trent.",
+      "created": "2026-12-22",
+      "blocked_on": null
+    },
+    {
+      "priority_id": "p_507",
+      "rank": 507,
+      "type": "VERIFY",
+      "weight": 7,
+      "status": "pending",
+      "description": "RE-READ THE 'STAFF OF 1990' BOARD FROM ENLARGEMENTS. Two of its low-confidence names were settled on 2026-12-22 and both mattered. Others look wrong at the same size: 'Elridge' may be Elvidge, 'Jill Gardner' Gamberg, 'Charles Mayer' Mayor, 'Marosziuk' Moroziuk, 'Zosia Enriquez' Zina or Zoina, 'Liane Dickinson' a surname in S. Then test the other large staff boards the same way.",
+      "created": "2026-12-22",
+      "blocked_on": null
+    },
+    {
+      "priority_id": "p_508",
+      "rank": 508,
+      "type": "OPERATOR_ACTION",
+      "weight": 6,
+      "status": "pending",
+      "description": "ASK THE OPERATOR, in the next oral-history session: (a) is the Robert Evis on the 1990 staff board Robb Evis, and what was the role in 1993-94; (b) was Tim Van Dam known through camp or through Paddlefoot; (c) was Steve Leckman on staff in 2011, 2012 or both; (d) where did the 'Wagner' recollection come from.",
+      "created": "2026-12-22",
+      "blocked_on": "operator"
     }
   ],
   "queue_ordering": {

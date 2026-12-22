@@ -9460,3 +9460,15 @@ THIS COMPLETES THE FULL OPERATOR-APPROVED PLAN (can-you-systematically-work-iter
   src_photo_staff_shirts_2022_2023 now carries a second caution alongside the colour one: do not read
   garment cut from these images either. kb/facts.json v11.88 -> v11.89.
   All eleven verify checks pass.
+
+[2026-12-22] PR #10 MERGED (operator decision); PR #5 PORTED (p_505)
+  29 July facts checked against the current KB: 21 ported as f_5859-f_5879, 8 dropped with reasons in
+  p_505, 16 of its 23 source records added (the rest
+  duplicate sources already held or served only dropped facts). Articles robb-evis and steve-leckman created in people/.
+  The PR's CIT national-context section was NOT ported: it assumed a 1960 start, and f_2461 has 1941.
+  THREE FINDINGS CAME OUT OF THE COMPARISON. (1) f_5880: "Robert Evis" is on the 1990 staff board, so
+  the Evis link no longer rests on oral history alone. (2) f_5881: "Jared MacTavish" on the same board
+  is JARED MACSWEEN; his article had cited the boards for a negative. (3) f_5882: PR #5 closed the
+  operator's "Wagner" lead because Van Wagner's career had no gap; a 1963 profile already in this KB
+  (f_3040, cited by no article) says he directed "the Y.M.C.A. camp from 1920 until 1924". Reopened.
+  Queued: p_506 (Van Wagner's camp), p_507 (re-read the 1990 board), p_508 (operator questions).
