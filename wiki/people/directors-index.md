@@ -668,7 +668,7 @@ Rewritten 2026-08-14. **The 1947–2003 gap, which framed this project's researc
 - [[people/ross-bannerman|Ross Bannerman]]
 - [[people/bruce-netherwood|Bruce Netherwood]]
 - [[people/jared-macsween|Jared MacSween]]
-- [[people/robb-evis|Robb Evis]]: staff by 1990 (probable) and in 1993-94; co-founder of Paddlefoot
+- [[people/robb-evis|Robb Evis]]: on staff in 1990 and 1993-94; co-founder of Paddlefoot
 - [[people/steve-leckman|Steve Leckman]]: announced as staff in 2011; founder of the Coyote Club
 - [[people/tony-shorgan|Tony Shorgan]]
 - [[people/roy-locke|Roy D. Locke]]

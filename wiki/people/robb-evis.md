@@ -9,7 +9,7 @@ Robb Evis was on the Kanawana staff in the early 1990s and in 1996 co-founded Pa
 
 ## At Kanawana
 
-The board is the older evidence and the only documentary evidence. "Robert Evis" is the fifth name in its second column.^3 Robb Evis's formal name is Robert Charles Evis,^4 the surname is a rare one, and Evis's own biography gives a Montreal upbringing.^5 The two are very probably the same person, which would put Evis on staff by 1990, three years before the operator's account begins. No source states the identification outright, and none gives a role.
+The board is the older evidence and the only documentary evidence. "Robert Evis" is the fifth name in its second column.^3 Robb Evis's formal name is Robert Charles Evis,^4 the surname is a rare one, and Evis's own biography gives a Montreal upbringing.^5 The operator confirms they are the same person,^1 which puts Evis on staff by 1990, three years before the operator's own account begins. No source gives a role.
 
 Evis does not appear on the 1993 "C.I.T.'s of '93" board, which lists trainees and their directors rather than the staff at large.^3
 
@@ -21,7 +21,7 @@ The co-founder, Susan "Sue" O'Rorke Evis, "began her canoe tripping life as a ca
 
 ## Open Questions
 
-1. [Important] Is the Robert Evis of the 1990 board Robb Evis, and what was the role at camp in 1990, 1993 and 1994? The operator can probably answer both.
+1. [Important] What was Evis's role at camp in 1990, 1993 and 1994?
 2. [Nice-to-have] Was Evis a Kanawana camper first? No board earlier than 1990 has been found with the name.
 3. [Nice-to-have] The operator also recalled a Tim Van Dam in connection with Paddlefoot and Kanawana. A Tim Van Dam appears with Evis in Wilderness Safety Systems training photographs dated 2009; nothing found connects that name to Kanawana. [f_5875] [f_5877]
 

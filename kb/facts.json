@@ -1,6 +1,6 @@
 {
-  "version": "11.91",
-  "kb_version": "11.91",
+  "version": "11.92",
+  "kb_version": "11.92",
   "migrated_from": "3.3",
   "fact_count": 5849,
   "facts": [
@@ -105514,13 +105514,13 @@
     },
     {
       "fact_id": "f_5880",
-      "claim": "ROBERT EVIS IS PAINTED ON KANAWANA'S 'STAFF OF 1990' BOARD, second column, fifth name, between Zina (?) Enriquez and Kelly Fahey. Read directly from an enlargement of staff-1990.jpg on 2026-12-22; the August 2026 audit had it at reduced confidence as 'Evis/Evix' and the final letter is an s. Robb Evis's formal name is Robert Charles Evis (federal corporate registry). The surname is rare, Evis's own biography gives a Montreal upbringing, and the operator worked alongside Evis at camp in 1993-94, so this is very probably the same person. If so, Evis was on staff by 1990, three years earlier than the oral account reaches, and the connection no longer rests on oral history alone.",
+      "claim": "ROBERT EVIS IS PAINTED ON KANAWANA'S 'STAFF OF 1990' BOARD, second column, fifth name, between Zina (?) Enriquez and Kelly Fahey. Read directly from an enlargement of staff-1990.jpg on 2026-12-22; the August 2026 audit had it at reduced confidence as 'Evis/Evix' and the final letter is an s. Robb Evis's formal name is Robert Charles Evis (federal corporate registry). The surname is rare, Evis's own biography gives a Montreal upbringing, and the operator worked alongside Evis at camp in 1993-94, so this is very probably the same person. If so, Evis was on staff by 1990, three years earlier than the oral account reaches, and the connection no longer rests on oral history alone. CONFIRMED 2026-12-22 by the operator: the Robert Evis on the 1990 board is the Robb Evis of 1993-94.",
       "sources": [
         "src_flickr_kanawana_plaque_album",
         "src_corp_registry_paddlefoot",
         "src_oral_aronson"
       ],
-      "confidence": "inferred",
+      "confidence": "stated",
       "category": "staff",
       "entities": [
         "Robb Evis",
