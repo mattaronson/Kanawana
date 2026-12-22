@@ -1,7 +1,7 @@
 # Jared MacSween
 
 *Status: stub | Sources: 2*
-*Last Updated: 2026-09-05*
+*Last Updated: 2026-12-22*
 
 ## Overview
 
@@ -47,10 +47,9 @@ for the count and what remains unaccounted for.
 ## Open Questions
 
 1. **[Important]** What did he do at Kanawana in 1987–91? The release gives the span and nothing else.
-   Section, role, and whether he was ever a director or a tripper are all unknown. The dining-hall
-   plaque corpus covers 1979–1990 and names people by season; **he does not appear in the person index
-   built from it**,^2 which is a fact about which boards survived and were photographed, not about
-   whether he was there.
+   Section, role, and whether he was ever a director or a tripper are all unknown. One of the five
+   years now has physical evidence: **he is painted on the "Staff of 1990" board**, which names staff
+   without giving roles.^2
 2. **[Important]** What is his connection to Concordia's Applied Human Science department? That
    department is the descendant of the Sir George Williams programme Hedley Dimock built out of YMCA
    work, and Kanawana was Dimock's field site — see [[people/hedley-dimock|Hedley Dimock and the Science
@@ -75,7 +74,7 @@ for the count and what remains unaccounted for.
 ## Sources
 
 1. YMCA Quebec news release, "Jared MacSween Receives Camp YMCA Kanawana 'Pip' Award," Saint-Sauveur, 31 August 2026 [src_ymca_quebec_pip_macsween_2026]. The camper and staff years, both YMCA posts, the Concordia degrees, the Toronto residence and hockey coaching, the award dates, and the Caddell quotation. See [f_4805], [f_4806], [f_4810].
-2. Kanawana plaque corpus and the person index built from it [src_flickr_kanawana_plaque_album] — cited here for a **negative**: he is not among the named people on the surviving boards for 1979–1990. See [f_4850].
+2. Kanawana Flickr "Plaque" album, the "Staff of 1990" board, `assets/images/plaques/staff-1990.jpg` [src_flickr_kanawana_plaque_album]. See [f_5881].
 
 ## Research Notes
 
@@ -89,3 +88,5 @@ A web search on 2026-09-05 for his name against the Cedar Glen centre returned n
 release — no staff page, no news item, no directory entry. Recorded so a later pass does not repeat it.
 NOT DONE, deliberately: no attempt was made to find personal information about a living private
 individual. Everything here is a professional role or a camp role stated in a public news release. -->
+
+<!-- CORRECTED 2026-12-22: this article said he did not appear in the plaque person index and cited the boards for a negative. The 1990 staff board had been transcribed as "Jared MacTavish", flagged low confidence. An enlargement reads MacSween (f_5881). The negative was a transcription error. -->

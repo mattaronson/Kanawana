@@ -7210,3 +7210,11 @@ is recorded and not asserted as a commission.
 and Facebook from summer 2019, which may credit the artist; LinkedIn filtered on Hudson's Bay plus
 Montreal plus graphic design, looking for Kanawana in the experience field; the 2019 L&V team shirts,
 still to be supplied, which may carry a signature; and the operator's alumni network.
+
+## 2026-12-22 -- Porting PR #5, and three answers already on disk
+
+**Topic:** The July 2026 research on Robb Evis, Steve Leckman, F. M. Van Wagner and Tim Van Dam, never merged.
+**Method:** No new web searches. Each July claim was checked against the current KB, the cached sources and the 1990 staff-board photograph.
+**Results:** f_5880 (Evis on the 1990 board), f_5881 (MacSween on the same board, previously misread), f_5882 (the Van Wagner lead reopened on f_3040).
+**July nulls worth not repeating:** Evis plus Kanawana, 31 web queries; Van Dam plus Kanawana, 33 queries; Leckman, 19 queries.
+**Next:** p_506, p_507, p_508.

@@ -1,11 +1,11 @@
 # James Orbinski
 
-*Status: draft | Sources: 6*
-*Last Updated: 2026-09-07 (Kanawana nominated him for the YMCA peace award in 2000, and dated his counsellor years before 1990)*
+*Status: draft | Sources: 7*
+*Last Updated: 2026-12-22 (the camp newsletter places him among its staff by early 1979)*
 
 ## Overview
 
-Dr. James Orbinski is a Canadian physician and humanitarian who served as President of the International Council of Médecins Sans Frontières (MSF) and accepted the 1999 Nobel Peace Prize on the organization's behalf. A camper and counsellor at Camp Kanawana in the 1980s and 1990s, he received the camp's Pip Alumni Award in 2024 — the award's 15th recipient.^1 ^2
+Dr. James Orbinski is a Canadian physician and humanitarian who served as President of the International Council of Médecins Sans Frontières (MSF) and accepted the 1999 Nobel Peace Prize on the organization's behalf. A former camper and counsellor at Camp Kanawana, known to its staff by early 1979, he received the camp's Pip Alumni Award in 2024 — the award's 15th recipient.^1 ^2
 
 ## Early Life and Education
 
@@ -14,6 +14,10 @@ Orbinski was born in 1960 in England and grew up in Notre-Dame-de-Grâce, Montre
 ## Humanitarian Career
 
 Orbinski co-founded MSF Canada in 1990 and served as President of the International Council of MSF from 1998 to 2001, accepting the 1999 Nobel Peace Prize on the organization's behalf.^5 His MSF field missions included Peru (1992), Somalia (1992–93), Afghanistan (1994), Rwanda during the 1994 genocide, and Zaire during the refugee crisis that followed it (1996–97).^5 For his work during the Rwandan genocide he received the Meritorious Service Cross (1997); in 2017 he received the Concordia University Loyola Medal.^4 He co-founded Dignitas International in 2004, a medical and research NGO focused on HIV/AIDS and tuberculosis, and was made an Officer of the Order of Canada in 2009.^1 He authored *An Imperfect Offering: Humanitarian Action for the 21st Century* (2008), winner of the Shaughnessy Cohen Award for Political Writing.^4 He currently serves as Principal of Massey College at the University of Toronto.^1
+
+## At Kanawana
+
+The camp's staff newsletter, *Ka-News*, is the earliest record of him. In February 1979 director Derek Walsh, back from a trip west, told the staff: "I saw James Orbinski and John Lawrence while visiting in the Banff area. Both are doing well."^7 The letter then lists other "former staff" living there. It gives Orbinski no post, but it names him to a staff readership without explanation, which implies he had worked at camp by the summer of 1978, when he was about eighteen. Later sources give his camp years as the "1980s–1990s,"^1 which starts too late. [f_5886]
 
 ## The Camp Nominated Him, in 2000
 
@@ -35,7 +39,7 @@ forward as its peace-maker**, a year after the Nobel, and the entry the associat
 the camp connection rather than with his medicine. And the sentence gives a **firm upper bound where
 this article had only a decade**: open question 1 below notes that sources give his Kanawana years as
 "1980s–1990s." The camp's own parent organisation says he was a counsellor there **before joining MSF
-in 1990**, which closes the range at the top. It still gives no start year.
+in 1990**, which closes the range at the top. For the start, see the 1979 newsletter above.
 
 The bulletin also quotes his Nobel acceptance speech, in French translation, as its statement of what
 a peace-maker is: more than offering aid, "**nous visons à permettre à chaque personne de regagner ses
@@ -43,7 +47,7 @@ droits et sa dignité en tant qu'être humain**."
 
 ## Open Questions
 
-1. [Nice-to-have, **upper bound fixed 2026-09-07**] What years specifically did Orbinski attend Kanawana as a camper, and later as a counsellor? Sources gave only "1980s–1990s"; the association's own bulletin of December 2000 says he was a counsellor there **before joining MSF in 1990**, which closes the top of the range. No start year is given by any source read so far.
+1. [Nice-to-have, **narrowed 2026-12-22**] What years specifically did Orbinski attend Kanawana as a camper, and later as a counsellor? Sources gave only "1980s–1990s"; the association's own bulletin of December 2000 says he was a counsellor there **before joining MSF in 1990**, which closes the top of the range. The February 1979 *Ka-News* implies he was on staff by 1978. His camper years are undated.
 2. [Nice-to-have] Which section(s) or programs was Orbinski associated with as a counsellor? No source specifies.
 
 ## Related Articles
@@ -60,6 +64,7 @@ droits et sa dignité en tant qu'être humain**."
 4. Concordia University, "Notable Concordians: James Orbinski" [src_concordia_orbinski].
 5. YMCA Quebec, "Dr. James Orbinski Receives the Camp YMCA Kanawana Pip Award" (2024), MSF career detail [src_ymca_quebec_pip_orbinski_2024].
 6. *Pour votre information*, YMCA of Montreal, **December 2000** [src_ymf_pour_votre_information_2000_12], the YMCA Peace Medal nominations. Cached at `sources/cache/ymca-montreal-fonds/pour-votre-information-2000-12.txt`; read word for word 2026-09-07 under p_482. In French; quotations translated back where noted.
+7. *Ka-News*, YMCA of Montreal, **February 1979** [src_ymf_ka_news_1979_02], signed "Derek" (Walsh). Cached at `sources/cache/ymca-montreal-fonds/ka-news-1979-02.txt`. See [f_5886].
 
 ## Research Notes
 

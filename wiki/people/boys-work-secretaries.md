@@ -55,7 +55,7 @@ series in print," an assumption standing in for a finding, and that is what kept
 | 1910-11, 1911-12 | **Kenneth J. Hollinshead**, Central Dept., Boys | **Born Port Clinton, Ohio, 5 Sept 1886; A.B., Albion College, class of 1910** — he took the post the year he graduated, aged 23^2 |
 | 1912-13, 1913-14 | **D. J. Evans**, Central Dept., Boys | 1912-13 also "Asst. Boys, H. A. Lordly" |
 | 1914-15 | *"Boys," printed with no name* | |
-| 1915-16 through 1918-19 | **John G. MacKinnon**, Central Br., Boys | **And he directed the camp in 1916, 1917, 1918 and 1919** |
+| 1915-16 through 1918-19 | **John G. MacKinnon**, Central Br., Boys | **And he directed the camp in 1916, 1917, 1918 and 1920** |
 | 1920-21 | **R. E. G. Davis**, Central Br., Boys | MacKinnon has moved up to Industrial Secretary |
 
 **Read that table with its own caution attached.** From 1910 these are the **Central** branch's boys'
@@ -63,12 +63,12 @@ workers, and the 1909-10 volume prints "Boys' Work Dir." as a line distinct from
 so an association-level directorship and a branch post are two different offices, and which of them the
 camp answered to is not settled in general.^1
 
-**For four of these years it is settled, and by two records that do not depend on each other.**
+**For three of these years it is settled, and by two records that do not depend on each other.**
 [[people/directors-index|The directors index]] has **J. G. MacKinnon** directing Kanawana in 1916, 1917,
-1918 and 1919, entirely from the YMCA of Montreal's own annual reports — "Mr. MacKinnon acted as Leader
-throughout," and for 1919 "Mr. MacKinnon has been appointed Director for this season." The *Year Book*, a
+1918 and 1920, entirely from the YMCA of Montreal's own annual reports — "Mr. MacKinnon acted as Leader
+throughout," and for 1920 "Mr. MacKinnon has been appointed Director for this season." The *Year Book*, a
 separate publication with no view of the camp at all, puts him in Central's boys' post across the 1915-16,
-1916-17, 1917-18 and 1918-19 volumes. **The two runs coincide.** So for the back half of the decade the
+1916-17, 1917-18 and 1918-19 volumes. **The two runs coincide for 1916 to 1918.** No report names the 1919 director, and by 1920 the boys' post had passed to Davis while MacKinnon still took the camp [f_5883]. So for the back half of the decade the
 camp's director and the Central Branch's boys' worker were one man, which makes that post the first place
 to look for **Hollinshead** and **D. J. Evans** rather than one possibility among several. It is a lead for
 the front half, not an answer for it. A blank line is not a vacant office either; these rosters leave lines
