@@ -222,28 +222,6 @@
   "reason": "no board carries both spellings; nothing here decides it"
  },
  {
-  "a": "Daniel Van Gelder",
-  "b": "Danny Van Gelder",
-  "why": "same surname; given names are the same name",
-  "low_conf_hint": "",
-  "attested_hint": "",
-  "a_years": [
-   1997
-  ],
-  "b_years": [
-   2002
-  ],
-  "a_boards": [
-   "staff-1997.jpg"
-  ],
-  "b_boards": [
-   "staff-2002.jpg"
-  ],
-  "shared_boards": [],
-  "verdict": "open",
-  "reason": "no board carries both spellings; nothing here decides it"
- },
- {
   "a": "Dave Leduc",
   "b": "David Leduc",
   "why": "same surname; given names are the same name",

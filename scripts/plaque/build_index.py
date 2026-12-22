@@ -147,6 +147,10 @@ ALIASES = {  # justified in the audit record; nothing here is a guess
  'izzi casalino':'isabella casalino','kevin forester':'kevin forster',
  'carola hayney':'carola haney','aylene mckeawin':'aylene mckeown',
  'paul schneideriet':'paul schneidereit','steve wells':'stephen wells',
+ # Confirmed by the operator, 2026-12-22 (f_5893).
+ 'walter betz':'walter betz','wally betz':'walter betz',
+ 'daniel van gelder':'daniel van gelder','danny van gelder':'daniel van gelder',
+ 'maddie nerenberg':'maddy nerenberg','maddy nerenberg':'maddy nerenberg',
  'adrian digiovanni':'adrian digiovanni','sir adrian di giovanni':'adrian digiovanni','adrian di giovanni':'adrian digiovanni',
  'adrianna greenblatt':'adriana greenblatt','adriana greenblatt':'adriana greenblatt',
  'louis lessard':'louis lessard','louis less[ard]':'louis lessard',

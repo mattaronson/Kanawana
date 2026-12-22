@@ -2462,9 +2462,10 @@
   "span": 5,
   "initial_only": false
  },
- "wally betz": {
-  "display": "Wally Betz",
+ "walter betz": {
+  "display": "Walter Betz",
   "forms": [
+   "Walter Betz",
    "Wally Betz"
   ],
   "appearances": [
@@ -2474,12 +2475,20 @@
     "role": "Staff",
     "image": "staff-2002.jpg",
     "as_written": "Wally Betz"
+   },
+   {
+    "year": 1997,
+    "group": "Staff",
+    "role": "Staff",
+    "image": "staff-1997.jpg",
+    "as_written": "Walter Betz"
    }
   ],
   "years": [
+   1997,
    2002
   ],
-  "span": 0,
+  "span": 5,
   "initial_only": false
  },
  "rachel bond": {
@@ -3744,8 +3753,9 @@
   "initial_only": false
  },
  "maddy nerenberg": {
-  "display": "Maddy Nerenberg",
+  "display": "Maddie Nerenberg",
   "forms": [
+   "Maddie Nerenberg",
    "Maddy Nerenberg"
   ],
   "appearances": [
@@ -3755,12 +3765,20 @@
     "role": "Staff",
     "image": "staff-2002.jpg",
     "as_written": "Maddy Nerenberg"
+   },
+   {
+    "year": 1998,
+    "group": "Lookout",
+    "role": "Camper",
+    "image": "lookout-trip-1998.jpg",
+    "as_written": "Maddie Nerenberg"
    }
   ],
   "years": [
+   1998,
    2002
   ],
-  "span": 0,
+  "span": 4,
   "initial_only": false
  },
  "ross o lachlainn": {
@@ -4436,9 +4454,10 @@
   "span": 4,
   "initial_only": false
  },
- "danny van gelder": {
-  "display": "Danny Van Gelder",
+ "daniel van gelder": {
+  "display": "Daniel Van Gelder",
   "forms": [
+   "Daniel Van Gelder",
    "Danny Van Gelder"
   ],
   "appearances": [
@@ -4448,12 +4467,20 @@
     "role": "Staff",
     "image": "staff-2002.jpg",
     "as_written": "Danny Van Gelder"
+   },
+   {
+    "year": 1997,
+    "group": "Staff",
+    "role": "Staff",
+    "image": "staff-1997.jpg",
+    "as_written": "Daniel Van Gelder"
    }
   ],
   "years": [
+   1997,
    2002
   ],
-  "span": 0,
+  "span": 5,
   "initial_only": false
  },
  "nathalie vansier": {
@@ -17256,26 +17283,6 @@
   "span": 0,
   "initial_only": false
  },
- "walter betz": {
-  "display": "Walter Betz",
-  "forms": [
-   "Walter Betz"
-  ],
-  "appearances": [
-   {
-    "year": 1997,
-    "group": "Staff",
-    "role": "Staff",
-    "image": "staff-1997.jpg",
-    "as_written": "Walter Betz"
-   }
-  ],
-  "years": [
-   1997
-  ],
-  "span": 0,
-  "initial_only": false
- },
  "suzanna brydon": {
   "display": "Suzanna Brydon",
   "forms": [
@@ -18405,26 +18412,6 @@
     "role": "Counsellor",
     "image": "malibu-tent-1997.jpg",
     "as_written": "Hilary Thomson (marked with a star)"
-   }
-  ],
-  "years": [
-   1997
-  ],
-  "span": 0,
-  "initial_only": false
- },
- "daniel van gelder": {
-  "display": "Daniel Van Gelder",
-  "forms": [
-   "Daniel Van Gelder"
-  ],
-  "appearances": [
-   {
-    "year": 1997,
-    "group": "Staff",
-    "role": "Staff",
-    "image": "staff-1997.jpg",
-    "as_written": "Daniel Van Gelder"
    }
   ],
   "years": [
@@ -20782,26 +20769,6 @@
     "role": "Camper",
     "image": "lookout-trip-1998.jpg",
     "as_written": "Katie A-Frankel"
-   }
-  ],
-  "years": [
-   1998
-  ],
-  "span": 0,
-  "initial_only": false
- },
- "maddie nerenberg": {
-  "display": "Maddie Nerenberg",
-  "forms": [
-   "Maddie Nerenberg"
-  ],
-  "appearances": [
-   {
-    "year": 1998,
-    "group": "Lookout",
-    "role": "Camper",
-    "image": "lookout-trip-1998.jpg",
-    "as_written": "Maddie Nerenberg"
    }
   ],
   "years": [

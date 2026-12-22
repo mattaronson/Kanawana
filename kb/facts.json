@@ -1,8 +1,8 @@
 {
-  "version": "11.93",
-  "kb_version": "11.93",
+  "version": "11.94",
+  "kb_version": "11.94",
   "migrated_from": "3.3",
-  "fact_count": 5854,
+  "fact_count": 5855,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -105744,6 +105744,24 @@
       "date_ref": "1921-1924",
       "conflicts_with": [],
       "added_version": "11.93",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_5893",
+      "claim": "THREE PAIRS OF PLAQUE NAMES ARE ONE PERSON EACH, CONFIRMED BY THE OPERATOR ON 2026-12-22. Walter Betz (Staff 97) is Wally Betz (Staff 02). Daniel Van Gelder (Staff 97) is Danny Van Gelder (Staff 02). Maddie Nerenberg (a 1998 camper board) is Maddy Nerenberg (Staff 02). The operator, Matt Aronson, is on the Staff 02 board. The first two were among the pairs f_2355 left for human judgement.",
+      "sources": [
+        "src_flickr_kanawana_plaque_album"
+      ],
+      "confidence": "user_knowledge",
+      "category": "staff",
+      "entities": [
+        "Walter Betz",
+        "Daniel Van Gelder",
+        "Maddy Nerenberg"
+      ],
+      "date_ref": "1997-2002",
+      "conflicts_with": [],
+      "added_version": "11.94",
       "added_by": "manual"
     }
   ]
