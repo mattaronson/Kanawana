@@ -7218,3 +7218,10 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Results:** f_5880 (Evis on the 1990 board), f_5881 (MacSween on the same board, previously misread), f_5882 (the Van Wagner lead reopened on f_3040).
 **July nulls worth not repeating:** Evis plus Kanawana, 31 web queries; Van Dam plus Kanawana, 33 queries; Leckman, 19 queries.
 **Next:** p_506, p_507, p_508.
+
+## 2026-12-22 -- Re-reading the plaques from enlargements
+
+**Topic:** p_507, whether the August 2026 plaque transcriptions are right; and p_506, who ran Otoreke in 1921, 1922 and 1924.
+**Method:** 62 boards cropped and enlarged 5-8x. For 55 of them the new reading was saved before the old one was opened. No web searches.
+**Results:** 43 boards corrected (f_5888 to f_5891). The 1921-1924 annual reports name no Otoreke leader except MacKinnon in 1923 (f_5892).
+**Next:** p_510, the 89 smaller boards.

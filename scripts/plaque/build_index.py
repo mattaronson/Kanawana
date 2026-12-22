@@ -127,9 +127,9 @@ ALIASES = {  # justified in the audit record; nothing here is a guess
  'sydney hassoun':'sydney hassoun','sydney hassan':'sydney hassoun',
  'caroline di tommaso':'caroline di tommaso','caroline di tomasso':'caroline di tommaso',
  'reiko webster':'reiko webster','rieke webster':'reiko webster',
- 'razi fraticelli':'razi fraticelli','razz fraficelli':'razi fraticelli',
+ 'razi fraticelli':'razi fraticelli','razz fraticelli':'razi fraticelli',
  'meyland g-labelle':'meyland g-labelle','myland g-l.':'meyland g-labelle',
- 'nanette lloyd-hughes':'nanette lloyd-hughes','nam l-hughes':'nanette lloyd-hughes',
+ 'nampett lloyd-hughes':'nampett lloyd-hughes','nam l-hughes':'nampett lloyd-hughes',
  'jess dobrinski':'jess dobrinski','jessica dobrinski':'jess dobrinski',
  'emily lecker':'emily lecker','em lecker':'emily lecker',
  'jonathan mee':'jon mee','jon mee':'jon mee',
@@ -140,13 +140,22 @@ ALIASES = {  # justified in the audit record; nothing here is a guess
  'emily feldman':'emily feldman',"emily 'melvin' feldman":'emily feldman',
  'jeff muss':'jeff muss',"jeff 'travolta' muss":'jeff muss',
  'nancy fletcher':'nancy fletcher',"nandy 'fletch' fletcher":'nancy fletcher',
- 'andrew eldridge':'andrew eldridge',"andrew 'hippo' eldridge":'andrew eldridge',
- "andrew 'hippo' elridge":'andrew eldridge',
+ # Hippo is Elvidge: clean on the Staff of 1990 board, and painted over a slip on
+ # the 1982 C.I.T. board. Re-read from enlargements 2026-12-22 (p_507).
+ 'andrew eldridge':'andrew elvidge','andrew elvidge':'andrew elvidge',
+ # Painted spellings on the Staff of '79 board that differ from the typed roster.
+ 'izzi casalino':'isabella casalino','kevin forester':'kevin forster',
+ 'carola hayney':'carola haney','aylene mckeawin':'aylene mckeown',
+ 'paul schneideriet':'paul schneidereit','steve wells':'stephen wells',
+ 'adrian digiovanni':'adrian digiovanni','sir adrian di giovanni':'adrian digiovanni','adrian di giovanni':'adrian digiovanni',
+ 'adrianna greenblatt':'adriana greenblatt','adriana greenblatt':'adriana greenblatt',
  'louis lessard':'louis lessard','louis less[ard]':'louis lessard',
  'jen kaufman':'jennifer kaufman','jennifer kaufman':'jennifer kaufman',
  'jenny kaufman':'jennifer kaufman','jen kauf[man]':'jennifer kaufman',
  'dylan o brian':'dylan obrien','dylan o brien':'dylan obrien',
- 'mike zeltzer':'michael zeitzer','micheal zeitzer':'michael zeitzer',
+ 'mike zeltzer':'michael zeltzer','sir micheal zeltzer':'michael zeltzer',
+ "julia 'boss' niemczynowsk[?]":'julia niemczynowska','julia niemczynowska':'julia niemczynowska',
+ "johnathan 'attila' nagels":'jonathan nagles',
  'ariel mcgeary':'ariel mcgeary hall','ariel mcgeary hall':'ariel mcgeary hall',
  'sally waff':'sally watt','sally watt':'sally watt',
 }
@@ -172,6 +181,7 @@ PREFERRED = {
  'sally watt':'Sally Watt',                 # confirmed from the 1983 paddle in senior-boys-1987.jpg
  'matt wiviott':'Matt Wiviott',             # 'Iviott' loses the W against the paddle grain
  'reiko webster':'Reiko Webster',
+ 'adriana greenblatt':'Adriana Greenblatt',
  'jm sotiron':'J.M. (Jeff) Sotiron',
  'sam trowbridge':"Sam 'Saddam' Trowbridge",# confirmed from voyageurs-1998.jpg
  'ariel mcgeary hall':'Ariel McGeary Hall',
