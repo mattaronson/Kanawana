@@ -47,10 +47,11 @@
   "span": 0,
   "initial_only": false
  },
- "misha artsy": {
-  "display": "Misha Artsy",
+ "misha artzy": {
+  "display": "Sir Misha Artzy",
   "forms": [
-   "Misha Artsy"
+   "Sir Misha Artzy",
+   "Misha Artzy"
   ],
   "appearances": [
    {
@@ -58,13 +59,21 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Misha Artsy"
+    "as_written": "Misha Artzy"
+   },
+   {
+    "year": 1988,
+    "group": "Knights",
+    "role": "Knight",
+    "image": "knights-of-kanawana.jpg",
+    "as_written": "Sir Misha Artzy"
    }
   ],
   "years": [
+   1988,
    1990
   ],
-  "span": 0,
+  "span": 2,
   "initial_only": false
  },
  "jade azzaria": {
@@ -623,11 +632,10 @@
   "span": 0,
   "initial_only": false
  },
- "andrew eldridge": {
-  "display": "Andrew 'Hippo' Eldridge",
+ "andrew elvidge": {
+  "display": "Andrew 'Hippo' Elvidge",
   "forms": [
-   "Andrew 'Hippo' Eldridge",
-   "Andrew 'Hippo' Elridge"
+   "Andrew 'Hippo' Elvidge"
   ],
   "appearances": [
    {
@@ -635,14 +643,14 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Andrew 'Hippo' Elridge"
+    "as_written": "Andrew 'Hippo' Elvidge"
    },
    {
     "year": 1982,
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1982.jpg",
-    "as_written": "Andrew 'Hippo' Eldridge"
+    "as_written": "Andrew 'Hippo' Elvidge"
    }
   ],
   "years": [
@@ -652,10 +660,10 @@
   "span": 8,
   "initial_only": false
  },
- "zosia enriquez": {
-  "display": "Zosia Enriquez",
+ "zoina enriquez": {
+  "display": "Zoina Enriquez",
   "forms": [
-   "Zosia Enriquez"
+   "Zoina Enriquez"
   ],
   "appearances": [
    {
@@ -663,7 +671,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Zosia Enriquez"
+    "as_written": "Zoina Enriquez"
    }
   ],
   "years": [
@@ -792,10 +800,10 @@
   "span": 0,
   "initial_only": false
  },
- "jill gardner": {
-  "display": "Jill Gardner",
+ "jill gamberg": {
+  "display": "Jill Gamberg",
   "forms": [
-   "Jill Gardner"
+   "Jill Gamberg"
   ],
   "appearances": [
    {
@@ -803,7 +811,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Jill Gardner"
+    "as_written": "Jill Gamberg"
    }
   ],
   "years": [
@@ -912,10 +920,10 @@
   "span": 0,
   "initial_only": false
  },
- "mitch graham": {
-  "display": "Mitch Graham",
+ "monik graham": {
+  "display": "Monik Graham",
   "forms": [
-   "Mitch Graham"
+   "Monik Graham"
   ],
   "appearances": [
    {
@@ -923,7 +931,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Mitch Graham"
+    "as_written": "Monik Graham"
    }
   ],
   "years": [
@@ -1020,10 +1028,10 @@
   "span": 0,
   "initial_only": false
  },
- "j j hessler": {
-  "display": "J.J. Hessler",
+ "j j heisler": {
+  "display": "J.J. Heisler",
   "forms": [
-   "J.J. Hessler"
+   "J.J. Heisler"
   ],
   "appearances": [
    {
@@ -1031,7 +1039,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "J.J. Hessler"
+    "as_written": "J.J. Heisler"
    }
   ],
   "years": [
@@ -1040,10 +1048,10 @@
   "span": 0,
   "initial_only": false
  },
- "simon hiller": {
-  "display": "Simon Hiller",
+ "simon heller": {
+  "display": "Simon Heller",
   "forms": [
-   "Simon Hiller"
+   "Simon Heller"
   ],
   "appearances": [
    {
@@ -1051,13 +1059,29 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Simon Hiller"
+    "as_written": "Simon Heller"
+   },
+   {
+    "year": 1995,
+    "group": "CIT",
+    "role": "Director",
+    "image": "cit-1995.jpg",
+    "as_written": "Simon Heller"
+   },
+   {
+    "year": 1993,
+    "group": "CIT",
+    "role": "Director",
+    "image": "cit-1993.jpg",
+    "as_written": "Simon Heller"
    }
   ],
   "years": [
-   1990
+   1990,
+   1993,
+   1995
   ],
-  "span": 0,
+  "span": 5,
   "initial_only": false
  },
  "jason henle": {
@@ -1237,10 +1261,10 @@
   "span": 0,
   "initial_only": false
  },
- "lori kershaw": {
-  "display": "Lori Kershaw",
+ "tori kershaw": {
+  "display": "Tori Kershaw",
   "forms": [
-   "Lori Kershaw"
+   "Tori Kershaw"
   ],
   "appearances": [
    {
@@ -1248,7 +1272,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Lori Kershaw"
+    "as_written": "Tori Kershaw"
    }
   ],
   "years": [
@@ -1277,10 +1301,10 @@
   "span": 0,
   "initial_only": false
  },
- "jonathan kovesses": {
-  "display": "Jonathan Kovesses",
+ "jonathan kovecses": {
+  "display": "Jonathan Kovecses",
   "forms": [
-   "Jonathan Kovesses"
+   "Jonathan Kovecses"
   ],
   "appearances": [
    {
@@ -1288,7 +1312,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Jonathan Kovesses"
+    "as_written": "Jonathan Kovecses"
    }
   ],
   "years": [
@@ -1317,10 +1341,10 @@
   "span": 0,
   "initial_only": false
  },
- "danielle lorne": {
-  "display": "Danielle Lorne",
+ "danielle lavoie": {
+  "display": "Danielle Lavoie",
   "forms": [
-   "Danielle Lorne"
+   "Danielle Lavoie"
   ],
   "appearances": [
    {
@@ -1328,7 +1352,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Danielle Lorne"
+    "as_written": "Danielle Lavoie"
    }
   ],
   "years": [
@@ -1357,10 +1381,10 @@
   "span": 0,
   "initial_only": false
  },
- "shawn leggett": {
-  "display": "Shawn Leggett",
+ "shaun leggett": {
+  "display": "Shaun Leggett",
   "forms": [
-   "Shawn Leggett"
+   "Shaun Leggett"
   ],
   "appearances": [
    {
@@ -1368,13 +1392,21 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Shawn Leggett"
+    "as_written": "Shaun Leggett"
+   },
+   {
+    "year": 1984,
+    "group": "CIT",
+    "role": "CIT",
+    "image": "cit-1984.jpg",
+    "as_written": "Shaun Leggett"
    }
   ],
   "years": [
+   1984,
    1990
   ],
-  "span": 0,
+  "span": 6,
   "initial_only": false
  },
  "matthew lella": {
@@ -1573,10 +1605,10 @@
   "span": 0,
   "initial_only": false
  },
- "charles mayer": {
-  "display": "Charles Mayer",
+ "charles mayor": {
+  "display": "Charles Mayor",
   "forms": [
-   "Charles Mayer"
+   "Charles Mayor"
   ],
   "appearances": [
    {
@@ -1584,7 +1616,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Charles Mayer"
+    "as_written": "Charles Mayor"
    }
   ],
   "years": [
@@ -1593,10 +1625,10 @@
   "span": 0,
   "initial_only": false
  },
- "sarah m kinnon": {
-  "display": "Sarah M'Kinnon",
+ "sarah mckinnon": {
+  "display": "Sarah McKinnon",
   "forms": [
-   "Sarah M'Kinnon"
+   "Sarah McKinnon"
   ],
   "appearances": [
    {
@@ -1604,7 +1636,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Sarah M'Kinnon"
+    "as_written": "Sarah McKinnon"
    }
   ],
   "years": [
@@ -1613,10 +1645,10 @@
   "span": 0,
   "initial_only": false
  },
- "lynda marosziuk": {
-  "display": "Lynda Marosziuk",
+ "lynda moroziuk": {
+  "display": "Lynda Moroziuk",
   "forms": [
-   "Lynda Marosziuk"
+   "Lynda Moroziuk"
   ],
   "appearances": [
    {
@@ -1624,7 +1656,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Lynda Marosziuk"
+    "as_written": "Lynda Moroziuk"
    }
   ],
   "years": [
@@ -1633,10 +1665,10 @@
   "span": 0,
   "initial_only": false
  },
- "darcy matamora": {
-  "display": "Darcy Matamora",
+ "darcy motomura": {
+  "display": "Darcy Motomura",
   "forms": [
-   "Darcy Matamora"
+   "Darcy Motomura"
   ],
   "appearances": [
    {
@@ -1644,7 +1676,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Darcy Matamora"
+    "as_written": "Darcy Motomura"
    }
   ],
   "years": [
@@ -1789,10 +1821,10 @@
   "span": 0,
   "initial_only": false
  },
- "liane dickinson": {
-  "display": "Liane Dickinson",
+ "liane schinasi": {
+  "display": "Liane Schinasi",
   "forms": [
-   "Liane Dickinson"
+   "Liane Schinasi"
   ],
   "appearances": [
    {
@@ -1800,7 +1832,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Liane Dickinson"
+    "as_written": "Liane Schinasi"
    }
   ],
   "years": [
@@ -1829,10 +1861,10 @@
   "span": 0,
   "initial_only": false
  },
- "laurie semill": {
-  "display": "Laurie Semill",
+ "laurie sewell": {
+  "display": "Laurie Sewell",
   "forms": [
-   "Laurie Semill"
+   "Laurie Sewell"
   ],
   "appearances": [
    {
@@ -1840,7 +1872,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Laurie Semill"
+    "as_written": "Laurie Sewell"
    }
   ],
   "years": [
@@ -2002,10 +2034,10 @@
   "span": 4,
   "initial_only": false
  },
- "lyon tellier": {
-  "display": "Lyon Tellier",
+ "lynn tellier": {
+  "display": "Lynn Tellier",
   "forms": [
-   "Lyon Tellier"
+   "Lynn Tellier"
   ],
   "appearances": [
    {
@@ -2013,7 +2045,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Lyon Tellier"
+    "as_written": "Lynn Tellier"
    }
   ],
   "years": [
@@ -2022,10 +2054,10 @@
   "span": 0,
   "initial_only": false
  },
- "francois thivet": {
-  "display": "Francois Thivet",
+ "francois thuot": {
+  "display": "François Thuot",
   "forms": [
-   "Francois Thivet"
+   "François Thuot"
   ],
   "appearances": [
    {
@@ -2033,7 +2065,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Francois Thivet"
+    "as_written": "François Thuot"
    }
   ],
   "years": [
@@ -2042,10 +2074,10 @@
   "span": 0,
   "initial_only": false
  },
- "nick tjorbojes": {
-  "display": "Nick Tjorbojes",
+ "nick tjorbajes": {
+  "display": "Nick Tjorbajes",
   "forms": [
-   "Nick Tjorbojes"
+   "Nick Tjorbajes"
   ],
   "appearances": [
    {
@@ -2053,7 +2085,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Nick Tjorbojes"
+    "as_written": "Nick Tjorbajes"
    }
   ],
   "years": [
@@ -2082,10 +2114,10 @@
   "span": 0,
   "initial_only": false
  },
- "leilani wainwright": {
-  "display": "Leilani Wainwright",
+ "julian wainwright": {
+  "display": "Julian Wainwright",
   "forms": [
-   "Leilani Wainwright"
+   "Julian Wainwright"
   ],
   "appearances": [
    {
@@ -2093,7 +2125,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Leilani Wainwright"
+    "as_written": "Julian Wainwright"
    }
   ],
   "years": [
@@ -2134,8 +2166,7 @@
   "display": "Reiko Webster",
   "forms": [
    "Reiko Webster ('Our Beloved Director')",
-   "Reiko Webster",
-   "Rieke Webster"
+   "Reiko Webster"
   ],
   "appearances": [
    {
@@ -2143,7 +2174,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1990.jpg",
-    "as_written": "Rieke Webster"
+    "as_written": "Reiko Webster"
    },
    {
     "year": 1986,
@@ -2431,9 +2462,10 @@
   "span": 5,
   "initial_only": false
  },
- "wally betz": {
-  "display": "Wally Betz",
+ "walter betz": {
+  "display": "Walter Betz",
   "forms": [
+   "Walter Betz",
    "Wally Betz"
   ],
   "appearances": [
@@ -2443,12 +2475,20 @@
     "role": "Staff",
     "image": "staff-2002.jpg",
     "as_written": "Wally Betz"
+   },
+   {
+    "year": 1997,
+    "group": "Staff",
+    "role": "Staff",
+    "image": "staff-1997.jpg",
+    "as_written": "Walter Betz"
    }
   ],
   "years": [
+   1997,
    2002
   ],
-  "span": 0,
+  "span": 5,
   "initial_only": false
  },
  "rachel bond": {
@@ -3367,10 +3407,10 @@
   "span": 0,
   "initial_only": false
  },
- "marilyn laurin": {
-  "display": "Marilyn Laurin",
+ "marylin laurin": {
+  "display": "Marylin Laurin",
   "forms": [
-   "Marilyn Laurin"
+   "Marylin Laurin"
   ],
   "appearances": [
    {
@@ -3378,13 +3418,21 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-2002.jpg",
-    "as_written": "Marilyn Laurin"
+    "as_written": "Marylin Laurin"
+   },
+   {
+    "year": 1997,
+    "group": "Staff",
+    "role": "Staff",
+    "image": "staff-1997.jpg",
+    "as_written": "Marylin Laurin"
    }
   ],
   "years": [
+   1997,
    2002
   ],
-  "span": 0,
+  "span": 5,
   "initial_only": false
  },
  "christian leblanc": {
@@ -3634,13 +3682,6 @@
     "role": "Staff",
     "image": "staff-1997.jpg",
     "as_written": "Jonathan Mee"
-   },
-   {
-    "year": 1997,
-    "group": "Staff",
-    "role": "Staff",
-    "image": "staff-1997.jpg",
-    "as_written": "Jonathan Mee"
    }
   ],
   "years": [
@@ -3691,10 +3732,10 @@
   "span": 0,
   "initial_only": false
  },
- "neysan nederi": {
-  "display": "Neysan Nederi",
+ "naysan naderi": {
+  "display": "Naysan Naderi",
   "forms": [
-   "Neysan Nederi"
+   "Naysan Naderi"
   ],
   "appearances": [
    {
@@ -3702,7 +3743,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-2002.jpg",
-    "as_written": "Neysan Nederi"
+    "as_written": "Naysan Naderi"
    }
   ],
   "years": [
@@ -3711,10 +3752,11 @@
   "span": 0,
   "initial_only": false
  },
- "maddy nirenberg": {
-  "display": "Maddy Nirenberg",
+ "maddy nerenberg": {
+  "display": "Maddie Nerenberg",
   "forms": [
-   "Maddy Nirenberg"
+   "Maddie Nerenberg",
+   "Maddy Nerenberg"
   ],
   "appearances": [
    {
@@ -3722,13 +3764,21 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-2002.jpg",
-    "as_written": "Maddy Nirenberg"
+    "as_written": "Maddy Nerenberg"
+   },
+   {
+    "year": 1998,
+    "group": "Lookout",
+    "role": "Camper",
+    "image": "lookout-trip-1998.jpg",
+    "as_written": "Maddie Nerenberg"
    }
   ],
   "years": [
+   1998,
    2002
   ],
-  "span": 0,
+  "span": 4,
   "initial_only": false
  },
  "ross o lachlainn": {
@@ -3819,10 +3869,10 @@
   "span": 4,
   "initial_only": false
  },
- "matt pogay": {
-  "display": "Matt Pogay",
+ "matt poggi": {
+  "display": "Matt Poggi",
   "forms": [
-   "Matt Pogay"
+   "Matt Poggi"
   ],
   "appearances": [
    {
@@ -3830,7 +3880,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-2002.jpg",
-    "as_written": "Matt Pogay"
+    "as_written": "Matt Poggi"
    }
   ],
   "years": [
@@ -4049,10 +4099,10 @@
   "span": 1,
   "initial_only": false
  },
- "bill shertie": {
-  "display": "Bill Shertie",
+ "bill shemie": {
+  "display": "Bill Shemie",
   "forms": [
-   "Bill Shertie"
+   "Bill Shemie"
   ],
   "appearances": [
    {
@@ -4060,7 +4110,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-2002.jpg",
-    "as_written": "Bill Shertie"
+    "as_written": "Bill Shemie"
    }
   ],
   "years": [
@@ -4173,10 +4223,10 @@
   "span": 0,
   "initial_only": false
  },
- "albie smith": {
-  "display": "Albie Smith",
+ "allie smith": {
+  "display": "Allie Smith",
   "forms": [
-   "Albie Smith"
+   "Allie Smith"
   ],
   "appearances": [
    {
@@ -4184,19 +4234,34 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-2002.jpg",
-    "as_written": "Albie Smith"
+    "as_written": "Allie Smith"
+   },
+   {
+    "year": 2000,
+    "group": "CIT",
+    "role": "CIT",
+    "image": "cit-2000.jpg",
+    "as_written": "Allie Smith"
+   },
+   {
+    "year": null,
+    "group": null,
+    "role": "Member",
+    "image": "dsc-0587.jpg",
+    "as_written": "Allie Smith"
    }
   ],
   "years": [
+   2000,
    2002
   ],
-  "span": 0,
+  "span": 2,
   "initial_only": false
  },
- "rachel selvak": {
-  "display": "Rachel Selvak",
+ "rachel spevak": {
+  "display": "Rachel Spevak",
   "forms": [
-   "Rachel Selvak"
+   "Rachel Spevak"
   ],
   "appearances": [
    {
@@ -4204,7 +4269,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-2002.jpg",
-    "as_written": "Rachel Selvak"
+    "as_written": "Rachel Spevak"
    }
   ],
   "years": [
@@ -4233,10 +4298,10 @@
   "span": 0,
   "initial_only": false
  },
- "denna sweeney": {
-  "display": "Denna Sweeney",
+ "donna sweeney": {
+  "display": "Donna Sweeney",
   "forms": [
-   "Denna Sweeney"
+   "Donna Sweeney"
   ],
   "appearances": [
    {
@@ -4244,7 +4309,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-2002.jpg",
-    "as_written": "Denna Sweeney"
+    "as_written": "Donna Sweeney"
    }
   ],
   "years": [
@@ -4389,9 +4454,10 @@
   "span": 4,
   "initial_only": false
  },
- "danny van gelder": {
-  "display": "Danny Van Gelder",
+ "daniel van gelder": {
+  "display": "Daniel Van Gelder",
   "forms": [
+   "Daniel Van Gelder",
    "Danny Van Gelder"
   ],
   "appearances": [
@@ -4401,12 +4467,20 @@
     "role": "Staff",
     "image": "staff-2002.jpg",
     "as_written": "Danny Van Gelder"
+   },
+   {
+    "year": 1997,
+    "group": "Staff",
+    "role": "Staff",
+    "image": "staff-1997.jpg",
+    "as_written": "Daniel Van Gelder"
    }
   ],
   "years": [
+   1997,
    2002
   ],
-  "span": 0,
+  "span": 5,
   "initial_only": false
  },
  "nathalie vansier": {
@@ -4673,7 +4747,7 @@
  "bob bluman": {
   "display": "Bob Bluman",
   "forms": [
-   "Bob Bierman"
+   "Bob Bluman"
   ],
   "appearances": [
    {
@@ -4681,7 +4755,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Bob Bierman"
+    "as_written": "Bob Bluman"
    }
   ],
   "years": [
@@ -4693,7 +4767,7 @@
  "isabella casalino": {
   "display": "Isabella Casalino",
   "forms": [
-   "Yizhi Cagalino"
+   "Izzi Casalino"
   ],
   "appearances": [
    {
@@ -4701,7 +4775,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Yizhi Cagalino"
+    "as_written": "Izzi Casalino"
    }
   ],
   "years": [
@@ -4713,7 +4787,7 @@
  "robyn chaloner": {
   "display": "Robyn Chaloner",
   "forms": [
-   "Robyn Chalmers"
+   "Robyn Chaloner"
   ],
   "appearances": [
    {
@@ -4721,7 +4795,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Robyn Chalmers"
+    "as_written": "Robyn Chaloner"
    }
   ],
   "years": [
@@ -4753,7 +4827,7 @@
  "renee cosgrove": {
   "display": "Renee Cosgrove",
   "forms": [
-   "Renu Cosgrove"
+   "Renée Cosgrove"
   ],
   "appearances": [
    {
@@ -4761,7 +4835,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Renu Cosgrove"
+    "as_written": "Renée Cosgrove"
    }
   ],
   "years": [
@@ -4770,10 +4844,10 @@
   "span": 0,
   "initial_only": false
  },
- "paski delbdonne": {
-  "display": "Paski Delbdonne",
+ "paski dellidonne": {
+  "display": "Paski Dellidonne",
   "forms": [
-   "Paski Delbdonne"
+   "Paski Dellidonne"
   ],
   "appearances": [
    {
@@ -4781,7 +4855,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Paski Delbdonne"
+    "as_written": "Paski Dellidonne"
    }
   ],
   "years": [
@@ -4833,7 +4907,7 @@
  "kevin forster": {
   "display": "Kevin Forster",
   "forms": [
-   "Kevin Fowler"
+   "Kevin Forester"
   ],
   "appearances": [
    {
@@ -4841,7 +4915,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Kevin Fowler"
+    "as_written": "Kevin Forester"
    }
   ],
   "years": [
@@ -4853,7 +4927,7 @@
  "allan gandall": {
   "display": "Allan Gandall",
   "forms": [
-   "Allan Iundall"
+   "Allan Gandall"
   ],
   "appearances": [
    {
@@ -4861,7 +4935,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Allan Iundall"
+    "as_written": "Allan Gandall"
    }
   ],
   "years": [
@@ -4873,7 +4947,7 @@
  "ann gourdeau": {
   "display": "Ann Gourdeau",
   "forms": [
-   "Ann Jourdeau"
+   "Ann Gourdeau"
   ],
   "appearances": [
    {
@@ -4881,7 +4955,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Ann Jourdeau"
+    "as_written": "Ann Gourdeau"
    }
   ],
   "years": [
@@ -4953,7 +5027,7 @@
  "carola haney": {
   "display": "Carola Haney",
   "forms": [
-   "Carola Hayrey"
+   "Carola Hayney"
   ],
   "appearances": [
    {
@@ -4961,7 +5035,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Carola Hayrey"
+    "as_written": "Carola Hayney"
    }
   ],
   "years": [
@@ -4993,7 +5067,7 @@
  "pippa hobbes": {
   "display": "Pippa Hobbes",
   "forms": [
-   "Pippa Hobbs"
+   "Pippa Hobbes"
   ],
   "appearances": [
    {
@@ -5001,7 +5075,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Pippa Hobbs"
+    "as_written": "Pippa Hobbes"
    }
   ],
   "years": [
@@ -5190,7 +5264,7 @@
  "kevin mcgrath": {
   "display": "Kevin McGrath",
   "forms": [
-   "Kevin McIlrath"
+   "Kevin McGrath"
   ],
   "appearances": [
    {
@@ -5198,7 +5272,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Kevin McIlrath"
+    "as_written": "Kevin McGrath"
    }
   ],
   "years": [
@@ -5210,7 +5284,7 @@
  "aylene mckeown": {
   "display": "Aylene McKeown",
   "forms": [
-   "Aylene Tickeawin"
+   "Aylene McKeawin"
   ],
   "appearances": [
    {
@@ -5218,7 +5292,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Aylene Tickeawin"
+    "as_written": "Aylene McKeawin"
    }
   ],
   "years": [
@@ -5310,7 +5384,7 @@
  "jeannette penwarn": {
   "display": "Jeannette Penwarn",
   "forms": [
-   "Jurnette Penwarn"
+   "Jeannette Penwarn"
   ],
   "appearances": [
    {
@@ -5318,7 +5392,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Jurnette Penwarn"
+    "as_written": "Jeannette Penwarn"
    }
   ],
   "years": [
@@ -5370,7 +5444,7 @@
  "john pierosara": {
   "display": "John Pierosara",
   "forms": [
-   "John Pisrosaro"
+   "John Pierosara"
   ],
   "appearances": [
    {
@@ -5378,7 +5452,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "John Pisrosaro"
+    "as_written": "John Pierosara"
    }
   ],
   "years": [
@@ -5410,7 +5484,7 @@
  "karen reichel": {
   "display": "Karen Reichel",
   "forms": [
-   "Karin Reichel"
+   "Karen Reichel"
   ],
   "appearances": [
    {
@@ -5418,7 +5492,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Karin Reichel"
+    "as_written": "Karen Reichel"
    }
   ],
   "years": [
@@ -5450,7 +5524,7 @@
  "paul schneidereit": {
   "display": "Paul Schneidereit",
   "forms": [
-   "Paul Schneiderist"
+   "Paul Schneideriet"
   ],
   "appearances": [
    {
@@ -5458,7 +5532,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Paul Schneiderist"
+    "as_written": "Paul Schneideriet"
    }
   ],
   "years": [
@@ -5467,10 +5541,10 @@
   "span": 0,
   "initial_only": false
  },
- "tommy rigauto": {
-  "display": "Tommy Rigauto",
+ "tommy rizzuto": {
+  "display": "Tommy Rizzuto",
   "forms": [
-   "Tommy Rigauto"
+   "Tommy Rizzuto"
   ],
   "appearances": [
    {
@@ -5478,7 +5552,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Tommy Rigauto"
+    "as_written": "Tommy Rizzuto"
    }
   ],
   "years": [
@@ -5490,7 +5564,7 @@
  "cheryl scaife": {
   "display": "Cheryl Scaife",
   "forms": [
-   "Cheryl Scoff"
+   "Cheryl Scaife"
   ],
   "appearances": [
    {
@@ -5498,7 +5572,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Cheryl Scoff"
+    "as_written": "Cheryl Scaife"
    }
   ],
   "years": [
@@ -5647,10 +5721,10 @@
   "span": 0,
   "initial_only": false
  },
- "craig therien": {
-  "display": "Craig Therien",
+ "marie therien": {
+  "display": "Marie Therien",
   "forms": [
-   "Craig Therien"
+   "Marie Therien"
   ],
   "appearances": [
    {
@@ -5658,7 +5732,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Craig Therien"
+    "as_written": "Marie Therien"
    }
   ],
   "years": [
@@ -5670,7 +5744,7 @@
  "stephen wells": {
   "display": "Stephen Wells",
   "forms": [
-   "Steve Weeks"
+   "Steve Wells"
   ],
   "appearances": [
    {
@@ -5678,7 +5752,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1979.jpg",
-    "as_written": "Steve Weeks"
+    "as_written": "Steve Wells"
    }
   ],
   "years": [
@@ -6107,10 +6181,10 @@
   "span": 0,
   "initial_only": false
  },
- "marianne filton": {
-  "display": "Marianne Filton",
+ "marianne filion": {
+  "display": "Marianne Filion",
   "forms": [
-   "Marianne Filton"
+   "Marianne Filion"
   ],
   "appearances": [
    {
@@ -6118,7 +6192,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1998.jpg",
-    "as_written": "Marianne Filton"
+    "as_written": "Marianne Filion"
    }
   ],
   "years": [
@@ -6194,10 +6268,10 @@
   "span": 0,
   "initial_only": false
  },
- "zoe lertkos": {
-  "display": "Zoe Lertkos",
+ "zoe lerikos": {
+  "display": "Zoë Lerikos",
   "forms": [
-   "Zoe Lertkos"
+   "Zoë Lerikos"
   ],
   "appearances": [
    {
@@ -6205,7 +6279,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1998.jpg",
-    "as_written": "Zoe Lertkos"
+    "as_written": "Zoë Lerikos"
    }
   ],
   "years": [
@@ -6254,10 +6328,10 @@
   "span": 0,
   "initial_only": false
  },
- "marie khedigyan": {
-  "display": "Marie Khedigyan",
+ "marie khediguian": {
+  "display": "Marie Khediguian",
   "forms": [
-   "Marie Khedigyan"
+   "Marie Khediguian"
   ],
   "appearances": [
    {
@@ -6265,7 +6339,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1998.jpg",
-    "as_written": "Marie Khedigyan"
+    "as_written": "Marie Khediguian"
    }
   ],
   "years": [
@@ -6274,10 +6348,10 @@
   "span": 0,
   "initial_only": false
  },
- "nurta montblanch": {
-  "display": "Nurta Montblanch",
+ "nuria montblanch": {
+  "display": "Nuria Montblanch",
   "forms": [
-   "Nurta Montblanch"
+   "Nuria Montblanch"
   ],
   "appearances": [
    {
@@ -6285,7 +6359,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1998.jpg",
-    "as_written": "Nurta Montblanch"
+    "as_written": "Nuria Montblanch"
    }
   ],
   "years": [
@@ -6342,10 +6416,10 @@
   "span": 2,
   "initial_only": false
  },
- "jahnijah ferdinand": {
-  "display": "Jahnijah Ferdinand",
+ "jahmiah ferdinand": {
+  "display": "Jahmiah Ferdinand",
   "forms": [
-   "Jahnijah Ferdinand"
+   "Jahmiah Ferdinand"
   ],
   "appearances": [
    {
@@ -6353,7 +6427,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1998.jpg",
-    "as_written": "Jahnijah Ferdinand"
+    "as_written": "Jahmiah Ferdinand"
    }
   ],
   "years": [
@@ -7222,10 +7296,10 @@
   "span": 2,
   "initial_only": false
  },
- "leora crestohl": {
-  "display": "Leora Crestohl",
+ "laura crestohl": {
+  "display": "Laura Crestohl",
   "forms": [
-   "Leora Crestohl"
+   "Laura Crestohl"
   ],
   "appearances": [
    {
@@ -7233,7 +7307,7 @@
     "group": "LIT",
     "role": "LIT",
     "image": "lit-2002.jpg",
-    "as_written": "Leora Crestohl"
+    "as_written": "Laura Crestohl"
    }
   ],
   "years": [
@@ -7242,10 +7316,10 @@
   "span": 0,
   "initial_only": false
  },
- "mia dantono": {
-  "display": "Mia Dantono",
+ "nick dantono": {
+  "display": "Nick Dantono",
   "forms": [
-   "Mia Dantono"
+   "Nick Dantono"
   ],
   "appearances": [
    {
@@ -7253,7 +7327,7 @@
     "group": "LIT",
     "role": "LIT",
     "image": "lit-2002.jpg",
-    "as_written": "Mia Dantono"
+    "as_written": "Nick Dantono"
    }
   ],
   "years": [
@@ -7310,10 +7384,10 @@
   "span": 0,
   "initial_only": false
  },
- "melanie gravell": {
-  "display": "Melanie Gravell",
+ "meyranie gravel-l": {
+  "display": "Meyranie Gravel-L",
   "forms": [
-   "Melanie Gravell"
+   "Meyranie Gravel-L"
   ],
   "appearances": [
    {
@@ -7321,7 +7395,7 @@
     "group": "LIT",
     "role": "LIT",
     "image": "lit-2002.jpg",
-    "as_written": "Melanie Gravell"
+    "as_written": "Meyranie Gravel-L"
    }
   ],
   "years": [
@@ -7922,7 +7996,6 @@
  "sally watt": {
   "display": "Sally Watt",
   "forms": [
-   "Sally Waff",
    "Sally Watt"
   ],
   "appearances": [
@@ -7938,7 +8011,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "kanoing-krew-1983.jpg",
-    "as_written": "Sally Waff"
+    "as_written": "Sally Watt"
    }
   ],
   "years": [
@@ -7968,10 +8041,10 @@
   "span": 0,
   "initial_only": false
  },
- "sophie mattre": {
-  "display": "Sophie Mattre",
+ "sophie maitre": {
+  "display": "Sophie Maitre",
   "forms": [
-   "Sophie Mattre"
+   "Sophie Maitre"
   ],
   "appearances": [
    {
@@ -7979,7 +8052,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1982.jpg",
-    "as_written": "Sophie Mattre"
+    "as_written": "Sophie Maitre"
    }
   ],
   "years": [
@@ -7989,9 +8062,9 @@
   "initial_only": false
  },
  "nancy fletcher": {
-  "display": "Nandy 'Fletch' Fletcher",
+  "display": "Nancy 'Fletch' Fletcher",
   "forms": [
-   "Nandy 'Fletch' Fletcher",
+   "Nancy 'Fletch' Fletcher",
    "Nancy Fletcher"
   ],
   "appearances": [
@@ -8000,7 +8073,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1982.jpg",
-    "as_written": "Nandy 'Fletch' Fletcher"
+    "as_written": "Nancy 'Fletch' Fletcher"
    },
    {
     "year": 1983,
@@ -8145,10 +8218,10 @@
   "span": 0,
   "initial_only": false
  },
- "rhonda ansman": {
-  "display": "Rhonda Ansman",
+ "rhonda anisman": {
+  "display": "Rhonda Anisman",
   "forms": [
-   "Rhonda Ansman"
+   "Rhonda Anisman"
   ],
   "appearances": [
    {
@@ -8156,7 +8229,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1984.jpg",
-    "as_written": "Rhonda Ansman"
+    "as_written": "Rhonda Anisman"
    }
   ],
   "years": [
@@ -8194,10 +8267,10 @@
   "span": 1,
   "initial_only": false
  },
- "lynn demontigny": {
-  "display": "Lynn Demontigny",
+ "lyne demontigny": {
+  "display": "Lyne Demontigny",
   "forms": [
-   "Lynn Demontigny"
+   "Lyne Demontigny"
   ],
   "appearances": [
    {
@@ -8205,7 +8278,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1984.jpg",
-    "as_written": "Lynn Demontigny"
+    "as_written": "Lyne Demontigny"
    }
   ],
   "years": [
@@ -8234,10 +8307,10 @@
   "span": 0,
   "initial_only": false
  },
- "catherine ferst": {
-  "display": "Catherine Ferst",
+ "sandrine ferst": {
+  "display": "Sandrine Ferst",
   "forms": [
-   "Catherine Ferst"
+   "Sandrine Ferst"
   ],
   "appearances": [
    {
@@ -8245,7 +8318,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1984.jpg",
-    "as_written": "Catherine Ferst"
+    "as_written": "Sandrine Ferst"
    }
   ],
   "years": [
@@ -8382,26 +8455,6 @@
   "span": 0,
   "initial_only": false
  },
- "shaun leggett": {
-  "display": "Shaun Leggett",
-  "forms": [
-   "Shaun Leggett"
-  ],
-  "appearances": [
-   {
-    "year": 1984,
-    "group": "CIT",
-    "role": "CIT",
-    "image": "cit-1984.jpg",
-    "as_written": "Shaun Leggett"
-   }
-  ],
-  "years": [
-   1984
-  ],
-  "span": 0,
-  "initial_only": false
- },
  "matthew nadler": {
   "display": "Matthew Nadler",
   "forms": [
@@ -8422,10 +8475,10 @@
   "span": 0,
   "initial_only": false
  },
- "bobby rosenzwig": {
-  "display": "Bobby Rosenzwig",
+ "bobby rosenswig": {
+  "display": "Bobby Rosenswig",
   "forms": [
-   "Bobby Rosenzwig"
+   "Bobby Rosenswig"
   ],
   "appearances": [
    {
@@ -8433,7 +8486,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1984.jpg",
-    "as_written": "Bobby Rosenzwig"
+    "as_written": "Bobby Rosenswig"
    }
   ],
   "years": [
@@ -8442,10 +8495,10 @@
   "span": 0,
   "initial_only": false
  },
- "gill wati": {
-  "display": "Gill Wati",
+ "gill watt": {
+  "display": "Gill Watt",
   "forms": [
-   "Gill Wati"
+   "Gill Watt"
   ],
   "appearances": [
    {
@@ -8453,7 +8506,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1984.jpg",
-    "as_written": "Gill Wati"
+    "as_written": "Gill Watt"
    }
   ],
   "years": [
@@ -9394,10 +9447,10 @@
   "span": 0,
   "initial_only": false
  },
- "jenny khan": {
-  "display": "Jenny Khan",
+ "jenni khan": {
+  "display": "Jenni Khan",
   "forms": [
-   "Jenny Khan"
+   "Jenni Khan"
   ],
   "appearances": [
    {
@@ -9405,7 +9458,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1992.jpg",
-    "as_written": "Jenny Khan"
+    "as_written": "Jenni Khan"
    }
   ],
   "years": [
@@ -9454,10 +9507,10 @@
   "span": 0,
   "initial_only": false
  },
- "josh plan": {
-  "display": "Josh Plan",
+ "josh plaw": {
+  "display": "Josh Plaw",
   "forms": [
-   "Josh Plan"
+   "Josh Plaw"
   ],
   "appearances": [
    {
@@ -9465,7 +9518,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1992.jpg",
-    "as_written": "Josh Plan"
+    "as_written": "Josh Plaw"
    }
   ],
   "years": [
@@ -9674,12 +9727,20 @@
     "role": "CIT",
     "image": "cit-1996-2.jpg",
     "as_written": "Kirk Shannon"
+   },
+   {
+    "year": 1997,
+    "group": "Staff",
+    "role": "Staff",
+    "image": "staff-1997.jpg",
+    "as_written": "Kirk Shannon"
    }
   ],
   "years": [
-   1996
+   1996,
+   1997
   ],
-  "span": 0,
+  "span": 1,
   "initial_only": false
  },
  "heidi shapiro": {
@@ -10049,10 +10110,10 @@
   "span": 3,
   "initial_only": false
  },
- "sophie robette": {
-  "display": "Sophie Robette",
+ "sophie cobetta": {
+  "display": "Sophie Cobetta",
   "forms": [
-   "Sophie Robette"
+   "Sophie Cobetta"
   ],
   "appearances": [
    {
@@ -10060,7 +10121,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1997.jpg",
-    "as_written": "Sophie Robette"
+    "as_written": "Sophie Cobetta"
    }
   ],
   "years": [
@@ -10089,10 +10150,10 @@
   "span": 0,
   "initial_only": false
  },
- "kim melanotto": {
-  "display": "Kim Melanotto",
+ "em ma inotto": {
+  "display": "Em Ma[?]inotto",
   "forms": [
-   "Kim Melanotto"
+   "Em Ma[?]inotto"
   ],
   "appearances": [
    {
@@ -10100,7 +10161,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1997.jpg",
-    "as_written": "Kim Melanotto"
+    "as_written": "Em Ma[?]inotto"
    }
   ],
   "years": [
@@ -10216,10 +10277,10 @@
   "span": 0,
   "initial_only": false
  },
- "val schrof": {
-  "display": "Val Schrof",
+ "val schoof": {
+  "display": "Val Schoof",
   "forms": [
-   "Val Schrof"
+   "Val Schoof"
   ],
   "appearances": [
    {
@@ -10227,7 +10288,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1997.jpg",
-    "as_written": "Val Schrof"
+    "as_written": "Val Schoof"
    }
   ],
   "years": [
@@ -10308,33 +10369,6 @@
     "role": "CIT",
     "image": "cit-2000.jpg",
     "as_written": "Valerie Gregory"
-   }
-  ],
-  "years": [
-   2000
-  ],
-  "span": 0,
-  "initial_only": false
- },
- "allie smith": {
-  "display": "Allie Smith",
-  "forms": [
-   "Allie Smith"
-  ],
-  "appearances": [
-   {
-    "year": 2000,
-    "group": "CIT",
-    "role": "CIT",
-    "image": "cit-2000.jpg",
-    "as_written": "Allie Smith"
-   },
-   {
-    "year": null,
-    "group": null,
-    "role": "Member",
-    "image": "dsc-0587.jpg",
-    "as_written": "Allie Smith"
    }
   ],
   "years": [
@@ -10463,10 +10497,10 @@
   "span": 0,
   "initial_only": false
  },
- "gemma salto": {
-  "display": "Gemma Salto",
+ "german salto": {
+  "display": "German Salto",
   "forms": [
-   "Gemma Salto"
+   "German Salto"
   ],
   "appearances": [
    {
@@ -10474,7 +10508,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-2000.jpg",
-    "as_written": "Gemma Salto"
+    "as_written": "German Salto"
    }
   ],
   "years": [
@@ -10483,10 +10517,10 @@
   "span": 0,
   "initial_only": false
  },
- "s amsel": {
-  "display": "S[?] Amsel",
+ "stephen amsel": {
+  "display": "Stephen Amsel",
   "forms": [
-   "S[?] Amsel"
+   "Stephen Amsel"
   ],
   "appearances": [
    {
@@ -10494,7 +10528,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-2000.jpg",
-    "as_written": "S[?] Amsel"
+    "as_written": "Stephen Amsel"
    }
   ],
   "years": [
@@ -10503,10 +10537,10 @@
   "span": 0,
   "initial_only": false
  },
- "danny ton": {
-  "display": "Danny [?]ton",
+ "daniel grenon": {
+  "display": "Daniel Grenon",
   "forms": [
-   "Danny [?]ton"
+   "Daniel Grenon"
   ],
   "appearances": [
    {
@@ -10514,7 +10548,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-2000.jpg",
-    "as_written": "Danny [?]ton"
+    "as_written": "Daniel Grenon"
    }
   ],
   "years": [
@@ -10546,7 +10580,7 @@
  "dan shemie": {
   "display": "Dan Shemie",
   "forms": [
-   "Dan Shemie (M)",
+   "Dan Shemie (1st)",
    "Dan Shemie"
   ],
   "appearances": [
@@ -10569,7 +10603,7 @@
     "group": "Voyageurs",
     "role": "Counsellor",
     "image": "c-de-bs-staff-2006.jpg",
-    "as_written": "Dan Shemie (M)"
+    "as_written": "Dan Shemie (1st)"
    }
   ],
   "years": [
@@ -10759,10 +10793,10 @@
   "span": 0,
   "initial_only": false
  },
- "connor o neil": {
-  "display": "Connor O'Neil",
+ "conor o neil": {
+  "display": "Conor O'Neil",
   "forms": [
-   "Connor O'Neil"
+   "Conor O'Neil"
   ],
   "appearances": [
    {
@@ -10770,7 +10804,7 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-2000-2.jpg",
-    "as_written": "Connor O'Neil"
+    "as_written": "Conor O'Neil"
    }
   ],
   "years": [
@@ -13466,6 +13500,13 @@
     "as_written": "Katie Smith"
    },
    {
+    "year": 2001,
+    "group": "Malibu",
+    "role": "Member",
+    "image": "malibu-trip-2001.jpg",
+    "as_written": "Katie Smith"
+   },
+   {
     "year": 2000,
     "group": null,
     "role": "Camper",
@@ -13475,6 +13516,7 @@
   ],
   "years": [
    2000,
+   2001,
    2002
   ],
   "span": 2,
@@ -13820,10 +13862,10 @@
   "span": 0,
   "initial_only": false
  },
- "nanette lloyd-hughes": {
-  "display": "Nanette Lloyd-Hughes",
+ "nampett lloyd-hughes": {
+  "display": "Nampett Lloyd-Hughes",
   "forms": [
-   "Nanette Lloyd-Hughes",
+   "Nampett Lloyd-Hughes",
    "Nam L-Hughes"
   ],
   "appearances": [
@@ -13832,7 +13874,7 @@
     "group": "Rangers",
     "role": "Ranger",
     "image": "rangers-2005.jpg",
-    "as_written": "Nanette Lloyd-Hughes"
+    "as_written": "Nampett Lloyd-Hughes"
    },
    {
     "year": 2007,
@@ -13947,9 +13989,9 @@
   "initial_only": false
  },
  "jonathan nagles": {
-  "display": "Jonathan Nagles",
+  "display": "Johnathan 'Attila' Nagels",
   "forms": [
-   "Jonathan Nagles",
+   "Johnathan 'Attila' Nagels",
    "Johnny Nagles"
   ],
   "appearances": [
@@ -13958,7 +14000,7 @@
     "group": "Rangers",
     "role": "Ranger",
     "image": "rangers-2005.jpg",
-    "as_written": "Jonathan Nagles"
+    "as_written": "Johnathan 'Attila' Nagels"
    },
    {
     "year": 2007,
@@ -13998,7 +14040,7 @@
  "sam trowbridge": {
   "display": "Sam 'Saddam' Trowbridge",
   "forms": [
-   "Sam 'Sassim' Trowbridge",
+   "Sam 'Saddam' Trowbridge",
    "Sam Trowbridge"
   ],
   "appearances": [
@@ -14007,7 +14049,7 @@
     "group": "Rangers",
     "role": "Ranger",
     "image": "rangers-2005.jpg",
-    "as_written": "Sam 'Sassim' Trowbridge"
+    "as_written": "Sam 'Saddam' Trowbridge"
    },
    {
     "year": 2007,
@@ -15226,10 +15268,10 @@
   "span": 0,
   "initial_only": false
  },
- "elias furdon": {
-  "display": "Sir Elias Furdon",
+ "elias purdon": {
+  "display": "Sir Elias Purdon",
   "forms": [
-   "Sir Elias Furdon"
+   "Sir Elias Purdon"
   ],
   "appearances": [
    {
@@ -15237,7 +15279,7 @@
     "group": "Knights",
     "role": "Knight",
     "image": "knights-of-kanawana.jpg",
-    "as_written": "Sir Elias Furdon"
+    "as_written": "Sir Elias Purdon"
    }
   ],
   "years": [
@@ -15394,10 +15436,10 @@
   "span": 0,
   "initial_only": false
  },
- "michael zeitzer": {
-  "display": "Sir Micheal Zeitzer",
+ "michael zeltzer": {
+  "display": "Sir Micheal Zeltzer",
   "forms": [
-   "Sir Micheal Zeitzer"
+   "Sir Micheal Zeltzer"
   ],
   "appearances": [
    {
@@ -15405,7 +15447,7 @@
     "group": "Knights",
     "role": "Knight",
     "image": "knights-of-kanawana.jpg",
-    "as_written": "Sir Micheal Zeitzer"
+    "as_written": "Sir Micheal Zeltzer"
    }
   ],
   "years": [
@@ -15414,30 +15456,11 @@
   "span": 0,
   "initial_only": false
  },
- "misha artzy": {
-  "display": "Sir Misha Artzy",
-  "forms": [
-   "Sir Misha Artzy"
-  ],
-  "appearances": [
-   {
-    "year": 1988,
-    "group": "Knights",
-    "role": "Knight",
-    "image": "knights-of-kanawana.jpg",
-    "as_written": "Sir Misha Artzy"
-   }
-  ],
-  "years": [
-   1988
-  ],
-  "span": 0,
-  "initial_only": false
- },
- "adrian di giovanni": {
+ "adrian digiovanni": {
   "display": "Sir Adrian Di Giovanni",
   "forms": [
-   "Sir Adrian Di Giovanni"
+   "Sir Adrian Di Giovanni",
+   "Adrian diGiovanni"
   ],
   "appearances": [
    {
@@ -15446,12 +15469,28 @@
     "role": "Knight",
     "image": "knights-of-kanawana.jpg",
     "as_written": "Sir Adrian Di Giovanni"
+   },
+   {
+    "year": 1993,
+    "group": "CIT",
+    "role": "CIT",
+    "image": "cit-1993.jpg",
+    "as_written": "Adrian diGiovanni"
+   },
+   {
+    "year": 1997,
+    "group": "Staff",
+    "role": "Staff",
+    "image": "staff-1997.jpg",
+    "as_written": "Adrian diGiovanni"
    }
   ],
   "years": [
-   1992
+   1992,
+   1993,
+   1997
   ],
-  "span": 0,
+  "span": 5,
   "initial_only": false
  },
  "susan gamberg": {
@@ -15541,10 +15580,10 @@
   "span": 1,
   "initial_only": false
  },
- "matthew chown": {
-  "display": "Sir Matthew Chown",
+ "matthew glynn": {
+  "display": "Sir Matthew Glynn",
   "forms": [
-   "Sir Matthew Chown"
+   "Sir Matthew Glynn"
   ],
   "appearances": [
    {
@@ -15552,7 +15591,7 @@
     "group": "Knights",
     "role": "Knight",
     "image": "knights-of-kanawana.jpg",
-    "as_written": "Sir Matthew Chown"
+    "as_written": "Sir Matthew Glynn"
    }
   ],
   "years": [
@@ -15641,10 +15680,10 @@
   "span": 0,
   "initial_only": false
  },
- "conor ohiel": {
-  "display": "Sir Conor Ohiel",
+ "conor o niel": {
+  "display": "Sir Conor O'niel",
   "forms": [
-   "Sir Conor Ohiel"
+   "Sir Conor O'niel"
   ],
   "appearances": [
    {
@@ -15652,7 +15691,7 @@
     "group": "Knights",
     "role": "Knight",
     "image": "knights-of-kanawana.jpg",
-    "as_written": "Sir Conor Ohiel"
+    "as_written": "Sir Conor O'niel"
    }
   ],
   "years": [
@@ -16036,34 +16075,6 @@
   "span": 0,
   "initial_only": false
  },
- "simon heller": {
-  "display": "Simon Heller",
-  "forms": [
-   "Simon Heller"
-  ],
-  "appearances": [
-   {
-    "year": 1995,
-    "group": "CIT",
-    "role": "Director",
-    "image": "cit-1995.jpg",
-    "as_written": "Simon Heller"
-   },
-   {
-    "year": 1993,
-    "group": "CIT",
-    "role": "Director",
-    "image": "cit-1993.jpg",
-    "as_written": "Simon Heller"
-   }
-  ],
-  "years": [
-   1993,
-   1995
-  ],
-  "span": 2,
-  "initial_only": false
- },
  "sarah addleman frankel": {
   "display": "Sarah Addleman Frankel",
   "forms": [
@@ -16287,6 +16298,7 @@
  "adriana greenblatt": {
   "display": "Adriana Greenblatt",
   "forms": [
+   "Adrianna Greenblatt",
    "Adriana Greenblatt"
   ],
   "appearances": [
@@ -16302,7 +16314,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1997.jpg",
-    "as_written": "Adriana Greenblatt"
+    "as_written": "Adrianna Greenblatt"
    }
   ],
   "years": [
@@ -16751,10 +16763,10 @@
   "span": 0,
   "initial_only": false
  },
- "bacon": {
-  "display": "[?] Bacon",
+ "lalage bacon": {
+  "display": "Lalage Bacon",
   "forms": [
-   "[?] Bacon"
+   "Lalage Bacon"
   ],
   "appearances": [
    {
@@ -16762,14 +16774,14 @@
     "group": "CIT",
     "role": "CIT",
     "image": "cit-1993.jpg",
-    "as_written": "[?] Bacon"
+    "as_written": "Lalage Bacon"
    }
   ],
   "years": [
    1993
   ],
   "span": 0,
-  "initial_only": true
+  "initial_only": false
  },
  "alisa barratt": {
   "display": "Alisa Barratt",
@@ -16903,26 +16915,6 @@
     "role": "CIT",
     "image": "cit-1993.jpg",
     "as_written": "Kippie Clark"
-   }
-  ],
-  "years": [
-   1993
-  ],
-  "span": 0,
-  "initial_only": false
- },
- "adrian digiovanni": {
-  "display": "Adrian diGiovanni",
-  "forms": [
-   "Adrian diGiovanni"
-  ],
-  "appearances": [
-   {
-    "year": 1993,
-    "group": "CIT",
-    "role": "CIT",
-    "image": "cit-1993.jpg",
-    "as_written": "Adrian diGiovanni"
    }
   ],
   "years": [
@@ -17211,61 +17203,6 @@
   "span": 0,
   "initial_only": false
  },
- "hilary thomson": {
-  "display": "Hilary Thomson (marked with a star)",
-  "forms": [
-   "Hilary Thomson (marked with a star)",
-   "Hilary Thomson"
-  ],
-  "appearances": [
-   {
-    "year": 1997,
-    "group": "Staff",
-    "role": "Staff",
-    "image": "staff-1997.jpg",
-    "as_written": "Hilary Thomson"
-   },
-   {
-    "year": 1997,
-    "group": "Staff",
-    "role": "Staff",
-    "image": "staff-1997.jpg",
-    "as_written": "Hilary Thomson"
-   },
-   {
-    "year": 1997,
-    "group": "Malibu",
-    "role": "Counsellor",
-    "image": "malibu-tent-1997.jpg",
-    "as_written": "Hilary Thomson (marked with a star)"
-   }
-  ],
-  "years": [
-   1997
-  ],
-  "span": 0,
-  "initial_only": false
- },
- "erin netherington": {
-  "display": "Erin Netherington",
-  "forms": [
-   "Erin Netherington"
-  ],
-  "appearances": [
-   {
-    "year": 1997,
-    "group": "Staff",
-    "role": "Staff",
-    "image": "staff-1997.jpg",
-    "as_written": "Erin Netherington"
-   }
-  ],
-  "years": [
-   1997
-  ],
-  "span": 0,
-  "initial_only": false
- },
  "susan ayersch": {
   "display": "Susan Ayersch",
   "forms": [
@@ -17286,10 +17223,10 @@
   "span": 0,
   "initial_only": false
  },
- "walter betz": {
-  "display": "Walter Betz",
+ "fajer al kaisi": {
+  "display": "Fajer Al Kaisi",
   "forms": [
-   "Walter Betz"
+   "Fajer Al Kaisi"
   ],
   "appearances": [
    {
@@ -17297,7 +17234,47 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1997.jpg",
-    "as_written": "Walter Betz"
+    "as_written": "Fajer Al Kaisi"
+   }
+  ],
+  "years": [
+   1997
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "caroline bacle": {
+  "display": "Caroline Bâcle",
+  "forms": [
+   "Caroline Bâcle"
+  ],
+  "appearances": [
+   {
+    "year": 1997,
+    "group": "Staff",
+    "role": "Staff",
+    "image": "staff-1997.jpg",
+    "as_written": "Caroline Bâcle"
+   }
+  ],
+  "years": [
+   1997
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "marcy barnes": {
+  "display": "Marcy Barnes",
+  "forms": [
+   "Marcy Barnes"
+  ],
+  "appearances": [
+   {
+    "year": 1997,
+    "group": "Staff",
+    "role": "Staff",
+    "image": "staff-1997.jpg",
+    "as_written": "Marcy Barnes"
    }
   ],
   "years": [
@@ -17318,6 +17295,26 @@
     "role": "Staff",
     "image": "staff-1997.jpg",
     "as_written": "Suzanna Brydon"
+   }
+  ],
+  "years": [
+   1997
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "sue britton": {
+  "display": "Sue Britton",
+  "forms": [
+   "Sue Britton"
+  ],
+  "appearances": [
+   {
+    "year": 1997,
+    "group": "Staff",
+    "role": "Staff",
+    "image": "staff-1997.jpg",
+    "as_written": "Sue Britton"
    }
   ],
   "years": [
@@ -17386,10 +17383,10 @@
   "span": 0,
   "initial_only": false
  },
- "chloe cyng mars": {
-  "display": "Chloe Cyng Mars",
+ "chloe cinq mars": {
+  "display": "Chloe Cinq Mars",
   "forms": [
-   "Chloe Cyng Mars"
+   "Chloe Cinq Mars"
   ],
   "appearances": [
    {
@@ -17397,7 +17394,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1997.jpg",
-    "as_written": "Chloe Cyng Mars"
+    "as_written": "Chloe Cinq Mars"
    }
   ],
   "years": [
@@ -17406,10 +17403,10 @@
   "span": 0,
   "initial_only": false
  },
- "michael cookson": {
-  "display": "Michael Cookson",
+ "micheal cookson": {
+  "display": "Micheal Cookson",
   "forms": [
-   "Michael Cookson"
+   "Micheal Cookson"
   ],
   "appearances": [
    {
@@ -17417,7 +17414,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1997.jpg",
-    "as_written": "Michael Cookson"
+    "as_written": "Micheal Cookson"
    }
   ],
   "years": [
@@ -17478,6 +17475,13 @@
     "role": "Staff",
     "image": "staff-1997.jpg",
     "as_written": "Annie Desroches"
+   },
+   {
+    "year": 1997,
+    "group": null,
+    "role": "Tripper",
+    "image": "coed-trip-1997.jpg",
+    "as_written": "Annie Desroches"
    }
   ],
   "years": [
@@ -17506,10 +17510,10 @@
   "span": 0,
   "initial_only": false
  },
- "will gammichfft": {
-  "display": "Will Gammichfft",
+ "chris frankel": {
+  "display": "Chris Frankel",
   "forms": [
-   "Will Gammichfft"
+   "Chris Frankel"
   ],
   "appearances": [
    {
@@ -17517,14 +17521,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1997.jpg",
-    "as_written": "Will Gammichfft"
-   },
-   {
-    "year": 1997,
-    "group": null,
-    "role": "Camper",
-    "image": "coed-trip-1997.jpg",
-    "as_written": "Will Gammichfft"
+    "as_written": "Chris Frankel"
    }
   ],
   "years": [
@@ -17533,10 +17530,10 @@
   "span": 0,
   "initial_only": false
  },
- "phillipe gauthier": {
-  "display": "Phillipe Gauthier",
+ "will gannicliffe": {
+  "display": "Will Gannicliffe",
   "forms": [
-   "Phillipe Gauthier"
+   "Will Gannicliffe"
   ],
   "appearances": [
    {
@@ -17544,7 +17541,34 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1997.jpg",
-    "as_written": "Phillipe Gauthier"
+    "as_written": "Will Gannicliffe"
+   },
+   {
+    "year": 1997,
+    "group": null,
+    "role": "Camper",
+    "image": "coed-trip-1997.jpg",
+    "as_written": "Will Gannicliffe"
+   }
+  ],
+  "years": [
+   1997
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "phillipe gautier": {
+  "display": "Phillipe Gautier",
+  "forms": [
+   "Phillipe Gautier"
+  ],
+  "appearances": [
+   {
+    "year": 1997,
+    "group": "Staff",
+    "role": "Staff",
+    "image": "staff-1997.jpg",
+    "as_written": "Phillipe Gautier"
    }
   ],
   "years": [
@@ -17653,6 +17677,26 @@
   "span": 0,
   "initial_only": false
  },
+ "erin hetherington": {
+  "display": "Erin Hetherington",
+  "forms": [
+   "Erin Hetherington"
+  ],
+  "appearances": [
+   {
+    "year": 1997,
+    "group": "Staff",
+    "role": "Staff",
+    "image": "staff-1997.jpg",
+    "as_written": "Erin Hetherington"
+   }
+  ],
+  "years": [
+   1997
+  ],
+  "span": 0,
+  "initial_only": false
+ },
  "joanna hoad": {
   "display": "Joanna Hoad",
   "forms": [
@@ -17673,10 +17717,10 @@
   "span": 0,
   "initial_only": false
  },
- "ken houstan": {
-  "display": "Ken Houstan",
+ "ken houston": {
+  "display": "Ken Houston",
   "forms": [
-   "Ken Houstan"
+   "Ken Houston"
   ],
   "appearances": [
    {
@@ -17684,7 +17728,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1997.jpg",
-    "as_written": "Ken Houstan"
+    "as_written": "Ken Houston"
    }
   ],
   "years": [
@@ -17753,6 +17797,26 @@
   "span": 0,
   "initial_only": false
  },
+ "a khan": {
+  "display": "[?]a Khan",
+  "forms": [
+   "[?]a Khan"
+  ],
+  "appearances": [
+   {
+    "year": 1997,
+    "group": "Staff",
+    "role": "Staff",
+    "image": "staff-1997.jpg",
+    "as_written": "[?]a Khan"
+   }
+  ],
+  "years": [
+   1997
+  ],
+  "span": 0,
+  "initial_only": false
+ },
  "sonia krohn": {
   "display": "Sonia Krohn",
   "forms": [
@@ -17784,6 +17848,13 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1997.jpg",
+    "as_written": "Sarah Kroll"
+   },
+   {
+    "year": null,
+    "group": null,
+    "role": "Member",
+    "image": "dsc-0679.jpg",
     "as_written": "Sarah Kroll"
    }
   ],
@@ -17840,26 +17911,6 @@
   "span": 0,
   "initial_only": false
  },
- "marylin laurin": {
-  "display": "Marylin Laurin",
-  "forms": [
-   "Marylin Laurin"
-  ],
-  "appearances": [
-   {
-    "year": 1997,
-    "group": "Staff",
-    "role": "Staff",
-    "image": "staff-1997.jpg",
-    "as_written": "Marylin Laurin"
-   }
-  ],
-  "years": [
-   1997
-  ],
-  "span": 0,
-  "initial_only": false
- },
  "christian alain leblanc": {
   "display": "Christian Alain Leblanc",
   "forms": [
@@ -17880,10 +17931,10 @@
   "span": 0,
   "initial_only": false
  },
- "zoura lessard": {
-  "display": "Zoura Lessard",
+ "erin mackenzie": {
+  "display": "Erin Mackenzie",
   "forms": [
-   "Zoura Lessard"
+   "Erin Mackenzie"
   ],
   "appearances": [
    {
@@ -17891,7 +17942,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1997.jpg",
-    "as_written": "Zoura Lessard"
+    "as_written": "Erin Mackenzie"
    }
   ],
   "years": [
@@ -17920,10 +17971,10 @@
   "span": 0,
   "initial_only": false
  },
- "peter mcinture": {
-  "display": "Peter McInture",
+ "peter mcentyre": {
+  "display": "Peter McEntyre",
   "forms": [
-   "Peter McInture"
+   "Peter McEntyre"
   ],
   "appearances": [
    {
@@ -17931,7 +17982,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1997.jpg",
-    "as_written": "Peter McInture"
+    "as_written": "Peter McEntyre"
    }
   ],
   "years": [
@@ -17960,10 +18011,10 @@
   "span": 0,
   "initial_only": false
  },
- "patrick merritt": {
-  "display": "Patrick Merritt",
+ "patrick merrett": {
+  "display": "Patrick Merrett",
   "forms": [
-   "Patrick Merritt"
+   "Patrick Merrett"
   ],
   "appearances": [
    {
@@ -17971,7 +18022,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1997.jpg",
-    "as_written": "Patrick Merritt"
+    "as_written": "Patrick Merrett"
    }
   ],
   "years": [
@@ -18020,10 +18071,10 @@
   "span": 0,
   "initial_only": false
  },
- "vanessa nanley": {
-  "display": "Vanessa Nanley",
+ "vanessa nagley": {
+  "display": "Vanessa Nagley",
   "forms": [
-   "Vanessa Nanley"
+   "Vanessa Nagley"
   ],
   "appearances": [
    {
@@ -18031,7 +18082,14 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1997.jpg",
-    "as_written": "Vanessa Nanley"
+    "as_written": "Vanessa Nagley"
+   },
+   {
+    "year": null,
+    "group": null,
+    "role": "Member",
+    "image": "dsc-0679.jpg",
+    "as_written": "Vanessa Nagley"
    }
   ],
   "years": [
@@ -18051,6 +18109,13 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1997.jpg",
+    "as_written": "Moneen Nasmith"
+   },
+   {
+    "year": null,
+    "group": null,
+    "role": "Member",
+    "image": "dsc-0679.jpg",
     "as_written": "Moneen Nasmith"
    }
   ],
@@ -18140,10 +18205,10 @@
   "span": 0,
   "initial_only": false
  },
- "geraldine patterson": {
-  "display": "Geraldine Patterson",
+ "geraldine petterson": {
+  "display": "Geraldine Petterson",
   "forms": [
-   "Geraldine Patterson"
+   "Geraldine Petterson"
   ],
   "appearances": [
    {
@@ -18151,7 +18216,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1997.jpg",
-    "as_written": "Geraldine Patterson"
+    "as_written": "Geraldine Petterson"
    }
   ],
   "years": [
@@ -18212,26 +18277,6 @@
     "role": "Staff",
     "image": "staff-1997.jpg",
     "as_written": "Ruth Schofield"
-   }
-  ],
-  "years": [
-   1997
-  ],
-  "span": 0,
-  "initial_only": false
- },
- "kurk shannon": {
-  "display": "Kurk Shannon",
-  "forms": [
-   "Kurk Shannon"
-  ],
-  "appearances": [
-   {
-    "year": 1997,
-    "group": "Staff",
-    "role": "Staff",
-    "image": "staff-1997.jpg",
-    "as_written": "Kurk Shannon"
    }
   ],
   "years": [
@@ -18347,10 +18392,11 @@
   "span": 0,
   "initial_only": false
  },
- "daniel van gelder": {
-  "display": "Daniel Van Gelder",
+ "hilary thomson": {
+  "display": "Hilary Thomson (marked with a star)",
   "forms": [
-   "Daniel Van Gelder"
+   "Hilary Thomson (marked with a star)",
+   "Hilary Thomson"
   ],
   "appearances": [
    {
@@ -18358,7 +18404,14 @@
     "group": "Staff",
     "role": "Staff",
     "image": "staff-1997.jpg",
-    "as_written": "Daniel Van Gelder"
+    "as_written": "Hilary Thomson"
+   },
+   {
+    "year": 1997,
+    "group": "Malibu",
+    "role": "Counsellor",
+    "image": "malibu-tent-1997.jpg",
+    "as_written": "Hilary Thomson (marked with a star)"
    }
   ],
   "years": [
@@ -18707,10 +18760,10 @@
   "span": 0,
   "initial_only": false
  },
- "gary lawrence": {
-  "display": "Gary Lawrence",
+ "cary lawrence": {
+  "display": "Cary Lawrence",
   "forms": [
-   "Gary Lawrence"
+   "Cary Lawrence"
   ],
   "appearances": [
    {
@@ -18718,7 +18771,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "kanoing-krew-1983.jpg",
-    "as_written": "Gary Lawrence"
+    "as_written": "Cary Lawrence"
    }
   ],
   "years": [
@@ -19199,20 +19252,12 @@
     "role": "Member",
     "image": "kanawana-kids-1989.jpg",
     "as_written": "Leigh"
-   },
-   {
-    "year": 1998,
-    "group": "Voyageurs",
-    "role": "Member",
-    "image": "voyageurs-1998-2.jpg",
-    "as_written": "Leigh"
    }
   ],
   "years": [
-   1989,
-   1998
+   1989
   ],
-  "span": 9,
+  "span": 0,
   "initial_only": true
  },
  "kelsey": {
@@ -19492,10 +19537,10 @@
   "span": 4,
   "initial_only": false
  },
- "z ander smith": {
-  "display": "Z. Ander Smith",
+ "zander smith": {
+  "display": "Zander Smith",
   "forms": [
-   "Z. Ander Smith"
+   "Zander Smith"
   ],
   "appearances": [
    {
@@ -19503,7 +19548,14 @@
     "group": "JBC",
     "role": "Member",
     "image": "jbc-2007.jpg",
-    "as_written": "Z. Ander Smith"
+    "as_written": "Zander Smith"
+   },
+   {
+    "year": 2007,
+    "group": "Senior Boys",
+    "role": "Member",
+    "image": "senior-boys-staff-2007.jpg",
+    "as_written": "Zander Smith"
    }
   ],
   "years": [
@@ -19735,12 +19787,20 @@
     "role": "Member",
     "image": "jc-girls-2007.jpg",
     "as_written": "Melissa Sukosd"
+   },
+   {
+    "year": 2003,
+    "group": "Nature Trip",
+    "role": "Member",
+    "image": "nature-trip-2003.jpg",
+    "as_written": "Melissa Sukosd"
    }
   ],
   "years": [
+   2003,
    2007
   ],
-  "span": 0,
+  "span": 4,
   "initial_only": false
  },
  "cassia napier": {
@@ -19979,9 +20039,9 @@
   "initial_only": false
  },
  "razi fraticelli": {
-  "display": "Razz Fraficelli",
+  "display": "Razz Fraticelli",
   "forms": [
-   "Razz Fraficelli"
+   "Razz Fraticelli"
   ],
   "appearances": [
    {
@@ -19989,7 +20049,14 @@
     "group": "JC",
     "role": "Member",
     "image": "jc-girls-2007.jpg",
-    "as_written": "Razz Fraficelli"
+    "as_written": "Razz Fraticelli"
+   },
+   {
+    "year": 2007,
+    "group": "Swazi",
+    "role": "Counsellor",
+    "image": "swaziland-tent-2007.jpg",
+    "as_written": "Razz Fraticelli"
    }
   ],
   "years": [
@@ -20118,26 +20185,6 @@
   "span": 0,
   "initial_only": true
  },
- "annie charoches": {
-  "display": "Annie Charoches",
-  "forms": [
-   "Annie Charoches"
-  ],
-  "appearances": [
-   {
-    "year": 1997,
-    "group": null,
-    "role": "Tripper",
-    "image": "coed-trip-1997.jpg",
-    "as_written": "Annie Charoches"
-   }
-  ],
-  "years": [
-   1997
-  ],
-  "span": 0,
-  "initial_only": false
- },
  "kate woolhouse": {
   "display": "Kate Woolhouse",
   "forms": [
@@ -20178,10 +20225,10 @@
   "span": 0,
   "initial_only": false
  },
- "lauren spissak": {
-  "display": "Lauren Spissak",
+ "lauren spevack": {
+  "display": "Lauren Spevack",
   "forms": [
-   "Lauren Spissak"
+   "Lauren Spevack"
   ],
   "appearances": [
    {
@@ -20189,7 +20236,7 @@
     "group": null,
     "role": "Camper",
     "image": "coed-trip-1997.jpg",
-    "as_written": "Lauren Spissak"
+    "as_written": "Lauren Spevack"
    }
   ],
   "years": [
@@ -20366,10 +20413,10 @@
   "span": 0,
   "initial_only": false
  },
- "justin mckenzie": {
-  "display": "Justin McKenzie",
+ "justin mcmanus": {
+  "display": "Justin McManus",
   "forms": [
-   "Justin McKenzie"
+   "Justin McManus"
   ],
   "appearances": [
    {
@@ -20377,7 +20424,7 @@
     "group": null,
     "role": "Camper",
     "image": "coed-trip-1997.jpg",
-    "as_written": "Justin McKenzie"
+    "as_written": "Justin McManus"
    }
   ],
   "years": [
@@ -20386,10 +20433,10 @@
   "span": 0,
   "initial_only": false
  },
- "matthew plunkey-martin": {
-  "display": "Matthew Plunkey-Martin",
+ "matthew martin": {
+  "display": "Matthew '[?]unkey' Martin",
   "forms": [
-   "Matthew Plunkey-Martin"
+   "Matthew '[?]unkey' Martin"
   ],
   "appearances": [
    {
@@ -20397,7 +20444,7 @@
     "group": null,
     "role": "Camper",
     "image": "coed-trip-1997.jpg",
-    "as_written": "Matthew Plunkey-Martin"
+    "as_written": "Matthew '[?]unkey' Martin"
    }
   ],
   "years": [
@@ -20426,10 +20473,10 @@
   "span": 0,
   "initial_only": false
  },
- "justin effron": {
-  "display": "Justin Effron",
+ "justin efraim": {
+  "display": "Justin Efraim",
   "forms": [
-   "Justin Effron"
+   "Justin Efraim"
   ],
   "appearances": [
    {
@@ -20437,7 +20484,7 @@
     "group": null,
     "role": "Camper",
     "image": "coed-trip-1997.jpg",
-    "as_written": "Justin Effron"
+    "as_written": "Justin Efraim"
    }
   ],
   "years": [
@@ -20722,26 +20769,6 @@
     "role": "Camper",
     "image": "lookout-trip-1998.jpg",
     "as_written": "Katie A-Frankel"
-   }
-  ],
-  "years": [
-   1998
-  ],
-  "span": 0,
-  "initial_only": false
- },
- "maddie nerenberg": {
-  "display": "Maddie Nerenberg",
-  "forms": [
-   "Maddie Nerenberg"
-  ],
-  "appearances": [
-   {
-    "year": 1998,
-    "group": "Lookout",
-    "role": "Camper",
-    "image": "lookout-trip-1998.jpg",
-    "as_written": "Maddie Nerenberg"
    }
   ],
   "years": [
@@ -21390,6 +21417,13 @@
     "role": "Member",
     "image": "chopsys-2008.jpg",
     "as_written": "Kenya Shatani"
+   },
+   {
+    "year": 2008,
+    "group": "Adventurer",
+    "role": "Signatory",
+    "image": "adventurer-boys-2008.jpg",
+    "as_written": "Kenya Shatani"
    }
   ],
   "years": [
@@ -21505,10 +21539,10 @@
   "span": 0,
   "initial_only": true
  },
- "alex torana": {
-  "display": "Alex Torana",
+ "alex tokawa": {
+  "display": "Alex Tokawa",
   "forms": [
-   "Alex Torana"
+   "Alex Tokawa"
   ],
   "appearances": [
    {
@@ -21516,7 +21550,7 @@
     "group": "Chopsy",
     "role": "Member",
     "image": "chopsys-2008.jpg",
-    "as_written": "Alex Torana"
+    "as_written": "Alex Tokawa"
    }
   ],
   "years": [
@@ -21558,6 +21592,13 @@
    "Hari Iyer"
   ],
   "appearances": [
+   {
+    "year": 2008,
+    "group": "Chopsy",
+    "role": "Member",
+    "image": "chopsys-2008.jpg",
+    "as_written": "Hari Iyer"
+   },
    {
     "year": 2008,
     "group": "Chopsy",
@@ -21701,10 +21742,10 @@
   "span": 0,
   "initial_only": false
  },
- "frank cabretti": {
-  "display": "Frank Cabretti",
+ "frank capretti": {
+  "display": "Frank Capretti",
   "forms": [
-   "Frank Cabretti"
+   "Frank Capretti"
   ],
   "appearances": [
    {
@@ -21712,7 +21753,7 @@
     "group": "Chopsy",
     "role": "Member",
     "image": "chopsys-2008.jpg",
-    "as_written": "Frank Cabretti"
+    "as_written": "Frank Capretti"
    }
   ],
   "years": [
@@ -21849,10 +21890,10 @@
   "span": 0,
   "initial_only": false
  },
- "mike bravato": {
-  "display": "Mike Bravato",
+ "mike pravato": {
+  "display": "Mike Pravato",
   "forms": [
-   "Mike Bravato"
+   "Mike Pravato"
   ],
   "appearances": [
    {
@@ -21860,7 +21901,7 @@
     "group": "Chopsy",
     "role": "Member",
     "image": "chopsys-2008.jpg",
-    "as_written": "Mike Bravato"
+    "as_written": "Mike Pravato"
    }
   ],
   "years": [
@@ -21901,6 +21942,26 @@
     "role": "Member",
     "image": "chopsys-2008.jpg",
     "as_written": "Gabou"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": true
+ },
+ "colin el or": {
+  "display": "Colin El[?]or",
+  "forms": [
+   "Colin El[?]or"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": "Chopsy",
+    "role": "Member",
+    "image": "chopsys-2008.jpg",
+    "as_written": "Colin El[?]or"
    }
   ],
   "years": [
@@ -22039,27 +22100,12 @@
     "role": "Member",
     "image": "basin-2007.jpg",
     "as_written": "Kirstin Coughlin"
-   },
-   {
-    "year": 2007,
-    "group": "Basin",
-    "role": "Signatory",
-    "image": "basin-2007-2.jpg",
-    "as_written": "Kirstin Coughlin"
-   },
-   {
-    "year": 2008,
-    "group": "Basin",
-    "role": "Signatory",
-    "image": "basin-i-bridge-t-bridge-2008.jpg",
-    "as_written": "Kirstin Coughlin"
    }
   ],
   "years": [
-   2007,
-   2008
+   2007
   ],
-  "span": 1,
+  "span": 0,
   "initial_only": false
  },
  "genny campbell": {
@@ -22113,6 +22159,13 @@
     "group": "Basin",
     "role": "Member",
     "image": "basin-2007.jpg",
+    "as_written": "Laura Morrison"
+   },
+   {
+    "year": 2007,
+    "group": "Basin",
+    "role": "Signatory",
+    "image": "basin-2007-2.jpg",
     "as_written": "Laura Morrison"
    },
    {
@@ -22178,10 +22231,10 @@
   "span": 0,
   "initial_only": false
  },
- "lauren morrison": {
-  "display": "Lauren Morrison",
+ "sarah burger": {
+  "display": "Sarah Burger",
   "forms": [
-   "Lauren Morrison"
+   "Sarah Burger"
   ],
   "appearances": [
    {
@@ -22189,27 +22242,7 @@
     "group": "Basin",
     "role": "Signatory",
     "image": "basin-2007-2.jpg",
-    "as_written": "Lauren Morrison"
-   }
-  ],
-  "years": [
-   2007
-  ],
-  "span": 0,
-  "initial_only": false
- },
- "sarah bryner": {
-  "display": "Sarah Bryner",
-  "forms": [
-   "Sarah Bryner"
-  ],
-  "appearances": [
-   {
-    "year": 2007,
-    "group": "Basin",
-    "role": "Signatory",
-    "image": "basin-2007-2.jpg",
-    "as_written": "Sarah Bryner"
+    "as_written": "Sarah Burger"
    }
   ],
   "years": [
@@ -22238,10 +22271,10 @@
   "span": 0,
   "initial_only": false
  },
- "stephanie": {
-  "display": "Stephanie",
+ "kyrstin coughlin": {
+  "display": "Kyrstin Coughlin",
   "forms": [
-   "Stephanie"
+   "Kyrstin Coughlin"
   ],
   "appearances": [
    {
@@ -22249,19 +22282,27 @@
     "group": "Basin",
     "role": "Signatory",
     "image": "basin-2007-2.jpg",
-    "as_written": "Stephanie"
+    "as_written": "Kyrstin Coughlin"
+   },
+   {
+    "year": 2008,
+    "group": "Basin",
+    "role": "Signatory",
+    "image": "basin-i-bridge-t-bridge-2008.jpg",
+    "as_written": "Kyrstin Coughlin"
    }
   ],
   "years": [
-   2007
+   2007,
+   2008
   ],
-  "span": 0,
-  "initial_only": true
+  "span": 1,
+  "initial_only": false
  },
- "rheanna": {
-  "display": "Rheanna",
+ "stephanie rheaume": {
+  "display": "Stephanie Rheaume",
   "forms": [
-   "Rheanna"
+   "Stephanie Rheaume"
   ],
   "appearances": [
    {
@@ -22269,14 +22310,22 @@
     "group": "Basin",
     "role": "Signatory",
     "image": "basin-2007-2.jpg",
-    "as_written": "Rheanna"
+    "as_written": "Stephanie Rheaume"
+   },
+   {
+    "year": 2008,
+    "group": null,
+    "role": "LIT",
+    "image": "lit-2008.jpg",
+    "as_written": "Stephanie Rheaume"
    }
   ],
   "years": [
-   2007
+   2007,
+   2008
   ],
-  "span": 0,
-  "initial_only": true
+  "span": 1,
+  "initial_only": false
  },
  "alec": {
   "display": "Alec",
@@ -22298,10 +22347,10 @@
   "span": 0,
   "initial_only": true
  },
- "nikki bohbot": {
-  "display": "Nikki Bohbot",
+ "niki bohbot": {
+  "display": "Niki Bohbot",
   "forms": [
-   "Nikki Bohbot"
+   "Niki Bohbot"
   ],
   "appearances": [
    {
@@ -22309,7 +22358,69 @@
     "group": "Basin",
     "role": "Signatory",
     "image": "basin-2007-2.jpg",
-    "as_written": "Nikki Bohbot"
+    "as_written": "Niki Bohbot"
+   },
+   {
+    "year": 2008,
+    "group": "Basin",
+    "role": "Signatory",
+    "image": "basin-i-bridge-t-bridge-2008.jpg",
+    "as_written": "Niki Bohbot"
+   },
+   {
+    "year": 2007,
+    "group": "Swazi",
+    "role": "Camper",
+    "image": "swaziland-tent-2007.jpg",
+    "as_written": "Niki Bohbot"
+   },
+   {
+    "year": 2008,
+    "group": "Adventurer",
+    "role": "Member",
+    "image": "adventurer-girls-2008.jpg",
+    "as_written": "Niki Bohbot"
+   }
+  ],
+  "years": [
+   2007,
+   2008
+  ],
+  "span": 1,
+  "initial_only": false
+ },
+ "sophie d le": {
+  "display": "Sophie D[?]le",
+  "forms": [
+   "Sophie D[?]le"
+  ],
+  "appearances": [
+   {
+    "year": 2007,
+    "group": "Basin",
+    "role": "Signatory",
+    "image": "basin-2007-2.jpg",
+    "as_written": "Sophie D[?]le"
+   }
+  ],
+  "years": [
+   2007
+  ],
+  "span": 0,
+  "initial_only": true
+ },
+ "jon reider": {
+  "display": "Jon Reider",
+  "forms": [
+   "Jon Reider"
+  ],
+  "appearances": [
+   {
+    "year": 2007,
+    "group": "Basin",
+    "role": "Signatory",
+    "image": "basin-2007-2.jpg",
+    "as_written": "Jon Reider"
    }
   ],
   "years": [
@@ -22318,10 +22429,10 @@
   "span": 0,
   "initial_only": false
  },
- "ollie": {
-  "display": "Ollie",
+ "caroline ditom": {
+  "display": "Caroline DiTom[?]",
   "forms": [
-   "Ollie"
+   "Caroline DiTom[?]"
   ],
   "appearances": [
    {
@@ -22329,7 +22440,27 @@
     "group": "Basin",
     "role": "Signatory",
     "image": "basin-2007-2.jpg",
-    "as_written": "Ollie"
+    "as_written": "Caroline DiTom[?]"
+   }
+  ],
+  "years": [
+   2007
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "seaweed": {
+  "display": "Seaweed",
+  "forms": [
+   "Seaweed"
+  ],
+  "appearances": [
+   {
+    "year": 2007,
+    "group": "Basin",
+    "role": "Signatory",
+    "image": "basin-2007-2.jpg",
+    "as_written": "Seaweed"
    }
   ],
   "years": [
@@ -22587,10 +22718,10 @@
   "span": 0,
   "initial_only": false
  },
- "regan": {
-  "display": "Regan",
+ "roger": {
+  "display": "Roger",
   "forms": [
-   "Regan"
+   "Roger"
   ],
   "appearances": [
    {
@@ -22598,7 +22729,7 @@
     "group": "Basin",
     "role": "Signatory",
     "image": "basin-i-bridge-t-bridge-2008.jpg",
-    "as_written": "Regan"
+    "as_written": "Roger"
    }
   ],
   "years": [
@@ -22654,10 +22785,10 @@
   "span": 0,
   "initial_only": true
  },
- "latoia lajoie": {
-  "display": "Latoia Lajoie",
+ "lataia lajoie": {
+  "display": "Lataia Lajoie",
   "forms": [
-   "Latoia Lajoie"
+   "Lataia Lajoie"
   ],
   "appearances": [
    {
@@ -22665,7 +22796,7 @@
     "group": "Basin",
     "role": "Signatory",
     "image": "basin-i-bridge-t-bridge-2008.jpg",
-    "as_written": "Latoia Lajoie"
+    "as_written": "Lataia Lajoie"
    }
   ],
   "years": [
@@ -22701,10 +22832,10 @@
   "span": 0,
   "initial_only": true
  },
- "jacy": {
-  "display": "Jacy",
+ "jack n": {
+  "display": "Jack N",
   "forms": [
-   "Jacy"
+   "Jack N"
   ],
   "appearances": [
    {
@@ -22712,7 +22843,7 @@
     "group": "Basin",
     "role": "Signatory",
     "image": "basin-i-bridge-t-bridge-2008.jpg",
-    "as_written": "Jacy"
+    "as_written": "Jack N"
    }
   ],
   "years": [
@@ -22721,10 +22852,10 @@
   "span": 0,
   "initial_only": true
  },
- "niki bohbot": {
-  "display": "Niki Bohbot",
+ "adrian boyle": {
+  "display": "Adrian Boyle",
   "forms": [
-   "Niki Bohbot"
+   "Adrian Boyle"
   ],
   "appearances": [
    {
@@ -22732,21 +22863,14 @@
     "group": "Basin",
     "role": "Signatory",
     "image": "basin-i-bridge-t-bridge-2008.jpg",
-    "as_written": "Niki Bohbot"
+    "as_written": "Adrian Boyle"
    },
    {
     "year": 2007,
-    "group": "Swazi",
+    "group": null,
     "role": "Camper",
-    "image": "swaziland-tent-2007.jpg",
-    "as_written": "Niki Bohbot"
-   },
-   {
-    "year": 2008,
-    "group": "Adventurer",
-    "role": "Member",
-    "image": "adventurer-girls-2008.jpg",
-    "as_written": "Niki Bohbot"
+    "image": "senior-boys-trip-2007.jpg",
+    "as_written": "Adrian Boyle"
    }
   ],
   "years": [
@@ -22754,26 +22878,6 @@
    2008
   ],
   "span": 1,
-  "initial_only": false
- },
- "adrien toner": {
-  "display": "Adrien Toner",
-  "forms": [
-   "Adrien Toner"
-  ],
-  "appearances": [
-   {
-    "year": 2008,
-    "group": "Basin",
-    "role": "Signatory",
-    "image": "basin-i-bridge-t-bridge-2008.jpg",
-    "as_written": "Adrien Toner"
-   }
-  ],
-  "years": [
-   2008
-  ],
-  "span": 0,
   "initial_only": false
  },
  "kayla malone": {
@@ -22810,6 +22914,13 @@
     "as_written": "Kayla Sabourin"
    },
    {
+    "year": 2007,
+    "group": "Swazi",
+    "role": "Camper",
+    "image": "swaziland-tent-2007.jpg",
+    "as_written": "Kayla Sabourin"
+   },
+   {
     "year": 2008,
     "group": "Adventurer",
     "role": "Member",
@@ -22818,15 +22929,16 @@
    }
   ],
   "years": [
+   2007,
    2008
   ],
-  "span": 0,
+  "span": 1,
   "initial_only": false
  },
- "russell bonhage": {
-  "display": "Russell Bonhage",
+ "russell donahue": {
+  "display": "Russell Donahue",
   "forms": [
-   "Russell Bonhage"
+   "Russell Donahue"
   ],
   "appearances": [
    {
@@ -22834,7 +22946,7 @@
     "group": "Basin",
     "role": "Signatory",
     "image": "basin-i-bridge-t-bridge-2008.jpg",
-    "as_written": "Russell Bonhage"
+    "as_written": "Russell Donahue"
    }
   ],
   "years": [
@@ -22926,10 +23038,10 @@
   "span": 1,
   "initial_only": false
  },
- "ezra": {
-  "display": "Ezra",
+ "fran": {
+  "display": "Fran",
   "forms": [
-   "Ezra"
+   "Fran"
   ],
   "appearances": [
    {
@@ -22937,7 +23049,7 @@
     "group": "Basin",
     "role": "Signatory",
     "image": "basin-i-bridge-t-bridge-2008.jpg",
-    "as_written": "Ezra"
+    "as_written": "Fran"
    }
   ],
   "years": [
@@ -22946,25 +23058,45 @@
   "span": 0,
   "initial_only": true
  },
- "razz fraticelli": {
-  "display": "Razz Fraticelli",
+ "elisha hill": {
+  "display": "Elisha Hill",
   "forms": [
-   "Razz Fraticelli"
+   "Elisha Hill"
   ],
   "appearances": [
    {
-    "year": 2007,
-    "group": "Swazi",
-    "role": "Counsellor",
-    "image": "swaziland-tent-2007.jpg",
-    "as_written": "Razz Fraticelli"
+    "year": 2008,
+    "group": "Basin",
+    "role": "Signatory",
+    "image": "basin-i-bridge-t-bridge-2008.jpg",
+    "as_written": "Elisha Hill"
    }
   ],
   "years": [
-   2007
+   2008
   ],
   "span": 0,
   "initial_only": false
+ },
+ "adam": {
+  "display": "Adam [?]",
+  "forms": [
+   "Adam [?]"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": "Basin",
+    "role": "Signatory",
+    "image": "basin-i-bridge-t-bridge-2008.jpg",
+    "as_written": "Adam [?]"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": true
  },
  "daphne pungartnik": {
   "display": "Daphne Pungartnik",
@@ -22998,26 +23130,6 @@
     "role": "Camper",
     "image": "swaziland-tent-2007.jpg",
     "as_written": "Angela McCrary"
-   }
-  ],
-  "years": [
-   2007
-  ],
-  "span": 0,
-  "initial_only": false
- },
- "kaya sabourin": {
-  "display": "Kaya Sabourin",
-  "forms": [
-   "Kaya Sabourin"
-  ],
-  "appearances": [
-   {
-    "year": 2007,
-    "group": "Swazi",
-    "role": "Camper",
-    "image": "swaziland-tent-2007.jpg",
-    "as_written": "Kaya Sabourin"
    }
   ],
   "years": [
@@ -23275,6 +23387,13 @@
     "group": "Swazi",
     "role": "Member",
     "image": "swaziland-trip-2003.jpg",
+    "as_written": "Erica Rheaume"
+   },
+   {
+    "year": null,
+    "group": null,
+    "role": "Member",
+    "image": "dsc-0587.jpg",
     "as_written": "Erica Rheaume"
    }
   ],
@@ -23639,10 +23758,10 @@
   "span": 0,
   "initial_only": false
  },
- "valentina sofo": {
-  "display": "Valentina Sofo",
+ "valentina sgro": {
+  "display": "Valentina Sgro",
   "forms": [
-   "Valentina Sofo"
+   "Valentina Sgro"
   ],
   "appearances": [
    {
@@ -23650,7 +23769,7 @@
     "group": "Adventurer",
     "role": "Member",
     "image": "adventurer-girls-2008.jpg",
-    "as_written": "Valentina Sofo"
+    "as_written": "Valentina Sgro"
    }
   ],
   "years": [
@@ -23659,10 +23778,10 @@
   "span": 0,
   "initial_only": false
  },
- "erin grace giembel": {
-  "display": "Erin Grace Giembel",
+ "evan grace frenkel": {
+  "display": "Evan Grace Frenkel",
   "forms": [
-   "Erin Grace Giembel"
+   "Evan Grace Frenkel"
   ],
   "appearances": [
    {
@@ -23670,7 +23789,7 @@
     "group": "Adventurer",
     "role": "Member",
     "image": "adventurer-girls-2008.jpg",
-    "as_written": "Erin Grace Giembel"
+    "as_written": "Evan Grace Frenkel"
    }
   ],
   "years": [
@@ -23759,10 +23878,10 @@
   "span": 0,
   "initial_only": false
  },
- "samantha ruds": {
-  "display": "Samantha Ruds",
+ "samantha rudy": {
+  "display": "Samantha Rudy",
   "forms": [
-   "Samantha Ruds"
+   "Samantha Rudy"
   ],
   "appearances": [
    {
@@ -23770,7 +23889,7 @@
     "group": "Adventurer",
     "role": "Member",
     "image": "adventurer-girls-2008.jpg",
-    "as_written": "Samantha Ruds"
+    "as_written": "Samantha Rudy"
    }
   ],
   "years": [
@@ -23779,10 +23898,10 @@
   "span": 0,
   "initial_only": false
  },
- "nejma bousseta": {
-  "display": "Nejma Bousseta",
+ "nejma boussais": {
+  "display": "Nejma Boussaïs",
   "forms": [
-   "Nejma Bousseta"
+   "Nejma Boussaïs"
   ],
   "appearances": [
    {
@@ -23790,7 +23909,7 @@
     "group": "Adventurer",
     "role": "Member",
     "image": "adventurer-girls-2008.jpg",
-    "as_written": "Nejma Bousseta"
+    "as_written": "Nejma Boussaïs"
    }
   ],
   "years": [
@@ -23799,10 +23918,10 @@
   "span": 0,
   "initial_only": false
  },
- "milene rambeaux": {
-  "display": "Milene Rambeaux",
+ "helene rembeaux": {
+  "display": "Hélène Rembeaux",
   "forms": [
-   "Milene Rambeaux"
+   "Hélène Rembeaux"
   ],
   "appearances": [
    {
@@ -23810,7 +23929,7 @@
     "group": "Adventurer",
     "role": "Member",
     "image": "adventurer-girls-2008.jpg",
-    "as_written": "Milene Rambeaux"
+    "as_written": "Hélène Rembeaux"
    }
   ],
   "years": [
@@ -23859,10 +23978,10 @@
   "span": 0,
   "initial_only": false
  },
- "a-j guesterly": {
-  "display": "A-J Guesterly",
+ "a-j guester": {
+  "display": "A-J Guester",
   "forms": [
-   "A-J Guesterly"
+   "A-J Guester"
   ],
   "appearances": [
    {
@@ -23870,7 +23989,7 @@
     "group": "Adventurer",
     "role": "Member",
     "image": "adventurer-girls-2008.jpg",
-    "as_written": "A-J Guesterly"
+    "as_written": "A-J Guester"
    }
   ],
   "years": [
@@ -23995,10 +24114,10 @@
   "span": 0,
   "initial_only": false
  },
- "jessi krejsuk": {
-  "display": "Jessi Krejsuk",
+ "jessi krejcik": {
+  "display": "Jessi Krejcik",
   "forms": [
-   "Jessi Krejsuk"
+   "Jessi Krejcik"
   ],
   "appearances": [
    {
@@ -24006,7 +24125,7 @@
     "group": "Adventurer",
     "role": "Member",
     "image": "adventurer-girls-2008.jpg",
-    "as_written": "Jessi Krejsuk"
+    "as_written": "Jessi Krejcik"
    }
   ],
   "years": [
@@ -24111,10 +24230,10 @@
   "span": 2,
   "initial_only": false
  },
- "bob": {
-  "display": "Bob (Sueliane)",
+ "bob rovdavika": {
+  "display": "Bob (Svetlana) Rovdavika",
   "forms": [
-   "Bob (Sueliane)"
+   "Bob (Svetlana) Rovdavika"
   ],
   "appearances": [
    {
@@ -24122,47 +24241,7 @@
     "group": "Adventurer",
     "role": "Member",
     "image": "adventurer-girls-2008.jpg",
-    "as_written": "Bob (Sueliane)"
-   }
-  ],
-  "years": [
-   2008
-  ],
-  "span": 0,
-  "initial_only": true
- },
- "rosalavska": {
-  "display": "Rosalavska",
-  "forms": [
-   "Rosalavska"
-  ],
-  "appearances": [
-   {
-    "year": 2008,
-    "group": "Adventurer",
-    "role": "Member",
-    "image": "adventurer-girls-2008.jpg",
-    "as_written": "Rosalavska"
-   }
-  ],
-  "years": [
-   2008
-  ],
-  "span": 0,
-  "initial_only": true
- },
- "brendan dassein": {
-  "display": "Brendan Dassein",
-  "forms": [
-   "Brendan Dassein"
-  ],
-  "appearances": [
-   {
-    "year": 2008,
-    "group": "Adventurer",
-    "role": "Signatory",
-    "image": "adventurer-boys-2008.jpg",
-    "as_written": "Brendan Dassein"
+    "as_written": "Bob (Svetlana) Rovdavika"
    }
   ],
   "years": [
@@ -24171,10 +24250,10 @@
   "span": 0,
   "initial_only": false
  },
- "maclennan vezina": {
-  "display": "Maclennan Vezina",
+ "brendan dewalt": {
+  "display": "Brendan Dewalt",
   "forms": [
-   "Maclennan Vezina"
+   "Brendan Dewalt"
   ],
   "appearances": [
    {
@@ -24182,7 +24261,7 @@
     "group": "Adventurer",
     "role": "Signatory",
     "image": "adventurer-boys-2008.jpg",
-    "as_written": "Maclennan Vezina"
+    "as_written": "Brendan Dewalt"
    }
   ],
   "years": [
@@ -24191,10 +24270,10 @@
   "span": 0,
   "initial_only": false
  },
- "miguel wakman": {
-  "display": "Miguel Wakman",
+ "mackenzie vezina": {
+  "display": "MacKenzie Vezina",
   "forms": [
-   "Miguel Wakman"
+   "MacKenzie Vezina"
   ],
   "appearances": [
    {
@@ -24202,7 +24281,27 @@
     "group": "Adventurer",
     "role": "Signatory",
     "image": "adventurer-boys-2008.jpg",
-    "as_written": "Miguel Wakman"
+    "as_written": "MacKenzie Vezina"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "miguel waxman": {
+  "display": "Miguel Waxman",
+  "forms": [
+   "Miguel Waxman"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": "Adventurer",
+    "role": "Signatory",
+    "image": "adventurer-boys-2008.jpg",
+    "as_written": "Miguel Waxman"
    }
   ],
   "years": [
@@ -24232,9 +24331,9 @@
   "initial_only": false
  },
  "charlie": {
-  "display": "Charlie",
+  "display": "Charlie (Charles Sauvé)",
   "forms": [
-   "Charlie"
+   "Charlie (Charles Sauvé)"
   ],
   "appearances": [
    {
@@ -24242,7 +24341,7 @@
     "group": "Adventurer",
     "role": "Signatory",
     "image": "adventurer-boys-2008.jpg",
-    "as_written": "Charlie"
+    "as_written": "Charlie (Charles Sauvé)"
    }
   ],
   "years": [
@@ -24251,10 +24350,10 @@
   "span": 0,
   "initial_only": true
  },
- "kevin chadwick chabot": {
-  "display": "Kevin Chadwick Chabot 'The Monkey'",
+ "kevin chadwick-chabot": {
+  "display": "Kevin Chadwick-Chabot 'The Mumbeler'",
   "forms": [
-   "Kevin Chadwick Chabot 'The Monkey'"
+   "Kevin Chadwick-Chabot 'The Mumbeler'"
   ],
   "appearances": [
    {
@@ -24262,7 +24361,7 @@
     "group": "Adventurer",
     "role": "Signatory",
     "image": "adventurer-boys-2008.jpg",
-    "as_written": "Kevin Chadwick Chabot 'The Monkey'"
+    "as_written": "Kevin Chadwick-Chabot 'The Mumbeler'"
    }
   ],
   "years": [
@@ -24271,10 +24370,10 @@
   "span": 0,
   "initial_only": false
  },
- "alex": {
-  "display": "Alex",
+ "alex tok oum": {
+  "display": "Alex Tok[?]oum",
   "forms": [
-   "Alex"
+   "Alex Tok[?]oum"
   ],
   "appearances": [
    {
@@ -24282,14 +24381,14 @@
     "group": "Adventurer",
     "role": "Signatory",
     "image": "adventurer-boys-2008.jpg",
-    "as_written": "Alex"
+    "as_written": "Alex Tok[?]oum"
    }
   ],
   "years": [
    2008
   ],
   "span": 0,
-  "initial_only": true
+  "initial_only": false
  },
  "frank": {
   "display": "Frank",
@@ -24352,10 +24451,10 @@
   "span": 0,
   "initial_only": false
  },
- "tom tom": {
-  "display": "Tom Tom",
+ "tom tom lawrence": {
+  "display": "Tom Tom Lawrence 'Cloud!'",
   "forms": [
-   "Tom Tom"
+   "Tom Tom Lawrence 'Cloud!'"
   ],
   "appearances": [
    {
@@ -24363,27 +24462,7 @@
     "group": "Adventurer",
     "role": "Signatory",
     "image": "adventurer-boys-2008.jpg",
-    "as_written": "Tom Tom"
-   }
-  ],
-  "years": [
-   2008
-  ],
-  "span": 0,
-  "initial_only": false
- },
- "laurence cloud": {
-  "display": "Laurence Cloud",
-  "forms": [
-   "Laurence Cloud"
-  ],
-  "appearances": [
-   {
-    "year": 2008,
-    "group": "Adventurer",
-    "role": "Signatory",
-    "image": "adventurer-boys-2008.jpg",
-    "as_written": "Laurence Cloud"
+    "as_written": "Tom Tom Lawrence 'Cloud!'"
    }
   ],
   "years": [
@@ -24413,9 +24492,9 @@
   "initial_only": false
  },
  "simon": {
-  "display": "Simon 'Monsieur Bananas'",
+  "display": "Simon (Monsieur Banane)",
   "forms": [
-   "Simon 'Monsieur Bananas'"
+   "Simon (Monsieur Banane)"
   ],
   "appearances": [
    {
@@ -24423,7 +24502,7 @@
     "group": "Adventurer",
     "role": "Signatory",
     "image": "adventurer-boys-2008.jpg",
-    "as_written": "Simon 'Monsieur Bananas'"
+    "as_written": "Simon (Monsieur Banane)"
    }
   ],
   "years": [
@@ -24432,10 +24511,10 @@
   "span": 0,
   "initial_only": true
  },
- "charles patin": {
-  "display": "Charles Patin 'The Leech'",
+ "charles poitras": {
+  "display": "Charles Poitras (The Leetch)",
   "forms": [
-   "Charles Patin 'The Leech'"
+   "Charles Poitras (The Leetch)"
   ],
   "appearances": [
    {
@@ -24443,7 +24522,7 @@
     "group": "Adventurer",
     "role": "Signatory",
     "image": "adventurer-boys-2008.jpg",
-    "as_written": "Charles Patin 'The Leech'"
+    "as_written": "Charles Poitras (The Leetch)"
    }
   ],
   "years": [
@@ -24452,10 +24531,10 @@
   "span": 0,
   "initial_only": false
  },
- "val": {
-  "display": "Val 'Guide Fatness'",
+ "val pettiness": {
+  "display": "Val Pettiness",
   "forms": [
-   "Val 'Guide Fatness'"
+   "Val Pettiness"
   ],
   "appearances": [
    {
@@ -24463,27 +24542,7 @@
     "group": "Adventurer",
     "role": "Signatory",
     "image": "adventurer-boys-2008.jpg",
-    "as_written": "Val 'Guide Fatness'"
-   }
-  ],
-  "years": [
-   2008
-  ],
-  "span": 0,
-  "initial_only": true
- },
- "ned trudel": {
-  "display": "Ned Trudel",
-  "forms": [
-   "Ned Trudel"
-  ],
-  "appearances": [
-   {
-    "year": 2008,
-    "group": "Adventurer",
-    "role": "Signatory",
-    "image": "adventurer-boys-2008.jpg",
-    "as_written": "Ned Trudel"
+    "as_written": "Val Pettiness"
    }
   ],
   "years": [
@@ -24492,10 +24551,10 @@
   "span": 0,
   "initial_only": false
  },
- "stephen antoine panneton": {
-  "display": "Stephen Antoine Panneton 'Yankee'",
+ "n d trudel": {
+  "display": "N.D. Trudel",
   "forms": [
-   "Stephen Antoine Panneton 'Yankee'"
+   "N.D. Trudel"
   ],
   "appearances": [
    {
@@ -24503,7 +24562,27 @@
     "group": "Adventurer",
     "role": "Signatory",
     "image": "adventurer-boys-2008.jpg",
-    "as_written": "Stephen Antoine Panneton 'Yankee'"
+    "as_written": "N.D. Trudel"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "charles-antoine pronov": {
+  "display": "Charles-Antoine Pronov[?] 'Yankee'",
+  "forms": [
+   "Charles-Antoine Pronov[?] 'Yankee'"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": "Adventurer",
+    "role": "Signatory",
+    "image": "adventurer-boys-2008.jpg",
+    "as_written": "Charles-Antoine Pronov[?] 'Yankee'"
    }
   ],
   "years": [
@@ -24552,10 +24631,10 @@
   "span": 0,
   "initial_only": false
  },
- "kamel": {
-  "display": "Kamel 'Pedro'",
+ "samuel": {
+  "display": "Samuel (Pedro)",
   "forms": [
-   "Kamel 'Pedro'"
+   "Samuel (Pedro)"
   ],
   "appearances": [
    {
@@ -24563,7 +24642,7 @@
     "group": "Adventurer",
     "role": "Signatory",
     "image": "adventurer-boys-2008.jpg",
-    "as_written": "Kamel 'Pedro'"
+    "as_written": "Samuel (Pedro)"
    }
   ],
   "years": [
@@ -24592,10 +24671,10 @@
   "span": 0,
   "initial_only": true
  },
- "mikhail kushmarev": {
-  "display": "Mikhail Kushmarev 'Russia'",
+ "mikhail kushnarew": {
+  "display": "Mikhail Kushnarew 'Russia'",
   "forms": [
-   "Mikhail Kushmarev 'Russia'"
+   "Mikhail Kushnarew 'Russia'"
   ],
   "appearances": [
    {
@@ -24603,7 +24682,7 @@
     "group": "Adventurer",
     "role": "Signatory",
     "image": "adventurer-boys-2008.jpg",
-    "as_written": "Mikhail Kushmarev 'Russia'"
+    "as_written": "Mikhail Kushnarew 'Russia'"
    }
   ],
   "years": [
@@ -24632,10 +24711,10 @@
   "span": 0,
   "initial_only": true
  },
- "ryan": {
-  "display": "Ryan",
+ "ryan sklivas": {
+  "display": "Ryan Sklivas",
   "forms": [
-   "Ryan"
+   "Ryan Sklivas"
   ],
   "appearances": [
    {
@@ -24643,27 +24722,7 @@
     "group": "Adventurer",
     "role": "Signatory",
     "image": "adventurer-boys-2008.jpg",
-    "as_written": "Ryan"
-   }
-  ],
-  "years": [
-   2008
-  ],
-  "span": 0,
-  "initial_only": true
- },
- "dmitry novosti": {
-  "display": "Dmitry Novosti",
-  "forms": [
-   "Dmitry Novosti"
-  ],
-  "appearances": [
-   {
-    "year": 2008,
-    "group": "Adventurer",
-    "role": "Signatory",
-    "image": "adventurer-boys-2008.jpg",
-    "as_written": "Dmitry Novosti"
+    "as_written": "Ryan Sklivas"
    }
   ],
   "years": [
@@ -24672,10 +24731,10 @@
   "span": 0,
   "initial_only": false
  },
- "skliaras": {
-  "display": "Skliaras",
+ "derryk nador": {
+  "display": "Derryk Nador",
   "forms": [
-   "Skliaras"
+   "Derryk Nador"
   ],
   "appearances": [
    {
@@ -24683,19 +24742,19 @@
     "group": "Adventurer",
     "role": "Signatory",
     "image": "adventurer-boys-2008.jpg",
-    "as_written": "Skliaras"
+    "as_written": "Derryk Nador"
    }
   ],
   "years": [
    2008
   ],
   "span": 0,
-  "initial_only": true
+  "initial_only": false
  },
- "rock": {
-  "display": "Rock",
+ "andy west-com": {
+  "display": "Andy West-Com[?]",
   "forms": [
-   "Rock"
+   "Andy West-Com[?]"
   ],
   "appearances": [
    {
@@ -24703,7 +24762,214 @@
     "group": "Adventurer",
     "role": "Signatory",
     "image": "adventurer-boys-2008.jpg",
-    "as_written": "Rock"
+    "as_written": "Andy West-Com[?]"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "julien philip": {
+  "display": "Julien Philip",
+  "forms": [
+   "Julien Philip"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": "Adventurer",
+    "role": "Signatory",
+    "image": "adventurer-boys-2008.jpg",
+    "as_written": "Julien Philip"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "julian waxman": {
+  "display": "Julian Waxman",
+  "forms": [
+   "Julian Waxman"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": "Adventurer",
+    "role": "Signatory",
+    "image": "adventurer-boys-2008.jpg",
+    "as_written": "Julian Waxman"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "felipi p freo": {
+  "display": "Felipi P. Freo",
+  "forms": [
+   "Felipi P. Freo"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": "Adventurer",
+    "role": "Signatory",
+    "image": "adventurer-boys-2008.jpg",
+    "as_written": "Felipi P. Freo"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "toon link": {
+  "display": "Toon Link",
+  "forms": [
+   "Toon Link"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": "Adventurer",
+    "role": "Signatory",
+    "image": "adventurer-boys-2008.jpg",
+    "as_written": "Toon Link"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "justin b-f": {
+  "display": "Justin B-F",
+  "forms": [
+   "Justin B-F"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": "Adventurer",
+    "role": "Signatory",
+    "image": "adventurer-boys-2008.jpg",
+    "as_written": "Justin B-F"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "oliver gott-brunet": {
+  "display": "Oliver Gott-Brunet",
+  "forms": [
+   "Oliver Gott-Brunet"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": "Adventurer",
+    "role": "Signatory",
+    "image": "adventurer-boys-2008.jpg",
+    "as_written": "Oliver Gott-Brunet"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "nicho davis": {
+  "display": "Nicho Davis 'Scratch[?]'",
+  "forms": [
+   "Nicho Davis 'Scratch[?]'"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": "Adventurer",
+    "role": "Signatory",
+    "image": "adventurer-boys-2008.jpg",
+    "as_written": "Nicho Davis 'Scratch[?]'"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "stephen macdonald": {
+  "display": "Stephen MacDonald",
+  "forms": [
+   "Stephen MacDonald"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": "Adventurer",
+    "role": "Signatory",
+    "image": "adventurer-boys-2008.jpg",
+    "as_written": "Stephen MacDonald"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "matteo dionisopoulos": {
+  "display": "Matteo Dionisopoulos",
+  "forms": [
+   "Matteo Dionisopoulos"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": "Adventurer",
+    "role": "Signatory",
+    "image": "adventurer-boys-2008.jpg",
+    "as_written": "Matteo Dionisopoulos"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "berni": {
+  "display": "berni",
+  "forms": [
+   "berni"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": "Adventurer",
+    "role": "Signatory",
+    "image": "adventurer-boys-2008.jpg",
+    "as_written": "berni"
+   },
+   {
+    "year": 2008,
+    "group": "Rock Tent",
+    "role": "Member",
+    "image": "rock-tent-2008.jpg",
+    "as_written": "berni"
    }
   ],
   "years": [
@@ -24732,10 +24998,10 @@
   "span": 0,
   "initial_only": true
  },
- "marine boinet-gy": {
-  "display": "Marine Boinet-Gy",
+ "marine saint-cyr": {
+  "display": "Marine Saint-Cyr",
   "forms": [
-   "Marine Boinet-Gy"
+   "Marine Saint-Cyr"
   ],
   "appearances": [
    {
@@ -24743,7 +25009,7 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-girls-2008.jpg",
-    "as_written": "Marine Boinet-Gy"
+    "as_written": "Marine Saint-Cyr"
    }
   ],
   "years": [
@@ -24752,10 +25018,10 @@
   "span": 0,
   "initial_only": false
  },
- "marion duenas": {
-  "display": "Marion Duenas",
+ "marisa duenez": {
+  "display": "Marisa Dueñez",
   "forms": [
-   "Marion Duenas"
+   "Marisa Dueñez"
   ],
   "appearances": [
    {
@@ -24763,7 +25029,7 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-girls-2008.jpg",
-    "as_written": "Marion Duenas"
+    "as_written": "Marisa Dueñez"
    }
   ],
   "years": [
@@ -24872,10 +25138,10 @@
   "span": 0,
   "initial_only": false
  },
- "toray villagomelas": {
-  "display": "Toray Villagomelas",
+ "torry villanuevas": {
+  "display": "Torry Villanuevas",
   "forms": [
-   "Toray Villagomelas"
+   "Torry Villanuevas"
   ],
   "appearances": [
    {
@@ -24883,7 +25149,14 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-girls-2008.jpg",
-    "as_written": "Toray Villagomelas"
+    "as_written": "Torry Villanuevas"
+   },
+   {
+    "year": 2008,
+    "group": "Explorer",
+    "role": "Member",
+    "image": "explorer-girls-2008.jpg",
+    "as_written": "Torry Villanuevas"
    }
   ],
   "years": [
@@ -24912,10 +25185,10 @@
   "span": 0,
   "initial_only": false
  },
- "emily fleischer": {
-  "display": "Emily Fleischer",
+ "emily fleisler": {
+  "display": "Emily Fleisler",
   "forms": [
-   "Emily Fleischer"
+   "Emily Fleisler"
   ],
   "appearances": [
    {
@@ -24923,13 +25196,21 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-girls-2008.jpg",
-    "as_written": "Emily Fleischer"
+    "as_written": "Emily Fleisler"
+   },
+   {
+    "year": 2010,
+    "group": "Voyageurs",
+    "role": "Camper",
+    "image": "voyageurs-2010.jpg",
+    "as_written": "Emily Fleisler"
    }
   ],
   "years": [
-   2008
+   2008,
+   2010
   ],
-  "span": 0,
+  "span": 2,
   "initial_only": false
  },
  "emmanuelle leblanc": {
@@ -24952,10 +25233,10 @@
   "span": 0,
   "initial_only": false
  },
- "zoe campbell-hinnigan": {
-  "display": "Zoe Campbell-Hinnigan",
+ "zoe campbell-hion": {
+  "display": "Zoe Campbell-Hion[?]",
   "forms": [
-   "Zoe Campbell-Hinnigan"
+   "Zoe Campbell-Hion[?]"
   ],
   "appearances": [
    {
@@ -24963,7 +25244,7 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-girls-2008.jpg",
-    "as_written": "Zoe Campbell-Hinnigan"
+    "as_written": "Zoe Campbell-Hion[?]"
    }
   ],
   "years": [
@@ -25048,10 +25329,10 @@
   "span": 0,
   "initial_only": false
  },
- "tamie menouth": {
-  "display": "Tamie Menouth",
+ "jamie mignault": {
+  "display": "Jamie Mignault",
   "forms": [
-   "Tamie Menouth"
+   "Jamie Mignault"
   ],
   "appearances": [
    {
@@ -25059,7 +25340,7 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-girls-2008.jpg",
-    "as_written": "Tamie Menouth"
+    "as_written": "Jamie Mignault"
    }
   ],
   "years": [
@@ -25088,10 +25369,10 @@
   "span": 0,
   "initial_only": false
  },
- "antonia napoleon": {
-  "display": "Antonia Napoleon",
+ "aryana napolean": {
+  "display": "Aryana Napolean",
   "forms": [
-   "Antonia Napoleon"
+   "Aryana Napolean"
   ],
   "appearances": [
    {
@@ -25099,7 +25380,7 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-girls-2008.jpg",
-    "as_written": "Antonia Napoleon"
+    "as_written": "Aryana Napolean"
    }
   ],
   "years": [
@@ -25128,10 +25409,10 @@
   "span": 0,
   "initial_only": false
  },
- "aisha reimarin": {
-  "display": "Aisha Reimarin",
+ "aisha reimann": {
+  "display": "Aisha Reimann",
   "forms": [
-   "Aisha Reimarin"
+   "Aisha Reimann"
   ],
   "appearances": [
    {
@@ -25139,7 +25420,7 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-girls-2008.jpg",
-    "as_written": "Aisha Reimarin"
+    "as_written": "Aisha Reimann"
    }
   ],
   "years": [
@@ -25148,10 +25429,10 @@
   "span": 0,
   "initial_only": false
  },
- "tony villanuevas": {
-  "display": "Tony Villanuevas",
+ "kaya van r st": {
+  "display": "Kaya Van R[?]st",
   "forms": [
-   "Tony Villanuevas"
+   "Kaya Van R[?]st"
   ],
   "appearances": [
    {
@@ -25159,7 +25440,7 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-girls-2008.jpg",
-    "as_written": "Tony Villanuevas"
+    "as_written": "Kaya Van R[?]st"
    }
   ],
   "years": [
@@ -25168,10 +25449,10 @@
   "span": 0,
   "initial_only": false
  },
- "kaia van roost": {
-  "display": "Kaia Van Roost",
+ "marina bettri": {
+  "display": "Marina Bettri",
   "forms": [
-   "Kaia Van Roost"
+   "Marina Bettri"
   ],
   "appearances": [
    {
@@ -25179,27 +25460,7 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-girls-2008.jpg",
-    "as_written": "Kaia Van Roost"
-   }
-  ],
-  "years": [
-   2008
-  ],
-  "span": 0,
-  "initial_only": false
- },
- "marika bettino": {
-  "display": "Marika Bettino",
-  "forms": [
-   "Marika Bettino"
-  ],
-  "appearances": [
-   {
-    "year": 2008,
-    "group": "Explorer",
-    "role": "Member",
-    "image": "explorer-girls-2008.jpg",
-    "as_written": "Marika Bettino"
+    "as_written": "Marina Bettri"
    }
   ],
   "years": [
@@ -25228,18 +25489,18 @@
   "span": 0,
   "initial_only": false
  },
- "blake ontan": {
-  "display": "Blake Ontan",
+ "michelle chamandy-cook": {
+  "display": "Michelle Chamandy-Cook",
   "forms": [
-   "Blake Ontan"
+   "Michelle Chamandy-Cook"
   ],
   "appearances": [
    {
     "year": 2008,
     "group": "Explorer",
     "role": "Member",
-    "image": "explorer-boys-2008.jpg",
-    "as_written": "Blake Ontan"
+    "image": "explorer-girls-2008.jpg",
+    "as_written": "Michelle Chamandy-Cook"
    }
   ],
   "years": [
@@ -25248,10 +25509,10 @@
   "span": 0,
   "initial_only": false
  },
- "thomar karen": {
-  "display": "Thomar Karen",
+ "blake o brian": {
+  "display": "Blake O[?]Brian",
   "forms": [
-   "Thomar Karen"
+   "Blake O[?]Brian"
   ],
   "appearances": [
    {
@@ -25259,7 +25520,7 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-boys-2008.jpg",
-    "as_written": "Thomar Karen"
+    "as_written": "Blake O[?]Brian"
    }
   ],
   "years": [
@@ -25268,10 +25529,10 @@
   "span": 0,
   "initial_only": false
  },
- "jorge ayala": {
-  "display": "Jorge Ayala",
+ "itamar karen": {
+  "display": "Itamar Karen",
   "forms": [
-   "Jorge Ayala"
+   "Itamar Karen"
   ],
   "appearances": [
    {
@@ -25279,7 +25540,7 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-boys-2008.jpg",
-    "as_written": "Jorge Ayala"
+    "as_written": "Itamar Karen"
    }
   ],
   "years": [
@@ -25288,10 +25549,10 @@
   "span": 0,
   "initial_only": false
  },
- "wilder capon-uria": {
-  "display": "Wilder Capon-Uria",
+ "jorge aguilar": {
+  "display": "Jorge Aguilar",
   "forms": [
-   "Wilder Capon-Uria"
+   "Jorge Aguilar"
   ],
   "appearances": [
    {
@@ -25299,7 +25560,7 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-boys-2008.jpg",
-    "as_written": "Wilder Capon-Uria"
+    "as_written": "Jorge Aguilar"
    }
   ],
   "years": [
@@ -25308,10 +25569,10 @@
   "span": 0,
   "initial_only": false
  },
- "zebulon sheerar": {
-  "display": "Zebulon Sheerar",
+ "wilder caporuscio": {
+  "display": "Wilder Caporuscio",
   "forms": [
-   "Zebulon Sheerar"
+   "Wilder Caporuscio"
   ],
   "appearances": [
    {
@@ -25319,7 +25580,27 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-boys-2008.jpg",
-    "as_written": "Zebulon Sheerar"
+    "as_written": "Wilder Caporuscio"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "zebulon simoneau": {
+  "display": "Zebulon Simoneau",
+  "forms": [
+   "Zebulon Simoneau"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": "Explorer",
+    "role": "Member",
+    "image": "explorer-boys-2008.jpg",
+    "as_written": "Zebulon Simoneau"
    }
   ],
   "years": [
@@ -25348,10 +25629,10 @@
   "span": 0,
   "initial_only": false
  },
- "jaime arconze": {
-  "display": "Jaime Arconze",
+ "jaime arconna": {
+  "display": "Jaime Arconna",
   "forms": [
-   "Jaime Arconze"
+   "Jaime Arconna"
   ],
   "appearances": [
    {
@@ -25359,7 +25640,7 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-boys-2008.jpg",
-    "as_written": "Jaime Arconze"
+    "as_written": "Jaime Arconna"
    }
   ],
   "years": [
@@ -25368,10 +25649,10 @@
   "span": 0,
   "initial_only": false
  },
- "j r brown": {
-  "display": "J.R. Brown 'the great Godfather'",
+ "justin gervais": {
+  "display": "Justin Gervais",
   "forms": [
-   "J.R. Brown 'the great Godfather'"
+   "Justin Gervais"
   ],
   "appearances": [
    {
@@ -25379,7 +25660,7 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-boys-2008.jpg",
-    "as_written": "J.R. Brown 'the great Godfather'"
+    "as_written": "Justin Gervais"
    }
   ],
   "years": [
@@ -25388,10 +25669,10 @@
   "span": 0,
   "initial_only": false
  },
- "jelly": {
-  "display": "Jelly",
+ "john constas": {
+  "display": "John 'The Greek' Constas",
   "forms": [
-   "Jelly"
+   "John 'The Greek' Constas"
   ],
   "appearances": [
    {
@@ -25399,7 +25680,27 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-boys-2008.jpg",
-    "as_written": "Jelly"
+    "as_written": "John 'The Greek' Constas"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "elli": {
+  "display": "Elli[?]",
+  "forms": [
+   "Elli[?]"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": "Explorer",
+    "role": "Member",
+    "image": "explorer-boys-2008.jpg",
+    "as_written": "Elli[?]"
    }
   ],
   "years": [
@@ -25427,26 +25728,6 @@
   ],
   "span": 0,
   "initial_only": false
- },
- "kippo": {
-  "display": "Kippo",
-  "forms": [
-   "Kippo"
-  ],
-  "appearances": [
-   {
-    "year": 2008,
-    "group": "Explorer",
-    "role": "Member",
-    "image": "explorer-boys-2008.jpg",
-    "as_written": "Kippo"
-   }
-  ],
-  "years": [
-   2008
-  ],
-  "span": 0,
-  "initial_only": true
  },
  "jeremy mass": {
   "display": "Jeremy Mass",
@@ -25488,10 +25769,10 @@
   "span": 0,
   "initial_only": true
  },
- "willy h": {
-  "display": "Willy H.",
+ "will": {
+  "display": "Will",
   "forms": [
-   "Willy H."
+   "Will"
   ],
   "appearances": [
    {
@@ -25499,7 +25780,7 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-boys-2008.jpg",
-    "as_written": "Willy H."
+    "as_written": "Will"
    }
   ],
   "years": [
@@ -25508,10 +25789,10 @@
   "span": 0,
   "initial_only": true
  },
- "michael p": {
-  "display": "Michael P.",
+ "micah p": {
+  "display": "Micah P.",
   "forms": [
-   "Michael P."
+   "Micah P."
   ],
   "appearances": [
    {
@@ -25519,7 +25800,7 @@
     "group": "Explorer",
     "role": "Member",
     "image": "explorer-boys-2008.jpg",
-    "as_written": "Michael P."
+    "as_written": "Micah P."
    }
   ],
   "years": [
@@ -25540,6 +25821,26 @@
     "role": "Member",
     "image": "explorer-boys-2008.jpg",
     "as_written": "Zachary Bolin"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "timothy bill": {
+  "display": "Timothy Bill[?]",
+  "forms": [
+   "Timothy Bill[?]"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": "Explorer",
+    "role": "Member",
+    "image": "explorer-boys-2008.jpg",
+    "as_written": "Timothy Bill[?]"
    }
   ],
   "years": [
@@ -25766,10 +26067,10 @@
   "span": 0,
   "initial_only": false
  },
- "philippe gauthier": {
-  "display": "Philippe Gauthier",
+ "philippe gautier": {
+  "display": "Philippe Gautier",
   "forms": [
-   "Philippe Gauthier"
+   "Philippe Gautier"
   ],
   "appearances": [
    {
@@ -25777,17 +26078,17 @@
     "group": null,
     "role": "Member",
     "image": "dsc-0679.jpg",
-    "as_written": "Philippe Gauthier"
+    "as_written": "Philippe Gautier"
    }
   ],
   "years": [],
   "span": 0,
   "initial_only": false
  },
- "sarah knoll": {
-  "display": "Sarah Knoll",
+ "rob loeub": {
+  "display": "Rob Loeub",
   "forms": [
-   "Sarah Knoll"
+   "Rob Loeub"
   ],
   "appearances": [
    {
@@ -25795,25 +26096,7 @@
     "group": null,
     "role": "Member",
     "image": "dsc-0679.jpg",
-    "as_written": "Sarah Knoll"
-   }
-  ],
-  "years": [],
-  "span": 0,
-  "initial_only": false
- },
- "rob loerck": {
-  "display": "Rob Loerck",
-  "forms": [
-   "Rob Loerck"
-  ],
-  "appearances": [
-   {
-    "year": null,
-    "group": null,
-    "role": "Member",
-    "image": "dsc-0679.jpg",
-    "as_written": "Rob Loerck"
+    "as_written": "Rob Loeub"
    }
   ],
   "years": [],
@@ -25832,42 +26115,6 @@
     "role": "Member",
     "image": "dsc-0679.jpg",
     "as_written": "Lynn Marchant"
-   }
-  ],
-  "years": [],
-  "span": 0,
-  "initial_only": false
- },
- "vanessa hugley": {
-  "display": "Vanessa Hugley",
-  "forms": [
-   "Vanessa Hugley"
-  ],
-  "appearances": [
-   {
-    "year": null,
-    "group": null,
-    "role": "Member",
-    "image": "dsc-0679.jpg",
-    "as_written": "Vanessa Hugley"
-   }
-  ],
-  "years": [],
-  "span": 0,
-  "initial_only": false
- },
- "marina naismith": {
-  "display": "Marina Naismith",
-  "forms": [
-   "Marina Naismith"
-  ],
-  "appearances": [
-   {
-    "year": null,
-    "group": null,
-    "role": "Member",
-    "image": "dsc-0679.jpg",
-    "as_written": "Marina Naismith"
    }
   ],
   "years": [],
@@ -26046,11 +26293,11 @@
   "span": 0,
   "initial_only": false
  },
- "julia niemczynska": {
-  "display": "Julia 'Boss' Niemczynska",
+ "julia niemczynowska": {
+  "display": "Julia 'Boss' Niemczynowsk[?]",
   "forms": [
-   "Julia 'Boss' Niemczynska",
-   "Julia Niemczynska"
+   "Julia 'Boss' Niemczynowsk[?]",
+   "Julia Niemczynowska"
   ],
   "appearances": [
    {
@@ -26058,14 +26305,14 @@
     "group": null,
     "role": "Member",
     "image": "dsc-0587.jpg",
-    "as_written": "Julia Niemczynska"
+    "as_written": "Julia Niemczynowska"
    },
    {
     "year": 2000,
     "group": "Chopsy",
     "role": "Participant",
     "image": "last-trip-2000.jpg",
-    "as_written": "Julia 'Boss' Niemczynska"
+    "as_written": "Julia 'Boss' Niemczynowsk[?]"
    }
   ],
   "years": [
@@ -26074,10 +26321,10 @@
   "span": 0,
   "initial_only": false
  },
- "erica bluesou": {
-  "display": "Erica Bluesou",
+ "annick kraus": {
+  "display": "Annick Kraus",
   "forms": [
-   "Erica Bluesou"
+   "Annick Kraus"
   ],
   "appearances": [
    {
@@ -26085,25 +26332,7 @@
     "group": null,
     "role": "Member",
     "image": "dsc-0587.jpg",
-    "as_written": "Erica Bluesou"
-   }
-  ],
-  "years": [],
-  "span": 0,
-  "initial_only": false
- },
- "annick kroll": {
-  "display": "Annick Kroll",
-  "forms": [
-   "Annick Kroll"
-  ],
-  "appearances": [
-   {
-    "year": null,
-    "group": null,
-    "role": "Member",
-    "image": "dsc-0587.jpg",
-    "as_written": "Annick Kroll"
+    "as_written": "Annick Kraus"
    }
   ],
   "years": [],
@@ -26182,10 +26411,10 @@
   "span": 0,
   "initial_only": false
  },
- "eric jorgenson": {
-  "display": "Eric Jorgenson",
+ "eric jorgensen": {
+  "display": "Eric Jorgensen",
   "forms": [
-   "Eric Jorgenson"
+   "Eric Jorgensen"
   ],
   "appearances": [
    {
@@ -26193,7 +26422,7 @@
     "group": null,
     "role": "Member",
     "image": "dsc-0587.jpg",
-    "as_written": "Eric Jorgenson"
+    "as_written": "Eric Jorgensen"
    }
   ],
   "years": [],
@@ -26308,10 +26537,10 @@
   "span": 0,
   "initial_only": false
  },
- "kathleen": {
-  "display": "Kathleen [?]",
+ "kathleen m callan": {
+  "display": "Kathleen M[c]Callan",
   "forms": [
-   "Kathleen [?]"
+   "Kathleen M[c]Callan"
   ],
   "appearances": [
    {
@@ -26319,35 +26548,17 @@
     "group": null,
     "role": "Member",
     "image": "dsc-0559.jpg",
-    "as_written": "Kathleen [?]"
-   }
-  ],
-  "years": [],
-  "span": 0,
-  "initial_only": true
- },
- "n callan": {
-  "display": "N. Callan",
-  "forms": [
-   "N. Callan"
-  ],
-  "appearances": [
-   {
-    "year": null,
-    "group": null,
-    "role": "Member",
-    "image": "dsc-0559.jpg",
-    "as_written": "N. Callan"
+    "as_written": "Kathleen M[c]Callan"
    }
   ],
   "years": [],
   "span": 0,
   "initial_only": false
  },
- "audree": {
-  "display": "Audree [?]",
+ "audree ouc": {
+  "display": "Audrée [?]ouc[?]",
   "forms": [
-   "Audree [?]"
+   "Audrée [?]ouc[?]"
   ],
   "appearances": [
    {
@@ -26355,35 +26566,17 @@
     "group": null,
     "role": "Member",
     "image": "dsc-0559.jpg",
-    "as_written": "Audree [?]"
-   }
-  ],
-  "years": [],
-  "span": 0,
-  "initial_only": true
- },
- "elle decrosier": {
-  "display": "[?]elle Decrosier",
-  "forms": [
-   "[?]elle Decrosier"
-  ],
-  "appearances": [
-   {
-    "year": null,
-    "group": null,
-    "role": "Member",
-    "image": "dsc-0559.jpg",
-    "as_written": "[?]elle Decrosier"
+    "as_written": "Audrée [?]ouc[?]"
    }
   ],
   "years": [],
   "span": 0,
   "initial_only": false
  },
- "naglari": {
-  "display": "[?] Naglari",
+ "elle desrosiers": {
+  "display": "[?]elle Desrosiers",
   "forms": [
-   "[?] Naglari"
+   "[?]elle Desrosiers"
   ],
   "appearances": [
    {
@@ -26391,7 +26584,25 @@
     "group": null,
     "role": "Member",
     "image": "dsc-0559.jpg",
-    "as_written": "[?] Naglari"
+    "as_written": "[?]elle Desrosiers"
+   }
+  ],
+  "years": [],
+  "span": 0,
+  "initial_only": false
+ },
+ "nagari": {
+  "display": "[?] Nagari",
+  "forms": [
+   "[?] Nagari"
+  ],
+  "appearances": [
+   {
+    "year": null,
+    "group": null,
+    "role": "Member",
+    "image": "dsc-0559.jpg",
+    "as_written": "[?] Nagari"
    }
   ],
   "years": [],
@@ -26649,9 +26860,9 @@
   "initial_only": false
  },
  "alex rashi": {
-  "display": "Alex 'Encyclopidic' Rashi",
+  "display": "Alex 'Encyclopidez' Rashi",
   "forms": [
-   "Alex 'Encyclopidic' Rashi"
+   "Alex 'Encyclopidez' Rashi"
   ],
   "appearances": [
    {
@@ -26659,7 +26870,7 @@
     "group": "Chopsy",
     "role": "Participant",
     "image": "last-trip-2000.jpg",
-    "as_written": "Alex 'Encyclopidic' Rashi"
+    "as_written": "Alex 'Encyclopidez' Rashi"
    }
   ],
   "years": [
@@ -26708,10 +26919,10 @@
   "span": 0,
   "initial_only": false
  },
- "ben seland": {
-  "display": "Ben Seland",
+ "ben beland": {
+  "display": "Ben Beland",
   "forms": [
-   "Ben Seland"
+   "Ben Beland"
   ],
   "appearances": [
    {
@@ -26719,13 +26930,21 @@
     "group": null,
     "role": "LIT",
     "image": "lit-2008.jpg",
-    "as_written": "Ben Seland"
+    "as_written": "Ben Beland"
+   },
+   {
+    "year": 2009,
+    "group": "JC",
+    "role": "JC",
+    "image": "junior-counsellors-2009.jpg",
+    "as_written": "Ben Beland"
    }
   ],
   "years": [
-   2008
+   2008,
+   2009
   ],
-  "span": 0,
+  "span": 1,
   "initial_only": false
  },
  "sarah berger": {
@@ -27033,7 +27252,7 @@
   "display": "Justin 'JT' Pulfer",
   "forms": [
    "Justin 'JT' Pulfer",
-   "Justin J. Pulfer"
+   "Justin 'Jr' Pulfer"
   ],
   "appearances": [
    {
@@ -27048,7 +27267,7 @@
     "group": "JC",
     "role": "JC",
     "image": "junior-counsellors-2009.jpg",
-    "as_written": "Justin J. Pulfer"
+    "as_written": "Justin 'Jr' Pulfer"
    }
   ],
   "years": [
@@ -27090,26 +27309,6 @@
     "role": "LIT",
     "image": "lit-2008.jpg",
     "as_written": "Laura-Anne 'LA' Renaud"
-   }
-  ],
-  "years": [
-   2008
-  ],
-  "span": 0,
-  "initial_only": false
- },
- "stephanie rheaume": {
-  "display": "Stephanie Rheaume",
-  "forms": [
-   "Stephanie Rheaume"
-  ],
-  "appearances": [
-   {
-    "year": 2008,
-    "group": null,
-    "role": "LIT",
-    "image": "lit-2008.jpg",
-    "as_written": "Stephanie Rheaume"
    }
   ],
   "years": [
@@ -27177,6 +27376,46 @@
   ],
   "span": 0,
   "initial_only": false
+ },
+ "mcmahon": {
+  "display": "[?] McMahon",
+  "forms": [
+   "[?] McMahon"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": null,
+    "role": "Director",
+    "image": "lit-2008.jpg",
+    "as_written": "[?] McMahon"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": true
+ },
+ "izzo": {
+  "display": "[?]izzo",
+  "forms": [
+   "[?]izzo"
+  ],
+  "appearances": [
+   {
+    "year": 2008,
+    "group": null,
+    "role": "Director",
+    "image": "lit-2008.jpg",
+    "as_written": "[?]izzo"
+   }
+  ],
+  "years": [
+   2008
+  ],
+  "span": 0,
+  "initial_only": true
  },
  "kristen caine": {
   "display": "Kristen Caine",
@@ -27616,10 +27855,10 @@
   "span": 0,
   "initial_only": false
  },
- "maude bonaire": {
-  "display": "Maude Bonaire",
+ "maude bornais": {
+  "display": "Maude Bornais",
   "forms": [
-   "Maude Bonaire"
+   "Maude Bornais"
   ],
   "appearances": [
    {
@@ -27627,7 +27866,7 @@
     "group": "Malibu",
     "role": "Member",
     "image": "malibu-trip-2001.jpg",
-    "as_written": "Maude Bonaire"
+    "as_written": "Maude Bornais"
    }
   ],
   "years": [
@@ -27636,10 +27875,10 @@
   "span": 0,
   "initial_only": false
  },
- "catherine labouthe": {
-  "display": "Catherine Labouthe",
+ "catherine labonte": {
+  "display": "Catherine Labonté",
   "forms": [
-   "Catherine Labouthe"
+   "Catherine Labonté"
   ],
   "appearances": [
    {
@@ -27647,7 +27886,7 @@
     "group": "Malibu",
     "role": "Member",
     "image": "malibu-trip-2001.jpg",
-    "as_written": "Catherine Labouthe"
+    "as_written": "Catherine Labonté"
    }
   ],
   "years": [
@@ -27676,10 +27915,10 @@
   "span": 0,
   "initial_only": false
  },
- "karen smith": {
-  "display": "Karen Smith",
+ "megan rob son": {
+  "display": "Megan Rob[?]son",
   "forms": [
-   "Karen Smith"
+   "Megan Rob[?]son"
   ],
   "appearances": [
    {
@@ -27687,7 +27926,7 @@
     "group": "Malibu",
     "role": "Member",
     "image": "malibu-trip-2001.jpg",
-    "as_written": "Karen Smith"
+    "as_written": "Megan Rob[?]son"
    }
   ],
   "years": [
@@ -27696,10 +27935,10 @@
   "span": 0,
   "initial_only": false
  },
- "merav robinson": {
-  "display": "Merav Robinson",
+ "marie-pierre la eau": {
+  "display": "Marie-Pierre La[?]eau",
   "forms": [
-   "Merav Robinson"
+   "Marie-Pierre La[?]eau"
   ],
   "appearances": [
    {
@@ -27707,7 +27946,7 @@
     "group": "Malibu",
     "role": "Member",
     "image": "malibu-trip-2001.jpg",
-    "as_written": "Merav Robinson"
+    "as_written": "Marie-Pierre La[?]eau"
    }
   ],
   "years": [
@@ -27716,10 +27955,10 @@
   "span": 0,
   "initial_only": false
  },
- "amber rothstein": {
-  "display": "Amber Rothstein",
+ "helena": {
+  "display": "Helena [?]",
   "forms": [
-   "Amber Rothstein"
+   "Helena [?]"
   ],
   "appearances": [
    {
@@ -27727,62 +27966,14 @@
     "group": "Malibu",
     "role": "Member",
     "image": "malibu-trip-2001.jpg",
-    "as_written": "Amber Rothstein"
-   },
-   {
-    "year": 2003,
-    "group": "Nature Trip",
-    "role": "Member",
-    "image": "nature-trip-2003.jpg",
-    "as_written": "Amber Rothstein"
-   }
-  ],
-  "years": [
-   2001,
-   2003
-  ],
-  "span": 2,
-  "initial_only": false
- },
- "sara poirier": {
-  "display": "Sara Poirier",
-  "forms": [
-   "Sara Poirier"
-  ],
-  "appearances": [
-   {
-    "year": 2001,
-    "group": "Malibu",
-    "role": "Member",
-    "image": "malibu-trip-2001.jpg",
-    "as_written": "Sara Poirier"
+    "as_written": "Helena [?]"
    }
   ],
   "years": [
    2001
   ],
   "span": 0,
-  "initial_only": false
- },
- "melissa gagnon": {
-  "display": "Melissa Gagnon",
-  "forms": [
-   "Melissa Gagnon"
-  ],
-  "appearances": [
-   {
-    "year": 2001,
-    "group": "Malibu",
-    "role": "Member",
-    "image": "malibu-trip-2001.jpg",
-    "as_written": "Melissa Gagnon"
-   }
-  ],
-  "years": [
-   2001
-  ],
-  "span": 0,
-  "initial_only": false
+  "initial_only": true
  },
  "julia durham": {
   "display": "Julia Durham",
@@ -27900,26 +28091,6 @@
   "span": 6,
   "initial_only": false
  },
- "elissa sukosd": {
-  "display": "Elissa Sukosd",
-  "forms": [
-   "Elissa Sukosd"
-  ],
-  "appearances": [
-   {
-    "year": 2003,
-    "group": "Nature Trip",
-    "role": "Member",
-    "image": "nature-trip-2003.jpg",
-    "as_written": "Elissa Sukosd"
-   }
-  ],
-  "years": [
-   2003
-  ],
-  "span": 0,
-  "initial_only": false
- },
  "isabelle silverstone": {
   "display": "Isabelle Silverstone",
   "forms": [
@@ -27940,10 +28111,10 @@
   "span": 0,
   "initial_only": false
  },
- "gillian": {
-  "display": "Gillian [?]",
+ "gillian err": {
+  "display": "Gillian [?]err[?]",
   "forms": [
-   "Gillian [?]"
+   "Gillian [?]err[?]"
   ],
   "appearances": [
    {
@@ -27951,19 +28122,19 @@
     "group": "Nature Trip",
     "role": "Member",
     "image": "nature-trip-2003.jpg",
-    "as_written": "Gillian [?]"
+    "as_written": "Gillian [?]err[?]"
    }
   ],
   "years": [
    2003
   ],
   "span": 0,
-  "initial_only": true
+  "initial_only": false
  },
- "charles-eric tanguay": {
-  "display": "Charles-Eric Tanguay",
+ "charles-eric tanguy": {
+  "display": "Charles-Eric Tanguy",
   "forms": [
-   "Charles-Eric Tanguay"
+   "Charles-Eric Tanguy"
   ],
   "appearances": [
    {
@@ -27971,7 +28142,7 @@
     "group": "Nature Trip",
     "role": "Member",
     "image": "nature-trip-2003.jpg",
-    "as_written": "Charles-Eric Tanguay"
+    "as_written": "Charles-Eric Tanguy"
    }
   ],
   "years": [
@@ -28020,10 +28191,10 @@
   "span": 0,
   "initial_only": false
  },
- "victoria lalancette": {
-  "display": "Victoria Lalancette",
+ "amber ga iels": {
+  "display": "Amber Ga[?]iels",
   "forms": [
-   "Victoria Lalancette"
+   "Amber Ga[?]iels"
   ],
   "appearances": [
    {
@@ -28031,7 +28202,7 @@
     "group": "Nature Trip",
     "role": "Member",
     "image": "nature-trip-2003.jpg",
-    "as_written": "Victoria Lalancette"
+    "as_written": "Amber Ga[?]iels"
    }
   ],
   "years": [
@@ -28040,10 +28211,10 @@
   "span": 0,
   "initial_only": false
  },
- "zacharie zanitrizos": {
-  "display": "Zacharie Zanitrizos",
+ "victoria laliberte": {
+  "display": "Victoria Laliberte",
   "forms": [
-   "Zacharie Zanitrizos"
+   "Victoria Laliberte"
   ],
   "appearances": [
    {
@@ -28051,7 +28222,27 @@
     "group": "Nature Trip",
     "role": "Member",
     "image": "nature-trip-2003.jpg",
-    "as_written": "Zacharie Zanitrizos"
+    "as_written": "Victoria Laliberte"
+   }
+  ],
+  "years": [
+   2003
+  ],
+  "span": 0,
+  "initial_only": false
+ },
+ "zacharie antrizos": {
+  "display": "Zacharie [?]antrizos",
+  "forms": [
+   "Zacharie [?]antrizos"
+  ],
+  "appearances": [
+   {
+    "year": 2003,
+    "group": "Nature Trip",
+    "role": "Member",
+    "image": "nature-trip-2003.jpg",
+    "as_written": "Zacharie [?]antrizos"
    }
   ],
   "years": [
@@ -28360,10 +28551,10 @@
   "span": 0,
   "initial_only": true
  },
- "matt": {
-  "display": "Matt",
+ "matt link": {
+  "display": "Matt Link",
   "forms": [
-   "Matt"
+   "Matt Link"
   ],
   "appearances": [
    {
@@ -28371,14 +28562,14 @@
     "group": "Rock Tent",
     "role": "Member",
     "image": "rock-tent-2008.jpg",
-    "as_written": "Matt"
+    "as_written": "Matt Link"
    }
   ],
   "years": [
    2008
   ],
   "span": 0,
-  "initial_only": true
+  "initial_only": false
  },
  "felix": {
   "display": "Felix",
@@ -28400,10 +28591,10 @@
   "span": 0,
   "initial_only": true
  },
- "simon lei-ran": {
-  "display": "Simon Lei-Ran",
+ "simon lefran": {
+  "display": "Simon Lefran[?]",
   "forms": [
-   "Simon Lei-Ran"
+   "Simon Lefran[?]"
   ],
   "appearances": [
    {
@@ -28411,7 +28602,7 @@
     "group": "Rock Tent",
     "role": "Member",
     "image": "rock-tent-2008.jpg",
-    "as_written": "Simon Lei-Ran"
+    "as_written": "Simon Lefran[?]"
    }
   ],
   "years": [
@@ -28432,26 +28623,6 @@
     "role": "Member",
     "image": "rock-tent-2008.jpg",
     "as_written": "Justin"
-   }
-  ],
-  "years": [
-   2008
-  ],
-  "span": 0,
-  "initial_only": true
- },
- "benni": {
-  "display": "Benni",
-  "forms": [
-   "Benni"
-  ],
-  "appearances": [
-   {
-    "year": 2008,
-    "group": "Rock Tent",
-    "role": "Member",
-    "image": "rock-tent-2008.jpg",
-    "as_written": "Benni"
    }
   ],
   "years": [
@@ -28500,10 +28671,10 @@
   "span": 0,
   "initial_only": true
  },
- "charles-antoine prowerscher": {
-  "display": "Charles-Antoine Prowerscher",
+ "charles-antoine provencher": {
+  "display": "Charles-Antoine Provencher",
   "forms": [
-   "Charles-Antoine Prowerscher"
+   "Charles-Antoine Provencher"
   ],
   "appearances": [
    {
@@ -28511,7 +28682,7 @@
     "group": "Rock Tent",
     "role": "Member",
     "image": "rock-tent-2008-2.jpg",
-    "as_written": "Charles-Antoine Prowerscher"
+    "as_written": "Charles-Antoine Provencher"
    }
   ],
   "years": [
@@ -28580,10 +28751,10 @@
   "span": 0,
   "initial_only": true
  },
- "nick mikat": {
-  "display": "Nick Mikat",
+ "nick millot": {
+  "display": "Nick Millot",
   "forms": [
-   "Nick Mikat"
+   "Nick Millot"
   ],
   "appearances": [
    {
@@ -28591,7 +28762,7 @@
     "group": "Rock Tent",
     "role": "Member",
     "image": "rock-tent-2008-2.jpg",
-    "as_written": "Nick Mikat"
+    "as_written": "Nick Millot"
    }
   ],
   "years": [
@@ -28747,26 +28918,6 @@
   "span": 0,
   "initial_only": false
  },
- "zander smith": {
-  "display": "Zander Smith",
-  "forms": [
-   "Zander Smith"
-  ],
-  "appearances": [
-   {
-    "year": 2007,
-    "group": "Senior Boys",
-    "role": "Member",
-    "image": "senior-boys-staff-2007.jpg",
-    "as_written": "Zander Smith"
-   }
-  ],
-  "years": [
-   2007
-  ],
-  "span": 0,
-  "initial_only": false
- },
  "bex finnigan reisler": {
   "display": "Bex Finnigan Reisler",
   "forms": [
@@ -28807,10 +28958,10 @@
   "span": 0,
   "initial_only": false
  },
- "nichelle mosier": {
-  "display": "Nichelle Mosier",
+ "michelle mosier": {
+  "display": "Michelle Mosier",
   "forms": [
-   "Nichelle Mosier"
+   "Michelle Mosier"
   ],
   "appearances": [
    {
@@ -28818,7 +28969,7 @@
     "group": "Staff",
     "role": "Staff",
     "image": "senior-girl-staff-2008.jpg",
-    "as_written": "Nichelle Mosier"
+    "as_written": "Michelle Mosier"
    }
   ],
   "years": [
@@ -29203,10 +29354,10 @@
   "span": 0,
   "initial_only": false
  },
- "levy gorobeau": {
-  "display": "Levy Gorobeau",
+ "levy corobow": {
+  "display": "Levy Corobow",
   "forms": [
-   "Levy Gorobeau"
+   "Levy Corobow"
   ],
   "appearances": [
    {
@@ -29214,7 +29365,7 @@
     "group": null,
     "role": "Camper",
     "image": "senior-boys-trip-2007.jpg",
-    "as_written": "Levy Gorobeau"
+    "as_written": "Levy Corobow"
    }
   ],
   "years": [
@@ -29223,10 +29374,10 @@
   "span": 0,
   "initial_only": false
  },
- "jeff gal": {
-  "display": "Jeff Gal",
+ "jeff gall": {
+  "display": "Jeff Gall",
   "forms": [
-   "Jeff Gal"
+   "Jeff Gall"
   ],
   "appearances": [
    {
@@ -29234,7 +29385,7 @@
     "group": null,
     "role": "Camper",
     "image": "senior-boys-trip-2007.jpg",
-    "as_written": "Jeff Gal"
+    "as_written": "Jeff Gall"
    }
   ],
   "years": [
@@ -29243,10 +29394,10 @@
   "span": 0,
   "initial_only": false
  },
- "amaury houviez": {
-  "display": "Amaury Houviez",
+ "amaury hauviez": {
+  "display": "Amaury Hauviez",
   "forms": [
-   "Amaury Houviez"
+   "Amaury Hauviez"
   ],
   "appearances": [
    {
@@ -29254,7 +29405,7 @@
     "group": null,
     "role": "Camper",
     "image": "senior-boys-trip-2007.jpg",
-    "as_written": "Amaury Houviez"
+    "as_written": "Amaury Hauviez"
    }
   ],
   "years": [
@@ -29323,10 +29474,10 @@
   "span": 0,
   "initial_only": false
  },
- "jay-pra c ike": {
-  "display": "Jay-Pra C[?]ike",
+ "jay pra chke": {
+  "display": "Jay Pra[?]chke",
   "forms": [
-   "Jay-Pra C[?]ike"
+   "Jay Pra[?]chke"
   ],
   "appearances": [
    {
@@ -29334,7 +29485,7 @@
     "group": null,
     "role": "Camper",
     "image": "senior-boys-trip-2007.jpg",
-    "as_written": "Jay-Pra C[?]ike"
+    "as_written": "Jay Pra[?]chke"
    }
   ],
   "years": [
@@ -29343,10 +29494,10 @@
   "span": 0,
   "initial_only": false
  },
- "tristan antrobi-branchi": {
-  "display": "Tristan Antrobi-Branchi",
+ "tristan anterol-branch": {
+  "display": "Tristan Anterol-Branch",
   "forms": [
-   "Tristan Antrobi-Branchi"
+   "Tristan Anterol-Branch"
   ],
   "appearances": [
    {
@@ -29354,27 +29505,7 @@
     "group": null,
     "role": "Camper",
     "image": "senior-boys-trip-2007.jpg",
-    "as_written": "Tristan Antrobi-Branchi"
-   }
-  ],
-  "years": [
-   2007
-  ],
-  "span": 0,
-  "initial_only": false
- },
- "adrian boyle": {
-  "display": "Adrian Boyle",
-  "forms": [
-   "Adrian Boyle"
-  ],
-  "appearances": [
-   {
-    "year": 2007,
-    "group": null,
-    "role": "Camper",
-    "image": "senior-boys-trip-2007.jpg",
-    "as_written": "Adrian Boyle"
+    "as_written": "Tristan Anterol-Branch"
    }
   ],
   "years": [
@@ -29423,10 +29554,10 @@
   "span": 0,
   "initial_only": false
  },
- "clyde scott-jou": {
-  "display": "Clyde Scott-Jou",
+ "clyde scott-le": {
+  "display": "Clyde Scott-Le[?]",
   "forms": [
-   "Clyde Scott-Jou"
+   "Clyde Scott-Le[?]"
   ],
   "appearances": [
    {
@@ -29434,7 +29565,7 @@
     "group": null,
     "role": "Camper",
     "image": "senior-boys-trip-2007.jpg",
-    "as_written": "Clyde Scott-Jou"
+    "as_written": "Clyde Scott-Le[?]"
    }
   ],
   "years": [
@@ -29784,10 +29915,10 @@
   "span": 0,
   "initial_only": false
  },
- "m de roquefeuil": {
-  "display": "M[?] de Roquefeuil",
+ "mp de roquefeuil": {
+  "display": "MP de Roquefeuil",
   "forms": [
-   "M[?] de Roquefeuil"
+   "MP de Roquefeuil"
   ],
   "appearances": [
    {
@@ -29795,7 +29926,7 @@
     "group": "Talahassee",
     "role": "Camper",
     "image": "talahassee-2009.jpg",
-    "as_written": "M[?] de Roquefeuil"
+    "as_written": "MP de Roquefeuil"
    }
   ],
   "years": [
@@ -30184,10 +30315,10 @@
   "span": 0,
   "initial_only": false
  },
- "fabrice sense": {
-  "display": "Fabrice Sense",
+ "fabrice seux": {
+  "display": "Fabrice Seux",
   "forms": [
-   "Fabrice Sense"
+   "Fabrice Seux"
   ],
   "appearances": [
    {
@@ -30195,7 +30326,7 @@
     "group": "Voyageurs",
     "role": "Member",
     "image": "voyageurs-1998-2.jpg",
-    "as_written": "Fabrice Sense"
+    "as_written": "Fabrice Seux"
    }
   ],
   "years": [
@@ -30284,6 +30415,26 @@
   "span": 0,
   "initial_only": true
  },
+ "leiza": {
+  "display": "Leiza",
+  "forms": [
+   "Leiza"
+  ],
+  "appearances": [
+   {
+    "year": 1998,
+    "group": "Voyageurs",
+    "role": "Member",
+    "image": "voyageurs-1998-2.jpg",
+    "as_written": "Leiza"
+   }
+  ],
+  "years": [
+   1998
+  ],
+  "span": 0,
+  "initial_only": true
+ },
  "nadia": {
   "display": "Nadia",
   "forms": [
@@ -30343,26 +30494,6 @@
     "role": "Camper",
     "image": "voyageurs-2010.jpg",
     "as_written": "Belen Azofra"
-   }
-  ],
-  "years": [
-   2010
-  ],
-  "span": 0,
-  "initial_only": false
- },
- "emily fleisler": {
-  "display": "Emily Fleisler",
-  "forms": [
-   "Emily Fleisler"
-  ],
-  "appearances": [
-   {
-    "year": 2010,
-    "group": "Voyageurs",
-    "role": "Camper",
-    "image": "voyageurs-2010.jpg",
-    "as_written": "Emily Fleisler"
    }
   ],
   "years": [
@@ -30659,10 +30790,10 @@
   "span": 2,
   "initial_only": false
  },
- "charlie maroon": {
-  "display": "Charlie Maroon",
+ "charlie madon": {
+  "display": "Charlie Madon",
   "forms": [
-   "Charlie Maroon"
+   "Charlie Madon"
   ],
   "appearances": [
    {
@@ -30670,7 +30801,7 @@
     "group": "Voyageurs",
     "role": "Counsellor",
     "image": "c-de-bs-staff-2006.jpg",
-    "as_written": "Charlie Maroon"
+    "as_written": "Charlie Madon"
    }
   ],
   "years": [
@@ -30700,9 +30831,9 @@
   "initial_only": false
  },
  "matt forrester": {
-  "display": "Matt Forrester (SM)",
+  "display": "Matt Forrester (4th)",
   "forms": [
-   "Matt Forrester (SM)"
+   "Matt Forrester (4th)"
   ],
   "appearances": [
    {
@@ -30710,7 +30841,7 @@
     "group": "Voyageurs",
     "role": "Counsellor",
     "image": "c-de-bs-staff-2006.jpg",
-    "as_written": "Matt Forrester (SM)"
+    "as_written": "Matt Forrester (4th)"
    }
   ],
   "years": [
@@ -30846,26 +30977,6 @@
   "span": 0,
   "initial_only": false
  },
- "ben beland": {
-  "display": "Ben Beland",
-  "forms": [
-   "Ben Beland"
-  ],
-  "appearances": [
-   {
-    "year": 2009,
-    "group": "JC",
-    "role": "JC",
-    "image": "junior-counsellors-2009.jpg",
-    "as_written": "Ben Beland"
-   }
-  ],
-  "years": [
-   2009
-  ],
-  "span": 0,
-  "initial_only": false
- },
  "chloe nagels": {
   "display": "Chloe Nagels",
   "forms": [
@@ -30906,10 +31017,10 @@
   "span": 0,
   "initial_only": true
  },
- "evan hayward": {
-  "display": "Evan Hayward",
+ "evan hallward": {
+  "display": "Evan Hallward",
   "forms": [
-   "Evan Hayward"
+   "Evan Hallward"
   ],
   "appearances": [
    {
@@ -30917,7 +31028,7 @@
     "group": "JC",
     "role": "JC",
     "image": "junior-counsellors-2009.jpg",
-    "as_written": "Evan Hayward"
+    "as_written": "Evan Hallward"
    }
   ],
   "years": [
@@ -30994,10 +31105,10 @@
   "span": 0,
   "initial_only": false
  },
- "alexa zorins": {
-  "display": "Alexa Zorins",
+ "alexa zarins": {
+  "display": "Alexa Zarins",
   "forms": [
-   "Alexa Zorins"
+   "Alexa Zarins"
   ],
   "appearances": [
    {
@@ -31005,7 +31116,7 @@
     "group": "JC",
     "role": "JC",
     "image": "junior-counsellors-2009.jpg",
-    "as_written": "Alexa Zorins"
+    "as_written": "Alexa Zarins"
    }
   ],
   "years": [
@@ -31134,10 +31245,10 @@
   "span": 0,
   "initial_only": true
  },
- "sabri g-b": {
-  "display": "Sabri G-B",
+ "sybil g-b": {
+  "display": "Sybil G-B",
   "forms": [
-   "Sabri G-B"
+   "Sybil G-B"
   ],
   "appearances": [
    {
@@ -31145,7 +31256,7 @@
     "group": "Pink Flamingo",
     "role": "Member",
     "image": "pink-flamingo-trip-2007.jpg",
-    "as_written": "Sabri G-B"
+    "as_written": "Sybil G-B"
    }
   ],
   "years": [
@@ -31214,10 +31325,10 @@
   "span": 0,
   "initial_only": true
  },
- "gitrick": {
-  "display": "Gitrick",
+ "gigi g": {
+  "display": "Gigi G.",
   "forms": [
-   "Gitrick"
+   "Gigi G."
   ],
   "appearances": [
    {
@@ -31225,7 +31336,7 @@
     "group": "Pink Flamingo",
     "role": "Member",
     "image": "pink-flamingo-trip-2007.jpg",
-    "as_written": "Gitrick"
+    "as_written": "Gigi G."
    }
   ],
   "years": [
@@ -31234,10 +31345,10 @@
   "span": 0,
   "initial_only": true
  },
- "gladys k": {
-  "display": "Gladys K.",
+ "olivia k": {
+  "display": "Olivia. K",
   "forms": [
-   "Gladys K."
+   "Olivia. K"
   ],
   "appearances": [
    {
@@ -31245,27 +31356,7 @@
     "group": "Pink Flamingo",
     "role": "Member",
     "image": "pink-flamingo-trip-2007.jpg",
-    "as_written": "Gladys K."
-   }
-  ],
-  "years": [
-   2007
-  ],
-  "span": 0,
-  "initial_only": true
- },
- "valerie": {
-  "display": "Valerie",
-  "forms": [
-   "Valerie"
-  ],
-  "appearances": [
-   {
-    "year": 2007,
-    "group": "Pink Flamingo",
-    "role": "Member",
-    "image": "pink-flamingo-trip-2007.jpg",
-    "as_written": "Valerie"
+    "as_written": "Olivia. K"
    }
   ],
   "years": [
@@ -31334,10 +31425,10 @@
   "span": 0,
   "initial_only": true
  },
- "daniel l": {
-  "display": "Daniel L.",
+ "dani l": {
+  "display": "Dani L.",
   "forms": [
-   "Daniel L."
+   "Dani L."
   ],
   "appearances": [
    {
@@ -31345,7 +31436,7 @@
     "group": "Pink Flamingo",
     "role": "Member",
     "image": "pink-flamingo-trip-2007.jpg",
-    "as_written": "Daniel L."
+    "as_written": "Dani L."
    }
   ],
   "years": [

@@ -6158,7 +6158,7 @@
       "type": "RESEARCH",
       "weight": 8,
       "status": "pending",
-      "description": "WHICH Y.M.C.A. CAMP DID F.M. VAN WAGNER DIRECT, 1920-1924 (f_5882)? Work first from what is on disk: the 1920 season in the annual reports and Year Book rosters, and the men's camp Otoreke's leadership 1920-1923. Then Springfield College alumni notes for the class of 1920, the Gazette obituary of 9 July 1989 (paywalled), and the Van Wagner papers at Trent. NARROWED 2026-12-22 (f_5885): neither Montreal camp in 1920, and not Kanawana's director in 1921-24. Next on disk: who ran Otoreke in 1921, 1922 and 1924.",
+      "description": "WHICH Y.M.C.A. CAMP DID F.M. VAN WAGNER DIRECT, 1920-1924 (f_5882)? Work first from what is on disk: the 1920 season in the annual reports and Year Book rosters, and the men's camp Otoreke's leadership 1920-1923. Then Springfield College alumni notes for the class of 1920, the Gazette obituary of 9 July 1989 (paywalled), and the Van Wagner papers at Trent. NARROWED 2026-12-22 (f_5885): neither Montreal camp in 1920, and not Kanawana's director in 1921-24. Next on disk: who ran Otoreke in 1921, 1922 and 1924. ON-DISK PART DONE 2026-12-22 (f_5892): the printed reports name no Otoreke leader for 1921, 1922 or 1924. What is left is off disk: Springfield College alumni notes, the Gazette obituary, the Trent papers.",
       "created": "2026-12-22",
       "blocked_on": null
     },
@@ -6167,10 +6167,11 @@
       "rank": 507,
       "type": "VERIFY",
       "weight": 7,
-      "status": "pending",
+      "status": "completed",
       "description": "RE-READ THE 'STAFF OF 1990' BOARD FROM ENLARGEMENTS. Two of its low-confidence names were settled on 2026-12-22 and both mattered. Others look wrong at the same size: 'Elridge' may be Elvidge, 'Jill Gardner' Gamberg, 'Charles Mayer' Mayor, 'Marosziuk' Moroziuk, 'Zosia Enriquez' Zina or Zoina, 'Liane Dickinson' a surname in S. Then test the other large staff boards the same way.",
       "created": "2026-12-22",
-      "blocked_on": null
+      "blocked_on": null,
+      "result": "62 boards re-read, 43 corrected; see f_5888 to f_5891. Remainder is p_510."
     },
     {
       "priority_id": "p_508",
@@ -6191,6 +6192,16 @@
       "description": "FIND DAVID O'DONNELL'S McMASTER PAPER ON KANAWANA, WINTER 1978-79 (f_5887). Ask the alumni network first; an undergraduate paper is unlikely to be catalogued.",
       "created": "2026-12-22",
       "blocked_on": "operator"
+    },
+    {
+      "priority_id": "p_510",
+      "rank": 510,
+      "type": "VERIFY",
+      "weight": 5,
+      "status": "pending",
+      "description": "RE-READ THE SMALLER PLAQUES. The 89 boards not in the 2026-12-22 pass (f_5888) still carry readings made at thumbnail size. Read blind from 5-8x crops, then compare. New photographs would help most on malibu-trip-2001.jpg (right-hand list), rock-tent-2008-2.jpg and lit-2008.jpg (both partly hidden by a pole).",
+      "created": "2026-12-22",
+      "blocked_on": null
     }
   ],
   "queue_ordering": {

@@ -1,7 +1,7 @@
 # The Order of the Knights of Kanawana
 
 *Status: R3-verified | Sources: 5*
-*Last Updated: 2026-09-02*
+*Last Updated: 2026-12-22*
 
 ## Overview
 
@@ -19,7 +19,7 @@ Each entry is given as the board paints it. The right-hand column records where 
 |---|---|---|
 | 1980 | Sir Denys Lawrence | Staff of '79; Order of Owens 1977 |
 | 1980 | Lady Lindsay Kertland | Canoe staff 1983; CIT 1985 |
-| 1980 | Sir Elias Furdon | — |
+| 1980 | Sir Elias Purdon | — |
 | 1980 | Lady Avril Chaplain | — |
 | 1981 | Sir Mark Gillett | — |
 | 1981 | Sir Jonathan Shrier | — |
@@ -27,19 +27,19 @@ Each entry is given as the board paints it. The right-hand column records where 
 | 1982 | Sir Craig Gillett | Members of the Pig Pen, 1982 |
 | 1982 | Sir Dave Paltiel | *(a David Paltiel is a CIT in 1975 — see Open Questions)* |
 | 1987 | Sir Eyal Artzy | — |
-| 1987 | Sir Micheal Zeitzer | *(probably the Mike Zeltzer of the 1982 Senior Boys trip)* |
-| 1988 | Sir Misha Artzy | *(probably the Misha Artsy of the Staff of 1990)* |
-| 1992 | Sir Adrian Di Giovanni | CIT 1993 |
+| 1987 | Sir Micheal Zeltzer | *(probably the Mike Zeltzer of the 1982 Senior Boys trip)* |
+| 1988 | Sir Misha Artzy | Staff of 1990 |
+| 1992 | Sir Adrian Di Giovanni | CIT 1993; Staff 97 |
 | 1992 | Lady Susan Gamberg | CIT 1993 |
 | 1992 | Sir Andrew Henle | CIT 1993 |
 | 1992 | Sir Ryan Harbinson | CIT 1993 |
-| 1993 | Sir Matthew Chown | *(a Dave Chown is a Ranger in 1956)* |
+| 1993 | Sir Matthew Glynn | — |
 | 1993 | Lady Lauren Katz | — |
 | 1994 | Sir Alexander Aylett | *(the Alex Aylett of CIT 1995)* |
 | 1994 | Sir Daniel Sokoloff | — |
 | 1994 | Sir Christian Eichler | — |
 | 1998 | Sir Josh Usheroff | Staff 02 |
-| 1999 | Sir Conor Ohiel | *(probably the Connor O'Neil of CIT 2000)* |
+| 1999 | Sir Conor O'niel | *(probably the Conor O'Neil of CIT 2000)* |
 | 2002 | Lady Ali Olshefsky | Rangers 2002; **Pip Alumni Award 2025** |
 | 2002 | Sir Ian Braide | Rangers 2002; Senior Boys 2007 |
 | 2002 | Lady Caroline Poole | *"Last Trip of 2000" board; reading resolved 2026-09-05*^5 |
@@ -53,7 +53,7 @@ Each entry is given as the board paints it. The right-hand column records where 
 
 **Women were knighted from the first year.** Two of the four inaugural 1980 knights are Ladies — Lindsay Kertland and Avril Chaplain — and six of the twenty-nine overall. The charter's language is gender-inclusive from the outset ("Ladies and Knights of the Land"), and unlike some of the camp's other honours this one appears never to have had a men-only phase. Coeducation had been camp policy for about a decade by then; see [[history/coeducation-gender|Coeducation and Gender at Kanawana]].
 
-**Knighthood sat early on the camp's career ladder, not at the end of it — with one clear exception.** Eight of the twenty-nine knights appear on some other board, and the order of their credits is the evidence. Susan Gamberg, Andrew Henle and Ryan Harbinson were all knighted in 1992 and are CITs on the 1993 plaque; Dylan O'Brien is on a 2008 section board and knighted in 2009; Josh Usheroff was knighted in 1998 and is on the Staff 02 plaque. Five of the eight were knighted *before* the credit that follows, which is what an early rung looks like. The exception is **Denys Lawrence**, on the Staff of '79 board the year before his 1980 investiture — knighted as staff, not as a camper. **Lindsay Kertland** and **Ian Braide** fit neither pattern cleanly: Kertland's credits run Knight 1980, canoe-staff paddle 1983, CIT 1985, and Braide's run Rangers 2002 to Senior Boys 2007, both of which put a junior credit *after* a senior one. Those two are flagged in [[people/multi-year-index|the multi-year index]] as cases where the board labels may be misleading or where two people share a name. So the roll is consistent with an early rung for most of the knights it can be checked against — eight is a small sample, and one of the eight points the other way.
+**Knighthood sat early on the camp's career ladder, not at the end of it — with one clear exception.** At least ten of the twenty-nine knights appear on some other board, and the order of their credits is the evidence. Susan Gamberg, Andrew Henle and Ryan Harbinson were all knighted in 1992 and are CITs on the 1993 plaque; Dylan O'Brien is on a 2008 section board and knighted in 2009; Josh Usheroff was knighted in 1998 and is on the Staff 02 plaque. Adrian Di Giovanni was knighted in 1992, was a CIT in 1993 and is on the Staff 97 board, and Misha Artzy was knighted in 1988 and is on the Staff of 1990 board [f_5890]. Seven of these were knighted *before* the credit that follows, which is what an early rung looks like. The exception is **Denys Lawrence**, on the Staff of '79 board the year before his 1980 investiture — knighted as staff, not as a camper. **Lindsay Kertland** and **Ian Braide** fit neither pattern cleanly: Kertland's credits run Knight 1980, canoe-staff paddle 1983, CIT 1985, and Braide's run Rangers 2002 to Senior Boys 2007, both of which put a junior credit *after* a senior one. Those two are flagged in [[people/multi-year-index|the multi-year index]] as cases where the board labels may be misleading or where two people share a name. So the roll is consistent with an early rung for most of the knights it can be checked against — eight is a small sample, and one of the eight points the other way.
 
 **The roll now has one traceable outcome, and it is the only one.** **Lady Ali Olshefsky**, knighted in 2002 and named on the Rangers 2002 board the same season, received Camp Kanawana's [[traditions/pip-alumni-award|Pip Alumni Award]] in 2025 — identified from YMCA Quebec's 2026 news release for the following year's award.^5 Checked name by name, hers is the **only** overlap between these twenty-nine knights and the sixteen known Pip recipients [f_4818]. The two honours measure opposite things: knighthood is for mastery *inside* the camp, awarded to a camper; the Pip is for what an alumnus did *afterwards* in the wider world. Twenty-three years separate them in her case. Nothing else in this project follows a knight past the gate, so this is the first evidence of any kind about what the order's honorands went on to do — a sample of one, which is worth stating plainly rather than dressing up as a pattern.
 

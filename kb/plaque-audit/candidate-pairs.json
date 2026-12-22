@@ -44,29 +44,6 @@
   "reason": "no board carries both spellings; nothing here decides it"
  },
  {
-  "a": "Albie Smith",
-  "b": "Allie Smith",
-  "why": "same surname; given names differ by one letter",
-  "low_conf_hint": "",
-  "attested_hint": "",
-  "a_years": [
-   2002
-  ],
-  "b_years": [
-   2000
-  ],
-  "a_boards": [
-   "staff-2002.jpg"
-  ],
-  "b_boards": [
-   "cit-2000.jpg",
-   "dsc-0587.jpg"
-  ],
-  "shared_boards": [],
-  "verdict": "open",
-  "reason": "no board carries both spellings; nothing here decides it"
- },
- {
   "a": "Alex Aylett",
   "b": "Sir Alexander Aylett",
   "why": "same surname; given names are the same name",
@@ -179,33 +156,11 @@
   "reason": "no board carries both spellings; nothing here decides it"
  },
  {
-  "a": "Ben Beland",
-  "b": "Ben Seland",
-  "why": "same given name; surnames differ by one letter",
-  "low_conf_hint": "",
-  "attested_hint": "",
-  "a_years": [
-   2009
-  ],
-  "b_years": [
-   2008
-  ],
-  "a_boards": [
-   "junior-counsellors-2009.jpg"
-  ],
-  "b_boards": [
-   "lit-2008.jpg"
-  ],
-  "shared_boards": [],
-  "verdict": "open",
-  "reason": "no board carries both spellings; nothing here decides it"
- },
- {
   "a": "Bumpy Warren",
   "b": "Buppy Warren",
   "why": "same surname; given names differ by one letter",
   "low_conf_hint": "",
-  "attested_hint": "\"Buppy Warren\" is attested 2 time(s) elsewhere in the KB or wiki; \"Bumpy Warren\" appears nowhere else",
+  "attested_hint": "\"Buppy Warren\" is attested 3 time(s) elsewhere in the KB or wiki; \"Bumpy Warren\" appears nowhere else",
   "a_years": [
    1964
   ],
@@ -267,28 +222,6 @@
   "reason": "no board carries both spellings; nothing here decides it"
  },
  {
-  "a": "Daniel Van Gelder",
-  "b": "Danny Van Gelder",
-  "why": "same surname; given names are the same name",
-  "low_conf_hint": "",
-  "attested_hint": "",
-  "a_years": [
-   1997
-  ],
-  "b_years": [
-   2002
-  ],
-  "a_boards": [
-   "staff-1997.jpg"
-  ],
-  "b_boards": [
-   "staff-2002.jpg"
-  ],
-  "shared_boards": [],
-  "verdict": "open",
-  "reason": "no board carries both spellings; nothing here decides it"
- },
- {
   "a": "Dave Leduc",
   "b": "David Leduc",
   "why": "same surname; given names are the same name",
@@ -311,22 +244,22 @@
   "reason": "no board carries both spellings; nothing here decides it"
  },
  {
-  "a": "Elissa Sukosd",
-  "b": "Melissa Sukosd",
+  "a": "Derrek Nador",
+  "b": "Derryk Nador",
   "why": "same surname; given names differ by one letter",
-  "low_conf_hint": "",
+  "low_conf_hint": "the audit flagged \"Derrek Nador\" as an uncertain reading and did not flag \"Derryk Nador\"",
   "attested_hint": "",
   "a_years": [
-   2003
-  ],
-  "b_years": [
    2007
   ],
+  "b_years": [
+   2008
+  ],
   "a_boards": [
-   "nature-trip-2003.jpg"
+   "senior-boys-staff-2007.jpg"
   ],
   "b_boards": [
-   "jc-girls-2007.jpg"
+   "adventurer-boys-2008.jpg"
   ],
   "shared_boards": [],
   "verdict": "open",
@@ -349,6 +282,28 @@
   ],
   "b_boards": [
    "explorer-girls-2008.jpg"
+  ],
+  "shared_boards": [],
+  "verdict": "open",
+  "reason": "no board carries both spellings; nothing here decides it"
+ },
+ {
+  "a": "Erin Mackenzie",
+  "b": "Erin McKenzie",
+  "why": "same given name; surnames differ by one letter",
+  "low_conf_hint": "the audit flagged \"Erin Mackenzie\" as an uncertain reading and did not flag \"Erin McKenzie\"",
+  "attested_hint": "\"Erin McKenzie\" is attested 2 time(s) elsewhere in the KB or wiki; \"Erin Mackenzie\" appears nowhere else",
+  "a_years": [
+   1997
+  ],
+  "b_years": [
+   1995
+  ],
+  "a_boards": [
+   "staff-1997.jpg"
+  ],
+  "b_boards": [
+   "cit-1995.jpg"
   ],
   "shared_boards": [],
   "verdict": "open",
@@ -441,8 +396,8 @@
   "reason": "no board carries both spellings; nothing here decides it"
  },
  {
-  "a": "Kaya Sabourin",
-  "b": "Kayla Sabourin",
+  "a": "Kirstin Coughlin",
+  "b": "Kyrstin Coughlin",
   "why": "same surname; given names differ by one letter",
   "low_conf_hint": "",
   "attested_hint": "",
@@ -450,36 +405,15 @@
    2007
   ],
   "b_years": [
+   2007,
    2008
   ],
   "a_boards": [
-   "swaziland-tent-2007.jpg"
+   "basin-2007.jpg"
   ],
   "b_boards": [
-   "adventurer-girls-2008.jpg",
+   "basin-2007-2.jpg",
    "basin-i-bridge-t-bridge-2008.jpg"
-  ],
-  "shared_boards": [],
-  "verdict": "open",
-  "reason": "no board carries both spellings; nothing here decides it"
- },
- {
-  "a": "Kirk Shannon",
-  "b": "Kurk Shannon",
-  "why": "same surname; given names differ by one letter",
-  "low_conf_hint": "",
-  "attested_hint": "",
-  "a_years": [
-   1996
-  ],
-  "b_years": [
-   1997
-  ],
-  "a_boards": [
-   "cit-1996-2.jpg"
-  ],
-  "b_boards": [
-   "staff-1997.jpg"
   ],
   "shared_boards": [],
   "verdict": "open",
@@ -539,13 +473,15 @@
    2008
   ],
   "b_years": [
+   2003,
    2007
   ],
   "a_boards": [
    "senior-girl-staff-2008.jpg"
   ],
   "b_boards": [
-   "jc-girls-2007.jpg"
+   "jc-girls-2007.jpg",
+   "nature-trip-2003.jpg"
   ],
   "shared_boards": [],
   "verdict": "open",
@@ -590,75 +526,6 @@
   ],
   "b_boards": [
    "cit-1997.jpg"
-  ],
-  "shared_boards": [],
-  "verdict": "open",
-  "reason": "no board carries both spellings; nothing here decides it"
- },
- {
-  "a": "Misha Artsy",
-  "b": "Sir Misha Artzy",
-  "why": "same given name; surnames differ by one letter",
-  "low_conf_hint": "",
-  "attested_hint": "",
-  "a_years": [
-   1990
-  ],
-  "b_years": [
-   1988
-  ],
-  "a_boards": [
-   "staff-1990.jpg"
-  ],
-  "b_boards": [
-   "knights-of-kanawana.jpg"
-  ],
-  "shared_boards": [],
-  "verdict": "open",
-  "reason": "no board carries both spellings; nothing here decides it"
- },
- {
-  "a": "Niki Bohbot",
-  "b": "Nikki Bohbot",
-  "why": "same surname; given names differ by one letter",
-  "low_conf_hint": "the audit flagged \"Nikki Bohbot\" as an uncertain reading and did not flag \"Niki Bohbot\"",
-  "attested_hint": "",
-  "a_years": [
-   2007,
-   2008
-  ],
-  "b_years": [
-   2007
-  ],
-  "a_boards": [
-   "adventurer-girls-2008.jpg",
-   "basin-i-bridge-t-bridge-2008.jpg",
-   "swaziland-tent-2007.jpg"
-  ],
-  "b_boards": [
-   "basin-2007-2.jpg"
-  ],
-  "shared_boards": [],
-  "verdict": "open",
-  "reason": "no board carries both spellings; nothing here decides it"
- },
- {
-  "a": "Razz Fraficelli",
-  "b": "Razz Fraticelli",
-  "why": "same surname; given names differ by one letter",
-  "low_conf_hint": "",
-  "attested_hint": "",
-  "a_years": [
-   2007
-  ],
-  "b_years": [
-   2007
-  ],
-  "a_boards": [
-   "jc-girls-2007.jpg"
-  ],
-  "b_boards": [
-   "swaziland-tent-2007.jpg"
   ],
   "shared_boards": [],
   "verdict": "open",
@@ -710,88 +577,22 @@
   "reason": "no board carries both spellings; nothing here decides it"
  },
  {
-  "a": "Sarah Knoll",
-  "b": "Sarah Kroll",
+  "a": "Sarah Berger",
+  "b": "Sarah Burger",
   "why": "same given name; surnames differ by one letter",
-  "low_conf_hint": "",
+  "low_conf_hint": "the audit flagged \"Sarah Burger\" as an uncertain reading and did not flag \"Sarah Berger\"",
   "attested_hint": "",
-  "a_years": [],
-  "b_years": [
-   1997
-  ],
-  "a_boards": [
-   "dsc-0679.jpg"
-  ],
-  "b_boards": [
-   "staff-1997.jpg"
-  ],
-  "shared_boards": [],
-  "verdict": "open",
-  "reason": "no board carries both spellings; nothing here decides it"
- },
- {
-  "a": "Shaun Leggett",
-  "b": "Shawn Leggett",
-  "why": "same surname; given names differ by one letter",
-  "low_conf_hint": "",
-  "attested_hint": "\"Shaun Leggett\" is attested 1 time(s) elsewhere in the KB or wiki; \"Shawn Leggett\" appears nowhere else",
   "a_years": [
-   1984
+   2008
   ],
   "b_years": [
-   1990
+   2007
   ],
   "a_boards": [
-   "cit-1984.jpg"
+   "lit-2008.jpg"
   ],
   "b_boards": [
-   "staff-1990.jpg"
-  ],
-  "shared_boards": [],
-  "verdict": "open",
-  "reason": "no board carries both spellings; nothing here decides it"
- },
- {
-  "a": "Simon Heller",
-  "b": "Simon Hiller",
-  "why": "same given name; surnames differ by one letter",
-  "low_conf_hint": "the audit flagged \"Simon Hiller\" as an uncertain reading and did not flag \"Simon Heller\"",
-  "attested_hint": "\"Simon Heller\" is attested 8 time(s) elsewhere in the KB or wiki; \"Simon Hiller\" appears nowhere else",
-  "a_years": [
-   1993,
-   1995
-  ],
-  "b_years": [
-   1990
-  ],
-  "a_boards": [
-   "cit-1993.jpg",
-   "cit-1995.jpg"
-  ],
-  "b_boards": [
-   "staff-1990.jpg"
-  ],
-  "shared_boards": [],
-  "verdict": "open",
-  "reason": "no board carries both spellings; nothing here decides it"
- },
- {
-  "a": "Sir Adrian Di Giovanni",
-  "b": "Adrian diGiovanni",
-  "why": "same given name; surnames differ by one letter",
-  "low_conf_hint": "",
-  "attested_hint": "\"Sir Adrian Di Giovanni\" is attested 1 time(s) elsewhere in the KB or wiki; \"Adrian diGiovanni\" appears nowhere else",
-  "a_years": [
-   1992
-  ],
-  "b_years": [
-   1993
-  ],
-  "a_boards": [
-   "knights-of-kanawana.jpg"
-  ],
-  "b_boards": [
-   "cit-1993.jpg"
+   "basin-2007-2.jpg"
   ],
   "shared_boards": [],
   "verdict": "open",
@@ -856,6 +657,28 @@
   ],
   "b_boards": [
    "senior-girls-1973.jpg"
+  ],
+  "shared_boards": [],
+  "verdict": "open",
+  "reason": "no board carries both spellings; nothing here decides it"
+ },
+ {
+  "a": "Val Schoof",
+  "b": "Valerie Schoof",
+  "why": "same surname; one given name is a prefix of the other",
+  "low_conf_hint": "the audit flagged \"Val Schoof\" as an uncertain reading and did not flag \"Valerie Schoof\"",
+  "attested_hint": "",
+  "a_years": [
+   1997
+  ],
+  "b_years": [
+   1997
+  ],
+  "a_boards": [
+   "cit-1997.jpg"
+  ],
+  "b_boards": [
+   "coed-trip-1997.jpg"
   ],
   "shared_boards": [],
   "verdict": "open",

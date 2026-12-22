@@ -1,7 +1,7 @@
 # The Plaque Audit
 
 *Status: R3-verified | Sources: 2*
-*Last Updated: 2026-09-02*
+*Last Updated: 2026-12-22*
 
 ## Overview
 
@@ -26,7 +26,15 @@ That raised the obvious question: how many of the other 150 were like this? The 
 | Read in full, not line-compared | 6 |
 | **No fact described the object at all** | **4** |
 
-The worst ratios were on the largest boards, where the loss is greatest: the Staff '97 plaque held three names of roughly one hundred; Staff 1990, five of about 102; Staff 02, six of 94; the Knights of Kanawana honour roll, three of twenty-nine.
+The worst ratios were on the largest boards, where the loss is greatest: the Staff '97 plaque's fact held three names of 83; Staff 1990, five of about 102; Staff 02, six of 94; the Knights of Kanawana honour roll, three of twenty-nine.
+
+## The re-reading of December 2026
+
+The audit found the missing names, but it did not read all of them correctly. On 2026-12-22, 62 of the boards, including every one with ten names or more, were read again from crops enlarged five to eight times. For 55 of them the new reading was written down before the old one was looked at. Forty-three needed changes [f_5888].
+
+The Staff of 1990 board was the worst of the big ones, with 22 of 102 names wrong: "Dickinson" is Schinasi, "Gardner" is Gamberg, "Leilani" is Julian. The Staff '97 board turned out to hold 83 names and not roughly one hundred, and one of the names on the earlier list, "Zoura Lessard", was Louis Lessard read twice [f_5889]. The first reading of the Staff of '79 board had already been checked against a typed staff list [f_2450]. The enlargements reached most of the same corrections without the list, which is the best evidence that the method works.
+
+Readings that are probable and not certain are marked in `kb/plaque-audit/audit.jsonl`. Boards with fewer than ten names have not been re-read, and are queued as p_510.
 
 ## Findings that are not name counts
 
