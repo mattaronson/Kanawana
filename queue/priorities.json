@@ -3689,7 +3689,7 @@
       "assigned_weight": "P1",
       "created_at": "2026-08-25T00:00:00Z",
       "status": "partially_complete",
-      "notes": "2026-08-25: the MANUAL ITSELF is still not found, but the June 1953 article that describes it has now been read IN FULL from the cached corpus and is a substantial digest -- every section itemised (f_2306), plus two findings that stand on their own: a 1953 numbered building inventory with condition grades and a thirty-two-lock master-key conversion (f_2307), and Locke's statement that 'our property WAS surveyed' with a forester's report on '360 acres of forest' (f_2308), which contextualises rather than reopens c_026. The physical manual remains an ask in the p_282 letter."
+      "notes": "2026-08-25: the MANUAL ITSELF is still not found, but the June 1953 article that describes it has now been read IN FULL from the cached corpus and is a substantial digest -- every section itemised (f_2306), plus two findings that stand on their own: a 1953 numbered building inventory with condition grades and a thirty-two-lock master-key conversion (f_2307), and Locke's statement that 'our property WAS surveyed' with a forester's report on '360 acres of forest' (f_2308), which contextualises rather than reopens c_026. The physical manual remains an ask in the p_282 letter. [2026-12-23] The McMorris thesis cites Locke's own 1950 Kanawana report in P145/12B01 (f_6255): ask Concordia for that file by name."
     },
     {
       "priority_id": "p_286",
@@ -3714,8 +3714,8 @@
       "description": "VERIFY the five director drafts (roy-locke, murray-shantz, geoff-anderson, james-h-turner, leo-robitaille) draft -> R3-verified. THREE ITEMS NEED PRIMARY RE-READING RATHER THAN MORE SEARCHING: (1) the 1962 annual report page naming Geoff Anderson -- the OCR is column-interleaved and the Lebanon/Sir George Williams reading must be checked against the scan before it is asserted (f_2303); (2) whether the Roy Locke who was Mayor of Montreal West in 1978 is the YMCA man -- Montreal West council records settle it in one query (f_2301); (3) the 1972-1974 Camping Branch sequence, where Tom Potts and Leo Robitaille are both named for the same post in 1973-74 and The Lookout separately places Potts at the camp for 'part of 72' (f_2305). || [2026-12-23] ALL THREE RE-READING ITEMS DONE from page images: Anderson in Lebanon (f_6249), Locke the mayor (f_4935, and the 1969 appointment f_6251), Potts after Robitaille (f_6252). WHAT REMAINS is the claim-by-claim VERIFY pass that moves the five drafts to R3-verified.",
       "blocking": false,
       "created_at": "2026-08-25T00:00:00Z",
-      "status": "partially_complete",
-      "notes": "Spawned on completing p_254."
+      "status": "completed",
+      "notes": "Spawned on completing p_254. [2026-12-23] Claim-by-claim check done; about 258 claims, five articles to R3-verified."
     },
     {
       "priority_id": "p_288",
