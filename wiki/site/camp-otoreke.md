@@ -1362,9 +1362,10 @@ Elsewhere in the same book, a local verse is fitted into the widely sung "You ca
 
 > You can't go to heaven in an Otoreke boat,
 > 'Cause the goll-darn things don't stay afloat.
-> You can't go to heaven on a pair of skis…
+> You can't go to heaven on a pair of skis,
+> 'Cause you'll swish right by St. Peter's knees.
 
-*A note on proportion.* The songbook runs to 64,000 characters and **five lines of it are about the camp**. The rest is the general repertoire of Canadian community singing in 1941 — "There'll Always Be an England", Kipling's "Mandalay" — and is not extracted here. The book had been in this repo's cache, labelled *skimmed*, cited by nothing.^28
+*A note on proportion.* The songbook holds 93 songs, and **only the camp song and that one couplet about the boats name the camp** [f_6234]. The rest is the general repertoire of Canadian community singing in 1941 — "There'll Always Be an England", Kipling's "Mandalay" — and is listed in full in [[traditions/camp-songs-cheers|Camp Songs and Cheers]]. The book had been in this repo's cache, labelled *skimmed*, cited by nothing.^28
 
 **Otoreke Lodge hosted an interfaith conference in 1963.** A Montreal YMCA news release of 14 June
 1963 announces the "**2nd Annual Conference, Canadian Council of Christians and Jews, at YMCA Otoreke
@@ -1425,7 +1426,7 @@ centre. It is the same kind of use, twenty years earlier, that
 25. YMCA of Montreal, **Annual Report for the year ending 30 April 1902**, section "SUMMER CAMP, ST. AGATHE" [src_ia_ymca_montreal_annual_reports_collection]. The island auction of 26 November 1901, the kitchen and ice-house, and the season's finances. Read 2026-09-06. See [f_4915], [f_4916]; and `c_008` for the island count.
 26. YMCA of Montreal, ***Men of Montreal*: Fifty-Third Annual Report and Summer Camp Number, 1904** [src_ia_ymca_montreal_annual_reports_collection] — the cover halftone and the senior-camp description, pp. 1-3. Read 2026-09-06. See [f_4918], [f_4919], [f_4920], [f_4921]. The cover image is filed at `assets/images/documents/1904-camp-club-house-lake-st-joseph.jpg`, the whole cover beside it.
 27. Paul Larue and Pierre Bélec, *Le Québec en plein air* (Montréal: Québec Amérique, 2016), Internet Archive scan leaf 310 [src_larue_belec_quebec_plein_air_2016]. **One passage plus two stray sentences**, reconstructed 2026-09-06 from eight overlapping Open Library search-inside queries; the book is lending-restricted and has not been read, and the printed page number is unknown. The reconstruction, the queries, and a statement of what is wrong with the passage are cached at `sources/cache/openlibrary-search-inside/2026-09-06-larue-belec-quebec-en-plein-air.txt`. See [f_4939].
-28. Camp Otoreke songbook, 1941 [src_ymf_1941_camp_otoreke_songs], Concordia-digitized YMCA of Montreal fonds. **64,000 characters, of which five lines are about the camp**; the rest is the general community-singing repertoire of 1941 and is not extracted. The book had been in this repo's cache labelled *skimmed* and cited by nothing, and was read on 2026-09-06 under p_441. See [f_5004].
+28. Camp Otoreke songbook, 1941 [src_ymf_1941_camp_otoreke_songs], Concordia-digitized YMCA of Montreal fonds. Read from the page images 2026-12-23; the full list of songs is in [f_6234]. The book had been in this repo's cache labelled *skimmed* and cited by nothing, and was read on 2026-09-06 under p_441. See [f_5004].
 29. "Come to Kanawana" brochure, 1928 season, YMCA of Montreal fonds [src_ymf_1928_come_to_kanawana_brochure]. See [f_5031].
 30. "The Otoreke YMCA Ski Lodge: A Review", internal paper of the 1961-62 winter, YMCA of Montreal fonds [src_ymf_1961_the_otoreke_ymca_ski_lodge_a_review]. Cached at `sources/cache/ymca-montreal-fonds/1961-the-otoreke-ymca-ski-lodge-a-review.txt`. See [f_5040], [f_5041] and [f_5042]. Read whole 2026-09-06 under p_441. **The scan damages numerals badly** — it renders 4 as *h* and confuses 3 with 5 — so several figures in the income series and the capital table are given here only where unambiguous, and the damaged ones are flagged in the facts rather than reconstructed.
 31. YMCA of Montreal, 78th Annual Report, for the year ending 31 March 1929 [src_ymf_sgw_ymca_annual_report_1929] — camping season the summer of **1928**. See [f_5066].
