@@ -1,8 +1,8 @@
 {
-  "version": "11.94",
-  "kb_version": "11.94",
+  "version": "11.95",
+  "kb_version": "11.95",
   "migrated_from": "3.3",
-  "fact_count": 5855,
+  "fact_count": 5862,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -26772,7 +26772,7 @@
     },
     {
       "fact_id": "f_1586",
-      "claim": "A painted sign records 'A First at Kamp Kanawana — 5 Km Swim — Wilson Falls to Frogs Bog (Lake Wilson) (Lake Kanawana) — August 17, Summer 98', congratulating swimmers Laurent Thibault, Jamie Raphael-McKenna, Matthew Hammerman, Helen Milne, and Aliki Constantis, with a hand-painted route map of the swim course between Lake Wilson and Lake Kanawana. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from 5-km-swim-98.jpg): swimmers: Laurent Thibault (SB); Jamie Raphael-McKenna (JG); Matthew Hammerman (SB); Helen Milne (B); Aliki Constantis (SGC). The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A painted sign records 'A First at Kamp Kanawana — 5 Km Swim — Wilson Falls to Frogs Bog (Lake Wilson) (Lake Kanawana) — August 17, Summer 98', congratulating swimmers Laurent Thibault, Jamie Raphael-McKenna, Matthew Hammerman, Helen Milne, and Aliki Constantis, with a hand-painted route map of the swim course between Lake Wilson and Lake Kanawana. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from 5-km-swim-98.jpg): swimmers: Laurent Thibault (SB); Jamie Raphael-McKenna (JG); Matthew Hammerman (SB); Helen Milne (B); Aliki Constantis (SGC). The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Jamie Raphael-McKenna' reads Jamie Raphael McKenna; Helen Milne's code is SGC, not B; note corrected: 'Each swimmer is tagged with a two- or three-letter section abbreviation -- SB, JG, B, SGC' should be: seven codes for five names: SB, JG, SB, [?]B, [?]B, SGC, [?]G[?]; two codes ending in B stand beside empty lines; note corrected: 'Bella' should be: B is probably the second letter of a two-letter code (SB or JB). IN DOUBT: 'SGC' may read [?]G[?].",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -26811,7 +26811,7 @@
     },
     {
       "fact_id": "f_1588",
-      "claim": "An 'Advance Guard '63' plaque names Julien Tassé, Wally Leemans, Rusty McKay, Buppy Warren, Rick Patten, John Clement, and Ron Parker; the following year's 'Advance Guard '64' plaque repeats Julien Tassé, Rusty McKay, and Bumpy/Buppy Warren alongside Ron Duncan, Ed McNider, Vic Salvaneschi, and Ron Parker, showing year-over-year roster continuity in the Advance Guard section. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from advance-guard-1963.jpg): section: Wally Leemans, Rusty McKay, Buppy Warren, Rick Patten, John Clement, Ron Parker | led by: Julien Tasse (set apart between painted arrows). The text before this marker is the original record and is preserved unchanged.",
+      "claim": "An 'Advance Guard '63' plaque names Julien Tassé, Wally Leemans, Rusty McKay, Buppy Warren, Rick Patten, John Clement, and Ron Parker; the following year's 'Advance Guard '64' plaque repeats Julien Tassé, Rusty McKay, and Bumpy/Buppy Warren alongside Ron Duncan, Ed McNider, Vic Salvaneschi, and Ron Parker, showing year-over-year roster continuity in the Advance Guard section. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from advance-guard-1963.jpg): section: Wally Leemans, Rusty McKay, Buppy Warren, Rick Patten, John Clement, Ron Parker | led by: Julien Tasse (set apart between painted arrows). The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Buppy Warren' reads Bumpy Warren.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -26983,7 +26983,7 @@
     },
     {
       "fact_id": "f_1596",
-      "claim": "A Basin-section plaque ('2007, 2nd session, 5 days in P.F.P.') names counsellor Emma Anders and campers Eric Bilodeau, Layla Courcue, Yaisa Lopez, Camille, and Mika. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from basin-2007-3.jpg): counsellor: Emma Anders | tripper: Eric Bilodeau | campers: Heather 'Times' Weinreb, Layla 'Fields' Courcue, Nico Fabbricino, Lorena Sanchez, Yaisa Lopez, Camille, Mika | marginalia: Eh Macarena Ay, Hey what are you doing? Looking at the fire?. READINGS HELD AT REDUCED CONFIDENCE: Heather 'Times' Weinreb; Layla 'Fields' Courcue; Nico Fabbricino; Yaisa Lopez. The text before this marker is the original record and is preserved unchanged. || ROLE CORRECTED: Eric Bilodeau is listed here among the campers; the plaque labels him TRIPPER, on his own line beneath the counsellor. (p_292, 2026-08-28.)",
+      "claim": "A Basin-section plaque ('2007, 2nd session, 5 days in P.F.P.') names counsellor Emma Anders and campers Eric Bilodeau, Layla Courcue, Yaisa Lopez, Camille, and Mika. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from basin-2007-3.jpg): counsellor: Emma Anders | tripper: Eric Bilodeau | campers: Heather 'Times' Weinreb, Layla 'Fields' Courcue, Nico Fabbricino, Lorena Sanchez, Yaisa Lopez, Camille, Mika | marginalia: Eh Macarena Ay, Hey what are you doing? Looking at the fire?. READINGS HELD AT REDUCED CONFIDENCE: Heather 'Times' Weinreb; Layla 'Fields' Courcue; Nico Fabbricino; Yaisa Lopez. The text before this marker is the original record and is preserved unchanged. || ROLE CORRECTED: Eric Bilodeau is listed here among the campers; the plaque labels him TRIPPER, on his own line beneath the counsellor. (p_292, 2026-08-28.) || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: '5 days in PFP' reads 5 days in PAP; 'Heather 'Times' Weinreb' reads Heather 'Rimes' Weinreb; 'Layla 'Fields' Courcue' reads Layla 'Portos' Gourgue; 'Nico Fabbricino' reads Alba Garcia. PROBABLE, NOT CERTAIN: Heather 'Rimes' Weinreb; Layla 'Portos' Gourgue.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27003,7 +27003,7 @@
     },
     {
       "fact_id": "f_1597",
-      "claim": "A Basin-section plaque ('Man Down! From Basin to the stalls... 3rd Session 2007') names Emma Anders, Chris McDonald, Kayla Cerone, Kyrstin Coughlin, Genny Campbell, Laura Kekesi, and Laura Morrison. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from basin-2007.jpg): members: Emma Anders, Chris McDonald, Kayla Cerone, Kirstin Coughlin, Genny Campbell, Laura Kekesi, Laura Morrison, Lit Amy D. | marginalia: Nooners, We (heart) New Deck, Pffft Pffft Pffft Pffft, Sheba, Don't worry about it. READINGS HELD AT REDUCED CONFIDENCE: Genny Campbell; Lit Amy D. -- 'Lit' is likely the LIT programme rather than part of the name. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A Basin-section plaque ('Man Down! From Basin to the stalls... 3rd Session 2007') names Emma Anders, Chris McDonald, Kayla Cerone, Kyrstin Coughlin, Genny Campbell, Laura Kekesi, and Laura Morrison. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from basin-2007.jpg): members: Emma Anders, Chris McDonald, Kayla Cerone, Kirstin Coughlin, Genny Campbell, Laura Kekesi, Laura Morrison, Lit Amy D. | marginalia: Nooners, We (heart) New Deck, Pffft Pffft Pffft Pffft, Sheba, Don't worry about it. READINGS HELD AT REDUCED CONFIDENCE: Genny Campbell; Lit Amy D. -- 'Lit' is likely the LIT programme rather than part of the name. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Kirstin Coughlin' reads Kyrstin Coughlin; 'Nooners' reads ♥ Nooners; 'Pffft Pffft Pffft Pffft' reads Prrra Prrrra Prrra; 'Sheba' reads SHTA. PROBABLE, NOT CERTAIN: Kyrstin Coughlin; SHTA.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27026,7 +27026,7 @@
     },
     {
       "fact_id": "f_1598",
-      "claim": "A Basin-section plaque ('Basin Burbujas — 1st Session 2008') names Emma Anders and (partly overlapping paint, lower confidence) Steph Lad-, Marie Pardo, and Kristen. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from basin-2008.jpg): members: Emma Anders, Steph Ladell, Maria Pardo, Kristen C[?], Sofia Pardo | marginalia: Is anyone not okay?, Salta. READINGS HELD AT REDUCED CONFIDENCE: Steph Ladell; Maria Pardo; Kristen C[?]; Sofia Pardo -- the roster is painted in pale pink over pale blue and is the lowest-contrast lettering in the album. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A Basin-section plaque ('Basin Burbujas — 1st Session 2008') names Emma Anders and (partly overlapping paint, lower confidence) Steph Lad-, Marie Pardo, and Kristen. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from basin-2008.jpg): members: Emma Anders, Steph Ladell, Maria Pardo, Kristen C[?], Sofia Pardo | marginalia: Is anyone not okay?, Salta. READINGS HELD AT REDUCED CONFIDENCE: Steph Ladell; Maria Pardo; Kristen C[?]; Sofia Pardo -- the roster is painted in pale pink over pale blue and is the lowest-contrast lettering in the album. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Steph Ladell' reads Stéph Hadrill; added: BEOOOOU... [?]. PROBABLE, NOT CERTAIN: Stéph Hadrill; BEOOOOU... [?]. IN DOUBT: 'Sofia Pardo' may read So[l/f][?] Pardo.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27092,7 +27092,7 @@
     },
     {
       "fact_id": "f_1601",
-      "claim": "A 'Bella' section plaque ('3rd session 1995, Senior Girls, Kairine's KK Kids') names C.I.T. Lindsay MacDougall and campers Joanna Haber, Robyn Dalton, Debbie Yeinish, Tara Lazanis, Rachael Legg Goldman, Zyanna O'Connell, Ashley Carrington, and Katie Kaufman. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from bella-1995-2.jpg): counsellor: Katrine [surname unread] | cit: Lindsay MacDougall | campers: Joanna Haber, Robyn Dalton, Debbie Veinish, Tara Lazanis, Rachael Legg-Goldman, Zyanna O'Connell, Ashley Carrington, Katie Kaufman. READINGS HELD AT REDUCED CONFIDENCE: Tara Lazanis; Ashley Carrington; the counsellor's surname, which is painted small under the BELLA lettering and does not resolve. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'Bella' section plaque ('3rd session 1995, Senior Girls, Kairine's KK Kids') names C.I.T. Lindsay MacDougall and campers Joanna Haber, Robyn Dalton, Debbie Yeinish, Tara Lazanis, Rachael Legg Goldman, Zyanna O'Connell, Ashley Carrington, and Katie Kaufman. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from bella-1995-2.jpg): counsellor: Katrine [surname unread] | cit: Lindsay MacDougall | campers: Joanna Haber, Robyn Dalton, Debbie Veinish, Tara Lazanis, Rachael Legg-Goldman, Zyanna O'Connell, Ashley Carrington, Katie Kaufman. READINGS HELD AT REDUCED CONFIDENCE: Tara Lazanis; Ashley Carrington; the counsellor's surname, which is painted small under the BELLA lettering and does not resolve. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Katrine's KK Kids: BELLA -- 3rd Session Senior Girls 1995' reads Katrine's KK Kids: BELLA -- 2'nd session Jr Girls 1995; 'Katrine [surname unread]' reads Katrine Sauvé; 'Rachael Legg-Goldman' reads Rachael Legg Goldman. PROBABLE, NOT CERTAIN: Katrine Sauvé.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27116,7 +27116,7 @@
     },
     {
       "fact_id": "f_1602",
-      "claim": "A 'Bella' Senior Girls plaque ('3rd Session 1995') names Jill, Lindsay, and Nadia among faint, partly illegible additional text.",
+      "claim": "A 'Bella' Senior Girls plaque ('3rd Session 1995') names Jill, Lindsay, and Nadia among faint, partly illegible additional text. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: the label at upper right reads CIT Lindsay MacDougall. First names Jill, Lindsay and the nickname Moogie are clear; Emily, a name ending -atrine and a surname McFaddin are probable. 'Nadia' was not found. UNCERTAIN: Emily; [?]atrine; [?]rina McFaddin.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27155,7 +27155,7 @@
     },
     {
       "fact_id": "f_1604",
-      "claim": "A black plaque reading 'We experienced the power of nature' carries individual paper name-tags for Alexandra Neville, Barbara Charos, Liz DiCesare, Kaitlin Keane, Renaud Pettersen, Roxanne Sayegh, and Robin Wiviott. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from cabin.jpg): members: Alexandra Neville, Barbara Charos, Kaitlin Keane, Liz DiCesare, Renaud Pettersen, Roxanne Sayegh, Robin Wiviott, Jess Sha[?] | motto: We experienced the power of nature. READINGS HELD AT REDUCED CONFIDENCE: Renaud Pettersen; Jess Sha[?] -- the tag is torn away mid-surname. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A black plaque reading 'We experienced the power of nature' carries individual paper name-tags for Alexandra Neville, Barbara Charos, Liz DiCesare, Kaitlin Keane, Renaud Pettersen, Roxanne Sayegh, and Robin Wiviott. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from cabin.jpg): members: Alexandra Neville, Barbara Charos, Kaitlin Keane, Liz DiCesare, Renaud Pettersen, Roxanne Sayegh, Robin Wiviott, Jess Sha[?] | motto: We experienced the power of nature. READINGS HELD AT REDUCED CONFIDENCE: Renaud Pettersen; Jess Sha[?] -- the tag is torn away mid-surname. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Jess Sha[?]' reads Jess She[?]; note corrected: 'one tag has already lost half a name' should be: the bark tag is curled over, hiding the rest of the name. PROBABLE, NOT CERTAIN: Jess She[?]. IN DOUBT: 'Robin Wiviott' may read Robin Wivi[?].",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27177,7 +27177,7 @@
     },
     {
       "fact_id": "f_1605",
-      "claim": "A 'Chopsy '06' plaque names counsellors Jean-Paul Belmont, Robert Brais, Vincent Raymond, and Guillaume Poulin, and campers Michael Truong, Kyle Burnham, Joshua C., and Charlie, under a 'C de B session 2006' heading. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from chopsy-2006.jpg): counsellors: Jean-Paul Belmont, Robert Brais, Vincent Raymond, Guillaume Poulin, Thomas Werner | campers: Michael Truong, Kyle Burnham, Joshua C., Charlie W.. READINGS HELD AT REDUCED CONFIDENCE: Thomas Werner. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'Chopsy '06' plaque names counsellors Jean-Paul Belmont, Robert Brais, Vincent Raymond, and Guillaume Poulin, and campers Michael Truong, Kyle Burnham, Joshua C., and Charlie, under a 'C de B session 2006' heading. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from chopsy-2006.jpg): counsellors: Jean-Paul Belmont, Robert Brais, Vincent Raymond, Guillaume Poulin, Thomas Werner | campers: Michael Truong, Kyle Burnham, Joshua C., Charlie W.. READINGS HELD AT REDUCED CONFIDENCE: Thomas Werner. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Chopsy '06 -- C. de B. session 2006' reads Chopsy '06 -- CdeB 2e session 2006; 'Guillaume Poulin' reads Guillaume Paulin; 'Thomas Werner' reads Thomas Vernem; note corrected: 'A fifth counsellor, Thomas Werner, is on the board' should be: The label reads 'Councillor' (singular), to the left of a dashed list of nine names; nothing marks the first five as counsellors.; note corrected: 'under a rock face' should be: A large canvas tent on a grassy hill among firs; the pinkish-brown slab is the tent's side and roof.. PROBABLE, NOT CERTAIN: Chopsy '06 -- CdeB 2e session 2006; Guillaume Paulin; Thomas Vernem. IN DOUBT: [?] (one faded word, about six letters).",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27234,7 +27234,7 @@
     },
     {
       "fact_id": "f_1608",
-      "claim": "A heavily weathered 'CITs' plaque dated 1979 preserves only the name Paul A. Boudreau with confidence; several additional names in two columns are illegible due to fading of the burned/carved lettering.",
+      "claim": "A heavily weathered 'CITs' plaque dated 1979 preserves only the name Paul A. Boudreau with confidence; several additional names in two columns are illegible due to fading of the burned/carved lettering. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: five names can now be offered, not one: Paul A. Boudreau (certain), and probably Lindsay Kertland, Alan Ronald, Jane Taylor and Julie Weiber. Given names or parts of names survive for six more: [?] Ames, Thierry, Louise, Laura, D[?] and [?]any [?]orajes. A Lindsay Kertland was knighted in 1980 and on staff in 1983. UNCERTAIN: Lindsay Kertland (surname [?]ertland is clear); Alan Ronald; Jane Taylor; Julie Weiber.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27366,7 +27366,7 @@
     },
     {
       "fact_id": "f_1615",
-      "claim": "A boat-shaped 'CITs of '96' plaque names Laura Penrose, Tara Ryan, Kirk Shannon, Heidi Shapiro, Marta Tanczarski, Melanie Taylor, Matthew Thomson, Matthew Woodrow, and Sian Slavicki; a companion black plaque reads 'This plaque is dedicated to the CIT of '96 for their hardwork & inspiration.' || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from cit-1996-2.jpg): cits: Laura Penrose, Tara Ryan, Kirk Shannon, Heidi Shapiro, Marta Tarczynski, Melanie Taylor, Matthew Thomson, Matthew Woodrow, Sian Slavicki. The text before this marker is the original record and is preserved unchanged. || NAME CORRECTED: 'Marta Tanczarski' is MARTA TARCZYNSKI. (p_292, 2026-08-28.)",
+      "claim": "A boat-shaped 'CITs of '96' plaque names Laura Penrose, Tara Ryan, Kirk Shannon, Heidi Shapiro, Marta Tanczarski, Melanie Taylor, Matthew Thomson, Matthew Woodrow, and Sian Slavicki; a companion black plaque reads 'This plaque is dedicated to the CIT of '96 for their hardwork & inspiration.' || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from cit-1996-2.jpg): cits: Laura Penrose, Tara Ryan, Kirk Shannon, Heidi Shapiro, Marta Tarczynski, Melanie Taylor, Matthew Thomson, Matthew Woodrow, Sian Slavicki. The text before this marker is the original record and is preserved unchanged. || NAME CORRECTED: 'Marta Tanczarski' is MARTA TARCZYNSKI. (p_292, 2026-08-28.) || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Laura Penrose' reads Laura Peronace; 'Marta Tarczynski' reads Marta Tarcznski; 'Matthew Woodrow' reads Matthew Woolhouse; 'Sian Slavicki' reads Sian Starke; note corrected: 'the plaque reads TARCZYNSKI' should be: TARCZNSKI, without a y; note corrected: 'all 9 names present and correct' should be: 9 names present, but Peronace, Woolhouse and Starke were misread; note corrected: 'A Viking-longship shape with shields along the gunwale' should be: a flag between two poles above a row of canoes seen end-on, on waves. PROBABLE, NOT CERTAIN: Matthew Woolhouse.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27666,7 +27666,7 @@
     },
     {
       "fact_id": "f_1632",
-      "claim": "A round carved plaque titled 'From Coast to Coast' bears the carved inscriptions 'We are together' and 'Thanks Kanawana!' with a signature reading approximately 'Bradley Traeger, 1982' beside a painted orca. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from from-coast-to-coast-1982.jpg): inscriptions: We are together, Thanks Kanawana! | signature: Bradley [T]ag[ieff?] 1982. READINGS HELD AT REDUCED CONFIDENCE: the signature -- it reads 'Bradley' clearly and the surname is a flourish that could be Tagieff or Jagger. A Bradley Tagieff is a CIT in 1985 and on the 1985 sailing staff, which would make him a young camper in 1982; plausible, unproven.. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A round carved plaque titled 'From Coast to Coast' bears the carved inscriptions 'We are together' and 'Thanks Kanawana!' with a signature reading approximately 'Bradley Traeger, 1982' beside a painted orca. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from from-coast-to-coast-1982.jpg): inscriptions: We are together, Thanks Kanawana! | signature: Bradley [T]ag[ieff?] 1982. READINGS HELD AT REDUCED CONFIDENCE: the signature -- it reads 'Bradley' clearly and the surname is a flourish that could be Tagieff or Jagger. A Bradley Tagieff is a CIT in 1985 and on the 1985 sailing staff, which would make him a young camper in 1982; plausible, unproven.. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Bradley [T]ag[ieff?] 1982' reads Bro[?]ey & Greggor 1982; note corrected: 'this is a camper marking a journey across Canada' should be: The board is signed by two people joined by an ampersand, so 'We are together' refers to a pair.. PROBABLE, NOT CERTAIN: Bro[?]ey & Greggor 1982.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27699,7 +27699,7 @@
     },
     {
       "fact_id": "f_1634",
-      "claim": "A circular 1965 'JC' plaque (monogrammed 'JC 65') carves names in a ring around a central lamp icon; individual tokens recovered include John, Owen, Peter, Hassall, Sved, Glenn, Hector, David, Harding, Kent, Roberts, and Menzies, though the circular layout makes confident first/last-name pairing impossible from the photograph alone. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from jc-1965.jpg): ring tokens: John Owen, Jeff [?]ter, Hassall, John [?], Glenn Swed, Hector, Jacques, Rouatter, David, Harding, Kent, Roberts, Tom [?], Menzo[?]. READINGS HELD AT REDUCED CONFIDENCE: every token on this board -- the names are carved in a continuous ring running around the rim, so each is rotated to a different angle and several run together with their neighbours. Word boundaries are as uncertain as the letters.. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A circular 1965 'JC' plaque (monogrammed 'JC 65') carves names in a ring around a central lamp icon; individual tokens recovered include John, Owen, Peter, Hassall, Sved, Glenn, Hector, David, Harding, Kent, Roberts, and Menzies, though the circular layout makes confident first/last-name pairing impossible from the photograph alone. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from jc-1965.jpg): ring tokens: John Owen, Jeff [?]ter, Hassall, John [?], Glenn Swed, Hector, Jacques, Rouatter, David, Harding, Kent, Roberts, Tom [?], Menzo[?]. READINGS HELD AT REDUCED CONFIDENCE: every token on this board -- the names are carved in a continuous ring running around the rim, so each is rotated to a different angle and several run together with their neighbours. Word boundaries are as uncertain as the letters.. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: THE RING IS NINE SEPARATE CIRCLES, ONE PER PERSON, with the given name over the top and the surname along the bottom. Peter Hassall, already known as a 1963 Ranger, proves the pattern. The nine are Owen Menzel, Peter Hassall, John Sved, Glenn Hector, Eric Jacques, David Rouatt, Kent Harding, Tom Roberts, John Rejhon. 'Rouatter' was David ROUATT running into ERIC Jacques, and 'John Owen' was John Rejhon beside Owen Menzel. UNCERTAIN: John Rejhon (surname letters R-E-J-H-O-N are clear, the name is not otherwise attested); David Rouatt.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27735,7 +27735,7 @@
     },
     {
       "fact_id": "f_1636",
-      "claim": "A 'Jr. Hiking Trip '96, Cabin 7' plaque (captioned 'Operation Desert Heat') credits writer Danielle Denomy and names campers Jesse Sillars, Peter Trabonka, Justin Lee, and Jason Paskal. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from jr-hiking-trip-1996.jpg): counsellor: Sam Vaucher | campers: Jesse Bellam, Peter Gawronska, [?] Simms, Justin Lee, Jason Paskal | writer: Danielle Denomy. READINGS HELD AT REDUCED CONFIDENCE: Jesse Bellam; Peter Gawronska; the third camper, whose given name is painted in a dark colour over dark wood and does not resolve; Sam Vaucher. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'Jr. Hiking Trip '96, Cabin 7' plaque (captioned 'Operation Desert Heat') credits writer Danielle Denomy and names campers Jesse Sillars, Peter Trabonka, Justin Lee, and Jason Paskal. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from jr-hiking-trip-1996.jpg): counsellor: Sam Vaucher | campers: Jesse Bellam, Peter Gawronska, [?] Simms, Justin Lee, Jason Paskal | writer: Danielle Denomy. READINGS HELD AT REDUCED CONFIDENCE: Jesse Bellam; Peter Gawronska; the third camper, whose given name is painted in a dark colour over dark wood and does not resolve; Sam Vaucher. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Peter Gawronska' reads Peter Grabronka; 'Danielle Denomy' reads Tripper: Danielle Denomy [Ca...?]; note corrected: 'The board credits a WRITER' should be: the board credits a TRIPPER (trip leader), so there is no authorship credit. PROBABLE, NOT CERTAIN: Peter Grabronka. IN DOUBT: 'Sam Vaucher' may read Cam Vaucher; '[?] Simms' may read [?] Sim[?]i.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27751,7 +27751,7 @@
     },
     {
       "fact_id": "f_1637",
-      "claim": "A 'Little Boy Bluez, 1st Sess. '95, Cabin 7' plaque names Thomas Bracken, Michael Bracken, Andy Pitre, 'Nacho' Quiñones, J.B.C. Michael Farkas, Toban Harding, Pablo 'Chick' Durana, Pat d'Vespa, and C.I.T. J.M. Sotiran. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from junior-boys-cabin-7-1995.jpg): cit: J.M. Sotiran | jbc: Michael Farkas | campers: Thomas Bracken, Michael Bracken, Andy Pitre, 'Nacho' Quinones, Toban Harding, Pablo 'Chick' Durana, Pat d'Vespa. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'Little Boy Bluez, 1st Sess. '95, Cabin 7' plaque names Thomas Bracken, Michael Bracken, Andy Pitre, 'Nacho' Quiñones, J.B.C. Michael Farkas, Toban Harding, Pablo 'Chick' Durana, Pat d'Vespa, and C.I.T. J.M. Sotiran. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from junior-boys-cabin-7-1995.jpg): cit: J.M. Sotiran | jbc: Michael Farkas | campers: Thomas Bracken, Michael Bracken, Andy Pitre, 'Nacho' Quinones, Toban Harding, Pablo 'Chick' Durana, Pat d'Vespa. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: note corrected: 'Painted with a violin' should be: painted with an electric guitar. IN DOUBT: 'J.M. Sotiran' may read J.M. Sotiron.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27827,7 +27827,7 @@
     },
     {
       "fact_id": "f_1641",
-      "claim": "A 'Kathy's Koolest Kanawana Kids' plaque (dated 'Aug '89') names Cathy, Leah, Allison, Leigh, Kelsey, Emily, and Carly (first names only). || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from kanawana-kids-1989.jpg): members: Cathy, Leah, Allison, Leigh, Kelsey, Emily, Carly. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'Kathy's Koolest Kanawana Kids' plaque (dated 'Aug '89') names Cathy, Leah, Allison, Leigh, Kelsey, Emily, and Carly (first names only). || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from kanawana-kids-1989.jpg): members: Cathy, Leah, Allison, Leigh, Kelsey, Emily, Carly. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Allison' reads Alison; added: Katie.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27843,7 +27843,7 @@
     },
     {
       "fact_id": "f_1642",
-      "claim": "A '1st Place, Kanawana Rounds 2008, Team Andvan' paddle credits winners Emma Anders and Evan Frankel with a time of 28:45. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from kanawana-rounds-2008.jpg): inscription: 1st Place -- Kanawana Rounds 2008 -- Team Andvan -- Emma Anders, Evan Frankel -- 28:45. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A '1st Place, Kanawana Rounds 2008, Team Andvan' paddle credits winners Emma Anders and Evan Frankel with a time of 28:45. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from kanawana-rounds-2008.jpg): inscription: 1st Place -- Kanawana Rounds 2008 -- Team Andvan -- Emma Anders, Evan Frankel -- 28:45. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: note corrected: 'the fact's judgement that they cannot be transcribed with confidence holds here too' should be: Several Pathfinder Section names are readable in this frame: Claude Goldberger, Richard Valentine, Brian Roberts, Bob Cotterill; less surely Bill McDonald, Peter Kerklaan, Stan Wasilewski..",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27879,7 +27879,7 @@
     },
     {
       "fact_id": "f_1644",
-      "claim": "A drum-head 'KKanawoodstock 09' ('Anarchy in the KK') is signed by Liam Moore, Tom Kirk, Berry Herrmann, Adam Black, Caroline D.T., and Guillaume. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from kanawoodstock-2009.jpg): signatories: Liam Moore, Tom Kirk, Beniy Herrman, Adam Black, Jacques 2-M, Caroline D.T., Guillermo 'The Sroush' Zamora. This fact previously carried 5 of the 7 names on the object. READINGS HELD AT REDUCED CONFIDENCE: Beniy Herrman -- the fact reads 'Berry Herrmann'; the marker is smudged and neither reading is secure; Jacques 2-M -- almost certainly Jacques Leblond-Murphy, abbreviated. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A drum-head 'KKanawoodstock 09' ('Anarchy in the KK') is signed by Liam Moore, Tom Kirk, Berry Herrmann, Adam Black, Caroline D.T., and Guillaume. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from kanawoodstock-2009.jpg): signatories: Liam Moore, Tom Kirk, Beniy Herrman, Adam Black, Jacques 2-M, Caroline D.T., Guillermo 'The Sroush' Zamora. This fact previously carried 5 of the 7 names on the object. READINGS HELD AT REDUCED CONFIDENCE: Beniy Herrman -- the fact reads 'Berry Herrmann'; the marker is smudged and neither reading is secure; Jacques 2-M -- almost certainly Jacques Leblond-Murphy, abbreviated. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Beniy Herrman' reads Benjy Herrman; 'Guillermo 'The Sroush' Zamora' reads Guillermo \"The Spanish\" Zamora. IN DOUBT: 'Jacques 2-M' may read Jacques L-M.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27896,7 +27896,7 @@
     },
     {
       "fact_id": "f_1645",
-      "claim": "A guitar-shaped 'Kanawoodstock' plaque (year rendered ambiguously, possibly 1993 or 1995) carries no name list, only the title/year.",
+      "claim": "A guitar-shaped 'Kanawoodstock' plaque (year rendered ambiguously, possibly 1993 or 1995) carries no name list, only the title/year. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Kanawoodstock 199[3 or 5]' reads Kanawoodstock 1993. PROBABLE, NOT CERTAIN: Kanawoodstock 1993.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27933,7 +27933,7 @@
     },
     {
       "fact_id": "f_1647",
-      "claim": "A 'Kamp Kanawana YMCA Kitchen Staff' plaque for 1963 names no individuals, but a small attached tag reads 'Kamp Kanawana Volleyball Champs' (text otherwise faint).",
+      "claim": "A 'Kamp Kanawana YMCA Kitchen Staff' plaque for 1963 names no individuals, but a small attached tag reads 'Kamp Kanawana Volleyball Champs' (text otherwise faint). || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Kamp Kanawana Volleyball [Champs?] 1963' reads KAMP KANAWANA VOLLEYBALL CHAMPS KITCHEN STAFF; added: faded labels at left: red four-letter word [?], white C[?], red ASST, white [?]. PROBABLE, NOT CERTAIN: KAMP KANAWANA VOLLEYBALL CHAMPS KITCHEN STAFF; faded labels at left: red four-letter word [?], white C[?], red ASST, white [?].",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27949,7 +27949,7 @@
     },
     {
       "fact_id": "f_1648",
-      "claim": "A moose-antler 'La Verendrye '59' plaque (naming a section called 'The Cawasachouanes') names John Rothschild, [L/D]on Brown, Ron Blofield, 'Wee Willie' Trotter, and Dick Evans. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from la-verendrye-1959.jpg): members: John Rothschild, [L/D]on Brown, Ron Blofield, 'Wee Willie' Palmer, Dick Evans, Dave [C/L]arson. READINGS HELD AT REDUCED CONFIDENCE: Lon vs Don Brown -- the fact already flags this ambiguity and I cannot resolve it either; 'Wee Willie' Palmer/Parmer; Dave Carson or Larson; the word 'Brown' appears again just before it, which may be a nickname or a second reference. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A moose-antler 'La Verendrye '59' plaque (naming a section called 'The Cawasachouanes') names John Rothschild, [L/D]on Brown, Ron Blofield, 'Wee Willie' Trotter, and Dick Evans. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from la-verendrye-1959.jpg): members: John Rothschild, [L/D]on Brown, Ron Blofield, 'Wee Willie' Palmer, Dick Evans, Dave [C/L]arson. READINGS HELD AT REDUCED CONFIDENCE: Lon vs Don Brown -- the fact already flags this ambiguity and I cannot resolve it either; 'Wee Willie' Palmer/Parmer; Dave Carson or Larson; the word 'Brown' appears again just before it, which may be a nickname or a second reference. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: '[L/D]on Brown' reads [R]on Brown; 'La Verendrye '59 -- The Cawasachouanes' reads La Vérendrye '59 -- The Cawasachouanes and Brown. PROBABLE, NOT CERTAIN: [R]on Brown. IN DOUBT: 'Dave [C/L]arson' may read Dave [?]rson.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28024,7 +28024,7 @@
     },
     {
       "fact_id": "f_1652",
-      "claim": "A 'Road House 2010 LIT's' plaque names Kristen Caine, Adriana Casado, Anna Kirk, Jess McLaughlin, and Julia Fraquelli, with the motto 'We don't have any inside jokes yet.' || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from lit-roadhouse-2010.jpg): house 1: Kristen Caine, Adriana Casado | house 2: Anna Kirk, Jess McLaughlin, Julia Fraquelli | mottos: We don't have any inside jokes yet, We (heart) Spirot, Hamdoulah sava. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'Road House 2010 LIT's' plaque names Kristen Caine, Adriana Casado, Anna Kirk, Jess McLaughlin, and Julia Fraquelli, with the motto 'We don't have any inside jokes yet.' || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from lit-roadhouse-2010.jpg): house 1: Kristen Caine, Adriana Casado | house 2: Anna Kirk, Jess McLaughlin, Julia Fraquelli | mottos: We don't have any inside jokes yet, We (heart) Spirot, Hamdoulah sava. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: added: Alexa Zarins [?]. PROBABLE, NOT CERTAIN: Alexa Zarins [?].",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28097,7 +28097,7 @@
     },
     {
       "fact_id": "f_1656",
-      "claim": "A carved wood tray (1999) names only 'Claude' — likely the same Claude Beaulieu named on the adjacent 1997 maintenance-crew plaque. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from maintenance-1999.jpg): named: CLAUDE. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A carved wood tray (1999) names only 'Claude' — likely the same Claude Beaulieu named on the adjacent 1997 maintenance-crew plaque. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from maintenance-1999.jpg): named: CLAUDE. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'crossed paddle and axe' reads three crossed sticks or poles. PROBABLE, NOT CERTAIN: three crossed sticks or poles.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28201,7 +28201,7 @@
     },
     {
       "fact_id": "f_1662",
-      "claim": "A canoe-paddle plaque titled 'Montreal to New York 1946' marks a multi-year sequence of years (1947-1954) painted down its edge, evidencing a recurring Montreal-to-New-York canoe trip through the late 1940s and early 1950s; an adjacent (partly cropped) plaque names participants John Cleghorn, Dick Clements, Fred Cowie, and others whose first names are cut from frame.",
+      "claim": "A canoe-paddle plaque titled 'Montreal to New York 1946' marks a multi-year sequence of years (1947-1954) painted down its edge, evidencing a recurring Montreal-to-New-York canoe trip through the late 1940s and early 1950s; an adjacent (partly cropped) plaque names participants John Cleghorn, Dick Clements, Fred Cowie, and others whose first names are cut from frame. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: note corrected: 'a stylised mask or figure and a sunburst medallion' should be: a head in profile with black braided hair, two feathers and yellow face paint, and a round drum- or shield-like disc with feathers.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28219,7 +28219,7 @@
     },
     {
       "fact_id": "f_1663",
-      "claim": "A bird-shaped plaque reads only 'Nature Trip 1994' with no names. || CORRECTED: this fact states the board 'reads only Nature Trip 1994 with no names'. IT HAS NAMES -- roughly fifteen lines of dark script across both wings, visible as texture rather than text at this exposure and not readable here. 'No names' closes a question that is in fact open. 1994 is the only year in the 1992-2001 run with no CIT plaque and this is the only 1994 object in the album, so these wings are the sole surviving roster from that season and the collection's highest-value re-photography target. (p_292, 2026-08-28.)",
+      "claim": "A bird-shaped plaque reads only 'Nature Trip 1994' with no names. || CORRECTED: this fact states the board 'reads only Nature Trip 1994 with no names'. IT HAS NAMES -- roughly fifteen lines of dark script across both wings, visible as texture rather than text at this exposure and not readable here. 'No names' closes a question that is in fact open. 1994 is the only year in the 1992-2001 run with no CIT plaque and this is the only 1994 object in the album, so these wings are the sole surviving roster from that season and the collection's highest-value re-photography target. (p_292, 2026-08-28.) || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: the centre block is running text beginning 'Look', not a list, so it may be a verse or message. Shorter lines near each wing tip could be names. The earlier description of about fifteen lines of roster was too confident. Still unread.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28269,7 +28269,7 @@
     },
     {
       "fact_id": "f_1666",
-      "claim": "A '1st Place, Kanawana Rounds 2008, Team Andvan' paddle (Emma Anders, Evan Frankel, time 28:45) is photographed alongside an orange 'Pathfinder Section' paddle whose own small, low-contrast name list could not be transcribed with confidence. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from pathfinder-section1984.jpg): origins listed: Australia, England, Holland, Cape Breton, France, Virginia | names low confidence: Claude Goldberger, Dale Bruchner, Bob Cotterill, Bob McDonald, Richard Valentine, Peter Kirklean, Giles Sherman, Brian Roberts, Stan Wanichowski, Harry Wilson. READINGS HELD AT REDUCED CONFIDENCE: every name on this paddle -- the lettering is small, abraded and partly over the orange ground. The text before this marker is the original record and is preserved unchanged. || CONTENT RECOVERED: the names on this Pathfinder paddle remain unreadable, as this fact says, but the COLUMN BESIDE THEM is legible and was never recorded -- a list of ORIGINS: AUSTRALIA, ENGLAND, HOLLAND, CAPE BRETON, FRANCE, VIRGINIA. This is the only documentary support in the KB for international staffing at Kanawana. Note also that the filename says 1984 and NO YEAR appears anywhere on the object. (p_292, 2026-08-28.)",
+      "claim": "A '1st Place, Kanawana Rounds 2008, Team Andvan' paddle (Emma Anders, Evan Frankel, time 28:45) is photographed alongside an orange 'Pathfinder Section' paddle whose own small, low-contrast name list could not be transcribed with confidence. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from pathfinder-section1984.jpg): origins listed: Australia, England, Holland, Cape Breton, France, Virginia | names low confidence: Claude Goldberger, Dale Bruchner, Bob Cotterill, Bob McDonald, Richard Valentine, Peter Kirklean, Giles Sherman, Brian Roberts, Stan Wanichowski, Harry Wilson. READINGS HELD AT REDUCED CONFIDENCE: every name on this paddle -- the lettering is small, abraded and partly over the orange ground. The text before this marker is the original record and is preserved unchanged. || CONTENT RECOVERED: the names on this Pathfinder paddle remain unreadable, as this fact says, but the COLUMN BESIDE THEM is legible and was never recorded -- a list of ORIGINS: AUSTRALIA, ENGLAND, HOLLAND, CAPE BRETON, FRANCE, VIRGINIA. This is the only documentary support in the KB for international staffing at Kanawana. Note also that the filename says 1984 and NO YEAR appears anywhere on the object. (p_292, 2026-08-28.) || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Dale Bruchner' reads Dick Brooker; 'Bob McDonald' reads Bill McDonald; 'Giles Sherman' reads Giles Thorman; 'Stan Wanichowski' reads Stan Wasilewski; 'Harry Wilson' reads Danny Warren; note corrected: 'NO YEAR is visible anywhere on the object' should be: a faint two-digit date '[?]4 is visible at the lower edge right of the place list, preceded by an unreadable word or numeral. PROBABLE, NOT CERTAIN: Dick Brooker; Bill McDonald; Giles Thorman; Danny Warren. IN DOUBT: 'Peter Kirklean' may read Peter Kerklaan; [?]utch[?].",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28287,7 +28287,7 @@
     },
     {
       "fact_id": "f_1667",
-      "claim": "A small birdhouse-shaped 'Pink Flamingo' plaque is painted with the year 2000, not 2010 as its filename suggests, and carries no name list. || CROSS-REFERENCE (p_292, 2026-08-28): this is the FRONT of the same birdhouse whose back is recorded in f_1681 ('PF' plus nine first names). One object, two facts. This fact's correction of the filename's date is upheld: the year painted on the roof is unambiguously 2000.",
+      "claim": "A small birdhouse-shaped 'Pink Flamingo' plaque is painted with the year 2000, not 2010 as its filename suggests, and carries no name list. || CROSS-REFERENCE (p_292, 2026-08-28): this is the FRONT of the same birdhouse whose back is recorded in f_1681 ('PF' plus nine first names). One object, two facts. This fact's correction of the filename's date is upheld: the year painted on the roof is unambiguously 2000. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: note corrected: 'the year is unambiguous on the roof' should be: 2000 is painted on the front wall below the hole; the perch hides part of the third digit, whose visible left side is a round 0.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28357,7 +28357,7 @@
     },
     {
       "fact_id": "f_1671",
-      "claim": "A '1959 Rangers' plaque names co-ordinator John Lummis (a second co-ordinator's name is obscured) and campers Steve Greig, Mark Latour, Bob Mutch, Ken Peets, Chris Robb, Tom Snabl, Fred Warren, Bill Webster, and Dave Weightman. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from rangers-1959.jpg): coordinators: John Lummis, [...]LAW -- obscured | rangers: Steve Greig, Mark Latour, Bob Mutch, Ken Peets, Chris Robb, Tom Snabl, Fred Warren, Bill Webster, Dave Weightman. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A '1959 Rangers' plaque names co-ordinator John Lummis (a second co-ordinator's name is obscured) and campers Steve Greig, Mark Latour, Bob Mutch, Ken Peets, Chris Robb, Tom Snabl, Fred Warren, Bill Webster, and Dave Weightman. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from rangers-1959.jpg): coordinators: John Lummis, [...]LAW -- obscured | rangers: Steve Greig, Mark Latour, Bob Mutch, Ken Peets, Chris Robb, Tom Snabl, Fred Warren, Bill Webster, Dave Weightman. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: note corrected: 'before a tarp cuts it off' should be: grey tape covers the start of the name; the canvas only touches the bottom edge.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28391,7 +28391,7 @@
     },
     {
       "fact_id": "f_1673",
-      "claim": "A 'Rangers '61' plaque (with a 'Leadership' shield and paddle/axe icons) names, with reduced confidence due to small painted lettering, Hugh Dow, Bob Harris, Stu Rogers, and several further names painted onto falling-bomb shapes. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from rangers-1961.jpg): rangers: Hugh Dow, Bob Roberts [fact reads 'Bob Harris'], John Petitclerc, Stu Rogers, Ken Fincham, Luc Charbonneau, Bill Barclay, Ron 'Deep Face' Panneton | emblem: a shield reading LEADERSHIP, with crossed paddles and a tent. This fact previously carried 3 of the 8 names on the object. READINGS HELD AT REDUCED CONFIDENCE: Bob Roberts vs Bob Harris -- the lettering is tiny and I will not choose between my reading and the fact's; John Petitclerc; Ron 'Deep Face' Panneton. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'Rangers '61' plaque (with a 'Leadership' shield and paddle/axe icons) names, with reduced confidence due to small painted lettering, Hugh Dow, Bob Harris, Stu Rogers, and several further names painted onto falling-bomb shapes. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from rangers-1961.jpg): rangers: Hugh Dow, Bob Roberts [fact reads 'Bob Harris'], John Petitclerc, Stu Rogers, Ken Fincham, Luc Charbonneau, Bill Barclay, Ron 'Deep Face' Panneton | emblem: a shield reading LEADERSHIP, with crossed paddles and a tent. This fact previously carried 3 of the 8 names on the object. READINGS HELD AT REDUCED CONFIDENCE: Bob Roberts vs Bob Harris -- the lettering is tiny and I will not choose between my reading and the fact's; John Petitclerc; Ron 'Deep Face' Panneton. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Bob Roberts [fact reads 'Bob Harris']' reads Bob Harris; 'John Petitclerc' reads Joerg Temelka; 'Ken Fincham' reads Glen Fingham; 'Ron 'Deep Face' Panneton' reads Ron \"Baby Face\" Parker; 'a bush plane in storm cloud, name-tags falling from it in a chain' reads a camouflaged military bomber with roundels in a storm cloud, dropping bombs that carry the names; three further bombs are blank; 'a shield reading LEADERSHIP, with crossed paddles and a tent' reads a crowned shield reading LEADERSHIP [THROUGH?] SERVICE, with an axe, one upright paddle, a campfire, a blue cap- or tent-like shape and a red canoe; note corrected: 'KEN FINCHAM here against IAN FINCHAM' should be: first name on the board is GLEN; surname FINGHAM or FINCHAM. PROBABLE, NOT CERTAIN: Glen Fingham; a crowned shield reading LEADERSHIP [THROUGH?] SERVICE, with an axe, one upright paddle, a campfire, a blue cap- or tent-like shape and a red canoe.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28427,7 +28427,7 @@
     },
     {
       "fact_id": "f_1675",
-      "claim": "A 'Rangers 63' plaque (red ribbons) names Howard 'Howie' Burman, Larry 'A' Dennis, Peter 'Hass' Hassall, Jim 'Bibby' Kitto, Wayne Major, Pete Ratcheous, Steve Spatariu, and Dietrich Woshie. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from rangers-1963.jpg): rangers: Howard 'Howie' Burman, Larry 'A' Dennis, Peter 'Hass' Hassall, Jim 'Bibby' Kitto, Wayne 'Moe' Major, Pete 'Ratch' Ratchelous, Steve 'Spits' Spatariu, Dietrich 'Deit' Woshke. The text before this marker is the original record and is preserved unchanged. || NAMES CORRECTED: 'Pete Ratcheous' is PETE 'RATCH' RATCHELOUS and 'Dietrich Woshie' is DIETRICH 'DEIT' WOSHKE; the plaque also gives nicknames this fact drops for Wayne 'Moe' Major and Steve 'Spits' Spatariu. (p_292, 2026-08-28.)",
+      "claim": "A 'Rangers 63' plaque (red ribbons) names Howard 'Howie' Burman, Larry 'A' Dennis, Peter 'Hass' Hassall, Jim 'Bibby' Kitto, Wayne Major, Pete Ratcheous, Steve Spatariu, and Dietrich Woshie. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from rangers-1963.jpg): rangers: Howard 'Howie' Burman, Larry 'A' Dennis, Peter 'Hass' Hassall, Jim 'Bibby' Kitto, Wayne 'Moe' Major, Pete 'Ratch' Ratchelous, Steve 'Spits' Spatariu, Dietrich 'Deit' Woshke. The text before this marker is the original record and is preserved unchanged. || NAMES CORRECTED: 'Pete Ratcheous' is PETE 'RATCH' RATCHELOUS and 'Dietrich Woshie' is DIETRICH 'DEIT' WOSHKE; the plaque also gives nicknames this fact drops for Wayne 'Moe' Major and Steve 'Spits' Spatariu. (p_292, 2026-08-28.) || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Jim 'Bibby' Kitto' reads Jim 'Kitchy' Kitchin; 'Wayne 'Moe' Major' reads Wayne 'Moge' Major; note corrected: 'Wayne 'Moe' Major' should be: Wayne 'Moge' Major. PROBABLE, NOT CERTAIN: Jim 'Kitchy' Kitchin; Wayne 'Moge' Major.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28445,7 +28445,7 @@
     },
     {
       "fact_id": "f_1676",
-      "claim": "A 'Rangers' paddle (1964) names Dave Biron, Wayne Fellows, Don Marston, Richard 'Gizmo' Guimont, and John D. 'JJ' Jerome; a separate wall plaque visible nearby reads 'Kamp Kanawana 1994' (unrelated to this paddle). || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from rangers-1964.jpg): rangers: Dave Biron, Wayne Fellows, Don Marston, Richard 'Gizmo' Guimont, John D. 'JJ' Jerome. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'Rangers' paddle (1964) names Dave Biron, Wayne Fellows, Don Marston, Richard 'Gizmo' Guimont, and John D. 'JJ' Jerome; a separate wall plaque visible nearby reads 'Kamp Kanawana 1994' (unrelated to this paddle). || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from rangers-1964.jpg): rangers: Dave Biron, Wayne Fellows, Don Marston, Richard 'Gizmo' Guimont, John D. 'JJ' Jerome. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: note corrected: 'In this frame that carving's final digits are NOT legible' should be: 199[?]: the third digit is legible as 9, only the last is cut off by the frame; note corrected: 'The year may be 1944' should be: a 1990s date, 199[?].",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28481,7 +28481,7 @@
     },
     {
       "fact_id": "f_1678",
-      "claim": "A 'Rangers '03' plaque names co-ordinators François Goulet-Lessard and [-] Tanguy, and campers Caitlin Healy, Laurence Petitclerc, Frédéric Beaudoin, Nicolas Capony, and Éric Cho. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from rangers-2003.jpg): coordinators: Francois Goulet-Lessard, [?] Tanguy | rangers: Frederic Beaudoin, Caitlin Healy, Nicolas Capony, Laurence Peticlerc, Eric Cho | motto words: trust, tradition, leadership, knowledge. READINGS HELD AT REDUCED CONFIDENCE: a further partly-hidden name beside Nicolas Capony, beginning 'M', is cut off by the painted banner's fold. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'Rangers '03' plaque names co-ordinators François Goulet-Lessard and [-] Tanguy, and campers Caitlin Healy, Laurence Petitclerc, Frédéric Beaudoin, Nicolas Capony, and Éric Cho. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from rangers-2003.jpg): coordinators: Francois Goulet-Lessard, [?] Tanguy | rangers: Frederic Beaudoin, Caitlin Healy, Nicolas Capony, Laurence Peticlerc, Eric Cho | motto words: trust, tradition, leadership, knowledge. READINGS HELD AT REDUCED CONFIDENCE: a further partly-hidden name beside Nicolas Capony, beginning 'M', is cut off by the painted banner's fold. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Laurence Peticlerc' reads Laurence Petitclerc; added: M[?] [?]ll[?]; added: respect; note corrected: 'hidden in the fold of the painted banner' should be: the name is on the open right-hand page and its paint has worn away; nothing covers it. PROBABLE, NOT CERTAIN: respect.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28498,7 +28498,7 @@
     },
     {
       "fact_id": "f_1679",
-      "claim": "A 'Rangers 2004' plaque names 'Masters' Jen Kaufman and Liz Kolinski, and campers Taylor Vrieze, Alex Krivicky, Jo Lazarus, and Franco E. Bourhis. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from rangers-2004.jpg): masters: Jen Kaufman, Liz Kolinski | rangers: Taylor Vrieze, Alex Krivicky, Jo Lazarus, Franco E. Bourhis. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'Rangers 2004' plaque names 'Masters' Jen Kaufman and Liz Kolinski, and campers Taylor Vrieze, Alex Krivicky, Jo Lazarus, and Franco E. Bourhis. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from rangers-2004.jpg): masters: Jen Kaufman, Liz Kolinski | rangers: Taylor Vrieze, Alex Krivicky, Jo Lazarus, Franco E. Bourhis. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: note corrected: 'enclosing a stylised hatchet' should be: A canoe carried on a pair of walking legs, as on a portage road sign.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28600,7 +28600,7 @@
     },
     {
       "fact_id": "f_1685",
-      "claim": "A 'Sailing Staff of 85' plaque (with a verse signed 'Fred Rogers') names, each with a bracketed nickname, Scott 'Gumby' MacLeod, Ian 'Mau-Mau' Cleghorn, Mike 'Mr. R' Bishop, Rob 'Bambi' Bassett, Steve 'Beauty' Henle, Peter 'Opie' Harries, and Brad 'Conducter' Tagieff. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from sailing-staff-1985.jpg): staff: 'Gumby' Scott MacLeod, 'Mau-Mau' Ian Cleghorn, 'Mr. R' Mike Bishop, 'Bambi' Rob Bassett, 'S. Beauty' Steve Henle, 'Opie' Peter Harries, 'Conductor' Brad Tagieff | verse: Propel, propel, propel your craft, gently down liquid solution. Ecstatically, ecstatically, ecstatically, ecstatically. Existance is but an illussion. -- Fred Rogers | footer: I think I will grow 12\" today. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'Sailing Staff of 85' plaque (with a verse signed 'Fred Rogers') names, each with a bracketed nickname, Scott 'Gumby' MacLeod, Ian 'Mau-Mau' Cleghorn, Mike 'Mr. R' Bishop, Rob 'Bambi' Bassett, Steve 'Beauty' Henle, Peter 'Opie' Harries, and Brad 'Conducter' Tagieff. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from sailing-staff-1985.jpg): staff: 'Gumby' Scott MacLeod, 'Mau-Mau' Ian Cleghorn, 'Mr. R' Mike Bishop, 'Bambi' Rob Bassett, 'S. Beauty' Steve Henle, 'Opie' Peter Harries, 'Conductor' Brad Tagieff | verse: Propel, propel, propel your craft, gently down liquid solution. Ecstatically, ecstatically, ecstatically, ecstatically. Existance is but an illussion. -- Fred Rogers | footer: I think I will grow 12\" today. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: ''Conductor' Brad Tagieff' reads 'Conducter' Brad Tagieff.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28620,7 +28620,7 @@
     },
     {
       "fact_id": "f_1686",
-      "claim": "A 'C. de B. Tent #1, Canoe Trip 1975' plaque names Chris Gordon, Michael Sakal, Adam Steinhouse, Scott Whitehouse, John Wylie, Burke Lawrence, and Stephen Reizes. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from senior-boys-1975.jpg): members: Robert Aboud, Ian Chats, Chris Gordon, Michael Sakal, Adam Steinhouse, Scott Whitehouse, John Wylie, Burke Lawrence, Stephen Reizes. READINGS HELD AT REDUCED CONFIDENCE: Ian Chats. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'C. de B. Tent #1, Canoe Trip 1975' plaque names Chris Gordon, Michael Sakal, Adam Steinhouse, Scott Whitehouse, John Wylie, Burke Lawrence, and Stephen Reizes. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from senior-boys-1975.jpg): members: Robert Aboud, Ian Chats, Chris Gordon, Michael Sakal, Adam Steinhouse, Scott Whitehouse, John Wylie, Burke Lawrence, Stephen Reizes. READINGS HELD AT REDUCED CONFIDENCE: Ian Chats. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Ian Chats' reads Ian Chate; note corrected: 'two red-and-white rafts' should be: two red-and-white canoes, three paddlers in each.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28637,7 +28637,7 @@
     },
     {
       "fact_id": "f_1687",
-      "claim": "A 'Suez Bridge, Senior Boys '87' plaque carries only a title/location marker with no name list, its paint heavily worn.",
+      "claim": "A 'Suez Bridge, Senior Boys '87' plaque carries only a title/location marker with no name list, its paint heavily worn. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: nothing changed. IN DOUBT: 'It is Watt' may read Wa[t/f]t: this frame does not settle it.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28708,7 +28708,7 @@
     },
     {
       "fact_id": "f_1691",
-      "claim": "A 'Yak Trip '09' plaque (1st session) names counsellor Nick Zarins and campers Alex Laporte, Noah Bennett, listing a weekly routine including 'Yak Saturdays', 'Mosquito Mondays', and 'grilled cheese Thursdays'. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from senior-boys-trip-2009.jpg): counsellor: Nikk Zarins | tripper: Emma Arday | wolf: Phil Simon | campers: Alex Laporte, Shawn Moriarty 'Big Daddy', Noah Bennett, Golan Bitton | weekly routine: Yak Saturdays, Leg Physics Sundays, Mosquito Mondays, Tripper Tree Tuesdays, Whitewater Wednesdays, [?] Thursdays | footer: Grilled Cheese. This fact previously carried 3 of the 8 names on the object. READINGS HELD AT REDUCED CONFIDENCE: Emma Arday; Phil Simon; Golan Bitton. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'Yak Trip '09' plaque (1st session) names counsellor Nick Zarins and campers Alex Laporte, Noah Bennett, listing a weekly routine including 'Yak Saturdays', 'Mosquito Mondays', and 'grilled cheese Thursdays'. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from senior-boys-trip-2009.jpg): counsellor: Nikk Zarins | tripper: Emma Arday | wolf: Phil Simon | campers: Alex Laporte, Shawn Moriarty 'Big Daddy', Noah Bennett, Golan Bitton | weekly routine: Yak Saturdays, Leg Physics Sundays, Mosquito Mondays, Tripper Tree Tuesdays, Whitewater Wednesdays, [?] Thursdays | footer: Grilled Cheese. This fact previously carried 3 of the 8 names on the object. READINGS HELD AT REDUCED CONFIDENCE: Emma Arday; Phil Simon; Golan Bitton. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: '1st Session 2009' reads 3rd Session 2009; '5 days on the Rouge' reads 6 Days on the Rouge; 'Nikk Zarins' reads Nick Zarins; 'Emma Arday' reads Emma Anders; 'Phil Simon' reads Phil S[?]d; note corrected: 'Phil Simon' should be: Phil S[?]d; 'Shawn Moriarty 'Big Daddy'' reads Shawn Marwitz 'Big Shawn'; 'Noah Bennett' reads Noah Bernett; 'Golan Bitton' reads Golan Bitton-Y.; 'Leg Physics Sundays' reads Lego Physics Sundays; 'Mosquito Mondays' reads Mosquito Mundays; '[?] Thursdays' reads ...the end Thursdays??. PROBABLE, NOT CERTAIN: Nick Zarins; Phil S[?]d; Shawn Marwitz 'Big Shawn'; Noah Bernett; Mosquito Mundays; ...the end Thursdays??.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28762,7 +28762,7 @@
     },
     {
       "fact_id": "f_1694",
-      "claim": "A 'Senior 2006 Girls' plaque ('S.D. Lisa Kirsch') names Rochelle Lazarus, Bex Reisler, Avra Morein, and Karlenne Durena; the lower half of the plaque is faded and its 'Special Guests' list is largely illegible. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from senior-girls-2006.jpg): section director: Lisa Kirsch | members: Rochelle Lazarus, Bex Reisler, Avra Morein, Karlenne Durena | special guests faded: Jess Dobrinski, Vienna Napier, [two or three further names, unreadable] | song list faded: Sing[?] the night, Step by Step, Tainted Love, Proud Mary. READINGS HELD AT REDUCED CONFIDENCE: the entire 'Special Guests' block, painted in pale green and now nearly gone; the song titles, in faded red, of which 'Tainted Love' and 'Proud Mary' are legible and the other two are not. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'Senior 2006 Girls' plaque ('S.D. Lisa Kirsch') names Rochelle Lazarus, Bex Reisler, Avra Morein, and Karlenne Durena; the lower half of the plaque is faded and its 'Special Guests' list is largely illegible. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from senior-girls-2006.jpg): section director: Lisa Kirsch | members: Rochelle Lazarus, Bex Reisler, Avra Morein, Karlenne Durena | special guests faded: Jess Dobrinski, Vienna Napier, [two or three further names, unreadable] | song list faded: Sing[?] the night, Step by Step, Tainted Love, Proud Mary. READINGS HELD AT REDUCED CONFIDENCE: the entire 'Special Guests' block, painted in pale green and now nearly gone; the song titles, in faded red, of which 'Tainted Love' and 'Proud Mary' are legible and the other two are not. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: '[two or three further names, unreadable]' reads five further lines: B[?] [?]sict; [?]; [?]ell[?]; [?] Howard; [?]; 'Sing[?] the night' reads Sing[?] @ night; added: \"Don't be fooled\"; fragment 'painted in pale green' reads the guest names are in faded purple-brown; only the stars are green. PROBABLE, NOT CERTAIN: five further lines: B[?] [?]sict; [?]; [?]ell[?]; [?] Howard; [?]; Sing[?] @ night. IN DOUBT: 'Jess Dobrinski' may read Jess Dabrinski.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28797,7 +28797,7 @@
     },
     {
       "fact_id": "f_1696",
-      "claim": "A 'Basin, 1st Session KK 2007' plaque (a vertical B-A-S-I-N acrostic naming 'Les Pépites') names Emma 'Peter' Anders and, with lower confidence, Pia Bastide, Alexandra Day, Marie Ajcerra, and Violette Papin. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from senior-girls-basin-2007.jpg): counsellor: Emma 'Peter' Anders | acrostic B A S I N: Pia 'Pita' Bastida, Alexandra 'Sprout' Day, Anouk 'Bean' Vallieres, Marie 'Snap' Aguerra, [?] 'Pod' Long-Raymond | others: Lou-Anne [?], Camille 'Breus' Papin. READINGS HELD AT REDUCED CONFIDENCE: every camper name here -- they are written in dark green over a green splattered ground, the lowest-contrast roster in the album after Basin Burbujas. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'Basin, 1st Session KK 2007' plaque (a vertical B-A-S-I-N acrostic naming 'Les Pépites') names Emma 'Peter' Anders and, with lower confidence, Pia Bastide, Alexandra Day, Marie Ajcerra, and Violette Papin. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from senior-girls-basin-2007.jpg): counsellor: Emma 'Peter' Anders | acrostic B A S I N: Pia 'Pita' Bastida, Alexandra 'Sprout' Day, Anouk 'Bean' Vallieres, Marie 'Snap' Aguerra, [?] 'Pod' Long-Raymond | others: Lou-Anne [?], Camille 'Breus' Papin. READINGS HELD AT REDUCED CONFIDENCE: every camper name here -- they are written in dark green over a green splattered ground, the lowest-contrast roster in the album after Basin Burbujas. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Pia 'Pita' Bastida' reads Pia 'Pita' Bastide; 'Alexandra 'Sprout' Day' reads Alexandra 'spray' Day; 'Marie 'Snap' Aguerra' reads Maite 'Snap' Azcorra; '[?] 'Pod' Long-Raymond' reads Lauriane '[?]' Long-Raymond; 'Lou-Anne [?]' reads Lou '[?]owl' [?]re; 'Camille 'Breus' Papin' reads Valérie 'brous' Papin; note corrected: 'every nickname is a food or a seed -- Pita, Sprout, Bean, Snap, Pod' should be: Pita, spray, bean, Snap, an unread s...d word, a word like Mowl, brous; note corrected: 'one girl per letter' should be: two devices: pink BASIN letters down the left edge, and enlarged black initials P-A-A-M-L-L-V for seven girls; Pia and Valérie sit beside a full word BASIN. PROBABLE, NOT CERTAIN: Pia 'Pita' Bastide; Maite 'Snap' Azcorra; Lauriane '[?]' Long-Raymond; Lou '[?]owl' [?]re; Valérie 'brous' Papin.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28814,7 +28814,7 @@
     },
     {
       "fact_id": "f_1697",
-      "claim": "A carved circular 'Senior Girls Staff '82' plaque (with a painted phoenix/thunderbird) names only first names: Cary, Nadine, Heather, Tori, Patti, Pam, Clare, Cristina, and Jane. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from senior-girls-staff-1982.jpg): members: Cary, Patti, Nadine, Pen, Heather, Clare, Tori, Cristina, Jane. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A carved circular 'Senior Girls Staff '82' plaque (with a painted phoenix/thunderbird) names only first names: Cary, Nadine, Heather, Tori, Patti, Pam, Clare, Cristina, and Jane. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from senior-girls-staff-1982.jpg): members: Cary, Patti, Nadine, Pen, Heather, Clare, Tori, Cristina, Jane. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Pen' reads Pam.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -28966,7 +28966,7 @@
     },
     {
       "fact_id": "f_1706",
-      "claim": "A 'Staff 2000' plaque carries the Latin motto 'Non Nobis Solum' ('Not for ourselves alone') flanked by a canoe-paddle and tomahawk icon; its name columns are too small to transcribe reliably from the available photograph.",
+      "claim": "A 'Staff 2000' plaque carries the Latin motto 'Non Nobis Solum' ('Not for ourselves alone') flanked by a canoe-paddle and tomahawk icon; its name columns are too small to transcribe reliably from the available photograph. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: THE NAMES CAN BE READ. Four columns hold 66 names (17, 16, 16 and 17): Christian Alain-Leblanc, Jason Bond, Alex Bonebakker, Leigh Boynton, Danielle Braidwood, Jon Brown, Matt Busbridge, Rob Cara[?], Bram Caron, Michelle Caron, Marc Chamberland, Tom Clark, Dominic Clarke, Sophie Colaetto, Beck Collin, Claude Beaulieu, Pierre Gagnon, Antonio Contreras, Erin Corber, Geoff Cowley, Sebastian D'Addario, Pat Ded[?]cks-Collins, Guzzo DesForges, Stephanie Du[?]oc, Maria English, Justin Francis, Tim Gillette, Heidi Hawkins, Kesia Henry, Flicky Jarvie, Mike Johnson, Dalia Koch[?]f, Robert Tessier, Jay Ka[?]er, Julie-Anne King, Hannah Kingsley, Hannah Klein, Jenny Kyte, Marissa Kyte, Mark Kyte, Marilyn Laurin, Laurie Les[?]ov, Christine Le[?]is, Bex Lovell, Lorna McNeish, Bean Moreau, Aisling O'Gorman, Chris Owen, Sylvain Tessier, Gord Patton, Sarah Pinchevsky, Gareth Potter, Hilary Prince, Anna Sarkissian, Nat Schrager, Madeleine Sharp, Brian Shevchenko, Lauren Spevack, Rachel Voss, Em Watt, Joshua Weisbord, Jordi Montblanc, Lucia Quiroga, Manuel Quiroga, Joanna Hoad, Marc Bordeleau. UNCERTAIN: Danielle Braidwood; Rob Cara[?]; Bram Caron; Michelle Caron; Sophie Colaetto; Beck Collin; Pat Ded[?]cks-Collins; Stephanie Du[?]oc; Heidi Hawkins; Kesia Henry; Dalia Koch[?]f; Jay Ka[?]er; Jenny Kyte; Laurie Les[?]ov; Christine Le[?]is (Lewis or Lenis); Bean Moreau; Nat Schrager; Em Watt (or Erin); Leigh Boynton.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -29107,7 +29107,7 @@
     },
     {
       "fact_id": "f_1714",
-      "claim": "A carved 'Viking Day 1972 — Sweden' plaque bears a Viking longship illustration and no names.",
+      "claim": "A carved 'Viking Day 1972 — Sweden' plaque bears a Viking longship illustration and no names. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Viking Day 1972 -- Sweden' reads Viking Day 1972 -- Winner -- Sweden.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -29159,7 +29159,7 @@
     },
     {
       "fact_id": "f_1717",
-      "claim": "A severely faded, water-damaged 'Voyageurs 300km '98' plaque preserves only the title and the first names Carine and Camille; the remainder of the text is not recoverable from the available photograph.",
+      "claim": "A severely faded, water-damaged 'Voyageurs 300km '98' plaque preserves only the title and the first names Carine and Camille; the remainder of the text is not recoverable from the available photograph. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: first names Carine, Camille, Meghan and probably Marina. The word after Camille starts Da- and may be a separate name, so 'Camille Day' is withdrawn as a full name. UNCERTAIN: Marina; Da[?]; Jil[?].",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -29175,7 +29175,7 @@
     },
     {
       "fact_id": "f_1718",
-      "claim": "A weathered driftwood 'Voyageurs '98' sign preserves only fragmentary names (Pat, Jon, Max, and partial 'Andréanne', 'Lauren'); a separate carved paddle nearby ('totem paddle') names Julian Cooper, Tom 'Tigersnake' Guilbert, Jonathan 'Attila' Nagels, Stewart 'Stalin' Polsky, and Sam 'Saddam' Trowbridge under the mottos 'Respect' and 'Knowledge'.",
+      "claim": "A weathered driftwood 'Voyageurs '98' sign preserves only fragmentary names (Pat, Jon, Max, and partial 'Andréanne', 'Lauren'); a separate carved paddle nearby ('totem paddle') names Julian Cooper, Tom 'Tigersnake' Guilbert, Jonathan 'Attila' Nagels, Stewart 'Stalin' Polsky, and Sam 'Saddam' Trowbridge under the mottos 'Respect' and 'Knowledge'. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: seven first names: Mhairi, Pat, Jon, Max, Andréanne, Matt and Lauren. The small line at upper right reads 3rd Session. Three more names are unread. UNCERTAIN: Mhairi; Lauren.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -29193,7 +29193,7 @@
     },
     {
       "fact_id": "f_1719",
-      "claim": "A 'The Year 2000 Was the Year of the Voyageurs' plaque credits 'Capitaine' Lorna McNeish and names Hannah, Alexandra, Sara, Ariel, David, Sarah, Alicia, Genevieve, Leigh, Anna, Jordi, Tullia, Alexander, and Evan, under the motto 'You can take our lives but you'll never take our paddles!'. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from voyageurs-2000.jpg): capitaine: Lorna McNeish | assistants: Danielle Braidwood, Emma [?]tter, Matt Busbridge | mottos: You can take our lives but you'll never take our PADDLES!, We Got Spirit, VICTORY, We are what? HARDCORE!. READINGS HELD AT REDUCED CONFIDENCE: the roster block itself -- roughly 30 first names painted in thin pencil-like script directly over a red-and-white spiral, largely unreadable at this resolution; fragments include Hannah, Alexandra, Sara, Ariel, Phil, Jessie, Vicky, Lauren, Sarah, Alicia, George, Amanda, Leigh, Gordo, Olivia, Evan. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'The Year 2000 Was the Year of the Voyageurs' plaque credits 'Capitaine' Lorna McNeish and names Hannah, Alexandra, Sara, Ariel, David, Sarah, Alicia, Genevieve, Leigh, Anna, Jordi, Tullia, Alexander, and Evan, under the motto 'You can take our lives but you'll never take our paddles!'. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from voyageurs-2000.jpg): capitaine: Lorna McNeish | assistants: Danielle Braidwood, Emma [?]tter, Matt Busbridge | mottos: You can take our lives but you'll never take our PADDLES!, We Got Spirit, VICTORY, We are what? HARDCORE!. READINGS HELD AT REDUCED CONFIDENCE: the roster block itself -- roughly 30 first names painted in thin pencil-like script directly over a red-and-white spiral, largely unreadable at this resolution; fragments include Hannah, Alexandra, Sara, Ariel, Phil, Jessie, Vicky, Lauren, Sarah, Alicia, George, Amanda, Leigh, Gordo, Olivia, Evan. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Emma [?]tter' reads Ga[?] [?]tter; fragment 'Alexandra' reads Ala[?]na; fragment 'Gordo' reads Gordi; fragment added: Brigid; fragment added: Rachel; fragment added: Annabel; fragment added: Rochelle; fragment added: Zoe; fragment added: Reeva; fragment added: Anna; fragment added: Alexander. PROBABLE, NOT CERTAIN: Ga[?] [?]tter; Ala[?]na; Gordi; Brigid; Rachel; Annabel; Rochelle; Zoe. IN DOUBT: 'George' may read Ge[?].",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -29210,7 +29210,7 @@
     },
     {
       "fact_id": "f_1720",
-      "claim": "A 'Voyageurs — 3rd Session 2010' plaque names Trippers Steve Wesley and Rob Shackell, and campers Ola Kaminski, Belén Azofra, Emily Fleisler, Amanda Gloor, and Ling Yee. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from voyageurs-2010.jpg): trippers: Steve Wesley, Rob Shackell | girls: Ola Kaminski, Belen Azofra, Emily Fleisler, Amanda Gloor, Ling Yee | marginalia: Chocolate Pinaz, No Homo, Mama Leech, Go change in the forest!, 1,2,3...TRUSH!, Platform, Boosled, Tan me!, This is not a river, this is a 'trucking' puddle. READINGS HELD AT REDUCED CONFIDENCE: Ling Yee. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'Voyageurs — 3rd Session 2010' plaque names Trippers Steve Wesley and Rob Shackell, and campers Ola Kaminski, Belén Azofra, Emily Fleisler, Amanda Gloor, and Ling Yee. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from voyageurs-2010.jpg): trippers: Steve Wesley, Rob Shackell | girls: Ola Kaminski, Belen Azofra, Emily Fleisler, Amanda Gloor, Ling Yee | marginalia: Chocolate Pinaz, No Homo, Mama Leech, Go change in the forest!, 1,2,3...TRUSH!, Platform, Boosled, Tan me!, This is not a river, this is a 'trucking' puddle. READINGS HELD AT REDUCED CONFIDENCE: Ling Yee. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Chocolate Pinaz' reads Chocolate Milk; 'Boosled' reads Bobsled. IN DOUBT: 'Tan me!' may read Ton me!.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -29228,7 +29228,7 @@
     },
     {
       "fact_id": "f_1721",
-      "claim": "A 'Missinaibi 2008 — Voyageurs 21 Days Ultimate' plaque (flanked by two feather-decorated paddle plaques) names, with reduced confidence, Bruce Weihs, Jeff White, Katie Kovacs, Rob Shackell, Oskar Newman, and Alex Zannis, referencing the Missinaibi River canoe route. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from voyageurs-21-days-2008.jpg): centre board: MISSINAIBI 2008 / Voyageurs 21 Days Ultimate -- painted with a sun face, a bear paw, and the river through hills | right paddle: Oskar Nyman, Meyland G-Labelle, Pedri Aran, Alex Zannis | left paddle: [?], Jeff Ware, Nino Kovacs, Julian Cooper, Rob Shackell. READINGS HELD AT REDUCED CONFIDENCE: the entire left paddle -- the colour lettering has faded badly and every reading on it is provisional; Pedri Aran; Meyland G-Labelle. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'Missinaibi 2008 — Voyageurs 21 Days Ultimate' plaque (flanked by two feather-decorated paddle plaques) names, with reduced confidence, Bruce Weihs, Jeff White, Katie Kovacs, Rob Shackell, Oskar Newman, and Alex Zannis, referencing the Missinaibi River canoe route. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from voyageurs-21-days-2008.jpg): centre board: MISSINAIBI 2008 / Voyageurs 21 Days Ultimate -- painted with a sun face, a bear paw, and the river through hills | right paddle: Oskar Nyman, Meyland G-Labelle, Pedri Aran, Alex Zannis | left paddle: [?], Jeff Ware, Nino Kovacs, Julian Cooper, Rob Shackell. READINGS HELD AT REDUCED CONFIDENCE: the entire left paddle -- the colour lettering has faded badly and every reading on it is provisional; Pedri Aran; Meyland G-Labelle. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Oskar Nyman' reads Oskar Newsom; 'Pedri Aran' reads Cédri Caron; '[?]' reads Ulysse C[?]; 'Nino Kovacs' reads Daniel Navaro; 'Julian Cooper' reads Julian Dobie; note corrected: 'a 'Swazi Tent 2002 FTR' wooden arrow' should be: the Yak Trip '09 stake: STASHY TENT, F.T.R, 3rd SESSION 2009 (the object in senior-boys-trip-2009.jpg); note corrected: 'a red board reading '...UM'S OLDEST'' should be: Kathy's KOOLEST Kanawana KIDS (the board in kanawana-kids-1989.jpg). PROBABLE, NOT CERTAIN: Oskar Newsom; Ulysse C[?]; Daniel Navaro; Julian Dobie. IN DOUBT: 'Jeff Ware' may read Jeff W[?].",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -29245,7 +29245,7 @@
     },
     {
       "fact_id": "f_1722",
-      "claim": "An 'Ashuapmushuan Explosion 2010' plaque names Trippers Rob Shackell and Steve Wesley, and JC Tristan Eves, referencing the Ashuapmushuan River canoe route. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from voyageurs-trip-2010.jpg): trippers: Rob Shackell, Steve Wesley | jc: Tristan Eves | campers: Marcello Tremonti, Charlie Sauve, Flora Capony, Rudy Ogden-Rinard, Sophie Gagne Landmann, Charlotte Blanc Paque. This fact previously carried 3 of the 9 names on the object. READINGS HELD AT REDUCED CONFIDENCE: Marcello Tremonti; Rudy Ogden-Rinard; Sophie Gagne Landmann. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "An 'Ashuapmushuan Explosion 2010' plaque names Trippers Rob Shackell and Steve Wesley, and JC Tristan Eves, referencing the Ashuapmushuan River canoe route. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from voyageurs-trip-2010.jpg): trippers: Rob Shackell, Steve Wesley | jc: Tristan Eves | campers: Marcello Tremonti, Charlie Sauve, Flora Capony, Rudy Ogden-Rinard, Sophie Gagne Landmann, Charlotte Blanc Paque. This fact previously carried 3 of the 9 names on the object. READINGS HELD AT REDUCED CONFIDENCE: Marcello Tremonti; Rudy Ogden-Rinard; Sophie Gagne Landmann. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Marcello Tremonti' reads Marcello Trusendi; 'Flora Capony' reads Flore Capony; 'Rudy Ogden-Rinard' reads Rudy Ogden Rivard; note corrected: 'Flora Capony' should be: Flore Capony.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -29264,7 +29264,7 @@
     },
     {
       "fact_id": "f_1723",
-      "claim": "A '6.4km Portage — Voyageurs 4th Session 2001' plaque (bordered with river stones) names Rob Shackell and Pat Lazarus among lower-confidence additional names. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from voyaugeurs-2001.jpg): trippers: Louis Less[ard], Jen Kauf[man] | members: Rob Shackell, Victor Sose, Jamie Buttle, Pierre Larouche, Pat Lazarus. This fact previously carried 2 of the 7 names on the object. READINGS HELD AT REDUCED CONFIDENCE: Victor Sose; the tripper line, whose surnames run off the board's lower edge. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A '6.4km Portage — Voyageurs 4th Session 2001' plaque (bordered with river stones) names Rob Shackell and Pat Lazarus among lower-confidence additional names. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from voyaugeurs-2001.jpg): trippers: Louis Less[ard], Jen Kauf[man] | members: Rob Shackell, Victor Sose, Jamie Buttle, Pierre Larouche, Pat Lazarus. This fact previously carried 2 of the 7 names on the object. READINGS HELD AT REDUCED CONFIDENCE: Victor Sose; the tripper line, whose surnames run off the board's lower edge. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: fragment 'the tripper line, whose surnames run off the board's lower edge' reads Both lines lie above the lower edge; the surname endings are lost to worn, dark paint at the right side..",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -29282,7 +29282,7 @@
     },
     {
       "fact_id": "f_1724",
-      "claim": "A shield-shaped 'Western Day Trophy Winners' plaque (1968) names the winning team 'Cowboys' with no individual names.",
+      "claim": "A shield-shaped 'Western Day Trophy Winners' plaque (1968) names the winning team 'Cowboys' with no individual names. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: note corrected: 'a crossed rifle and a boomerang or horn' should be: two crossed knives with brown handles and turquoise blades, and a long-barrelled handgun.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -29314,7 +29314,7 @@
     },
     {
       "fact_id": "f_1726",
-      "claim": "A 'Zodiac' cabin-naming plaque ('This cabin was named 1st Session 2000 by:') names Emily Feist, Rachel Voss, Lianne Rothstein, and Andrea Ehslauf among partly-uncertain additional names. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from zodiac-2000.jpg): namers: Lorna McNeish, Emily Feist, Andrea Ehrlauf, Talia N., Rachel Voss, Evelyne Smith, Lianne Rothstein, Rayna Gold | text: This cabin was named 1st Session 2000 by:. READINGS HELD AT REDUCED CONFIDENCE: Andrea Ehrlauf; Talia N.; Rayna Gold -- the lower entries are in faded pencil and marker rather than paint. The text before this marker is the original record and is preserved unchanged.",
+      "claim": "A 'Zodiac' cabin-naming plaque ('This cabin was named 1st Session 2000 by:') names Emily Feist, Rachel Voss, Lianne Rothstein, and Andrea Ehslauf among partly-uncertain additional names. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from zodiac-2000.jpg): namers: Lorna McNeish, Emily Feist, Andrea Ehrlauf, Talia N., Rachel Voss, Evelyne Smith, Lianne Rothstein, Rayna Gold | text: This cabin was named 1st Session 2000 by:. READINGS HELD AT REDUCED CONFIDENCE: Andrea Ehrlauf; Talia N.; Rayna Gold -- the lower entries are in faded pencil and marker rather than paint. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Andrea Ehrlauf' reads Andrea Elalouf; 'Rayna Gold' reads Raquel Gold. PROBABLE, NOT CERTAIN: Andrea Elalouf. IN DOUBT: 'Talia N.' may read Tal[?]a N[?].",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -30520,7 +30520,7 @@
     },
     {
       "fact_id": "f_1796",
-      "claim": "Close re-examination of the 2000 CIT plaque (f_1619, previously obscured by a strap in the original photo crop) reveals the 'CIT Program Director' signature most plausibly reads 'Manuel Quiroga' (cursive handwriting, good but not absolute confidence). This is independently corroborated by pureexploration.com's instructor bio for a Manuel Quiroga (born Rosario, Argentina), which states: 'In 1998, he moved to Canada where he worked as a Canoe Guide and Program Director at YMCA Camp Kanawana. After 2 years, he decided to return to Argentina' -- consistent with a 2000 departure. A separate, IFMGA-certified mountain guide named Manuel Quiroga has been based in El Chaltén, Patagonia since 2000, timeline-consistent with the same person but not explicitly confirmed as identical in any single source. Maria English (documented 'CIT Director' 1999-2001) and Manuel appear to have held distinct, complementary titles in 2000 (broader CIT Director vs. program-specific director), not a conflicting or confused pair.",
+      "claim": "Close re-examination of the 2000 CIT plaque (f_1619, previously obscured by a strap in the original photo crop) reveals the 'CIT Program Director' signature most plausibly reads 'Manuel Quiroga' (cursive handwriting, good but not absolute confidence). This is independently corroborated by pureexploration.com's instructor bio for a Manuel Quiroga (born Rosario, Argentina), which states: 'In 1998, he moved to Canada where he worked as a Canoe Guide and Program Director at YMCA Camp Kanawana. After 2 years, he decided to return to Argentina' -- consistent with a 2000 departure. A separate, IFMGA-certified mountain guide named Manuel Quiroga has been based in El Chaltén, Patagonia since 2000, timeline-consistent with the same person but not explicitly confirmed as identical in any single source. Maria English (documented 'CIT Director' 1999-2001) and Manuel appear to have held distinct, complementary titles in 2000 (broader CIT Director vs. program-specific director), not a conflicting or confused pair. || CONFIRMED 2026-12-23: 'Manuel Quiroga' is painted in full on the Staff 2000 board (f_5896).",
       "sources": [
         "src_flickr_kanawana_plaque_album",
         "src_pureexploration_manuel_quiroga"
@@ -30706,7 +30706,7 @@
     },
     {
       "fact_id": "f_1806",
-      "claim": "A weathered, deeply-carved wooden plaque (assets/images/plaques/dsc-0544.jpg), stylistically distinct from the painted section-roster boards making up most of the plaque collection, appears to read approximately 'Wizard of Oz Day / Kamp Kanawana / Winning Team / of 19[??] / [illegible team name]' -- suggesting a previously undocumented themed color-war/trophy event, structurally parallel to the already-documented 'Western Day' (1968, f_1724) and 'Viking Day' (1972, f_1714). The exact year and team name could not be read even after contrast enhancement; this reading is low-confidence.",
+      "claim": "A weathered, deeply-carved wooden plaque (assets/images/plaques/dsc-0544.jpg), stylistically distinct from the painted section-roster boards making up most of the plaque collection, appears to read approximately 'Wizard of Oz Day / Kamp Kanawana / Winning Team / of 19[??] / [illegible team name]' -- suggesting a previously undocumented themed color-war/trophy event, structurally parallel to the already-documented 'Western Day' (1968, f_1724) and 'Viking Day' (1972, f_1714). The exact year and team name could not be read even after contrast enhancement; this reading is low-confidence. || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: the year reads 1980 and the last line, the winning team, reads DOROTHY. Both are probable. The earlier note that the team name could not be read is superseded. UNCERTAIN: the 8 in 1980; DOROTHY.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -105762,6 +105762,198 @@
       "date_ref": "1997-2002",
       "conflicts_with": [],
       "added_version": "11.94",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_5894",
+      "claim": "THE JUNIOR COUNSELLORS OF 1965 CAN BE NAMED: Owen Menzel, Peter Hassall, John Sved, Glenn Hector, Eric Jacques, David Rouatt, Kent Harding, Tom Roberts and John Rejhon. The JC 65 plaque writes each name as its own circle, given name over the top and surname along the bottom. Earlier readings treated the whole ring as one line and joined neighbours (f_1634).",
+      "sources": [
+        "src_flickr_kanawana_plaque_album"
+      ],
+      "confidence": "stated",
+      "category": "staff",
+      "entities": [
+        "Owen Menzel",
+        "Peter Hassall",
+        "John Sved",
+        "Glenn Hector",
+        "Eric Jacques",
+        "David Rouatt",
+        "Kent Harding",
+        "Tom Roberts",
+        "John Rejhon"
+      ],
+      "date_ref": "1965",
+      "conflicts_with": [],
+      "added_version": "11.95",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_5895",
+      "claim": "THE 'STAFF 2000' BOARD HOLDS 66 NAMES AND MOST CAN BE READ. It had been recorded as illegible (f_1706). Other plaques support many of the readings: Joanna Hoad, Christian Alain Leblanc, Brian Shevchenko and Marilyn Laurin are on Staff 97; Robert and Sylvain Tessier, Marc Chamberland and Guzzo Desforges are on Staff 02; Jason Bond, Justin Francis and Chris Owen were CITs in 1997, and Matt Busbridge, Mike Johnson, Alex Bonebakker and Sarah Pinchevsky in 1998. Nineteen readings are marked uncertain in the audit record.",
+      "sources": [
+        "src_flickr_kanawana_plaque_album"
+      ],
+      "confidence": "stated",
+      "category": "staff",
+      "entities": [
+        "Christian Alain-Leblanc",
+        "Jason Bond",
+        "Alex Bonebakker",
+        "Leigh Boynton",
+        "Danielle Braidwood",
+        "Jon Brown",
+        "Matt Busbridge",
+        "Rob Cara[?]",
+        "Bram Caron",
+        "Michelle Caron",
+        "Marc Chamberland",
+        "Tom Clark",
+        "Dominic Clarke",
+        "Sophie Colaetto",
+        "Beck Collin",
+        "Claude Beaulieu",
+        "Pierre Gagnon",
+        "Antonio Contreras",
+        "Erin Corber",
+        "Geoff Cowley",
+        "Sebastian D'Addario",
+        "Pat Ded[?]cks-Collins",
+        "Guzzo DesForges",
+        "Stephanie Du[?]oc",
+        "Maria English",
+        "Justin Francis",
+        "Tim Gillette",
+        "Heidi Hawkins",
+        "Kesia Henry",
+        "Flicky Jarvie",
+        "Mike Johnson",
+        "Dalia Koch[?]f",
+        "Robert Tessier",
+        "Jay Ka[?]er",
+        "Julie-Anne King",
+        "Hannah Kingsley",
+        "Hannah Klein",
+        "Jenny Kyte",
+        "Marissa Kyte",
+        "Mark Kyte",
+        "Marilyn Laurin",
+        "Laurie Les[?]ov",
+        "Christine Le[?]is",
+        "Bex Lovell",
+        "Lorna McNeish",
+        "Bean Moreau",
+        "Aisling O'Gorman",
+        "Chris Owen",
+        "Sylvain Tessier",
+        "Gord Patton",
+        "Sarah Pinchevsky",
+        "Gareth Potter",
+        "Hilary Prince",
+        "Anna Sarkissian",
+        "Nat Schrager",
+        "Madeleine Sharp",
+        "Brian Shevchenko",
+        "Lauren Spevack",
+        "Rachel Voss",
+        "Em Watt",
+        "Joshua Weisbord",
+        "Jordi Montblanc",
+        "Lucia Quiroga",
+        "Manuel Quiroga",
+        "Joanna Hoad",
+        "Marc Bordeleau"
+      ],
+      "date_ref": "2000",
+      "conflicts_with": [],
+      "added_version": "11.95",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_5896",
+      "claim": "MANUEL QUIROGA IS PAINTED IN FULL ON THE STAFF 2000 BOARD, beside Lucia Quiroga. The 2000 CIT board credits only a 'CIT Program Director: Manuel' with a hard signature, which f_1796 read as plausibly Quiroga. The staff board of the same year confirms the surname.",
+      "sources": [
+        "src_flickr_kanawana_plaque_album"
+      ],
+      "confidence": "stated",
+      "category": "staff",
+      "entities": [
+        "Manuel Quiroga",
+        "Lucia Quiroga"
+      ],
+      "date_ref": "2000",
+      "conflicts_with": [],
+      "added_version": "11.95",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_5897",
+      "claim": "WIZARD OF OZ DAY WAS PROBABLY HELD IN 1980, AND THE WINNING TEAM WAS PROBABLY 'DOROTHY'. The carved board (f_1806) reads, from an enlargement: Wizard of Oz Day, Kamp Kanawana, Winning Team of 1980, Dorothy.",
+      "sources": [
+        "src_flickr_kanawana_plaque_album"
+      ],
+      "confidence": "stated",
+      "category": "documents",
+      "entities": [
+        "Camp Kanawana"
+      ],
+      "date_ref": "1980",
+      "conflicts_with": [],
+      "added_version": "11.95",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_5898",
+      "claim": "A PADDLE FROM THE 2010 BASIN TRIP NAMES TEN PEOPLE: Emma Anders, Kate Nugent, Riley Eccles, Sarah Nugent, Svenja Merhi, a Chamandy whose given name is unclear, Aimée Jabbour, Corey Levine, Zoey Stark and Farida Abdullina. It is lettered Basin '10, Session 1, Adventurers Extreme, Like a Boss, and lists whitewater rafting, whitewater kayaking and a high angle ropes course. Eccles, Merhi and Abdullina are probable readings.",
+      "sources": [
+        "src_flickr_kanawana_plaque_album"
+      ],
+      "confidence": "stated",
+      "category": "documents",
+      "entities": [
+        "Emma Anders"
+      ],
+      "date_ref": "2010",
+      "conflicts_with": [],
+      "added_version": "11.95",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_5899",
+      "claim": "THREE BOARDS THAT NO FACT DESCRIBED. (1) A second 1999 CIT board, painted with a ship whose sail carries the names, credits Maria English as CIT Director and probably lists Antonio Contreras and Adrian Galan. (2) The J.B.C. 2x6 of 2006, a plank with an older 'The Woodsmen 2006' beneath, lists a section director, about seven Junior Boys counsellors including probably a Nick Mackenzie, and about eight JCs, mostly unreadable. (3) An undated green board names Jacques Hosson, Christian Leblanc, Arantxa Gurtubay, Brigid Tierney and Laura Hamilton.",
+      "sources": [
+        "src_flickr_kanawana_plaque_album"
+      ],
+      "confidence": "stated",
+      "category": "documents",
+      "entities": [
+        "Maria English",
+        "Antonio Contreras",
+        "Jacques Hosson",
+        "Christian Leblanc",
+        "Arantxa Gurtubay",
+        "Brigid Tierney",
+        "Laura Hamilton"
+      ],
+      "date_ref": "1999-2006",
+      "conflicts_with": [],
+      "added_version": "11.95",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_5900",
+      "claim": "THE REMAINING 89 PLAQUES WERE RE-READ FROM ENLARGEMENTS ON 2026-12-23, COMPLETING THE PASS BEGUN IN f_5888. Agents read 75 blind and 14 faint ones were read directly. Among the 75, 29 needed a changed or added name, and 31 needed no change of any kind. All 151 boards have now been read twice. Corrections are appended to each plaque's own fact, with probable readings named there.",
+      "sources": [
+        "src_flickr_kanawana_plaque_album"
+      ],
+      "confidence": "stated",
+      "category": "documents",
+      "entities": [
+        "Camp Kanawana"
+      ],
+      "date_ref": "2026-12-23",
+      "conflicts_with": [],
+      "added_version": "11.95",
       "added_by": "manual"
     }
   ]

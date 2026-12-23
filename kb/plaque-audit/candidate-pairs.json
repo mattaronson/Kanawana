@@ -1,6 +1,6 @@
 [
  {
-  "a": "'Conductor' Brad Tagieff",
+  "a": "'Conducter' Brad Tagieff",
   "b": "Bradley Tagieff",
   "why": "same surname; one given name is a prefix of the other",
   "low_conf_hint": "",
@@ -80,7 +80,8 @@
   ],
   "a_boards": [
    "cit-1998.jpg",
-   "kanawoodstock-2000.jpg"
+   "kanawoodstock-2000.jpg",
+   "staff-2000.jpg"
   ],
   "b_boards": [
    "voyageurs-1998-2.jpg"
@@ -156,28 +157,6 @@
   "reason": "no board carries both spellings; nothing here decides it"
  },
  {
-  "a": "Bumpy Warren",
-  "b": "Buppy Warren",
-  "why": "same surname; given names differ by one letter",
-  "low_conf_hint": "",
-  "attested_hint": "\"Buppy Warren\" is attested 3 time(s) elsewhere in the KB or wiki; \"Bumpy Warren\" appears nowhere else",
-  "a_years": [
-   1964
-  ],
-  "b_years": [
-   1963
-  ],
-  "a_boards": [
-   "advance-guard-1964.jpg"
-  ],
-  "b_boards": [
-   "advance-guard-1963.jpg"
-  ],
-  "shared_boards": [],
-  "verdict": "open",
-  "reason": "no board carries both spellings; nothing here decides it"
- },
- {
   "a": "Chris Ware",
   "b": "Christopher Ware",
   "why": "same surname; given names are the same name",
@@ -194,6 +173,28 @@
   ],
   "b_boards": [
    "adventurer-boys-2008.jpg"
+  ],
+  "shared_boards": [],
+  "verdict": "open",
+  "reason": "no board carries both spellings; nothing here decides it"
+ },
+ {
+  "a": "Dan Braidwood",
+  "b": "Danielle Braidwood",
+  "why": "same surname; one given name is a prefix of the other",
+  "low_conf_hint": "the audit flagged \"Danielle Braidwood\" as an uncertain reading and did not flag \"Dan Braidwood\"",
+  "attested_hint": "",
+  "a_years": [
+   1998
+  ],
+  "b_years": [
+   2000
+  ],
+  "a_boards": [
+   "lookout-trip-1998.jpg"
+  ],
+  "b_boards": [
+   "staff-2000.jpg"
   ],
   "shared_boards": [],
   "verdict": "open",
@@ -332,6 +333,50 @@
   "reason": "no board carries both spellings; nothing here decides it"
  },
  {
+  "a": "Geoff Cowley",
+  "b": "Geoffry Cowley",
+  "why": "same surname; one given name is a prefix of the other",
+  "low_conf_hint": "",
+  "attested_hint": "",
+  "a_years": [
+   2000
+  ],
+  "b_years": [
+   2000
+  ],
+  "a_boards": [
+   "staff-2000.jpg"
+  ],
+  "b_boards": [
+   "3-km-swim-2000.jpg"
+  ],
+  "shared_boards": [],
+  "verdict": "open",
+  "reason": "no board carries both spellings; nothing here decides it"
+ },
+ {
+  "a": "Gord Patton",
+  "b": "Gordo Patton",
+  "why": "same surname; given names differ by one letter",
+  "low_conf_hint": "",
+  "attested_hint": "",
+  "a_years": [
+   2000
+  ],
+  "b_years": [
+   2002
+  ],
+  "a_boards": [
+   "staff-2000.jpg"
+  ],
+  "b_boards": [
+   "staff-2002.jpg"
+  ],
+  "shared_boards": [],
+  "verdict": "open",
+  "reason": "no board carries both spellings; nothing here decides it"
+ },
+ {
   "a": "Jacques Hodson",
   "b": "Jacques Hosson",
   "why": "same given name; surnames differ by one letter",
@@ -390,50 +435,6 @@
   ],
   "b_boards": [
    "cit-2001.jpg"
-  ],
-  "shared_boards": [],
-  "verdict": "open",
-  "reason": "no board carries both spellings; nothing here decides it"
- },
- {
-  "a": "Kirstin Coughlin",
-  "b": "Kyrstin Coughlin",
-  "why": "same surname; given names differ by one letter",
-  "low_conf_hint": "",
-  "attested_hint": "",
-  "a_years": [
-   2007
-  ],
-  "b_years": [
-   2007,
-   2008
-  ],
-  "a_boards": [
-   "basin-2007.jpg"
-  ],
-  "b_boards": [
-   "basin-2007-2.jpg",
-   "basin-i-bridge-t-bridge-2008.jpg"
-  ],
-  "shared_boards": [],
-  "verdict": "open",
-  "reason": "no board carries both spellings; nothing here decides it"
- },
- {
-  "a": "Laurence Peticlerc",
-  "b": "Laurence Petitclerc",
-  "why": "same given name; surnames differ by one letter",
-  "low_conf_hint": "",
-  "attested_hint": "",
-  "a_years": [
-   2003
-  ],
-  "b_years": [],
-  "a_boards": [
-   "rangers-2003.jpg"
-  ],
-  "b_boards": [
-   "dsc-0559.jpg"
   ],
   "shared_boards": [],
   "verdict": "open",
@@ -516,13 +517,15 @@
   "low_conf_hint": "",
   "attested_hint": "",
   "a_years": [
-   1998
+   1998,
+   2000
   ],
   "b_years": [
    1997
   ],
   "a_boards": [
-   "cit-1998.jpg"
+   "cit-1998.jpg",
+   "staff-2000.jpg"
   ],
   "b_boards": [
    "cit-1997.jpg"

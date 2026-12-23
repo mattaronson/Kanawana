@@ -17,6 +17,8 @@ That raised the obvious question: how many of the other 150 were like this? The 
 
 ## What the audit found
 
+*Verdicts as of the first pass, August 2026.*
+
 | Verdict | Count |
 |---|---|
 | Fact under-records the object | **83** |
@@ -34,7 +36,9 @@ The audit found the missing names, but it did not read all of them correctly. On
 
 The Staff of 1990 board was the worst of the big ones, with 22 of 102 names wrong: "Dickinson" is Schinasi, "Gardner" is Gamberg, "Leilani" is Julian. The Staff '97 board turned out to hold 83 names and not roughly one hundred, and one of the names on the earlier list, "Zoura Lessard", was Louis Lessard read twice [f_5889]. The first reading of the Staff of '79 board had already been checked against a typed staff list [f_2450]. The enlargements reached most of the same corrections without the list, which is the best evidence that the method works.
 
-Readings that are probable and not certain are marked in `kb/plaque-audit/audit.jsonl`. Boards with fewer than ten names have not been re-read, and are queued as p_510.
+Readings that are probable and not certain are marked in `kb/plaque-audit/audit.jsonl`.
+
+The other 89 boards were read the same way on 2026-12-23, so all 151 have now been read twice [f_5900]. Two boards this audit had given up on turned out to be readable. The Staff 2000 board holds 66 names, most of them clear when enlarged [f_5895]. The JC 65 board had been treated as one unbroken ring of letters. It is nine separate circles, one for each junior counsellor of 1965, and all nine can be named [f_5894].
 
 ## Findings that are not name counts
 
@@ -81,7 +85,7 @@ Four rules came out of this pass, each of them learned by getting it wrong first
 1. **Alphabetical order on these boards is a tendency, not a rule.** Late additions get appended out of sequence at the foot of a column. Ordering may *suggest* a reading for a faint name; it must never be used to *exclude* one.
 2. **The shape of an object is evidence.** A bone, a guitar pick, a birdhouse, a drum head, a moose antler, a route map — several boards carry their meaning in their form rather than their text.
 3. **Check whether a central device is a divider or a spine.** One board splits given names to the left and surnames to the right; read as two lists it is nonsense.
-4. **"No names" and "names unreadable" are different claims.** The first closes a question. The second keeps it open — which matters most on the 1994 Nature Trip board, recorded as carrying no names, which in fact carries about fifteen effaced lines. 1994 is the one year with no CIT plaque, making those wings the only surviving roster from that season.
+4. **"No names" and "names unreadable" are different claims.** The first closes a question. The second keeps it open — which matters most on the 1994 Nature Trip board, recorded as carrying no names, which in fact carries about fifteen effaced lines. 1994 is the one year with no CIT plaque, so any names on those wings would be the only surviving ones from that season. Enlarged, the centre block looks like running text beginning "Look", so it may be a verse and not a roster.
 
 ## What this audit changed about how the project checks itself
 
@@ -93,8 +97,8 @@ Two tools came out of the verify pass on the articles above, and both exist beca
 
 ## Open Questions
 
-1. [Important] Can the 1994 Nature Trip board be re-photographed under raking light? It is the highest-value object in the collection and its names are the only ones from that season.
-2. [Important] Four other boards would give up substantially more to a better photograph: Staff 2000 (60–70 names, half illegible), the second 1999 CIT board, the 2001 Malibu canoe (obscured by electrical conduit rather than by wear), and the effaced Kanawana board.
+1. [Important] Can the 1994 Nature Trip board be re-photographed under raking light? It is the only object from that season. Part of its lettering may be a verse and not names.
+2. [Important] Several other boards would give up more to a better photograph: the second 1999 CIT board, the 1979 CIT board, the 2006 J.B.C. 2x6, the 2001 Malibu canoe (obscured by electrical conduit rather than by wear), and the effaced Kanawana board.
 3. [Nice-to-have] Two facts describe one birdhouse. How many other pairs in this knowledge base are two records of a single object?
 
 ## Related Articles

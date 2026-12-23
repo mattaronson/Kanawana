@@ -6198,10 +6198,11 @@
       "rank": 510,
       "type": "VERIFY",
       "weight": 5,
-      "status": "pending",
+      "status": "completed",
       "description": "RE-READ THE SMALLER PLAQUES. The 89 boards not in the 2026-12-22 pass (f_5888) still carry readings made at thumbnail size. Read blind from 5-8x crops, then compare. New photographs would help most on malibu-trip-2001.jpg (right-hand list), rock-tent-2008-2.jpg and lit-2008.jpg (both partly hidden by a pole).",
       "created": "2026-12-22",
-      "blocked_on": null
+      "blocked_on": null,
+      "result": "89 boards re-read 2026-12-23; see f_5894 to f_5900. New photographs would still help: malibu-trip-2001, cit-1999, cit-1979, junior-boys-councellors-2006, voyageurs-2000, nature-trip-1994, dsc-0684."
     }
   ],
   "queue_ordering": {

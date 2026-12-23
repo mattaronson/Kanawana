@@ -7225,3 +7225,8 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Method:** 62 boards cropped and enlarged 5-8x. For 55 of them the new reading was saved before the old one was opened. No web searches.
 **Results:** 43 boards corrected (f_5888 to f_5891). The 1921-1924 annual reports name no Otoreke leader except MacKinnon in 1923 (f_5892).
 **Next:** p_510, the 89 smaller boards.
+
+## 2026-12-23 -- Re-reading the remaining 89 plaques
+
+**Topic:** p_510. **Method:** 75 boards read blind from 5-8x crops by agents and then compared; 14 faint boards read directly with background removal. No web searches.
+**Results:** f_5894 to f_5900. **Still unread:** the wings of Nature Trip 1994, dsc-0684, most of the 2006 J.B.C. 2x6 and the second 1999 CIT board.

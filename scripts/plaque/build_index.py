@@ -148,6 +148,10 @@ ALIASES = {  # justified in the audit record; nothing here is a guess
  'carola hayney':'carola haney','aylene mckeawin':'aylene mckeown',
  'paul schneideriet':'paul schneidereit','steve wells':'stephen wells',
  # Confirmed by the operator, 2026-12-22 (f_5893).
+ # Same name painted two ways, Staff 97 / 2000 / 02 (f_5895).
+ 'marilyn laurin':'marylin laurin','marylin laurin':'marylin laurin',
+ 'christian alain-leblanc':'christian alain leblanc','christian alain leblanc':'christian alain leblanc',
+ 'rachael legg goldman':'rachael legg-goldman','rachael legg-goldman':'rachael legg-goldman',
  'walter betz':'walter betz','wally betz':'walter betz',
  'daniel van gelder':'daniel van gelder','danny van gelder':'daniel van gelder',
  'maddie nerenberg':'maddy nerenberg','maddy nerenberg':'maddy nerenberg',
