@@ -7256,4 +7256,10 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Topic:** what the second round listed as not checked, and the Kanawana attendance figures for 1916 to 1946. **Method:** page images at iiif.archive.org. No web searches.
 **Results:** f_6228 to f_6231 and corrections to 4 facts. The 1926 season had 269 boys, not about 278. The 1924 boy-weeks are 906. The 1932 branch figures add to 359 under a printed 360. The 1960 and 1961 tables, the 1965 yell and C. Cushing on the 1874 list are confirmed; the 1874 list has Claxton as president and Craig as treasurer.
 **Still doubtful:** 360 or 385 campers in 1932; 1,017 or 972 boy-weeks in 1934; 526 campers in 1940.
-**Not checked:** the reports for 1865 to 1884 other than 1874, and for 1915; the 1941 Otoreke songbook. The camp paragraphs of the 1913 report, and the end of the one in the 1914 report, were missed by the page estimate. The 1982 Voyageurs review was not read from its images; the opening of its cached text is clean.
+**Not checked:** the reports for 1865 to 1884 other than 1874; the 1941 Otoreke songbook. The 1913, 1914 and 1915 reports were checked afterwards, below. The 1982 Voyageurs review was not read from its images; the opening of its cached text is clean.
+
+## 2026-12-23 -- Page images, the 1913, 1914 and 1915 reports
+
+**Method:** page images at iiif.archive.org: 1913, pages 6 to 11, 17 to 22 and 26 to 29; 1914, pages 7 to 9; 1915, every page. No web searches.
+**Results:** the 1913 and 1914 camp paragraphs match the cached text and the wiki (123 men and 187 boys in 1912; 162 boys in 1913 under Evans, Cross and Lordly). f_6232 and f_6233 added. f_5317 corrected: the 1915 pamphlet does have financial statements, and one line on the camp.
+**Still missing:** attendance and staff for the 1914 season. The full 1915 report, if it survives, is where to look.
