@@ -29,8 +29,8 @@ The YMCA's Christian character shaped daily routines throughout the camp's early
 YMCA of Montreal's World Service tables list Kanawana as a contributing unit in its own right, on the
 same page as Central, Westmount, Notre Dame de Grace and Lachine.^61 The line runs in the tens of
 dollars through the war (**$47.34** in 1942, **$55.85** in 1943, **$63.36** in 1944, **$79.03** in 1945,
-**$62.14** in 1946), crosses a hundred at the end of the decade (**$154.64** secured in 1949 against a
-budget of $100), and reaches **$280.40** in 1957 and **$485** in 1958. By 1961 the association set the
+**$62.14** in 1946), crosses a hundred at the end of the decade (**$154.64** secured in 1948 against a
+objective of $100), and reaches **$280.40** in 1957 and **$485** in 1958. By 1961 the association set the
 camp no target at all and it turned in **$400** anyway.
 
 Two things about that series are worth keeping. **Camp Otoreke's line is several times larger
