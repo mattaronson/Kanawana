@@ -187,9 +187,10 @@ groups of friends at once rather than to promising individuals one at a time.
 
 *A note on how the third count was arrived at, because it says something about the method.* The
 knowledge base recorded seven of the 2008 LITs as 2009 JCs; the index could only show six. Checking one
-against the other found the reason: the 2008 board paints "Justin 'JT' Pulfer" and the 2009 board
-"Justin J. Pulfer", and the index normaliser strips a quoted nickname but keeps a middle initial, so
-one person sat in two rows. It is the seventh split of its kind found in this index, and the first
+against the other found the reason: the 2008 board paints "Justin 'JT' Pulfer", and this
+project had transcribed the 2009 board as "Justin J. Pulfer". The index normaliser strips a quoted
+nickname but keeps a middle initial, so one person sat in two rows. (The 2009 board has a quoted
+nickname too, 'Jr' or 'JT'; the initial was our misreading, corrected 2026-12-23.) It is the seventh split of its kind found in this index, and the first
 found by **using the knowledge base as a test of the index rather than as a consumer of it**.^12
 
 *No new names are printed here.* Every individual in these three cohorts is already listed, board by

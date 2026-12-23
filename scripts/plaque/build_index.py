@@ -82,6 +82,8 @@ ALIASES = {  # justified in the audit record; nothing here is a guess
  # this list exists for and not on similarity: same given name and surname,
  # consecutive years, and the LIT-to-JC step the other six make on the same pair
  # of boards. Found 2026-09-06 checking f_2340 against the index.
+ # The "J." was a transcription error: the 2009 board has a quoted nickname
+ # ('Jr' or 'JT'). Both keys stay so the old transcription still resolves.
  "justin 'jt' pulfer":'justin pulfer','justin j. pulfer':'justin pulfer',
  'allan iundall':'allan gandall','allan gandall':'allan gandall',
  'ann jourdeau':'ann gourdeau','ann gourdeau':'ann gourdeau',

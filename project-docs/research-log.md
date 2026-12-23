@@ -7283,3 +7283,9 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Null result:** no boys' camp, boys' outing or lake in any of the fourteen. The only camps are militia camps. The 1867 report has a "Pic-nic" of $256 for that year's convention, with no mention of boys.
 **Gaps in the scans:** printed pages 6 and 7 of 1879, and one unnumbered page at the front of 1876.
 **Lead:** the 1881 report says a fuller account of the St. Johns tent is in the Association *Record* for July 1881, which this project does not hold.
+
+## 2026-12-23 -- The 1881 *Association Record*, and two doubtful plaque names
+
+**The *Association Record*, July 1881:** five catalogue queries on archive.org (title, subject, date range, the sgw-ymca items and the ymca-montreal-fonds collection) found no issue. Only archive.org was searched, so this is not exhausted. Later annual reports held here say 2,000 copies a month were being issued in 1888-89 and that it had been suspended by 1897-98.
+**f_1626:** a misreading of the 1983 canoe staff paddle (f_1646), which hangs in the same photograph as the 1968 banner. Superseded. Cary Lawrence confirmed.
+**Justin Pulfer, 2009 board:** a quoted nickname, 'Jr' or 'JT', not the initial J.
