@@ -1187,11 +1187,12 @@
     },
     {
       "conflict_id": "c_077",
-      "description": "Junior camp of 1900: 45 boys and a $5.05 balance (Junior Camp Committee) or 52 juniors and $7.01 (Permanent Camp Committee).",
+      "description": "Junior camp of 1900: 45 boys and a $5.05 balance (Junior Camp Committee) or 52 juniors and $7.91 (Permanent Camp Committee).",
       "fact_ids": [
         "f_2323",
         "f_6018",
-        "f_6020"
+        "f_6020",
+        "f_6215"
       ],
       "entity": "Junior camp, 1900",
       "attribute": "attendance",
@@ -1200,7 +1201,7 @@
         "52 juniors"
       ],
       "status": "open",
-      "notes": "Two reports by the same association. 45 boys and 6 leaders make 51, so 52 may include leaders. Not settled.",
+      "notes": "Two reports by the same association. 45 boys and 6 leaders make 51, so 52 may include leaders. Not settled. | 2026-12-23: the page image gives $7.91, and the Junior Department's table also gives 52 (f_6215).",
       "created_at": "2026-12-23"
     },
     {
