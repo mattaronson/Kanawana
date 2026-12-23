@@ -7297,3 +7297,9 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Results:** sixteen of the twenty-five traced. Two errors found: the fund does not raise $150,000 a year (that is the YMCA's 2016 camper aid), and Orbinski's "1980s-1990s" dates belong to James Caddell.
 **Not found:** f_0422, f_0430, f_0451, f_0477, f_0555, f_0572, f_0577, f_0620, f_1308. The 2014 reunion, 2016 weekend, 125th anniversary, holiday and staff blog pages now redirect or return 404. web.archive.org is not reachable from this environment.
 **Still to check:** f_6246 names Gary White as a former director from a search index only.
+
+## 2026-12-23 -- Kanawana's 1975 season and fees, from the page image (p_316)
+
+**Read:** Canadian Camping, January 1975, p. 75 (image 74 of the archive.org item) and January 1976, p. 82 (image 81).
+**Results:** the 1975 sessions, fees and staff columns for Kanawana and Les Voyageurs de la Verendrye (f_6247, f_6248). The 1976 row matches what the wiki already had.
+**Also tried:** archive.org for the 1962 and 1963 camper recordings P0145-11-0193 and P0145-11-0197 (p_283), by item number only. Not there. They stay with the Concordia letter.
