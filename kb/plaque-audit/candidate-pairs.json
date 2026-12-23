@@ -355,28 +355,6 @@
   "reason": "no board carries both spellings; nothing here decides it"
  },
  {
-  "a": "Gord Patton",
-  "b": "Gordo Patton",
-  "why": "same surname; given names differ by one letter",
-  "low_conf_hint": "",
-  "attested_hint": "",
-  "a_years": [
-   2000
-  ],
-  "b_years": [
-   2002
-  ],
-  "a_boards": [
-   "staff-2000.jpg"
-  ],
-  "b_boards": [
-   "staff-2002.jpg"
-  ],
-  "shared_boards": [],
-  "verdict": "open",
-  "reason": "no board carries both spellings; nothing here decides it"
- },
- {
   "a": "Jacques Hodson",
   "b": "Jacques Hosson",
   "why": "same given name; surnames differ by one letter",

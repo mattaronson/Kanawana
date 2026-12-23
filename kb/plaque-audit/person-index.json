@@ -3842,10 +3842,11 @@
   "span": 0,
   "initial_only": false
  },
- "gordo patton": {
+ "gord patton": {
   "display": "Gordo Patton",
   "forms": [
-   "Gordo Patton"
+   "Gordo Patton",
+   "Gord Patton"
   ],
   "appearances": [
    {
@@ -3854,12 +3855,20 @@
     "role": "Staff",
     "image": "staff-2002.jpg",
     "as_written": "Gordo Patton"
+   },
+   {
+    "year": 2000,
+    "group": "Staff",
+    "role": "Staff",
+    "image": "staff-2000.jpg",
+    "as_written": "Gord Patton"
    }
   ],
   "years": [
+   2000,
    2002
   ],
-  "span": 0,
+  "span": 2,
   "initial_only": false
  },
  "dan piech": {
@@ -5722,26 +5731,6 @@
    2000
   ],
   "span": 3,
-  "initial_only": false
- },
- "gord patton": {
-  "display": "Gord Patton",
-  "forms": [
-   "Gord Patton"
-  ],
-  "appearances": [
-   {
-    "year": 2000,
-    "group": "Staff",
-    "role": "Staff",
-    "image": "staff-2000.jpg",
-    "as_written": "Gord Patton"
-   }
-  ],
-  "years": [
-   2000
-  ],
-  "span": 0,
   "initial_only": false
  },
  "gareth potter": {
@@ -12217,9 +12206,10 @@
   "span": 0,
   "initial_only": false
  },
- "conor o neil": {
-  "display": "Conor O'Neil",
+ "conor o'neil": {
+  "display": "Sir Conor O'niel",
   "forms": [
+   "Sir Conor O'niel",
    "Conor O'Neil"
   ],
   "appearances": [
@@ -12229,12 +12219,20 @@
     "role": "CIT",
     "image": "cit-2000-2.jpg",
     "as_written": "Conor O'Neil"
+   },
+   {
+    "year": 1999,
+    "group": "Knights",
+    "role": "Knight",
+    "image": "knights-of-kanawana.jpg",
+    "as_written": "Sir Conor O'niel"
    }
   ],
   "years": [
+   1999,
    2000
   ],
-  "span": 0,
+  "span": 1,
   "initial_only": false
  },
  "do braidwood": {
@@ -17099,26 +17097,6 @@
   ],
   "years": [
    1994
-  ],
-  "span": 0,
-  "initial_only": false
- },
- "conor o niel": {
-  "display": "Sir Conor O'niel",
-  "forms": [
-   "Sir Conor O'niel"
-  ],
-  "appearances": [
-   {
-    "year": 1999,
-    "group": "Knights",
-    "role": "Knight",
-    "image": "knights-of-kanawana.jpg",
-    "as_written": "Sir Conor O'niel"
-   }
-  ],
-  "years": [
-   1999
   ],
   "span": 0,
   "initial_only": false

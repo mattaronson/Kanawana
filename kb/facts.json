@@ -1,8 +1,8 @@
 {
-  "version": "11.95",
-  "kb_version": "11.95",
+  "version": "11.96",
+  "kb_version": "11.96",
   "migrated_from": "3.3",
-  "fact_count": 5862,
+  "fact_count": 5863,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -105954,6 +105954,23 @@
       "date_ref": "2026-12-23",
       "conflicts_with": [],
       "added_version": "11.95",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_5901",
+      "claim": "TWO MORE PAIRS OF PLAQUE NAMES ARE ONE PERSON EACH, CONFIRMED BY THE OPERATOR ON 2026-12-23. Gord Patton (Staff 2000) is Gordo Patton (Staff 02). Sir Conor O'niel (knighted 1999) is Conor O'Neil (CIT 2000).",
+      "sources": [
+        "src_flickr_kanawana_plaque_album"
+      ],
+      "confidence": "user_knowledge",
+      "category": "staff",
+      "entities": [
+        "Gord Patton",
+        "Conor O'Neil"
+      ],
+      "date_ref": "1999-2002",
+      "conflicts_with": [],
+      "added_version": "11.96",
       "added_by": "manual"
     }
   ]

@@ -152,6 +152,9 @@ ALIASES = {  # justified in the audit record; nothing here is a guess
  'marilyn laurin':'marylin laurin','marylin laurin':'marylin laurin',
  'christian alain-leblanc':'christian alain leblanc','christian alain leblanc':'christian alain leblanc',
  'rachael legg goldman':'rachael legg-goldman','rachael legg-goldman':'rachael legg-goldman',
+ # Confirmed by the operator, 2026-12-23 (f_5901).
+ 'gord patton':'gord patton','gordo patton':'gord patton',
+ "conor o'neil":"conor o'neil","conor o'niel":"conor o'neil",
  'walter betz':'walter betz','wally betz':'walter betz',
  'daniel van gelder':'daniel van gelder','danny van gelder':'daniel van gelder',
  'maddie nerenberg':'maddy nerenberg','maddy nerenberg':'maddy nerenberg',
