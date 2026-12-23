@@ -1,8 +1,8 @@
 {
-  "version": "12.01",
-  "kb_version": "12.01",
+  "version": "12.02",
+  "kb_version": "12.02",
   "migrated_from": "3.3",
-  "fact_count": 6193,
+  "fact_count": 6195,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -95253,7 +95253,7 @@
         "YMCA of Montreal",
         "Kamp Kanawana"
       ],
-      "claim": "THE 1915 MONTREAL ANNUAL REPORT IN THIS CACHE IS AN EXTRACTS PAMPHLET, SO ITS SILENCE ABOUT THE CAMP MEANS NOTHING. Its own title page reads 'EXTRACTS from the ANNUAL REPORT of the BOARD OF DIRECTORS, As Presented at the 64th Annual Meeting ... May 20th, 1915'. The file runs 14,769 characters against 23,104 for 1914 and far more for 1916, and carries the officers, the board and a short narrative with NO committee reports, NO camp section and no financial statements. THE DOCUMENT IS THE EXTRACT, NOT THE SCAN: nothing is missing from the cache, and the source record's note that the full text is held is true and misleading at once. THE CONSEQUENCE MATTERS FOR A SPECIFIC QUESTION. This report year, ending 30 April 1915, covers THE SUMMER OF 1914 -- the one season in the war decade with no named camp staff, and the last gap in the line reconstructed under p_464. The camp is not mentioned here, and that is a fact about what the association chose to PRINT in a pamphlet, not about the season. The 1914 season remains undocumented and the full 1915 report, if it survives, is where to look. Of the cached Montreal reports only this one and the 1856 and 1859 items carry the word EXTRACTS, and those two are large enough to be substantive; checked across the whole run by size and by header.",
+      "claim": "THE 1915 MONTREAL ANNUAL REPORT IN THIS CACHE IS AN EXTRACTS PAMPHLET, SO ITS SILENCE ABOUT THE CAMP MEANS NOTHING. Its own title page reads 'EXTRACTS from the ANNUAL REPORT of the BOARD OF DIRECTORS, As Presented at the 64th Annual Meeting ... May 20th, 1915'. The file runs 14,769 characters against 23,104 for 1914 and far more for 1916, and carries the officers, the board and a short narrative with NO committee reports, NO camp section and no financial statements. THE DOCUMENT IS THE EXTRACT, NOT THE SCAN: nothing is missing from the cache, and the source record's note that the full text is held is true and misleading at once. THE CONSEQUENCE MATTERS FOR A SPECIFIC QUESTION. This report year, ending 30 April 1915, covers THE SUMMER OF 1914 -- the one season in the war decade with no named camp staff, and the last gap in the line reconstructed under p_464. The camp is not mentioned here, and that is a fact about what the association chose to PRINT in a pamphlet, not about the season. The 1914 season remains undocumented and the full 1915 report, if it survives, is where to look. Of the cached Montreal reports only this one and the 1856 and 1859 items carry the word EXTRACTS, and those two are large enough to be substantive; checked across the whole run by size and by header. [CORRECTED 2026-12-23 FROM THE PAGE IMAGES: the pamphlet does carry financial statements, audited, on pages 7 to 11, for the Metropolitan Board and the Central, Westmount, North and Railroad branches. It also has one line on the camp: the North Branch statement on page 10 enters $93.00 under Kamp (f_6233). The narrative still says nothing about the 1914 season. The scan is complete, pages 3 to 11 with the title page and officers.]",
       "sources": [
         "src_ymf_sgw_ymca_annual_report_1915"
       ],
@@ -111619,6 +111619,41 @@
       "date_ref": "1932-08",
       "conflicts_with": [],
       "added_version": "12.01",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6232",
+      "claim": "The 1913 annual report, for the year ending 30 April 1913, says in its branch pages that 35 North Branch boys spent their vacation at Kamp Kanawana, that Bible classes were held and talks given at Camp Kanawana, and that a Camp Kanawana Banquet was among the social events of the Central Branch boys' department. The Ladies' Auxiliary served at the camp banquet.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1913"
+      ],
+      "confidence": "stated",
+      "category": "attendance",
+      "entities": [
+        "Kamp Kanawana",
+        "North Branch",
+        "Central Branch"
+      ],
+      "date_ref": "1912",
+      "conflicts_with": [],
+      "added_version": "12.02",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6233",
+      "claim": "The North Branch financial statement for the year ending 30 April 1915 enters $93.00 under Kamp among its expenditures. The column for the previous year is blank on that line.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1915"
+      ],
+      "confidence": "stated",
+      "category": "finance",
+      "entities": [
+        "Kamp Kanawana",
+        "North Branch"
+      ],
+      "date_ref": "1914-1915",
+      "conflicts_with": [],
+      "added_version": "12.02",
       "added_by": "ralph_loop"
     }
   ]

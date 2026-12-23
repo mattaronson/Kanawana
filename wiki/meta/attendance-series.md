@@ -40,8 +40,9 @@ Two camps ran in parallel on one leased lake: the Junior Department's boys' camp
 | Season | Campers | Boy-weeks | Notes |
 |---|---|---|---|
 | 1910 | *(capacity 70)* | — | Opening season, 1 July – 15 Aug, under **W. J. Holliday** — whom the 1931 report calls "**the first camp director**" |
-| 1912 | 187 | — | "Last summer **123 men and 187 boys** secured a most delightful vacation in these helpful surroundings" — the 123 is the men's camp at Lac St. Joseph the same summer, and the two must not be added^31 |
+| 1912 | 187 | — | "Last summer **123 men and 187 boys** secured a most delightful vacation in these helpful surroundings" — the 123 is the men's camp at Lac St. Joseph the same summer, and the two must not be added^31. Of the boys, 35 came from the North Branch; the 1913 report also mentions Bible classes at camp and a Camp Kanawana Banquet [f_6232] |
 | 1913 | 162 | — | **In charge of the season: D. J. Evans, Harold Cross and H. A. Lordly, "for successive portions."** Open July and August. The staff names sit in the same sentence as this figure and had gone into [[people/directors-index|the directors index]] without ever being carried across to this row; Cross would direct the camp a decade later^36 |
+| 1914 | — | — | No figure found. The 1915 report was printed only as extracts and does not describe the season; its one trace of the camp is $93.00 under "Kamp" in the North Branch accounts for the year ending 30 April 1915 [f_6233] |
 | 1915 | 167 | — | 26 June – 25 Aug. The 167 for 1915 includes **49 visitors**: Central 40, North 41, Westmount 34, Railroad 2, East End 1 [f_6080] |
 | 1916 | 175 | — | **Central Branch 68, Westmount 54, North 53** — a by-branch split that sums exactly (1915 has an earlier one).^55 Season **24 June – 18 August** per the annual report; the *advertised* season was 24 June – 12 August, at $5.00 a week^11 — see the note below. [f_5790] |
 | 1917 | 168 | — | The report calls this "a splendid increase over last year." **It was a decrease** — 175 the year before ⚠️ |
