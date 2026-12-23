@@ -39,7 +39,7 @@ Three objects, widely separated, establish a recurring music festival the wiki d
 
 | Object | Year | Reads |
 |---|---|---|
-| A wooden **guitar**, body and neck | 1993 or 1995 (digit ambiguous) | title and year only |
+| A wooden **guitar**, body and neck | probably 1993 (last digit worn) | title and year only |
 | A **guitar pick** | 2000 | four names; *"I want to rock & roll all nite"* (KISS) |
 | A real **drum head**, still in its hoop | 2009 | seven signatures; *"Anarchy in the KK"*, the A drawn as an anarchy symbol (Sex Pistols) |
 
@@ -57,7 +57,7 @@ Four boards record a competition format the wiki has not named as a tradition:^1
 
 - **Western Day, 1968** — a shield naming the winning team, the *Cowboys*.
 - **Viking Day, 1972** — an arrow-shaped board with a longship, reading **"Sweden"** in heavy black across the middle. A *national* assignment implies the camp was divided into country teams, not simply staging a Viking pageant.
-- **Wizard of Oz Day** — a deeply carved board, badly weathered, reading approximately "Wizard of Oz Day / Kamp Kanawana / Winning Team / of 19[?]0." The year and team are not recoverable.
+- **Wizard of Oz Day** — a deeply carved board, badly weathered, reading "Wizard of Oz Day / Kamp Kanawana / Winning Team / of 1980 / Dorothy." The year 1980 and the team name are probable readings from an enlargement [f_5897].
 - An **Arthurian all-camp day**, "Sir Kay, or Arthur's Lost Knight," ran in 1987 and is separately documented in the camp's own director's report, which rated it "slightly less than mediocre."
 
 **The 1978 season names forty-one of them at once, and the boards are the survivors of a much denser
@@ -117,7 +117,7 @@ A 2000 board is headed **ZODIAC** and reads: *"This cabin was named 1st Session 
 
 The boards draw on two visual vocabularies that do not mix:^1
 
-**Indigenous-derived imagery.** A 1982 Senior Girls Staff wood slice carries a large **thunderbird in a Pacific-Northwest formline style** — ovoids, split-U feathers, a red-black-white palette. The Montreal-to-New-York paddle carries a stylised mask and sunburst in the same idiom, and the 1959 La Vérendrye board is painted directly onto a **moose antler**, naming a section "The Cawasachouanes." [[site/indigenous-names-and-land|Indigenous Names and Land]] exists as an article, but no fact in this knowledge base records the camp's use of such imagery on its own objects — which is dated, material evidence bearing directly on that discussion.
+**Indigenous-derived imagery.** A 1982 Senior Girls Staff wood slice carries a large **thunderbird in a Pacific-Northwest formline style** — ovoids, split-U feathers, a red-black-white palette. The Montreal-to-New-York paddle carries a head in profile with braids, feathers and face paint, and a feathered disc, and the 1959 La Vérendrye board is painted directly onto a **moose antler**, naming a section "The Cawasachouanes." [[site/indigenous-names-and-land|Indigenous Names and Land]] exists as an article, but no fact in this knowledge base records the camp's use of such imagery on its own objects — which is dated, material evidence bearing directly on that discussion.
 
 **European folk carving.** Against this, one shield-shaped board carries only chip-carved rosettes, scrolled triangular banding and dotted borders — a Scandinavian or Slavic decorative vocabulary with nothing Indigenous about it. And the 1983 Senior Girls Staff pennant is a hand-drawn **Sierpinski gasket**, three or four levels deep, in alternating pink and blue.
 
@@ -126,7 +126,7 @@ The boards draw on two visual vocabularies that do not mix:^1
 1. [Nice-to-have, answered 2026-08-28] ~~Who was Raku?~~ Director Joanna A.A. Hoad's dog.^2 Whether there were other camp animals is still open — he is the only one on record.
 2. ~~[Important] Was Kanawoodstock an annual event with three surviving objects, or an occasional one?~~ **[Advanced again 2026-09-08]** It was running in **1978**, in the camp's own director's report for that season^4 — nine years before the 1987 sighting below and fifteen before the earliest object. Documented across 1978, 1987, 1993/95, 2000 and 2009. Whether it ran in every intervening year is still open, but "occasional" is no longer a live reading. *[Previous state:]* **It was running in 1987**, six years before the earliest object — the Director's Report for that year lists it among the special events that "went exceptionally well," beside Glissade d'Eau, Secret Friends, the Green Triangle, The Legend of the Tipi, Kabarets and the Chicago Coffee House.^3 So the objects are a sample of a longer run, not the run itself. The gaps between 1987, 1993/95, 2000 and 2009 are gaps in what survived.
 3. [Important] What did the camp's use of Indigenous-derived imagery look like over time, and did it change? Three dated objects exist; nothing in the knowledge base discusses them.
-4. [Nice-to-have] The Wizard of Oz board's year and winning team could not be read even after contrast enhancement. Does anyone recall a Wizard of Oz Day?
+4. [Nice-to-have] The Wizard of Oz board probably reads 1980, with "Dorothy" as the winning team. Does anyone recall a Wizard of Oz Day that year?
 5. [Nice-to-have] How were cabins normally named? The Zodiac board suggests campers did it themselves, in a recorded act.
 
 ## Related Articles

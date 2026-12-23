@@ -1,13 +1,13 @@
 # Named People Across Multiple Years
 
 *Status: R3-verified | Sources: 3*
-*Last Updated: 2026-12-22 (62 boards re-read from enlargements)*
+*Last Updated: 2026-12-23 (all 151 boards now re-read from enlargements)*
 
 ## Overview
 
-Kanawana's dining hall carries about 151 surviving plaques, and until August 2026 this project had transcribed only a fraction of the names on them. The [[meta/plaque-audit|plaque audit]] (p_291) read every board and recovered roughly 1,825 names.^1 Cross-referencing those boards against each other produces something no single plaque holds: **1,468 distinct named individuals, of whom 175 appear in more than one year.**
+Kanawana's dining hall carries about 151 surviving plaques, and until August 2026 this project had transcribed only a fraction of the names on them. The [[meta/plaque-audit|plaque audit]] (p_291) read every board and recovered roughly 1,825 names.^1 Cross-referencing those boards against each other produces something no single plaque holds: **1,510 distinct named individuals, of whom 196 appear in more than one year.**
 
-That number is the point. A camp plaque is a snapshot of one tent, one section, one summer. Read together, they become a record of who kept coming back — and **74 people can be traced from a junior position to a staff-grade title on a later board**. The camper-to-staff progression that this wiki has described through three individual careers turns out to be the ordinary path.
+That number is the point. A camp plaque is a snapshot of one tent, one section, one summer. Read together, they become a record of who kept coming back — and **86 people can be traced from a junior position to a staff-grade title on a later board**. The camper-to-staff progression that this wiki has described through three individual careers turns out to be the ordinary path.
 
 **How to read this table.** Each row is one person as their name is painted, the years they appear, the span between first and last, and their trajectory. **★** marks anyone with a documented junior-to-staff progression; the trajectory column shows where each rung comes from. A staff-grade title means (Counsellor, Tripper, Master, Capitaine, Director or Section Director) in at least one year. The 2009 "Wolf" credit is **not** counted as staff: it marks membership of a leadership programme, not a job — see [[traditions/programs-activities|Programs and Activities]].
 
@@ -37,6 +37,7 @@ That number is the point. A camp plaque is a snapshot of one tent, one section, 
 | Dan Shemie | 2000–2006 | 6 | 2000 CIT → 2006 Counsellor ★ |
 | Jeff 'Travolta' Muss | 1982–1988 | 6 | 1982 CIT → 1983 Staff → 1986 Member → 1988 Voyageur ★ |
 | Jessica Dobrinski | 2000–2006 | 6 | 2000 Camper → 2001 Member → 2006 Member |
+| Lady Lindsay Kertland | 1979–1985 | 6 | 1979 CIT → 1980 Knight → 1983 Staff → 1985 CIT ★ |
 | Reiko Webster | 1986–1992 | 6 | 1986 CIT → 1990 Staff → 1992 Director ★ |
 | Rochelle Lazarus | 2000–2006 | 6 | 2000 Swimmer → 2003 Member → 2006 Member |
 | Sara Held | 2000–2006 | 6 | 2000 Camper → 2003 Member → 2006 Member |
@@ -46,14 +47,14 @@ That number is the point. A camp plaque is a snapshot of one tent, one section, 
 | Audrey Davis | 1992–1997 | 5 | 1992 CIT → 1997 Staff ★ |
 | Barb Vespa | 1997–2002 | 5 | 1997 Staff → 2002 Staff |
 | Bruce Weihs | 1985–1990 | 5 | 1985 Counsellor → 1988 Voyageur → 1990 Staff ★ |
-| Claude Beaulieu | 1997–2002 | 5 | 1997 Maintenance → 2002 Staff |
+| Claude Beaulieu | 1997–2002 | 5 | 1997 Maintenance → 2000 Staff → 2002 Staff |
 | Daniel Van Gelder | 1997–2002 | 5 | 1997 Staff → 2002 Staff |
 | David Kaufman | 2002–2007 | 5 | 2002 LIT → 2007 Member |
+| Em Watt | 1995–2000 | 5 | 1995 CIT → 2000 Staff ★ |
 | Eric Boghen | 1985–1990 | 5 | 1985 CIT → 1990 Staff ★ |
 | Keith Lewis | 1955–1960 | 5 | 1955 Ranger → 1960 Ranger |
-| Lady Lindsay Kertland | 1980–1985 | 5 | 1980 Knight → 1983 Staff → 1985 CIT |
 | Louis Less[ard] | 1997–2002 | 5 | 1997 Staff → 2001 Tripper → 2002 Staff |
-| Marylin Laurin | 1997–2002 | 5 | 1997 Staff → 2002 Staff |
+| Marilyn Laurin | 1997–2002 | 5 | 1997 Staff → 2000 Staff → 2002 Staff |
 | Paula Cussen | 1990–1995 | 5 | 1990 Staff → 1995 Director |
 | Rick Cordi | 1997–2002 | 5 | 1997 Staff → 2002 Staff |
 | Roxanne Sayegh | 1998–2003 | 5 | 1998 CIT → 2002 Staff → 2003 Member ★ |
@@ -65,32 +66,40 @@ That number is the point. A camp plaque is a snapshot of one tent, one section, 
 | John Kennedy | 1975–1979 | 4 | 1975 CIT → 1979 Staff ★ |
 | Liohn Sherer | 2002–2006 | 4 | 2002 Staff → 2006 Counsellor |
 | Maddie Nerenberg | 1998–2002 | 4 | 1998 Camper → 2002 Staff ★ |
-| Matt Busbridge | 1998–2002 | 4 | 1998 CIT → 2000 Member → 2002 Staff ★ |
+| Matt Busbridge | 1998–2002 | 4 | 1998 CIT → 2000 Staff → 2002 Staff ★ |
 | Melissa Sukosd | 2003–2007 | 4 | 2003 Member → 2007 Member |
 | Peter Lopata | 1986–1990 | 4 | 1986 CIT → 1990 Staff ★ |
-| Sarah Pinchevsky | 1998–2002 | 4 | 1998 CIT → 2002 Staff ★ |
+| Sarah Pinchevsky | 1998–2002 | 4 | 1998 CIT → 2000 Staff → 2002 Staff ★ |
 | Sir Josh Usheroff | 1998–2002 | 4 | 1998 Knight → 2002 Staff |
 | Yves Tasse | 1986–1990 | 4 | 1986 Member → 1990 Staff ★ |
 | 'Gumby' Scott MacLeod | 1982–1985 | 3 | 1982 Member → 1983 Staff → 1985 Staff ★ |
 | Arielle 'keeps singing' Sholzberg | 2007–2010 | 3 | 2007 Camper → 2010 LIT |
+| Brian Shevchenko | 1997–2000 | 3 | 1997 Staff → 2000 Staff |
+| Chris Owen | 1997–2000 | 3 | 1997 CIT → 2000 Staff ★ |
+| Christian Alain Leblanc | 1997–2000 | 3 | 1997 Staff → 2000 Staff |
 | Christina 'jellybean' Kaminski | 2007–2010 | 3 | 2007 Camper → 2008 Member → 2010 Camper |
-| Jason 'Hands in his pants' Bond | 1997–2000 | 3 | 1997 CIT → 2000 Participant |
+| Emma 'Peter' Anders | 2007–2010 | 3 | 2007 Counsellor → 2008 Capitaine → 2009 Tripper → 2010 Member |
+| Erin Corber | 1997–2000 | 3 | 1997 Camper → 2000 Staff ★ |
+| Jason 'Hands in his pants' Bond | 1997–2000 | 3 | 1997 CIT → 2000 Staff ★ |
 | Jennifer Kaufman | 2001–2004 | 3 | 2001 Tripper → 2002 Staff → 2004 Master |
-| Julian Cooper | 2005–2008 | 3 | 2005 Ranger → 2008 Voyageur |
-| Justin Francis | 1997–2000 | 3 | 1997 CIT → 2000 Member |
+| Joanna Hoad | 1997–2000 | 3 | 1997 Staff → 2000 Staff |
+| Julian Dobie | 2005–2008 | 3 | 2005 Master → 2008 Voyageur |
+| Justin Francis | 1997–2000 | 3 | 1997 CIT → 2000 Staff ★ |
 | Kendra Hughes | 2000–2003 | 3 | 2000 Swimmer → 2003 Member |
+| Lauren Spevack | 1997–2000 | 3 | 1997 Camper → 2000 Staff ★ |
 | Lily Foris 'Fisherman' | 2007–2010 | 3 | 2007 Camper → 2008 Member → 2010 Camper |
 | Manon 'the british kid' Griffin | 2007–2010 | 3 | 2007 Camper → 2008 Member → 2010 Camper |
 | Margot Hovey | 1972–1975 | 3 | 1972 Participant → 1975 CIT |
 | Ola Kaminski | 2007–2010 | 3 | 2007 Camper → 2008 Member → 2010 Camper |
+| Ron "Baby Face" Parker | 1961–1964 | 3 | 1961 Ranger → 1962 Ranger → 1963 Member → 1964 Member |
 | Sophie Caisse | 1990–1993 | 3 | 1990 Staff → 1993 Director |
 | Sybil G-Stock | 2006–2009 | 3 | 2006 Member → 2008 LIT → 2009 JC |
 | Vienna Napier | 2003–2006 | 3 | 2003 Member → 2006 Member |
 | 'Opie' Peter Harries | 1983–1985 | 2 | 1983 CIT → 1985 Staff ★ |
-| 'Sunset' Ron Parker | 1962–1964 | 2 | 1962 Ranger → 1963 Member → 1964 Member |
 | Aaron Chase | 1988–1990 | 2 | 1988 Voyageur → 1990 Staff ★ |
 | Adriana Greenblatt | 1995–1997 | 2 | 1995 CIT → 1997 Staff ★ |
-| Alex Bonebakker | 1998–2000 | 2 | 1998 CIT → 2000 Member |
+| Aisling O'Gorman | 1998–2000 | 2 | 1998 Camper → 2000 Staff ★ |
+| Alex Bonebakker | 1998–2000 | 2 | 1998 CIT → 2000 Staff ★ |
 | Alex Zannis | 2006–2008 | 2 | 2006 Counsellor → 2008 Voyageur |
 | Allie Smith | 2000–2002 | 2 | 2000 CIT → 2002 Staff ★ |
 | Annabel Busbridge | 2000–2002 | 2 | 2000 Camper → 2002 LIT |
@@ -106,27 +115,34 @@ That number is the point. A camp plaque is a snapshot of one tent, one section, 
 | Emma Copeman 'Pad Thai' | 2008–2010 | 2 | 2008 Member → 2010 Camper |
 | Emma Gaudet | 2000–2002 | 2 | 2000 Camper → 2002 LIT |
 | Erin Savage | 2001–2003 | 2 | 2001 CIT → 2002 Staff → 2003 Member ★ |
+| Gordo Patton | 2000–2002 | 2 | 2000 Staff → 2002 Staff |
+| Guzzo DesForges | 2000–2002 | 2 | 2000 Staff → 2002 Staff |
 | Heather Jenkins | 2000–2002 | 2 | 2000 CIT → 2002 Staff ★ |
 | James Caddell | 1988–1990 | 2 | 1988 Voyageur → 1990 Staff ★ |
 | Johnathan 'Attila' Nagels | 2005–2007 | 2 | 2005 Ranger → 2007 Member |
 | Katie Smith | 2000–2002 | 2 | 2000 Camper → 2001 Member → 2002 Ranger |
 | Laura Davis | 1995–1997 | 2 | 1995 CIT → 1997 Staff ★ |
 | Laura Morrison | 2007–2009 | 2 | 2007 Member → 2008 LIT → 2009 JC |
+| Marc Chamberland | 2000–2002 | 2 | 2000 Staff → 2002 Staff |
 | Marc Dunn | 1995–1997 | 2 | 1995 CIT → 1997 Staff ★ |
 | Marina Sharpe | 1995–1997 | 2 | 1995 CIT → 1997 Staff ★ |
 | Mark Chamandy-Cook | 2007–2009 | 2 | 2007 Member → 2008 Tripper → 2009 Tripper ★ |
 | Matt Held | 2004–2006 | 2 | 2004 Member → 2006 Counsellor ★ |
+| Mike Johnson | 1998–2000 | 2 | 1998 CIT → 2000 Staff ★ |
 | Nampett Lloyd-Hughes | 2005–2007 | 2 | 2005 Ranger → 2007 Member |
 | Nicolas Muszynski | 1995–1997 | 2 | 1995 CIT → 1997 Staff ★ |
-| Rachael Legg-Goldman | 1995–1997 | 2 | 1995 Camper → 1997 Camper |
+| Peter 'Hass' Hassall | 1963–1965 | 2 | 1963 Ranger → 1965 JC |
+| Rachael Legg Goldman | 1995–1997 | 2 | 1995 Camper → 1997 Camper |
 | Rachel Bond | 2000–2002 | 2 | 2000 CIT → 2002 Staff ★ |
 | Randa Kachef | 2000–2002 | 2 | 2000 CIT → 2002 Staff ★ |
+| Robert Tessier | 2000–2002 | 2 | 2000 Staff → 2002 Staff |
 | Sam 'Saddam' Trowbridge | 2005–2007 | 2 | 2005 Ranger → 2007 Member |
 | Sarah Addleman Frankel | 1995–1997 | 2 | 1995 CIT → 1997 Staff ★ |
 | Sarah Carsley | 2000–2002 | 2 | 2000 Camper → 2001 CIT → 2002 Staff ★ |
 | Sarah Harries | 1988–1990 | 2 | 1988 Voyageur → 1990 Staff ★ |
 | Siobhan Wallace | 1988–1990 | 2 | 1988 Voyageur → 1990 Staff ★ |
 | Sir Misha Artzy | 1988–1990 | 2 | 1988 Knight → 1990 Staff |
+| Sylvain Tessier | 2000–2002 | 2 | 2000 Staff → 2002 Staff |
 | Tessa Dixon 'Zeidel' | 2008–2010 | 2 | 2008 Member → 2010 Camper |
 | Tiff Bollhorn | 1995–1997 | 2 | 1995 CIT → 1997 Staff ★ |
 | Tom 'Tigersnake' Guilbert | 2005–2007 | 2 | 2005 Ranger → 2007 Tripper ★ |
@@ -135,12 +151,15 @@ That number is the point. A camp plaque is a snapshot of one tent, one section, 
 | 'Mr. R' Mike Bishop | 1984–1985 | 1 | 1984 CIT → 1985 Staff ★ |
 | Adrian Boyle | 2007–2008 | 1 | 2007 Camper → 2008 Signatory |
 | Adriana Casado 'Slightly' | 2009–2010 | 1 | 2009 Camper → 2010 LIT |
+| Alexa Zarins [?] | 2009–2010 | 1 | 2009 JC → 2010 LIT |
 | Amanda Gloor 'Woods' | 2009–2010 | 1 | 2009 Camper → 2010 Camper |
 | Andrew Rankin | 2006–2007 | 1 | 2006 JC → 2007 Member |
 | Andy Weil | 2007–2008 | 1 | 2007 Member → 2008 Counsellor ★ |
+| Antonio Contreras | 1999–2000 | 1 | 1999 CIT → 2000 Staff ★ |
 | Ben Beland | 2008–2009 | 1 | 2008 LIT → 2009 JC |
 | Ben Hannan | 1955–1956 | 1 | 1955 Ranger → 1956 Ranger |
 | Bex Reisler | 2006–2007 | 1 | 2006 Member → 2007 Member |
+| Bumpy Warren | 1963–1964 | 1 | 1963 Member → 1964 Member |
 | Caitlin Booth | 2007–2008 | 1 | 2007 Counsellor → 2008 Staff |
 | Caroline Di Tomasso | 2008–2009 | 1 | 2008 LIT → 2009 JC |
 | Casey Wittman | 2007–2008 | 1 | 2007 Member → 2008 Staff ★ |
@@ -150,9 +169,8 @@ That number is the point. A camp plaque is a snapshot of one tent, one section, 
 | Dave Weightman | 1959–1960 | 1 | 1959 Ranger → 1960 CIT |
 | Emily 'Melvin' Feldman | 1982–1983 | 1 | 1982 CIT → 1983 Staff ★ |
 | Emily Morgan | 2008–2009 | 1 | 2008 Signatory → 2009 JC |
-| Emma 'Peter' Anders | 2007–2008 | 1 | 2007 Counsellor → 2008 Capitaine |
 | Hannah Shizgal-Paris | 2002–2003 | 1 | 2002 Ranger → 2003 Member |
-| Heather 'Times' Weinreb | 2007–2008 | 1 | 2007 Camper → 2008 Member |
+| Heather 'Rimes' Weinreb | 2007–2008 | 1 | 2007 Camper → 2008 Member |
 | Heidi Shapiro | 1996–1997 | 1 | 1996 CIT → 1997 Staff ★ |
 | Jasmine Williams | 2001–2002 | 1 | 2001 CIT → 2002 Staff ★ |
 | Jean Perron | 1982–1983 | 1 | 1982 CIT → 1983 Staff ★ |
@@ -165,10 +183,12 @@ That number is the point. A camp plaque is a snapshot of one tent, one section, 
 | Kim Creton | 2000–2001 | 1 | 2000 Camper → 2001 Member |
 | Kirk Shannon | 1996–1997 | 1 | 1996 CIT → 1997 Staff ★ |
 | Kristen Caine | 2009–2010 | 1 | 2009 Camper → 2010 LIT |
-| Kyrstin Coughlin | 2007–2008 | 1 | 2007 Signatory → 2008 Signatory |
+| Kyrstin Coughlin | 2007–2008 | 1 | 2007 Member → 2008 Signatory |
 | Lady Susan Gamberg | 1992–1993 | 1 | 1992 Knight → 1993 CIT |
+| Laura Peronace | 1996–1997 | 1 | 1996 CIT → 1997 Staff ★ |
 | Lisa Kirsch | 2006–2007 | 1 | 2006 Section Director → 2007 Section Director |
 | Marc Raymond | 2001–2002 | 1 | 2001 CIT → 2002 Staff ★ |
+| Maria English | 1999–2000 | 1 | 1999 CIT Director → 2000 Staff |
 | Matthew Thomson | 1996–1997 | 1 | 1996 CIT → 1997 Staff ★ |
 | Megan Robinson | 2001–2002 | 1 | 2001 CIT → 2002 Staff ★ |
 | Myland 'Dr. Pepper' G-L. | 2007–2008 | 1 | 2007 Member → 2008 Voyageur |
@@ -182,6 +202,7 @@ That number is the point. A camp plaque is a snapshot of one tent, one section, 
 | Sarah Pearson | 1997–1998 | 1 | 1997 Camper → 1998 Member |
 | Simon Leonard | 1982–1983 | 1 | 1982 CIT → 1983 Staff ★ |
 | Sir Andrew Henle | 1992–1993 | 1 | 1992 Knight → 1993 CIT |
+| Sir Conor O'niel | 1999–2000 | 1 | 1999 Knight → 2000 CIT |
 | Sir Denys Lawrence | 1979–1980 | 1 | 1979 Staff → 1980 Knight |
 | Sir Dylan O'Brien | 2008–2009 | 1 | 2008 Member → 2009 Knight |
 | Sir Ryan Harbinson | 1992–1993 | 1 | 1992 Knight → 1993 CIT |
@@ -209,13 +230,15 @@ Every number on this page has moved at least once since the table was first gene
 
 **And a sixth, found by the check built to catch the fifth.** One in five entries of the hand-curated alias list — the list of "these two spellings are one person" decisions, every one of them made deliberately — could never match anything. The table is written the way a person writes names, with periods, accents and quoted nicknames ("j.m. sotiran", "andrew 'hippo' elridge", "julien tassé"), and the normaliser stripped all of those *before* looking the name up, so 16 of 78 entries were silently doing nothing. Three of the pairs this project was holding for human judgement had in fact already been judged, years of index output ago. Fixing the lookup merged seven names, and because some of those merges joined two single-year people into one two-year person, the traced count went *up*: 1,483 distinct names to **1,476**, 155 traced people to **159**, 66 progressions to **68**. *(The current figures are 1,475 / 160 / 69: on 2026-09-05 the faded 2002 knight was confirmed as Caroline Poole rather than Caroline Noble, which removed a name that was never a person and made a real one traceable across 2000–2002 — one correction moving both counts, in opposite directions. **And a seventh, of the same family, on 2026-09-06.** The 2008 LIT board paints "Justin 'JT' Pulfer" and the 2009 JC board "Justin J. Pulfer": `shape()` strips a quoted nickname but keeps a middle initial, so the two forms shaped apart and one person sat in two rows. It was found by checking a knowledge-base fact against the index — [f_2340] says seven of the 2008 LITs became JCs together in 2009 and the index could only show six — which is the reverse of the usual direction and worth noting as a method: **the KB is a test of the index, not only a consumer of it.** Merged on the grounds this list exists for and not on similarity: same given name and surname, consecutive years, and the same LIT-to-JC step the other six make on the same pair of boards. Current figures **1,474 / 161 / 69** — the progression count is unchanged, because LIT to JC is a step between two junior rungs.*
 
-Two of these six — the staff-column bug and the honorific bug — were classifier faults, not transcription faults, and neither produced a wrong-looking row. That is the pattern worth carrying forward: **a classifier that reads structure instead of meaning fails silently and in bulk**, and in the largest case it took a person who knew he belonged on the list to notice. The direction of the remaining risk still runs toward **splitting** one person into two rather than merging two into one, so 175 is a floor rather than a ceiling. Tracked as p_298.
+Two of these six — the staff-column bug and the honorific bug — were classifier faults, not transcription faults, and neither produced a wrong-looking row. That is the pattern worth carrying forward: **a classifier that reads structure instead of meaning fails silently and in bulk**, and in the largest case it took a person who knew he belonged on the list to notice. The direction of the remaining risk still runs toward **splitting** one person into two rather than merging two into one, so 196 is a floor rather than a ceiling. Tracked as p_298.
 
 **The eighth correction was to the readings themselves, on 2026-12-22.** The first pass had read the boards at the size the photographs open at. Sixty-two of the larger ones were read again from enlargements, and 43 of the 62 needed changes [f_5888]. On the Staff of 1990 board alone, 22 of 102 names were wrong. Corrected readings joined careers that a misspelling had split: **Simon Heller** is on the 1990 staff three years before directing the CITs in 1993 and 1995, and **Shaun Leggett** and **Allie Smith** go from CIT to staff [f_5890]. One row was removed because it had never been real. "Amber Rothstein" was shown at camp in 2001 and 2003, and neither board carries the name [f_5891]. The operator then confirmed three pairs as one person each: Walter and Wally Betz, Daniel and Danny Van Gelder, and Maddie and Maddy Nerenberg [f_5893].
 
+**The other 89 boards followed on 2026-12-23** [f_5900]. The biggest gain was the Staff 2000 board, long recorded as illegible, which gives 66 names [f_5895]. It links CITs of the late 1990s to the staff of 2002, which is why the traced count rose from 175 to 196. Two of those joins were confirmed by the operator: Gord and Gordo Patton, and Conor O'niel and O'Neil [f_5901]. The Junior Counsellors of 1965 can also be named for the first time [f_5894].
+
 ## What the table shows
 
-**The ladder is real and it is ordinary.** Seventy-four documented junior-to-staff progressions is not a handful of exceptional careers; it is how the camp staffed itself. See [[people/directors-index|Directors and Staff of Camp Kanawana]] for the leadership those careers ended in.
+**The ladder is real and it is ordinary.** Eighty-six documented junior-to-staff progressions is not a handful of exceptional careers; it is how the camp staffed itself. See [[people/directors-index|Directors and Staff of Camp Kanawana]] for the leadership those careers ended in.
 
 **Two CIT directors were on staff before they directed.** Sophie Caisse (CIT director 1993) and Paula Cussen (CIT director 1995) are both on the Staff of 1990 plaque. Neither article recorded it, because that plaque's fact carried 5 names out of about 102 until the audit.
 
@@ -226,7 +249,7 @@ Two of these six — the staff-column bug and the honorific bug — were classif
 ## Open Questions
 
 1. [Answered 2026-08-28] ~~One Julien Tassé or two?~~ One, and the father: he was the camp's caretaker for thirty-odd years.^2 ^3 That also removes him from the progression count — he never progressed into a staff role, he held one throughout.
-2. [Important] How many of the 175 are hidden duplicates or hidden pairs? `scripts/plaque/candidate_pairs.py` now generates the list: 31 near-miss pairs, of which two have one spelling attested outside the plaque album and one attested nowhere, and four have a reading the audit itself flagged as uncertain on exactly one side. **Simon Heller / Simon Hiller**, once the strongest pair on the list, was settled on 2026-12-22: the 1990 board reads Heller. The rest have no mechanical evidence either way and need someone who knows. Nothing is merged automatically — the matcher has twice proposed merges this project had already declined on reasoning.
+2. [Important] How many of the 196 are hidden duplicates or hidden pairs? `scripts/plaque/candidate_pairs.py` now generates the list: 30 near-miss pairs, of which one has one spelling attested outside the plaque album and one attested nowhere, and five have a reading the audit itself flagged as uncertain on exactly one side. **Simon Heller / Simon Hiller**, once the strongest pair on the list, was settled on 2026-12-22: the 1990 board reads Heller. The rest have no mechanical evidence either way and need someone who knows. Nothing is merged automatically — the matcher has twice proposed merges this project had already declined on reasoning.
 3. [Important] Eight people carry a staff-grade role on an *earlier* board than a junior one: Bruce Netherwood, Bruce Weihs, Erin Savage, Roxanne Sayegh, Jeff Muss, Lindsay Kertland, Alex Zannis and Rob Shackell. Most look like the same artefact — "Voyageur" and "Member" are group labels on trip and section boards, and staff are listed on those boards alongside the campers, so a tripper reads as a camper four years after his first tripper credit. Rob Shackell (Tripper 2005 → Voyageur 2008 → Tripper 2010) is the clearest example. The residue after that explanation is where two different people may share a name.
 4. [Nice-to-have] Fourteen sibling-shaped pairs are noted in [f_2341] on the strength of shared surnames across nearby years. Only the Bollhorns and the Pungartniks are confirmed. The rest need a person who knows.
 
