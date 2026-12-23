@@ -1,8 +1,8 @@
 {
-  "version": "11.97",
-  "kb_version": "11.97",
+  "version": "11.98",
+  "kb_version": "11.98",
   "migrated_from": "3.3",
-  "fact_count": 6176,
+  "fact_count": 6177,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -39560,7 +39560,7 @@
     },
     {
       "fact_id": "f_2323",
-      "claim": "THE 1900 JUNIOR CAMP REPORT, read in full -- the earliest camp season this project can read at first hand. 'The Junior Camp was held this year from Thursday June 28th to Saturday July 14th. It was a record Camp in point of numbers': 45 BOYS, 6 LEADERS, 17 VISITORS, with 'Mr. Calhoun and Mr. Brown in charge'. Six tents were used 'and some of the boys slept in the house'; tent leaders were 'Messrs. A. Peden, H. Beall, D. McGavin, G. Shaw, W. K. L. Greig and Mr. Brown'. The weather was brutal -- '11 days out of 16 being wet, and consequently it was very hard to keep the boys amused and in control'. Religious observance was heavy: morning and evening prayers daily, three Friday night meetings, and on Sundays 'three services, Bible class and evening song service'. Finances closed at a balance of $5.05, with tea, coffee and spices donated by Mr. Marotte of Marotte Leblanc and Co. The cook 'was only fairly satisfactory and was DISGUSTINGLY DIRTY in his work -- though some excuse is found in the fact that the kitchen is too small'. Eight suggestions went to the PERMANENT CAMP COMMITTEE, including a mail box and a mail bag for the teamster, fixing a smoking chimney, 'more butter plates and salt cellars', 'a rainbarrel or pump beside the kitchen IN ORDER THAT THE COOK MAY HAVE NO EXCUSE FOR NOT WASHING THE DISHES PROPERLY', a boathouse with rope painters and anchors, rubber sheets for the tents, and 'That an athletic field be procured as soon as possible.' The existence of a standing 'Permanent Camp Committee' in 1900 corroborates the Concordia holding sought under p_209. [CORRECTED 2026-12-23: ANOTHER COUNT EXISTS. The Permanent Camp Committee gives 52 juniors for the same camp (f_6018) and a balance printed as $7.01 (f_6020). See c_077.]",
+      "claim": "THE 1900 JUNIOR CAMP REPORT, read in full -- the earliest camp season this project can read at first hand. 'The Junior Camp was held this year from Thursday June 28th to Saturday July 14th. It was a record Camp in point of numbers': 45 BOYS, 6 LEADERS, 17 VISITORS, with 'Mr. Calhoun and Mr. Brown in charge'. Six tents were used 'and some of the boys slept in the house'; tent leaders were 'Messrs. A. Peden, H. Beall, D. McGavin, G. Shaw, W. K. L. Greig and Mr. Brown'. The weather was brutal -- '11 days out of 16 being wet, and consequently it was very hard to keep the boys amused and in control'. Religious observance was heavy: morning and evening prayers daily, three Friday night meetings, and on Sundays 'three services, Bible class and evening song service'. Finances closed at a balance of $5.05, with tea, coffee and spices donated by Mr. Marotte of Marotte Leblanc and Co. The cook 'was only fairly satisfactory and was DISGUSTINGLY DIRTY in his work -- though some excuse is found in the fact that the kitchen is too small'. Eight suggestions went to the PERMANENT CAMP COMMITTEE, including a mail box and a mail bag for the teamster, fixing a smoking chimney, 'more butter plates and salt cellars', 'a rainbarrel or pump beside the kitchen IN ORDER THAT THE COOK MAY HAVE NO EXCUSE FOR NOT WASHING THE DISHES PROPERLY', a boathouse with rope painters and anchors, rubber sheets for the tents, and 'That an athletic field be procured as soon as possible.' The existence of a standing 'Permanent Camp Committee' in 1900 corroborates the Concordia holding sought under p_209. [CORRECTED 2026-12-23: ANOTHER COUNT EXISTS. The Permanent Camp Committee gives 52 juniors for the same camp (f_6018) and a balance printed as $7.01 (f_6020). See c_077.] [CORRECTED 2026-12-23: the balance in the Permanent Camp Committee's report is $7.91, read from the page image; $7.01 was an OCR error.]",
       "sources": [
         "src_ymf_1900_11_30_report_of_the_junior_camp_committee"
       ],
@@ -108015,7 +108015,7 @@
     },
     {
       "fact_id": "f_6020",
-      "claim": "The junior camp of 1900 had receipts of $441.23 and spent $433.32, with a printed balance of $7.01. The figures differ by $7.91. Source text, line 2668: \"Receipts from Junior camp were $441.23, expenditure $433.32, leaving a balance on hand of $7.01.\"",
+      "claim": "The junior camp of 1900 had receipts of $441.23 and spent $433.32, with a printed balance of $7.01. The figures differ by $7.91. Source text, line 2668: \"Receipts from Junior camp were $441.23, expenditure $433.32, leaving a balance on hand of $7.01.\" [CORRECTED 2026-12-23 FROM THE PAGE IMAGE: the printed balance is $7.91. The $7.01 is an OCR error, and the figures agree.]",
       "sources": [
         "src_ymf_sgw_ymca_annual_report_1901_jubilee_celebration_adresses"
       ],
@@ -111354,6 +111354,23 @@
       "date_ref": null,
       "conflicts_with": [],
       "added_version": "11.97",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6215",
+      "claim": "TWO PAGES OF THE 1901 REPORT WERE NEVER SCANNED. In the Internet Archive copy of the YMCA of Montreal's Fiftieth Annual Report, printed page 39 (leaf n38) is followed directly by printed page 42 (leaf n39), checked on the page images on 2026-12-23. Page 39 ends in the Permanent Camp Committee's report with the words 'Your Committee beg to report as follows :-', so the body of that report, for the year ending 30 April 1901, is on the missing pages 40 and 41. Only the paper copy can supply it. The same page prints 'Camp ... 52' in the Junior Department's own table, signed by Lemuel Cushing as chairman, so two sections of the volume give 52 juniors for 1900.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1901_jubilee_celebration_adresses"
+      ],
+      "confidence": "stated",
+      "category": "archives",
+      "entities": [
+        "Lemuel Cushing",
+        "Permanent Camp Committee"
+      ],
+      "date_ref": "1901",
+      "conflicts_with": [],
+      "added_version": "11.98",
       "added_by": "ralph_loop"
     }
   ]
