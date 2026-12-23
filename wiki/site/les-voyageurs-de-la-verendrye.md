@@ -594,6 +594,8 @@ and another considered as a camp tripper, and remarks on how each received advic
 
 Three things follow. The programme was **accredited in its own name** by the province, which means it was inspected as a camp and its records were kept as a camp's. Its **scale was twenty campers** in that season, against Kanawana's registered 180 — a small, selective operation, which fits the tripping tradition described above. And it puts an independent, dated figure behind the coeducation milestone: **three years after the first all-female trip, five of the twenty places were girls' places**, listed in the same age band as the boys'. That corroborates the 1972 date from a source that is not the camp's own institutional copy, and quantifies what "co-ed" meant in the programme at that point.
 
+The same 1975 entry gives the Vérendrye programme's dates and prices. There were three two-week trips, from June 27, July 15 and August 2, and one three-week trip from July 15 to August 5. They cost **$225 for two weeks and $300 for three**, against $190 for two weeks at Kanawana itself. The entry marks paid staff but neither a nurse nor a doctor [f_6248].
+
 ### The programme in 1983 and 1987: fourteen days, ages 13 to 18
 
 The separate accreditation of 1975 lapsed into a single directory entry in 1976, and this article has

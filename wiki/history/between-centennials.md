@@ -23,7 +23,15 @@ Two entries in the Canadian Camping Association's national Directory Issues give
 
 **1975.** "**KANAWANA (1894) (YMCA)**", director **Derek V. Walsh**; P.O. Box 310, St. Sauveur des Monts (514-227-2414); winter office 1441 Drummond Street, Montreal H3G 1W5 (514-849-5331). Activities: **Tripping, Swimming, Sailing, Arts & Crafts, C.I.T. Program**. Accommodation: **90 boys 8–15 / 90 girls 8–15**. Filed under "Organizational Residential — **Co-ed**". A second, separate entry lists **Les Voyageurs de la Vérendrye (YMCA)**, same director, "c/o Kamp Kanawana", **15 boys 13–17 / 5 girls 13–17**, for wilderness canoe tripping — so the tripping programme was separately accredited as a camp in its own right.^13
 
-**1976.** The two are now listed together as "**KANAWANA (1894) — Les Voyageurs de la Vérendrye**", director Derek V. Walsh, same addresses. Activities: **Tripping, Canoeing, Orienteering, Arts & Crafts, Sailing**. Accommodation: **98 boys 8–15 / 91 girls 8–15**. And the operating particulars the 1975 entry's column did not survive OCR:^14
+| 1975 | Kanawana | Les Voyageurs de la Vérendrye |
+|---|---|---|
+| **Sessions** | June 25 – July 9; July 9 – July 23; July 23 – August 6; August 6 – August 20 | June 27 – July 11; July 15 – July 29; July 15 – August 5; August 2 – August 16 |
+| **Fees** | $190 for two weeks; $370 for four; $550 for six; $730 for eight | $225 for two weeks; $300 for three |
+| **Medical** | registered nurse; doctor on call | neither listed |
+
+Kanawana's 1975 sessions ran back to back for eight weeks, and a camper could stay for all of them for $730 [f_6247]. A two-week trip with Les Voyageurs cost $225 in 1975, $35 more than two weeks in camp, and one trip lasted three weeks [f_6248].
+
+**1976.** The two are now listed together as "**KANAWANA (1894) — Les Voyageurs de la Vérendrye**", director Derek V. Walsh, same addresses. Activities: **Tripping, Canoeing, Orienteering, Arts & Crafts, Sailing**. Accommodation: **98 boys 8–15 / 91 girls 8–15**. Its operating particulars:^14
 
 | | |
 |---|---|
@@ -31,7 +39,7 @@ Two entries in the Canadian Camping Association's national Directory Issues give
 | **Structure** | four two-week sessions |
 | **Fee** | **$210.00 per two weeks; each additional two weeks $190.00** |
 
-Several things follow for this decade. **Coeducation is registered as near-parity, not as a policy in progress**: ninety and ninety in 1975, ninety-eight and ninety-one in 1976, the same age band for both. **The camp's own headline description of itself changed between the two years** — swimming and the C.I.T. programme drop out of the five listed activities and canoeing and orienteering come in, which is a small but real signal about where the emphasis was moving. **Total registered capacity rose from 180 to 189.** And the 1976 fee gives a figure this article has never had: $210 for the standard two-week session, with a marginal rate of $190 for each further fortnight — a deliberate discount for longer stays.
+Several things follow for this decade. **Coeducation is registered as near-parity, not as a policy in progress**: ninety and ninety in 1975, ninety-eight and ninety-one in 1976, the same age band for both. **The camp's own headline description of itself changed between the two years** — swimming and the C.I.T. programme drop out of the five listed activities and canoeing and orienteering come in, which is a small but real signal about where the emphasis was moving. **Total registered capacity rose from 180 to 189.** The standard two-week fee went from $190 in 1975 to $210 in 1976 [f_6247]. The discount for staying on grew too: each further fortnight cost $180 in 1975, $10 off, and $190 in 1976, $20 off. All eight weeks came to $730 in 1975 and, at the printed rates, $780 in 1976.
 
 The **1976 season also ran straight through the Montreal Olympics** (17 July – 1 August), which fell across the end of the second session and the start of the third; camps nearer the city were advertising group accommodation to Olympic visitors in the same issue.^14 Whether that affected Kanawana's registration or programme is not recorded anywhere read so far, and is worth asking of the 1976 director's report.
 
@@ -270,7 +278,7 @@ association is documenting about Kanawana in these years. [f_5779]
 10. YMCA of Montreal Annual Reports 1977-78 and 1978-79 (Internet Archive) — the Branch Chairmen and Executive Directors listing, distinguishing Patten's Downtown branch role from the association's General Secretary [src_ia_ymca_annual_report_1977_78, src_ia_ymca_annual_report_1978_79].
 11. Kamp Kanawana director's reports 1976, 1977 and 1979, digitized in Internet Archive's rma-concordia-publications collection [src_ia_ymca_annual_report_1978_79].
 12. *Kamp Kanawana Director's Report 1978* [src_ia_kanawana_report_1978] and *1977* [src_ia_kanawana_report_1977], Internet Archive.
-13. *Canadian Camping* Vol. 27 No. 2 (January 1975), the Canadian Camping Association Directory Issue, Quebec Camping Association accredited member camps listing [src_ia_canadian_camping_collection]. Found by the full word-for-word read of the run (`kb/reread/cc_findings.md`, issue 103).
+13. *Canadian Camping* Vol. 27 No. 2 (January 1975), the Canadian Camping Association Directory Issue, Quebec Camping Association accredited member camps listing [src_ia_canadian_camping_collection]. Found by the full word-for-word read of the run (`kb/reread/cc_findings.md`, issue 103). Sessions, fees and staff columns read from the image of p. 75, 2026-12-23.
 14. *Canadian Camping* Vol. 28 No. 2 (January 1976), the same annual Directory Issue [src_ia_canadian_camping_collection]. Found by the same read (issue 107).
 15. Marvin Granek, "Report on the Findings of a Survey of Camp Directors," *Canadian Camping* Vol. 30 No. 5 (October 1978), pp. 6-10 [src_ia_canadian_camping_collection] — a summary of his master's thesis, "An Investigation Into the Attitudes of Resident Camp Administration Towards Critical Problems in Resident Camping," University of Waterloo, itself a partial replication of an American Camping Association-sponsored study. Found by the same read (issue 121).
 16. *Canadian Camping* Vol. 35 No. 2, Summer 1983 — 1982 Annual Report insert, Publicity and Public Relations report by Marnie Ellis [src_ia_canadian_camping_collection]. Found by the word-for-word re-read of the digitized run (issue 147); the November 1982 newsletter signature is [src_oral_aronson] via [[people/directors-index|Directors and Staff of Camp Kanawana]].

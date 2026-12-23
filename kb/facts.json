@@ -1,8 +1,8 @@
 {
-  "version": "12.07",
-  "kb_version": "12.07",
+  "version": "12.08",
+  "kb_version": "12.08",
   "migrated_from": "3.3",
-  "fact_count": 6208,
+  "fact_count": 6210,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -38945,7 +38945,7 @@
     },
     {
       "fact_id": "f_2287",
-      "claim": "KANAWANA IN THE QUEBEC CAMP DIRECTORIES, 1975 AND 1976. Both list the camp as \"KANAWANA (1894) (YMCA)\" under ORGANIZATIONAL RESIDENTIAL -- CO-ED, director DEREK V. WALSH, address P.O. Box 310, St. Sauveur des Monts / 1441 Drummond St., Montreal. 1975: 90 boys and 90 girls aged 8-15; activities tripping, swimming, sailing, arts and crafts, C.I.T. programme. 1976: 98 boys and 91 girls aged 8-15; four two-week sessions from 28 June to 26 August; $210.00 for two weeks, $190 each additional two weeks; activities tripping, canoeing, ORIENTEERING, arts and crafts, sailing. 'Les Voyageurs de la Verendrye' is listed SEPARATELY in 1975 -- also under Walsh, c/o Kamp Kanawana, 15 boys and 5 girls aged 13-17, wilderness/canoe trips/fishing/campcraft -- and is merged into the Kanawana line by 1976 as \"KANAWANA (1894) -- Les Voyageurs de la Verendrye\". These are the first per-session fee and per-gender enrolment figures this wiki holds for the 1970s.",
+      "claim": "KANAWANA IN THE QUEBEC CAMP DIRECTORIES, 1975 AND 1976. Both list the camp as \"KANAWANA (1894) (YMCA)\" under ORGANIZATIONAL RESIDENTIAL -- CO-ED, director DEREK V. WALSH, address P.O. Box 310, St. Sauveur des Monts / 1441 Drummond St., Montreal. 1975: 90 boys and 90 girls aged 8-15; activities tripping, swimming, sailing, arts and crafts, C.I.T. programme. 1976: 98 boys and 91 girls aged 8-15; four two-week sessions from 28 June to 26 August; $210.00 for two weeks, $190 each additional two weeks; activities tripping, canoeing, ORIENTEERING, arts and crafts, sailing. 'Les Voyageurs de la Verendrye' is listed SEPARATELY in 1975 -- also under Walsh, c/o Kamp Kanawana, 15 boys and 5 girls aged 13-17, wilderness/canoe trips/fishing/campcraft -- and is merged into the Kanawana line by 1976 as \"KANAWANA (1894) -- Les Voyageurs de la Verendrye\". These are the first per-session fee and per-gender enrolment figures this wiki holds for the 1970s. [EXTENDED 2026-12-23: the 1975 dates and fees, unreadable in the text scan, are now read from the page image: f_6247, f_6248. The 1976 row was checked against its page image and stands.]",
       "sources": [
         "src_ia_canadian_camping_1975_01",
         "src_ia_canadian_camping_1976_01"
@@ -111883,6 +111883,42 @@
       "date_ref": "2014",
       "conflicts_with": [],
       "added_version": "12.07",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6247",
+      "claim": "KANAWANA'S 1975 SEASON AND FEES. The Quebec Camping Association's table of accredited camps (Canadian Camping, January 1975, p. 75) gives four sessions: June 25-July 9, July 9-July 23, July 23-August 6, August 6-August 20. Fees: $190.00/2 weeks, $370.00/4 weeks, $550.00/6 weeks, $730.00/8 weeks. The staff columns mark paid staff, a registered nurse, and a doctor on call (\"C\"), not resident (\"R\"). Read from the page image.",
+      "sources": [
+        "src_ia_canadian_camping_1975_01"
+      ],
+      "confidence": "stated",
+      "category": "history",
+      "entities": [
+        "Kanawana",
+        "Derek V. Walsh",
+        "Quebec Camping Association"
+      ],
+      "date_ref": "1975",
+      "conflicts_with": [],
+      "added_version": "12.08",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6248",
+      "claim": "LES VOYAGEURS DE LA VERENDRYE, 1975 SEASON AND FEES. The same table lists June 27-July 11, July 15-July 29, July 15-August 5 and August 2-August 16, at $225.00/2 weeks and $300.00/3 weeks. The staff columns mark paid staff, with a dash for both registered nurse and doctor. Read from the page image.",
+      "sources": [
+        "src_ia_canadian_camping_1975_01"
+      ],
+      "confidence": "stated",
+      "category": "history",
+      "entities": [
+        "Les Voyageurs de la Vérendrye",
+        "Kanawana",
+        "Derek V. Walsh"
+      ],
+      "date_ref": "1975",
+      "conflicts_with": [],
+      "added_version": "12.08",
       "added_by": "ralph_loop"
     }
   ]
