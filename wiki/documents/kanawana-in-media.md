@@ -530,7 +530,7 @@ to nothing.
 
 ## Stuart McLean and *The Vinyl Cafe*
 
-Stuart McLean worked as a counsellor at Camp Kanawana for five summers beginning in 1969, eventually becoming assistant summer camp director.^9 He called it "the first place I ever felt I truly belonged." His personal and literary archive is housed at McMaster University, including manuscripts, correspondence, and photographs — a potential source for camp materials from his tenure.^10 After McLean's death in February 2017, his family established the Stuart McLean Camp Kanawana Fund to send children without financial means to camp. (See [[people/notable-alumni/stuart-mclean|Stuart McLean]].)
+Stuart McLean worked as a counsellor at Camp Kanawana for five summers beginning in 1969, eventually becoming assistant summer camp director.^9 He called it "the first place I ever felt I truly belonged." His personal and literary archive is housed at McMaster University, including manuscripts, correspondence, and photographs — a potential source for camp materials from his tenure.^10 Shortly before his death in February 2017, McLean, his family and his friends created the Stuart McLean Camp Kanawana Fund to send children without financial means to camp. (See [[people/notable-alumni/stuart-mclean|Stuart McLean]].)
 
 ### The camp in books, 2007-2014
 

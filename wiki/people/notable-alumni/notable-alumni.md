@@ -49,7 +49,7 @@ Former camper and Kanawana staff member.^13 Educated at McGill (BA Economics, LL
 
 ### Dr. James Orbinski (Pip Award 2024)
 
-Camper and counsellor at Kanawana, on staff by about 1978; later sources say 1980s–1990s.^15 Co-founder of MSF Canada and President of the International Council of MSF (1998–2001), he accepted the 1999 Nobel Peace Prize on the organization's behalf^24; he is an Officer of the Order of Canada and Principal of Massey College at the University of Toronto.^6 ^15 See [[people/notable-alumni/james-orbinski|James Orbinski]] for the full biography.
+Counsellor at Kanawana, on staff by about 1978.^15 Co-founder of MSF Canada and President of the International Council of MSF (1998–2001), he accepted the 1999 Nobel Peace Prize on the organization's behalf^24; he is an Officer of the Order of Canada and Principal of Massey College at the University of Toronto.^6 ^15 See [[people/notable-alumni/james-orbinski|James Orbinski]] for the full biography.
 
 ## Other Notable Alumni
 
@@ -175,7 +175,7 @@ establishes: a former counsellor and section leader, and a camp parent.
 12. YMCA Quebec, Pip Award news releases (2007–2024).
 13. YMCA Quebec, "Marina Sharpe Receives Camp YMCA Kanawana Pip Award" (2018). URL: https://www.ymcaquebec.org/en/About-Us/Newsroom/2018/Refugee-Advocate-Marina-Sharpe-Receives-Camp-YMCA
 14. *A lead, not a source, and deliberately uncited.* *Kanawana Alumni News*, 1980 — the issue that carried the camp's nature-awareness programme and, on the reading at Open Question 6 below, the "Chris Adams" whose identification with Chris Adam this article treats as very likely. It is named in the source list rather than cited because no copy has been read here; note 21 and note 32 carry the Dawson-side evidence instead.
-15. YMCA Quebec, "Dr. James Orbinski Receives the Camp YMCA Kanawana Pip Award" (2024). URL: https://www.ymcaquebec.org/en/about-us/newsroom/2024/dr-james-orbinski-receives-the-camp-ymca-kanawana-pip-award
+15. YMCA Quebec, "Dr. James Orbinski Receives the Camp YMCA Kanawana Pip Award" (2024). URL: https://www.ymcaquebec.org/en/news/dr-james-orbinski-receives-the-camp-ymca-kanawana-pip-award
 16. Leonowicz, Ursula. "Rewilding childhood: How one summer camp is tackling nature-deficit disorder among Montreal youth." Postmedia Content Works (on behalf of YMCAs of Québec), March 4, 2026.
 17. Wikipedia, "Richard Patten"; CBC obituary, Richard Patten (2021); HP McGarry obituary.
 18. Canadian Encyclopedia, "John Edward Cleghorn"; Wikipedia, "John Cleghorn."
