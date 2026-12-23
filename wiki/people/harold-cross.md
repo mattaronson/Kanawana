@@ -92,8 +92,8 @@ and publishing the centennial history he was first the association's acting chie
 its two deputies.
 
 **The retirement, in the association's own words**, and it settles a scan. The 1953 report: "On **February
-28, 1953**, Mr. Harold C. Cross, Assistant General Secretary, **retired after [4]1 years of loyal and
-devoted service**."^16 The OCR reads "ll years," which is garbled; the 1912 entry and the 1953 retirement make it **forty-one**, and the reading rests on that arithmetic rather than on the page.
+28, 1953**, Mr. Harold C. Cross, Assistant General Secretary, **retired after 41 years of loyal and
+devoted service**."^16 The page prints "41 years" [f_5619], which fits his 1912 entry.
 
 ## The 1951 Book
 

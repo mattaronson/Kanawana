@@ -763,9 +763,9 @@ Boy Scouts, Dawson Boys and Girls Club (2), Chateauguay Canoe Club.^kk78
 1979 report prints the same section under headings *Days/Nights, People, People Days/Nights*: NDG (4 uses)
 8 / 65 / 130; West Island (4) 5 / 42 / 60; **John Rennie High School** (3) 7 / 147 / 328; **Fine Arts
 Elementary** 4 / 65 / 260; Lakeshore School Board 2 / 10 / 20; **MEYO** 2 / 9 / 18; Mary Queen of Peace Cubs
-and Scouts 26 / 52; **St. Suzanne's Parish** 2 / 14 / 28; **Eastern District Boy Scouts** 2 / 118 / 236; and
+and Scouts 2 / 26 / 52; **St. Suzanne's Parish** 2 / 14 / 28; **Eastern District Boy Scouts** 2 / 118 / 236; and
 **CEGEP Rosemont** 2 / 47 / 47.^kk79 Ten users where 1978 had nineteen, about **543 people** and roughly
-**1,159 people-days** across the nine legible rows. Four of the ten carry over from 1978 — West Island, the
+**1,179 people-days** *(corrected 2026-12-23; this read 1,159)*. Four of the ten carry over from 1978 — West Island, the
 two scout bodies and the Lakeshore board's schools — and the Boy Scouts are the largest single body at 118.
 [f_5800]
 

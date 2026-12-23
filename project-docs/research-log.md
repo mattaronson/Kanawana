@@ -7236,3 +7236,10 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Topic:** p_441. **Method:** 178 cached YMCA of Montreal documents (1856 to 2025) read start to end by nine agents in parallel; quotations checked by script, claims read against quotations by the coordinating session. No web searches.
 **Results:** f_5902 to f_6214. No boys' camp in any report before 1894. Attendance for 1897, 1902, 1904, 1905, 1907 and 1908. Three islands by November 1901.
 **Nulls:** the 18 'Pour votre information' bulletins (2000-2004), the 1967-68 campaign bulletins, and the 1963-67 building committee minutes do not mention Kanawana.
+
+## 2026-12-23 -- Page images behind the damaged scans
+
+**Topic:** figures and names the cached text marked as damaged or illegible. **Method:** the page images of about 30 YMCA of Montreal documents, read at iiif.archive.org. No web searches.
+**Results:** f_6216 to f_6223 and corrections to 60 facts. Largest changes: the 1958 camper count is 538; the returnee row for 1963 to 1966 was a year out; the 1964 to 1970 religion columns, the 1960 to 1970 ages and the 1965 to 1969 home districts are now recorded; the camp's 2010 share of financial assistance is 15.14 per cent, not 3.24; Fowle is named as the government photographer.
+**Not lost to the scan:** the 1935 council fire list and the August 1935 shield winners were left unfinished by the typist.
+**Not checked this time:** the reports for 1865 to 1884, 1914, 1915, 1918, 1960 and 1961; the Green Triangle of 27 August 1932; the 1926 and 1927 reports; the 1982 Voyageurs review; the 1941 Otoreke songbook; the headings of the Canadian Camping Association tables.

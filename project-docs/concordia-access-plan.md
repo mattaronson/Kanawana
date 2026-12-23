@@ -174,10 +174,11 @@ Faubourg Building FG A112, 1250 Guy.
 > request 5 above covers the P0145-11 audio reels; these Otoreke holdings are a separate cluster, and I
 > would be glad to know what condition and format they are in before asking for anything from them.
 >
-> **8. Two pages missing from a digitized report.** The Internet Archive copy of the association's
+> **8. Pages missing from two digitized reports.** The Internet Archive copy of the association's
 > Fiftieth Annual Report (1901, item sgw-ymca-annual-report-1901-jubilee-celebration-adresses) goes from
 > printed page 39 straight to page 42. The missing pages 40 and 41 hold the body of the Permanent Camp
-> Committee's report. Could those two pages be scanned from the paper copy?
+> Committee's report. The 1905 report (item sgw-ymca-annual-report-1905)
+> goes from page 37 to page 40 in the same way. Could those four pages be scanned from the paper copies?
 >
 > I am in Montreal and can come to the Reading Room at your convenience.
 >

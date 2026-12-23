@@ -958,8 +958,8 @@ Committee. **All other expenditures have been taken care of out of Otoreke Camp 
 income**."^30 The summer camp and the winter lodge built the plant between them.
 
 Income peaked at **$10,345 in 1959** and fell to **$6,200 in 1961**. The review sets 1954-55
-against 1960-61 itself: membership **143 against 45**, meals served **8,999** against a figure the
-scan destroys, bed occupancy **2,513 against 1,361**. It is fair about the season — "the 1960-61
+against 1960-61 itself: membership **143 against 45**, meals served **8,999 against 4,434**, visitors
+**360 against 195** [f_6221], bed occupancy **2,513 against 1,361**. It is fair about the season — "the 1960-61
 season saw poor snow conditions… The Otoreke Lodge was not alone in showing a falling off in
 income last winter" — and then spends its closing pages explaining the real reasons.^30
 

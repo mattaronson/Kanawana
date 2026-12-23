@@ -73,15 +73,14 @@ is at [[traditions/environmental-history|Environmental Education and Stewardship
 this sentence closes. [f_5780]
 
 **How much of the association's assistance the camp accounted for, in the one year it is broken out.** The
-same report: "In 2010, thanks to the **Access for All policy**, 10,861 people benefitted from financial
+same report: "In 2010, thanks to the **Access for All policy**, 5,861 people benefitted from financial
 assistance provided by the YMCA in order to participate in our programs, for a total of **$885,776**." An
-infographic beside it splits the policy by programme and gives **Camp Y Kanawana 3.24%**, against 15.14%
-against the policy heading, 1.74% for the Ski and Snowboard School and 0.29% for swimming and other aquatic
-programmes.^21 *No dollar figure is computed from that here.* The report never says whether the percentages
-are shares of the money, of the people, or of something else, and the OCR reflows the infographic into a
-single stream; multiplying $885,776 by 3.24% would manufacture a precise-looking number out of an unstated
-denominator. (The people-count's leading digit is OCR-damaged, reading "0,861"; ten thousand is the only
-reading that fits the association's scale.)
+chart beside it splits the policy by programme and gives **Camp Y Kanawana 15.14%**, second only to
+memberships and physical education at 64.56% and ahead of day camps at 9.79%.^21 The same page adds that
+"since 2003, the percentage of campers receiving financial assistance has grown from **4% to 28%**." [f_6222]
+*No dollar figure is computed from that here*, because the report never says whether the percentages are shares
+of the money or of the people. *(Corrected 2026-12-23 from the page image. This passage gave 10,861 people and
+3.24% for the camp; the scan had lost a digit and shuffled the chart, and 3.24% belongs to swimming lessons.)*
 
 **And it was one of only two things the association was asking donors to build.** The same report solicits
 "commitments to our **development projects (Camp Y Kanawana and Destination Youth)**."^21 The camp had been

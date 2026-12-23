@@ -79,9 +79,9 @@ That closes the identification the section above left open. A Charles Cushing of
 
 **And the staff list for 1892-93 puts two more careers back years.**^15
 
-> D. A. **Budge** — General Secretary · T. Duncan **Patton** — Assistant Secretary · **Percy H. Cushing** — *[title illegible]* · W. H. **Ball** — Physical Director · C. B. **Powter** — *"Asset."*
+> D. A. **Budge** — General Secretary · T. Duncan **Patton** — Assistant Secretary · **Percy H. Cushing** — Assistant Secretary *(ditto marks)* · W. H. **Ball** — Physical Director · C. B. **Powter** — Asst. Physical Director *(ditto marks)*
 
-*Two cautions the scan forces, because the temptation is to tidy this.* **Percy H. Cushing's title is OCR'd "sp be" and cannot be read.** He is unambiguously in the staff list, between the Assistant Secretary and the Physical Director, so he is on the association's staff — what he was called is not recoverable and is not supplied here. **Powter's title is the single mangled word "Asset."**, directly under Ball; "Asst." is the obvious reading and Assistant Physical Director the obvious sense, since the 1896 *Year Book* gives him exactly that under exactly Ball, but the label is quoted rather than expanded.
+*Both titles were read from the page image on 2026-12-23.* Cushing's is ditto marks under Patton's "Assistant Secretary" and Powter's is "Asst." with ditto marks under Ball's "Physical Director", which matches the 1896 *Year Book* [f_4993].
 
 **Percy H. Cushing** is therefore on the staff in **1892-93**, two years before the *Year Book* that was all this project had of him — and the reports that follow give him a whole career.^15
 

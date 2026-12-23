@@ -17,17 +17,17 @@ YMCA staff or independent. It is the earliest filming of Kamp Kanawana this proj
 unlike the 1935 government film below it was made for an international YMCA audience rather than a
 government one. Both are recorded from a written notice of a filming, not from a surviving frame.
 
-**1935: a government photographer shot moving pictures at the camp.** *(Corrected 2026-09-07, within the hour. This heading read "and this is the earliest film of Kanawana on record anywhere." It is not. The 1918 filming above precedes it by seventeen years, and it was in [[history/founding-1894|Founding, 1894]] the whole time — this article's film section had simply never carried it. The error came from checking what this section already said instead of what the project already knew, which is the destination-grep rule failing in the direction that looks like diligence.)* Two documents from that summer describe the same visit without either
-naming what the other names. The camp's own season chronicle puts him in the fourth week: "the fourth
+**1935: a government photographer shot moving pictures at the camp.** *(Corrected 2026-09-07, within the hour. This heading read "and this is the earliest film of Kanawana on record anywhere." It is not. The 1918 filming above precedes it by seventeen years, and it was in [[history/founding-1894|Founding, 1894]] the whole time — this article's film section had simply never carried it. The error came from checking what this section already said instead of what the project already knew, which is the destination-grep rule failing in the direction that looks like diligence.)* Two documents from that summer describe the same visit. The camp's own season chronicle puts him in the fourth week: "the fourth
 week of camp was brightened by a visit from [Howard C.] Ross, K.C., who read a great deal of his
-delightful poetry. [A gap where a name was] official government photographer, spent some time in camp
+delightful poetry. **A Mr. Fowle, too, official government photographer**, spent some time in camp
 taking both **still and moving pictures**." The *Green Triangle* of **20 July 1935** welcomes him by
 name: "**Mr. Fowle, photographer, who has done a great deal of work in all parts of Canada** and who is
 going to take a class in photography and many pictures of the camp besides. Friday at noon he took a
 **mass picture of all campers**, which has proven to be very successful and a print of which is now on
 display in the dining hall."^31
 
-The two are the same man, and a third person proves it rather than the calendar. The chronicle names the
+Both documents name him *(the chronicle's line was read from the page image on 2026-12-23 [f_5628]; the scan had
+lost it)*, and a third person ties the dates together. The chronicle names the
 poetry-reading K.C. in the sentence immediately before the photographer, and the *Green Triangle* issue
 that welcomes Fowle is the issue that reports "**Mr. Howard C. Ross, K.C., prominent Montreal lawyer**,
 who addressed the camp … for the most part of the reading of a number of very clever modern poetry."

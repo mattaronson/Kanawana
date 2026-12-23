@@ -41,12 +41,10 @@ its chapel collections went to the World Service Fund; no Kanawana document read
 Kanawana, so reading these figures as the campers' Sunday collections is an assumption and is left as
 one here.^61 [f_5710]
 
-**One year in that run was wrong on the page and a column of addition fixed it.** The 1947 table gives
-Kanawana **$671.79** under a printed total of $18,100.68. The eleven legible lines above it already sum
-to $17,797.17, so 671.79 plus Otoreke's 209.89 overshoots the total before Camp Perrot's line is added
-at all. Read as **$71.79** the column closes exactly, and hands back the line the scan had lost
-entirely: **Camp Perrot, $21.83**. The reading needs only an inserted leading digit, and it puts the
-year back inside a series that runs 62.14, 79.03 and 71.43 on either side of it.^61 [f_5711]
+**The 1947 figure, from the page.** The 1947 report prints **Kamp Kanawana $67.78**, Camp Otoreke $209.89 and
+**Camp Perrot $26.03** in a column of thirteen units.^61 [f_5711] *(Corrected 2026-12-23. The scan read $671.79
+for Kanawana and lost Perrot; this article worked out $71.79 and $21.83 by addition, and both were wrong. The
+printed column is itself 19 cents out against its total of $18,100.68.)*
 
 ## Annual Events and Competitions
 
@@ -380,15 +378,10 @@ service of **21 July**, "Mr. Harold Mills of Montreal sang, and several pictures
 Fowle. They are now on display in the dining hall."^60 And **Mr. Spearman**, Camp Chief through 1934,
 returned in 1935 to deliver the chapel address under his successor.
 
-**Was he a government photographer?** This project has said so, and the claim should be stated more
-carefully than that. The camp paper says only "photographer, who has done a great deal of work in **all
-parts of Canada**." The word *government* comes from the season chronicle, in a sentence whose scan has
-eaten the name it belongs to: "[unreadable] official government photographer, spent some time in camp
-taking both still and moving pictures."^60 The two accounts describe the same week — Howard C. Ross,
-K.C., reads his poetry in both — but that fixes the week, not the man, and the fourth week may have had
-one visiting photographer or two. **A government photographer named Fowle is an inference**, and the
-moving pictures, which would be the earliest film of Kanawana by twenty-five years, hang on the half of
-it that has no name attached.
+**Was he a government photographer?** Yes. The season chronicle says so in one sentence: "**A Mr. Fowle, too,
+official government photographer**, spent some time in camp taking both still and moving pictures."^60
+[f_5628] The scan had lost his name, and this article treated the identification as an inference until the
+page image was read on 2026-12-23. Which government is not stated.
 
 Eight further searches on 7 September 2026 — four in the digitised book corpus, two on the open web, and
 two of the archive index — returned nothing on him. The only Fowle the book corpus offers in a
