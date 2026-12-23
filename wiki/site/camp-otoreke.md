@@ -1276,7 +1276,7 @@ governed it as its own thing rather than as part of a camping department.
 
 These reports were read whole for the first time on 2026-12-23.
 
-In 1895 the camp was open all of July and August with a cook and tents, and a house was already wanted [f_5981]. The committee that year was chaired by J. W. Ross [f_5983]. By spring 1898 a log kitchen and ice-house stood on the islands, built for $75.00 [f_5986], and a contract for $450.00 had been let for a log cabin 40 by 22 feet with a large open fireplace [f_5989]. The committee had also leased the fishing rights of Lake St. Mary for ten years [f_5988]. The log club house opened in 1899 at a cost of $700 [f_5998], and by spring 1900 the property was valued at $750.00 [f_6003].
+In 1895 the camp was open all of July and August with a cook and tents, and a house was already wanted [f_5981]. The committee that year was chaired by J. W. Ross [f_5983]. By spring 1898 a log kitchen and ice-house stood on the islands, built for $75.00 [f_5986], and a contract for $450.00 had been let for a log cabin 40 by 22 feet with a large open fireplace [f_5989]. The committee had also leased the fishing rights of Lake St. Mary for ten years [f_5988]. The log club house opened in 1899 at a cost of $700 [f_5998], and by spring 1900 the property was valued at $750.00 [f_6003]. Most of the committee's report for the following year is missing here: pages 40 and 41 of the 1901 volume were left out of the scan [f_6215].
 
 The camp then lived on what it earned. In 1902 the boys' camp cleared $65.97 and the men's $328.48 [f_6033]. The 1905 report has the camp owing the association $562.34 [f_6044]. The 1907 season's balance of $471.60 cleared the debt [f_6061].
 
