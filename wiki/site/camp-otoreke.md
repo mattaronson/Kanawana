@@ -1,7 +1,7 @@
 # Camp Otoreke
 
 *Status: E1-reviewed | Sources: 70*
-*Last Updated: 2026-09-07 (McKay dated to May 1962; the 1,507-camper season; and who was responsible for the camp)*
+*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
 
 ## Overview
 
@@ -61,7 +61,7 @@ Portneuf dam as evidence that the 1923 dam was built.
 
 In 1892, Lemuel Cushing of the Montreal YMCA inaugurated the camping program by bringing a group of boys to Lake Saint-Joseph.^1 In 1893, YMCA staff conducted an exploration trip to the area, described as "the first Montreal YMCA venture to explore the country round about St. Agathe with the view of securing a lake on which to establish a Summer Camp."^4 Billy Ball formally established Camp Jubilee in summer 1894, bringing 20 campers to the Lake Saint-Joseph site.^5 ^6 The camp was named to commemorate the YMCA's 50th anniversary (founded 1844).^6
 
-A BaladoDiscovery heritage tour states that the YMCA acquired the island in 1897 and accommodated 80 campers.^14 This differs from the QAHN account of "three islands" total (conflict c_008). "Three islands" is retained as the total count, consistent with this KB's existing "main island plus two others" framing; BaladoDiscovery's "two islands acquired in 1897" is read as describing a specific, later, formal transaction — plausibly the acquisition of two additional islands in 1897 to supplement an original island already in informal use since 1894 — rather than a competing total-count claim (an editorial reconciliation, not new evidence; see Revision History). The "80 campers" figure, if accurate, would indicate rapid growth within the program's first three years.
+A BaladoDiscovery heritage tour states that the YMCA acquired the island in 1897 and accommodated 80 campers.^14 QAHN gives "three islands". Both are right for different dates: two leased islands had been bought from the Government by spring 1898 [f_5986], a third followed in November 1901 [f_4916], and in 1907 the association said it "now owns three Islands" [f_6057]. Conflict c_008 was closed on this evidence on 2026-12-23. *[Earlier reading, before those reports were read:]* "Three islands" is retained as the total count, consistent with this KB's existing "main island plus two others" framing; BaladoDiscovery's "two islands acquired in 1897" is read as describing a specific, later, formal transaction — plausibly the acquisition of two additional islands in 1897 to supplement an original island already in informal use since 1894 — rather than a competing total-count claim (an editorial reconciliation, not new evidence; see Revision History). The "80 campers" figure, if accurate, would indicate rapid growth within the program's first three years.
 
 The same BaladoDiscovery source, re-mined in 2026-07-09, adds construction detail not previously extracted: a local entrepreneur named **Victor Bergeron** was hired to build a two-story log cabin able to house 25 young men, and the early camp purchased staples "from the Bergin and Corbeil General Store."^14
 
@@ -1156,7 +1156,9 @@ one through 1901, two from that November, **several** by 1904 — which is very 
 secondary accounts behind `c_008` cannot be reconciled. They are fixing a number on a holding that was
 still growing.
 
-### 1901: one island, then two, and a survey that worked
+**Corrected 2026-12-23.** The sequence above undercounts. Two islands had been bought by spring 1898 [f_5986], so the one bought in November 1901 made three [f_4916], and the 1907 report still says three [f_6057]. "Our present island" was the one the camp stood on.
+
+### 1901: another island, and a survey that worked
 
 The annual report for the year ending 30 April 1902 does two things this article has wanted.^25
 
@@ -1269,6 +1271,18 @@ departure, no other office. The lay side of Otoreke's governance is a single lin
 boys' camps, while Otoreke has a committee named for itself. Otoreke was, by these years, a coeducational
 adult and family camp serving more than 1,500 people over a five-month season, and the association
 governed it as its own thing rather than as part of a camping department.
+
+## The camp year by year, 1895 to 1908, from the association's reports
+
+These reports were read whole for the first time on 2026-12-23.
+
+In 1895 the camp was open all of July and August with a cook and tents, and a house was already wanted [f_5981]. The committee that year was chaired by J. W. Ross [f_5983]. By spring 1898 a log kitchen and ice-house stood on the islands, built for $75.00 [f_5986], and a contract for $450.00 had been let for a log cabin 40 by 22 feet with a large open fireplace [f_5989]. The committee had also leased the fishing rights of Lake St. Mary for ten years [f_5988]. The log club house opened in 1899 at a cost of $700 [f_5998], and by spring 1900 the property was valued at $750.00 [f_6003].
+
+The camp then lived on what it earned. In 1902 the boys' camp cleared $65.97 and the men's $328.48 [f_6033]. The 1905 report has the camp owing the association $562.34 [f_6044]. The 1907 season's balance of $471.60 cleared the debt [f_6061].
+
+Leadership changed often. Three men ran the 1904 senior camp in turn: Harry Ballantyne, Peter Doig and Alex. Ross [f_6039]. Doig had the whole of 1905, which the committee said ended the trouble caused by changing leaders [f_6048]. That same season Mr. and Mrs. J. W. Knox gave a wharf [f_6052], and in November 1905 about ninety people sat down to the First Annual Campers' Banquet [f_6050].
+
+By May 1907 there was talk of a second site, "further removed from civilization", with this one kept as well [f_6056]. Three years later the boys had Kanawana and the men stayed here.
 
 ## Relationship to Kanawana
 

@@ -1,7 +1,7 @@
 # Attendance at Kanawana, 1894–2023
 
 *Status: draft | Sources: 57*
-*Last Updated: 2026-09-08 (what the parents thought, 1974-1978; 1916 by branch)*
+*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
 
 ## Overview
 
@@ -20,19 +20,19 @@ Two camps ran in parallel on one leased lake: the Junior Department's boys' camp
 | **1894** | **23** | 53 | "our first Summer Camp… composed of 23 workers and boys" |
 | 1895 | 22 | — | "22 members and leaders" |
 | 1896 | 28 | 40 | First year the reports state the split explicitly |
-| 1897 | 24 | — | 25 June – 9 July |
+| 1897 | 24 | 48 | 25 June – 9 July. In 1897, 48 men attended, staying fourteen days on average [f_5992] |
 | 1898 | 20 | 85 | Junior camp 23 June – 7 July under W. F. Chapman and C. S. Paterson, with five visitors on Dominion Day; senior camp 9 July – 4 September under **Archibald McKellar** (given as "A. Mackellar" in the report, and identified from the association's 1898 roster, where he is an Assistant Secretary [f_4980]), **C. B. Powter**, A. R. Ross and W. H. Ball. Senior 85 = 19 + 11 + 42 + 13. **Length of stay:** 2 men four weeks, 1 three, 3 two-and-a-half, 1 two, 28 between one and two, 15 one week, 28 odd days [f_4912], [f_4913] |
-| 1899 | 37 | 72 | Log clubhouse opened, cost $700. **Possibly a year out:** the report for the year ending 30 April 1899 says the Log Club house was "completed in **September**", i.e. September 1898, and free of debt. Completion and opening may differ; not resolved [f_4912] |
-| **1900** | **45** | — | 28 June – 14 July, under Mr. Calhoun and Mr. Brown; 6 leaders, 17 visitors, six tents; eleven wet days out of sixteen; the cook "disgustingly dirty in his work"; balance $5.05 [f_4848]^8 |
+| 1899 | 37 | 72 | Log clubhouse opened, cost $700. **Possibly a year out:** the report for the year ending 30 April 1899 says the Log Club house was "completed in **September**", i.e. September 1898, and free of debt. Completion and opening may differ; not resolved [f_4912]. The juniors were there 29 June to 15 July 1899 [f_5998] |
+| **1900** | **45** | — | 28 June – 14 July, under Mr. Calhoun and Mr. Brown; 6 leaders, 17 visitors, six tents; eleven wet days out of sixteen; the cook "disgustingly dirty in his work"; balance $5.05 [f_4848]^8. The Permanent Camp Committee counts **52** juniors in 1900, "against 37 the year before" [f_6018]; the two reports are not reconciled (c_077) |
 | 1901 | 60 | 147 | Split by age: 17 "Business Boys," 43 "School" — the earliest documented sectioning |
-| **1902** | *(ran)* | *(ran)* | The Junior Committee had charge of the Boys' Camp "from the middle of June to the 12th of July," the Senior Committee the balance to 6 September [f_4848] |
-| **1903** | **210** | — | "210 campers attended Camp Jubilee in 1903" — a figure this project already held and this series had never carried [f_0666] |
+| **1902** | **72** | **116** | Boys 12 June – 12 July 1902 [f_6029]; men 12 July – 1 September 1902 [f_6030]. The same report elsewhere says **210** men and boys came in 1902 [f_6028], and 72 + 116 is 188 (c_078) |
+| ~~1903~~ | ~~210~~ | — | Moved to 1902 on 2026-12-23. The report was presented in May 1903 and says "last summer" [f_6028]; this row had read it as the 1903 season [f_0666] |
 | **1903** | **49** | — | **26 June – 9 July, at Lac St. Joseph.** "On account of the difficulty in securing proper supervision, it was found necessary to take both Business and School Boys in one camp." **Mr. Harry Ballantyne in charge**, with eight volunteer leaders. The association had **no Boys' Secretary at all** that summer — R. H. Macdonald left in May and C. M. Daggett did not arrive until September — which is the supervision difficulty the report means^37 |
-| 1904 | 79 | — | "the largest camp ever conducted" |
-| **1905** | *(ran)* | — | "We consider it to have been one of the most successful Camps we have ever held" [f_4848] |
-| **1906** | *(216 total)* | *(in the 216)* | "The Summer Camp was opened at Lac St. Joseph for the Victoria Day party, May 24th"; Business Boys 16–30 June, School Boys 30 June–14 July, Senior Camp 14 July–8 September. The four component figures are illegible in the OCR; only the total survives [f_4852] ^10 |
-| **1907** | **77** | — | Two sections from 15 June: 28 Business Boys, then 41 School Boys with eight leaders [f_4848] |
-| **1908** | *(ran)* | — | The report thanks "the volunteer leaders with the Junior Camp" for making "this season's Camp a success" [f_4848] |
+| 1904 | 79 | 80 | "the largest camp ever conducted". In 1904 there were 35 Business Boys and 44 School Boys [f_6043]; 80 men came 16 July – 6 September 1904 [f_6038] |
+| **1905** | **48** | **103** | Boys under J. E. Merritt in 1905 [f_6046]. The men's camp of 103 is the one the report calls "one of the most successful Camps we have ever held" [f_6047] |
+| **1906** | *(216 total)* | *(in the 216)* | "The Summer Camp was opened at Lac St. Joseph for the Victoria Day party, May 24th"; Business Boys 16–30 June, School Boys 30 June–14 July, Senior Camp 14 July–8 September. The four component figures are illegible in the OCR; only the total survives [f_4852] ^10. The men's figure for 1906 works out to 137, since 1907 had 121, "16 less than last year" [f_6065] |
+| **1907** | **69** | **121** | Two sections from 15 June: 28 Business Boys, then 41 School Boys with eight leaders [f_4848]. The 77 is 69 boys and eight leaders [f_6062]. Men 13 July – 3 September 1907, 121 [f_6064] |
+| **1908** | **73** | **95** | 36 Business Boys, 20 June – 4 July; 37 School Boys, 4 – 18 July 1908; 14 leaders besides [f_6069]. Men 18 July – 31 August 1908, 95 [f_6072] |
 | 1909 | 66 | — | 19 June – 17 July |
 
 ## Kanawana (1910–1949)
@@ -42,8 +42,8 @@ Two camps ran in parallel on one leased lake: the Junior Department's boys' camp
 | 1910 | *(capacity 70)* | — | Opening season, 1 July – 15 Aug, under **W. J. Holliday** — whom the 1931 report calls "**the first camp director**" |
 | 1912 | 187 | — | "Last summer **123 men and 187 boys** secured a most delightful vacation in these helpful surroundings" — the 123 is the men's camp at Lac St. Joseph the same summer, and the two must not be added^31 |
 | 1913 | 162 | — | **In charge of the season: D. J. Evans, Harold Cross and H. A. Lordly, "for successive portions."** Open July and August. The staff names sit in the same sentence as this figure and had gone into [[people/directors-index|the directors index]] without ever being carried across to this row; Cross would direct the camp a decade later^36 |
-| 1915 | 167 | — | 26 June – 25 Aug |
-| 1916 | 175 | — | **Central Branch 68, Westmount 54, North 53** — the earliest by-branch split of a season here, and it sums exactly.^55 Season **24 June – 18 August** per the annual report; the *advertised* season was 24 June – 12 August, at $5.00 a week^11 — see the note below. [f_5790] |
+| 1915 | 167 | — | 26 June – 25 Aug. The 167 for 1915 includes **49 visitors**: Central 40, North 41, Westmount 34, Railroad 2, East End 1 [f_6080] |
+| 1916 | 175 | — | **Central Branch 68, Westmount 54, North 53** — a by-branch split that sums exactly (1915 has an earlier one).^55 Season **24 June – 18 August** per the annual report; the *advertised* season was 24 June – 12 August, at $5.00 a week^11 — see the note below. [f_5790] |
 | 1917 | 168 | — | The report calls this "a splendid increase over last year." **It was a decrease** — 175 the year before ⚠️ |
 | 1918 | 223 | avg daily 66 | Season **26 June – 24 August**; the report calls it "a record season"; camp closed the year $302 to the good^27 |
 | **1919** | **289** ⚠️ | peak 165 in camp | Badly overcrowded; capacity was 80–90. Season **advertised** 28 June – 30 August, the longest to that point — a plan, not a record of what ran^27 |
@@ -289,10 +289,12 @@ The 1958 report prints a "Kanawana Statistics" table with columns for 1956, 1957
 ## A 2024 figure, and two that were refused
 
 **2024: 782.** The YMCAs of Québec impact report for that year: "**782 kids and teens** enjoyed a stay in
-the great outdoors at Camp Kanawana," printed beside "93 campers in our Companion program."^41 This series
+the great outdoors at Camp Kanawana," printed beside "93 campers in our Companion program."^41 Those 93 were in the day camps, not at Kanawana [f_6166]. This series
 had nothing for 2024, and nothing anywhere in the 2010s beyond the plaque-derived years. It is a single
 association-published number with no breakdown by session and no statement of what counts as a stay, so it
 carries the same caution as every annual-report figure in this series — see *A note for anyone taking a figure from an annual report*, below.
+
+**2025: 862.** The French impact report for 2025 says "862 jeunes ont vécu la magie de Kanawana" [f_6156]. It does not say what it counts, so day campers may be included.
 
 **And 2011: over 700.** The 2011 community report's chronology — "Summer is set to begin for **over 700
 campers**" — is a forward-looking statement made at the season's opening, not a season total, and is

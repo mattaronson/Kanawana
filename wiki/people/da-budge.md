@@ -1,7 +1,7 @@
 # Daniel Andrew Budge (1851-1933)
 
 *Status: E1-reviewed | Sources: 8*
-*Last Updated: 2026-09-06 (a probable January 1894 sighting in Toronto)*
+*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
 
 ## Overview
 
@@ -22,6 +22,12 @@ Budge's 39-year tenure as General Secretary (1874-1913) perfectly brackets the e
 
 John Roy, the earliest identified camp director (1901), addressed letters to "Mr. Budge" preserved in Concordia sub-series 12L, confirming a direct reporting relationship between the camp director and the General Secretary.^5
 
+## How the job ended
+
+Budge resigned as General Secretary in a letter dated 21 February 1913 [f_6144]. The board wanted Budge to stay to the end of 1913 and then take a new post, Consulting Secretary [f_6145]. C. K. Calhoun took over on 1 June, according to the 1914-15 report [f_6146]. Budge's paid employment ended on 1 August 1922, after forty-eight years and ten months [f_6147], and the board accepted Budge's resignation as a director on 20 September 1926 [f_6148]. Budge was away for the summer of 1906, lent to the Australian associations [f_6149].
+
+Budge also had experience of camps before 1894. In the summer of 1883 D. A. Budge took charge of the association's work at the Brockville militia camp [f_5934].
+
 ## Connection to James Naismith
 
 Budge is noted in YMCA history for his influence on James Naismith. While studying at McGill University (BA 1883-1887) and the affiliated Presbyterian College (theology diploma, 1887-1890), Naismith visited the Montreal YMCA and became acquainted with Budge. Naismith explained his desire to combine spirituality with physical training for young athletes, and Budge directed him to the YMCA International Training School in Springfield, Massachusetts (now Springfield College), where Naismith enrolled and in 1891 invented basketball. Budge's role in directing Naismith toward the YMCA is acknowledged by the World YMCA.^2 ^3
@@ -30,7 +36,7 @@ Budge is noted in YMCA history for his influence on James Naismith. While studyi
 
 Budge authored "The Early Beginning of the Young Men's Christian Association in Montreal, Canada," a document preserved in the Concordia archives (sub-series 1B) and dated to approximately the 1910s. A related letter from C. K. Calhoun to J. H. Crocker accompanies it.^4 This makes Budge himself one of the early historians of the Montreal YMCA, predating Harold Cross's centennial history by decades.
 
-Budge also authored a "Memorandum of the Early Beginnings of the YMCA Work on the Canadian Pacific Railway" (1890s) and a "Study of Possible Extension of YMCAs of Grand Trunk Railway" (1896), both held in the Concordia Archives.^6 These documents reflect the Montreal YMCA's ambition to extend its influence along the railway corridors connecting Montreal to the rest of Canada during the period when the camping program was also taking shape.
+Budge also authored a "Memorandum of the Early Beginnings of the YMCA Work Canadian Pacific Railway" (written in or after 1920, since it mentions that year [f_6151]) and a "Study of Possible Extension of YMCAs of Grand Trunk Railway" (1896), both held in the Concordia Archives.^6 These documents reflect the Montreal YMCA's ambition to extend its influence along the railway corridors connecting Montreal to the rest of Canada during the period when the camping program was also taking shape.
 
 ## Archival References
 

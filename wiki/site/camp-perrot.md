@@ -1,7 +1,7 @@
 # Camp Perrot
 
 *Status: E1-reviewed | Sources: 29*
-*Last Updated: 2026-09-07 (1955-57 filled in from the association's reports, and the decline re-dated)*
+*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
 
 ## Overview
 
@@ -383,6 +383,18 @@ Fourteen years later he is **Gordon A. Mackey, Chairman** of the Camp Committee 
 [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]], and he chairs the Camp Perrot
 committee in the tables above. The association promoted from inside its own camps, and this is the
 clearest single instance of it.
+
+## Five papers read whole in December 2026
+
+**The opening, 1944.** The first boys' camp was announced for 28 June to 9 August 1944, one or two weeks a boy [f_6091], and the girls' camp for 9 to 23 August 1944 [f_6092]. It cost $7.00 a week [f_6093]. Beven Monks was resident manager and Mrs. Monks, a registered nurse, was camp nurse [f_6090]. A house, a barn and a summer cottage were already on the property [f_6095].
+
+**Canoes to Ottawa, 1946.** Boys of 15 to 18 could join one of four two-week trips from Île Perrot to Ottawa and back in the summer of 1946 [f_6098], for thirty dollars all in [f_6101]. They went in a single 19-foot Chestnut canoe holding seven paddlers and the leader [f_6100]. R. H. Hanagan supervised and Hector Van Reet had charge of the canoe parties [f_6102].
+
+**The girls' camp of 1954.** Jean Machan's report counts 91 girls in the two weeks of 1954 [f_6104]; the other reports for that year give 82, and the difference is unexplained. The camp was split into two tribes with elected chiefs [f_6106]. The report is frank about staffing and security as well. Passages about individuals who may be living are labelled in the knowledge base under r_0010 (review 2040) and are not repeated here.
+
+**The Expo trailer park, 1966-67.** The Metropolitan Building Committee took up the plan on 26 October 1966 [f_6178], with a loan of $65,000 to the Lakeshore Branch [f_6179] and a contract with the H.C. Johnston Company under architect Hugh Valentine [f_6180]. Only thirty of the ninety trailer sites were to have electricity [f_6182]. In November 1967 the committee heard of a preliminary surplus of $22,000 toward the capital cost [f_6184].
+
+**Still in use, 1976.** A grant application of 28 May 1976 says a project might use one of the YMCA's camps "dans les Laurentides ou à l'Ile Perrôt" [f_6203].
 
 ## Open Questions
 

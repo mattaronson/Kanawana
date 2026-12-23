@@ -1,7 +1,7 @@
 # Billy Ball
 
 *Status: E1-reviewed | Sources: 18*
-*Last Updated: 2026-09-08 (he resigned for Brooklyn's Prospect Park Branch in 1901-02)*
+*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
 
 ## Overview
 
@@ -102,6 +102,10 @@ Training School, Springfield, Mass.**"^18 John Roy is this wiki's earliest ident
 **1901**; so he ran the camp and then left for Springfield the following September — the same school Ball
 had come from. Open Question 8 below asks whether he is a different man from John W. Ross, and this does
 not answer that, but it gives the Roy half of it a documented departure and a destination.
+
+## Back at the camp, 1905 and 1908
+
+The association did credit Ball in print, only later. Its 1906 report, describing the 1905 season, records a visit from "Mr. W. H. Ball, of Detroit, **one of the founders of our Camp**" [f_6049]. In 1908 Ball came back for two weeks, this time as "our former Physical Director" [f_6075]. The first of these is the closest thing yet found to a contemporary document giving Ball a founder's part.
 
 ## Open Questions
 

@@ -1,7 +1,7 @@
 # The Kanawana Site
 
 *Status: E1-reviewed | Sources: 78*
-*Last Updated: 2026-09-08 (the 1978 build in progress, and what the caretaker's crew put up in 1977)*
+*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
 
 ## Overview
 
@@ -279,6 +279,10 @@ Private campsites available for rental.^1
 
 ### Outpost Camps
 In 1923, outpost camps included Otoreke (the senior camp) and Lake Marois.^6
+
+## Before the move: a wish recorded in 1907
+
+The report for the year ending 30 April 1907 is the earliest sign found so far of the search that ended here: "There is a desire expressed to secure another site in a section which would be further removed from civilization, and also to retain the present camp" [f_6056]. It names no place. None of the reports for 1908, 1909, 1915, 1916 or 1918 mentions the purchase of the land.
 
 ## Facilities
 

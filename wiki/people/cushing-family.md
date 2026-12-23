@@ -1,7 +1,7 @@
 # The Cushing Family and YMCA Camping
 
 *Status: E1-reviewed | Sources: 15*
-*Last Updated: 2026-09-06 (Percy H. Cushing's career, and four Cushings inside the association in 1892)*
+*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
 
 ## Overview
 
@@ -26,7 +26,7 @@ Lemuel Cushing was born April 29, 1806 in Trois-Rivières, Lower Canada, the eig
 
 ## Lemuel Cushing Jr. and the YMCA (1842-1881)
 
-Lemuel Jr. was called to the Montreal bar in 1865 and served as president of the main Montreal YMCA in 1867-68 — the first documented Cushing-YMCA connection.^11 A Wikipedia-sourced claim (citing Morgan's 1875 *Canadian Parliamentary Companion*) instead dates his YMCA presidency to 1869-1870;^2 this was logged as conflict c_012. A direct reading of the 1901 *Historical Sketch*'s own presidents list (2026-07-08) shows T. James Claxton, not Cushing, holding the main-organization presidency in 1869-73, and separately documents "Lemuel Cushing, jr." as president of a distinct, short-lived Point St. Charles branch YMCA — likely the actual source of the 1869-1870 date, if a later secondary source conflated the branch role with the main presidency. Conflict c_012 is now likely resolved in favour of 1867-68 for the main Montreal YMCA presidency. He married Ellen Myra Macdougall in 1869 and represented Argenteuil as a Member of Parliament from 1874 to 1875. In 1877 he published *The Genealogy of the Cushing Family*, tracing the lineage from 1638.^2 He died March 1, 1881 at age 39.
+Lemuel Jr. was called to the Montreal bar in 1865 and served as president of the main Montreal YMCA in 1867-68 — the first documented Cushing-YMCA connection.^11 A Wikipedia-sourced claim (citing Morgan's 1875 *Canadian Parliamentary Companion*) instead dates his YMCA presidency to 1869-1870;^2 this was logged as conflict c_012. A direct reading of the 1901 *Historical Sketch*'s own presidents list (2026-07-08) shows T. James Claxton, not Cushing, holding the main-organization presidency in 1869-73, and separately documents "Lemuel Cushing, jr." as president of a distinct, short-lived Point St. Charles branch YMCA — likely the actual source of the 1869-1870 date, if a later secondary source conflated the branch role with the main presidency. The association's own report settles it: the officers adopted on 5 November 1867 for the year 1868 begin "President—L. Cushing, Jr." [f_5902], and by 1870 Claxton was President [f_5909]. Conflict c_012 is resolved. Cushing had been at this since the winter of 1863-64, when a Mr. Cushing superintended the Point St. Charles district of its cottage-meeting mission [f_5904]. He married Ellen Myra Macdougall in 1869 and represented Argenteuil as a Member of Parliament from 1874 to 1875. In 1877 he published *The Genealogy of the Cushing Family*, tracing the lineage from 1638.^2 He died March 1, 1881 at age 39.
 
 Lemuel Jr. and Ellen had four children, all born in Montreal: Walter Edgar (b. 1870), Harold Beveridge (b. 1873, later a physician at Royal Victoria Hospital), Florence Ethelwyn (b. 1874), and James Stevenson (b. 1878).^6 None were named Lemuel.
 
@@ -128,6 +128,10 @@ His identification as the manuscript's author is retained here on the judgment t
 ## Disambiguation: Other Walter Edgar Cushings
 
 A different **Walter Edgar Cushing** (Dartmouth College, Class of 1909) served with the International Committee of the YMCA in New England and is documented in Dartmouth alumni records.^9 This is not the Montreal Cushing family's Walter Edgar (b. 1870) — the Dartmouth graduate would have been born c. 1887 and operated in a different YMCA jurisdiction. The Cushing genealogy supplement (1905-1969), available on FamilySearch (item 235744), may clarify whether any additional connections exist between the Montreal and New England Cushing branches.^10
+
+## W. E. Cushing, from boys' work to the board
+
+W. E. Cushing was on the boys' work committee in the 1887-88 report [f_5972], chaired the Junior Department's executive in the report for the year ending 30 April 1896 [f_5984], and sat on the camp committee for 1908 beside Lemuel Cushing [f_6067]. By 1928 a W. E. Cushing was second vice-president of the whole association [f_6155]. None of these lists says they are the same man, though the run of years makes it likely.
 
 ## Open Questions
 

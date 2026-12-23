@@ -1,7 +1,7 @@
 # The Modern Era: The Two-Tier Era (1995–Present)
 
 *Status: draft | Sources: 35*
-*Last Updated: 2026-09-08 (the advisory committee's history; the endowment; what a parent signs)*
+*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
 
 ## Overview
 
@@ -167,13 +167,12 @@ province**."^24 *"Green camps" appears nowhere else in this wiki, and the phrasi
 with a countable set of holders, so two things are open: who certifies it, and which is the other camp.* The
 report does not name a certifying body, and none is assumed here.
 
-**2024 brought a science camp and a day-camp version of the place.** The impact report describes a **science
-and engineering camp** at Kanawana offering "opportunities to explore **chemistry, space, artificial
-intelligence**, and even the environment," and "**Adventure at Kanawana**," which "offers participants all
+**2024 brought a day-camp version of the place.** The impact report announces two new day camps. One, the
+"YMCA **Concordia** Science and Engineering Camp", was not at Kanawana [f_6165]; this article said it was until 2026-12-23.
+The other is "**Adventure at Kanawana**," which "offers participants all
 the benefits of fully immersing themselves in the great outdoors on our gorgeous summer camp site in
 Saint-Sauveur, **but in a day camp format**."^24 The second is the "Aventure à Kanawana" day camp dated to
-2024 above, here described in English and confirmed running; the science camp is new to this project
-entirely. The same report gives the season's attendance — **782 kids and teens** — which is carried in
+2024 above, here described in English and confirmed running. The same report gives the season's attendance — **782 kids and teens** — which is carried in
 [[meta/attendance-series|the attendance series]].
 
 ## Parents' reasons, 2010 and 2016
@@ -321,7 +320,8 @@ The YMCAs of Québec's annual impact and community reports give the camp's moder
 | 2021 | *(no residential season)* | Second closed summer |
 | 2022 | **655** kids and teens | The reopening season. The CEO's letter records that the association "reopened Camp YMCA Kanawana after **two years of closures**" |
 | 2023 | **780** kids and teens | A 19% increase on the reopening year |
-| 2024 | *(not stated)* | The reports mark the camp's **130th anniversary** and the launch of "**Adventure at Kanawana**," a day-camp format on the Saint-Sauveur site — distinct from the residential camp and from the Concordia science, engineering and fine-arts camps |
+| 2024 | **782** kids and teens [f_5586] | The reports mark the camp's **130th anniversary** and the launch of "**Adventure at Kanawana**," a day-camp format on the Saint-Sauveur site — distinct from the residential camp and from the Concordia science, engineering and fine-arts camps |
+| 2025 | **862** [f_6156] | What the 862 counts is not stated. In 2025, **58** families had financial help [f_6157]. Gifts paid for a natural playground, an outdoor library and a fishing area [f_6158] |
 
 **A number worth reading carefully.** The 2022 report also states that "Close to 300 campers, including **Ukrainian refugees**, had a memorable summer in our day camps and at Camp YMCA Kanawana." That figure is the **financially-assisted subset across day camps *and* Kanawana together** — it is not a Kanawana attendance figure and must not be added to or subtracted from the 655. The sentence immediately preceding it in the report is about financial assistance. The Ukrainian-refugee detail is the substantive fact here: the camp took in children displaced by the 2022 invasion.
 
@@ -345,6 +345,8 @@ late to act on. Kanawana had already decided.
 but says only that she attended summer camps generally from age eight — it does not place her
 childhood camping here. Whether she is the curator of the same name is unresolved; see
 [[people/notable-alumni/notable-alumni|Notable Alumni]], Open Question 2.)
+
+**In 2025 the association cut back and the camp carried on.** The chief executive reports a sudden loss of major revenue early in 2025 [f_6161]. The YMCA closed its International Language School and did not renew its day camps [f_6162], which had run for forty years [f_6163]. It ended 2025 with a shortfall of $9,355,680 before amortization, interest and financing costs [f_6164]. Kanawana went on. Its 862 is higher than the 782 of 2024, if the two count the same thing. The report does not say what the end of the day camps meant for Adventure at Kanawana.
 
 ## A Bus Stop Moved (2026)
 
