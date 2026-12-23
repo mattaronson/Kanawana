@@ -351,26 +351,26 @@ structure, in the section below, ends the same way.
 Open question 5 below asks what was in the Kanawana song books of 1941–1945, and has stood as a dead end
 since July because Concordia's finding aid stops at folder level. **This project holds the sibling camp's
 book**, from the same fonds, the same institution and the same year: a 1941 songbook for
-[[site/camp-otoreke|Camp Otoreke]], 64,053 characters of it, numbered to at least 94.^30 It does not
+[[site/camp-otoreke|Camp Otoreke]], 93 songs numbered to 94.^30 It does not
 itemize Kanawana's book. It does answer the question a Montreal YMCA camp songbook of 1941 was asked.
 
 Read for Kanawana's own purposes it is thin — five lines about the camp, and this wiki already had them.
 Read as a document it has a shape, and the shape is the evidence. It **opens with the camp's own song** (to
 the tune of "Sierra Sue"), then goes straight to **wartime British patriotism**: "There'll Always Be an
-England," "Land of Hope and Glory," and "I Am a Canadian" set out across four blocks, then Kipling's "The
+England," "Land of Hope and Glory," and "I Am a Canadian," then Kipling's "The
 Road to Mandalay." A long **parlour and art-song** run follows — "Drink to Me Only," "Early One Morning,"
 "All Through the Night," "Sweet and Low," "Believe Me If All Those Endearing Young Charms," "Santa Lucia,"
 "Juanita," "Love's Old Sweet Song," "Let Me Call You Sweetheart," "Smiles," "There's a Long Long Trail" —
 then a **Scots and Irish block** at roughly 24 to 34, "Annie Laurie," "Loch Lomond," "Comin' Thro' the Rye,"
 "Auld Lang Syne," "Roamin' in the Gloamin'," "My Wild Irish Rose," "Cockles and Mussels," "The Rose of
-Tralee," "Mother Machree," "An Eriskay Love Lilt," "Come Back to Erin," "Billy Boy" — then **five sea
-shanties** at 38 to 42: "Bound for the Rio Grande," "The Dead Horse," "Fire Down Below," "The Banks of
+Tralee," "Mother Machree," "An Eriskay Love Lilt," "Come Back to Erin," "Billy Boy" — then **seven sea
+shanties** at 36 to 42: "Blow the Man Down," "What Shall We Do With a Drunken Sailor?," "Bound for the Rio Grande," "The Dead Horse," "Fire Down Below," "The Banks of
 Sacramento," "Haul Away Joe."
 
 Then the book stops sounding like a community songbook and starts sounding like a camp. "Ich Bin In
 Musikaut," "Working on the Railroad," "Beer Barrel Polka," "The Little Skunk's Hole," "Yip-I-Dee," "The
 Bells of Hell," **"What Shall We Do With a Sleepy Camper?"** at 54, "It Ain't No Fault of Mine," "You Can't
-Get to Heaven," "There's a Fly on Baby's Bran," "Whistle While You Work" and "Heigh-Ho" — the two Snow White
+Get to Heaven," "There's a Fly on Baby's Bean," "Whistle While You Work" and "Heigh-Ho" — the two Snow White
 songs, four years old in 1941 and already in the book — "Down by the Old Mill Stream," "The Old Pine Tree,"
 "The Old Apple Tree," "Twilight on the Prairie," "She'll Be Comin' Round the Mountain," "Grandfather's
 Clock," "Clementine," "One More River," "Short'nin' Bread," "On Moonlight Bay," "Rise and Shine." Two rounds
@@ -392,20 +392,27 @@ book, at an English-language Montreal YMCA camp, in 1941. That is earlier than a
 the French repertoire inside English camps a generation before the institutional story usually starts. The
 canoe songs among them are the paddling repertoire, which is the likeliest route in.
 
-**And the localisation habit is on the page.** Number 55 or thereabouts, "You Can't Get to Heaven," carries
+**And the localisation habit is on the page.** Number 56, "You Can't Get to Heaven," carries
 the line "**You can't go to heaven in an Otoreke boat**" — the camp's own name dropped into a standard song,
 which is precisely the practice the Kanawana material shows and this article describes under "How the
-repertoire was passed on."
+repertoire was passed on." The verse before it is a Montreal joke: "You can't go to heaven on a Bleury street
+car, 'Cause the gosh-darn thing don't go that far" [f_6235].
 
-One part of the book needs saying plainly rather than leaving out. Six of the ninety-four are **minstrel or
-ethnic-caricature songs**: "The Darky Sunday School," "Short'nin' Bread," "Carry Me Back to Old Virginny,"
-"In the Evening by the Moonlight," "A Gay Caballero" and "Abdul the Bulbul Ameer." They were standard
-North American community-singing repertoire in 1941 and their presence here is not remarkable for the
-period; they are listed because a repertoire with its uncomfortable half quietly removed is not the
-repertoire, and a later reader comparing this book to a modern one should be able to see what changed.
+One part of the book needs saying plainly rather than leaving out. Nine of the songs are **minstrel songs**,
+in stage dialect or about "darkies": "The Darky Sunday School," "In the Evening by the Moonlight," "On
+Moonlight Bay," "Short'nin Bread," "Swing Dose Gates Ajar," "Old Folks at Home," "My Old Kentucky Home,"
+"Oh, Susanna" and "Carry Me Back to Old Virginny." Two songs, "Oh, Susanna" and "Haul Away Joe," also print
+the harshest racial slur of the period. The same stretch of the book holds two spirituals, "Rise and Shine" and "Go Down, Moses," and
+elsewhere "A Gay Caballero" and "Abdul, the Bulbul Ameer" are comic national caricatures [f_6234]. All of this was
+ordinary North American community-singing repertoire in 1941. It is recorded so that a reader comparing this
+book with a modern one can see what changed.
 
-The OCR is poor. About ten of the ninety-four numbers are unrecovered and the page order is jumbled in
-places, so this is the repertoire and approximately its order, not a verified table of contents.
+### The full list
+
+Read from the page images on 2026-12-23. There are 93 songs, because number 19 was skipped, and no year is
+printed anywhere in the book; 1941 is the archive's date [f_6234].
+
+In order: 1. Otoreke Camp Song; 2. There'll Always Be an England; 3. Land of Hope and Glory; 4. I Am a Canadian; 5. The Road to Mandalay; 6. Wot Cher!; 7. Green Grow the Rushes-Ho; 8. Drink to Me Only; 9. Early One Morning; 10. The Hunter; 11. All Through the Night; 12. Sweet and Low; 13. Believe Me If All Those Endearing Young Charms; 14. I Love You Truly; 15. Santa Lucia; 16. Juanita; 17. Love's Old Sweet Song; 18. Let Me Call You Sweetheart; 20. Smiles; 21. There's a Long Long Trail; 22. John Peel; 23. The Galway Piper; 24. Annie Laurie; 25. Loch Lomond; 26. Comin' Thro' the Rye; 27. Auld Lang Syne; 28. Roamin' in the Gloamin'; 29. My Wild Irish Rose; 30. Cockles and Mussels; 31. Mother Machree; 32. An Eriskay Love Lilt; 33. The Rose of Tralee; 34. Come Back to Erin; 35. Billy Boy; 36. Blow the Man Down!; 37. What Shall We Do With a Drunken Sailor?; 38. Bound for the Rio Grande; 39. The Dead Horse; 40. Fire Down Below; 41. The Banks of Sacramento; 42. Haul Away Joe; 43. Ich Bin In Musikaut; 44. Working on the Railroad; 45. MacNamara's Band; 46. Beer Barrel Polka; 47. Early in the Morning; 48. Two Little Bugs; 49. What I Do; 50. The Little Skunk's Hole; 51. Yip-I-Dee; 52. The Bells of Hell; 53. Martha; 54. What Shall We Do With a Sleepy Camper?; 55. It Ain't No Fault of Mine; 56. You Can't Get to Heaven; 57. There's a Fly on Baby's Bean; 58. Whistle While You Work; 59. Heigh-Ho; 60. Down by the Old Mill Stream; 61. The Old Pine Tree; 62. The Old Apple Tree; 63. There Is a Tavern in the Town; 64. Saddle Your Blues to a Wild Mustang; 65. Home on the Range; 66. Twilight on the Prairie; 67. She'll Be Comin' Round the Mountain; 68. A Gay Caballero; 69. Abdul, the Bulbul Ameer; 70. The Old Sow; 71. With Her Head Tucked Underneath Her Arm; 72. Grandfather's Clock; 73. Battle Hymn of the Republic; 74. Clementine; 75. One More River; 76. The Darky Sunday School; 77. In the Evening by the Moonlight; 78. On Moonlight Bay; 79. Short'nin Bread; 80. Rise and Shine; 81. Swing Dose Gates Ajar; 82. Go Down, Moses; 83. River, Stay 'Way from My Door; 84. Old Folks at Home; 85. My Old Kentucky Home; 86. Oh, Susanna; 87. Carry Me Back to Old Virginny; 88. Lovely Evening; 89. Row Your Boat; 90. En passant par la Lorraine; 91. C'est l'aviron qui nous mène en haut; 92. À la claire fontaine; 93. En roulant ma boule roulant; 94. Vive la Canadienne!.
 
 ## How the repertoire was passed on
 
