@@ -577,7 +577,7 @@ The "Pip" Alumni Award, named after Philip "Pip" Caddell (1913-2004, camper 1928
 | Dr. Amy Ornstein | staff, years unestablished | Professor of Pediatrics, Dalhousie; Medical Director, IWK START team | 2019 |
 | Karl Cernovitch | unknown | "A leader in emergency medicine" | **2022**^67 |
 | [[people/sean-day\|Sean Day]] | Camper and counsellor; Director of Camp YMCA Kanawana and Regional Director of Camps, 2005 - April 2023 | Named on the award plaque; no other citation found | **2023**^67 |
-| Dr. James Orbinski | by about 1978 [f_5886]; later sources say 1980s-1990s | Humanitarian physician, MSF president | 2024 |
+| Dr. James Orbinski | by about 1978 [f_5886] | Humanitarian physician, MSF president | 2024 |
 | Alexandra Olshefsky | camper through 2002; Ranger and Knight of Kanawana, 2002 | Public defender, community volunteer | 2025 |
 | [[people/jared-macsween\|Jared MacSween]] | camper 1982-86, staff 1987-91 | General Manager, YMCA Cedar Glen Outdoor Centre; Manager of Training, YMCA Ontario Regional Development Centre 2012-24 | 2026 |
 

@@ -119,7 +119,7 @@ Day became Director of Fund Development at **Tyndale St-Georges Community Centre
 9. Camp YMCA Kanawana Facebook page. "Sean Day against Bullying" video. URL: https://www.facebook.com/YKanawana/videos/sean-day-against-bullying/10152173594485184/
 10. Association des camps du Québec (ACQ). Day described as "former director." URL: https://campsquebec.com/blogue-camps/great-news-for-our-english-members
 11. CBC Daybreak Montreal (2022/2023). Kate Taylor and Kevin Slezak as current leadership.
-12. YMCA Quebec. "The Stuart McLean Camp YMCA Kanawana Fund." URL: https://www.ymcaquebec.org/en/Blog/The-Stuart-McLean-Camp-Kanawana-Fund-providing-fi
+12. YMCA Quebec. "The Stuart McLean Camp YMCA Kanawana Fund." URL: https://www.ymcaquebec.org/en/news/the-stuart-mclean-camp-ymca-kanawana-fund-providing-financial-support-for-campers-in-need
 13. Montreal YMCA annual reports, 2007 and 2008 editions (Wayback Machine). Senior Management listings: Francois Dauphin as "Directeur YMCA Kanawana" (2007 report); Sean Day first appearing in that role (2008 report). One side of conflict c_017, resolved editorially in favour of the other (source 14) -- see Revision History.
 14. ymcakanawana.com, "Pour nous joindre" contact page, Wayback Machine snapshots 2005-12-16 through 2007-12-28. Names "Sean Day, directeur du camp estival et des programmes" continuously across five snapshots; no mention of Francois Dauphin. The side of conflict c_017 favoured in the editorial resolution -- see Revision History.
 15. Camp YMCA Kanawana Facebook page, 120th-anniversary post (September 5, 2014). Labels Day "directeur du camp YMCA Kanawana"; content only partially extractable due to Facebook's mobile wrapper.

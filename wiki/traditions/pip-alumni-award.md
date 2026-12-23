@@ -56,7 +56,7 @@ Caddell died on October 16, 2005 in Tupiza, Bolivia, at age 32, of pulmonary ede
 | 2021 | — | *No entry on the plaque* | — |
 | 2022 | Karl Cernovitch | *Not yet established* | "A leader in emergency medicine"^23 ^28 |
 | 2023 | [[people/sean-day\|Sean Day]] | Camper, counsellor, then Director of Camp YMCA Kanawana and Regional Director of Camps, 2005 – April 2023 | Named on the plaque only; no citation for the award beyond the board itself^28 |
-| 2024 | Dr. James Orbinski | Camper/counsellor; on staff by about 1978 [f_5886] | President MSF International Council; accepted 1999 Nobel Peace Prize; Officer of the Order of Canada; Principal, Massey College, U of T^5 |
+| 2024 | Dr. James Orbinski | Counsellor; on staff by about 1978 [f_5886] | President MSF International Council; accepted 1999 Nobel Peace Prize; Officer of the Order of Canada; Principal, Massey College, U of T^5 |
 | 2025 | Alexandra Olshefsky | Camper through 2002; **Ranger 2002**; **Knight of Kanawana 2002** | Public defender and community volunteer^23 |
 | 2026 | [[people/jared-macsween\|Jared MacSween]] | Camper 1982–86; staff 1987–91 | General Manager, YMCA Cedar Glen Outdoor Centre; Manager of Training, YMCA Ontario Regional Development Centre 2012–24; 20+ years in youth work — transitional housing in Toronto, a City of Montreal/YMCA youth drop-in centre, and YMCAs of Quebec camping programmes; BA Applied Human Science and Diploma in Social Studies, Concordia^23 |
 
@@ -157,10 +157,10 @@ In his memory, the annual "Five-Hole Sam" street hockey jamboree ("SAM JAM"), or
 ## Sources
 
 1. YMCA Quebec, "Carol Skinner Receives Camp YMCA Kanawana Pip Alumni Award" (2016). URL: https://www.ymcaquebec.org/en/news/als-advocate-carol-skinner-receives-camp-ymca-kanawana
-2. YMCA Quebec, "Terry 'Aislin' Mosher Receives YMCA Kanawana Pip Alumni Award" (2015). URL: https://www.ymcaquebec.org/en/About-Us/Newsroom/2015-en/Terry-Aislin-Mosher-Receives-YMCA-Kanawana-Pip
-3. YMCA Quebec, "Chris Adam Receives Camp YMCA Kanawana Pip Award" (2017). URL: https://www.ymcaquebec.org/en/about-us/newsroom/2017/environmentalist-teacher-chris-adam-receives-camp
-4. YMCA Quebec, "Marina Sharpe Receives Camp YMCA Kanawana Pip Award" (2018). URL: https://www.ymcaquebec.org/en/About-Us/Newsroom/2018/Refugee-Advocate-Marina-Sharpe-Receives-Camp-YMCA
-5. YMCA Quebec, "Dr. James Orbinski Receives the Camp YMCA Kanawana Pip Award" (2024). URL: https://www.ymcaquebec.org/en/about-us/newsroom/2024/dr-james-orbinski-receives-the-camp-ymca-kanawana-pip-award
+2. YMCA Quebec, "Terry 'Aislin' Mosher Receives YMCA Kanawana Pip Alumni Award" (2015). URL: https://www.ymcaquebec.org/en/news/terry-aislin-mosher-receives-ymca-kanawana-pip-alumni-award
+3. YMCA Quebec, "Chris Adam Receives Camp YMCA Kanawana Pip Award" (2017). URL: https://www.ymcaquebec.org/en/news/environmentalist-teacher-chris-adam-receives-camp-ymca-kanawana-pip-award
+4. YMCA Quebec, "Marina Sharpe Receives Camp YMCA Kanawana Pip Award" (2018). URL: https://www.ymcaquebec.org/en/news/refugee-advocate-marina-sharpe-receives-camp-ymca-kanawana-pip-award
+5. YMCA Quebec, "Dr. James Orbinski Receives the Camp YMCA Kanawana Pip Award" (2024). URL: https://www.ymcaquebec.org/en/news/dr-james-orbinski-receives-the-camp-ymca-kanawana-pip-award
 6. Oral history, Matt Aronson.
 7. CMAT, "James Caddell, Soldier, Adventurer (1973–2005)" (Globe and Mail obituary by Sandra Martin). URL: https://cmat.ca/james-caddell-soldier-adventurer-1973-2005/
 8. McGill News, "Tara Newell and James Caddell travel article" (2004). URL: https://mcgillnews-archives.mcgill.ca/news-archives/2004/fall/traveling/index.html

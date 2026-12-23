@@ -5,7 +5,7 @@
 
 ## Overview
 
-Dr. James Orbinski is a Canadian physician and humanitarian who served as President of the International Council of Médecins Sans Frontières (MSF) and accepted the 1999 Nobel Peace Prize on the organization's behalf. A former camper and counsellor at Camp Kanawana, known to its staff by early 1979, he received the camp's Pip Alumni Award in 2024 — the award's 15th recipient.^1 ^2
+Dr. James Orbinski is a Canadian physician and humanitarian who served as President of the International Council of Médecins Sans Frontières (MSF) and accepted the 1999 Nobel Peace Prize on the organization's behalf. A former counsellor at Camp Kanawana, known to its staff by early 1979, he received the camp's Pip Alumni Award in 2024 — the award's 15th recipient.^1 ^2
 
 ## Early Life and Education
 
@@ -17,7 +17,7 @@ Orbinski co-founded MSF Canada in 1990 and served as President of the Internatio
 
 ## At Kanawana
 
-The camp's staff newsletter, *Ka-News*, is the earliest record of him. In February 1979 director Derek Walsh, back from a trip west, told the staff: "I saw James Orbinski and John Lawrence while visiting in the Banff area. Both are doing well."^7 The letter then lists other "former staff" living there. It gives Orbinski no post, but it names him to a staff readership without explanation, which implies he had worked at camp by the summer of 1978, when he was about eighteen. Later sources give his camp years as the "1980s–1990s,"^1 which starts too late. [f_5886]
+The camp's staff newsletter, *Ka-News*, is the earliest record of him. In February 1979 director Derek Walsh, back from a trip west, told the staff: "I saw James Orbinski and John Lawrence while visiting in the Banff area. Both are doing well."^7 The letter then lists other "former staff" living there. It gives Orbinski no post, but it names him to a staff readership without explanation, which implies he had worked at camp by the summer of 1978, when he was about eighteen [f_5886]. This article used to give his camp years as the "1980s–1990s", citing the 2024 award release. The release gives no years. The phrase comes from the earlier award releases, where it describes James Caddell.
 
 ## The Camp Nominated Him, in 2000
 
@@ -47,7 +47,7 @@ droits et sa dignité en tant qu'être humain**."
 
 ## Open Questions
 
-1. [Nice-to-have, **narrowed 2026-12-22**] What years specifically did Orbinski attend Kanawana as a camper, and later as a counsellor? Sources gave only "1980s–1990s"; the association's own bulletin of December 2000 says he was a counsellor there **before joining MSF in 1990**, which closes the top of the range. The February 1979 *Ka-News* implies he was on staff by 1978. His camper years are undated.
+1. [Nice-to-have, **narrowed 2026-12-22**] What years specifically did Orbinski attend Kanawana as a camper, and later as a counsellor? No source read shows him as a camper, and the "1980s–1990s" once given here was James Caddell's span, not his. The association's own bulletin of December 2000 says he was a counsellor there **before joining MSF in 1990**, which closes the top of the range. The February 1979 *Ka-News* implies he was on staff by 1978. Whether he was ever a camper is not established.
 2. [Nice-to-have] Which section(s) or programs was Orbinski associated with as a counsellor? No source specifies.
 
 ## Related Articles

@@ -7289,3 +7289,11 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **The *Association Record*, July 1881:** five catalogue queries on archive.org (title, subject, date range, the sgw-ymca items and the ymca-montreal-fonds collection) found no issue. Only archive.org was searched, so this is not exhausted. Later annual reports held here say 2,000 copies a month were being issued in 1888-89 and that it had been suspended by 1897-98.
 **f_1626:** a misreading of the 1983 canoe staff paddle (f_1646), which hangs in the same photograph as the 1968 banner. Superseded. Cary Lawrence confirmed.
 **Justin Pulfer, 2009 board:** a quoted nickname, 'Jr' or 'JT', not the initial J.
+
+## 2026-12-23 -- The twenty-five untraceable YMCA Quebec facts (p_500)
+
+**Queries (11, web search):** the Pip Award with Caddell; the Stuart McLean fund; Terry Mosher; Carol Skinner; James Orbinski; Marina Sharpe and Chris Adam; Marina Sharpe alone; the 120th reunion; Kate Taylor; farmhouse, blockhouse and motto; and later recipients.
+**Read live:** six releases under ymcaquebec.org/en/news/ (Mosher, Skinner, Adam, Sharpe, Orbinski, the McLean fund). All ten pages of the news list were enumerated, 98 items; no other Pip release is there.
+**Results:** sixteen of the twenty-five traced. Two errors found: the fund does not raise $150,000 a year (that is the YMCA's 2016 camper aid), and Orbinski's "1980s-1990s" dates belong to James Caddell.
+**Not found:** f_0422, f_0430, f_0451, f_0477, f_0555, f_0572, f_0577, f_0620, f_1308. The 2014 reunion, 2016 weekend, 125th anniversary, holiday and staff blog pages now redirect or return 404. web.archive.org is not reachable from this environment.
+**Still to check:** f_6246 names Gary White as a former director from a search index only.

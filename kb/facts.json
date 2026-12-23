@@ -1,8 +1,8 @@
 {
-  "version": "12.06",
-  "kb_version": "12.06",
+  "version": "12.07",
+  "kb_version": "12.07",
   "migrated_from": "3.3",
-  "fact_count": 6207,
+  "fact_count": 6208,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -2894,7 +2894,7 @@
     },
     {
       "fact_id": "f_0172",
-      "claim": "The Stuart McLean Camp Kanawana Fund raises over $150,000 per year",
+      "claim": "The Stuart McLean Camp Kanawana Fund raises over $150,000 per year [CORRECTED 2026-12-23: the YMCA's page of 16 February 2017 says the YMCAs of Quebec \"offered over $150,000 in financial support to children and teens to attend Camp YMCA Kanawana in 2016 alone\". That is the association's own camper aid in the year before the fund, not money the fund raises. SUPERSEDED BY f_2212.]",
       "sources": [
         "src_oral_aronson"
       ],
@@ -6304,9 +6304,9 @@
     },
     {
       "fact_id": "f_0377",
-      "claim": "Camp Kanawana 120th anniversary reunion held in 2014, consistent with 1894 founding || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse.",
+      "claim": "Camp Kanawana 120th anniversary reunion held in 2014, consistent with 1894 founding || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse. [TRACED 2026-12-23: the camp's 2014 announcement, seen only as indexed by a search engine because its page now redirects to the news list, says alumni would gather at Victoria Hall on 5 September for the 120th anniversary. It was published before the event.]",
       "sources": [
-        "src_ymca_website"
+        "src_ymca_120th"
       ],
       "confidence": "stated",
       "category": "founding",
@@ -6352,9 +6352,9 @@
     },
     {
       "fact_id": "f_0380",
-      "claim": "Kanawana is a technology-free camp || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse.",
+      "claim": "Kanawana is a technology-free camp || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse. [TRACED 2026-12-23: the 2026 parents' guide says \"Camp YMCA Kanawana is an 'unplugged' environment, where we discourage the use of technology.\" That is softer than technology-free.]",
       "sources": [
-        "src_ymca_website"
+        "src_kk_prep_guide_2026"
       ],
       "confidence": "stated",
       "category": "programs",
@@ -7024,9 +7024,9 @@
     },
     {
       "fact_id": "f_0418",
-      "claim": "After Stuart McLean's death in 2017, his family established the Stuart McLean Camp Kanawana Fund, which helps children attend camp who lack financial means. The fund raises over $150,000 per year. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse.",
+      "claim": "After Stuart McLean's death in 2017, his family established the Stuart McLean Camp Kanawana Fund, which helps children attend camp who lack financial means. The fund raises over $150,000 per year. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse. [TRACED 2026-12-23: and two parts are wrong. See the next note.] [CORRECTED 2026-12-23: the YMCA's page of 16 February 2017 says the YMCAs of Quebec \"offered over $150,000 in financial support to children and teens to attend Camp YMCA Kanawana in 2016 alone\". That is the association's own camper aid in the year before the fund, not money the fund raises. The page also says the fund was \"created by Stuart, his family and his friends\" and was \"recently established\" when McLean died, so it was not set up after the death.]",
       "sources": [
-        "src_ymca_website"
+        "src_ymca_mclean_fund"
       ],
       "confidence": "stated",
       "category": "notable_alumni",
@@ -7041,9 +7041,9 @@
     },
     {
       "fact_id": "f_0419",
-      "claim": "Terry 'Aislin' Mosher, the Montreal Gazette editorial cartoonist, was a camper at Camp Kanawana in 1952-1953. He received the camp's 'Pip' Alumni Award in 2015 and returned to camp after 60+ years. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse.",
+      "claim": "Terry 'Aislin' Mosher, the Montreal Gazette editorial cartoonist, was a camper at Camp Kanawana in 1952-1953. He received the camp's 'Pip' Alumni Award in 2015 and returned to camp after 60+ years. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse. [TRACED 2026-12-23: the 3 August 2015 release carries the 1952 and 1953 camper seasons, the 2015 award and the Gazette. It does not say how long Mosher had been away.]",
       "sources": [
-        "src_ymca_website"
+        "src_ymca_pip_mosher"
       ],
       "confidence": "stated",
       "category": "notable_alumni",
@@ -7058,9 +7058,9 @@
     },
     {
       "fact_id": "f_0420",
-      "claim": "Philip 'Pip' Caddell (1913-2004) was a camper at Camp Kanawana in 1928. His grandson James Caddell (1973-2005) was a camper and counselor in the 1980s-1990s. Andrew Caddell sponsors the 'Pip' Alumni Award in Philip's honour. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse.",
+      "claim": "Philip 'Pip' Caddell (1913-2004) was a camper at Camp Kanawana in 1928. His grandson James Caddell (1973-2005) was a camper and counselor in the 1980s-1990s. Andrew Caddell sponsors the 'Pip' Alumni Award in Philip's honour. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse. [TRACED 2026-12-23: the 3 August 2015 release carries all of it.]",
       "sources": [
-        "src_ymca_website"
+        "src_ymca_pip_mosher"
       ],
       "confidence": "stated",
       "category": "notable_alumni",
@@ -7077,9 +7077,9 @@
     },
     {
       "fact_id": "f_0421",
-      "claim": "Carol Skinner was a counselor and section director (not overall camp director) at Camp Kanawana from 1990-1995. She received the 'Pip' Alumni Award for her ALS advocacy. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse.",
+      "claim": "Carol Skinner was a counselor and section director (not overall camp director) at Camp Kanawana from 1990-1995. She received the 'Pip' Alumni Award for her ALS advocacy. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse. [TRACED 2026-12-23: the 15 June 2016 release carries all of it.]",
       "sources": [
-        "src_ymca_website"
+        "src_ymca_quebec_pip_skinner"
       ],
       "confidence": "stated",
       "category": "directors",
@@ -7111,9 +7111,9 @@
     },
     {
       "fact_id": "f_0423",
-      "claim": "Dr. James Orbinski, the humanitarian physician, attended Camp Kanawana as a camper and counselor in the 1980s-1990s. He received the 2024 'Pip' Alumni Award. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse.",
+      "claim": "Dr. James Orbinski, the humanitarian physician, attended Camp Kanawana as a camper and counselor in the 1980s-1990s. He received the 2024 'Pip' Alumni Award. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse. [TRACED 2026-12-23: for the 2024 award only.] [CORRECTED 2026-12-23: the 2024 release calls recipients former campers or employees and gives no years or post for Orbinski. The words \"camper and counsellor in the 1980s and 1990s\" are in the other Pip releases and describe James Caddell. That Orbinski was a counsellor rests on the association's bulletin of December 2000; no source read shows Orbinski as a camper.]",
       "sources": [
-        "src_ymca_website"
+        "src_ymca_quebec_pip_orbinski_2024"
       ],
       "confidence": "stated",
       "category": "notable_alumni",
@@ -7128,9 +7128,9 @@
     },
     {
       "fact_id": "f_0424",
-      "claim": "Camp Kanawana's 120th anniversary reunion was held in September 2014 at Victoria Hall. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse.",
+      "claim": "Camp Kanawana's 120th anniversary reunion was held in September 2014 at Victoria Hall. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse. [TRACED 2026-12-23: the camp's 2014 announcement, seen only as indexed by a search engine because its page now redirects to the news list, says alumni would gather at Victoria Hall on 5 September for the 120th anniversary. It was published before the event.]",
       "sources": [
-        "src_ymca_website"
+        "src_ymca_120th"
       ],
       "confidence": "stated",
       "category": "events",
@@ -7144,9 +7144,13 @@
     },
     {
       "fact_id": "f_0425",
-      "claim": "The Camp YMCA Kanawana 'Pip' Alumni Award is an annual recognition given to notable camp alumni. Named after Philip 'Pip' Caddell (1913-2004). Past recipients include Terry 'Aislin' Mosher (2015), Chris Adam (2017), Marina Sharpe (2018), and James Orbinski (2024). || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse.",
+      "claim": "The Camp YMCA Kanawana 'Pip' Alumni Award is an annual recognition given to notable camp alumni. Named after Philip 'Pip' Caddell (1913-2004). Past recipients include Terry 'Aislin' Mosher (2015), Chris Adam (2017), Marina Sharpe (2018), and James Orbinski (2024). || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse. [TRACED 2026-12-23: the releases of 2015 to 2018 and 2024 carry it. The July 2017 release calls Chris Adam's award the 2016 one in its text, but numbers it tenth, after Skinner; the camp's own board has Adam in 2017 (f_5830).]",
       "sources": [
-        "src_ymca_website"
+        "src_ymca_pip_mosher",
+        "src_ymca_quebec_pip_skinner",
+        "src_ymca_pip_adam",
+        "src_ymca_pip_sharpe",
+        "src_ymca_quebec_pip_orbinski_2024"
       ],
       "confidence": "stated",
       "category": "traditions",
@@ -7471,9 +7475,9 @@
     },
     {
       "fact_id": "f_0444",
-      "claim": "The camp motto is 'Non Nobis Solum' (Latin: 'Not For Ourselves Alone'), derived from Cicero's De Officiis 1:22. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse.",
+      "claim": "The camp motto is 'Non Nobis Solum' (Latin: 'Not For Ourselves Alone'), derived from Cicero's De Officiis 1:22. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse. [TRACED 2026-12-23: the 2017 fund page closes with \"Non Nobis Solum (Not for ourselves alone)\". No YMCA page read gives the Cicero derivation, which remains untraced.]",
       "sources": [
-        "src_ymca_website"
+        "src_ymca_mclean_fund"
       ],
       "confidence": "stated",
       "category": "traditions",
@@ -12362,7 +12366,7 @@
     },
     {
       "fact_id": "f_0731",
-      "claim": "After Stuart McLean's death, his family established the Stuart McLean Camp YMCA Kanawana Fund to help children and teens without financial means attend Camp Kanawana.",
+      "claim": "After Stuart McLean's death, his family established the Stuart McLean Camp YMCA Kanawana Fund to help children and teens without financial means attend Camp Kanawana. [CORRECTED 2026-12-23: The page also says the fund was \"created by Stuart, his family and his friends\" and was \"recently established\" when McLean died, so it was not set up after the death. [src_ymca_mclean_fund]]",
       "sources": [
         "src_samaritanmag_mclean",
         "src_cbc_mclean_fund_2017"
@@ -12629,7 +12633,7 @@
     },
     {
       "fact_id": "f_0747",
-      "claim": "After Stuart McLean's death in February 2017, his family established the Stuart McLean Camp Kanawana Fund, requesting donations in lieu of flowers to help children without financial means attend Camp YMCA Kanawana.",
+      "claim": "After Stuart McLean's death in February 2017, his family established the Stuart McLean Camp Kanawana Fund, requesting donations in lieu of flowers to help children without financial means attend Camp YMCA Kanawana. [CORRECTED 2026-12-23: The page also says the fund was \"created by Stuart, his family and his friends\" and was \"recently established\" when McLean died, so it was not set up after the death. [src_ymca_mclean_fund]]",
       "sources": [
         "src_samaritanmag_mclean",
         "src_cbc_mclean_fund_2017"
@@ -14752,9 +14756,9 @@
     },
     {
       "fact_id": "f_0905",
-      "claim": "The 120th anniversary reunion of Camp YMCA Kanawana was held at Victoria Hall on September 5, 2014, for alumni (former campers and staff members). || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse.",
+      "claim": "The 120th anniversary reunion of Camp YMCA Kanawana was held at Victoria Hall on September 5, 2014, for alumni (former campers and staff members). || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse. [TRACED 2026-12-23: the camp's 2014 announcement, seen only as indexed by a search engine because its page now redirects to the news list, says alumni would gather at Victoria Hall on 5 September for the 120th anniversary. It was published before the event.]",
       "sources": [
-        "src_ymca_website"
+        "src_ymca_120th"
       ],
       "confidence": "stated",
       "category": "events",
@@ -15128,10 +15132,10 @@
     },
     {
       "fact_id": "f_0925",
-      "claim": "Camp Kanawana is described as located 90 kilometres north of Montreal (CBC 2017) and 10 minutes from Saint-Sauveur (YMCA website). These distances suggest the camp is near Piedmont/Saint-Sauveur in the Laurentians. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse.",
+      "claim": "Camp Kanawana is described as located 90 kilometres north of Montreal (CBC 2017) and 10 minutes from Saint-Sauveur (YMCA website). These distances suggest the camp is near Piedmont/Saint-Sauveur in the Laurentians. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse. [TRACED 2026-12-23: the current camp pages say 10 minutes from the town of Saint-Sauveur.]",
       "sources": [
         "src_cbc_mclean_fund_2017",
-        "src_ymca_website"
+        "src_ymcaq_kanawana_session_pages_2026"
       ],
       "confidence": "stated",
       "category": "geography",
@@ -15629,9 +15633,9 @@
     },
     {
       "fact_id": "f_0953",
-      "claim": "Dr. James Orbinski received the Pip Alumni Award in 2024. He is known for his work with Doctors Without Borders (MSF). || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, whose cached text is the French homepage rather than the page the claim came from. Every Kanawana page this project has cached from that site was searched for the claim's distinctive terms and none carries it; the page has most likely been rebuilt away. Recovering it means the Wayback Machine. The citation is left as the catch-all rather than pointed at a guessed URL.",
+      "claim": "Dr. James Orbinski received the Pip Alumni Award in 2024. He is known for his work with Doctors Without Borders (MSF). || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, whose cached text is the French homepage rather than the page the claim came from. Every Kanawana page this project has cached from that site was searched for the claim's distinctive terms and none carries it; the page has most likely been rebuilt away. Recovering it means the Wayback Machine. The citation is left as the catch-all rather than pointed at a guessed URL. [TRACED 2026-12-23: the 25 July 2024 release carries it.]",
       "sources": [
-        "src_ymca_website"
+        "src_ymca_quebec_pip_orbinski_2024"
       ],
       "confidence": "stated",
       "category": "notable_alumni",
@@ -15647,9 +15651,9 @@
     },
     {
       "fact_id": "f_0954",
-      "claim": "Dr. Marina Sharpe received the Pip Alumni Award in 2018. She is a refugee law expert. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, whose cached text is the French homepage rather than the page the claim came from. Every Kanawana page this project has cached from that site was searched for the claim's distinctive terms and none carries it; the page has most likely been rebuilt away. Recovering it means the Wayback Machine. The citation is left as the catch-all rather than pointed at a guessed URL.",
+      "claim": "Dr. Marina Sharpe received the Pip Alumni Award in 2018. She is a refugee law expert. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, whose cached text is the French homepage rather than the page the claim came from. Every Kanawana page this project has cached from that site was searched for the claim's distinctive terms and none carries it; the page has most likely been rebuilt away. Recovering it means the Wayback Machine. The citation is left as the catch-all rather than pointed at a guessed URL. [TRACED 2026-12-23: the 2 August 2018 release carries it.]",
       "sources": [
-        "src_ymca_website"
+        "src_ymca_pip_sharpe"
       ],
       "confidence": "stated",
       "category": "notable_alumni",
@@ -16533,7 +16537,7 @@
     },
     {
       "fact_id": "f_1006",
-      "claim": "James Orbinski (born 1960, England) received the 2024 Pip Award. Camper and counsellor at Kanawana in 1980s-1990s. Grew up in NDG, Montreal. Dawson CEGEP, BA Psychology Trent (1984), MD McMaster (1990), MA IR U of T (1998). President of MSF International Council 1998; accepted 1999 Nobel Peace Prize on behalf of MSF. Officer of Order of Canada (2009). Currently Principal of Massey College, U of T.",
+      "claim": "James Orbinski (born 1960, England) received the 2024 Pip Award. Camper and counsellor at Kanawana in 1980s-1990s. Grew up in NDG, Montreal. Dawson CEGEP, BA Psychology Trent (1984), MD McMaster (1990), MA IR U of T (1998). President of MSF International Council 1998; accepted 1999 Nobel Peace Prize on behalf of MSF. Officer of Order of Canada (2009). Currently Principal of Massey College, U of T. [CORRECTED 2026-12-23: the 2024 release calls recipients former campers or employees and gives no years or post for Orbinski. The words \"camper and counsellor in the 1980s and 1990s\" are in the other Pip releases and describe James Caddell. That Orbinski was a counsellor rests on the association's bulletin of December 2000; no source read shows Orbinski as a camper.]",
       "sources": [
         "src_ymca_quebec_pip_orbinski_2024",
         "src_wikipedia_orbinski"
@@ -21015,10 +21019,10 @@
     },
     {
       "fact_id": "f_1259",
-      "claim": "Camp Kanawana anniversary pattern: 95th reunion April 7, 1989 (with '95 years of sharing' promotional materials); centennial 1994 (commemorative poster produced); 120th reunion September 5, 2014 at Victoria Hall, Montreal; 125th anniversary summer 2019 'Family, Alumni, and Friends Weekend' at camp. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, whose cached text is the French homepage rather than the page the claim came from. Every Kanawana page this project has cached from that site was searched for the claim's distinctive terms and none carries it; the page has most likely been rebuilt away. Recovering it means the Wayback Machine. The citation is left as the catch-all rather than pointed at a guessed URL.",
+      "claim": "Camp Kanawana anniversary pattern: 95th reunion April 7, 1989 (with '95 years of sharing' promotional materials); centennial 1994 (commemorative poster produced); 120th reunion September 5, 2014 at Victoria Hall, Montreal; 125th anniversary summer 2019 'Family, Alumni, and Friends Weekend' at camp. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, whose cached text is the French homepage rather than the page the claim came from. Every Kanawana page this project has cached from that site was searched for the claim's distinctive terms and none carries it; the page has most likely been rebuilt away. Recovering it means the Wayback Machine. The citation is left as the catch-all rather than pointed at a guessed URL. [TRACED 2026-12-23: the camp's 2014 announcement, seen only as indexed by a search engine because its page now redirects to the news list, says alumni would gather at Victoria Hall on 5 September for the 120th anniversary. It was published before the event.]",
       "sources": [
         "src_concordia_12B04",
-        "src_ymca_website"
+        "src_ymca_120th"
       ],
       "confidence": "stated",
       "category": "chronology",
@@ -21440,9 +21444,9 @@
     },
     {
       "fact_id": "f_1283",
-      "claim": "On September 5, 2014, Camp YMCA Kanawana alumni (former campers and staff) assembled at Victoria Hall (Westmount) to celebrate the camp's 120th anniversary reunion. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse.",
+      "claim": "On September 5, 2014, Camp YMCA Kanawana alumni (former campers and staff) assembled at Victoria Hall (Westmount) to celebrate the camp's 120th anniversary reunion. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse. [TRACED 2026-12-23: the camp's 2014 announcement, seen only as indexed by a search engine because its page now redirects to the news list, says alumni would gather at Victoria Hall on 5 September for the 120th anniversary. It was published before the event.]",
       "sources": [
-        "src_ymca_website"
+        "src_ymca_120th"
       ],
       "confidence": "stated",
       "category": "events",
@@ -102253,7 +102257,7 @@
     },
     {
       "fact_id": "f_5707",
-      "claim": "THE SITE-LEVEL CATCH-ALL SPLIT, AND WHAT IT EXPOSED: A THIRD OF ITS FACTS CANNOT BE TRACED TO A PAGE AT ALL. src_ymca_website stood for the whole of ymcaquebec.org and carried 57 facts. Its cached text is not a Kanawana page: it is the site's FRENCH HOMEPAGE, 103,206 bytes of TYPO3 markup, so the record could not even show what had been read. Worked page by page against the nine Kanawana pages this project has since cached, 2026-09-07: TWENTY-NINE FACTS REPOINTED with the claim checked against the cached text of the page named -- the history timeline (the 1894 Billy Ball narrative, the Page family, the 1910 opening, the 1947 L&V origin), the facilities page (550 acres, three lakes, the Katimavik, the nature interpretation trails, the platform tents), the programs page (the section list with ages and gender), the session pages, the expedition and leadership pages (the Rangers' DAFA certification), the our-team page, the lodging page and the day-camps announcement. TWENTY-FIVE FLAGGED AS UNTRACEABLE, on the fact, rather than pointed at a guessed URL. THE PATTERN IN THOSE TWENTY-FIVE IS THE FINDING: almost all of them are ALUMNI MATERIAL -- the Stuart McLean fund, the Pip Alumni Award and every recipient of it, Terry Mosher, James Orbinski, Marina Sharpe, Carol Skinner, the Caddells, the 2014 reunion at Victoria Hall -- and the camp's current alumni page carries none of it. It is a volunteer-recognition page now. The site was rebuilt, and a body of biographical material about named alumni went with it. THIS PROJECT'S ONLY RECORD OF THOSE PAGES IS THESE FACTS, and recovering the pages themselves means the Wayback Machine, not a re-read of the live site. THREE FACTS KEEP THE CATCH-ALL DELIBERATELY (f_0412, f_4796, f_4798), being supersession and resolution records rather than page-level extractions. TWO SMALLER CORRECTIONS FELL OUT OF THE CHECKING. f_0022 attributed '90 km north of Montreal' to the YMCA website; the facilities page says '45 minutes north of Montreal' and no cached page gives a kilometre figure -- the 90 km is CBC's (f_0925). And places-and-locations.md prints section age bands of two years each (Woodsmen 10-11, Pioneers 8-9, Coureurs des Bois 12-13, Pathfinders 14-15) with cabin and tent counts, all cited to the catch-all; the current programs page gives 7-12 and 13-16 and counts nothing. That passage is a superseded reading of the camp's own site, and because the citation names a domain rather than a document there is no way to date it. Flagged in the article rather than repointed or quietly updated.",
+      "claim": "THE SITE-LEVEL CATCH-ALL SPLIT, AND WHAT IT EXPOSED: A THIRD OF ITS FACTS CANNOT BE TRACED TO A PAGE AT ALL. src_ymca_website stood for the whole of ymcaquebec.org and carried 57 facts. Its cached text is not a Kanawana page: it is the site's FRENCH HOMEPAGE, 103,206 bytes of TYPO3 markup, so the record could not even show what had been read. Worked page by page against the nine Kanawana pages this project has since cached, 2026-09-07: TWENTY-NINE FACTS REPOINTED with the claim checked against the cached text of the page named -- the history timeline (the 1894 Billy Ball narrative, the Page family, the 1910 opening, the 1947 L&V origin), the facilities page (550 acres, three lakes, the Katimavik, the nature interpretation trails, the platform tents), the programs page (the section list with ages and gender), the session pages, the expedition and leadership pages (the Rangers' DAFA certification), the our-team page, the lodging page and the day-camps announcement. TWENTY-FIVE FLAGGED AS UNTRACEABLE, on the fact, rather than pointed at a guessed URL. THE PATTERN IN THOSE TWENTY-FIVE IS THE FINDING: almost all of them are ALUMNI MATERIAL -- the Stuart McLean fund, the Pip Alumni Award and every recipient of it, Terry Mosher, James Orbinski, Marina Sharpe, Carol Skinner, the Caddells, the 2014 reunion at Victoria Hall -- and the camp's current alumni page carries none of it. It is a volunteer-recognition page now. The site was rebuilt, and a body of biographical material about named alumni went with it. THIS PROJECT'S ONLY RECORD OF THOSE PAGES IS THESE FACTS, and recovering the pages themselves means the Wayback Machine, not a re-read of the live site. THREE FACTS KEEP THE CATCH-ALL DELIBERATELY (f_0412, f_4796, f_4798), being supersession and resolution records rather than page-level extractions. TWO SMALLER CORRECTIONS FELL OUT OF THE CHECKING. f_0022 attributed '90 km north of Montreal' to the YMCA website; the facilities page says '45 minutes north of Montreal' and no cached page gives a kilometre figure -- the 90 km is CBC's (f_0925). And places-and-locations.md prints section age bands of two years each (Woodsmen 10-11, Pioneers 8-9, Coureurs des Bois 12-13, Pathfinders 14-15) with cabin and tent counts, all cited to the catch-all; the current programs page gives 7-12 and 13-16 and counts nothing. That passage is a superseded reading of the camp's own site, and because the citation names a domain rather than a document there is no way to date it. Flagged in the article rather than repointed or quietly updated. [CORRECTED 2026-12-23: the award releases and the fund page were never lost. They are still served under ymcaquebec.org/en/news/, unlinked from the alumni page. Sixteen of the twenty-five have been traced; f_0422, f_0430, f_0451, f_0477, f_0555, f_0572, f_0577, f_0620 and f_1308 have not.]",
       "sources": [
         "src_ymca_website",
         "src_ymcaq_kanawana_histoire_fr_2026",
@@ -111861,6 +111865,24 @@
       "date_ref": "1874",
       "conflicts_with": [],
       "added_version": "12.05",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6246",
+      "claim": "The camp's announcement of its 120th anniversary reunion on 5 September 2014 names former directors Gary White and Derek Walsh as confirmed speakers, with current director Sean Day. Read only through a search engine's index: the page itself now redirects to the YMCA news list.",
+      "sources": [
+        "src_ymca_120th"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Gary White",
+        "Derek Walsh",
+        "Sean Day"
+      ],
+      "date_ref": "2014",
+      "conflicts_with": [],
+      "added_version": "12.07",
       "added_by": "ralph_loop"
     }
   ]

@@ -7,7 +7,7 @@
 
 Andrew Stuart McLean, OC (April 19, 1948 – February 15, 2017) was a Canadian author, journalist, and CBC radio host best known as the creator and host of *The Vinyl Cafe*. He worked at Camp Kanawana for five summers beginning in 1969, starting as a counsellor in the senior boys' section and rising to assistant summer camp director for the summers of 1974 and 1975.^1 ^2 He credited Camp Kanawana with setting him on the path to his career as a broadcaster and writer, describing it as the first place where he felt a sense of belonging.^2 ^3
 
-After his death in 2017, his family established the Stuart McLean Camp YMCA Kanawana Fund, which raises over $150,000 annually to help financially disadvantaged children attend camp.^4 ^5 He received the Pip Alumni Award in 2009.^6
+Shortly before his death in February 2017, McLean, his family and his friends created the Stuart McLean Camp YMCA Kanawana Fund, which helps children and teens without the means to attend camp.^5 He received the Pip Alumni Award in 2009.^6
 
 ## Early Life and Education
 
@@ -95,7 +95,7 @@ In 2005, McLean returned to Camp Kanawana for a week and hosted one of his *Viny
 
 ## The Stuart McLean Fund
 
-After McLean's death in February 2017, his family requested donations to Camp Kanawana in lieu of flowers and established the Stuart McLean Camp YMCA Kanawana Fund.^4 ^5 ^12 The fund raises over $150,000 per year to help children from financially disadvantaged backgrounds attend camp.^4 ^5 Camp YMCA Kanawana endeavours to ensure at least one in five campers comes from a financially disadvantaged background.^5
+After McLean's death in February 2017, his family requested donations to the Stuart McLean Camp YMCA Kanawana Fund in lieu of flowers.^4 ^12 The YMCA's own page says the fund was "created by Stuart, his family and his friends" and was "recently established" when he died.^5 This article used to say that it raises over $150,000 a year. That was a misreading: $150,000 is what the YMCAs of Québec gave in camper aid in 2016, before the fund existed [f_2212]. Camp YMCA Kanawana endeavours to ensure at least one in five campers comes from a financially disadvantaged background.^5
 
 ## Death and Legacy
 
@@ -149,7 +149,7 @@ McLean recorded "A Letter from Camp" for the *Vinyl Cafe* album *Up & Away* (201
 2. OurKids.net, "Stuart McLean: storyteller, author, hit radio personality." URL: https://www.ourkids.net/camp/stuart-mclean-interview.php
 3. YMCA John Island Alumni Newsletter, Spring 2012 (speech excerpt). URL: https://www.ymcaneo.ca/wp-content/uploads/2019/03/jic-alumni-newsletter-spring-2012.pdf
 4. CBC News, "Stuart McLean fund to help kids in need attend Quebec camp" (2017). URL: https://www.cbc.ca/news/canada/montreal/stuart-mclean-fund-to-help-kids-in-need-attend-quebec-camp-1.3987146
-5. YMCA Quebec, "The Stuart McLean Camp YMCA Kanawana Fund." URL: https://www.ymcaquebec.org/en/Blog/The-Stuart-McLean-Camp-YMCA-Kanawana-Fund-providi
+5. YMCA Quebec, "The Stuart McLean Camp YMCA Kanawana Fund." URL: https://www.ymcaquebec.org/en/news/the-stuart-mclean-camp-ymca-kanawana-fund-providing-financial-support-for-campers-in-need
 6. YMCA Quebec, "Chris Adam Receives Camp YMCA Kanawana Pip Award" (2017). URL: https://www.ymcaquebec.org/en/about-us/newsroom/2017/environmentalist-teacher-chris-adam-receives-camp
 7. Wikipedia, "Stuart McLean." URL: https://en.wikipedia.org/wiki/Stuart_McLean
 8. The Montrealer, "Stuart McLean: From Montreal West to the Vinyl Cafe" (2008). URL: https://themontrealeronline.com/2008/01/stuart-mclean-from-montreal-west-to-the-vinyl-cafe/
