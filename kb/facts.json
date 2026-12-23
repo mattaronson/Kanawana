@@ -1,8 +1,8 @@
 {
-  "version": "12.04",
-  "kb_version": "12.04",
+  "version": "12.05",
+  "kb_version": "12.05",
   "migrated_from": "3.3",
-  "fact_count": 6201,
+  "fact_count": 6207,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -94117,7 +94117,7 @@
         "Charles Cushing",
         "Kamp Kanawana"
       ],
-      "claim": "MONTREAL'S BOYS' WORK IN 1874 WAS A FRIDAY PRAYER MEETING THAT THE BOYS STARTED THEMSELVES, AND IT WAS ALREADY IN DECLINE. The association's annual report for 1874 -- twenty years before the camp, and a volume this project did not hold until today -- lists among its regular meetings a BOYS' PRAYER MEETING on Friday evenings, and describes it: 'This work commenced with A FEW SCHOOL BOYS, who, by prayer, and earnest work amongst their fellows, in a short time succeeded in frequently gathering AN ATTENDANCE OF 120 AND UPWARDS. There were occasions when the supervision of a responsible representative of the Committee, became needful; but on the whole, a good work was accomplished, and several instances of thorough conversion amongst the lads were evident. This meeting is still held every Friday evening, but THE ATTENDANCE NOW AVERAGES ABOUT 20 TO 25.' SO THE ASSOCIATION'S WORK WITH BOYS BEGAN AS A BOY-RUN THING THAT ADULTS SUPERVISED WHEN THEY HAD TO, peaked above 120, and had fallen to a fifth of that by 1874. THAT SITS DIRECTLY BESIDE f_5249: the association's own 1944 list of firsts claims 'the first organized boys' work in Canada was begun by the Montreal and Toronto Y.M.C.A.'s in 1873', and this is Montreal's report for the very next year describing what that work was. THE OFFICERS, from the same pages: Thomas Craig president, D. A. BUDGE secretary -- twenty years before he is the association's general secretary at the camp's founding -- and a board including C. CUSHING (OCR gives 'OC. CUSHING'), R. G. Brown, Robert Lay, N. R. Mudge, H. Watson, J. M. M. Duff, W. Drysdale, W. Blackley, George Young, R. Henderson, W. Tees, O. C. Edwards, B. Hugman, D. Bentley and S. Caldecott. A CUSHING ON THE MONTREAL BOARD IN 1874 pushes that family's association service back thirteen years before the 1887 Year Book's Charles Cushing as corresponding member for Quebec, and twenty-one before the 1895 Point St. Charles benefactors' list (f_5206). WHICH Cushing is NOT established: the initial is a single letter in a damaged scan and no first name is given. The word 'camp' does not occur anywhere in the report. [CORRECTED 2026-12-23 FROM THE PAGE IMAGE: the list is headed 1875 and gives T. James Claxton as president and Thomas Craig as treasurer, not president. The director is plainly printed C. CUSHING.]",
+      "claim": "MONTREAL'S BOYS' WORK IN 1874 WAS A FRIDAY PRAYER MEETING THAT THE BOYS STARTED THEMSELVES, AND IT WAS ALREADY IN DECLINE. The association's annual report for 1874 -- twenty years before the camp, and a volume this project did not hold until today -- lists among its regular meetings a BOYS' PRAYER MEETING on Friday evenings, and describes it: 'This work commenced with A FEW SCHOOL BOYS, who, by prayer, and earnest work amongst their fellows, in a short time succeeded in frequently gathering AN ATTENDANCE OF 120 AND UPWARDS. There were occasions when the supervision of a responsible representative of the Committee, became needful; but on the whole, a good work was accomplished, and several instances of thorough conversion amongst the lads were evident. This meeting is still held every Friday evening, but THE ATTENDANCE NOW AVERAGES ABOUT 20 TO 25.' SO THE ASSOCIATION'S WORK WITH BOYS BEGAN AS A BOY-RUN THING THAT ADULTS SUPERVISED WHEN THEY HAD TO, peaked above 120, and had fallen to a fifth of that by 1874. THAT SITS DIRECTLY BESIDE f_5249: the association's own 1944 list of firsts claims 'the first organized boys' work in Canada was begun by the Montreal and Toronto Y.M.C.A.'s in 1873', and this is Montreal's report for the very next year describing what that work was. THE OFFICERS, from the same pages: Thomas Craig president, D. A. BUDGE secretary -- twenty years before he is the association's general secretary at the camp's founding -- and a board including C. CUSHING (OCR gives 'OC. CUSHING'), R. G. Brown, Robert Lay, N. R. Mudge, H. Watson, J. M. M. Duff, W. Drysdale, W. Blackley, George Young, R. Henderson, W. Tees, O. C. Edwards, B. Hugman, D. Bentley and S. Caldecott. A CUSHING ON THE MONTREAL BOARD IN 1874 pushes that family's association service back thirteen years before the 1887 Year Book's Charles Cushing as corresponding member for Quebec, and twenty-one before the 1895 Point St. Charles benefactors' list (f_5206). WHICH Cushing is NOT established: the initial is a single letter in a damaged scan and no first name is given. The word 'camp' does not occur anywhere in the report. [CORRECTED 2026-12-23 FROM THE PAGE IMAGE: the list is headed 1875 and gives T. James Claxton as president and Thomas Craig as treasurer, not president. The director is plainly printed C. CUSHING.] [ADDED 2026-12-23 FROM THE PAGE IMAGES: the passage opens \"A new feature, as regards meetings in our rooms, began last winter, viz: boys' prayer meetings.\" The report was presented on 24 November 1874, so the work began in the winter of 1873-74 and the fall in attendance came within its first year. The scan is clean, not damaged. All 20 printed pages were read by eye and the word camp was not seen.]",
       "sources": [
         "src_ia_sgw_ymca_annual_report_1874"
       ],
@@ -106296,7 +106296,7 @@
     },
     {
       "fact_id": "f_5918",
-      "claim": "On 6 October 1870 the Montreal YMCA appointed T. James Claxton, E. K. Greene, H. A. Nelson, C. Alexander, N. S. Whitney, T. Craig and W. Clendinneng as provisional directors of its building project until it could be incorporated. The OCR prints Greene's initials as 'H. K.' at this point. Source text, line 189: \"Messrs. T. James Claxton, H. K. Greene, H. A. Nelson, C. Alexander, N. 8. Whitney, T. Craig, and W. Clendinneng, as provisional directors\"",
+      "claim": "On 6 October 1870 the Montreal YMCA appointed T. James Claxton, E. K. Greene, H. A. Nelson, C. Alexander, N. S. Whitney, T. Craig and W. Clendinneng as provisional directors of its building project until it could be incorporated. The OCR prints Greene's initials as 'H. K.' at this point. Source text, line 189: \"Messrs. T. James Claxton, H. K. Greene, H. A. Nelson, C. Alexander, N. 8. Whitney, T. Craig, and W. Clendinneng, as provisional directors\" [ADDED 2026-12-23 FROM THE PAGE IMAGES: the page prints \"E. K. Greene\"; \"H. K.\" is a scanning error.]",
       "sources": [
         "src_ymf_sgw_ymca_annual_report_1870"
       ],
@@ -106442,7 +106442,7 @@
     },
     {
       "fact_id": "f_5927",
-      "claim": "The boys' meeting chairman reported in 1880 that gathering boys off the streets had been discontinued because it drove the more respectable boys away. Source text, line 755: \"We have found that gathering boys off the streets into our Meeting does not work well, as it drives the more respectable boys away, and so have discontinued doing so\"",
+      "claim": "The boys' meeting chairman reported in 1880 that gathering boys off the streets had been discontinued because it drove the more respectable boys away. Source text, line 755: \"We have found that gathering boys off the streets into our Meeting does not work well, as it drives the more respectable boys away, and so have discontinued doing so\" [ADDED 2026-12-23 FROM THE PAGE IMAGES: the sentence ends \"but always give the former a cordial welcome when they come\", the former being the boys off the streets.]",
       "sources": [
         "src_ymf_sgw_ymca_annual_report_1880"
       ],
@@ -106508,7 +106508,7 @@
     },
     {
       "fact_id": "f_5931",
-      "claim": "The 1882 annual report says the association's tent service at militia brigade camps was begun by it in 1881 at St. Johns, and was repeated on a larger scale at Brockville from 6 to 18 September 1882. Source text, line 1242: \"This service in Brigade Camps which our Association initiated last year at St. Johns was carried out on a more extended scale at Brockville, from September 6th to 18th\"",
+      "claim": "The 1882 annual report says the association's tent service at militia brigade camps was begun by it in 1881 at St. Johns, and was repeated on a larger scale at Brockville from 6 to 18 September 1882. Source text, line 1242: \"This service in Brigade Camps which our Association initiated last year at St. Johns was carried out on a more extended scale at Brockville, from September 6th to 18th\" [ADDED 2026-12-23 FROM THE PAGE IMAGES: the sentence itself says \"This service in Brigade Camps\"; the tents are named in the next paragraph and in the 1881 report. See f_6243.]",
       "sources": [
         "src_ymf_sgw_ymca_annual_report_1882"
       ],
@@ -106542,7 +106542,7 @@
     },
     {
       "fact_id": "f_5933",
-      "claim": "The 1882 annual report announces that the association building was free of debt, down from $2,600 owing at the start of the year. Source text, line 1719: \"at the beginning of the year just closed the indebtedness was further lessened to $2,600, and to-day we are glad to announce that, by the generous response of friends to our appeal, the Associa- tion Building is free of debt\"",
+      "claim": "The 1882 annual report announces that the association building was free of debt, down from $2,600 owing at the start of the year. Source text, line 1719: \"at the beginning of the year just closed the indebtedness was further lessened to $2,600, and to-day we are glad to announce that, by the generous response of friends to our appeal, the Associa- tion Building is free of debt\" [ADDED 2026-12-23 FROM THE PAGE IMAGES: $2,600 is a round figure; the account on page 32 gives $2,683.88.]",
       "sources": [
         "src_ymf_sgw_ymca_annual_report_1882"
       ],
@@ -106594,7 +106594,7 @@
     },
     {
       "fact_id": "f_5936",
-      "claim": "The 1883 annual report gives the boys' meeting a total attendance of 1,411 for the year, including an entertainment attended by over 450 boys. Source text, line 898: \"The total attendance during the year was 1411, including the entertainment in the Hall, at which over 450 boys were present\"",
+      "claim": "The 1883 annual report gives the boys' meeting a total attendance of 1,411 for the year, including an entertainment attended by over 450 boys. Source text, line 898: \"The total attendance during the year was 1411, including the entertainment in the Hall, at which over 450 boys were present\" [ADDED 2026-12-23 FROM THE PAGE IMAGES: the same report disagrees with itself. Its table on page 15 gives the Friday boys' meeting 52 meetings, an average of 17 and a total of 884, and the 1884 report repeats 884. Taking 450 from 1,411 does not give 884 either.]",
       "sources": [
         "src_ymf_sgw_ymca_annual_report_1883"
       ],
@@ -111763,6 +111763,105 @@
         "basis": "later of record date + 75 (2057) and birth c. 1965 + 100 (2065)",
         "why": "Age and personal assessment of a named 17-year-old staff member in a 1982 director's review."
       }
+    },
+    {
+      "fact_id": "f_6240",
+      "claim": "The 1878 annual report's attendance table gives the boys' meeting 52 meetings and a total attendance of 1,004. Printed page 9; the scanned text garbles the label.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1878"
+      ],
+      "confidence": "stated",
+      "category": "attendance",
+      "entities": [
+        "YMCA of Montreal"
+      ],
+      "date_ref": "1878",
+      "conflicts_with": [],
+      "added_version": "12.05",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6241",
+      "claim": "The 1879 annual report gives the Friday boys' meeting 47 meetings and an estimated total attendance of 856, and says it had fallen off owing to the leader's enforced absence. Printed pages 8 and 11.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1879"
+      ],
+      "confidence": "stated",
+      "category": "attendance",
+      "entities": [
+        "YMCA of Montreal"
+      ],
+      "date_ref": "1879",
+      "conflicts_with": [],
+      "added_version": "12.05",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6242",
+      "claim": "The 1880 annual report gives the boys' meeting 52 meetings, an average of 23 and a total attendance of 1,196. Printed page 13.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1880"
+      ],
+      "confidence": "stated",
+      "category": "attendance",
+      "entities": [
+        "YMCA of Montreal"
+      ],
+      "date_ref": "1880",
+      "conflicts_with": [],
+      "added_version": "12.05",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6243",
+      "claim": "Mr. Massett reported in 1881 on the association's tent at the Volunteer Camp at St. Johns, P.Q.: it was very freely used as a reading room, with dominoes, checkers and other games, and the evening Gospel services drew from 100 to 300. Printed page 22; the scanned text misreads 100 as 'too'. The report refers to a fuller account in the Association Record for July.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1881"
+      ],
+      "confidence": "stated",
+      "category": "history",
+      "entities": [
+        "YMCA of Montreal",
+        "S. F. Massett",
+        "St. Johns"
+      ],
+      "date_ref": "1881",
+      "conflicts_with": [],
+      "added_version": "12.05",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6244",
+      "claim": "The association's accounts for the year ending 30 November 1883 end their disbursements with 'Tent, $120.00'. The page does not say what the money covered. Printed page 36; the scanned text lost the word Tent.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1883"
+      ],
+      "confidence": "stated",
+      "category": "finance",
+      "entities": [
+        "YMCA of Montreal"
+      ],
+      "date_ref": "1883",
+      "conflicts_with": [],
+      "added_version": "12.05",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6245",
+      "claim": "C. Cushing signs as Chairman of the Montreal YMCA's Mission Committee in the 1874 annual report, having taken over from a Mr. Radford, who chaired it for the first six or seven months of the year. Printed page 5.",
+      "sources": [
+        "src_ia_sgw_ymca_annual_report_1874"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "C. Cushing",
+        "YMCA of Montreal"
+      ],
+      "date_ref": "1874",
+      "conflicts_with": [],
+      "added_version": "12.05",
+      "added_by": "ralph_loop"
     }
   ]
 }

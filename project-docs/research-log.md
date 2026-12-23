@@ -7256,7 +7256,7 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Topic:** what the second round listed as not checked, and the Kanawana attendance figures for 1916 to 1946. **Method:** page images at iiif.archive.org. No web searches.
 **Results:** f_6228 to f_6231 and corrections to 4 facts. The 1926 season had 269 boys, not about 278. The 1924 boy-weeks are 906. The 1932 branch figures add to 359 under a printed 360. The 1960 and 1961 tables, the 1965 yell and C. Cushing on the 1874 list are confirmed; the 1874 list has Claxton as president and Craig as treasurer.
 **Still doubtful:** 360 or 385 campers in 1932; 1,017 or 972 boy-weeks in 1934; 526 campers in 1940.
-**Not checked:** the reports for 1865 to 1884 other than 1874. The 1913, 1914 and 1915 reports and the 1941 Otoreke songbook were checked afterwards, below. The 1982 Voyageurs review was also checked afterwards.
+**Not checked at the time:** the reports for 1865 to 1884 other than 1874; they were checked later the same day, below. The 1913, 1914 and 1915 reports and the 1941 Otoreke songbook were checked afterwards, below. The 1982 Voyageurs review was also checked afterwards.
 
 ## 2026-12-23 -- Page images, the 1913, 1914 and 1915 reports
 
@@ -7275,3 +7275,11 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Method:** all ten page images at iiif.archive.org. No web searches.
 **Results:** every page is legible and the cached text is good. The review is signed by Michael James, Director, October 1982, where the wiki had called it unsigned; the typed name was in the cached text and had been missed. f_5476 corrected, f_6236 to f_6239 added, one passage registered as r_0015.
 **Not known:** who directed in 1980 and 1981. James writes of two years with the programme but does not say in what post in 1981.
+
+## 2026-12-23 -- Page images, the annual reports of 1865 to 1884
+
+**Method:** every scanned page of the fourteen reports held (1865, 1866, 1867, 1870, 1874, 1876 to 1884), 400 images from iiif.archive.org, read by four parallel agents. The pages behind f_5255, f_5936, f_6240, f_6243 and f_6244 were then looked at a second time. No web searches. Archive.org has no item under the same naming pattern for 1868, 1869, 1871, 1872, 1873 or 1875.
+**Results:** none of the 38 recorded facts is wrong. Six were annotated (f_5255, f_5918, f_5927, f_5931, f_5933, f_5936) and f_6240 to f_6245 added.
+**Null result:** no boys' camp, boys' outing or lake in any of the fourteen. The only camps are militia camps. The 1867 report has a "Pic-nic" of $256 for that year's convention, with no mention of boys.
+**Gaps in the scans:** printed pages 6 and 7 of 1879, and one unnumbered page at the front of 1876.
+**Lead:** the 1881 report says a fuller account of the St. Johns tent is in the Association *Record* for July 1881, which this project does not hold.
