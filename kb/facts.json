@@ -1,8 +1,8 @@
 {
-  "version": "12.03",
-  "kb_version": "12.03",
+  "version": "12.04",
+  "kb_version": "12.04",
   "migrated_from": "3.3",
-  "fact_count": 6197,
+  "fact_count": 6201,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -98086,7 +98086,7 @@
         "Bob Woodhouse",
         "Parc de la Vérendrye"
       ],
-      "claim": "THE LAST VOYAGEUR REPORT, AND ITS DIRECTOR ARGUING AGAINST THE ABSORPTION THIS PROJECT HAD ONLY INFERRED. The unsigned 1982 season review, three years later than what was previously the latest Voyageur document held. THE PROGRAMME STILL RAN THE 1979 SHAPE: 125-mile trips over twelve days, 'ten hours a day for twelve days straight', SEVEN CAMPERS -- Woodhouse's 1979 standard, which Mongraw had argued against in 1974 -- and coeducation so settled it appears only in passing, as what campers learn about 'how they function in a CO-ED GROUP'. THE PARK WAS BEING ABANDONED: 'more and more people and garbage in the area where we have always tripped… the fees are getting so high that we have been taking most of our trips NORTH EAST OF THE PARK', a move recommended in 'past Directors' reports, (PAUL MONGRAW IN 1974 and BOB WOODHOUSE IN 1978)'. A programme named for a park had largely stopped tripping in it. THE SCALE HAD COLLAPSED: equipment for 'three six-man trips' but 'ONLY ONE TRIP OUT AT A TIME IN THE PAST TWO YEARS'. THE ABSORPTION, RESISTED IN WRITING: 'Personally I think it would be A SIN IF OUR CAMP WERE TO BE ABSORBED BY KAMP KANAWANA. Les Voyageurs is a DIFFERENT CAMP than Kanawana and would therefore lose its identity.' He names the structural cause: 'unlike most other camps, LES VOYAGEURS HAS ONLY ONE YEAR CAMPERS', so its whole enrolment had to be recruited afresh every winter -- and in 1982 two hundred posters went up in May, 'three months' too late. His remedies (the Gazette's page three via Ted Blackman or Nick Auf Der Maur, a spot on McGowan's Montreal, the Sunday New York Times camps section, T-shirts, a thousand posters before April) close with the observation that earlier reports' suggestions 'fell upon deaf ears'.",
+      "claim": "THE LAST VOYAGEUR REPORT, AND ITS DIRECTOR ARGUING AGAINST THE ABSORPTION THIS PROJECT HAD ONLY INFERRED. The unsigned 1982 season review, three years later than what was previously the latest Voyageur document held. THE PROGRAMME STILL RAN THE 1979 SHAPE: 125-mile trips over twelve days, 'ten hours a day for twelve days straight', SEVEN CAMPERS -- Woodhouse's 1979 standard, which Mongraw had argued against in 1974 -- and coeducation so settled it appears only in passing, as what campers learn about 'how they function in a CO-ED GROUP'. THE PARK WAS BEING ABANDONED: 'more and more people and garbage in the area where we have always tripped… the fees are getting so high that we have been taking most of our trips NORTH EAST OF THE PARK', a move recommended in 'past Directors' reports, (PAUL MONGRAW IN 1974 and BOB WOODHOUSE IN 1978)'. A programme named for a park had largely stopped tripping in it. THE SCALE HAD COLLAPSED: equipment for 'three six-man trips' but 'ONLY ONE TRIP OUT AT A TIME IN THE PAST TWO YEARS'. THE ABSORPTION, RESISTED IN WRITING: 'Personally I think it would be A SIN IF OUR CAMP WERE TO BE ABSORBED BY KAMP KANAWANA. Les Voyageurs is a DIFFERENT CAMP than Kanawana and would therefore lose its identity.' He names the structural cause: 'unlike most other camps, LES VOYAGEURS HAS ONLY ONE YEAR CAMPERS', so its whole enrolment had to be recruited afresh every winter -- and in 1982 two hundred posters went up in May, 'three months' too late. His remedies (the Gazette's page three via Ted Blackman or Nick Auf Der Maur, a spot on McGowan's Montreal, the Sunday New York Times camps section, T-shirts, a thousand posters before April) close with the observation that earlier reports' suggestions 'fell upon deaf ears'. [CORRECTED 2026-12-23 FROM THE PAGE IMAGES: the review is not unsigned. It is signed twice by Michael James, once over the typed name and 'Director, Les Voyageurs de la Verandrye 1982' and once at the end with the date Oct. 1982. The typed name was in the cached text all along and was missed. See f_6236.]",
       "sources": [
         "src_ymf_1982_les_voyageurs_de_la_verendrye_review"
       ],
@@ -111687,6 +111687,82 @@
       "conflicts_with": [],
       "added_version": "12.03",
       "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6236",
+      "claim": "Michael James was Director of Les Voyageurs de la Vérendrye in 1982 and signed its season review in October 1982. The review says the director was paid $1,400 in 1982, against $1,000 in 1970. It says James had worked with Bill Partridge for two years, and thanks Jim Pelton, Bob Woodhouse, Yves St. Pierre and Olga Hall.",
+      "sources": [
+        "src_ymf_1982_les_voyageurs_de_la_verendrye_review"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Michael James",
+        "Bill Partridge",
+        "Les Voyageurs de la Vérendrye"
+      ],
+      "date_ref": "1982",
+      "conflicts_with": [],
+      "added_version": "12.04",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6237",
+      "claim": "Les Voyageurs attracted eleven campers in 1982 and seventeen in 1981, by the 1982 season review.",
+      "sources": [
+        "src_ymf_1982_les_voyageurs_de_la_verendrye_review"
+      ],
+      "confidence": "stated",
+      "category": "attendance",
+      "entities": [
+        "Les Voyageurs de la Vérendrye"
+      ],
+      "date_ref": "1981-1982",
+      "conflicts_with": [],
+      "added_version": "12.04",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6238",
+      "claim": "The 1982 season review of Les Voyageurs gives a short history of the programme's promotion: 3,000 folders sent out in 1961 under Roger Wilson; a director's final report in 1970 strongly against moving the base camp from the Park to the Kanawana farm house; the move to Kamp Kanawana in 1972; a 1974 report on the harm done by the move; and advertisements in two newspapers by 1979, with registration still down.",
+      "sources": [
+        "src_ymf_1982_les_voyageurs_de_la_verendrye_review"
+      ],
+      "confidence": "stated",
+      "category": "programs",
+      "entities": [
+        "Les Voyageurs de la Vérendrye",
+        "Roger Wilson",
+        "Kamp Kanawana"
+      ],
+      "date_ref": "1961-1982",
+      "conflicts_with": [],
+      "added_version": "12.04",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6239",
+      "claim": "The 1982 Voyageurs review gives Bill Partridge's age as 17 and says: \"I have yet to meet anyone his age (17) who is more able in the bush. He is very much a self-starter and I see no reason why he shouldn't run his own canoe trips next summer. I recommend him very highly.\"",
+      "sources": [
+        "src_ymf_1982_les_voyageurs_de_la_verendrye_review"
+      ],
+      "confidence": "stated",
+      "category": "staff",
+      "entities": [
+        "Bill Partridge",
+        "Les Voyageurs de la Vérendrye"
+      ],
+      "date_ref": "1982",
+      "conflicts_with": [],
+      "added_version": "12.04",
+      "added_by": "ralph_loop",
+      "publication": {
+        "status": "embargoed",
+        "register_id": "r_0015",
+        "review_on": "2065-01-01",
+        "basis": "later of record date + 75 (2057) and birth c. 1965 + 100 (2065)",
+        "why": "Age and personal assessment of a named 17-year-old staff member in a 1982 director's review."
+      }
     }
   ]
 }

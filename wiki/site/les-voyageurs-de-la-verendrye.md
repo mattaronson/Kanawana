@@ -614,8 +614,9 @@ outsiders in the 1980s, and the only such description this project holds for the
 ### 1982: the last report, and a director arguing against his own camp's absorption
 
 The 1982 season review is the latest Voyageur document this project holds, and it was written by a
-director who could see what was coming.^18 Its author is not named — the signature survives in the
-scan but not legibly — and its opening concedes the year plainly: "Although this year, 'Les
+director who could see what was coming.^18 It is signed twice by
+**Michael James**, Director, the second time with the date October 1982 [f_6236]. (This article called it unsigned
+until the page images were read on 2026-12-23.) Its opening concedes the year plainly: "Although this year, 'Les
 Voyageurs' cannot boast about the number of campers we had, we can boast about the things that did
 happen with the small number who were there."
 
@@ -627,8 +628,21 @@ can still have a challenging experience in the bush **without taking unnecessary
 safety of the group**." Coeducation is now so settled it appears only as a description of what
 campers learn — "how they function in a **co-ed group**."
 
+**Eleven campers came in 1982, and seventeen in 1981** [f_6237]. James was paid $1,400 as director and noted
+that the post had paid $1,000 in 1970 [f_6236]. James had worked for two years with one other staff member the
+review names, Bill Partridge.
+
+<!-- embargo:r_0015 -->
+*Embargoed material: a 1982 assessment of one staff member, register r_0015, review 2065-01-01. The passage is
+held in full in `kb/facts.json` (f_6239) and in the cached source.*
+<!-- /embargo:r_0015 -->
+
+**The review also dates the move to Kanawana.** Its short history of the programme says the director's final
+report in 1970 was "very much against moving the base camp from the 'Park' to Kamp Kanawana (the farm house),"
+that Les Voyageurs moved in **1972**, and that the 1974 report described the harm done [f_6238].
+
 **The Park was being abandoned, and it had been recommended twice before.** "Each year there seems to
-be more and more people and garbage in the area where we have always tripped… the fees are getting so
+be more and more people and garbage in the areas where we have always tripped… the fees are getting so
 high that we have been taking most of our trips **north east of the Park**." The report credits the
 warning to its predecessors by name and year: "It has been suggested, in past Directors' reports,
 (**Paul Mongraw in 1974** and **Bob Woodhouse in 1978**) that we start looking elsewhere to trip
@@ -641,19 +655,19 @@ been **one trip out at a time in the past two years**, much of the equipment has
 Kanawana's own paddle supply was "often low and generally of poor quality," so Voyageurs were to be
 told at parents' night in May to buy their own in the city.
 
-**And the absorption this article traces was being resisted, in writing, by the man running the
-programme.** "Personally I think it would be **a sin if our camp were to be absorbed by Kamp
+**And the absorption this article traces was being resisted, in writing, by the programme's
+own director.** "Personally I think it would be **a sin if our camp were to be absorbed by Kamp
 Kanawana**. Les Voyageurs is a **different camp** than Kanawana and would therefore lose its
-identity. Les Voyageurs should be dealt as separate by the 'Y'." The structural problem he names is
+identity. Les Voyageurs should be dealt as separate by the 'Y'." The structural problem James names is
 the one that made absorption likely: "unlike most other camps, **Les Voyageurs has only one year
 campers**, and because of this more time must be spent in trying to 'sell' the camp." A programme
 whose campers never return has to recruit its whole enrolment every winter, and the 1982 recruitment
 came too late — "I, along with some of the other K.K. staff posted **two hundred posters** for Les
 Voyageurs in May. Unfortunately we later found that these posters should have been posted **three
-months earlier**." His remedies read like a list made by someone who has stopped being heard: a story
+months earlier**." The remedies read like a list made by someone who has stopped being heard: a story
 on page three of the *Gazette* in **Ted Blackman's or Nick Auf Der Maur's** column, a spot on
 *McGowan's Montreal*, advertisements in the Sunday camps section of the *New York Times*, T-shirts,
-and "**1,000 posted before April**." Of the suggestions in earlier reports he notes only that "it
+and "**1,000 posted before April**." Of the suggestions in earlier reports James notes only that "it
 appears that for the most part these suggestions fell upon deaf ears."
 
 **One archival lead, precisely located.** "Bob Woodhouse (Director, 1978-79) put together a fantastic
@@ -792,7 +806,7 @@ them recur in the 1960 masthead.
 
 1. [Critical] **When was the Lac Landron lease actually signed?** Two documented institutional sources disagree, and this article sets both out rather than choosing. The camp's own season report of late summer 1963 and the association's annual report closing 31 May 1964 can both be satisfied by a lease signed between them — but that reading does not explain the 1966 report still asking about it. Concordia's Fonds P145 sub-series 12K is where a lease would be.
 2. [Critical] **What happened to the base camp, and when?** This article has the property at risk in 1969, an absorption proposed in 1970 and refused in writing, Paul Mongraw forecasting the end in 1974, and the base gone by 1979. The document that records the actual closure or surrender of the site has not been found.
-3. [Important, **Partially resolved 2026-09-07**] **Who directed the programme in the years with no report here?** For 1960 the answer has changed: the season's own brochure names **Harry K. Gordon** as Voyageurs Director and puts Roger Wilson among the leaders, so the entry below reflects who signed the report rather than who held the post. Named directors held: Roger Wilson (1960, **but see the brochure — Harry K. Gordon**), Jack Soule (1966), David Blake (1967, 1969), Yves St. Pierre (1970), John Evans (1973), Paul Mongraw (1974), Derek V. Walsh (accredited director, 1975), Robert D. Woodhouse (1979). The gaps are 1959, 1961–1965, 1968, 1971–72 and everything after 1979.
+3. [Important, **Partially resolved 2026-09-07**] **Who directed the programme in the years with no report here?** For 1960 the answer has changed: the season's own brochure names **Harry K. Gordon** as Voyageurs Director and puts Roger Wilson among the leaders, so the entry below reflects who signed the report rather than who held the post. Named directors held: Roger Wilson (1960, **but see the brochure — Harry K. Gordon**), Jack Soule (1966), David Blake (1967, 1969), Yves St. Pierre (1970), John Evans (1973), Paul Mongraw (1974), Derek V. Walsh (accredited director, 1975), Robert D. Woodhouse (1978–79, by the 1982 review), Michael James (1982) [f_6236]. The gaps are 1959, 1961–1965, 1968, 1971–72, 1976–77, 1980–81 and everything after 1982.
 4. [Important] **Did the programme end, or only stop being reported?** The Porter Sargent guides still print "The Voyageurs Program" with fourteen-day trips for ages 13–18 in 1983-84 and 1987. Nothing here says when the name stopped being used, and the YMCA Quebec material describes present-day La Vérendrye trips under other section names — so the route outlasted the programme's name by some margin that is not documented.
 5. [Nice-to-have] **What was the relationship to the Réserve faunique's own administration?** The reports describe a base camp inside a provincial wildlife reserve across two decades without ever describing the permission under which it sat.
 
@@ -826,6 +840,6 @@ them recur in the 1960 masthead.
 15. "Les Voyageurs de la Vérendrye, report for 1979", signed Robert D. Woodhouse, Director [src_ymf_1979_les_voyageurs_de_la_verendrye_report]. Read whole 2026-09-06 under p_441. See [f_5057] and [f_5058]. **More than half the report is named individual staff evaluations, embargoed as register entry r_0005** (review 2060); the names and roles are recorded openly, the judgements are not.
 16. *Canadian Camping* Vol. 27 No. 2 (January 1975), the Canadian Camping Association Directory Issue — Quebec Camping Association accredited member camps listing. Found by the full word-for-word read of the run (`kb/reread/cc_findings.md`, issue 103).
 17. Porter Sargent Publishers, *The Guide to Summer Camps and Summer Schools*, 1983-1984 (23rd edition) and December 1987, the KANAWANA entries [src_porter_sargent_guides_1983_1987]. **One entry from each edition**, reconstructed 2026-09-06 from fifteen overlapping Open Library search-inside queries; both books are lending-restricted and neither has been read. Cached with the queries at `sources/cache/openlibrary-search-inside/2026-09-06-porter-sargent-guides-1983-84-and-1987.txt`. See [f_4946].
-18. Les Voyageurs de la Vérendrye, director's season review for 1982 [src_ymf_1982_les_voyageurs_de_la_verendrye_review]. Concordia-digitized YMCA of Montreal fonds; full text cached at `sources/cache/ymca-montreal-fonds/1982-les-voyageurs-de-la-verendrye-review.txt`. Held since 2026-08-25 at read_state "skimmed" and read word for word 2026-09-07 under p_482. The author's signature is present but illegible in the OCR, so the report is cited unsigned.
+18. Les Voyageurs de la Vérendrye, director's season review for 1982 [src_ymf_1982_les_voyageurs_de_la_verendrye_review]. Concordia-digitized YMCA of Montreal fonds; full text cached at `sources/cache/ymca-montreal-fonds/1982-les-voyageurs-de-la-verendrye-review.txt`. Held since 2026-08-25 at read_state "skimmed" and read word for word 2026-09-07 under p_482. Signed by Michael James, Director, October 1982; all ten page images read 2026-12-23.
 19. *The Adventures of the Voyageurs of Verendrye*, promotional brochure, Montreal YMCA, 1960 [src_ymf_1960_the_adventures_of_the_voyageurs_of_verendrye_brochure]. Concordia-digitized YMCA of Montreal fonds; full text cached at `sources/cache/ymca-montreal-fonds/1960-the-adventures-of-the-voyageurs-of-verendrye-brochure.txt`. Held since 2026-08-25 at read_state "skimmed", read word for word 2026-09-07 as the third item worked under p_482. A promotional document and read as one, but it carries three things a promotional document usually does not: a full committee roster, the charter roll of the 1959 company, and verbatim excerpts from an outfit's trip log.
 20. YMCA of Montreal annual reports for the years ending 31 December **1958** and **1962** [src_ymf_sgw_ymca_annual_report_1958, src_ymf_sgw_ymca_annual_report_1962], cached under `sources/cache/ymca-montreal-fonds/`. Both are read_state *partial* — only their camps sections had been read; the staff-changes sections were read 2026-09-07. See [f_5618].
