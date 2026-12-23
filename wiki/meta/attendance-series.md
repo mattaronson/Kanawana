@@ -30,7 +30,7 @@ Two camps ran in parallel on one leased lake: the Junior Department's boys' camp
 | **1903** | **49** | — | **26 June – 9 July, at Lac St. Joseph.** "On account of the difficulty in securing proper supervision, it was found necessary to take both Business and School Boys in one camp." **Mr. Harry Ballantyne in charge**, with eight volunteer leaders. The association had **no Boys' Secretary at all** that summer — R. H. Macdonald left in May and C. M. Daggett did not arrive until September — which is the supervision difficulty the report means^37 |
 | 1904 | 79 | 80 | "the largest camp ever conducted". In 1904 there were 35 Business Boys and 44 School Boys [f_6043]; 80 men came 16 July – 6 September 1904 [f_6038] |
 | **1905** | **48** | **103** | Boys under J. E. Merritt in 1905 [f_6046]. The men's camp of 103 is the one the report calls "one of the most successful Camps we have ever held" [f_6047] |
-| **1906** | *(216 total)* | *(in the 216)* | "The Summer Camp was opened at Lac St. Joseph for the Victoria Day party, May 24th"; Business Boys 16–30 June, School Boys 30 June–14 July, Senior Camp 14 July–8 September. The four component figures are illegible in the OCR; only the total survives [f_4852] ^10. The men's figure for 1906 works out to 137, since 1907 had 121, "16 less than last year" [f_6065] |
+| **1906** | **60** *(20 business, 40 school)* | **138** | "The Summer Camp was opened at Lac St. Joseph for the Victoria Day party, May 24th"; Business Boys 16–30 June, School Boys 30 June–14 July, Senior Camp 14 July–8 September. A Victoria Day party of 18 brings the printed total to 216 [f_6216] ^10. |
 | **1907** | **69** | **121** | Two sections from 15 June: 28 Business Boys, then 41 School Boys with eight leaders [f_4848]. The 77 is 69 boys and eight leaders [f_6062]. Men 13 July – 3 September 1907, 121 [f_6064] |
 | **1908** | **73** | **95** | 36 Business Boys, 20 June – 4 July; 37 School Boys, 4 – 18 July 1908; 14 leaders besides [f_6069]. Men 18 July – 31 August 1908, 95 [f_6072] |
 | 1909 | 66 | — | 19 June – 17 July |
@@ -50,9 +50,9 @@ Two camps ran in parallel on one leased lake: the Junior Department's boys' camp
 | 1921 | 391 | — | Season **22 June – 27 August**, the longest dated season in the record; peak 212; 812 badges won ⚠️^26 |
 | 1922 | 307 | — | |
 | 1923 | 269 | 934 | **Scored 893/1000 — highest in Canada** in the national Camp Grading Scheme |
-| 1924 | 272 | 906 or 916 ⚠️ | |
+| 1924 | 272 | 906 | The 916 in one sentence of the 1926 report is a slip; see below |
 | 1925 | 275 | 833 | Wet season cut stays short |
-| 1926 | ~278 | 879 | First admission of boys aged 10–11 |
+| 1926 | 269 | 879 | First admission of boys aged 10–11. The branch rows in the 1927 report add to 269; this row read "~278" until 2026-12-23 [f_6228] |
 | 1927 | 329 (+32 staff) | 977 paid | Fee **$8.50/week** — unchanged since at least 1923 |
 | 1928 | 397 | 1,329 | Peak 268; applications refused for lack of space |
 | 1929 | 347 | 1,090 | |
@@ -66,7 +66,7 @@ Two camps ran in parallel on one leased lake: the Junior Department's boys' camp
 | 1937 | 407 | 1,442 | Registration refused for July periods |
 | 1938 | 364 | 1,315 | 29th season. *A different measure from the same year:* the CBM broadcast script of 10 November recalls twelve-year-old Sandy Spence singing on a Sunday at camp "to **over 250 campers and visitors**" — a single service, campers and visitors counted together, not a season total [f_5002] |
 | 1939 | 526 | 1,477 | **133 "Old Country" boys** in five touring groups |
-| 1940 | — | 1,438 | Four-week scarlet fever quarantine |
+| 1940 | 526 *(as printed, doubtful)* | 1,438 | Four-week scarlet fever quarantine. The camper count is the same as 1939's and may have been carried over [f_6225] |
 | 1941 | 322 | 1,266 | |
 | 1942 | 319 | 1,330 | |
 | 1943 | 368 | 1,343 | Wartime guests from England, Scotland, France, Poland |
@@ -75,7 +75,7 @@ Two camps ran in parallel on one leased lake: the Junior Department's boys' camp
 | 1946 | 302 | 1,150 | Polio year — see the note below |
 | 1947 | 320 | 1,394 | |
 | 1948 | 328 | 1,327 | 585 parents' visits |
-| 1949 | 557 | 1,464 | 57 personnel; **1,210 Sunday chapel attendances** |
+| 1949 | 357 | 1,464 | 57 personnel; **1,210 Sunday chapel attendances**. Until 2026-12-23 this row read 557, a scan error; the 1950 report prints 357 twice [f_6224] |
 
 **On the 1954 "average stay of 5.5 weeks."** The report prints it; this table does not adopt it. An eight-week season with 446 boys averaging 5.5 weeks would be about 2,450 camper-weeks, half again more than any figure in this series for the period, and the 1953 report gives three and a half weeks for a comparable season. These scans render 3 as 5 elsewhere. The figure is recorded as printed and flagged, not corrected — a suspicion is not a reading.^14
 
@@ -88,11 +88,11 @@ Two camps ran in parallel on one leased lake: the Junior Department's boys' camp
 | 1952 | ~406 | — | The Long House built and dedicated mid-July |
 | 1953 | 450 | — | Avg stay 3.5 weeks; more hikes, and "keener interest in nature lore" as a result^14 |
 | 1954 | 446 | — | "the year of great rains"; 662 tests passed, 371 boys on overnight hikes, 201 through the graded Y.M.C.A. swim tests and 151 non-swimmers through the elementary one; older boys went up the Archambault River by canoe **every week**. Average stay printed as **5.5 weeks**, which is almost certainly a misread of 3.5 — see the note^14 |
-| 1955 | 473 | — | Avg stay 3.5 weeks; 72 boys learned to swim, 323 passed intermediate swimming tests, 182 boating/canoeing/sailing awards, 22 life-saving and master swimming awards. Tent groups of seven planned their own programme, with "competition with self, rather than comparison with others" the stated key note^16 |
+| 1955 | 473 | **1,614** | Avg stay 3.5 weeks (3.4 in the ten year summary); 72 boys learned to swim, 323 passed intermediate swimming tests, 182 boating/canoeing/sailing awards, 22 life-saving and master swimming awards. Tent groups of seven planned their own programme, with "competition with self, rather than comparison with others" the stated key note^16 |
 | 1956 | 523 | **1,624** | Camper weeks added 2026-09-07: the religion rows sum to it, and the three-row block is proved complete in four neighbouring years^46 |
 | 1957 | 558 | **1,696** camper-weeks | Camp "filled to capacity"; average stay three weeks — and 1,696 over 558 is 3.04, which is where that note independently lands^43; age breakdown below^15. The Foremen's Club, "as usual," paid for 19 campers at Camp Perrot^16 |
-| 1958 ⚠️ | 528 *or 538* | **1,623** camper-weeks | 1,623 over 528 is 3.07 weeks^43. Age breakdown below; the printed total and the printed ages do not reconcile^15. **Two further sub-tables in the 1966 printing both sum to 538**, and the same blocks reconcile exactly for 1956, 1960 and 1961 — see below^46 |
-| 1959 | 526 | **1,567** | Voyageurs pilot, 30 boys. Camper weeks added 2026-09-07 on the same basis^46 |
+| 1958 | 538 | **1,623** camper-weeks | Average stay 3.0 weeks. The 1958 report types 528, but its own ages and stays add to 538 and the 1965 report prints 538 [f_6217]. Breakdown below^15 |
+| 1959 | 526 | **1,565** | Voyageurs pilot, 30 boys. Camper weeks as printed in the 1965 report; the religion rows add to 1,567 [f_5665] ^43 |
 | **1960** | **545** | **1,585** | "Kamp Kanawana for boys operated for eight weeks at near capacity"; the Zeller Family Foundation study of leadership and camper growth begins [f_4846]. Counts added 2026-09-07 from the ten year summary [f_5652]^45 |
 | **1961** | **503** | **1,509** | The second season run on "planned group development"; the study's first findings tested "last summer at Kanawana" [f_4846]. Counts added 2026-09-07 [f_5652]^45 |
 | **1962** | **590** ⚠️ *or 550 or 548* | **1,640** *(also 12,425 camper days)* | From the statistical summary, which counts the city day camps separately [f_4846]. **A news release of 22 April 1963 says 550, "the highest enrollment," with 66 staff and counsellors under Ross Seaman**^19 — see the note below. **The ten year summary makes a third figure, 548, and gives the camper-weeks total: `c_071`**^45 |
@@ -147,16 +147,27 @@ here. The same page is unusually candid about why the summer felt difficult — 
 in performance of others due to their **selfish attitude** in working with other staff," a "diverse minority"
 who "caused feelings of frustration with other staff including myself at times." [f_5807]
 
-**How families found the camp, 1979.** The same run of questionnaires asked new campers' parents how they
-had heard of Kanawana. The 1975–1978 columns are too damaged to use — stray characters, dropped values, a
-"friend or neighbour" reading of 8% against 51, 47 and 49 in the neighbouring years, which is the scan and not
-a collapse. **The 1979 column is legible**: friend or neighbour **26.06%**; YMCA branch **9.97**; advertising
-**4.25**; school **0.06**; relative of a former camper **12.75**; and **other 40.88**, with the report's own
-footnote, "*This figure is largely **Former Kampers**.*"^56 Three rows — Quebec Camping Association, K.K.
-staff member, newspaper article — have no legible 1979 value, so the column sums to 93.97 and the residue is
-those three.
+**How families found the camp, 1975–1979.** The camp's questionnaires asked new campers' parents how they
+had heard of Kanawana, and the directors' reports print the answers in per cent.^56 [f_6220] [f_5801]
 
-*The finding survives the damage.* The largest single channel is former campers, and with "relative of a
+| Heard through | 1975 | 1976 | 1977 | 1978 | 1979 |
+|---|---|---|---|---|---|
+| Friend or neighbour | 38.1 | 51 | 47 | 49 | 26.06 |
+| YMCA branch | 20.3 | 18 | 19 | 14 | 9.57 |
+| Quebec Camping Association | 6.1 | 3 | 7 | 9 | 5.32 |
+| Advertising | 9.2 | 7 | 4 | 8 | 4.25 |
+| School | 4.1 | 1 | 4 | 1 | 1.06 |
+| Relative of a former camper | 20.6 | 20 | 9 | 8 | 12.75 |
+| Staff member | | | 5 | 5 | – |
+| Newspaper article | | | 3 | 6 | – |
+| Other | | | | | 40.88 |
+
+The 1979 report footnotes "Other": "*This figure is largely **Former Kampers**.*" The 1978 and 1979 reports
+print the 1975 friend figure as 8%, having dropped the 3. *(Corrected 2026-12-23 from the page images. This
+passage gave the 1979 YMCA figure as 9.97 and the school figure as 0.06, and called the earlier columns
+unusable.)*
+
+In 1979 the largest single channel is former campers, and with "relative of a
 former kamper" beside it **more than half of new campers in 1979 arrived through someone who had been to
 Kanawana**. Advertising brought 4.25%, schools effectively none, and the association's own branches under a
 tenth. [f_5801]
@@ -170,20 +181,16 @@ post-season questionnaire:^56
 | Excellent | 28% | 29% | 30% | **39.42%** | **39.26%** |
 | Very Good | 60 | 56 | 53 | 54.02 | 54.81 |
 | Good | 12 | 14 | 13 | 6.57 | 5.93 |
-| Fair | 0 | **5** | 4 | 0 | 0 |
-| Poor | 0 | **5** | 0 | 0 | 0 |
+| Fair | 0 | **.5** | 4 | 0 | 0 |
+| Poor | 0 | **.5** | 0 | 0 | 0 |
 
 *Two cautions.* The 1974–76 columns are whole numbers and the 1977–78 columns carry two decimals, which is
 **the camp changing how it counted** rather than the parents changing how they answered: the later two are
 computed from a denominator and the earlier three rounded.
 
-*And the 1975 Fair and Poor values were corrected within the day.* The 1978 report's scan reads them as "235"
-and "25"; this table first gave 2.5 in each, **on the reasoning that the column must sum to 100**. The **1976**
-report prints the same series independently and gives **5% and 5%**.^56 My values were wrong, and the premise
-behind them was worse: 29 + 56 + 14 + 5 + 5 = **109**, so the 1975 column does not sum to 100 in the
-association's own printing and never could have. The 1974 and 1976 columns do sum to 100, which is exactly what
-made the assumption feel safe. **A repair that looks arithmetically forced is still a guess when the arithmetic
-is assumed.** [f_5803]
+*The 1975 Fair and Poor values were wrong here twice.* This table first gave 2.5 in each, then 5 in each, both
+from damaged scans. The page images of the 1976, 1978 and 1979 reports all print **.5%**, and the column
+sums to 100. [f_5803]
 
 **And the 1976 report supplies the denominators the 1978 one omits**: 153 responses on the food question, 153
 on whether parents visited, **133 on the appraisal**, and 76 on how a new camper's family heard of the camp.
@@ -257,7 +264,7 @@ the Montreal Oral School for the Deaf.^30
 
 **A caution on the 1997–2001 figures, and a qualification of it.** Those four-digit numbers are not comparable with the residential camper counts above them — the 1999-2000 report describes its 1,150 as ages "3–60," which means rentals and off-season use are included. The series breaks there. **But the caution is uneven across the years, because it was written from one volume and applied to all of them.** The report for the year ended 31 May 1999 introduces its own 1,500 as campers and nothing else: "Fifteen hundred **campers** came from the Montreal area last summer, but also from Africa, Asia, Europe and South America. Children from all backgrounds enjoyed an incredible **two-week camping experience**. **Fifty-two of them benefited from the financial-assistance program**."^29 That is a residential camper count in everything but name. Mixed use is real — the same page says camp facilities were also used to train counsellors and to run anti-violence programs for teenage girls — but the year with "ages 3–60" behind it and the year with that paragraph behind it should not carry the same warning without saying so. The 2022 and 2023 figures are residential camper counts again and *are* comparable with the twentieth-century rows.^3
 
-**On "second highest registration in 25 years."** The 1974-75 annual report's phrase is quoted above without being tested. It is false if "registration" means different campers: 475 is beaten in the 1950-1975 window by 622 (1969), 602 (1963), 590 (1962), 558 (1957), 528 (1958), 526 (1959), 523 (1956 and 1972) and 481 (1971) — about tenth, not second. It is very nearly right if it means **camper-weeks**: 1,356 is beaten only by 1,613 (1969) and 1,442 (1970) among the weeks this table holds for that window, which makes it third, and second if either of those falls outside whatever the report was counting. The report does not say which it means, and this is arithmetic on figures assembled elsewhere in this article rather than anything the document states, so the weeks reading is offered and not adopted. What can be said flatly is that the claim does not survive on camper counts.^21
+**On "second highest registration in 25 years."** The 1974-75 annual report's phrase is quoted above without being tested. It is false if "registration" means different campers: 475 is beaten in the 1950-1975 window by 622 (1969), 602 (1963), 590 (1962), 558 (1957), 538 (1958), 526 (1959), 523 (1956 and 1972) and 481 (1971) — about tenth, not second. It fails on **camper-weeks** too: 1,356 is beaten by every season from 1955 to 1964 and by 1968, 1969, 1970 and 1972. *(Corrected 2026-12-23. This paragraph compared it only with 1969 and 1970.)* The report does not say which it means.^21
 
 **"Started slowly" and "almost 500 enrolled by late May" sit oddly together.** The 1970 director's report says registration was slow and had to be pulled up by mailings; a Montreal YMCA news release of 28 May that year reports "a total of almost 500 boys and girls have been enrolled to spend part of this summer at Kamp Kanawana. Another 24 boys have been signed up for Les Voyageurs canoe adventures."^20 **A pre-registration count is not an attendance figure** and is not entered as one in the table — the row still carries no camper count. But the two statements come from the same association about the same season, and anyone using either should know the other exists. The Voyageurs' 24 is also the first figure for that programme since the 41s of 1966 and 1967.
 
@@ -265,24 +272,36 @@ the Montreal Oral School for the Deaf.^30
 
 **The one year with a returning-camper rate.** The 1967 report is the only volume in this series that says how many campers had been before: "Some 32% of those who spent their vacation at Kanawana were Y members. Almost 40% had spent one or more two-week periods there during previous summers."^18 Nearly two campers in five were returning, and barely a third came through YMCA membership. No other season in this table has either figure, so neither can be set against a trend.
 
-### How old the campers were, 1957 and 1958
+### How old the campers were and how long they stayed, 1955 to 1958
 
-The 1958 report prints a "Kanawana Statistics" table with columns for 1956, 1957 and 1958. The 1956 column is destroyed in this scan and is not reproduced. The length-of-stay half of the same table survives only as figures that do not align to their columns, and is not reproduced either.^15
+The 1958 report prints a "Kanawana Statistics" table for four seasons.^15 [f_6217]
 
-| Age | 1957 | 1958 |
-|---|---|---|
-| 8 | 47 | 18 |
-| 9 | 68 | 60 |
-| 10 | 102 | 87 |
-| 11 | 96 | 115 |
-| 12 | 88 | 84 |
-| 13 | 74 | 80 |
-| 14 | 50 | 45 |
-| 15 | 27 | 39 |
-| 16 | 6 | 10 |
-| **Total as printed** | **558** | **528** |
+| Age | 1955 | 1956 | 1957 | 1958 |
+|---|---|---|---|---|
+| 8 | 65 | 73 | 47 | 18 |
+| 9 | 88 | 87 | 68 | 60 |
+| 10 | 80 | 91 | 102 | 87 |
+| 11 | 73 | 92 | 96 | 115 |
+| 12 | 77 | 72 | 88 | 84 |
+| 13 | 55 | 58 | 74 | 80 |
+| 14 | 26 | 35 | 50 | 45 |
+| 15 | 7 | 11 | 27 | 39 |
+| 16 | 2 | 4 | 6 | 10 |
+| **Sum** | **473** | **523** | **558** | **538** |
 
-**The 1957 column checks and the 1958 column does not.** The nine 1957 figures sum to exactly 558, which is the total this table already carried for that season from another source. The nine 1958 figures sum to 538 against a printed total of 528. Either one age figure is misread by ten or the total is; 528 and 538 are a plausible OCR pair in these scans. Nothing has been adjusted, and the 1958 row above still shows 528.
+| Stay | 1955 | 1956 | 1957 | 1958 |
+|---|---|---|---|---|
+| 1 week | 8 | 0 | 0 | 0 |
+| **2 weeks** | **211** | **324** | **375** | **367** |
+| 3 weeks | 77 | 3 | 0 | 3 |
+| 4 weeks | 97 | 137 | 122 | 109 |
+| 5 weeks and more | 80 | 57 | 62 | 59 |
+
+The report types the 1958 total as **528**. That is a slip for 538: the ages and the stays both add to 538,
+the table's own 68.2 per cent for two-week campers is a share of 538, and the 1965 report prints 538. The
+two-week stay went from 45 per cent of campers in 1955 to 68 per cent in 1958, and the three-week stay all
+but vanished after 1955. Boys of 14 and over went from 35 to 94 in the same four seasons. *(Replaced
+2026-12-23 from the page image. This section had only the ages for 1957 and 1958, and left 528 or 538 open.)*
 
 **Kanawana in the late 1950s was a camp for ten- to twelve-year-olds.** Taking the 1957 column as sound, ages 10 through 12 account for 286 campers of 558 — more than half — while everyone aged 15 or 16 comes to 33, six per cent of the camp. That thin senior tail is the demographic shape behind the older-boys problem the association was working on at exactly this moment, and behind the founding of [[traditions/canoe-trips|Les Voyageurs de la Vérendrye]] for older campers in 1959. The report draws no such connection; this table simply shows the distribution the camp had.
 
@@ -313,16 +332,16 @@ looks like a data point and is not is worse than the gap it fills.*
 
 Eight inconsistencies, carried as flags rather than resolved. In every case the conflict is between the association's own documents.^1
 
-**The first six were re-checked against the OCR on 2026-08-14 and all six are genuine** — the association contradicting itself, not a transcription error on this project's side. The verifying quotations are recorded in the KB. Sampled ordinary figures (1894, 1923, 1939, 1949, 1969) also checked clean.
+**The first six were re-checked against the OCR on 2026-08-14 and all six are genuine** — the association contradicting itself, not a transcription error on this project's side. The verifying quotations are recorded in the KB. Sampled ordinary figures (1894, 1923, 1939, 1969) also checked clean. The 1949 figure passed the same check and was wrong, because the check was made against the scan's text and not the page [f_6224].
 
 1. **The 289-boy season is dated three different ways.** The FY1919-20 report — audited 10 May 1920 — describes it as happening "during the year," which can only be summer 1919. But the retrospective tables in the 1922-23 and 1924 reports label 289 as **1920**, and the 1921-22 report says "391 boys as compared with 289 in **1921**." Three attributions for one number. *Reading adopted here (inference, not statement):* 289 is summer **1919**, and the retrospective tables shifted the pre-1921 column by a year. The 391 column is anchored — its branch breakdown (16+12+73+130+160) sums exactly to 391.
-2. **1924 boy-weeks: 916 or 906?** The 1926 report says 916; the tabulated series in the 1927 report says 906.
+2. **1924 boy-weeks: 916 or 906?** *Settled 2026-12-23: 906.* The 1926 report says 916 in a sentence on page 14, but its own table on page 15 prints 906 for 1924 and the branch rows add to it. The 1927 report repeats 906 [f_2160].
 3. **1934 boy-weeks: 1,017 or 972?** The 1935 report versus the 1936 report.
-4. **1932 campers: 360 or 385?** The 1933 report gives a branch-by-branch table summing to 360. The 1934 report says 1933's 287 was "a decrease of 98 from 1932," which gives 385.
+4. **1932 campers: 360 or 385?** The 1933 report prints 360 under a branch-by-branch table whose six figures add to 359 [f_6229]. The 1934 report says 1933's 287 was "a decrease of 98 from 1932," which gives 385.
 5. **1965 camper-weeks: 1,200 or 1,182?** The 1965 report versus the 1966-67 report. *(Updated 2026-09-07, and the balance has moved a long way.* **1,182 now has four witnesses and 1,200 has one.** *The figure appears in the 1966-67 report, in the 1969 printing of the ten year summary and in the 1970 printing — and in each of those it is not merely printed but* **reconciles**: 1965's four sections sum to 1,182 exactly, and its eight weekly rows sum to 1,182 exactly. The 1,200 appears once, in the 1965 report itself, and nothing in that report corroborates it. **This is still two documented sources and is not marked resolved here**, per the rule that a documented figure is not overturned by weight of reprinting alone — but it should no longer be read as an even split, and a human closing it has an easy call.)*
 6. **The 1930 arithmetic does not close.** The 1931 report says "1512 boy weeks, an increase of 432 over last year" — but 1929's 1,090 plus 432 is 1,522, not 1,512. Two later reports independently confirm **1,512**, so the error is in the "432."
 
-8. **A Verdun figure the 1922-23 report gives twice and differently — recorded because a hole looks like an absence.** Its Verdun branch narrative lists among the year's achievements "Twenty-two boys attended Kamp Kanawana." Its metropolitan enrolment table for the same period gives a Verdun row of 12 for 1921 and 14 for 1922. **Neither 14 nor 18 is 22.** *What is uncertain here is the table, not the narrative:* the table's row labels are wrecked in the OCR ("Winatiached", "NETGILETI Ay"), and the row order is inferred by matching the 1921 column against the previous report's spelled-out branch list — Unattached 4 plus Grand'Mère 12 making the 16 "unattached" of 1921-22, then 12, 73, 130, 160. On that reading rows two and three are Grand'Mère and Verdun, **both 12 in 1921**, which is precisely why they are interchangeable and why the 1922 pair, 18 and 14, could belong either way round. Possible explanations: the branch counted differently from the metropolitan office, the narrative rounded or covered a different season, or the OCR is simply wrong. **Do not cite a Verdun figure for 1922 without the printed page.** The 307 metropolitan total is not in doubt.^34
+8. **A Verdun figure the 1922-23 report gives twice and differently.** Its Verdun branch narrative lists among the year's achievements "Twenty-two boys attended Kamp Kanawana." The enrolment table on the same page gives Verdun 12 for 1921 and **14** for 1922, with the row labels plain in the page image. The 1922-23 report contradicts itself over Verdun and does not explain it [f_5173]. The 307 metropolitan total is not in doubt.^34
 
 7. **The 1921 badge total does not match the 1921 badge list.** The 1921-22 report says "A total of 812 badges were won by the boys for proficiency in the following subjects," then lists ten: camp improvement 65, life saving 30, rowing 38, beginners' swimming 20, hikes 105, resuscitation 35, wood craft 20, bandaging 20, simple remedies 26, basketry 30. **Those sum to 389.** The list may be partial, the total may be a misprint, or 812 may count every badge awarded against a list of only the proficiency subjects; 389 doubled is 778, so a simple doubling does not explain it either. The ten subjects and their individual counts are the safe figures — the total is not.^26
 
@@ -374,7 +393,7 @@ campers" had to be recruited every year simply to hold the budget. That is the a
 recruitment advertisement in [[documents/kanawana-in-media|the media article]], and it is the only place
 in this project where the camp writes down what its churn actually was.
 
-**A ten-year table nobody could read — in that printing.** The camp's own 1965 report carries a "KAMP
+**A ten-year table the scan could not carry.** *(The page images were read on 2026-12-23 and the whole table is legible on them; the figures are in the sections below.)* The camp's own 1965 report carries a "KAMP
 KANAWANA TEN YEAR SUMMARY" covering camper ages, stay lengths, **religious affiliation** (Protestant,
 Roman Catholic, Jewish, Buddhist, not reported), counsellor ages and colleges, administrative staff,
 junior counsellors in training, and a geographical distribution by Montreal district and suburb.
@@ -442,8 +461,8 @@ coeducation in two of its four sections, and the other two stayed all-boy until 
 1972.^45 [f_5654]
 
 **The returnee rate, 1960–1979.** "Percentage of former campers" gives this project a twenty-year
-loyalty series it did not have, and the shape is a V. It climbs through the early 1960s to **52 per cent
-in 1964**, collapses to **31.45 per cent in 1970**, then climbs steadily to **56.11 per cent in 1978**
+loyalty series it did not have, and the shape is a V. It climbs through the early 1960s to **51.2 per cent
+in 1963**, falls to **31.45 per cent in 1970**, then climbs steadily to **56.11 per cent in 1978**
 before falling back to 48.80 in 1979. The low is the second coeducational season, and the table shows
 girls returning at a much lower rate than boys in exactly those years (18.75 per cent in 1969 against a
 whole-camp 34.73). The two ends of the series check each other: the 1979 director's report describes
@@ -454,10 +473,11 @@ that year's rate as down 7.3 points, and 56.11 minus 48.80 is 7.31.^45 [f_5655]
 | Camper weeks | 1,585 | 1,509 | 1,640 | 1,641 | 1,518 | 1,182 | 1,323 | 1,098 | 1,514 | 1,613 | 1,442 | 1,270 | 1,377 | 1,272 | 1,264 | 1,356 | 1,358 | 1,174 | 1,227 | — |
 | Campers | 545 | 503 | 548 | 567 | 535 | 429 | 488 | 421 | 577 | 622 | 572 | 492 | 520 | 467 | 449 | 475 | 480 | 414 | 442 | — |
 | *of them girls* | — | — | — | — | — | — | — | — | 66 | 160 | 203 | 197 | 215 | 208 | 198 | 229 | 238 | 167 | 170 | — |
-| Former campers % | 43.1 | 44.7 | 49.2 | 51 | 52 | 43.92 | 40.6 ⚠️ | 47.8 | 41.13 | 34.73 | 31.45 | 36.79 | 42.12 | 42.6 | 45.2 | 46.8 | 44.8 | 54.83 | 56.11 | 48.80 |
-| 'Y' members % | 38.3 | 35.6 | 37.61 | 36.2 | 37.5 | 38.0 | 35.1 | 32.3 | 27.49 | 21.54 | 21.66 | 20.95 | 14.44 | *(no records)* | | | | | | |
+| Former campers % | 43.1 | 44.7 | 49.2 | 51.2 | 43.92 | 40.6 | 40.25 | 47.8 | 41.13 | 34.73 | 31.45 | 36.79 | 42.12 | 42.6 | 45.2 | 46.8 | 44.8 | 54.83 | 56.11 | 48.80 |
+| 'Y' members % | 38.3 | 35.6 | 37.1 | 36.2 | 37.5 | 38.0 | 35.1 | 32.3 | 27.49 | 21.54 | 21.66 | 20.95 | 14.44 | *(no records)* | | | | | | |
 
-*The 1966 returnee rate is printed as 40.6 in the 1970 report and 40.25 in the 1975 and 1976 reports.
+*The returnee row was corrected on 2026-12-23 from the pages of the 1965 and 1970 reports: the scan had split
+51.2 in two and moved 1964 to 1966 along by a year.
 Camper counts for 1962, 1963, 1965, 1971 and 1972 are disputed by the contemporaneous reports; see the
 flags on those rows and `c_070`, `c_071`.*
 
@@ -475,22 +495,21 @@ children by length of stay, and it is the only long run of that measure this pro
 
 | Stay | 1960 | 1961 | 1962 | 1963 | 1964 | 1965 | 1966 | 1967 | 1968 | 1969 | 1970 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 week | 0 | 0 | 3 | 1 | 2 | 1 | 1 | 2 | *3* | 1 | 4 |
+| 1 week | 0 | 0 | 3 | 1 | 2 | 1 | 1 | 2 | 2 | 1 | 4 |
 | **2 weeks** | **369** | **316** | **345** | **360** | **364** | **286** | **334** | **304** | **416** | **464** | **432** |
 | 3 weeks | 3 | 1 | 1 | 2 | 7 | 3 | 9 | 11 | 5 | 17 | 11 |
 | 4 weeks | 129 | 143 | 163 | 143 | 131 | 111 | 120 | 81 | 132 | 111 | 106 |
 | 5 weeks & up | 2 | 0 | 0 | 1 | 12 | 2 | 2 | 6 | 0 | 2 | 2 |
 | 6 weeks & up | 16 | 21 | 19 | 21 | 0 | 19 | 17 | 13 | 15 | 20 | 13 |
-| 7 weeks & up | 26 | 22 | 20 | 29 | 20 | 5 | 5 | 3 | 6 | *7* | 4 |
+| 7 weeks & up | 26 | 22 | 20 | 29 | 20 | 5 | 5 | 3 | 6 | 7 | 4 |
 
-*Italicised cells are unreadable in the scan and are the value the year's own total requires. The rows are
-children, so each column must sum to that year's camper count: **1960, 1961, 1966 and 1970 sum exactly**,
-1962, 1964, 1965 and 1967 are within three, and only 1963 is off — by ten, in the one year whose camper
-count is itself disputed (`c_071`).*
+*Every cell was checked against the page on 2026-12-23. The rows are children, so each column should sum to
+that year's camper count: 1960, 1961, 1966, 1969 and 1970 do exactly, 1962, 1964, 1965, 1967 and 1968 are
+within three, and only 1963 is off, by ten, in a year whose camper count is itself disputed (`c_071`).*
 
 Two weeks was the standard stay and got more so, from 68 per cent of campers in 1960 to 75 per cent in
 1970. **What changed underneath is the long stay.** Children at camp for six weeks or more number 42 in
-1960, 38 in 1961, 39 in 1962, 50 in 1963 — and then 22 in 1966, 16 in 1967, 17 in 1970. Total registration
+1960, 43 in 1961, 39 in 1962, 50 in 1963 — and then 22 in 1966, 16 in 1967, 17 in 1970. Total registration
 barely moved across that decade. The child who spent most of the summer at Kanawana was ordinary in 1960
 and nearly extinct by 1970, and nothing else in this project records that happening.
 
@@ -499,13 +518,25 @@ director's report says in prose "about two thirds two weeks, 131 four weeks, 12 
 and the table gives 364 at two weeks (68.0 per cent of 535), 131 at four, 12 at "5 & up" and 20 at "7 &
 up". Four numbers, two sources, no contact between them.^45 [f_5663]
 
-**The age block on the same page does not reconcile, and is not published here.** The summary also counts
-campers by single year of age, 6 to 17. Tested the same way, it fails: the dense rows (ages 8 to 15) carry
-nine values against ten year-columns, and **both possible alignments produce age sums larger than the
-year's camper count** — left-aligning in 1974 and 1977, right-aligning in 1970, 1971 and 1973. A subtotal
-cannot exceed its total, so the scan has damaged the rows and not merely shifted them; the sparse rows are
-worse still. This is recorded rather than passed over in silence so that the next pass does not spend a
-morning rediscovering it. Page images would settle this block too.^45 [f_5664]
+**How old they were, 1960–1970.** The same page counts campers by single year of age.^45 [f_6218]
+
+| Age | 1960 | 1961 | 1962 | 1963 | 1964 | 1965 | 1966 | 1967 | 1968 | 1969 | 1970 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 7 | – | – | – | – | – | 5 | 10 | 13 | 11 | 4 | 5 |
+| 8 | 54 | 35 | 76 | 70 | 70 | 33 | 53 | 40 | 56 | 46 | 41 |
+| 9 | 81 | 69 | 92 | 83 | 85 | 68 | 69 | 64 | 93 | 84 | 76 |
+| 10 | 76 | 99 | 107 | 88 | 87 | 88 | 93 | 84 | 115 | 124 | 98 |
+| 11 | 97 | 84 | 89 | 76 | 90 | 83 | 107 | 80 | 92 | 97 | 104 |
+| 12 | 99 | 77 | 81 | 91 | 80 | 73 | 75 | 61 | 83 | 104 | 95 |
+| 13 | 79 | 68 | 51 | 76 | 75 | 43 | 52 | 42 | 71 | 75 | 86 |
+| 14 | 43 | 45 | 38 | 40 | 21 | 21 | 20 | 27 | 35 | 62 | 42 |
+| 15 | 15 | 23 | 14 | 21 | 17 | 14 | 11 | 10 | 12 | 23 | 18 |
+| 16 and 17 | 1 | 3 | 2 | 12 | 10 | 1 | 2 | – | 3 | 3 | 7 |
+| **Sum** | **545** | **503** | **550** | **557** | **535** | **429** | **492** | **421** | **571** | **622** | **572** |
+
+Seven of the eleven columns sum exactly to the camper count. 1962 is two over, 1966 four over, 1968 six short
+and 1963 ten short. The first seven-year-olds appear in 1965. *(Added 2026-12-23. This article had declined
+to publish the block because the scan's version of it could not be made to add up [f_5664].)*
 
 **And a fifth printing reaches back to 1956 — because its scan is worse.** The 1966 report's copy is
 broken to one value per line, which sounds fatal and is the opposite: for the earliest columns **the row
@@ -514,24 +545,16 @@ age rows sum to **523**, the camper count this project already held for 1956 fro
 which validates the whole column at a stroke; the 1960 and 1961 columns reproduce the 1970 printing value
 for value, giving a second independent witness to figures already published above.^46 [f_5665]
 
-It also yields **two camper-week totals this project did not have — 1956 = 1,624 and 1959 = 1,567** — and
+It also yields **two camper-week totals this project did not have — 1956 = 1,624 and 1959 = 1,567** *(printed as 1,565 in the 1965 report)* — and
 they are not read off a total row. Where the three religion rows sum exactly to a year's known
 camper-week figure the minor rows must be blank, and for 1958, 1960, 1961 and 1963 they do, to the week.
 On that basis the sum is the total. 1,624 over 523 campers is an average stay of 3.11 weeks, which sits
 where it should between the 3.5 recorded for 1955 and the 3.04 for 1957.
 
-**The Rangers were four times bigger in 1958.** The 1958 column gives Pioneers 357, Woodsmen 397, Coureur
-de Bois 371, Pathfinders 380 and **Rangers 118**, summing to 1,623 — the camper-week total already held.
-So the section did not fade from a small base: 118 weeks in 1958, 48 by 1960, gone by 1965. It lost about
-sixty per cent in two years and then had a long tail, and **the wind-down is the story rather than the
-ending**.^46 [f_5667]
-
-**1958 has a third and fourth witness now, and they disagree with the row above.** This table already
-flagged 1958 because the printed total and the printed ages do not reconcile. The 1966 printing supplies
-two more independent sub-tables for that column and **both sum to 538**, not 528 — while the same two
-blocks reconcile exactly for 1956, 1960 and 1961 and to within one for 1959. That does not settle the
-number, and the camper-week total of 1,623 is not in doubt. It moves the problem from one sub-table
-disagreeing with a printed figure to **three sub-tables agreeing with each other against it**.^46 [f_5668]
+**The Rangers rose before they fell.** The 1965 report gives the section's camper weeks from the start of the
+table: 46 in 1955, 84 in 1956, **130 in 1957**, 118 in 1958, 62 in 1959, then 48, 46, 46, 40 and 28 through
+1964, and nothing after.^43 [f_2401] It nearly tripled in two years, halved in 1959, and then had a long tail.
+1959 is also the year [[traditions/canoe-trips|Les Voyageurs]] began taking older boys. [f_5667]
 
 **The religious breakdown, six years of it, and the line that moves.** This article previously said the
 block was held nowhere else and could not be read. Six columns reconcile, and four of them (1958, 1960,
@@ -553,55 +576,53 @@ span; the Jewish share swings between 11.7 and 21.9 without a trend. **By 1963 t
 non-Protestant**, which for an institution founded as a Protestant young men's association in Quebec, on
 either side of the Quiet Revolution, is a fact about the province as much as about the camp.
 
-**The later columns are not published.** From 1964 the three rows stop summing to their totals, falling
-short by a margin that grows from 16 to 69 weeks. There is an apparent collapse in Jewish camper weeks
-after 1963 in those columns, and it is **not recorded here**, because a shortfall that size means either
-a growing residual category or a misread row and nothing in the scan distinguishes them. Page images
-would settle it; a reconstruction would be arithmetic dressed as evidence, which is the specific failure
-`p_497` was written to avoid.^45 ^46 [f_5657] [f_5666]
+**The later columns, from the page.** The 1970 report prints them clearly.^45 [f_6218]
 
-*(Refined 2026-09-07, against my own reasoning above. The paragraph originally said the shortfall meant
-"a growing **Not-reported** category or a misread row", which assumed six categories because that is what
-the 1970 impression's damaged block shows. **The 1969 impression lists seven**, adding a row for **"No
-religion"**. The exact sums in the table above are unaffected and those figures stand. But the shortfall
-now has a seventh possible home rather than three, which makes reconstructing the later columns
-**worse**-founded than when the refusal was written, not better.)*^47 [f_5669]
+| Camper weeks | 1964 | 1965 | 1966 | 1967 | 1968 | 1969 | 1970 |
+|---|---|---|---|---|---|---|---|
+| Protestant | 964 | 705 | 791 | 702 | 832 | 952 | 849 |
+| Roman Catholic | 312 | 264 | 373 | 283 | 539 | 507 | 396 |
+| Jewish | 174 | 197 | 118 | 66 | 74 | 88 | 117 |
 
-**Where the campers came from — the list survives, the numbers do not.** The summary's last block is
-"GEOGRAPHICAL DISTRIBUTION OF CAMPERS" by Montreal district and suburb. **Its counts are shredded beyond
-recovery** in the 1966 impression, reducing to strings like `KH wWOoOoUwmdrwn COrN`, and no figure from it
-is recorded here. **The twenty-five row labels are intact**, and they are worth having on their own,
-because a list of the places an institution counts is a statement about who it thinks it is for. In the
-order printed: Île Perrot, Senneville, Baie d'Urfé, Beaurepaire, Beaconsfield, Pointe Claire, Valois,
-Dorval, Lachine, Ville St-Pierre, St-Laurent, Ahuntsic and Cartierville, "N.D.G., Montreal West and
-Hampstead", Côte St-Luc, Westmount, Snowdon, Central, Outremont, North End, Rosemount, T.M.R., Rosemère,
-Roxboro, Dollard-des-Ormeaux, Pierrefonds. The order is geographic — west to east along the Lakeshore,
-then into the city, then north and off-island, with the two newest suburbs appended at the end.
+Smaller rows for Buddhist, Hindu or Moslem, not reported and no religion make up the rest. With them, 1969
+and 1970 sum exactly to the season's camper weeks and 1966 to 1968 come within three; 1964 is 64 short and
+1965 ten over. **The fall in Jewish camper weeks after 1963 is real**: 360 in 1963, 174 the next summer, 66 by
+1967. The report does not explain it. The Roman Catholic line peaks at 539 in 1968, more than a third of the
+camp. *(Added 2026-12-23. This article had withheld these columns because the scan could not show whether the
+drop was a misread row [f_5657].)*
 
-**What is on it is the West Island and anglophone central Montreal. What is not on it:** Verdun, LaSalle,
-the South Shore, and the entire east end — no Hochelaga, no Maisonneuve, no Pointe-Saint-Charles, no
-Saint-Henri and **no Little Burgundy**. Rosemount and "North End" are the easternmost entries.
+**Where the campers came from.** The summary's last block is "GEOGRAPHICAL DISTRIBUTION OF CAMPERS", by
+Montreal district and suburb. The larger rows, as the 1969 report prints them:^48 [f_6219]
 
-This is a catchment and not a census, and a district's absence could mean the camp drew nobody from it or
-that the list follows YMCA branch boundaries; the document does not say which.
+| District | 1965 | 1966 | 1968 | 1969 |
+|---|---|---|---|---|
+| N.D.G., Montreal West, Hampstead, Côte St-Luc | 84 *(110)* | 80 | 107 | 111 |
+| Beaconsfield and Kirkland | 41 | 58 | 69 | 55 |
+| Westmount | 33 | 47 | 63 | 50 |
+| Pointe Claire | 28 | 45 *(42)* | 40 | 55 |
+| South Shore | 26 | 33 | 24 | 43 |
+| St-Laurent | 23 | 14 | 19 | 12 |
+| Town of Mount Royal | 20 | 23 | 29 | 21 |
+| Outremont | 12 | 14 | 21 | 24 |
+| North End | 11 | 19 *(17)* | 10 | 21 |
+| Dorval | 10 | 18 | 26 | 17 |
+| Lachine and Châteauguay | 8 | 15 | 15 | 21 |
+| Pierrefonds and Île Bizard | 8 | 10 | 11 | 18 |
+| Laval | 6 *(8)* | 16 *(14)* | 18 | 24 |
+| Dollard-des-Ormeaux | 5 | 8 | 17 | 22 |
+| Verdun-LaSalle | 4 | 5 | 22 | 22 |
+| Downtown | 4 | 7 | 20 | 19 |
 
-*(Corrected 2026-09-07, within hours, from the 1969 report's own copy of the same block.* **The list
-changed between impressions, and the absences above are evidence about the 1966 list rather than about
-where campers came from.** *This passage originally set the missing districts beside the 1971* Projet La
-Petite Bourgogne *and the association's later language about inner-city families, which invited reading
-the 1966 list as the camp's shape up to that point. The 1969 impression carries the same block with a
-wider list comparing two years, 1965 and 1969, and it includes* **South Shore** *and* **Verdun-LaSalle**
-*— the two absences I made most of — along with Hudson, Laval, Rosemère & Lorraine, Roxboro,
-Dollard-des-Ormeaux, Pierrefonds & Île Bizard, Arvida, St-Jérôme, Quebec City, Ontario, Nova Scotia and
-the U.S.A. Several 1966 rows are consolidated differently, and Kirkland and Châteauguay appear where the
-1966 list had neither.* **Two years before the Petite Bourgogne project the camp was already counting
-Verdun-LaSalle and the South Shore.** *The inference is withdrawn; the 1966 list stands as a list.)*^48
+*Figures in brackets are the 1966 report's own, where the two printings differ. The 1966 report's lists sum to
+429 campers for 1965 and 488 for 1966, exactly the camp's totals, so its counts are the better ones for those
+two years. The 1969 report leaves Côte St-Luc's 26 campers out of its 1965 column.*
 
-**The 1969 counts are not recorded here either.** That block does carry numbers, for 1965 and 1969, and
-several label-value pairs are visible in the scan. They are not written down, because the two year-columns
-are interleaved and assigning a value to a year would repeat exactly the column shift that produced this
-wiki's wrong Rangers date, corrected earlier the same day. The district names are certain; the numbers
-are not.^48 [f_5670]
+**It was the West Island and anglophone west-central Montreal, and it was widening.** Verdun-LaSalle went from
+5 campers in 1966 to 22 in 1968, downtown from 7 to 20 and the South Shore from 33 to 43 by 1969. Rosemount
+sent three campers in 1965 and two in 1966, and Montreal East three and five. The 1966 list also carries a
+line for the **Campership Fund**, 13 in 1965 and 16 in 1966. *(Rewritten 2026-12-23 from the page images. This
+passage said the counts were lost and that Verdun, LaSalle and the South Shore were missing from the 1966
+list. They are on it, in a second column the scan had separated [f_5670].)*
 
 **Both of these questions stopped being asked.** The religion block is printed in the 1965, 1966, 1969
 and 1970 impressions and is **absent entirely** from 1975, 1976, 1978 and 1979 — checked by searching all
@@ -626,9 +647,9 @@ have to rediscover.
 **1906 came out of the same pass.** The report for the year ending 30 April 1907 gives the season in its
 own words — "The Summer Camp was opened at Lac St. Joseph for the Victoria Day party, May 24th. The
 Business Boys' Camp, June 16-30; School Boys, June 30 to July 14, and Senior Camp, July 14 to September
-8" — and a four-line attendance table totalling **216**. Only the total is legible in the OCR; the four
-components are not, so this is a combined boys-and-seniors figure with no boys-only split, and the split
-is sitting on the printed page for whoever reaches it [f_4852].
+8" — and a four-line attendance table: Victoria Day Party 18, Business Boys 20, School Boys 40, Seniors 138,
+total **216**. The page is spotted with blue ink, which is why the scan lost the four parts; the 1906
+figures were read from the page image on 2026-12-23 [f_6216].
 
 **What is still blank, after both fills: 1911, 1914 and 1920 — three seasons.** Each needs a volume this
 project does not hold: the reports covering the 1911, 1914 and 1920 seasons, which would be the annual
@@ -680,9 +701,8 @@ summer inside it is 1946.
 
 The rows for those years are entered on that basis and are right. The check that established it: the
 1945 report gives "Kanawana for boys 400," which is the row above for **1944**; the 1947 report
-gives 302, which is the row for **1946**; and the 1946 report, whose summer is 1945, reads "52h" in
-a scan that renders 4 as *h* throughout ("31,8h5" for 31,845) and confuses 3 with 5 — so 324,
-which is the row for 1945.^13
+gives 302, which is the row for **1946**; and the 1946 report, whose summer is 1945, prints 324 on
+the page, which is the row for 1945.^13
 
 The note is here because the offset is a trap for the next person who greps a report for a number,
 and because it decided something outside this article: [[site/camp-thunderbird|Camp Thunderbird]]
@@ -822,7 +842,7 @@ own, one of those three is its source.
 42. *Camp Kanawana Preparation Guide, Summer 2026* (parent handbook) [src_kk_prep_guide_2026], cached at `sources/cache/parent-guides/Camp-Kanawana-GUIDE-Parent-EN_2026.txt`; read word for word 2026-09-07 under p_487. See [f_5603].
 43. Kamp Kanawana's own annual report for **1965** [src_ia_kanawana_report_1965], `sources/cache/ymca-montreal-fonds/1965-kamp-kanawana-annual-report.txt`, under the heading "KAMP KANAWANA TEN YEAR SUMMARY". The **1,696** camper-weeks of **1957** and **1,623** of **1958**, the two tests each of them passes, and a description of everything else the table covers — including a religious-affiliation breakdown this project holds nowhere else — are at [f_5641]. Found 2026-09-07 under p_491; the rest of the table needs page images (p_497).
 44. Kamp Kanawana's own annual report for **1964**, its seventy-first season [src_ia_kanawana_report_1964]. The **535** campers and their stay lengths, the peak population of about **390** with roughly **300** fed daily, the **31** counsellors at an average age of **19.8** and an average salary of **$173**, and the missed budget of **1,530** camper-weeks are all at [f_2389]. Brought into this article 2026-09-07 under p_492.
-45. **The "KAMP KANAWANA TEN YEAR SUMMARY", read across four intact printings**, 2026-09-07 under `p_499`: the annual reports for **1969** [src_ia_kanawana_report_1969] and **1970** [src_ia_kanawana_report_1970] and the directors' reports for **1976** [src_ia_kanawana_directors_report_1976] and **1978** [src_ia_kanawana_report_1978], with the returnee row extended by the **1975** [src_ia_kanawana_report_1975] and **1979** [src_ia_kanawana_report_1979] printings. All cached in `sources/cache/ymca-montreal-fonds/`. The rolling nature of the table and what it costs to have missed it are at [f_5651]; the 1960-65 counts and how each was tested at [f_5652]; the Rangers section at [f_5653]; the girl series at [f_5654]; the returnee series at [f_5655]; the 'Y' membership collapse and its deletion from the table at [f_5656]; the religious breakdown and why only three columns of it are published at [f_5657]; the average-stay row used as an error-correcting check at [f_5658]. Disagreements with the contemporaneous reports are at `c_070` (1971) and `c_071` (1962, 1963, 1965, 1972).
+45. **The "KAMP KANAWANA TEN YEAR SUMMARY", read across four intact printings**, 2026-09-07 under `p_499`: the annual reports for **1969** [src_ia_kanawana_report_1969] and **1970** [src_ia_kanawana_report_1970] and the directors' reports for **1976** [src_ia_kanawana_directors_report_1976] and **1978** [src_ia_kanawana_report_1978], with the returnee row extended by the **1975** [src_ia_kanawana_report_1975] and **1979** [src_ia_kanawana_report_1979] printings. All cached in `sources/cache/ymca-montreal-fonds/`. The rolling nature of the table and what it costs to have missed it are at [f_5651]; the 1960-65 counts and how each was tested at [f_5652]; the Rangers section at [f_5653]; the girl series at [f_5654]; the returnee series at [f_5655]; the 'Y' membership collapse and its deletion from the table at [f_5656]; the religious breakdown and why only three columns of it are published at [f_5657]; the average-stay row used as an error-correcting check at [f_5658]. Disagreements with the contemporaneous reports are at `c_070` (1971) and `c_071` (1962, 1963, 1965, 1972). The pages of the 1965, 1966, 1969, 1970, 1976, 1978 and 1979 printings were read as images on 2026-12-23 at `https://iiif.archive.org`; see [f_6217] to [f_6220].
 46. The **1966** printing of the same rolling appendix, in Kamp Kanawana's own annual report for 1966 [src_ia_kanawana_annual_report_1966], `sources/cache/ymca-montreal-fonds/1966-kamp-kanawana-annual-report.txt`. Read 2026-09-07 under `p_499`. Its scan is broken to one value per line, which for the earliest columns PRESERVED the row labels the 1965 printing lost. The 1956 reach-back and the two new camper-week totals are at [f_5665]; the religious series at [f_5666]; the 1958 Rangers figure at [f_5667]; the 1958 camper-count problem at [f_5668].
 47. The **1969** impression of the rolling appendix [src_ia_kanawana_report_1969] compared against the 1970, 1975, 1976, 1978 and 1979 impressions. Its religion block lists SEVEN categories including "No religion" where the 1970 block shows six, and the block is absent from every impression from 1975 on. Checked 2026-09-07 under `p_499` by searching all four later files for each category name. See [f_5669].
 48. Kamp Kanawana's own annual reports for **1969** [src_ia_kanawana_report_1969] and **1970** [src_ia_kanawana_report_1970], their capacity passages: the 1969 "Registration, Capacity, Facilities and Land Utilization" section and the 1970 REGISTRATION section. Read 2026-09-07 under `p_491`. See [f_5687], and the note added to `c_067`.

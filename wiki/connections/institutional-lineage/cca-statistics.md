@@ -18,8 +18,7 @@ drawn from CCA data is a comparison with the accredited tenth.
 
 The series itself is short and imperfect, and its imperfections are stated by the people who
 compiled it. The association had no reliable numbers at all until 1976 and said so in print. The
-1980-81 provincial table is extrapolated across a 45 per cent non-response rate and its column
-headings are illegible in the scanned copy. The labelled table that followed rests on returns from
+1980-81 provincial table is extrapolated across a 45 per cent non-response rate. The labelled table that followed rests on returns from
 eight provincial associations in one year and six in the next. **These are partial aggregates of
 provincial returns, not a census**, and this article says so in each case rather than once.
 
@@ -36,9 +35,9 @@ The projected national figures for the 1976 season: **68,000 camper spaces**; **
 
 ## A second set, five years later, by province
 
-**And a second set, five years later, broken down by province.** In October 1981 the association printed a table of figures for **1980-81** province by province, without commentary, beneath a special report by **Rosaire Corbin, directeur général of the Association des Camps du Québec**.^2 Three cautions have to travel with any number taken from it. First, Corbin says the figures "**ont la valeur objective de savants calculs d'extrapolation effectués afin de remédier aux 45% des non-répondants**" — **they are extrapolations covering a 45% non-response rate**. Second, **the column headings are set in rotated type and are illegible in the scanned copy**; the numbers are clean but the labels are not, and a clean copy should be obtained before they are named. Third, what follows is therefore given as figures with a reading attached, not as a labelled table.
+**And a second set, five years later, broken down by province.** In October 1981 the association printed a table of figures for **1980-81** province by province, without commentary, beneath a special report by **Rosaire Corbin, directeur général of the Association des Camps du Québec**.^2 Two cautions have to travel with any number taken from it. First, Corbin says the figures "**ont la valeur objective de savants calculs d'extrapolation effectués afin de remédier aux 45% des non-répondants**" — **they are extrapolations covering a 45% non-response rate**. Second, the headings are set in rotated type that the machine-read text lost; read from the page image, they are **camps**, **campers**, **staff** and **volunteers** [f_4194].
 
-Nationally the row totals are **574** in the first column, **313,953** in the second, **37,690** in the third and **228** in the fourth. The second and third sit squarely in line with the association's own 1976 projections of 260,000 campers and 32,000 staff, which makes campers and staff the natural reading of those two columns and implies growth of roughly a fifth over five years; the first column reads as the number of camps; the fourth is not identifiable. **Quebec's row is 125 · 63,243 · 5,694 · 40**, second only to Ontario's 197 · 91,281 · 13,339 · 60.
+Nationally the table gives **574 camps**, **313,953 campers**, **37,690 staff** and **228 volunteers**. The campers and staff sit in line with the association's own 1976 projections of 260,000 and 32,000, and imply growth of roughly a fifth over five years. **Quebec's row is 125 · 63,243 · 5,694 · 40**, second only to Ontario's 197 · 91,281 · 13,339 · 60.
 
 For this project the useful figure is the denominator, and it is the best one the run supplies for the 1980s: **Quebec had on the order of 125 organized camps in 1980-81, in a Canadian field of about 574, and Kanawana was one of them.**
 
@@ -60,7 +59,7 @@ Booth's account of who stayed out explains the shape of that tenth: "there are a
 
 Booth's own caveat is as important as the numbers: "**the 1980 data was based on a response from eight provincial associations; the 1981 figures represent provincial totals for six associations**", and she notes that some resident camps are double-counted as extended-season camps and that the rise in camper/days is "probably due to the longer summer vacation period (10 weeks) for students". **These are partial aggregates of provincial returns, not a census**, and any figure taken from them carries that.
 
-The labelled table also decodes most of the illegible one. Its 1980 volunteer and paid staff sum to **37,687**, three away from the provincial table's third-column total of 37,690, which identifies **column 3 as total staff**; the camp counts of 590 and 577 bracket the provincial table's 574, identifying **column 1 as camps**; and column 2's 313,953 is consistent with a head count of campers rather than camper/days. **Column 4 remains unidentified** and is queued as `p_324`. Nothing in this article labels those columns. Corbin's argument for collecting the numbers at all is the frankest statement in the run of what the associations did not know about their own members — that when a government or a university asked "qui représentez-vous?, combien d'enfants accueillez-vous dans vos camps? combien de personnes engagez-vous?", the answers had to be prefaced with "à peu près", and "la solidité de l'argumentation en est automatiquement affaiblie."^2
+The two tables agree on staff: the later one's 1980 volunteer and paid staff sum to **37,687**, three away from the provincial table's 37,690. They do not agree on volunteers. The provincial table counts 228 and the later one 18,405 volunteer staff for 1980, so they cannot be counting the same thing, and neither explains it [f_4271]. Corbin's argument for collecting the numbers at all is the frankest statement in the run of what the associations did not know about their own members — that when a government or a university asked "qui représentez-vous?, combien d'enfants accueillez-vous dans vos camps? combien de personnes engagez-vous?", the answers had to be prefaced with "à peu près", and "la solidité de l'argumentation en est automatiquement affaiblie."^2
 
 ## Two provinces confirm the membership figure from the ground
 
@@ -78,12 +77,10 @@ Everything above counts **Canadian Camping Association member camps**, which wer
 
 ## Open Questions
 
-1. **What is column 4 of the 1980-81 provincial table?** Columns 1, 2 and 3 were identified as
-   camps, campers and total staff by cross-reading the labelled table printed nine months later.
-   The fourth is not identifiable from anything read here. Queued as `p_324`.
-2. **Is a clean copy of the October 1981 issue findable?** Its provincial table has clean numbers
-   and illegible rotated column headings. A better scan would settle question 1 and let the
-   figures be named rather than read.
+1. **Who were the 228 volunteers of the 1980-81 provincial table?** The heading is read, but the number
+   is far below the 18,405 volunteer staff printed for 1980 nine months later.
+2. ~~Is a clean copy of the October 1981 issue findable?~~ **[Resolved 2026-12-23]** The page image is clear;
+   only the machine-read text was bad.
 3. **Was Booth's "10 to 12 per cent" ever measured?** She gave it as an estimate in interview and
    two provincial reports corroborate it anecdotally. Nothing in the run tests it.
 4. **How much of the 1982 interview text is reconstruction?** That issue was scanned upside down
@@ -102,7 +99,7 @@ Everything above counts **Canadian Camping Association member camps**, which wer
 ## Sources
 
 1. "National Questionnaire," *Canadian Camping* Vol. 29 No. 2 (March 1977), p. 8 — the CCA's first annual statistical questionnaire, reporting projections for the 1976 season. Found by the same read (issue 112).
-2. Rosaire Corbin, "Rapport spécial / Special Report" and the accompanying "Statistiques — Statistics 1980-1981" table, and the C.C.A. publications catalogue (HOW TO SERIES / LA SERIE COMMENT FAIRE pages and the Camp Administration list), *Canadian Camping* Vol. 33 No. 5 (October 1981), pp. 22-23 and catalogue pp. 2, 4, 7. Found by the same read (issue 139). The statistics are extrapolations covering a 45% non-response rate, and the table's column headings are illegible in the scanned copy.
+2. Rosaire Corbin, "Rapport spécial / Special Report" and the accompanying "Statistiques — Statistics 1980-1981" table, and the C.C.A. publications catalogue (HOW TO SERIES / LA SERIE COMMENT FAIRE pages and the Camp Administration list), *Canadian Camping* Vol. 33 No. 5 (October 1981), pp. 22-23 and catalogue pp. 2, 4, 7. Found by the same read (issue 139). The statistics are extrapolations covering a 45% non-response rate. The column headings were read from the page image on 2026-12-23.
 3. "Interview: Marjorie Booth," Jay Haddad's interview at Toronto, 20 November 1982, *Canadian Camping* Vol. 34 No. 4 (Winter 1983), pp. 6-7, 10 [src_ia_canadian_camping_collection]. Found by the same read (issue 145). **The scan of this issue is rotated 180 degrees and was machine-read upside down; the text was recovered with `scripts/reread/unrotate.py`, a lossy decoder written for this project. Quotations are reconstructions and the figures should be verified against a clean copy — see `p_324`.**
 4. "Interview: May Brown" (Jay Haddad's interview at Vancouver, 25 November 1976); the CCA/ACC Annual Report 1981 (President's Report by Jocelyn Palm; the Quebec report by Claire Menard; the Archives, Education and Immigration Task Force reports); and "CCA/ACC National Statistics," compiled by Marjorie Booth, March 1982 — *Canadian Camping* Vol. 34 No. 2 (Summer 1982), pp. 4-5, 6-12, 17 [src_ia_canadian_camping_collection]. Found by the same read (issue 142). The national statistics are partial aggregates of provincial returns — eight associations for 1980, six for 1981 — not a census.
 5. *Canadian Camping* Vol. 35 No. 2, Summer 1983 — the **1982 Annual Report** insert entire: "CCA/ACC STATISTICS 1982 - SUMMER" by province and the three-year national series; the Quebec (ACQ) provincial report signed Claire Menard; the Nova Scotia and Saskatchewan provincial reports; Brian Law's Standards Task Force report on the National Standards Workshop of 25-26 January 1983; the Nominations Committee report on the 1983-85 executive; Jane McCutcheon's French Language Committee report; and the "National Camping Day" results page [src_ia_canadian_camping_collection]. Found by the word-for-word re-read of the digitized run (issue 147).

@@ -163,7 +163,7 @@ and in a named season, with the running order intact.^20
 > this season**… Towards nightfall all the braves and chiefs gathered on **the territory inhabited by the
 > Juniors**, clad in the characteristic blanket and feathers, and **proceeded as tribes, each with a little
 > Chief**, to the main Council Ring. After their entrance and the **ceremony of Roll Call** the Council was
-> officially opened. **The fire was lit from four** [torches] **symbolic of truth, of a beautiful body**…
+> officially opened. **The fire was lit from four forks symbolic, of truth, of a beautiful body,**
 > Then the council was thrown open to **reports of interesting phenomena of nature** in this section of the
 > country, followed by **challenges** and a particularly fetching **dance by the Senior Camp**. The ceremony
 > ended in the **chanting of the Omaha Tribal Prayer**, the braves filed out to the haunting music of the
@@ -172,7 +172,7 @@ and in a named season, with the running order intact.^20
 The Thursday before the issue of Saturday 17 August 1935 is **15 August**. Two details are worth pulling out.
 The **four-fold fire** is Seton's: his council fire is lit from four fires standing for truth, beauty,
 fortitude and love, and "a beautiful body" is Seton's own gloss on beauty rather than a Kanawana coinage.
-The OCR breaks off before the remaining two, so only half the formula survives here. And the **procession
+The typist stopped after two and began a new sentence, so only half the formula was ever printed [f_5595]. And the **procession
 from the Juniors' ground**, each tribe behind its own little Chief, is a piece of staging the script this
 project holds does not describe — the ceremony began somewhere else and walked to the ring.
 

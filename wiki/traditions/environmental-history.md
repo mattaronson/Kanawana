@@ -37,9 +37,9 @@ Foundation laying groundwork for "a much needed major Capital Development Progra
 buildings and replace equipment at our branches and Kamp Kanawana."^39 Repair and replacement, in
 other words, and not an ecology centre.
 
-**And this does not answer it either.** Nor is the sum
-recoverable: the amounts are right-aligned in both language columns and the OCR drifts them, so the
-figure against "Camping & Outdoor Education" is illegible and has not been guessed.^38 What the
+**The sum is known.** The campaign booklet puts **$850,000** against "Camping & Outdoor Education" out of its
+$9.5 million, to cover a northern base camp, year-round facilities and the ecology centre together.^38
+[f_5044] *(Read from the page image 2026-12-23.)* What the
 document establishes is intent, named, in print, in 1976.
 
 The camp's "virage vert" (green shift) began in 2006 with the goal of reducing Kanawana's ecological footprint and repositioning it as an outdoor education centre; every building renovated or constructed from 2006 onward was energy-efficient and incorporated educational elements.^17 The green shift enabled the camp to serve "four times more young people" than before, transforming it from a summer-only operation into a three-season environmental education facility.^22 In February 2009, Les Y du Québec announced a further revitalization phase with new accommodation facilities; environmental features documented at the time included green sanitary installations, heat exchangers, composting toilets, and an artificial wetland system (marais artificiel) for wastewater treatment.^17 In 2010, TELUS contributed $50,000 toward a three-season educational pavilion at the camp.^23

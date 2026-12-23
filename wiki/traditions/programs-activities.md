@@ -763,9 +763,9 @@ Boy Scouts, Dawson Boys and Girls Club (2), Chateauguay Canoe Club.^kk78
 1979 report prints the same section under headings *Days/Nights, People, People Days/Nights*: NDG (4 uses)
 8 / 65 / 130; West Island (4) 5 / 42 / 60; **John Rennie High School** (3) 7 / 147 / 328; **Fine Arts
 Elementary** 4 / 65 / 260; Lakeshore School Board 2 / 10 / 20; **MEYO** 2 / 9 / 18; Mary Queen of Peace Cubs
-and Scouts 26 / 52; **St. Suzanne's Parish** 2 / 14 / 28; **Eastern District Boy Scouts** 2 / 118 / 236; and
+and Scouts 2 / 26 / 52; **St. Suzanne's Parish** 2 / 14 / 28; **Eastern District Boy Scouts** 2 / 118 / 236; and
 **CEGEP Rosemont** 2 / 47 / 47.^kk79 Ten users where 1978 had nineteen, about **543 people** and roughly
-**1,159 people-days** across the nine legible rows. Four of the ten carry over from 1978 — West Island, the
+**1,179 people-days** *(corrected 2026-12-23; this read 1,159)*. Four of the ten carry over from 1978 — West Island, the
 two scout bodies and the Lakeshore board's schools — and the Boy Scouts are the largest single body at 118.
 [f_5800]
 
@@ -902,10 +902,11 @@ counsellors at $75), transportation $20 and hardware $5. The programme therefore
 over four hundred dollars on a budget of four hundred — a detail worth holding beside the recurring
 question of why Kanawana's smaller programmes survived or did not.
 
-**The equipment came from three places**, and the report tabulates them: Les Voyageurs supplied the
-tents, flys, nesting pots, first aid kits, saws, ten canoes and sixteen lifejackets from the
-waterfront; **Hike & Trip**, a Montreal outfitter, supplied tarps, packs, compasses and maps; a local
-hardware store supplied rope, candles, nails and two Kurley Kates. So a Kanawana programme in 1973 was
+**The equipment came from three places**, and the report tabulates them: **Hike & Trip** supplied the
+ten canoes, tarps, packs, maps and six compasses, with sixteen lifejackets from the waterfront; Les
+Voyageurs supplied two nine-man tents, flys, nesting pots, first aid kits and bow saws; a local hardware
+store supplied rope, candles, nails and two Kurley Kates [f_5478]. Hike & Trip is the name of the camp's own
+tripping department in the 1976 and 1977 reports, and is probably that here. So a Kanawana programme in 1973 was
 outfitted partly out of the Voyageurs' own stores, which is a concrete instance of the overlap
 [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]] traces from the other side.
 
@@ -931,7 +932,7 @@ r_0007, review 2061-01-01. The aggregate is given above; this is the roster itse
 | John Duff | W-II | 14 |
 | François Durivage | W-I | 13 |
 | David Hart | W-I | 14 |
-| Kevin Gibb | W-I | [age illegible in the scan] |
+| Kevin Gibb | W-I | 14 |
 | André Masson | W-II | 13 |
 | John Payne | W-I | 14 |
 | Scott Turner | W-II | 12 |

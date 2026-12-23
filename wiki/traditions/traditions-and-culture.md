@@ -29,8 +29,8 @@ The YMCA's Christian character shaped daily routines throughout the camp's early
 YMCA of Montreal's World Service tables list Kanawana as a contributing unit in its own right, on the
 same page as Central, Westmount, Notre Dame de Grace and Lachine.^61 The line runs in the tens of
 dollars through the war (**$47.34** in 1942, **$55.85** in 1943, **$63.36** in 1944, **$79.03** in 1945,
-**$62.14** in 1946), crosses a hundred at the end of the decade (**$154.64** secured in 1949 against a
-budget of $100), and reaches **$280.40** in 1957 and **$485** in 1958. By 1961 the association set the
+**$62.14** in 1946), crosses a hundred at the end of the decade (**$154.64** secured in 1948 against an
+objective of $100), and reaches **$280.40** in 1957 and **$485** in 1958. By 1961 the association set the
 camp no target at all and it turned in **$400** anyway.
 
 Two things about that series are worth keeping. **Camp Otoreke's line is several times larger
@@ -41,12 +41,13 @@ its chapel collections went to the World Service Fund; no Kanawana document read
 Kanawana, so reading these figures as the campers' Sunday collections is an assumption and is left as
 one here.^61 [f_5710]
 
-**One year in that run was wrong on the page and a column of addition fixed it.** The 1947 table gives
-Kanawana **$671.79** under a printed total of $18,100.68. The eleven legible lines above it already sum
-to $17,797.17, so 671.79 plus Otoreke's 209.89 overshoots the total before Camp Perrot's line is added
-at all. Read as **$71.79** the column closes exactly, and hands back the line the scan had lost
-entirely: **Camp Perrot, $21.83**. The reading needs only an inserted leading digit, and it puts the
-year back inside a series that runs 62.14, 79.03 and 71.43 on either side of it.^61 [f_5711]
+**Three tables checked on the page, 2026-12-23.** Kanawana's World Service line was $154.64 in 1948, $94.65 in 1949
+and $165 in 1955, against objectives of $100, $100 and $165 [f_5710].
+
+**The 1947 figure, from the page.** The 1947 report prints **Kamp Kanawana $67.78**, Camp Otoreke $209.89 and
+**Camp Perrot $26.03** in a column of thirteen units.^61 [f_5711] *(Corrected 2026-12-23. The scan read $671.79
+for Kanawana and lost Perrot; this article worked out $71.79 and $21.83 by addition, and both were wrong. The
+printed column is itself 19 cents out against its total of $18,100.68.)*
 
 ## Annual Events and Competitions
 
@@ -380,15 +381,10 @@ service of **21 July**, "Mr. Harold Mills of Montreal sang, and several pictures
 Fowle. They are now on display in the dining hall."^60 And **Mr. Spearman**, Camp Chief through 1934,
 returned in 1935 to deliver the chapel address under his successor.
 
-**Was he a government photographer?** This project has said so, and the claim should be stated more
-carefully than that. The camp paper says only "photographer, who has done a great deal of work in **all
-parts of Canada**." The word *government* comes from the season chronicle, in a sentence whose scan has
-eaten the name it belongs to: "[unreadable] official government photographer, spent some time in camp
-taking both still and moving pictures."^60 The two accounts describe the same week — Howard C. Ross,
-K.C., reads his poetry in both — but that fixes the week, not the man, and the fourth week may have had
-one visiting photographer or two. **A government photographer named Fowle is an inference**, and the
-moving pictures, which would be the earliest film of Kanawana by twenty-five years, hang on the half of
-it that has no name attached.
+**Was he a government photographer?** Yes. The season chronicle says so in one sentence: "**A Mr. Fowle, too,
+official government photographer**, spent some time in camp taking both still and moving pictures."^60
+[f_5628] The scan had lost his name, and this article treated the identification as an inference until the
+page image was read on 2026-12-23. Which government is not stated.
 
 Eight further searches on 7 September 2026 — four in the digitised book corpus, two on the open web, and
 two of the archive index — returned nothing on him. The only Fowle the book corpus offers in a
@@ -490,7 +486,7 @@ The L&V (Lumbermen vs. Voyageurs) Games have been held at Kanawana since 1947, a
 
 ## Camp Publications
 
-- **The Green Triangle**: A camp newsletter published from 1932 to 1940. Only the July 29, 1938 issue has been digitized.^6 ^10
+- **The Green Triangle**: A camp newsletter published from 1932 to 1940. Many issues are now digitized, from the first of 23 July 1932.^6 ^10 ^42 The issue of 27 August 1932 reports a boat carnival of about a dozen boats, with Robin Hood, William Tell and Shipwrecked Sailors the winning floats, and a masquerade parade won by Gerald Edgerley as Captain Kidd [f_6231].
 - **Ka-News**: Revived from the Green Triangle tradition in 1976 and again in 1978–1982.^10
 - **The Gas Bag**: A 1923 "Re-union Number" documenting the 14th season — the earliest surviving camp publication.^7
 - **The Look Out**: A 1994 publication.^10

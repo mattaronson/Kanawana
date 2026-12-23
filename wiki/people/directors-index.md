@@ -489,7 +489,7 @@ The 1977 director's report prints its staff list in two columns, names on the le
 | Claude Boucher | Senior Girls Counsellor |
 | Ian Chester | Senior Boys Counsellor |
 | Christiane Corbin | Kitchen |
-| Kelly Curtiss | Business Office Assistant |
+| Kelly Curliss | Business Office Assistant |
 | Susan Davis | Junior Girls Counsellor |
 | Susan Dean | Senior Girls Counsellor |
 | Jean-Claude Deglaire | **Chef** |
@@ -523,7 +523,7 @@ The 1977 director's report prints its staff list in two columns, names on the le
 | Beverley Membride | Junior Girls Counsellor |
 | Melanie Moynan | **Nurse** |
 | David O'Donnell | **Canoeing Director** |
-| David Paittel | Junior Boys Counsellor |
+| David Paltiel | Junior Boys Counsellor |
 | Bill Perras | Maintenance |
 | Wendy Prince | Junior Girls Counsellor |
 | Peter Reizes | Senior Boys Tripping-Counsellor |
@@ -546,7 +546,7 @@ The 1977 director's report prints its staff list in two columns, names on the le
 | Al Vaughan | **Senior Waterfront Director** |
 | Robert Woodhouse | Les Voyageurs Tripper |
 
-*Two cautions on the transcription.* Seven names carry obvious scan damage and are repaired here: Curlitss/Curtiss, Dulvenvoorden/Duivenvoorden, "Miche]!"/Michel, Relzes/Reizes, Palttel/Paittel, "O'Donnel |"/O'Donnell, Jullen/Julien. And **Nancy Sawyer's title is the one word the scan destroys outright** — it reads "Assistant Hike & Trip PiTSeTer"; "Director" is read from the pattern of the other assistant titles and is a reconstruction, not a reading.
+*On the transcription.* The list was checked against the page image on 2026-12-23. It prints **Kelly Curliss** and **David Paltiel**, which this article had wrongly repaired to Curtiss and Paittel, and it gives Nancy Sawyer's title plainly as Assistant Hike & Trip Director [f_5818].
 
 **What the list settles.** It gives **Richard "Itche" Kerr** a camp year and a job, where the Pip Award table below has had him at "unknown" since this article was written: he ran the C.I.T. programme in 1977, and ran it well enough for the director to say so twice. It puts **Kerry Finucan** in the assistant directorship a year earlier than [[history/between-centennials|Between Centennials]] had him, which dated it from the 1978 report. It shows the maintenance crew as five men under Julien Tasse, **two of them Tasses**. And it overlaps the 1980 *Ka-News* snapshot below at seven people — Sawyer, the two Tasses, Forster, O'Donnell, Woodhouse and Sue Armstrong — with **Nancy "Chad" Sawyer moving from assistant hike-and-trip director in 1977 to assistant camp director by 1980**.
 

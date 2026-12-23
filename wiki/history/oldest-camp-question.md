@@ -148,8 +148,8 @@ exactly. That is the institution's own arithmetic, printed for parents, and it d
 self-understanding to the Saint-Sauveur site and the Kanawana name — not to 1894, not to Camp
 Jubilee, not to the Lake Saint-Joseph islands. It is evidence about how the camp counted itself,
 which is a different question from when boys first went to camp under the association's auspices,
-and both bear on this article. *(The 1928 brochure carries the same line and its season number is
-OCR-damaged. Nineteen would fit; no number is assigned to it here.)*
+and both bear on this article. The 1928 brochure agrees: its cover reads "**19th SEASON**"
+[f_5030].
 
 **Kanawana is the unusual case, because its founding camp still exists as a separate camp.** The YMCA
 acquired islands in Lake Saint-Joseph for Camp Jubilee [f_0486]. In **1909** Camp Jubilee was **renamed

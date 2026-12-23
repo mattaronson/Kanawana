@@ -792,7 +792,7 @@
       ],
       "status": "open",
       "flagged_at": "2026-09-05T00:00:00Z",
-      "notes": "Raised by the p_412 triage of facts marked confidence=disputed that carried no conflict record. The disagreement itself is not new -- it was already stated inside the fact(s) listed. What is new is that kb/conflicts.json now carries it, so it is visible to anyone reading the conflict file rather than only to someone who happens to read that fact.",
+      "notes": "Raised by the p_412 triage of facts marked confidence=disputed that carried no conflict record. The disagreement itself is not new -- it was already stated inside the fact(s) listed. What is new is that kb/conflicts.json now carries it, so it is visible to anyone reading the conflict file rather than only to someone who happens to read that fact. [2026-12-23, page image: the 1969 document gives the closing year as 1960, corrected by hand, while also saying six years dormant and re-opened in 1958. Still open.]",
       "affects_articles": []
     },
     {
@@ -1115,7 +1115,7 @@
       ],
       "flagged_at": "2026-09-07T19:20:13Z",
       "status": "open",
-      "notes": "Raised 2026-09-07 under p_499. Both figures are shown at each affected row of the attendance-series table. HUMAN DECISION POINT under CLAUDE.md: documented against documented. Worth noting that 1962 now carries THREE documented values (590, 550, 548), which makes it the worst-attested season in the 1960s despite being one of the best-documented."
+      "notes": "Raised 2026-09-07 under p_499. Both figures are shown at each affected row of the attendance-series table. HUMAN DECISION POINT under CLAUDE.md: documented against documented. Worth noting that 1962 now carries THREE documented values (590, 550, 548), which makes it the worst-attested season in the 1960s despite being one of the best-documented. [2026-12-23, page images: the 1965 report itself, printed for that season, gives 429 campers, and the home-district list for 1965 sums to exactly 429. For 1963 the age and stay tables both sum to 557 against the printed 567. Still open.]"
     },
     {
       "conflict_id": "c_072",
