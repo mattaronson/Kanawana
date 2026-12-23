@@ -7256,7 +7256,7 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Topic:** what the second round listed as not checked, and the Kanawana attendance figures for 1916 to 1946. **Method:** page images at iiif.archive.org. No web searches.
 **Results:** f_6228 to f_6231 and corrections to 4 facts. The 1926 season had 269 boys, not about 278. The 1924 boy-weeks are 906. The 1932 branch figures add to 359 under a printed 360. The 1960 and 1961 tables, the 1965 yell and C. Cushing on the 1874 list are confirmed; the 1874 list has Claxton as president and Craig as treasurer.
 **Still doubtful:** 360 or 385 campers in 1932; 1,017 or 972 boy-weeks in 1934; 526 campers in 1940.
-**Not checked:** the reports for 1865 to 1884 other than 1874. The 1913, 1914 and 1915 reports and the 1941 Otoreke songbook were checked afterwards, below. The 1982 Voyageurs review was not read from its images; the opening of its cached text is clean.
+**Not checked:** the reports for 1865 to 1884 other than 1874. The 1913, 1914 and 1915 reports and the 1941 Otoreke songbook were checked afterwards, below. The 1982 Voyageurs review was also checked afterwards.
 
 ## 2026-12-23 -- Page images, the 1913, 1914 and 1915 reports
 
@@ -7269,3 +7269,9 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Method:** all 26 page images at iiif.archive.org (1941-camp-otoreke-songs), plus one web search.
 **Results:** every page is legible. The full list of 93 songs is recorded (f_6234), with local verses (f_6235). f_5602 and f_5004 corrected.
 **Unresolved:** "Gordie Charlton had a pig" in Haul Away Joe. The search found no source for the verse, and copies of Terry's Shanty Book at archive.org could not be downloaded from here. Do not read it as R. L. Charlton without evidence. The book prints no year.
+
+## 2026-12-23 -- Page images, the 1982 Voyageurs review
+
+**Method:** all ten page images at iiif.archive.org. No web searches.
+**Results:** every page is legible and the cached text is good. The review is signed by Michael James, Director, October 1982, where the wiki had called it unsigned; the typed name was in the cached text and had been missed. f_5476 corrected, f_6236 to f_6239 added, one passage registered as r_0015.
+**Not known:** who directed in 1980 and 1981. James writes of two years with the programme but does not say in what post in 1981.

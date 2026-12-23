@@ -205,7 +205,7 @@ crew, and none of them has appeared in this index until now. **One full year is 
 | Richard ("Dick") Holyoke | 1967 | Base camp staff | Hired at **$50.00 for the summer**, which the director thought too little. Food, re-packing for trips, kitchen, cooking "and many other jobs not defined." | same^50 |
 | Harry Fox | 1967 | Base camp staff | As above. Blake recommended re-hiring both. | same^50 |
 
-**And the run gives eight of them.** Reading the signature blocks of every Voyageur report cached
+**And the run gives nine of them.** Reading the signature blocks of every Voyageur report cached
 in the fonds produces a near-continuous list where this index had nothing at all:
 
 | Director | Year(s) | Evidence |
@@ -217,9 +217,10 @@ in the fonds produces a near-continuous list where this index had nothing at all
 | **Yves St. Pierre** | 1970 | Signs "Director '70." Appears again in the 1993 alumni newsletter's contributor list.^34 ^51 |
 | **John Evans** | 1973 | Named on the final report of 19 August 1973.^51 |
 | **Paul Mongraw** | 1974 | Signs "Director 1974" — **a tripper under Blake in 1967**.^51 |
-| **Robert D. Woodhouse** | 1979 | Signs "Director."^51 |
+| **Robert D. Woodhouse** | 1978–79 | Signs "Director" in 1979;^51 the 1982 review calls Woodhouse "Director, 1978-79" [f_5477]. |
+| **Michael James** | 1982 | Signs the season review twice, as Director, October 1982 [f_6236]. |
 
-Still blank: 1961, 1962, 1964, 1965, 1971, 1972 and 1975–78. The 1967 report refers the reader to
+Still blank: 1961, 1962, 1964, 1965, 1971, 1972, 1975–77 and 1980–81. The 1967 report refers the reader to
 "the comments of **1963-64-65 Directors**," so reports for those years existed; 1963's is here and
 unsigned, and 1964's and 1965's have not been located.
 
