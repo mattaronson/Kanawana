@@ -1,8 +1,8 @@
 {
-  "version": "12.08",
-  "kb_version": "12.08",
+  "version": "12.09",
+  "kb_version": "12.09",
   "migrated_from": "3.3",
-  "fact_count": 6210,
+  "fact_count": 6214,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -35545,7 +35545,7 @@
     },
     {
       "fact_id": "f_2089",
-      "claim": "Tom Potts is recorded as Kanawana director for \"part of 72\" in a 1993 alumni newsletter listing past directors the association had lost touch with. This is RECOLLECTION twenty-one years after the fact and is the only source for 1972 -- though the same list independently gets Turner (\"?-71\") and Anderson right. Consistent with the 1973-74 branch table's \"T. Potts/L. Robitaille\", the only year Potts appears in the camping row. He was Westmount Branch executive secretary from 1967. [CORRECTED 2026-12-23: POTTS CAME TO WESTMOUNT IN 1968. The newsletter of 26 September 1968 announces the appointment (f_6197).]",
+      "claim": "Tom Potts is recorded as Kanawana director for \"part of 72\" in a 1993 alumni newsletter listing past directors the association had lost touch with. This is RECOLLECTION twenty-one years after the fact and is the only source for 1972 -- though the same list independently gets Turner (\"?-71\") and Anderson right. Consistent with the 1973-74 branch table's \"T. Potts/L. Robitaille\", the only year Potts appears in the camping row. He was Westmount Branch executive secretary from 1967. [CORRECTED 2026-12-23: POTTS CAME TO WESTMOUNT IN 1968. The newsletter of 26 September 1968 announces the appointment (f_6197).] [CORRECTED 2026-12-23: the 1972-73 report still has Potts at Westmount, so the contemporary record gives no support for \"part of 72\". It puts Potts at the camping branch in 1973-74 (f_6252).]",
       "sources": [
         "src_ia_the_lookout_1993",
         "src_ia_ymca_montreal_annual_reports_collection"
@@ -39206,7 +39206,7 @@
     },
     {
       "fact_id": "f_2301",
-      "claim": "ROY D. LOCKE'S STANDING IN THE CANADIAN CAMPING MOVEMENT, dated from the complete Canadian Camping run: June 1949 'Kanawana, at present directed by Roy Locke, VICE-PRESIDENT of the Quebec Section'; February 1951 programme-committee chairman as 'Roy D. Locke, PRESIDENT of the Quebec Association'; April 1952 'Roy D. Locke director of Y.M.C. Kamp Kanawana is president of the Quebec Camping Association'; April 1954 listed as Quebec PAST PRESIDENT and 'Boys' Work Secretary, Metropolitan YMCA Montreal'; June 1954 'Past President of the Q.C.A.' giving a conference speech. He also sat on a February 1951 national committee alongside Mary Edgar (founder of Camp Oolahwan), Agnes Mutchler (Junior League Camp) and CCA president Kenneth Murray. His 1953 'A Manual of Operations' article is bylined 'Roy D. Locke, EXECUTIVE SECRETARY: BOYS' CAMPING, MONTREAL Y.M.C.A.' and was still carried in the magazine's cumulative subject index printed in December 1963. SEPARATE, UNVERIFIED LEAD: the 1978 Kamp Kanawana director's report thanks 'the Town of Montreal West and MAYOR ROY LOCKE for the loan of water meters this summer'. Locke moved to the Westmount Branch in September 1954 and was on Metropolitan Staff in 1986, so the name, place and period fit -- but no document links the mayor to the YMCA and the identification is NOT asserted.",
+      "claim": "ROY D. LOCKE'S STANDING IN THE CANADIAN CAMPING MOVEMENT, dated from the complete Canadian Camping run: June 1949 'Kanawana, at present directed by Roy Locke, VICE-PRESIDENT of the Quebec Section'; February 1951 programme-committee chairman as 'Roy D. Locke, PRESIDENT of the Quebec Association'; April 1952 'Roy D. Locke director of Y.M.C. Kamp Kanawana is president of the Quebec Camping Association'; April 1954 listed as Quebec PAST PRESIDENT and 'Boys' Work Secretary, Metropolitan YMCA Montreal'; June 1954 'Past President of the Q.C.A.' giving a conference speech. He also sat on a February 1951 national committee alongside Mary Edgar (founder of Camp Oolahwan), Agnes Mutchler (Junior League Camp) and CCA president Kenneth Murray. His 1953 'A Manual of Operations' article is bylined 'Roy D. Locke, EXECUTIVE SECRETARY: BOYS' CAMPING, MONTREAL Y.M.C.A.' and was still carried in the magazine's cumulative subject index printed in December 1963. SEPARATE, UNVERIFIED LEAD: the 1978 Kamp Kanawana director's report thanks 'the Town of Montreal West and MAYOR ROY LOCKE for the loan of water meters this summer'. Locke moved to the Westmount Branch in September 1954 and was on Metropolitan Staff in 1986, so the name, place and period fit -- but no document links the mayor to the YMCA and the identification is NOT asserted. [CORRECTED 2026-12-23: the identification is now documented by Locke's obituary (f_4935).]",
       "sources": [
         "src_ia_canadian_camping_collection",
         "src_ia_ymca_montreal_fonds_collection"
@@ -39237,7 +39237,7 @@
     },
     {
       "fact_id": "f_2303",
-      "claim": "GEOFF ANDERSON, EARLIER TRACE -- A LEAD, NOT A FINDING. The YMCA of Montreal's 1962 annual report names 'Geoff Anderson' in its 'YMCA International' section, in a passage about a WORLD SERVICE FELLOWSHIP student from SIR GEORGE WILLIAMS UNIVERSITY who 'spent his summer' with a work camp 'at the refugee camp in' LEBANON, noting it was 'the second year that a student from' the university had been placed. THE OCR OF THIS PAGE IS BADLY INTERLEAVED -- columns are scrambled -- so the association of the name with the fellowship is legible but the sentence structure is not. On the most natural reading Anderson was that student, which would place him at Sir George Williams and in Lebanon in summer 1962, six years before he appears running youth work at West Island's North Shore Centre in Pierrefonds. The page needs re-reading from the scan rather than the OCR before anything is asserted.",
+      "claim": "GEOFF ANDERSON, EARLIER TRACE -- A LEAD, NOT A FINDING. The YMCA of Montreal's 1962 annual report names 'Geoff Anderson' in its 'YMCA International' section, in a passage about a WORLD SERVICE FELLOWSHIP student from SIR GEORGE WILLIAMS UNIVERSITY who 'spent his summer' with a work camp 'at the refugee camp in' LEBANON, noting it was 'the second year that a student from' the university had been placed. THE OCR OF THIS PAGE IS BADLY INTERLEAVED -- columns are scrambled -- so the association of the name with the fellowship is legible but the sentence structure is not. On the most natural reading Anderson was that student, which would place him at Sir George Williams and in Lebanon in summer 1962, six years before he appears running youth work at West Island's North Shore Centre in Pierrefonds. The page needs re-reading from the scan rather than the OCR before anything is asserted. [CORRECTED 2026-12-23: the page has been read from its image and the text is plain. Anderson was the student. See f_6249.]",
       "sources": [
         "src_ia_ymca_montreal_annual_reports_collection"
       ],
@@ -39266,7 +39266,7 @@
     },
     {
       "fact_id": "f_2305",
-      "claim": "LEO J. ROBITAILLE RAN THE 1973 SEASON HANDS-ON -- an inference from three documents, stated as such. His Director's Report of 17 August 1973 is written in the first person of someone making operational decisions (recommendations to 'send at least two more people to the Canadian Canoe School', 'have less C.I.T.s in camp', and 'get a doctor... in the infirmary. With Medicare this is quite feasible at no cost to us') and names no on-site director above or below him. Two months later a news release of 26 October 1973 announcing Kanawana's winter season -- 'a lift, three downhill slopes, 20 miles of trails for cross-country skiing and snowshoeing, a club house and a baby-sitting service' -- states that 'INSTRUCTIONAL COURSES WILL BE DIRECTED BY LEO ROBITAILLE', and gives a residential contact number for 'Mrs. Elaine Robitaille'. A HANDOVER IS VISIBLE THE NEXT YEAR: the 1973-74 annual report lists the Camping and Outdoor Education Branch executive as 'T. Potts/L. Robitaille', both men named for the same post. DISAMBIGUATION: Georges Robitaille, president of the ACQ's French section in 1976-77 and a Recreation Canada consultant, appears repeatedly in Canadian Camping in these same years and is a DIFFERENT MAN.",
+      "claim": "LEO J. ROBITAILLE RAN THE 1973 SEASON HANDS-ON -- an inference from three documents, stated as such. His Director's Report of 17 August 1973 is written in the first person of someone making operational decisions (recommendations to 'send at least two more people to the Canadian Canoe School', 'have less C.I.T.s in camp', and 'get a doctor... in the infirmary. With Medicare this is quite feasible at no cost to us') and names no on-site director above or below him. Two months later a news release of 26 October 1973 announcing Kanawana's winter season -- 'a lift, three downhill slopes, 20 miles of trails for cross-country skiing and snowshoeing, a club house and a baby-sitting service' -- states that 'INSTRUCTIONAL COURSES WILL BE DIRECTED BY LEO ROBITAILLE', and gives a residential contact number for 'Mrs. Elaine Robitaille'. A HANDOVER IS VISIBLE THE NEXT YEAR: the 1973-74 annual report lists the Camping and Outdoor Education Branch executive as 'T. Potts/L. Robitaille', both men named for the same post. DISAMBIGUATION: Georges Robitaille, president of the ACQ's French section in 1976-77 and a Recreation Canada consultant, appears repeatedly in Canadian Camping in these same years and is a DIFFERENT MAN. [CORRECTED 2026-12-23: the order of the change is now documented: Robitaille first, then Potts, in 1973-74 (f_6252).]",
       "sources": [
         "src_ia_kanawana_report_1973",
         "src_ia_ymca_montreal_annual_reports_collection",
@@ -103102,7 +103102,7 @@
     },
     {
       "fact_id": "f_5753",
-      "claim": "THE 1968 REPORT'S PERSONNEL TABLE, READ BY COLUMN POSITION, NAMES TWO KANAWANA POSTS AND A THIRD LINE NOBODY CAN PLACE. The YMCA of Montreal's 117th annual report covers the fiscal year ended 31 MAY 1969 -- not a calendar 1968 -- and its personnel section is a two-column table the OCR has reflowed into one stream, headers and names first, role descriptions after. Under TRANSFERS, five names and five moves, read by position: G. ANDERSON, 'Associate Executive, West Island Branch, TO DIRECTOR, KAMP KANAWANA'; E. Giles; R. McKelvie; T. Raynor; and G. TURLEY, 'Beaconsfield Youth Director, West Island Branch, TO ASSISTANT CAMP DIRECTOR, KAMP KANAWANA'. THE POSITIONAL READING IS NOT A GUESS: G. Turley appears independently under West Island in the same report's NEW APPOINTMENTS list as Beaconsfield Youth Program Director, which is exactly what the fifth transfer line says he was transferring from, so the fifth row is confirmed from outside the table and the count matches exactly. The Anderson half is already in people/geoff-anderson.md; THE TURLEY HALF IS NEW -- an assistant camp directorship this index had nothing for in the 1960s, and the West Island branch supplying both halves of the camp's leadership in one year. He is very probably the Gavin Turley the coeducation article has at camp as 'a Sir George Williams student in his first year'; not asserted, initials on one side and a given name on the other. AND ANDERSON'S OWN DATE FITS RATHER THAN CONFLICTS: he writes in the 1969 camp report 'I was appointed Director on February 1st, 1969', which falls inside a fiscal year ending 31 May 1969. A report labelled for a season year covering a fiscal year ending the FOLLOWING May is a dating trap worth remembering; the project's scripts/reread/annual_report_year_ends.py already carries it. THE LINE NOBODY CAN PLACE: 'R. LOCKE - Assistant to the General Secretary' appears in the same reflowed stream, after the retirement entry for F. G. Hubbard and after a sentence recording deaths. IF IT IS AN APPOINTMENT it is the return to the YMCA that Roy Locke's obituary dates to 1969 after fifteen years in business, with a title the obituary does not give; IF IT IS A RETIREMENT it contradicts that obituary outright. The text layer cannot tell, and the next step is to read that page from the scan rather than the OCR, where the columns will be visible.",
+      "claim": "THE 1968 REPORT'S PERSONNEL TABLE, READ BY COLUMN POSITION, NAMES TWO KANAWANA POSTS AND A THIRD LINE NOBODY CAN PLACE. The YMCA of Montreal's 117th annual report covers the fiscal year ended 31 MAY 1969 -- not a calendar 1968 -- and its personnel section is a two-column table the OCR has reflowed into one stream, headers and names first, role descriptions after. Under TRANSFERS, five names and five moves, read by position: G. ANDERSON, 'Associate Executive, West Island Branch, TO DIRECTOR, KAMP KANAWANA'; E. Giles; R. McKelvie; T. Raynor; and G. TURLEY, 'Beaconsfield Youth Director, West Island Branch, TO ASSISTANT CAMP DIRECTOR, KAMP KANAWANA'. THE POSITIONAL READING IS NOT A GUESS: G. Turley appears independently under West Island in the same report's NEW APPOINTMENTS list as Beaconsfield Youth Program Director, which is exactly what the fifth transfer line says he was transferring from, so the fifth row is confirmed from outside the table and the count matches exactly. The Anderson half is already in people/geoff-anderson.md; THE TURLEY HALF IS NEW -- an assistant camp directorship this index had nothing for in the 1960s, and the West Island branch supplying both halves of the camp's leadership in one year. He is very probably the Gavin Turley the coeducation article has at camp as 'a Sir George Williams student in his first year'; not asserted, initials on one side and a given name on the other. AND ANDERSON'S OWN DATE FITS RATHER THAN CONFLICTS: he writes in the 1969 camp report 'I was appointed Director on February 1st, 1969', which falls inside a fiscal year ending 31 May 1969. A report labelled for a season year covering a fiscal year ending the FOLLOWING May is a dating trap worth remembering; the project's scripts/reread/annual_report_year_ends.py already carries it. THE LINE NOBODY CAN PLACE: 'R. LOCKE - Assistant to the General Secretary' appears in the same reflowed stream, after the retirement entry for F. G. Hubbard and after a sentence recording deaths. IF IT IS AN APPOINTMENT it is the return to the YMCA that Roy Locke's obituary dates to 1969 after fifteen years in business, with a title the obituary does not give; IF IT IS A RETIREMENT it contradicts that obituary outright. The text layer cannot tell, and the next step is to read that page from the scan rather than the OCR, where the columns will be visible. [CORRECTED 2026-12-23: the page image settles the Locke line. It is a new appointment (f_6251). The October 1968 newsletter names the West Island man in Beaconsfield as Gavin Turley (f_6195).]",
       "sources": [
         "src_ymf_sgw_ymca_annual_report_1968"
       ],
@@ -111919,6 +111919,80 @@
       "date_ref": "1975",
       "conflicts_with": [],
       "added_version": "12.08",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6249",
+      "claim": "GEOFF ANDERSON IN LEBANON, SUMMER 1962, read from the page image (YMCA of Montreal annual report 1962, p. 19): \"Geoff Anderson, a YMCA Fellowship student, spent his summer working with the International Committee at the refugee camp in Lebanon. This is the second year that a student from Sir George Williams University has been related to such an assignment.\"",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1962"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Geoff Anderson",
+        "Sir George Williams University"
+      ],
+      "date_ref": "1962",
+      "conflicts_with": [],
+      "added_version": "12.09",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6250",
+      "claim": "A Montreal YMCA news release of 1965 on volunteers for refugee work in Jordan, Lebanon and the Gaza Strip names earlier participants: R.D. Sallery (Montreal, 1961), \"J.G. Anderson (North Toronto, now Regina 'Y' Youth Work Secretary)\", N.J. Griggs, M.A. Horn, and \"R.A. Patten (Montreal student Sir George Williams University)\", ending \"who were 1964 volunteers\". The wording does not make clear whether Anderson is one of the 1964 group. Read from the page image. That J.G. Anderson is Geoff Anderson is likely but not stated.",
+      "sources": [
+        "src_ia_news_release_1965"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Geoff Anderson",
+        "Richard Patten",
+        "Robert Sallery"
+      ],
+      "date_ref": "1965",
+      "conflicts_with": [],
+      "added_version": "12.09",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6251",
+      "claim": "R. Locke is listed under NEW APPOINTMENTS, Metropolitan Offices, as \"Assistant to the General Secretary\" in the YMCA of Montreal's 117th annual report, for the year ended 31 May 1969. The same page lists T. Potts as newly appointed Executive Secretary at Westmount, and transfers G. Anderson to Director and G. Turley to Assistant Camp Director, Kamp Kanawana. Read from the page image.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1968"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Roy Locke",
+        "Tom Potts",
+        "Geoff Anderson",
+        "Gavin Turley"
+      ],
+      "date_ref": "1969",
+      "conflicts_with": [],
+      "added_version": "12.09",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6252",
+      "claim": "TOM POTTS MOVED FROM WESTMOUNT TO THE CAMPING BRANCH IN 1973-74. The 1972-73 annual report (year ended 31 May 1973) lists T. Potts at Westmount and L. Robitaille at Camping and Outdoor Education. The 1973-74 report lists G. Turley at Westmount and \"T. Potts/L. Robitaille\" at Camping. Both read from the page images. Derek Walsh, reporting as Kamp Director on summer 1974, credits \"the help and guidance of Tom Potts\".",
+      "sources": [
+        "src_cache_sgw_ymca_annual_report_1972_1973",
+        "src_ymf_sgw_ymca_annual_report_1973_1974",
+        "src_ia_kanawana_report_1974"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Tom Potts",
+        "Leo Robitaille",
+        "Derek Walsh"
+      ],
+      "date_ref": "1973-1974",
+      "conflicts_with": [],
+      "added_version": "12.09",
       "added_by": "ralph_loop"
     }
   ]

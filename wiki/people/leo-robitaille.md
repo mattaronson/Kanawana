@@ -30,10 +30,12 @@ in any of them.
 
 **A handover is visible the following year.** The 1973–74 annual report lists the Camping and Outdoor
 Education Branch executive as "**T. Potts/L. Robitaille**" — both men named for the same post in the
-same year, which is how this run of reports records a change mid-cycle.^2 Tom Potts had been Westmount
-Branch executive since at least 1969, and *The Lookout* separately places a "Tom Potts" at the camp
-for "part of 72."^4 The sequence around 1972–74 is therefore busier than a single name per year, and
-this article does not try to resolve it.
+same year, which is how this run of reports records a change mid-cycle.^2 The order is
+clear from the year before: the 1972–73 report has Robitaille alone at camping and Tom Potts still at
+Westmount, and by 1973–74 G. Turley has Westmount [f_6252]. So Robitaille held the camping post first
+and Potts took it over during 1973–74. Derek Walsh, directing the camp in 1974, credits "the help and
+guidance of Tom Potts". *The Lookout*, writing in 1993, places Potts at the camp for "part of 72",^4
+which nothing from the time supports.
 
 ## How he ended the report
 
@@ -84,7 +86,7 @@ Source: the Montreal YMCA annual reports and news releases.^2 ^3
 ## Open Questions
 
 1. [Important] Did Robitaille run Kanawana **on site** in 1973, or sign its report as the branch executive above an unnamed on-site director? The 1973 report's first-person voice suggests the former, but the camp's structure in 1972–73 was still the two-tier arrangement of the Turner years, and the branch title is the same one Derek Walsh later held while demonstrably running the camp himself. The documents read so far do not settle it.
-2. [Important] Who directed the 1972 season? The only candidate is **Tom Potts**, on a 1993 alumni recollection and one ambiguous branch-table cell. Robitaille held the branch in 1972–73, so if Potts ran the site in 1972 that is another two-tier year.
+2. [Important] Who directed the 1972 season? The only candidate is **Tom Potts**, on a 1993 alumni recollection. The 1972–73 report has Potts running the Westmount branch that year [f_6252], which makes it less likely, though it does not rule out part of a summer.
 3. [Nice-to-have] What became of him after 1976?
 4. [Nice-to-have] The record gives both "Leo" and "Léo" — the French-language news releases use the accent. No preference is documented.
 

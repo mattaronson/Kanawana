@@ -7303,3 +7303,10 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Read:** Canadian Camping, January 1975, p. 75 (image 74 of the archive.org item) and January 1976, p. 82 (image 81).
 **Results:** the 1975 sessions, fees and staff columns for Kanawana and Les Voyageurs de la Verendrye (f_6247, f_6248). The 1976 row matches what the wiki already had.
 **Also tried:** archive.org for the 1962 and 1963 camper recordings P0145-11-0193 and P0145-11-0197 (p_283), by item number only. Not there. They stay with the Concordia letter.
+
+## 2026-12-23 -- Five directors: the pages that needed reading from the scan (p_287)
+
+**Read from page images:** YMCA of Montreal annual reports for 1962 (p. 19), 1968-69 (personnel page), 1972-73 and 1973-74 (branch lists); news release of 1965 on refugee volunteers (2 pp.).
+**Results:** Geoff Anderson was the 1962 Lebanon student (f_6249). R. Locke's 1969 line is an appointment (f_6251). Potts followed Robitaille at the camping branch in 1973-74 (f_6252). R.A. Patten was a 1964 refugee volunteer (f_6250).
+**Already on file:** the Locke obituary (f_4935) had answered the mayor question; the task list had not caught up.
+**Not done:** the claim-by-claim check of the five drafts.
