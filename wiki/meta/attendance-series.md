@@ -50,9 +50,9 @@ Two camps ran in parallel on one leased lake: the Junior Department's boys' camp
 | 1921 | 391 | — | Season **22 June – 27 August**, the longest dated season in the record; peak 212; 812 badges won ⚠️^26 |
 | 1922 | 307 | — | |
 | 1923 | 269 | 934 | **Scored 893/1000 — highest in Canada** in the national Camp Grading Scheme |
-| 1924 | 272 | 906 or 916 ⚠️ | |
+| 1924 | 272 | 906 | The 916 in one sentence of the 1926 report is a slip; see below |
 | 1925 | 275 | 833 | Wet season cut stays short |
-| 1926 | ~278 | 879 | First admission of boys aged 10–11 |
+| 1926 | 269 | 879 | First admission of boys aged 10–11. The branch rows in the 1927 report add to 269; this row read "~278" until 2026-12-23 [f_6228] |
 | 1927 | 329 (+32 staff) | 977 paid | Fee **$8.50/week** — unchanged since at least 1923 |
 | 1928 | 397 | 1,329 | Peak 268; applications refused for lack of space |
 | 1929 | 347 | 1,090 | |
@@ -335,9 +335,9 @@ Eight inconsistencies, carried as flags rather than resolved. In every case the 
 **The first six were re-checked against the OCR on 2026-08-14 and all six are genuine** — the association contradicting itself, not a transcription error on this project's side. The verifying quotations are recorded in the KB. Sampled ordinary figures (1894, 1923, 1939, 1969) also checked clean. The 1949 figure passed the same check and was wrong, because the check was made against the scan's text and not the page [f_6224].
 
 1. **The 289-boy season is dated three different ways.** The FY1919-20 report — audited 10 May 1920 — describes it as happening "during the year," which can only be summer 1919. But the retrospective tables in the 1922-23 and 1924 reports label 289 as **1920**, and the 1921-22 report says "391 boys as compared with 289 in **1921**." Three attributions for one number. *Reading adopted here (inference, not statement):* 289 is summer **1919**, and the retrospective tables shifted the pre-1921 column by a year. The 391 column is anchored — its branch breakdown (16+12+73+130+160) sums exactly to 391.
-2. **1924 boy-weeks: 916 or 906?** The 1926 report says 916; the tabulated series in the 1927 report says 906.
+2. **1924 boy-weeks: 916 or 906?** *Settled 2026-12-23: 906.* The 1926 report says 916 in a sentence on page 14, but its own table on page 15 prints 906 for 1924 and the branch rows add to it. The 1927 report repeats 906 [f_2160].
 3. **1934 boy-weeks: 1,017 or 972?** The 1935 report versus the 1936 report.
-4. **1932 campers: 360 or 385?** The 1933 report gives a branch-by-branch table summing to 360. The 1934 report says 1933's 287 was "a decrease of 98 from 1932," which gives 385.
+4. **1932 campers: 360 or 385?** The 1933 report prints 360 under a branch-by-branch table whose six figures add to 359 [f_6229]. The 1934 report says 1933's 287 was "a decrease of 98 from 1932," which gives 385.
 5. **1965 camper-weeks: 1,200 or 1,182?** The 1965 report versus the 1966-67 report. *(Updated 2026-09-07, and the balance has moved a long way.* **1,182 now has four witnesses and 1,200 has one.** *The figure appears in the 1966-67 report, in the 1969 printing of the ten year summary and in the 1970 printing — and in each of those it is not merely printed but* **reconciles**: 1965's four sections sum to 1,182 exactly, and its eight weekly rows sum to 1,182 exactly. The 1,200 appears once, in the 1965 report itself, and nothing in that report corroborates it. **This is still two documented sources and is not marked resolved here**, per the rule that a documented figure is not overturned by weight of reprinting alone — but it should no longer be read as an even split, and a human closing it has an easy call.)*
 6. **The 1930 arithmetic does not close.** The 1931 report says "1512 boy weeks, an increase of 432 over last year" — but 1929's 1,090 plus 432 is 1,522, not 1,512. Two later reports independently confirm **1,512**, so the error is in the "432."
 
@@ -509,7 +509,7 @@ within three, and only 1963 is off, by ten, in a year whose camper count is itse
 
 Two weeks was the standard stay and got more so, from 68 per cent of campers in 1960 to 75 per cent in
 1970. **What changed underneath is the long stay.** Children at camp for six weeks or more number 42 in
-1960, 38 in 1961, 39 in 1962, 50 in 1963 — and then 22 in 1966, 16 in 1967, 17 in 1970. Total registration
+1960, 43 in 1961, 39 in 1962, 50 in 1963 — and then 22 in 1966, 16 in 1967, 17 in 1970. Total registration
 barely moved across that decade. The child who spent most of the summer at Kanawana was ordinary in 1960
 and nearly extinct by 1970, and nothing else in this project records that happening.
 

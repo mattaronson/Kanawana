@@ -7249,4 +7249,11 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Topic:** documents the first round left out, and facts still marked illegible. **Method:** page images of 20 documents at iiif.archive.org. No web searches.
 **Results:** f_6224 to f_6227 and corrections to 20 facts. The 1949 season had 357 campers, not 557. The headings of the October 1981 camping table are camps, campers, staff and volunteers (p_324 closed). The 1919 memoir is signed T D Patton. Two repairs made earlier to the 1977 staff list were wrong: the names are Kelly Curliss and David Paltiel.
 **Still doubtful:** the 526 campers printed for 1940, the same number as 1939.
-**Not checked:** the reports for 1865 to 1884, 1914, 1915, 1918, 1926, 1927, 1960 and 1961; the 1982 Voyageurs review; the 1941 Otoreke songbook; the 1965 Pathfinder yell; pages 2 to 6 of the Green Triangle of 27 August 1932, seen only in outline.
+**Not checked this time:** see the third round below.
+
+## 2026-12-23 -- Page images, third round
+
+**Topic:** what the second round listed as not checked, and the Kanawana attendance figures for 1916 to 1946. **Method:** page images at iiif.archive.org. No web searches.
+**Results:** f_6228 to f_6231 and corrections to 4 facts. The 1926 season had 269 boys, not about 278. The 1924 boy-weeks are 906. The 1932 branch figures add to 359 under a printed 360. The 1960 and 1961 tables, the 1965 yell and C. Cushing on the 1874 list are confirmed; the 1874 list has Claxton as president and Craig as treasurer.
+**Still doubtful:** 360 or 385 campers in 1932; 1,017 or 972 boy-weeks in 1934; 526 campers in 1940.
+**Not checked:** the reports for 1865 to 1884 other than 1874, and for 1915; the 1941 Otoreke songbook. The camp paragraphs of the 1913 report, and the end of the one in the 1914 report, were missed by the page estimate. The 1982 Voyageurs review was not read from its images; the opening of its cached text is clean.

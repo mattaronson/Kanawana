@@ -1,8 +1,8 @@
 {
-  "version": "12.00",
-  "kb_version": "12.00",
+  "version": "12.01",
+  "kb_version": "12.01",
   "migrated_from": "3.3",
-  "fact_count": 6189,
+  "fact_count": 6193,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -35975,7 +35975,7 @@
     },
     {
       "fact_id": "f_2114",
-      "claim": "The 1965 Pathfinder yell is the only complete Kanawana cheer text recovered from the season-report corpus besides the 1922 brochure cheer. Reconstructed from damaged uppercase OCR: \"Tents, trails, trees and tracks / Paths, paddles, pets and packs / We're the boys with the strongest backs / We're the boys who swing the axe / Here we are, there we are / Tripping men from near and far / Swish, swash, splish, splash / We're at Kamp to have a bash / YEA, PATHFINDERS!\" The article printing it says the yell \"was original to the Pathfinders in 1965, required maximum participation and group effort in order for it to sound really good in the dining hall\", gives the section motto \"one for all and all for one\", and a call-and-response closing. An all-camp \"Kanawana Yell\" existed by 1932.",
+      "claim": "The 1965 Pathfinder yell is the only complete Kanawana cheer text recovered from the season-report corpus besides the 1922 brochure cheer. Reconstructed from damaged uppercase OCR: \"Tents, trails, trees and tracks / Paths, paddles, pets and packs / We're the boys with the strongest backs / We're the boys who swing the axe / Here we are, there we are / Tripping men from near and far / Swish, swash, splish, splash / We're at Kamp to have a bash / YEA, PATHFINDERS!\" The article printing it says the yell \"was original to the Pathfinders in 1965, required maximum participation and group effort in order for it to sound really good in the dining hall\", gives the section motto \"one for all and all for one\", and a call-and-response closing. An all-camp \"Kanawana Yell\" existed by 1932. [CORRECTED 2026-12-23 FROM THE PAGE IMAGE: the wording of the yell is confirmed from page 2 of The Chestnut, 1965, compiled by Tent 1, term 4.]",
       "sources": [
         "src_ia_ymca_montreal_fonds_collection"
       ],
@@ -36774,7 +36774,7 @@
     },
     {
       "fact_id": "f_2160",
-      "claim": "VERIFICATION PASS (p_260) on meta/attendance-series.md: ALL SIX flagged internal inconsistencies confirmed as genuine source-level contradictions, not OCR misreads or transcription errors on this project's side. Confirmed at source: (1) the 1920 report gives \"an attendance of 289 boys\" for a season it describes as during its year, while the 1921-22 report says \"391 boys as compared with 289 in 1921\" and the 1924 report's retrospective series \"269 307 391 289\" places 289 at 1920; (2) the 1926 report's \"916 the previous year\" against the 1927 report's series \"879 833 906 934\"; (3) the 1935 report's \"1017 boy weeks\" against the 1936 report's \"917 compared with 972 a year\"; (4) the 1933 report's 360 against the 1934 report's \"decrease of 98 from 1932\"; (5) \"420 boys enjoyed a total of 1,200 camper-weeks\" (1965) against \"1,323 against 1,182 in 1965\" (1966-67); (6) the 1931 report's \"[1]512 BOY WEEKS, AN INCREASE OF 432 OVER LAST YEAR\" against its own 1,090 for the prior year. The 1918 report's \"splendid increase over last year\" for a season of 168 against the prior 175 is also confirmed verbatim.",
+      "claim": "VERIFICATION PASS (p_260) on meta/attendance-series.md: ALL SIX flagged internal inconsistencies confirmed as genuine source-level contradictions, not OCR misreads or transcription errors on this project's side. Confirmed at source: (1) the 1920 report gives \"an attendance of 289 boys\" for a season it describes as during its year, while the 1921-22 report says \"391 boys as compared with 289 in 1921\" and the 1924 report's retrospective series \"269 307 391 289\" places 289 at 1920; (2) the 1926 report's \"916 the previous year\" against the 1927 report's series \"879 833 906 934\"; (3) the 1935 report's \"1017 boy weeks\" against the 1936 report's \"917 compared with 972 a year\"; (4) the 1933 report's 360 against the 1934 report's \"decrease of 98 from 1932\"; (5) \"420 boys enjoyed a total of 1,200 camper-weeks\" (1965) against \"1,323 against 1,182 in 1965\" (1966-67); (6) the 1931 report's \"[1]512 BOY WEEKS, AN INCREASE OF 432 OVER LAST YEAR\" against its own 1,090 for the prior year. The 1918 report's \"splendid increase over last year\" for a season of 168 against the prior 175 is also confirmed verbatim. [CORRECTED 2026-12-23 FROM THE PAGE IMAGE: on (2), page 15 of the 1926 report itself prints 906 for 1924, and its branch rows add to 906, so the 916 in the sentence on page 14 is the slip. On (4), the six branch figures in the 1933 report add to 359, though 360 is printed. The 98 in the 1934 report is clear.]",
       "sources": [
         "src_ia_ymca_montreal_annual_reports_collection"
       ],
@@ -94117,7 +94117,7 @@
         "Charles Cushing",
         "Kamp Kanawana"
       ],
-      "claim": "MONTREAL'S BOYS' WORK IN 1874 WAS A FRIDAY PRAYER MEETING THAT THE BOYS STARTED THEMSELVES, AND IT WAS ALREADY IN DECLINE. The association's annual report for 1874 -- twenty years before the camp, and a volume this project did not hold until today -- lists among its regular meetings a BOYS' PRAYER MEETING on Friday evenings, and describes it: 'This work commenced with A FEW SCHOOL BOYS, who, by prayer, and earnest work amongst their fellows, in a short time succeeded in frequently gathering AN ATTENDANCE OF 120 AND UPWARDS. There were occasions when the supervision of a responsible representative of the Committee, became needful; but on the whole, a good work was accomplished, and several instances of thorough conversion amongst the lads were evident. This meeting is still held every Friday evening, but THE ATTENDANCE NOW AVERAGES ABOUT 20 TO 25.' SO THE ASSOCIATION'S WORK WITH BOYS BEGAN AS A BOY-RUN THING THAT ADULTS SUPERVISED WHEN THEY HAD TO, peaked above 120, and had fallen to a fifth of that by 1874. THAT SITS DIRECTLY BESIDE f_5249: the association's own 1944 list of firsts claims 'the first organized boys' work in Canada was begun by the Montreal and Toronto Y.M.C.A.'s in 1873', and this is Montreal's report for the very next year describing what that work was. THE OFFICERS, from the same pages: Thomas Craig president, D. A. BUDGE secretary -- twenty years before he is the association's general secretary at the camp's founding -- and a board including C. CUSHING (OCR gives 'OC. CUSHING'), R. G. Brown, Robert Lay, N. R. Mudge, H. Watson, J. M. M. Duff, W. Drysdale, W. Blackley, George Young, R. Henderson, W. Tees, O. C. Edwards, B. Hugman, D. Bentley and S. Caldecott. A CUSHING ON THE MONTREAL BOARD IN 1874 pushes that family's association service back thirteen years before the 1887 Year Book's Charles Cushing as corresponding member for Quebec, and twenty-one before the 1895 Point St. Charles benefactors' list (f_5206). WHICH Cushing is NOT established: the initial is a single letter in a damaged scan and no first name is given. The word 'camp' does not occur anywhere in the report.",
+      "claim": "MONTREAL'S BOYS' WORK IN 1874 WAS A FRIDAY PRAYER MEETING THAT THE BOYS STARTED THEMSELVES, AND IT WAS ALREADY IN DECLINE. The association's annual report for 1874 -- twenty years before the camp, and a volume this project did not hold until today -- lists among its regular meetings a BOYS' PRAYER MEETING on Friday evenings, and describes it: 'This work commenced with A FEW SCHOOL BOYS, who, by prayer, and earnest work amongst their fellows, in a short time succeeded in frequently gathering AN ATTENDANCE OF 120 AND UPWARDS. There were occasions when the supervision of a responsible representative of the Committee, became needful; but on the whole, a good work was accomplished, and several instances of thorough conversion amongst the lads were evident. This meeting is still held every Friday evening, but THE ATTENDANCE NOW AVERAGES ABOUT 20 TO 25.' SO THE ASSOCIATION'S WORK WITH BOYS BEGAN AS A BOY-RUN THING THAT ADULTS SUPERVISED WHEN THEY HAD TO, peaked above 120, and had fallen to a fifth of that by 1874. THAT SITS DIRECTLY BESIDE f_5249: the association's own 1944 list of firsts claims 'the first organized boys' work in Canada was begun by the Montreal and Toronto Y.M.C.A.'s in 1873', and this is Montreal's report for the very next year describing what that work was. THE OFFICERS, from the same pages: Thomas Craig president, D. A. BUDGE secretary -- twenty years before he is the association's general secretary at the camp's founding -- and a board including C. CUSHING (OCR gives 'OC. CUSHING'), R. G. Brown, Robert Lay, N. R. Mudge, H. Watson, J. M. M. Duff, W. Drysdale, W. Blackley, George Young, R. Henderson, W. Tees, O. C. Edwards, B. Hugman, D. Bentley and S. Caldecott. A CUSHING ON THE MONTREAL BOARD IN 1874 pushes that family's association service back thirteen years before the 1887 Year Book's Charles Cushing as corresponding member for Quebec, and twenty-one before the 1895 Point St. Charles benefactors' list (f_5206). WHICH Cushing is NOT established: the initial is a single letter in a damaged scan and no first name is given. The word 'camp' does not occur anywhere in the report. [CORRECTED 2026-12-23 FROM THE PAGE IMAGE: the list is headed 1875 and gives T. James Claxton as president and Thomas Craig as treasurer, not president. The director is plainly printed C. CUSHING.]",
       "sources": [
         "src_ia_sgw_ymca_annual_report_1874"
       ],
@@ -101450,7 +101450,7 @@
     },
     {
       "fact_id": "f_5663",
-      "claim": "HOW LONG CHILDREN ACTUALLY STAYED, 1960-1970, AND THE DISAPPEARANCE OF THE WHOLE-SUMMER CAMPER. The 1970 report's ten year summary carries a STAY IN CAMP block counting children (not weeks) by length of stay. Rows are 1, 2, 3, 4, '5 weeks & up', '6 weeks & up' and '7 weeks & up'. TWO WEEKS WAS OVERWHELMINGLY THE STANDARD STAY and became more so: 369 of 545 campers in 1960 (67.7 per cent), 334 of 488 in 1966, 432 of 572 in 1970 (75.5 per cent). Four weeks was a distant second and shrank in absolute terms as well as in share: 129, then 120, then 106. THE LONG STAYS COLLAPSED. Children staying six weeks or more number 42 in 1960 (16 at '6 & up' plus 26 at '7 & up'), 38 in 1961, 39 in 1962, 50 in 1963, 22 in 1966, 16 in 1967 and 17 in 1970. The child who spent most of the summer at camp was a normal feature of 1960 and close to a curiosity by 1970, in a decade when total registration barely moved. HOW THE COLUMNS WERE PROVED: each year's seven rows are children and must sum to that year's camper count. 1960, 1961, 1966 and 1970 sum EXACTLY; 1968 and 1969 each have one unreadable cell whose value the total then implies (3 and 7); 1962, 1964, 1965 and 1967 are within three. Only 1963 is off, by ten, and 1963 is also the year whose camper count is itself disputed (c_071), so the discrepancy sits with the count and not the table. INDEPENDENT CORROBORATION FOR 1964: the 1964 director's report says in prose 'about two thirds two weeks, 131 four weeks, 12 six, 20 the whole season'. The table's 1964 column gives 364 at two weeks (68.0 per cent of 535), 131 at four, 12 at '5 & up' and 20 at '7 & up' -- four numbers matching a completely separate document. [CORRECTED 2026-12-23 FROM THE PAGE IMAGE: 1968 is 2 campers at one week and 5 at three weeks (576 in all, one short of 577). 1969 is 1 at one week and 7 at seven weeks and up.]",
+      "claim": "HOW LONG CHILDREN ACTUALLY STAYED, 1960-1970, AND THE DISAPPEARANCE OF THE WHOLE-SUMMER CAMPER. The 1970 report's ten year summary carries a STAY IN CAMP block counting children (not weeks) by length of stay. Rows are 1, 2, 3, 4, '5 weeks & up', '6 weeks & up' and '7 weeks & up'. TWO WEEKS WAS OVERWHELMINGLY THE STANDARD STAY and became more so: 369 of 545 campers in 1960 (67.7 per cent), 334 of 488 in 1966, 432 of 572 in 1970 (75.5 per cent). Four weeks was a distant second and shrank in absolute terms as well as in share: 129, then 120, then 106. THE LONG STAYS COLLAPSED. Children staying six weeks or more number 42 in 1960 (16 at '6 & up' plus 26 at '7 & up'), 38 in 1961, 39 in 1962, 50 in 1963, 22 in 1966, 16 in 1967 and 17 in 1970. The child who spent most of the summer at camp was a normal feature of 1960 and close to a curiosity by 1970, in a decade when total registration barely moved. HOW THE COLUMNS WERE PROVED: each year's seven rows are children and must sum to that year's camper count. 1960, 1961, 1966 and 1970 sum EXACTLY; 1968 and 1969 each have one unreadable cell whose value the total then implies (3 and 7); 1962, 1964, 1965 and 1967 are within three. Only 1963 is off, by ten, and 1963 is also the year whose camper count is itself disputed (c_071), so the discrepancy sits with the count and not the table. INDEPENDENT CORROBORATION FOR 1964: the 1964 director's report says in prose 'about two thirds two weeks, 131 four weeks, 12 six, 20 the whole season'. The table's 1964 column gives 364 at two weeks (68.0 per cent of 535), 131 at four, 12 at '5 & up' and 20 at '7 & up' -- four numbers matching a completely separate document. [CORRECTED 2026-12-23 FROM THE PAGE IMAGE: 1968 is 2 campers at one week and 5 at three weeks (576 in all, one short of 577). 1969 is 1 at one week and 7 at seven weeks and up.] [CORRECTED 2026-12-23 FROM THE PAGE IMAGE: children staying six weeks or more in 1961 number 43 (21 and 22), not 38. The 1960 and 1961 annual reports print the same stays as this table for those years.]",
       "sources": [
         "src_ia_kanawana_report_1970"
       ],
@@ -111553,6 +111553,72 @@
       "date_ref": "2013",
       "conflicts_with": [],
       "added_version": "12.00",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6228",
+      "claim": "The 1927 report prints 269 boys at Kanawana in 1926: Westmount 134, Central 88, North 33, Verdun 6, St. Paul 3, Eastern 3 and Mount Royal Avenue 2. The rows add to 269. Boys and leaders together made 995 weeks, 879 of them the boys'. The same page says attendance was larger than in the two preceding years, which its own figures of 275 and 272 contradict.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1927"
+      ],
+      "confidence": "stated",
+      "category": "attendance",
+      "entities": [
+        "Kamp Kanawana"
+      ],
+      "date_ref": "1926",
+      "conflicts_with": [],
+      "added_version": "12.01",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6229",
+      "claim": "The 1933 report registers the boys of the 1932 season by branch as Central 130, Westmount 127, Notre Dame de Grace 37, North 34, Southwestern 23 and Mount Royal 8, and prints a total of 360. The six figures add to 359.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1933"
+      ],
+      "confidence": "stated",
+      "category": "attendance",
+      "entities": [
+        "Kamp Kanawana"
+      ],
+      "date_ref": "1932",
+      "conflicts_with": [],
+      "added_version": "12.01",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6230",
+      "claim": "The 1961 report gives the ages of the 1961 campers: 35 aged 8, 69 aged 9, 99 aged 10, 84 aged 11, 77 aged 12, 68 aged 13, 45 aged 14, 23 aged 15 and 3 aged 16. They add to 503.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1961"
+      ],
+      "confidence": "stated",
+      "category": "attendance",
+      "entities": [
+        "Kamp Kanawana"
+      ],
+      "date_ref": "1961",
+      "conflicts_with": [],
+      "added_version": "12.01",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6231",
+      "claim": "The Green Triangle of 27 August 1932 reports a boat carnival at Kanawana with about a dozen boats. The best floats were Robin Hood and his merry men (tent two, Juvenile), William Tell (tent three, Junior) and Shipwrecked Sailors (tent six, Senior). In a Tuesday night masquerade parade Gerald Edgerley won for best costume, as Captain Kidd. The Thursday council ring closed with the Omaha Tribal Prayer.",
+      "sources": [
+        "src_ymf_the_green_triangle_1932_08_27"
+      ],
+      "confidence": "stated",
+      "category": "traditions",
+      "entities": [
+        "Kamp Kanawana",
+        "The Green Triangle",
+        "Gerald Edgerley"
+      ],
+      "date_ref": "1932-08",
+      "conflicts_with": [],
+      "added_version": "12.01",
       "added_by": "ralph_loop"
     }
   ]

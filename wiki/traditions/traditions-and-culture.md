@@ -29,7 +29,7 @@ The YMCA's Christian character shaped daily routines throughout the camp's early
 YMCA of Montreal's World Service tables list Kanawana as a contributing unit in its own right, on the
 same page as Central, Westmount, Notre Dame de Grace and Lachine.^61 The line runs in the tens of
 dollars through the war (**$47.34** in 1942, **$55.85** in 1943, **$63.36** in 1944, **$79.03** in 1945,
-**$62.14** in 1946), crosses a hundred at the end of the decade (**$154.64** secured in 1948 against a
+**$62.14** in 1946), crosses a hundred at the end of the decade (**$154.64** secured in 1948 against an
 objective of $100), and reaches **$280.40** in 1957 and **$485** in 1958. By 1961 the association set the
 camp no target at all and it turned in **$400** anyway.
 
@@ -486,7 +486,7 @@ The L&V (Lumbermen vs. Voyageurs) Games have been held at Kanawana since 1947, a
 
 ## Camp Publications
 
-- **The Green Triangle**: A camp newsletter published from 1932 to 1940. Only the July 29, 1938 issue has been digitized.^6 ^10
+- **The Green Triangle**: A camp newsletter published from 1932 to 1940. Many issues are now digitized, from the first of 23 July 1932.^6 ^10 ^42 The issue of 27 August 1932 reports a boat carnival of about a dozen boats, with Robin Hood, William Tell and Shipwrecked Sailors the winning floats, and a masquerade parade won by Gerald Edgerley as Captain Kidd [f_6231].
 - **Ka-News**: Revived from the Green Triangle tradition in 1976 and again in 1978–1982.^10
 - **The Gas Bag**: A 1923 "Re-union Number" documenting the 14th season — the earliest surviving camp publication.^7
 - **The Look Out**: A 1994 publication.^10
