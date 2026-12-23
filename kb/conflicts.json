@@ -155,7 +155,9 @@
         "f_0486",
         "f_1502",
         "f_4916",
-        "f_4921"
+        "f_4921",
+        "f_5986",
+        "f_6057"
       ],
       "entity": "Camp Otoreke",
       "attribute": "number_of_islands",
@@ -163,14 +165,14 @@
         "Three islands (QAHN article)",
         "Two islands acquired 1897 (BaladoDiscovery)"
       ],
-      "status": "resolved_editorially",
-      "notes": "Both are secondary sources. The 1897 acquisition date in BaladoDiscovery is new — may represent a formal purchase distinct from the 1894 founding. The f_0017 fact says 'main island plus two others' suggesting three total. The two-vs-three discrepancy may reflect different sources counting the mainland landing differently. Re-checked 2026-07-08: both qahn.org and baladodecouverte.com read directly (previously inaccessible/only search-snippet-extracted); neither page's current text gives a clean, quotable exact island count or 1897 date in the sections surfaced -- QAHN says only 'situated on several islands', BaladoDecouverte's island/1897 claim wasn't found on the specific POI page checked (may be on a different page in the same circuit, or the extraction summarized around it). Still unresolved; not worth further remote-research time without narrowing which exact page/POI the 1897 claim came from. | 2026-09-06: A PRIMARY SOURCE ENTERS, and it fits neither secondary account. The annual report for the year ending 30 April 1902 states: 'On Nov. 26th, 1901, three islands in Lac St. Joseph were sold by public auction, and the Committee purchased a small one adjoining OUR PRESENT ISLAND, for $50' (f_4916). So the association held ONE island before that date -- the report says 'our present island', singular -- and TWO after. That is a dated, priced transaction against two secondary sources neither of which could be quoted cleanly when re-checked in July 2026. It does NOT resolve the conflict: a third island could have been acquired after 1901, and the post-1902 annual reports have not been read for it. The conflict stays resolved_editorially with this datum attached. | 2026-09-06, second primary datum: the 1904 Summer Camp Number says the camp sits on 'a large well-wooded island' and 'The Association also owns SEVERAL islands immediately adjoining' (f_4921). With the 1902 report's single island plus one bought in November 1901, the sequence is one island through 1901, two from that November, and several by 1904. THE HOLDING WAS STILL GROWING, which is the likeliest reason no fixed number can be made to fit: 'three islands' and 'two islands acquired in 1897' may both be true of different dates.",
+      "status": "resolved",
+      "notes": "Both are secondary sources. The 1897 acquisition date in BaladoDiscovery is new — may represent a formal purchase distinct from the 1894 founding. The f_0017 fact says 'main island plus two others' suggesting three total. The two-vs-three discrepancy may reflect different sources counting the mainland landing differently. Re-checked 2026-07-08: both qahn.org and baladodecouverte.com read directly (previously inaccessible/only search-snippet-extracted); neither page's current text gives a clean, quotable exact island count or 1897 date in the sections surfaced -- QAHN says only 'situated on several islands', BaladoDecouverte's island/1897 claim wasn't found on the specific POI page checked (may be on a different page in the same circuit, or the extraction summarized around it). Still unresolved; not worth further remote-research time without narrowing which exact page/POI the 1897 claim came from. | 2026-09-06: A PRIMARY SOURCE ENTERS, and it fits neither secondary account. The annual report for the year ending 30 April 1902 states: 'On Nov. 26th, 1901, three islands in Lac St. Joseph were sold by public auction, and the Committee purchased a small one adjoining OUR PRESENT ISLAND, for $50' (f_4916). So the association held ONE island before that date -- the report says 'our present island', singular -- and TWO after. That is a dated, priced transaction against two secondary sources neither of which could be quoted cleanly when re-checked in July 2026. It does NOT resolve the conflict: a third island could have been acquired after 1901, and the post-1902 annual reports have not been read for it. The conflict stays resolved_editorially with this datum attached. | 2026-09-06, second primary datum: the 1904 Summer Camp Number says the camp sits on 'a large well-wooded island' and 'The Association also owns SEVERAL islands immediately adjoining' (f_4921). With the 1902 report's single island plus one bought in November 1901, the sequence is one island through 1901, two from that November, and several by 1904. THE HOLDING WAS STILL GROWING, which is the likeliest reason no fixed number can be made to fit: 'three islands' and 'two islands acquired in 1897' may both be true of different dates. | 2026-12-23: RESOLVED FROM PRIMARY SOURCES. Two islands bought by spring 1898 (f_5986), a third on 26 November 1901 (f_4916), and \"The Association now owns three Islands\" in 1907 (f_6057). Both secondary counts are right, for different dates.",
       "created_at": "2026-06-24T07:00:00Z",
       "affects_articles": [
         "camp-otoreke"
       ],
       "resolution": "Editorial judgment (2026-07-10, operator-approved pass): \"three islands\" retained as the total count (consistent with this KB's existing \"main island plus two others\" framing); BaladoDiscovery's \"two islands acquired in 1897\" read as a specific, later, formal transaction (two additional islands, supplementing an original island already in informal use since 1894) rather than a competing total-count claim. Editorial call, not new evidence. See wiki/places/camp-otoreke.md.",
-      "resolved_at": "2026-07-10T09:00:00Z"
+      "resolved_at": "2026-12-23"
     },
     {
       "conflict_id": "c_009",
@@ -245,7 +247,9 @@
         "f_1539",
         "f_1160",
         "f_1778",
-        "f_1779"
+        "f_1779",
+        "f_5902",
+        "f_5909"
       ],
       "entity": "Lemuel Cushing Jr.",
       "attribute": "ymca_presidency_dates",
@@ -253,12 +257,13 @@
         "1867-1868",
         "1869-1870"
       ],
-      "status": "likely_resolved",
-      "notes": "1901 primary-source sketch vs later secondary sources. Primary source may be more reliable. Update 2026-07-08: read the 1901 Historical Sketch's full text directly. It gives its own presidents list for the MAIN Montreal YMCA -- 1865-66 David Bentley, 1867-68 Lemuel Cushing, 1869-73 T. James Claxton (f_1778) -- which is internally consistent (no overlap) and supports 1867-68 for the main-organization presidency. The same document separately names 'Lemuel Cushing, jr.' as president of a distinct, short-lived Point St. Charles branch YMCA (f_1779) -- a different office. The 1869-1870 dating (Wikipedia, citing Morgan's 1875 'Canadian Parliamentary Companion') may reflect a later conflation of the branch presidency with the main-organization role, though this isn't fully confirmed without reading Morgan's original 1875 entry directly. Likely resolved in favour of 1867-68 for the main Montreal YMCA presidency; the 1869-70 claim likely refers to the separate Point St. Charles branch.",
+      "status": "resolved",
+      "notes": "1901 primary-source sketch vs later secondary sources. Primary source may be more reliable. Update 2026-07-08: read the 1901 Historical Sketch's full text directly. It gives its own presidents list for the MAIN Montreal YMCA -- 1865-66 David Bentley, 1867-68 Lemuel Cushing, 1869-73 T. James Claxton (f_1778) -- which is internally consistent (no overlap) and supports 1867-68 for the main-organization presidency. The same document separately names 'Lemuel Cushing, jr.' as president of a distinct, short-lived Point St. Charles branch YMCA (f_1779) -- a different office. The 1869-1870 dating (Wikipedia, citing Morgan's 1875 'Canadian Parliamentary Companion') may reflect a later conflation of the branch presidency with the main-organization role, though this isn't fully confirmed without reading Morgan's original 1875 entry directly. Likely resolved in favour of 1867-68 for the main Montreal YMCA presidency; the 1869-70 claim likely refers to the separate Point St. Charles branch. | 2026-12-23: RESOLVED. The association's own report of 5 November 1867 lists Cushing as President for 1868 (f_5902).",
       "created_at": "2026-06-26T00:00:00Z",
       "affects_articles": [
         "cushing-family"
-      ]
+      ],
+      "resolved_at": "2026-12-23"
     },
     {
       "conflict_id": "c_013",
@@ -1162,6 +1167,79 @@
       "raised_by": "auto",
       "status": "open",
       "notes": "HUMAN DECISION POINT. Not resolvable by the standing oral-yields-to-documented directive: the documented object and the oral claim may be about different things, and only the operator can say whether he meant applied corporate branding as distinct from a designer's use of the mark. Two questions settle it: was the Y on the 2019 design put there by the camp's designer or required by head office, and did mugs follow the same branding rule as apparel?"
+    },
+    {
+      "conflict_id": "c_076",
+      "description": "First boys' work in Montreal: 1873 (the association's 1884 report) or 1883 (Ballantyne, 1944).",
+      "fact_ids": [
+        "f_0268",
+        "f_5937"
+      ],
+      "entity": "Montreal YMCA boys' work",
+      "attribute": "start_year",
+      "values": [
+        "1873",
+        "1883"
+      ],
+      "status": "likely_resolved",
+      "notes": "1873 for the first organized work: the 1884 report says so, the association's 1944 publication repeats it, and the 1874 report already describes the boys' meeting. Ballantyne's 1883 says 'first permanent', which is a different claim and has no contemporary support found so far.",
+      "created_at": "2026-12-23"
+    },
+    {
+      "conflict_id": "c_077",
+      "description": "Junior camp of 1900: 45 boys and a $5.05 balance (Junior Camp Committee) or 52 juniors and $7.01 (Permanent Camp Committee).",
+      "fact_ids": [
+        "f_2323",
+        "f_6018",
+        "f_6020"
+      ],
+      "entity": "Junior camp, 1900",
+      "attribute": "attendance",
+      "values": [
+        "45 boys",
+        "52 juniors"
+      ],
+      "status": "open",
+      "notes": "Two reports by the same association. 45 boys and 6 leaders make 51, so 52 may include leaders. Not settled.",
+      "created_at": "2026-12-23"
+    },
+    {
+      "conflict_id": "c_078",
+      "description": "Season of 1902: 210 men and boys (directors) or 72 boys and 116 men, 188 (camp committee), in one report. The Boys' Department section gives 64 boys.",
+      "fact_ids": [
+        "f_0666",
+        "f_6028",
+        "f_6029",
+        "f_6030",
+        "f_6031"
+      ],
+      "entity": "Lac St. Joseph camp, 1902",
+      "attribute": "attendance",
+      "values": [
+        "210",
+        "188"
+      ],
+      "status": "open",
+      "notes": "All three counts are in the report for the year ending 30 April 1903. The 210 may include short visits. Not settled.",
+      "created_at": "2026-12-23"
+    },
+    {
+      "conflict_id": "c_079",
+      "description": "Les Voyageurs, 1959: six trips and 30 boys (1960 brochure) or eight trips and 38 boys (1963 brochure).",
+      "fact_ids": [
+        "f_5482",
+        "f_5017",
+        "f_6118"
+      ],
+      "entity": "Les Voyageurs de la Verendrye, 1959",
+      "attribute": "trips_and_boys",
+      "values": [
+        "6 trips, 30 boys",
+        "8 trips, 38 boys"
+      ],
+      "status": "open",
+      "notes": "Both are association brochures. The 1960 one is closer to the season and prints its roll. Not settled.",
+      "created_at": "2026-12-23"
     }
   ]
 }

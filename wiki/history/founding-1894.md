@@ -1,7 +1,7 @@
 # Camp Kanawana: Founding and Early History (1892-1923)
 
 *Status: E1-reviewed | Sources: 0 (bullet-style source list, not numbered — see below)*
-*Last Updated: 2026-09-07 (what the 1913 reunion menu card actually says)*
+*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
 
 ## Overview
 
@@ -104,7 +104,7 @@ The association's annual report for **1874** — a volume this project did not h
 
 > "This work commenced with **a few school boys**, who, by prayer, and earnest work amongst their fellows, in a short time succeeded in frequently gathering **an attendance of 120 and upwards**. There were occasions when the supervision of a responsible representative of the Committee, became needful; but on the whole, a good work was accomplished… This meeting is still held every Friday evening, but **the attendance now averages about 20 to 25**."
 
-**The association's work with boys began as something the boys ran and adults supervised when they had to**, reached over 120, and had fallen to a fifth of that by 1874. That is the state of Montreal boys' work twenty years before the first camp, and it sits directly beside the claim the association printed in 1944 that "the first organized boys' work in Canada was begun by the Montreal and Toronto Y.M.C.A.'s in **1873**" (see [[history/oldest-camp-question|The Oldest Camp Question]]). This is Montreal's report for the very next year, saying what that work actually was.
+**The association's work with boys began as something the boys ran and adults supervised when they had to**, reached over 120, and had fallen to a fifth of that by 1874. That is the state of Montreal boys' work twenty years before the first camp, and it sits directly beside the claim the association printed in 1944 that "the first organized boys' work in Canada was begun by the Montreal and Toronto Y.M.C.A.'s in **1873**" (see [[history/oldest-camp-question|The Oldest Camp Question]]). This is Montreal's report for the very next year, saying what that work actually was. The association's 1884 report gives the same year: the department "was first organized in Montreal in 1873" [f_5937].
 
 **Two names on the same pages matter here.** The secretary is **D. A. Budge**, twenty years before he is the general secretary at the camp's founding. And the board includes a **C. Cushing** — which pushes that family's service to the association back thirteen years before the 1887 *Year Book* lists Charles Cushing as corresponding member for Quebec, and twenty-one before the Point St. Charles benefactors' list of 1895. *Which Cushing is not established*: the report gives an initial in a damaged scan and no first name, and the surname is not rare. The word "camp" does not occur anywhere in the report.^ar1874
 
@@ -131,6 +131,12 @@ Two YMCA institutional publications confirm — by their silence — that no per
 **The two reports that would cover the 1892 trip are silent too, and they had never been searched for it.** The annual reports for the years ending 30 April 1893 and 30 April 1894 were read in full for "camp", "tent", "outing", "excursion", "St. Joseph", "Howard" and "Agathe". **The 1892-93 report returns nothing on any of them.** The 1893-94 report returns only a militia camp, where "the Association placed a tent with full equipment for reading" — and the word *Jubilee* in its own sense, the YMCA's fiftieth anniversary, which that report celebrates at length and which is presumably why the camp founded that summer took the name.^aa
 
 A trip in the summer of 1892 falls inside the year the 1892-93 report covers, so its absence there is evidence — weak but real — that the trip was not an association activity, or was not one the association reported. It is not proof of anything: these are OCR'd scans, a section can be lost or illegible, and the association plainly did not report everything its members did. It sits **against**, not over, the QAHN account and the Concordia fonds' camper lists and fishing-rights documentation dated 1893. The Cushing family appear in both documents as YMCA officers (Charles, Walter, and P.H. Cushing in 1891-92), but in connection with governance, not camping.^br
+
+## What the reports before 1894 do not say
+
+Twenty-four of the association's annual reports from 1856 to 1894 were read whole on 2026-12-23, and none mentions a boys' summer camp. (The run has gaps, mostly in the early 1870s.) The last of them is the most telling. In May 1894, weeks before the first season, the Physical Department hoped for athletic grounds but regretted that it could not yet state its plans [f_5946]. That fits a first camp in the summer of 1894 that was arranged late.
+
+What they do show is what came before it. The association had tents at militia camps from 1881 [f_5931], and in the summer of 1883 D. A. Budge personally ran its work at Brockville, with 1,500 men under canvas [f_5934]. By-laws put to a vote on 20 November 1888 required the new Boys' Department to appoint an Outing Committee [f_5967]. The Junior Department held two outings and two paper chases in the year to 30 April 1891 [f_5956]. The people, the tents and the habit of taking boys out of the city were all there first.
 
 ## Camp Jubilee at Lake St. Joseph (1894-c.1910)
 

@@ -1,7 +1,7 @@
 # Les Voyageurs de la Vérendrye
 
 *Status: draft | Sources: 20*
-*Last Updated: 2026-09-07 (Harry K. Gordon given a career, from the staff-changes sections nobody had read)*
+*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
 
 ## Overview
 
@@ -79,6 +79,12 @@ raisins, named for the YMCA's Camp Widjiwagan and so an inter-camp borrowing sta
 One passage is worth reading against the November 1975 flotation regulation, set out under "Safety and the tripping ethic" in [[traditions/canoe-trips|Canoe Trips]]: the writer
 argues life preservers "should be done away with except for non-swimmers," being bulky, heavy in
 rain and ignored by the CIP men they met on the water.^1
+
+## The 1963 brochure
+
+The 1963 brochure names W. F. Halliday as Director of Les Voyageurs [f_6119]. Boys had to be 14 to 17 and able to swim at least 150 yards [f_6122]. Ten groups of five were planned for July and August 1963, at $185 and $150 [f_6120]. In an emergency they relied on Canadian International Paper Company bush telephones and Fire Ranger communications [f_6123].
+
+It also gives the first season differently. In 1959, it says, there were eight trips and 38 boys [f_6118], where the 1960 brochure has six trips and thirty boys [f_5482]. The earlier brochure is closer to the event, but nothing found settles it (c_079).
 
 ## Lac Landron, 1963-1968
 

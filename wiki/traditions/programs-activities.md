@@ -1,7 +1,7 @@
 # Programs and Activities at Kanawana
 
 *Status: E1-reviewed | Sources: 0 (bullet-style source list, not numbered — see below)*
-*Last Updated: 2026-09-08 (the 1977 season's machinery: training paid by a workers' board, a named caterer, two doctors)*
+*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
 
 ## Overview
 
@@ -469,9 +469,9 @@ they wanted… Our expenses for this relationship with the Association were also
 completely subsidized by their Association next year**." The camp judged the children's season a success
 and the partnership a mess, in consecutive paragraphs.
 
-Fifty-four years later the YMCAs of Québec's 2024 impact report prints "93 campers in our Companion
-program" beside 782 at Kanawana. **1970, at seven children, is the earliest documented instance of the
-same idea** this project has found. [f_5676]
+**1970, at seven children, is the earliest documented inclusion programme at the camp** that this project
+has found [f_5676]. *Corrected 2026-12-23: this passage compared it with the "93 campers in our Companion program" of
+2024, but those 93 were in the YMCA's day camps, not at Kanawana [f_6166].*
 
 **The horses across four reports, which no single one of them shows.** 1969 is where the programme is
 strongest and the pieces of this have been held separately without the sequence ever being set down.

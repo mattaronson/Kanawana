@@ -1,7 +1,7 @@
 # Thomas Duncan Patton (1865–1944)
 
 *Status: draft | Sources: 18*
-*Last Updated: 2026-09-06 (the 1922 roster has him as Assistant Territorial Secretary)*
+*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
 
 ## Overview
 
@@ -135,14 +135,15 @@ militia rather than summer camping. That reading would also dissolve the oddity 
 out" sitting beside a memoir about a camp broken up on its first day by a drowning: they would simply be
 two different things.
 
-**The phrase is not decided either way**, and it should not be cited as evidence for boys' camping in
+**Settled 2026-12-23: it was not a boys' camp of 1891.** The report was presented on 28 May 1891, before that summer began [f_5957]. Two years earlier the association had written of its work "amongst the volunteers in our Militia Camp" [f_5960], which is the likely meaning. The phrase should not be cited as evidence for boys' camping in
 1890-91. What survives unqualified is the second quotation below, on his departure — and the fact that
 Patton is the association's camp man in three different forms: the militia tent, the Volunteer Camp
 work, and Jones' Island.
 
 **And it dates his departure.** The same report, in the Sunday Morning Bible Class section: "**Early
 last spring, our leader Mr. Patton resigned to enter the Springfield School for training secretaries.**"
-That independently puts him at Springfield from the spring of 1891 — and therefore in place for
+*Corrected 2026-12-23:* the same passage says a successor had already taught the class for eight months, so "last spring" is most likely the spring of **1890**, not 1891 [f_5958].
+Either way it puts Patton at Springfield before the autumn of 1891, in place for
 Naismith's first game that December, which this article had only from the American side.^15
 
 **The next year's report puts him back.** The 41st Annual Report, for 1891-92, prints **T. Duncan
@@ -150,7 +151,7 @@ Patton** in its staff list between the assistant secretary and the physical dire
 **Training Classes** committee for 1892-93 with Budge, Corbett, Ball and **R. L. Charlton**.^16 Read
 against the memoir — "During the vacation period of 1891 **I returned to Montreal** and took out to
 Jones' Island… the first Montreal Boys' Camp" — the sequence the documents and the memoir agree on is:
-Montreal staff to spring 1891, Springfield, back in Montreal for the 1891 vacation period and the Jones'
+Montreal staff to spring 1890 (inferred), Springfield, back in Montreal for the 1891 vacation period and the Jones'
 Island camp, at Springfield again that December for Naismith's first game, and on the Montreal staff and
 board committee through 1892-93. **The Montreal and Springfield records are not competing claims**;
 they are a man moving between a city job and a training school.

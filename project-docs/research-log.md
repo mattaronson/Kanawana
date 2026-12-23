@@ -7230,3 +7230,9 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 
 **Topic:** p_510. **Method:** 75 boards read blind from 5-8x crops by agents and then compared; 14 faint boards read directly with background removal. No web searches.
 **Results:** f_5894 to f_5900. **Still unread:** the wings of Nature Trip 1994, dsc-0684, most of the 2006 J.B.C. 2x6 and the second 1999 CIT board.
+
+## 2026-12-23 -- The last skimmed documents
+
+**Topic:** p_441. **Method:** 178 cached YMCA of Montreal documents (1856 to 2025) read start to end by nine agents in parallel; quotations checked by script, claims read against quotations by the coordinating session. No web searches.
+**Results:** f_5902 to f_6214. No boys' camp in any report before 1894. Attendance for 1897, 1902, 1904, 1905, 1907 and 1908. Three islands by November 1901.
+**Nulls:** the 18 'Pour votre information' bulletins (2000-2004), the 1967-68 campaign bulletins, and the 1963-67 building committee minutes do not mention Kanawana.
