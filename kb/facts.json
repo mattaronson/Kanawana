@@ -1,6 +1,6 @@
 {
-  "version": "12.05",
-  "kb_version": "12.05",
+  "version": "12.06",
+  "kb_version": "12.06",
   "migrated_from": "3.3",
   "fact_count": 6207,
   "facts": [
@@ -27574,7 +27574,7 @@
     },
     {
       "fact_id": "f_1626",
-      "claim": "A canoe paddle visible in the same frame as the 1968 'Councillors Without Portfolio' plaque, titled 'Kamp Kanawana Canoing Krew', names staff Matthew Lella, Sally Watt, Emily Feldman, Jeff Auss, Scott Awlean, Lois Oak, Gary Lawrence, Jack Bowen, Brian Leonard, Bob Berube, Nancy Fletcher, and Sean Pearson (year not visible on this item).",
+      "claim": "A canoe paddle visible in the same frame as the 1968 'Councillors Without Portfolio' plaque, titled 'Kamp Kanawana Canoing Krew', names staff Matthew Lella, Sally Watt, Emily Feldman, Jeff Auss, Scott Awlean, Lois Oak, Gary Lawrence, Jack Bowen, Brian Leonard, Bob Berube, Nancy Fletcher, and Sean Pearson (year not visible on this item). [CORRECTED 2026-12-23 FROM THE IMAGES: this is not a separate paddle. councillors-1968.jpg shows the 1983 canoe staff paddle of f_1646 hanging below the 1968 banner, with its year visible, and this list is a misreading of it. SUPERSEDED BY f_1646. Lois Oak, Jack Bowen, Brian Leonard, Bob Berube, Sean Pearson, Jeff Auss and Scott Awlean are misreadings, not people, and Gary Lawrence reads Cary Lawrence.]",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27583,7 +27583,7 @@
       "entities": [
         "Matthew Lella",
         "Emily Feldman",
-        "Gary Lawrence"
+        "Cary Lawrence"
       ],
       "date_ref": null,
       "conflicts_with": [],
@@ -27805,7 +27805,7 @@
     },
     {
       "fact_id": "f_1639",
-      "claim": "A '2009' junior-counsellors plaque (large cut-out letters 'JC') names Sydney Hassan, Liam Moore, Luisa DesArmas, Ben Beland, Laura Morrison, Chloe Nagels, Emily Morgan, Brittany Ng, Clare Mintzer, Kayla Patton, Guillermo Zamora, Erick Gonzalez, Guim Gonzalez Lleal, and Caroline DeTomasso. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from junior-counsellors-2009.jpg): upper: Sydney Hassoun, Liam Moore, Luisa DesArmas, Ben Beland, Laura Morrison, Chloe Nagels, Emily Morgan, Brittany Ng | lower: Clare Mintzer, Sybil G-Stock, Kayla Patton, Justin J. Pulfer, Evan Hayward, Guillermo Zamora, Erick Gonzalez, Guim Gonzalez Lleal, Alexa Zorins, Caroline Di Tomasso | footer: 5H. READINGS HELD AT REDUCED CONFIDENCE: Evan Hayward; Guim Gonzalez Lleal; Brittany Ng. The text before this marker is the original record and is preserved unchanged. || NAME CORRECTED: 'Sydney Hassan' is SYDNEY HASSOUN, agreeing with the Chopsys 2008 board. (p_292, 2026-08-28.) || RE-READ 2026-12-22 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Justin J. Pulfer' reads Justin 'Jr' Pulfer; 'Evan Hayward' reads Evan Hallward; 'Alexa Zorins' reads Alexa Zarins. Left unchanged but in doubt: Caroline Di Tomasso may read Caroline DeTomasso. STILL UNCERTAIN: Guim Gonzalez Lleal; Brittany Ng; Justin 'Jr' Pulfer.",
+      "claim": "A '2009' junior-counsellors plaque (large cut-out letters 'JC') names Sydney Hassan, Liam Moore, Luisa DesArmas, Ben Beland, Laura Morrison, Chloe Nagels, Emily Morgan, Brittany Ng, Clare Mintzer, Kayla Patton, Guillermo Zamora, Erick Gonzalez, Guim Gonzalez Lleal, and Caroline DeTomasso. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from junior-counsellors-2009.jpg): upper: Sydney Hassoun, Liam Moore, Luisa DesArmas, Ben Beland, Laura Morrison, Chloe Nagels, Emily Morgan, Brittany Ng | lower: Clare Mintzer, Sybil G-Stock, Kayla Patton, Justin J. Pulfer, Evan Hayward, Guillermo Zamora, Erick Gonzalez, Guim Gonzalez Lleal, Alexa Zorins, Caroline Di Tomasso | footer: 5H. READINGS HELD AT REDUCED CONFIDENCE: Evan Hayward; Guim Gonzalez Lleal; Brittany Ng. The text before this marker is the original record and is preserved unchanged. || NAME CORRECTED: 'Sydney Hassan' is SYDNEY HASSOUN, agreeing with the Chopsys 2008 board. (p_292, 2026-08-28.) || RE-READ 2026-12-22 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Justin J. Pulfer' reads Justin 'Jr' Pulfer; 'Evan Hayward' reads Evan Hallward; 'Alexa Zorins' reads Alexa Zarins. Left unchanged but in doubt: Caroline Di Tomasso may read Caroline DeTomasso. STILL UNCERTAIN: Guim Gonzalez Lleal; Brittany Ng; Justin 'Jr' Pulfer. [CORRECTED 2026-12-23 FROM THE IMAGES: the middle word in Justin Pulfer's line is a quoted nickname, not an initial. It reads 'Jr' or 'JT'. The 2008 board has 'JT', which makes that the likelier.]",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27925,7 +27925,7 @@
     },
     {
       "fact_id": "f_1646",
-      "claim": "A canoe-paddle blade titled 'Kamp Kanawana Kanoing Krew — 1983 Canoe Staff' names Matthew Lella, Sally Wafi, Emily Feldman, Jeff Muss, Scott McLeod, Lindsay Kertland, Gary Lawrence, Mark Boghen, Simon Leonard, Shig Shimura, Nancy Sleicher, and Jean Perron. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from kanoing-krew-1983.jpg): staff: Matthew Lella, Sally Waff, Emily Feldman, Jeff Muss, Scott MacLeod, Gary Lawrence, Mark Boghen, Simon Leonard, Shig Shimura, Nancy Fletcher, Jean Perron, Lindsay Kertland. READINGS HELD AT REDUCED CONFIDENCE: Sally Waff -- the fact reads 'Wafi'; the paddle looks like Waff or Watt, and a Sally Watt is a CIT on the 1982 board, which would make Watt the likelier reading; Shig Shimura. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-22 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Sally Waff' reads Sally Watt; 'Gary Lawrence' reads Cary Lawrence. STILL UNCERTAIN: Shig Shimura; Sally Watt; Cary Lawrence.",
+      "claim": "A canoe-paddle blade titled 'Kamp Kanawana Kanoing Krew — 1983 Canoe Staff' names Matthew Lella, Sally Wafi, Emily Feldman, Jeff Muss, Scott McLeod, Lindsay Kertland, Gary Lawrence, Mark Boghen, Simon Leonard, Shig Shimura, Nancy Sleicher, and Jean Perron. || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from kanoing-krew-1983.jpg): staff: Matthew Lella, Sally Waff, Emily Feldman, Jeff Muss, Scott MacLeod, Gary Lawrence, Mark Boghen, Simon Leonard, Shig Shimura, Nancy Fletcher, Jean Perron, Lindsay Kertland. READINGS HELD AT REDUCED CONFIDENCE: Sally Waff -- the fact reads 'Wafi'; the paddle looks like Waff or Watt, and a Sally Watt is a CIT on the 1982 board, which would make Watt the likelier reading; Shig Shimura. The text before this marker is the original record and is preserved unchanged. || RE-READ 2026-12-22 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Sally Waff' reads Sally Watt; 'Gary Lawrence' reads Cary Lawrence. STILL UNCERTAIN: Shig Shimura; Sally Watt; Cary Lawrence. [CORRECTED 2026-12-23 FROM THE IMAGES: checked again. Cary Lawrence is now certain: the first letter matches the C of CANOE on the same paddle.]",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -27936,7 +27936,7 @@
         "Emily Feldman",
         "Jeff Muss",
         "Lindsay Kertland",
-        "Gary Lawrence",
+        "Cary Lawrence",
         "Jean Perron"
       ],
       "date_ref": "1983",
@@ -87921,7 +87921,7 @@
         "CIT programme",
         "LIT programme"
       ],
-      "claim": "COHORT PERSISTENCE RE-COUNTED DIRECTLY FROM THE PLAQUE INDEX, 2026-09-06, rather than repeated from earlier facts. (1) The 'CITS 95' board carries 31 painted entries, of which 29 are CITs and two are the cohort's directors. TWELVE OF THE 29 stand on the 'Kanawana Staff 97' board two summers later, which itself carries 76 names -- so about two-fifths of one CIT cohort was on staff within two years, and they made up about a sixth of that staff. (2) The 'We Shower Tent' board of second session 2000 carries ten entries: eight campers and two staff, a counsellor and a tripper. ALL EIGHT CAMPERS appear on a later board -- 2001, 2002, 2003 or 2006 -- which is the whole tent, not most of it. (3) SEVEN of the 24 Leaders in Training of 2008 are Junior Counsellors together on the 2009 board of 18. The seventh was invisible to the index until 2026-09-06: the 2008 board paints \"Justin 'JT' Pulfer\" and the 2009 board \"Justin J. Pulfer\", and the index normaliser strips a quoted nickname but keeps a middle initial, so one person sat in two rows. Merged in scripts/plaque/build_index.py on the same-name, consecutive-year, same-step grounds the alias list exists for; distinct names 1,475 to 1,474 and traced people 160 to 161. THE METHOD IS WORTH KEEPING: f_2340 said seven and the index could show six, so the knowledge base tested the index rather than only consuming it.",
+      "claim": "COHORT PERSISTENCE RE-COUNTED DIRECTLY FROM THE PLAQUE INDEX, 2026-09-06, rather than repeated from earlier facts. (1) The 'CITS 95' board carries 31 painted entries, of which 29 are CITs and two are the cohort's directors. TWELVE OF THE 29 stand on the 'Kanawana Staff 97' board two summers later, which itself carries 76 names -- so about two-fifths of one CIT cohort was on staff within two years, and they made up about a sixth of that staff. (2) The 'We Shower Tent' board of second session 2000 carries ten entries: eight campers and two staff, a counsellor and a tripper. ALL EIGHT CAMPERS appear on a later board -- 2001, 2002, 2003 or 2006 -- which is the whole tent, not most of it. (3) SEVEN of the 24 Leaders in Training of 2008 are Junior Counsellors together on the 2009 board of 18. The seventh was invisible to the index until 2026-09-06: the 2008 board paints \"Justin 'JT' Pulfer\" and the 2009 board \"Justin J. Pulfer\", and the index normaliser strips a quoted nickname but keeps a middle initial, so one person sat in two rows. Merged in scripts/plaque/build_index.py on the same-name, consecutive-year, same-step grounds the alias list exists for; distinct names 1,475 to 1,474 and traced people 160 to 161. THE METHOD IS WORTH KEEPING: f_2340 said seven and the index could show six, so the knowledge base tested the index rather than only consuming it. [CORRECTED 2026-12-23 FROM THE IMAGES: the 2009 board does not paint 'Justin J. Pulfer'. It paints a quoted nickname, 'Jr' or 'JT'; the initial was a transcription error. The count of seven stands.]",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
