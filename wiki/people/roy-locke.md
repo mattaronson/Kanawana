@@ -107,15 +107,14 @@ Obituary Record* runs:^14
 > was a director of Camp Kanawana**, a children's camp in the Laurentians. He is survived by his wife,
 > **Patricia, née Binns**, daughter **Vicky Chantler** and three grandchildren. (MG 20 and 21 Sep [1991])"
 
-**The section below this one was written to say that the mayor of Montreal West and the Kanawana camp
-chief were probably the same man and that no document joined them.** One does. The obituary gives both
+**This article once said that the mayor of Montreal West and the Kanawana camp chief were probably the
+same man and that no document joined them.** One does. The obituary gives both
 in a single entry, and the middle initial matches: the camp's records say "Roy D. Locke", and the
-obituary says Roy **Douglas** Locke. The section is kept as written, because the reasoning that declined
-the identification was right to decline it on what was then available.
+obituary says Roy **Douglas** Locke.
 
 Two more things fall into place. The 1986 Metropolitan Staff roster listing him as **Director, Funding
 Development** is the end of the YMCA return the obituary dates "until 1986". And the 1978 director's
-report thanking "the Town of Montreal West and **Mayor Roy Locke**" for the loan of water meters falls
+report thanking "the Town of Montreal West and **Mayor Roy Locke**" for the loan of water meters^12 falls
 inside a mayoralty of twelve years within a commission service of 1973–1989 — so the camp borrowed its
 water meters from its own former camp chief.
 
@@ -126,38 +125,13 @@ obituary compresses fifteen years into a phrase. Both are documented; neither is
 gap in the reconstruction falls exactly there — the clause between "in Toronto" and "business from 1954
 to 1969" was not recovered, and it is the clause that would cover his Montreal years, Kanawana included.
 
-**And the 1969 return may be in the association's own report, under a heading the scan has scrambled.**
-The 117th annual report, for the fiscal year ended **31 May 1969**, carries a personnel section in two
-columns that the OCR has reflowed into one. Among its lines: "**R. Locke - Assistant to the General
-Secretary.**"^17
-
-*The trouble is which list it belongs to.* The section runs NEW APPOINTMENTS, TRANSFERS, RESIGNATIONS,
-RETIREMENT, and the reflow puts this line after the retirement entry for F. G. Hubbard and after a
-sentence recording deaths. **If it is an appointment, it is the obituary's "returned to the YMCA" in
-1969, dated to a fiscal year ending 31 May 1969 and given a title the obituary does not name** — the
-obituary calls the return post "director of financial development", which is what the 1986 Metropolitan
-Staff roster has him as, seventeen years later. **If it is a retirement, it contradicts the obituary
-outright.** Nothing in the OCR settles it and neither reading is preferred here. **The next step is
-small and specific: read the personnel page of that report from the scan rather than the text layer**,
-where the two columns will be visible and the heading will be unambiguous.
+**The 1969 return is in the association's own report.** The 117th annual report, for the year ended 31 May 1969, lists "**R. Locke - Assistant to the General Secretary**" under New Appointments [f_6251].^17 That matches the obituary's return to the YMCA in 1969, and gives the first post. The text scan had run the page's two columns together, so this article could not tell an appointment from a retirement until the page image was read.
 
 *How this was read.* The volume is lending-restricted on the Internet Archive and cannot be opened from
 here. The entry was assembled from about a dozen overlapping phrase queries against Open Library's
 search-inside endpoint, which returns snippets from restricted books; the method and its limits are at
 [f_4933], and the reconstruction with its queries is cached.^14 The underlying obituary — the *Montreal
 Gazette* of 20 and 21 September 1991 — has not been read, and would carry more.
-
-## A Possible Later Life
-
-The 1978 Kamp Kanawana director's report thanks, among its donors and lenders, "**the Town of Montreal
-West and Mayor Roy Locke** for the loan of water meters this summer."^12 A Roy Locke was therefore
-mayor of Montreal West in 1978, and Locke had moved to the Westmount Branch in September 1954 and was
-still on Metropolitan Staff in 1986 — a man of the same name, in the same small cluster of west-end
-municipalities, in the right years.
-
-**This is not asserted as the same person.** No document links the mayor to the YMCA, and "Roy Locke"
-is not a rare enough name to carry the identification on its own. It is recorded because it is a
-concrete, checkable lead: Montreal West's own council records would settle it in one query.
 
 ## The Quebec Camping Association, and the Manual
 
@@ -170,9 +144,9 @@ That is the direct ancestor of the **Camp Plant Manual** the 1965 annual report 
 ## Open Questions
 
 1. [Important] Did Locke direct Kanawana on site for every season 1948–1954, or only some of them? The 1951 history's "since that time" covers 1947–51; 1952–54 rests on his holding the camping portfolio, which is not the same claim. The camp's own season reports for those years do not survive in the digitized set.
-2. [Important, narrowed 2026-08-25] What does the "D." stand for, and what are his birth and death dates? He appears as "Roy Locke," "Roy N. Locke" (one 1950 Camp Perrot reference, probably an OCR slip) and "R. D. Locke" across the record. *Canadian Camping* of April 1952 gives "**Roy D. Locke** director of Y.M.C. Kamp Kanawana," which settles the middle initial as **D** and makes the 1950 "N." a transcription error.^4
-3. [Nice-to-have] What did he do between leaving the camping portfolio in 1954 and reappearing as Camping Branch executive secretary in 1970? Westmount Branch from September 1954 is the only documented step.
-4. [Nice-to-have] Locke's career brackets almost the whole postwar period at Kanawana. Did he leave any written account of it? A man who ran the camp in 1947 and was still on staff in 1986 is the single best oral-history subject this project could have identified — if he or his family can be traced.
+2. **[ANSWERED: Douglas; born Toronto about 1920, died Montreal West 19 September 1991.^14]** What does the "D." stand for, and what are his birth and death dates? He appears as "Roy Locke," "Roy N. Locke" (one 1950 Camp Perrot reference, probably an OCR slip) and "R. D. Locke" across the record. *Canadian Camping* of April 1952 gives "**Roy D. Locke** director of Y.M.C. Kamp Kanawana," which settles the middle initial as **D** and makes the 1950 "N." a transcription error.^4
+3. [Nice-to-have] What did he do between leaving the camping portfolio in 1954 and reappearing as Camping Branch executive secretary in 1970? **[Largely answered: in business until 1969, by the obituary,^14 then Assistant to the General Secretary [f_6251].]** What the business was is not recorded.
+4. [Nice-to-have] Locke's career brackets almost the whole postwar period at Kanawana. Did he leave any written account of it? A man who ran the camp in 1947 and was still on staff in 1986 would have been the best oral-history subject for the period. Locke died in 1991, so the question is now one for the family.
 
 ## Related Articles
 

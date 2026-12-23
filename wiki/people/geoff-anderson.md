@@ -1,7 +1,7 @@
 # Geoff Anderson
 
-*Status: draft | Sources: 4*
-*Last Updated: 2026-08-14*
+*Status: draft | Sources: 5*
+*Last Updated: 2026-12-23*
 
 ## Overview
 
@@ -17,20 +17,13 @@ He signs that report "Geoff Anderson, Director," and a May 1969 Montreal YMCA ne
 
 The report itself is unusual in tone. Anderson opens by warning the reader what kind of document it is: "Any report which has as its major pre-occupation giving recommendations has, of necessity, to focus on items needing improvements. Thus a report may appear to be negative. This is not my objective, many positive things happened at camp and should not be forgotten."^1 It is also the report that records **a camper drowning that summer** — the only known camper fatality in the camp's documented history. See [[history/postwar-gap|The Postwar Gap]].
 
-## An Earlier Trace: Lebanon, c. 1962
+## Lebanon, 1962
 
-A corpus sweep on 2026-08-25 found him seven years before the West Island posting, in the *YMCA
-International* section of the 1962 annual report. The OCR of that page is badly scrambled — columns
-have been interleaved — so it is quoted here only as far as it can be trusted: it names "**Geoff
-Anderson**" in a passage about a **World Service Fellowship student** from **Sir George Williams
-University** who "**spent his summer**" with a work camp "**at the refugee camp in**" **Lebanon**,
-noting it was "the second year that a student from" the university had been so placed.^4
+In 1962 Geoff Anderson was a student at Sir George Williams University on a YMCA fellowship. The 1962 annual report says: "**Geoff Anderson, a YMCA Fellowship student, spent his summer working with the International Committee at the refugee camp in Lebanon.** This is the second year that a student from Sir George Williams University has been related to such an assignment" [f_6249].^4 The same report says fellowship students worked part-time for the association while preparing for a YMCA career.^4
 
-The association of the name with the fellowship is legible; the exact sentence structure is not. On
-the most natural reading Anderson was that student — which would make him a Sir George Williams
-undergraduate placed at a Palestinian refugee camp in Lebanon in the summer of 1962, six years before
-he turns up running youth work in Pierrefonds. **This is a lead, not a finding**, and it is recorded
-that way: the page needs re-reading from the scan rather than the OCR before anything is asserted.
+A 1965 news release about the same refugee work names "**J.G. Anderson** (North Toronto, now Regina 'Y' Youth Work Secretary)" among the earlier volunteers [f_6250].^5 This is probably Geoff Anderson, which would give a home in Toronto and a first post in Regina before the West Island job of 1967. The release gives only initials, so the match is not certain.
+
+This article used to call the Lebanon summer a lead rather than a finding, because the text scan had scrambled the sentence. The page itself is clear.
 
 ## Before and After
 
@@ -43,7 +36,7 @@ He left within the year. A French-language news release of **28 November 1969** 
 ## Open Questions
 
 1. [Important] Why was the directorship a single season? Anderson describes the job outgrowing its half-time budget within two months, and the summer included a camper's death. Neither is stated as a reason for his departure, and the documents do not connect them.
-2. [Important] What became of him in Toronto? The November 1969 release gives a destination and nothing else. He is the most traceable of the newly-recovered directors — a named YMCA professional with a documented move to a named city in a known year.
+2. [Important] What became of him in Toronto? The November 1969 release gives a destination and nothing else. If the J.G. Anderson of the 1965 release is the same person, Toronto was home. He is the most traceable of the newly-recovered directors — a named YMCA professional with a documented move to a named city in a known year.
 3. [Nice-to-have] Is "Geoff" or "Jeff" correct? Every contemporaneous Montreal document uses **Geoff**; only the 1993 alumni recollection uses Jeff. The contemporaneous spelling is followed here.
 4. [Nice-to-have] Who was the camper who drowned in the summer of 1969, and what happened? Recorded in Anderson's own report without a name, date or circumstance. Handled as its own research priority, with care.
 
@@ -59,7 +52,8 @@ He left within the year. A French-language news release of **28 November 1969** 
 1. *Kamp Kanawana Annual Report 1969*, YMCA of Montreal (Internet Archive) — signed "Geoff Anderson, Director" [src_ia_kanawana_report_1969].
 2. YMCA of Montreal Annual Reports 1967 (appointment to West Island Branch) and 1968 (transfer to Director, Kamp Kanawana) [src_ia_ymca_montreal_annual_reports_collection].
 3. Montreal YMCA news releases of 13 May 1969 and 28 November 1969, and a 1968 branch newsletter, in the Concordia-digitized fonds [src_ia_ymca_montreal_fonds_collection]; the "Jeff Anderson" variant from *The Lookout* Vol. 1 No. 3, autumn 1993 [src_ia_the_lookout_1993].
-4. YMCA of Montreal Annual Report 1962, "YMCA International" section [src_ia_ymca_montreal_annual_reports_collection]. **OCR badly interleaved on this page**; see the caution in the text above.
+4. YMCA of Montreal Annual Report 1962, "World Service", p. 19 [src_ymf_sgw_ymca_annual_report_1962]. Read from the page image 2026-12-23.
+5. Montreal YMCA news release, 1965, on the International Cooperation Year volunteers [src_ia_news_release_1965]. Read from the page image 2026-12-23.
 
 ## Research Notes
 
