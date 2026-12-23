@@ -66,7 +66,7 @@ Two camps ran in parallel on one leased lake: the Junior Department's boys' camp
 | 1937 | 407 | 1,442 | Registration refused for July periods |
 | 1938 | 364 | 1,315 | 29th season. *A different measure from the same year:* the CBM broadcast script of 10 November recalls twelve-year-old Sandy Spence singing on a Sunday at camp "to **over 250 campers and visitors**" — a single service, campers and visitors counted together, not a season total [f_5002] |
 | 1939 | 526 | 1,477 | **133 "Old Country" boys** in five touring groups |
-| 1940 | — | 1,438 | Four-week scarlet fever quarantine |
+| 1940 | 526 *(as printed, doubtful)* | 1,438 | Four-week scarlet fever quarantine. The camper count is the same as 1939's and may have been carried over [f_6225] |
 | 1941 | 322 | 1,266 | |
 | 1942 | 319 | 1,330 | |
 | 1943 | 368 | 1,343 | Wartime guests from England, Scotland, France, Poland |
@@ -75,7 +75,7 @@ Two camps ran in parallel on one leased lake: the Junior Department's boys' camp
 | 1946 | 302 | 1,150 | Polio year — see the note below |
 | 1947 | 320 | 1,394 | |
 | 1948 | 328 | 1,327 | 585 parents' visits |
-| 1949 | 557 | 1,464 | 57 personnel; **1,210 Sunday chapel attendances** |
+| 1949 | 357 | 1,464 | 57 personnel; **1,210 Sunday chapel attendances**. Until 2026-12-23 this row read 557, a scan error; the 1950 report prints 357 twice [f_6224] |
 
 **On the 1954 "average stay of 5.5 weeks."** The report prints it; this table does not adopt it. An eight-week season with 446 boys averaging 5.5 weeks would be about 2,450 camper-weeks, half again more than any figure in this series for the period, and the 1953 report gives three and a half weeks for a comparable season. These scans render 3 as 5 elsewhere. The figure is recorded as printed and flagged, not corrected — a suspicion is not a reading.^14
 
@@ -332,7 +332,7 @@ looks like a data point and is not is worse than the gap it fills.*
 
 Eight inconsistencies, carried as flags rather than resolved. In every case the conflict is between the association's own documents.^1
 
-**The first six were re-checked against the OCR on 2026-08-14 and all six are genuine** — the association contradicting itself, not a transcription error on this project's side. The verifying quotations are recorded in the KB. Sampled ordinary figures (1894, 1923, 1939, 1949, 1969) also checked clean.
+**The first six were re-checked against the OCR on 2026-08-14 and all six are genuine** — the association contradicting itself, not a transcription error on this project's side. The verifying quotations are recorded in the KB. Sampled ordinary figures (1894, 1923, 1939, 1969) also checked clean. The 1949 figure passed the same check and was wrong, because the check was made against the scan's text and not the page [f_6224].
 
 1. **The 289-boy season is dated three different ways.** The FY1919-20 report — audited 10 May 1920 — describes it as happening "during the year," which can only be summer 1919. But the retrospective tables in the 1922-23 and 1924 reports label 289 as **1920**, and the 1921-22 report says "391 boys as compared with 289 in **1921**." Three attributions for one number. *Reading adopted here (inference, not statement):* 289 is summer **1919**, and the retrospective tables shifted the pre-1921 column by a year. The 391 column is anchored — its branch breakdown (16+12+73+130+160) sums exactly to 391.
 2. **1924 boy-weeks: 916 or 906?** The 1926 report says 916; the tabulated series in the 1927 report says 906.
@@ -701,9 +701,8 @@ summer inside it is 1946.
 
 The rows for those years are entered on that basis and are right. The check that established it: the
 1945 report gives "Kanawana for boys 400," which is the row above for **1944**; the 1947 report
-gives 302, which is the row for **1946**; and the 1946 report, whose summer is 1945, reads "52h" in
-a scan that renders 4 as *h* throughout ("31,8h5" for 31,845) and confuses 3 with 5 — so 324,
-which is the row for 1945.^13
+gives 302, which is the row for **1946**; and the 1946 report, whose summer is 1945, prints 324 on
+the page, which is the row for 1945.^13
 
 The note is here because the offset is a trap for the next person who greps a report for a number,
 and because it decided something outside this article: [[site/camp-thunderbird|Camp Thunderbird]]

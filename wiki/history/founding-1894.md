@@ -59,9 +59,9 @@ Montreal, was used once, for one day, in 1891, and abandoned. It is not Lake Sai
 Saint-Sauveur; it belongs to no site this wiki currently documents.
 
 *Note on the source: the memoir is an August 1919 "Brief Autobiographical Sketch of Association
-Career" whose signature is illegible in the surviving OCR, and which this wiki carried as anonymous
+Career" whose signature the machine-read text lost, and which this wiki carried as anonymous
 until 2026-08-25. **The author is [[people/t-duncan-patton|T. Duncan Patton]]** — identified from
-inside the document ("Mrs. Patton and I") and confirmed against the 1892 committee roster, which names
+inside the document ("Mrs. Patton and I"), signed "T D Patton" on its last page, and confirmed against the 1892 committee roster, which names
 him. He is therefore not a distant compiler but **one of the five men appointed to plan the camp**,
 writing twenty-eight years later about a camp he himself led. See his article for the full career.*
 

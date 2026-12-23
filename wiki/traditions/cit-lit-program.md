@@ -210,10 +210,9 @@ d'acquérir des nouvelles aptitudes et une expérience de travail précieuse."^1
 association's programmes as a boy leaving money so that others could take the leadership one. It is the first
 endowed source this article holds for CIT places specifically.
 
-*The English edition of the same report cannot be read here at all.* Its scan gives "ling donorand / . Having
-benefited / Ridley wanted to give / ential of disadvantaged / he opportunity to acquire / y participating in /
-ing program." Every noun phrase is cut at the left margin. The French edition is not a duplicate of it; it is
-the only legible print. [f_5784]
+The English edition words it this way: "His bequest will give youth in need the opportunity to acquire new
+skills and invaluable work experience by participating in **Camp YMCA Kanawana's Counsellor-in-Training
+program**." [f_5784]
 
 **He is very probably a man this wiki already had.** The 1996 annual report names **William Ridley**, with
 Suzanne Aboud, as organiser of the Heritage Club's thirteenth annual banquet, and both as former recipients of
@@ -300,7 +299,7 @@ experience, which is the clearest statement this article has of what the program
 14. Derek Walsh, *Ka-News '78*, staff bulletin of 28 April 1978 [src_ymf_ka_news_1978_04_28]. Kanawana's own pre-season mailing to staff, cached at `sources/cache/ymca-montreal-fonds/ka-news-1978-04-28.txt`.
 15. Camp YMCA Kanawana, "Applying for a Leadership Program" and "Summer Camp Jobs" [src_ymcaq_kanawana_jobs_intl_leadership_2026], under `ymcaquebec.org/en/summer-camp-kanawana/`. Read 2026-09-07; cached with two sibling pages at `sources/cache/web-pages/ymcaquebec-kanawana-jobs-international-leadership-2026.txt`, one header line per page giving its own URL. See [f_5616].
 16. Kamp Kanawana's own annual report for **1969** [src_ia_kanawana_report_1969], its COUNSELLOR-IN-TRAINING recommendations; with CIT cohort sizes for **1975**, **1976** and **1977** from the acknowledgement sections of those years' directors' reports [src_ia_kanawana_report_1975, src_ia_kanawana_directors_report_1976, src_ia_kanawana_report_1977]. All cached in `sources/cache/ymca-montreal-fonds/`; read 2026-09-07 under `p_491`. See [f_5694] and [f_5659].
-17. The YMCAs of Québec, community report **2013**, French edition [src_ymf_sgw_ymca_community_report_2013_fr], the "Au revoir monsieur Ridley !" notice, with the English edition [src_ymf_sgw_ymca_community_report_2013] checked and found illegible at that passage; and the YMCA of Montreal annual report **1996** [src_cache_sgw_ymca_annual_report_1996] for William Ridley at the Heritage Club banquet. Read 2026-09-08 under p_487, reached through the French-edition triage. See [f_5784].
+17. The YMCAs of Québec, community report **2013**, French edition [src_ymf_sgw_ymca_community_report_2013_fr], the "Au revoir monsieur Ridley !" notice, with the English edition [src_ymf_sgw_ymca_community_report_2013] p. 11, read from the page image; and the YMCA of Montreal annual report **1996** [src_cache_sgw_ymca_annual_report_1996] for William Ridley at the Heritage Club banquet. Read 2026-09-08 under p_487, reached through the French-edition triage. See [f_5784].
 18. The YMCAs of Québec, community report **2015**, English and French editions [src_ymf_sgw_ymca_community_report_2015, src_ymf_sgw_ymca_community_report_2015_fr], the short-profile run. Read 2026-09-08 under p_487. See [f_5785].
 19. *Kamp Kanawana Director's Report 1977* [src_ia_kanawana_report_1977], its COUNSELLOR-IN-TRAINING PROGRAM section in full, with the staff list read alongside it for Kerr's title. Cached at `sources/cache/ymca-montreal-fonds/1977-kamp-kanawana-directors-report.txt`; read 2026-09-08 under `p_441`, working the document's own heading list. See [f_5821] and [f_5818].
 

@@ -41,6 +41,9 @@ its chapel collections went to the World Service Fund; no Kanawana document read
 Kanawana, so reading these figures as the campers' Sunday collections is an assumption and is left as
 one here.^61 [f_5710]
 
+**Three tables checked on the page, 2026-12-23.** Kanawana's World Service line was $154.64 in 1948, $94.65 in 1949
+and $165 in 1955, against objectives of $100, $100 and $165 [f_5710].
+
 **The 1947 figure, from the page.** The 1947 report prints **Kamp Kanawana $67.78**, Camp Otoreke $209.89 and
 **Camp Perrot $26.03** in a column of thirteen units.^61 [f_5711] *(Corrected 2026-12-23. The scan read $671.79
 for Kanawana and lost Perrot; this article worked out $71.79 and $21.83 by addition, and both were wrong. The

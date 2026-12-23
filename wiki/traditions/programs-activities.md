@@ -902,10 +902,11 @@ counsellors at $75), transportation $20 and hardware $5. The programme therefore
 over four hundred dollars on a budget of four hundred — a detail worth holding beside the recurring
 question of why Kanawana's smaller programmes survived or did not.
 
-**The equipment came from three places**, and the report tabulates them: Les Voyageurs supplied the
-tents, flys, nesting pots, first aid kits, saws, ten canoes and sixteen lifejackets from the
-waterfront; **Hike & Trip**, a Montreal outfitter, supplied tarps, packs, compasses and maps; a local
-hardware store supplied rope, candles, nails and two Kurley Kates. So a Kanawana programme in 1973 was
+**The equipment came from three places**, and the report tabulates them: **Hike & Trip** supplied the
+ten canoes, tarps, packs, maps and six compasses, with sixteen lifejackets from the waterfront; Les
+Voyageurs supplied two nine-man tents, flys, nesting pots, first aid kits and bow saws; a local hardware
+store supplied rope, candles, nails and two Kurley Kates [f_5478]. Hike & Trip is the name of the camp's own
+tripping department in the 1976 and 1977 reports, and is probably that here. So a Kanawana programme in 1973 was
 outfitted partly out of the Voyageurs' own stores, which is a concrete instance of the overlap
 [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]] traces from the other side.
 
@@ -931,7 +932,7 @@ r_0007, review 2061-01-01. The aggregate is given above; this is the roster itse
 | John Duff | W-II | 14 |
 | François Durivage | W-I | 13 |
 | David Hart | W-I | 14 |
-| Kevin Gibb | W-I | [age illegible in the scan] |
+| Kevin Gibb | W-I | 14 |
 | André Masson | W-II | 13 |
 | John Payne | W-I | 14 |
 | Scott Turner | W-II | 12 |

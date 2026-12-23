@@ -7242,4 +7242,11 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Topic:** figures and names the cached text marked as damaged or illegible. **Method:** the page images of about 30 YMCA of Montreal documents, read at iiif.archive.org. No web searches.
 **Results:** f_6216 to f_6223 and corrections to 60 facts. Largest changes: the 1958 camper count is 538; the returnee row for 1963 to 1966 was a year out; the 1964 to 1970 religion columns, the 1960 to 1970 ages and the 1965 to 1969 home districts are now recorded; the camp's 2010 share of financial assistance is 15.14 per cent, not 3.24; Fowle is named as the government photographer.
 **Not lost to the scan:** the 1935 council fire list and the August 1935 shield winners were left unfinished by the typist.
-**Not checked this time:** the reports for 1865 to 1884, 1914, 1915, 1918, 1960 and 1961; the Green Triangle of 27 August 1932; the 1926 and 1927 reports; the 1982 Voyageurs review; the 1941 Otoreke songbook; the headings of the Canadian Camping Association tables.
+**Not checked this time:** see the second round below.
+
+## 2026-12-23 -- Page images, second round
+
+**Topic:** documents the first round left out, and facts still marked illegible. **Method:** page images of 20 documents at iiif.archive.org. No web searches.
+**Results:** f_6224 to f_6227 and corrections to 20 facts. The 1949 season had 357 campers, not 557. The headings of the October 1981 camping table are camps, campers, staff and volunteers (p_324 closed). The 1919 memoir is signed T D Patton. Two repairs made earlier to the 1977 staff list were wrong: the names are Kelly Curliss and David Paltiel.
+**Still doubtful:** the 526 campers printed for 1940, the same number as 1939.
+**Not checked:** the reports for 1865 to 1884, 1914, 1915, 1918, 1926, 1927, 1960 and 1961; the 1982 Voyageurs review; the 1941 Otoreke songbook; the 1965 Pathfinder yell; pages 2 to 6 of the Green Triangle of 27 August 1932, seen only in outline.

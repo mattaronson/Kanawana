@@ -768,7 +768,7 @@ Summer 1930: "the attendance of young men at Camp Otoreke totalled **159**, whic
 **46** over the previous year" — so 1929 was 205.^48 Summer 1940: "Camp Otoreke at Lake St. Joseph
 continued its progress of recent years with a **30% increase in attendance**, although the **N.P.A.M.
 camps** caused a drop in attendance of young men during the month of August. Aggregate attendance was
-**645 camp-weeks**."^48 N.P.A.M. is the Non-Permanent Active Militia, so this is the second war pulling
+**645 camp-weeks**."^48 The statistical page of the same report counts **523 campers** at Otoreke that summer [f_6225]. N.P.A.M. is the Non-Permanent Active Militia, so this is the second war pulling
 young men out of the men's camp in August, as enlistment did in 1918. Summer 1941, from the
 statistical summary: "Kanawana for boys 322; **Otoreke for young people 454**; City Day Camps
 1,489"^48 — **Otoreke was the larger of the two residential camps that summer**.

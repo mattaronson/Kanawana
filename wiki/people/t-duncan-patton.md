@@ -25,8 +25,9 @@ eighteen original players, and two independent sources identify him as a captain
 
 ## The Identification
 
-The memoir's signature is illegible in the surviving OCR, and it was catalogued here without an
-author. It identifies itself twice in the body: *"Shortly before Christmas **Mrs. Patton** and I
+The memoir is signed "T D Patton" in ink on its last page, with "Aug. 1919" beside it [f_2295]. The
+machine-read text lost the signature, so it was catalogued here without an author and identified from
+what it says. It identifies itself twice in the body: *"Shortly before Christmas **Mrs. Patton** and I
 journeyed eastward, sailing from New York on December 27th"* (1901), and *"During all of our residence
 in India **Mrs. Patton** suffered much because of climatic conditions."*^1
 
@@ -333,7 +334,7 @@ neither is obviously wrong.
 
 ## Sources
 
-1. "Brief Autobiographical Sketch of Association Career," August 1919 [src_ia_autobiographical_sketch_1919]. Read in full 2026-08-25. Signature illegible in the OCR; authorship established from internal evidence as set out above.
+1. "Brief Autobiographical Sketch of Association Career," August 1919 [src_ia_autobiographical_sketch_1919]. Read in full 2026-08-25. Authorship established from internal evidence as set out above, and confirmed 2026-12-23 by the signature on the page image.
 2. "Kamp Kanawana History," 1951 [src_ia_kanawana_history_1951], naming the fall-1892 committee.
 3. **Superseded 2026-09-08 and retained to show what it said.** YMCA of Montreal Annual Reports [src_ia_ymca_montreal_annual_reports_collection], the collection-level record. Notes 15, 16 and 17 name the individual reports this article actually rests on — 1890-91, 1891-92 and 1893-94 — which is what a citation to a forty-volume run should do.
 4. Camp Stephens Alumni Blog [src_camp_stephens_alumni_blog], for the Winnipeg camp's later history.

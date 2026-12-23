@@ -256,7 +256,7 @@ four of its readings were later corrected against clean type [f_4465]; page 7 of
 issue and pages 13 and 19 of the Fall 1987 issue produced no machine-readable text at all
 [f_4647, f_4690]; the 1983 national totals in the Summer 1984 statistics table do not add up and are
 not usable, though the provincial columns are [f_4442]; and the foreign-counsellor table in the same
-report has its columns broken in the OCR, so only its totals are extracted [f_4463]. A separate
+report, broken in the machine-read text, was read from the page image on 2026-12-23 [f_4463]. A separate
 absence is in the source rather than the tool: a postal strike, named by the editor, is why several
 provinces are silent in the Fall 1987 issue [f_4689].
 
