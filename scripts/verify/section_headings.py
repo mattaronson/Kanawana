@@ -84,6 +84,14 @@ def main() -> int:
                 text = fh.read()
             missing = tuple(h[3:] for h in REQUIRED
                             if not re.search('^' + re.escape(h), text, re.M))
+            # A cleaned article keeps its questions in its notes file instead
+            # (project-docs/article-cleanup-rule.md). They must be in one or the
+            # other: a cleanup that drops them still fails here.
+            notes = os.path.join('project-docs', 'article-notes', aid + '.md')
+            if 'Open Questions' in missing and os.path.exists(notes):
+                with open(notes, encoding='utf-8') as fh:
+                    if re.search('^## Open Questions', fh.read(), re.M):
+                        missing = tuple(h for h in missing if h != 'Open Questions')
             if not missing:
                 continue
             if aid in EXEMPT and set(missing) <= set(EXEMPT[aid]):

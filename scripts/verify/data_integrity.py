@@ -219,7 +219,7 @@ def main():
     # 3. generated files
     tmp = tempfile.mkdtemp(prefix='kanawana-regen-')
     try:
-        for rel in ['kb', 'wiki', 'scripts', 'sources']:
+        for rel in ['kb', 'wiki', 'scripts', 'sources', 'project-docs/article-notes']:
             shutil.copytree(P(rel), os.path.join(tmp, rel), dirs_exist_ok=True)
         for script in ['scripts/plaque/build_index.py', 'scripts/plaque/build_table.py',
                        'scripts/wiki/build_article_counts.py']:

@@ -7341,3 +7341,7 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Limits:** misses "Kanawana's" and at least one plain hit; often fails with HTTP 502. A failure is not a null.
 **Used:** the 1994 director's job advertisement, George Barker 1942, the astronomer R. M. Motherwell, the 1912 mail contracts, the 1974 orienteering map, Dimock in 1963 and 1969.
 **True nulls:** Kanawanna, Kanawanans. **Failed, not nulls:** Kanawana's, Kanawanaians, Lac Kanawana, Lake Kanawana and the split spellings.
+
+## 2026-12-24 -- Article cleanup trial
+
+Rewrote founding-1894, modern-era and a-ross-seaman for readers and moved their working notes and open questions to `project-docs/article-notes/`. Rule: `project-docs/article-cleanup-rule.md`. Comparison tool: `scripts/wiki/cleanup_compare.py`. Not extended to other articles until the operator has judged the trial.
