@@ -1,7 +1,7 @@
 # Sir George Williams / Concordia University and Camp Kanawana
 
 *Status: E1-reviewed | Sources: 13*
-*Last Updated: 2026-09-07 (the Training Fellowship from both ends, and the alumni class notes as a staffing roster)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -54,7 +54,8 @@ Gordon Patrick and Lloyd Welton complete their **B.A. degree course at Sir Georg
 the end of the current academic year" [f_6257]. The 1943 yearbook has [[people/murray-shantz|Murray B.
 Shantz]] and Barker under their own graduating entries, and "L. Welton" beside "M. Shantz" in the
 basketball team's player list.^12 The 1942 yearbook pictures "G. Patrick" with Shantz and Barker
-[f_6258].
+[f_6258]. A George Barker of Newmarket, Ontario, probably the same man, was appointed to the Kanawana staff in
+February 1942 [f_6299].
 
 **They behaved as a cohort, not a category.** The Fellowship students fielded a volleyball team
 ("Mac Singleton's Fellowship men" in 1942; "the over confident Fellowship aspirants" taken "down a

@@ -1,7 +1,7 @@
 # Bruce Netherwood
 
 *Status: draft | Sources: 12*
-*Last Updated: 2026-09-08 (the 1995 Montreal report's own account of where he went)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -17,7 +17,7 @@ Bruce Netherwood became Director in **1989** upon Jay's departure from the role,
 
 **His own account of a season survives, and it is the 99th.** *The Lookout*, the alumni committee's newsletter of autumn 1993, opens with a "Summer Report" signed "Bruce Netherwood, Director."^10 What he reports: **camper registration filled to over 99% capacity for the fifth consecutive year**, which puts a full house back to 1989; **four Voyageur trips and 38 camper trips**, three of them Junior excursions, with **over four hundred** campers and staff on the water in Papineau-Labelle and Parc La Vérendrye; and an **80% staff return rate** after "a relatively big staff turnover in '92," with staff drawn from Vancouver, Calgary, Halifax, England and Scotland as well as Montreal. The Voyageurs narrowly won the Lumberman-Voyageur. The weather frames the whole report — 1992 had been "dismal" and 1993 was forecast to repeat it, but "the nature room and other indoor programs remained virtually vacant, the infirmary had a surplus of cough drops and a constant shortage of sunscreen." It is a director writing for alumni rather than for the association, and it reads like it.
 
-When Netherwood left the Camp Director role at the end of 1994, the YMCA restructured Kanawana's administration into two parallel positions: a year-round Executive Director based in Montreal, and a three-season on-site Camp Director — the on-site role colloquially called "Chief" (a title from the camp's "playing Indian" era, retired in the early 2020s as part of Kanawana's reconciliation efforts).^7
+The job was advertised in November 1994, at a salary of $28,000 to $37,000 [f_6298]. When Netherwood left the Camp Director role at the end of 1994, the YMCA restructured Kanawana's administration into two parallel positions: a year-round Executive Director based in Montreal, and a three-season on-site Camp Director — the on-site role colloquially called "Chief" (a title from the camp's "playing Indian" era, retired in the early 2020s as part of Kanawana's reconciliation efforts).^7
 
 ## Later Career and Pip Award
 

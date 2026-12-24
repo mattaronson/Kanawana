@@ -1,8 +1,8 @@
 {
-  "version": "12.12",
-  "kb_version": "12.12",
+  "version": "12.13",
+  "kb_version": "12.13",
   "migrated_from": "3.3",
-  "fact_count": 6259,
+  "fact_count": 6266,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -5682,7 +5682,7 @@
     },
     {
       "fact_id": "f_0340",
-      "claim": "A 1974 Orienteering map (6 photocopies) is held in Concordia archives",
+      "claim": "A 1974 Orienteering map (6 photocopies) is held in Concordia archives [NOTE 2026-12-24: a Kanawana orienteering map revised in 1974 did exist (f_6302). The digitized item under that title is a different, pictorial map signed 1994 (f_6276).]",
       "sources": [
         "src_concordia_fonds"
       ],
@@ -96239,7 +96239,7 @@
         "The Georgian",
         "YMCA of Montreal fonds"
       ],
-      "claim": "THE INTERNET ARCHIVE'S FULL TEXT CANNOT BE SEARCHED FROM THIS ENVIRONMENT, AND THE SEVENTY-SIX-ITEM CEILING IS THE INSTRUMENT'S, NOT THE CORPUS'S. Three routes tested. advancedsearch.php is metadata-only and rejects sin=TXT outright (f_5260). The archive's own full-text APIs -- ia-pub-fts-api.archive.org and ia-fts.archive.org -- BOTH DROP THE TUNNEL, the per-host pattern of rule 45, while archive.org itself has been reachable all day. Open Library's search/inside works and is BOOKS-ONLY. THE CONTROL SETTLES IT RATHER THAN LEAVING IT AN ARGUMENT FROM ABSENCE: a quoted 'Kanawana' search returns seventy-six items, every one a published book, periodical or directory, and NOT ONE from the YMCA of Montreal fonds or the Concordia collections -- yet four fonds items downloaded and grepped earlier the same day under p_462 CONTAIN THE EXACT STRING (news-bulletin vol 15 no 1; the short 1959 annual report, three times; National Council Bulletin vol 36 no 4; the bulletin of 13 February 1970). All four are full-text items on the archive; none is in the seventy-six. WHAT THAT CLOSES: the Georgian question cannot be answered from here by search. Three hundred and forty-one issues of Sir George Williams' student newspaper are catalogued by date, their contents are outside the book index, and no name search will ever surface them. WHAT IT OPENS: the p_462 sweep downloaded forty-six items in full and searched them in about four minutes, so 341 Georgian issues is a larger job of the same shape rather than a different one. THE INSTRUMENT THIS PROJECT LACKS IS NOT ACCESS BUT AN INDEX, AND IT CAN BUILD ITS OWN BY DOWNLOADING.",
+      "claim": "THE INTERNET ARCHIVE'S FULL TEXT CANNOT BE SEARCHED FROM THIS ENVIRONMENT, AND THE SEVENTY-SIX-ITEM CEILING IS THE INSTRUMENT'S, NOT THE CORPUS'S. Three routes tested. advancedsearch.php is metadata-only and rejects sin=TXT outright (f_5260). The archive's own full-text APIs -- ia-pub-fts-api.archive.org and ia-fts.archive.org -- BOTH DROP THE TUNNEL, the per-host pattern of rule 45, while archive.org itself has been reachable all day. Open Library's search/inside works and is BOOKS-ONLY. THE CONTROL SETTLES IT RATHER THAN LEAVING IT AN ARGUMENT FROM ABSENCE: a quoted 'Kanawana' search returns seventy-six items, every one a published book, periodical or directory, and NOT ONE from the YMCA of Montreal fonds or the Concordia collections -- yet four fonds items downloaded and grepped earlier the same day under p_462 CONTAIN THE EXACT STRING (news-bulletin vol 15 no 1; the short 1959 annual report, three times; National Council Bulletin vol 36 no 4; the bulletin of 13 February 1970). All four are full-text items on the archive; none is in the seventy-six. WHAT THAT CLOSES: the Georgian question cannot be answered from here by search. Three hundred and forty-one issues of Sir George Williams' student newspaper are catalogued by date, their contents are outside the book index, and no name search will ever surface them. WHAT IT OPENS: the p_462 sweep downloaded forty-six items in full and searched them in about four minutes, so 341 Georgian issues is a larger job of the same shape rather than a different one. THE INSTRUMENT THIS PROJECT LACKS IS NOT ACCESS BUT AN INDEX, AND IT CAN BUILD ITS OWN BY DOWNLOADING. [CORRECTED 2026-12-24: a route now works. archive.org/services/search/beta/page_production/ with service_backend=fts returned 621 hits for \"Kanawana\". It misses possessives and at least one plain hit, and often returns HTTP 502.]",
       "sources": [],
       "confidence": "stated",
       "conflicts_with": [],
@@ -112754,6 +112754,120 @@
       "date_ref": "1972",
       "conflicts_with": [],
       "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6298",
+      "claim": "Laurentian University's student paper of 24 November 1994 lists a job at the Montreal YMCA: \"Require Director for the Kamp Kanawana. Salary Range:$28.000-$37.000. Deadline: Nov. 21.\"",
+      "sources": [
+        "src_lambda_1994_11_24"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Camp Kanawana"
+      ],
+      "date_ref": "1994-11",
+      "conflicts_with": [],
+      "added_version": "12.13",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6299",
+      "claim": "The Express Herald of Newmarket, Ontario, 26 February 1942: \"George Barker, son of Mr. and Mrs. Fred Barker of town, has been appointed to the staff of Camp Kanawana, the Y.M.C.A. camp in the Laurentian Mountains.\"",
+      "sources": [
+        "src_express_herald_1942_02_26"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "George Barker"
+      ],
+      "date_ref": "1942",
+      "conflicts_with": [],
+      "added_version": "12.13",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6300",
+      "claim": "The 1940 obituary of Robert Milford Motherwell, astronomer at the Dominion Observatory, says that in the summers since 1921 Motherwell gave popular lectures on astronomy at boys' and girls' camps, among them \"in Quebec, camps of a similar character at Kanawana and Magog.\" It gives no year for Kanawana.",
+      "sources": [
+        "src_jrasc_1940_12"
+      ],
+      "confidence": "stated",
+      "category": "programs",
+      "entities": [
+        "Robert Milford Motherwell"
+      ],
+      "date_ref": "1921-1940",
+      "conflicts_with": [],
+      "added_version": "12.13",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6301",
+      "claim": "In summer 1912 H. Filion held two mail contracts from Kanawana: to St. Sauveur, 1 June to 30 September, for $57.00, and to Tamaracouta, 3 July to 31 August, for $48.39. Both were four miles, six trips a week.",
+      "sources": [
+        "src_po_dept_annual_report_1913"
+      ],
+      "confidence": "stated",
+      "category": "site",
+      "entities": [
+        "H. Filion",
+        "Kanawana post office"
+      ],
+      "date_ref": "1912",
+      "conflicts_with": [],
+      "added_version": "12.13",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6302",
+      "claim": "A 1986 orienteering magazine says the map for that year's Canadian championships borrowed some terrain \"from the neighboring Kanawana map (1972?, revised 1974).\"",
+      "sources": [
+        "src_orienteering_na_1986_09"
+      ],
+      "confidence": "stated",
+      "category": "site",
+      "entities": [
+        "Camp Kanawana"
+      ],
+      "date_ref": "1974",
+      "conflicts_with": [],
+      "added_version": "12.13",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6303",
+      "claim": "Hedley G. Dimock's 1969 review of training studies lists two Kanawana groups, \"Kanawana Camp Supervision '60\" and \"'67\", as showing some change.",
+      "sources": [
+        "src_dimock_studies_1969"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Hedley G. Dimock"
+      ],
+      "date_ref": "1960-1967",
+      "conflicts_with": [],
+      "added_version": "12.13",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6304",
+      "claim": "Recreation News (Alberta), December 1963, calls Hedley G. Dimock \"son of the well known Hedley S. Dimock\" and \"presently consultant for the Montreal Y.M.C.A. Camp, Kanawana.\" It says Dimock directed the Department of Group Guidance at the Montreal Children's Hospital in the middle fifties.",
+      "sources": [
+        "src_recreation_news_1963_12"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Hedley G. Dimock",
+        "Hedley S. Dimock"
+      ],
+      "date_ref": "1963",
+      "conflicts_with": [],
+      "added_version": "12.13",
       "added_by": "ralph_loop"
     }
   ]

@@ -3780,7 +3780,9 @@
         "f_6276",
         "f_6270",
         "f_1525",
-        "f_2198"
+        "f_2198",
+        "f_6301",
+        "f_6302"
       ],
       "sources_cited": [
         "src_batshaw_camp_weredale",
@@ -3851,7 +3853,7 @@
         "places-and-locations"
       ],
       "file_id": null,
-      "word_count": 14143,
+      "word_count": 14179,
       "notes": "E1 REVIEW (2026-02-19): Added ^4 citation for 1921 brochure (railway route). Fixed 'gorgeous views' promotional language. Standardized 'Harold C. Cross'. Added camp-otoreke cross-link. Removed KB fact IDs from Sources section. All claims cited, tone neutral. 2026-06-20: Added Indigenous territory context (f_1315) and Mille-Isles regional history (f_1314). 2026-06-21: Added 1976 Lovell's directory listing (f_1331) and 2023 superintendent's house fire (f_1333). | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- fixed a malformed header (the 'Sources:' field was listing raw source IDs instead of a count), moved the embedded 'Correction (2026-07-10)' paragraph about the Weredale lease into a new Research Notes > Revision History section (this article previously had no Research Notes section at all). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -5265,7 +5267,8 @@
         "f_5844",
         "f_6276",
         "f_6139",
-        "f_6280"
+        "f_6280",
+        "f_6302"
       ],
       "sources_cited": [
         "src_brochure_1921",
@@ -5331,7 +5334,7 @@
         "the-lookout"
       ],
       "file_id": null,
-      "word_count": 10582,
+      "word_count": 10600,
       "notes": "Stub created 2026-02-27. Comprehensive inventory of named places, buildings, structures (current and historical). Includes Grand Portage and Longhouse from oral tradition (no written documentation found). Superintendent's house fire May 2023. Infirmary (5 beds), 30ft climbing wall, workshop pavilion added from web research. 13 open questions.",
       "tags": {
         "era": [
@@ -5471,7 +5474,10 @@
         "f_1880",
         "f_1881",
         "f_4858",
-        "f_1455"
+        "f_1455",
+        "f_6304",
+        "f_2233",
+        "f_6303"
       ],
       "sources_cited": [
         "src_aca_dimock_award_recipients_2022_2026",
@@ -5487,7 +5493,7 @@
         "traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 4260,
+      "word_count": 4317,
       "notes": "E1 REVIEW (2026-03-02): 10 fixes applied. Father-son inference reframed as neutral hypothesis. Earliest publication contradiction resolved. Kamp→Camp standardized. Hendry relocated. Unsourced synthesis removed. All 7 criteria PASS. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8377,7 +8383,8 @@
         "f_5374",
         "f_6257",
         "f_6258",
-        "f_1457"
+        "f_1457",
+        "f_6299"
       ],
       "sources_cited": [
         "src_ia_mcgill_daily",
@@ -8400,7 +8407,7 @@
         "sources-index"
       ],
       "file_id": null,
-      "word_count": 2470,
+      "word_count": 2475,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header, corrected the Sources count in the header (was 8, actual is 9). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -9280,7 +9287,8 @@
         "f_1728",
         "f_1866",
         "f_1867",
-        "f_5378"
+        "f_5378",
+        "f_6298"
       ],
       "sources_cited": [
         "src_concordia_atom_12B04",
@@ -9303,7 +9311,7 @@
         "maureen-mcbride"
       ],
       "file_id": null,
-      "word_count": 1624,
+      "word_count": 1629,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md AND from directors-index.md Camp Directors table (Bruce Netherwood was already a fully-documented Director 1988-1994, richer than the plan's Pip-Award-only framing suggested). Jay Netherwood folded in as a section rather than a separate stub given near-total absence of independent biographical material. Corrected a dangling source_id reference (src_concordia_p0145_12b04_finding_aid -> src_concordia_atom_12B04, also affecting f_1066) in kb/facts.json while preparing this article.",
       "tags": {
         "era": [
@@ -10177,7 +10185,8 @@
         "f_1408",
         "f_1846",
         "f_1847",
-        "f_5178"
+        "f_5178",
+        "f_6300"
       ],
       "sources_cited": [
         "src_brochure_1921",
@@ -10204,7 +10213,7 @@
         "timeline-overview"
       ],
       "file_id": null,
-      "word_count": 2026,
+      "word_count": 2071,
       "notes": "2026-07-11: Workstream C4 spawn (1 of 4). Connective-narrative synthesis, no new research conducted. | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [

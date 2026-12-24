@@ -7334,3 +7334,10 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Results:** 177 placed or linked, 72 left out on purpose.
 **Corrected on the way:** the camp committee chairman of 1900-1901 was John W. Ross, not Charles Cushing (read from the page image); Richard Patten ran a branch in 1976-79, not the association; the 1959 Voyageurs base was at Lake Wilson, not Lac Landron.
 **Left open:** Sean Day is "former director" in a notice of 14 March 2023 but left around April 2023 by the wiki's account; the author of the 1944 letter credited to T. James Claxton.
+
+## 2026-12-24 -- Archive.org full text for "Kanawana" (p_463)
+
+**Route:** archive.org/services/search/beta/page_production/ with service_backend=fts. 621 hits, 606 items: 359 already known here, 247 not held, about 40 of those about the camp.
+**Limits:** misses "Kanawana's" and at least one plain hit; often fails with HTTP 502. A failure is not a null.
+**Used:** the 1994 director's job advertisement, George Barker 1942, the astronomer R. M. Motherwell, the 1912 mail contracts, the 1974 orienteering map, Dimock in 1963 and 1969.
+**True nulls:** Kanawanna, Kanawanans. **Failed, not nulls:** Kanawana's, Kanawanaians, Lac Kanawana, Lake Kanawana and the split spellings.

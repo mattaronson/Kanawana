@@ -1,13 +1,13 @@
 # Hedley Dimock and the Science of Camping
 
 *Status: E1-reviewed | Sources: 25*
-*Last Updated: 2026-09-04*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
 Two individuals named Hedley Dimock made significant contributions to the study and practice of camping, and both are connected to the YMCA of Montreal and Camp Kanawana. Hedley Seldon Dimock (1891–1958) was a pioneering camp researcher who co-authored *Camping and Character* (1929/1931), the foundational study of camp-based character education. Hedley Gardner Dimock (born c. 1928) conducted camp counsellor effectiveness research at Camp Kanawana in 1960–1961 and went on to found the Department of Applied Social Science at Sir George Williams University (now Concordia), an institution that grew directly from SGW's roots in the YMCA of Montreal.^2 ^6
 
-Their exact familial relationship is now strongly supported as **father and son**. FamilySearch records show H.S. Dimock and Elizabeth Marguerite Gardiner had three children: Dorothy (1925–2005), **Hedley Jr. (b. 1928)**, and Elizabeth (1934–1988).^17 A son named "Hedley Jr." born 1928 matches H.G. Dimock (Hedley Gardner Dimock, b. c.1928) precisely. Combined with the earlier circumstantial indicators — the Gardiner/Gardner name connection,^8 both working in the YMCA-camping-group-work field, and the compatible timeline — the father-son relationship is now highly likely, though a source explicitly stating "H.G. is the son of H.S." has still not been located.
+They were **father and son**. *Recreation News* said so in December 1963, calling Hedley G. "son of the well known Hedley S. Dimock" [f_6304], and an Ontario Camping Association newsletter repeated it in November 1966 [f_2233]. The same 1963 notice calls the son "presently consultant for the Montreal Y.M.C.A. Camp, Kanawana" and says Dimock had directed group guidance at the Montreal Children's Hospital in the mid-1950s [f_6304]. A 1969 review by the son lists Kanawana staff groups studied in 1960 and 1967 [f_6303]. FamilySearch records show H.S. Dimock and Elizabeth Marguerite Gardiner had three children: Dorothy (1925–2005), **Hedley Jr. (b. 1928)**, and Elizabeth (1934–1988).^17 A son named "Hedley Jr." born 1928 matches H.G. Dimock (Hedley Gardner Dimock, b. c.1928) precisely. Combined with the earlier circumstantial indicators — the Gardiner/Gardner name connection,^8 both working in the YMCA-camping-group-work field, and the compatible timeline — these records agree with the 1963 and 1966 statements.
 
 A third individual, Hedley Gilbert Dimock, Pilot Officer (Flight Engineer) in the RCAF (service number C/92344), died June 27, 1944 in a take-off accident in India and is buried at Madras War Cemetery. His father was Charles Albert Dimock — a different family line from H.S. Dimock's father Charles Turner Torry Dimock.^14
 

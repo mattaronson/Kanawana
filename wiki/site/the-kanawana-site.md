@@ -73,7 +73,8 @@ with it.
 ended 31 March 1911 lists it with the note "Opened 13-7-10; summer office," $5.00 in revenue and a $13.00
 salary [f_6265]. Two of its postmasters are named in postal guide supplements: Francis DeKroninck in August
 1927 [f_6266] and J. E. Pagé in 1939 [f_6267]. A contractor carried the mail four miles to St. Sauveur, six
-trips a week. In the summers of 1911 and 1914 that was H. Filion, for $57.00 [f_6268] [f_6269]. The office was
+trips a week. In the summers of 1911 and 1914 that was H. Filion, for $57.00 [f_6268] [f_6269]. In
+1912 Filion had a second route as well, from Kanawana to Tamaracouta, for July and August [f_6301]. The office was
 number 72194 in 1939 [f_6271] and was still listed in August 1954 [f_6272]. The Post
 Office's 1919 Quebec distribution list has "6.20 reop" handwritten beside "Kanawana (S)", which most likely
 means the summer office reopened in June 1920 [f_6270].
@@ -498,7 +499,7 @@ The equipment is what a small ward needed: a wash basin for each infirmary bed, 
 
 The drug list is the striking part. Beyond the expected — 500 five-grain ASA, milk of magnesia, calamine, petrolatum, kaopectate, ear and toothache drops — a camp infirmary was expected to stock **ASA with codeine, 100 tablets of phenobarbital, 100 tablets of penicillin at 250,000 units, 100 tablets of triple sulpha, and 100 capsules of Achromycin**, with the attending doctor separately supplying "narcotic drugs, penicillin for injection," anaesthetic material, adrenalin, steroids and intravenous sets, plus **a snake bite kit** where required and arrangements for tetanus toxoid and rabies information. Ebbs adds that "the director in consultation with the doctor should have suitable and adequate **illness and accident record forms**" — another category of camp record this project has not yet located for Kanawana.
 
-A 1928 Kanawana map and a 1962 Kanawana map were both analyzed in the McMorris thesis.^12 An orienteering map catalogued as 1974 (6 photocopies) is held in the Concordia Archives.^13 If it is the digitized one, it is signed 1994 [f_6276].
+A 1928 Kanawana map and a 1962 Kanawana map were both analyzed in the McMorris thesis.^12 An orienteering map catalogued as 1974 (6 photocopies) is held in the Concordia Archives.^13 If it is the digitized one, it is signed 1994 [f_6276]. A real orienteering map did exist by then: a 1986 magazine mentions a Kanawana map "revised 1974" [f_6302].
 
 ### Desjardins Pavilion (2018)
 In 2018, Desjardins donated $1 million to the YMCA for renovations at Camp Kanawana, including a new community pavilion described as the "new heart of Kanawana" to increase the camp's capacity and expand its environmental education mission.^14
