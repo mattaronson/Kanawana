@@ -169,6 +169,12 @@ Faubourg Building FG A112, 1250 Guy.
 > - **"Horseback riding program," 1971** — a programme the annual reports of those years argue about
 >   from the outside.
 >
+> **Also, in P145/12B01 — Kanawana, General administration, "Annual Reports 1950":** a university thesis
+> cites an "Annual Report of Kamp Kanawana 1950" by Roy D. Locke in this file. I have found no season
+> report for any year between 1948 and 1963, so I would like to see it, along with any others from those
+> years. Locke also wrote a "Manual of Operations" for the camp by 1953, and I would be glad to know
+> whether a copy is there.
+>
 > **Also, in P145/12C04 — Camp Otoreke, Communications:** Box HA160 "Film labeled Otoreke," Box HA2321
 > "Sound recordings related to Camp Otoreke," and Box HA2652 "Film reels related to Camp Otoreke." My
 > request 5 above covers the P0145-11 audio reels; these Otoreke holdings are a separate cluster, and I

@@ -1,114 +1,99 @@
 # Leo J. Robitaille
 
-*Status: draft | Sources: 7*
-*Last Updated: 2026-09-04*
+*Status: R3-verified | Sources: 19*
+*Last Updated: 2026-12-23*
 
 ## Overview
 
-**Leo J. Robitaille** signed the Kamp Kanawana Director's Report for 1973. He came to it as executive secretary of the Montreal YMCA's **Camping and Outdoor Education Branch** rather than as a career camp man, after a decade of branch postings across the association.^1 ^2
+**Leo J. Robitaille** headed the Montreal YMCA's Camping and Outdoor Education Branch in the early 1970s and signed Kamp Kanawana's Director's Report for 1973, his last before leaving the association.^1 ^2 He had held other posts there for about six years.
 
-## The 1973 season
+## The 1973 Season
 
-The report is signed "Leo J. Robitaille" and dated **17 August 1973**.^1 **No year other than 1973 is documented for him at Kanawana.**
+The report is headed "to August 5, 1973" and dated 17 August.^1 It begins as a farewell: "It is not without sadness that I write this, my last report on Kamp Kanawana. To me, the summer of 1973 was the best one, **in the three years I was involved** … My reasons for leaving the Association are in no way connected with Kanawana, it will always be near and dear to my heart" [f_6259].^1
 
-**Did he actually run the camp, or sign above someone unnamed?** The question is worth asking, because
-he came to it as a branch executive rather than a camp man. Three things point the same way. The
-report is written throughout in the first person of someone making operational decisions — its
-recommendations are to "send at least two more people to the **Canadian Canoe School**," "have less
-C.I.T.s in camp," and "get a doctor (or two for one month each) in the infirmary. **With Medicare this
-is quite feasible at no cost to us**."^1 It names no on-site director above or below him. And two
-months after signing it he was still personally running programme at the site: a news release of
-**26 October 1973** announces Kanawana's winter season — "a lift, three downhill slopes, 20 miles of
-trails for cross-country skiing and snowshoeing, a club house and a baby-sitting service" — and states
-that "**instructional courses will be directed by Leo Robitaille**."^3
+Three years points to 1971, 1972 and 1973. The report does not say what his role was in the first two.
 
-That release also gives two contact numbers, one of them "**Mrs. Elaine Robitaille** at 691-1118" — a
-residential line rather than the 849-5331 switchboard, which suggests registrations were being taken
-from his home. The reading this article adopts is that he ran the 1973 season himself, in the same
-hands-on way, while holding the branch post. It is an inference from three documents, not a statement
-in any of them.
+He directed the 1973 season until he left early, and [[people/derek-walsh|Derek Walsh]] took over. Robitaille credits Walsh with designing the program and with the "supervision and operation of the camp in my absence", adding: "It was a comfort to me, leaving camp early as I did, knowing he was there to carry-on" [f_6259].^1 Walsh wrote a year later, "I was responsible for the program in 1973."^3
 
-**A handover is visible the following year.** The 1973–74 annual report lists the Camping and Outdoor
-Education Branch executive as "**T. Potts/L. Robitaille**" — both men named for the same post in the
-same year, which is how this run of reports records a change mid-cycle.^2 The order is
-clear from the year before: the 1972–73 report has Robitaille alone at camping and Tom Potts still at
-Westmount, and by 1973–74 G. Turley has Westmount [f_6252]. So Robitaille held the camping post first
-and Potts took it over during 1973–74. Derek Walsh, directing the camp in 1974, credits "the help and
-guidance of Tom Potts". *The Lookout*, writing in 1993, places Potts at the camp for "part of 72",^4
-which nothing from the time supports.
+Registration was lower than in 1972. Four section directors replaced the earlier arrangement of two plus four head counsellors. There was a fourteen-boat sailing fleet, and the food got worse after the caterer changed hands.^1
 
-## How he ended the report
+He called one pre-camp session, a simulation game named "Star Power" put on by the International Program Department, "totally irrelevant to our pre-camp training". By contrast, "the brief talk given by **Ross Bannerman** was remembered as a high point of training camp."^1 See [[people/ross-bannerman|Ross Bannerman]]. Jane Bannerman was on the waterfront staff. Cathy Bannerman worked in the business office and co-ordinated the movements of the C.I.T.s in the first year of a new program.^1
 
-Robitaille closed his final report with staff recommendations, and they are unusually direct for a document of this kind. Most Kanawana directors of this period refer such judgements to a confidential personnel file — the 1974 report says exactly that, and the 1977 one does too. Robitaille wrote his into the report.
+## Leaving
+
+The report for the year ended May 1973 has Robitaille at the camping branch and Tom Potts at Westmount. The next year's lists "T. Potts/L. Robitaille" for camping and G. Turley at Westmount [f_6252].^2 ^4 So Potts took over from Robitaille during 1973-74.
+
+He kept one tie to the camp. A news release of 26 October 1973 on Kanawana's coming winter season ("a lift, three downhill slopes, 20 miles of trails") says "instructional courses will be directed by Leo Robitaille."^5 One of its two contacts is a Mrs. Elaine Robitaille. The release does not say how they were related.
+
+## His Staff Recommendations
+
+The recommendations in the report open with staff. Five more follow, on kitchen boys, the chef's contract, canoe school, C.I.T.s and a doctor for the infirmary. He names people he would not rehire. Walsh, his successor, referred such judgements to a confidential personnel file in 1974, 1976 and 1977.^3 ^6 ^7
 
 <!-- embargo:r_0001 -->
-> *The passage below is embargoed for review in 2055 — see `kb/restricted/register.jsonl`, entry `r_0001`. It names private individuals who were in their late teens and early twenties in 1973. It is recorded here because the record should be whole; how it is surfaced in any published edition is a decision for that edition, not for this file.*
+> *The passage below is embargoed for review in 2055 — see `kb/restricted/register.jsonl`, entry `r_0001`. It names private individuals who were seasonal staff in 1973, probably young adults; their ages are not recorded. It is recorded here because the record should be whole; how it is surfaced in any published edition is a decision for that edition, not for this file.*
 
 "All '73 staff could be re-hired unconditionally with the following exceptions," he writes, and brackets three names against the note **"Do not re-hire"** — **Brenda Tooby**, **Pierre Parizeau** and **Pierre Audette**. No reason is given for any of the three.^1
 
 Two others he assesses individually. Of **Al Mongraw**: "does not work well without supervision and does not supervise people well himself. However, he does have good skills at repairing program equipment (canoes, etc.) and could be specifically given this responsibility and supervised. He tends to put his own needs and pleasure ahead of the camp's interests. Considers himself a power figure amongst the staff and is a great rationalizer." Of **Rick Deterding**: "has good skills but poor attitude when asked to do something he doesn't like such as being a counsellor for junior boys."^1
 <!-- /embargo:r_0001 -->
 
-Two things are worth saying about that passage rather than leaving it to speak for itself. The first is that it sits at the end of a report which is otherwise warm about the 1973 staff — Robitaille calls the season "the best one, in the three years I was involved," praises Perry Olshansky, Derek Walsh, Eva Menzak and Bob Fyfe by name, and thanks Olga Hall for carrying four different camp directors. The second is that these were seasonal employees in their late teens and early twenties, judged by a supervisor who was himself leaving, in a document written for a hiring committee and never meant to be read outside it.
+The report is mostly warm about the 1973 staff. It praises Perry Olshansky, Derek Walsh, Eva Menzak and Bob Fyfe by name, and thanks Olga Hall for serving "through four different Camp Directors". It also says two counsellors were released during the summer.^1
 
-Written end-of-season assessment was, in any case, normal practice in the association Kanawana belonged to. In February 1977 the Canadian Camping Association circulated John Latimer's summary of camp promotion and public relations, which recommends that "**at the end of the summer, a letter of assessment from the Director**" be sent to each camper's parents, and notes that this "will mean that there must be a very accurate method of receiving a full report from each counsellor."^6 Latimer is describing assessments of campers rather than of staff, so this is not the same document type as Robitaille's; what it establishes is that a director sitting down in August to write down judgements of the people who had passed through his camp that summer was doing what the national association told directors to do. The paper trail that produced the passage above was a professional norm, not an idiosyncrasy.
+A reader should know what kind of document this is. These were seasonal staff, probably young adults, judged by one supervisor who was on his way out. The report does not say who it was written for, or whether the people named ever saw it. Hiring for 1974 began in December 1973, and about half the 1973 staff had been returning from the year before.^1 ^3
 
-Two months later the association printed something closer still. Barry Lowes — a CCA Award of Honour recipient that same year and a member of the Task Force on the association's future — set out in October 1977 what a camp's end-of-season evaluation should consist of, and the sequence he describes is Robitaille's document in general form.^7 Section heads "do evaluations on all staff"; each counsellor completes a self-evaluation at mid-summer on the same form the unit head will use in August; "at the end of the summer each counsellor has a final evaluation to learn how others have viewed his summer"; and the director then **"collate[s] all of these reports"** and from them develops "lists of repairs, items to be purchased, **staff to be rehired**, programs to change." A director writing a rehire list in August 1973 was performing the last step of a nationally recommended procedure.
-
-Lowes is equally clear about what should surround such a list, which is the part worth holding against the passage above. Counsellors' written reports on campers are "brief, **confidential** and must be written candidly to be of value." Of the evaluation record generally: "**You must be sure to let staff know who will have access to the evaluations. Confidentiality is vital!**" And of the people being judged — he is describing counsellors-in-training, but the principle he states is general — "**they have, like all staff, a right to know how they are doing** during the season and a final evaluation of how they did overall at the end of the summer… The C.I.T. has a right to discuss the report with the person doing them. **It is a basic human right and also a sound evaluation technique.**"
-
-So the profession's own standard in these years was candour *and* confidentiality together, with the subject entitled to see and discuss what was written about them. Nothing in Robitaille's report shows whether the five people named in it were ever told; the report was written for a hiring committee, and the norm Lowes describes is what its author would have understood himself to be doing. This is the context in which the embargoed passage should be read — not as an unusual act, but as the ordinary end of an ordinary process whose author expected a small, defined readership.
-
-It also tells you something about how the camp actually hired. The recommendation is not a dismissal; it is advice to a committee that would reconvene in December, and it assumes the committee knew these people. A camp that rehired half its staff every year ran on exactly this kind of institutional memory, and this is what it looked like written down.
-
-**Not to be confused with Georges Robitaille**, president of the Association des camps du Québec's
-French section in 1976–77 and a Recreation Canada consultant on camping and outdoor education. He
-appears repeatedly in *Canadian Camping* in exactly the years Leo J. Robitaille was running Montreal's
-camping branch, and the two are different men.^5
-
-Two details in it are worth keeping. It records a pre-camp training session by an outside consultant as a failure — "totally irrelevant to our pre-camp training and only served to disrupt the unity which was forming amongst the staff" — and then singles out the alternative: "The brief talk given by **Ross Bannerman** was remembered as a high point of training camp, touching people's feelings and relating to the values of the camping experience."^1 Bannerman was the association's chief executive at the time; this is one of the few documents showing him in direct contact with camp staff, and it sits oddly alongside the wiki's former, mistaken belief that he had once *run* the camp. See [[people/ross-bannerman|Ross Bannerman]].
-
-The report also names **Jane Bannerman** on the waterfront and **Cathy Bannerman** in the business office, the latter co-ordinating the first year of the CIT program.^1 The recurrence of the surname across the 1970s reports is the likeliest origin of the long-standing confusion that put Ross Bannerman in this wiki's Camp Directors table.
+Four years later Barry Lowes described a similar practice in *Canadian Camping*: a director collects the season's evaluations and draws up lists that include "staff to be rehired". He also set conditions on it: "You must be sure to let staff know who will have access to the evaluations. Confidentiality is vital!" and staff "have … a right to know how they are doing".^8 Nothing shows that Robitaille knew of any such standard.
 
 ## YMCA Career
 
 | Date | Position |
 |------|----------|
-| 1967 | Manager, Services Department, Metropolitan Offices |
-| 1969 | Executive Secretary, Stanley House / Résidence centre-ville |
-| 1970–71 | Executive Secretary, Verdun-LaSalle Branch |
-| 1972–73 | Executive Secretary, Camping and Outdoor Education Branch — the post in which he signed the 1973 Kanawana report |
-| October 1973 | Still running a YMCA outdoor programme |
-| 1976 | Listed as an instructor in a YMCA recreational-activities brochure |
+| 1967-68 | Manager, Services Department, Metropolitan Offices^9 |
+| November 1968 | Named to represent the YMCA in work with the Montreal police [f_6196]^10 |
+| 1969-70 | Executive Secretary, Stanley House / Résidence centre-ville; visiting YMCA hotels in other cities^11 ^12 |
+| 1970-71 | Executive Secretary, Verdun-LaSalle Branch^13 |
+| June 1971 | Probably the "Leo Robitaille" rated Instructor at the Canadian Camping Association's canoe school, Gracefield^14 |
+| 1972-73 | Executive Secretary, Camping and Outdoor Education Branch^2 |
+| 1973-74 | Listed with Tom Potts for the same post^4 |
+| October 1973 | Announced as director of Kanawana's winter instructional courses^5 |
+| 1976 | Instructor of an evening ski-fitness class, in a YMCA brochure catalogued as 1976^15 |
 
-Source: the Montreal YMCA annual reports and news releases.^2 ^3
+**Not to be confused with Georges Robitaille**, of the Association des camps du Québec's French section, who appears in *Canadian Camping* from 1975 to 1977 and was its president in 1976.^16 ^17 ^18
 
 ## Open Questions
 
-1. [Important] Did Robitaille run Kanawana **on site** in 1973, or sign its report as the branch executive above an unnamed on-site director? The 1973 report's first-person voice suggests the former, but the camp's structure in 1972–73 was still the two-tier arrangement of the Turner years, and the branch title is the same one Derek Walsh later held while demonstrably running the camp himself. The documents read so far do not settle it.
-2. [Important] Who directed the 1972 season? The only candidate is **Tom Potts**, on a 1993 alumni recollection. The 1972–73 report has Potts running the Westmount branch that year [f_6252], which makes it less likely, though it does not rule out part of a summer.
-3. [Nice-to-have] What became of him after 1976?
-4. [Nice-to-have] The record gives both "Leo" and "Léo" — the French-language news releases use the accent. No preference is documented.
+1. [Important] Who directed the 1972 season? There are two candidates. A 1993 alumni newsletter has Tom Potts for "part of 72",^19 but the 1972-73 report still has Potts at Westmount. Robitaille headed the camping branch that year and counts three years with the camp, which makes him the likelier one. That is an inference. No document names the 1972 director.
+2. [Important] What was his role in 1971, when [[people/james-h-turner|James H. Turner]] was camp director?
+3. [Nice-to-have] Why did he leave the association, and what did he do next?
 
 ## Related Articles
 
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/derek-walsh|Derek Walsh]]
 - [[people/james-h-turner|James H. Turner]]
 - [[people/ross-bannerman|Ross Bannerman]]
 
 ## Sources
 
-1. *Kamp Kanawana Director's Report 1973*, YMCA of Montreal, dated 17 August 1973 (Internet Archive) [src_ia_kanawana_report_1973].
-2. YMCA of Montreal Annual Reports 1967, 1969, 1970-71 and 1972-73, for his branch postings [src_ia_ymca_montreal_annual_reports_collection].
-3. Montreal YMCA news releases of 28 November 1969 and 26 October 1973, a 1968 branch newsletter, and a 1976 recreational-activities brochure, in the Concordia-digitized fonds [src_ia_ymca_montreal_fonds_collection].
-4. *The Lookout* Vol. 1 No. 3, autumn 1993 — the "past directors" appeal listing "Tom Potts (part of 72)" [src_ia_the_lookout_1993].
-5. *Canadian Camping Magazine*, Vol. 28 No. 2 (January 1976), Vol. 28 No. 3 (June 1976) and Vol. 29 No. 3 (May 1977) [src_ia_canadian_camping_collection] — Georges Robitaille, ACQ French-section president. A different person.
-6. John Latimer (Director, Kilcoo Camp), "A Summary of Points Related to Promotion and Public Relations," from a talk given to the Ontario Camping Association, printed in *Canadian Camping* Vol. 29 No. 1 (February 1977), pp. 3-4, 11 [src_ia_canadian_camping_collection]. Found by the full word-for-word read of the run (`kb/reread/cc_findings.md`, issue 111).
-7. Barry Lowes, "And How Was Your Summer? — Evaluating Your Camp," *Canadian Camping* Vol. 29 No. 5 (October 1977), pp. 1, 4-7, 12 [src_ia_canadian_camping_collection]. Adapted from an earlier presentation by Lowes, who was director of Camp Timberlane, a member of the CCA Task Force, and a recipient of the association's Award of Honour in 1977. Found by the same read (issue 115).
+1. *Kamp Kanawana Director's Report 1973* [src_ia_kanawana_report_1973].
+2. YMCA of Montreal annual report, year ended 31 May 1973 [src_cache_sgw_ymca_annual_report_1972_1973].
+3. *Kamp Kanawana Director's Report 1974* [src_ia_kanawana_report_1974].
+4. YMCA of Montreal annual report, year ended 31 May 1974 [src_ymf_sgw_ymca_annual_report_1973_1974].
+5. News release, 26 October 1973 [src_ymf_news_release_1973_10_26].
+6. *Kamp Kanawana Director's Report 1976* [src_ia_kanawana_directors_report_1976].
+7. *Kamp Kanawana Director's Report 1977* [src_ia_kanawana_report_1977].
+8. Barry Lowes, "And How Was Your Summer? — Evaluating Your Camp," *Canadian Camping* Vol. 29 No. 5, October 1977 [src_cache_canadiancampingmagazine_vol29_no5_1977october].
+9. YMCA of Montreal Annual Report 1967 [src_cache_sgw_ymca_annual_report_1967].
+10. Staff newsletter, 28 November 1968 [src_ymf_newsletter_1968_11_28].
+11. YMCA of Montreal annual report, year ended 31 May 1970 [src_ymf_sgw_ymca_annual_report_1969].
+12. News release, 28 November 1969 [src_ymf_news_release_1969_11_28].
+13. YMCA of Montreal annual report, year ended 31 May 1971 [src_ymf_sgw_ymca_annual_report_1970_1971].
+14. *Canadian Camping* Vol. 24 No. 1, fall 1971 [src_cache_canadiancampingmagazine_vol24_no1_1971fall].
+15. YMCA recreational activities brochure, catalogued as 1976 [src_ymf_recreational_activities_brochure_1976].
+16. *Canadian Camping*, January 1976 [src_ia_canadian_camping_1976_01].
+17. *Canadian Camping* Vol. 28 No. 3, June 1976 [src_cache_canadiancampingmagazine_vol28_no3_1976june].
+18. *Canadian Camping* Vol. 29 No. 3, May 1977 [src_cache_canadiancampingmagazine_vol29_no3_1977may].
+19. *The Lookout* Vol. 1 No. 3, autumn 1993 [src_ia_the_lookout_1993].
 
 ## Research Notes
 
-<!-- Created 2026-08-14 (p_250) from f_2050 and f_2088. No new research for this spawn.
-     Open Question 1 is the honest core of this article. Robitaille signed the 1973 report from the branch post, and the same branch title (Camping and Outdoor Education) was later held by Derek Walsh in years when four independent documents prove Walsh was personally on site. So the title alone settles nothing either way, and the article says so instead of quietly assuming a 1973 on-site directorship.
-     The Bannerman detail is included because it is genuinely useful: three Bannermans appear in the 1970s Kanawana reports as staff and campers, which is the most plausible origin of the conflation that put Ross Bannerman in the Camp Directors table until 2026-08-14.
-     Status "stub" per the p_250 convention: no dedicated RALPH cycle, no VERIFY pass. -->
+<!-- VERIFY pass 2026-12-23 (p_287): 60 claims checked. Until that day the article said he ran the whole season with no one named under him, and that 1973 was his only year. His own report says otherwise. A passage arguing that his staff list followed a national professional standard was cut: the articles it relied on were printed in 1977. -->

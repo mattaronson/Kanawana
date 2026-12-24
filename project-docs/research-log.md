@@ -7310,3 +7310,11 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Results:** Geoff Anderson was the 1962 Lebanon student (f_6249). R. Locke's 1969 line is an appointment (f_6251). Potts followed Robitaille at the camping branch in 1973-74 (f_6252). R.A. Patten was a 1964 refugee volunteer (f_6250).
 **Already on file:** the Locke obituary (f_4935) had answered the mayor question; the task list had not caught up.
 **Not done:** the claim-by-claim check of the five drafts.
+
+## 2026-12-23 -- Five director articles checked claim by claim (p_287)
+
+**Method:** one reader per article, each claim traced to the cached text or page image, then the main problems re-checked before editing. About 258 claims: Locke 70, Robitaille 60, Turner 56, Shantz 38, Anderson 34.
+**Worst error:** a quotation. The 1943 annual report does not say four men "complete their Training Fellowships"; it says they complete their B.A. at Sir George Williams (f_6257).
+**Also wrong:** Locke over Turner in 1970 (it was Seaman, f_6256); Robitaille limited to 1973 with no one under him (f_6259); Turner's 1971 reasons said to be missing (f_6261); the 1965 release cited under another release's id.
+**New:** Locke left for business in 1955 (f_6253) and his 1950 Kanawana report is at Concordia (f_6255); two 1942 yearbook photographs of Shantz (f_6258).
+**Not read at source:** the YMCA Year Book lines (host not reachable; our transcription used), the Locke obituary (search snippets only) and the Gazette obituary.

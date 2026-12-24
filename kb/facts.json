@@ -1,8 +1,8 @@
 {
-  "version": "12.09",
-  "kb_version": "12.09",
+  "version": "12.10",
+  "kb_version": "12.10",
   "migrated_from": "3.3",
-  "fact_count": 6214,
+  "fact_count": 6225,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -34860,7 +34860,7 @@
     },
     {
       "fact_id": "f_2050",
-      "claim": "Leo J. Robitaille signed the Kamp Kanawana Director's Report 1973, dated August 17, 1973. No year other than 1973 is documented for him.",
+      "claim": "Leo J. Robitaille signed the Kamp Kanawana Director's Report 1973, dated August 17, 1973. No year other than 1973 is documented for him. [CORRECTED 2026-12-23: he says in the same report that he had been involved for three years, which points to 1971 to 1973 (f_6259).]",
       "sources": [
         "src_ia_kanawana_report_1973"
       ],
@@ -35385,7 +35385,7 @@
     },
     {
       "fact_id": "f_2080",
-      "claim": "Murray B. Shantz is named on the agenda of the Montreal YMCA annual meeting of 16 April 1956 as \"Assistant Metropolitan Program Secretary and Director of Kamp Kanawana\". He came from the General Secretaryship of the Cornwall YMCA, appointed Assistant Metropolitan Program Secretary 15 September 1954, and left in 1959 for the YMCA National Council staff, succeeded by A. Ross Seaman. 1956-1958 is INFERENCE from the absence of any recorded Kanawana staff change in the 1956 and 1957 employed-officer lists. The 1959 report's \"Murray G. Shantz\" is an OCR slip.",
+      "claim": "Murray B. Shantz is named on the agenda of the Montreal YMCA annual meeting of 16 April 1956 as \"Assistant Metropolitan Program Secretary and Director of Kamp Kanawana\". He came from the General Secretaryship of the Cornwall YMCA, appointed Assistant Metropolitan Program Secretary 15 September 1954, and left in 1959 for the YMCA National Council staff, succeeded by A. Ross Seaman. 1956-1958 is INFERENCE from the absence of any recorded Kanawana staff change in the 1956 and 1957 employed-officer lists. The 1959 report's \"Murray G. Shantz\" is an OCR slip. [CORRECTED 2026-12-23: the YMCA Year Books of 1957 and 1958 name him in the post (f_5265), so only 1955 is inferred. The 1959 page itself prints \"G.\"; it is not a scan error.]",
       "sources": [
         "src_ia_ymca_montreal_annual_reports_collection"
       ],
@@ -35455,7 +35455,7 @@
     },
     {
       "fact_id": "f_2084",
-      "claim": "A TWO-TIER Executive/on-site structure existed at Kanawana in 1969-1972 and then closed, twenty-five years before the 1995 arrangement the wiki dates the \"Two-Tier Era\" from. The 1970 season report prints an organisation chart with \"Camp Executive Director / Director of Camping\" above \"Camp Director\" and \"Asst. Camp Director\"; a January 1970 news release introduces Turner as Kanawana's \"on-site director and head of program\" while Roy Locke held the branch. By 1974 the split had closed -- Walsh simultaneously heads the branch and signs the camp report. The 1995 structure is a RETURN, not an invention.",
+      "claim": "A TWO-TIER Executive/on-site structure existed at Kanawana in 1969-1972 and then closed, twenty-five years before the 1995 arrangement the wiki dates the \"Two-Tier Era\" from. The 1970 season report prints an organisation chart with \"Camp Executive Director / Director of Camping\" above \"Camp Director\" and \"Asst. Camp Director\"; a January 1970 news release introduces Turner as Kanawana's \"on-site director and head of program\" while Roy Locke held the branch. By 1974 the split had closed -- Walsh simultaneously heads the branch and signs the camp report. The 1995 structure is a RETURN, not an invention. [CORRECTED 2026-12-23: Locke did not hold the branch in January 1970. A. Ross Seaman did (f_6256). The 1970 chart shows \"Camp Director\" and \"Executive Director of Camping\" side by side, joined by a line, and the 1971 chart has no Executive Director. Both charts read from the page images.]",
       "sources": [
         "src_ia_ymca_montreal_fonds_collection",
         "src_ia_ymca_montreal_annual_reports_collection"
@@ -35717,7 +35717,7 @@
     },
     {
       "fact_id": "f_2099",
-      "claim": "A CAMPER DROWNED at Kamp Kanawana in the summer of 1969. The Annual Report 1969 states under Health and Safety: \"The tragic drowing of one of our campers this Summer has forced us to look at our standards in the whole area of camping. We are convinced that, especially in terms of aquatics, hiking and tripping, both our training and standards are of the highest possible quality.\" The camper is not named anywhere in the digitized record; no date, location, or circumstance is given. This is the only known camper fatality in the camp's documented history and appeared nowhere in this wiki before 2026-08-14.",
+      "claim": "A CAMPER DROWNED at Kamp Kanawana in the summer of 1969. The Annual Report 1969 states under Health and Safety: \"The tragic drowing of one of our campers this Summer has forced us to look at our standards in the whole area of camping. We are convinced that, especially in terms of aquatics, hiking and tripping, both our training and standards are of the highest possible quality.\" The camper is not named anywhere in the digitized record; no date, location, or circumstance is given. This is the only known camper fatality in the camp's documented history and appeared nowhere in this wiki before 2026-08-14. [CORRECTED 2026-12-23: \"only known\" holds for Kanawana in the records held here. David Louden drowned in 1891 at the Montreal YMCA camp that came before it.]",
       "sources": [
         "src_ia_kanawana_report_1969"
       ],
@@ -39221,7 +39221,7 @@
     },
     {
       "fact_id": "f_2302",
-      "claim": "MURRAY B. SHANTZ ENTERED THE YMCA PROFESSION AS A MONTREAL TRAINEE. The 1943 annual report records that 'Murray Shantz, George Barker, Gordon Patrick and Lloyd Welton complete their TRAINING FELLOWSHIPS' under the association's policy 'of providing Training Fellowships to young men looking to the Assn. secretaryship as a career' -- eleven years before Montreal appointed him to camping. He also sat on the association's Boys' Camping Committee: the 1958 Camp Perrot annual report lists 'Murray B. Shantz' alongside Hedley Dimock, George Clouston, O. N. H. Owens and Dr. Preston Robb, so his camping involvement extended beyond Kanawana. And he was still a known name to the camp in 1993, appearing as 'Murry Shantz' in the alumni roll printed in The Lookout. The 1959 report's 'Murray G. Shantz' is a transcription slip; every other appearance gives B.",
+      "claim": "MURRAY B. SHANTZ ENTERED THE YMCA PROFESSION AS A MONTREAL TRAINEE. The 1943 annual report records that 'Murray Shantz, George Barker, Gordon Patrick and Lloyd Welton complete their TRAINING FELLOWSHIPS' under the association's policy 'of providing Training Fellowships to young men looking to the Assn. secretaryship as a career' -- eleven years before Montreal appointed him to camping. He also sat on the association's Boys' Camping Committee: the 1958 Camp Perrot annual report lists 'Murray B. Shantz' alongside Hedley Dimock, George Clouston, O. N. H. Owens and Dr. Preston Robb, so his camping involvement extended beyond Kanawana. And he was still a known name to the camp in 1993, appearing as 'Murry Shantz' in the alumni roll printed in The Lookout. The 1959 report's 'Murray G. Shantz' is a transcription slip; every other appearance gives B. [CORRECTED 2026-12-23: the quotation is wrong. The report says the four \"complete their B.A. degree course at Sir George Williams College\" (f_6257). The \"G.\" is printed on the 1959 page.]",
       "sources": [
         "src_ia_ymca_montreal_annual_reports_collection",
         "src_ia_camp_perrot_collection",
@@ -39251,7 +39251,7 @@
     },
     {
       "fact_id": "f_2304",
-      "claim": "JAMES H. TURNER'S PRE-KANAWANA POSTINGS, and confirmation that he was the ON-SITE director. 1967 annual report: 'J. Turner, Youth Secretary, International Branch to Assistant Secretary, Lachine-Dorval Branch'. November 1968 staff newsletter: a Youth-and-Industry pilot backed by 'five major companies and Chateauguay school officials' was 'conceived by JIM TURNER, THE BRANCH'S EXECUTIVE SECRETARY, who will also serve as co-ordinator' -- designed 'to give students an in-depth look at industry... tour plants, meet face-to-face with all levels of management'. September 1969: on the West Island / Lachine-Dorval amalgamation he became 'associate executive, with special responsibility for staff supervision and North Shore area development'. The news release of 29 January 1970, headed 'TURNER TO KANAWANA', then states he 'will be the ON-SITE DIRECTOR AND HEAD OF PROGRAM at Kamp Kanawana this summer... best known for his innovative approach to activities for school-age youngsters'; the French edition gives 'directeur et chef des programmes'. This settles the two-tier question for his tenure in the association's own words: Turner on site, Roy Locke over the Camping Branch above him.",
+      "claim": "JAMES H. TURNER'S PRE-KANAWANA POSTINGS, and confirmation that he was the ON-SITE director. 1967 annual report: 'J. Turner, Youth Secretary, International Branch to Assistant Secretary, Lachine-Dorval Branch'. November 1968 staff newsletter: a Youth-and-Industry pilot backed by 'five major companies and Chateauguay school officials' was 'conceived by JIM TURNER, THE BRANCH'S EXECUTIVE SECRETARY, who will also serve as co-ordinator' -- designed 'to give students an in-depth look at industry... tour plants, meet face-to-face with all levels of management'. September 1969: on the West Island / Lachine-Dorval amalgamation he became 'associate executive, with special responsibility for staff supervision and North Shore area development'. The news release of 29 January 1970, headed 'TURNER TO KANAWANA', then states he 'will be the ON-SITE DIRECTOR AND HEAD OF PROGRAM at Kamp Kanawana this summer... best known for his innovative approach to activities for school-age youngsters'; the French edition gives 'directeur et chef des programmes'. This settles the two-tier question for his tenure in the association's own words: Turner on site, Roy Locke over the Camping Branch above him. [CORRECTED 2026-12-23: A. Ross Seaman headed the Camping Branch when Turner was appointed, and Locke by the 1971 season (f_6256). The 1967 report also promotes Turner to Executive Secretary, Lachine-Dorval.]",
       "sources": [
         "src_ia_ymca_montreal_annual_reports_collection",
         "src_ia_ymca_montreal_fonds_collection"
@@ -39266,7 +39266,7 @@
     },
     {
       "fact_id": "f_2305",
-      "claim": "LEO J. ROBITAILLE RAN THE 1973 SEASON HANDS-ON -- an inference from three documents, stated as such. His Director's Report of 17 August 1973 is written in the first person of someone making operational decisions (recommendations to 'send at least two more people to the Canadian Canoe School', 'have less C.I.T.s in camp', and 'get a doctor... in the infirmary. With Medicare this is quite feasible at no cost to us') and names no on-site director above or below him. Two months later a news release of 26 October 1973 announcing Kanawana's winter season -- 'a lift, three downhill slopes, 20 miles of trails for cross-country skiing and snowshoeing, a club house and a baby-sitting service' -- states that 'INSTRUCTIONAL COURSES WILL BE DIRECTED BY LEO ROBITAILLE', and gives a residential contact number for 'Mrs. Elaine Robitaille'. A HANDOVER IS VISIBLE THE NEXT YEAR: the 1973-74 annual report lists the Camping and Outdoor Education Branch executive as 'T. Potts/L. Robitaille', both men named for the same post. DISAMBIGUATION: Georges Robitaille, president of the ACQ's French section in 1976-77 and a Recreation Canada consultant, appears repeatedly in Canadian Camping in these same years and is a DIFFERENT MAN. [CORRECTED 2026-12-23: the order of the change is now documented: Robitaille first, then Potts, in 1973-74 (f_6252).]",
+      "claim": "LEO J. ROBITAILLE RAN THE 1973 SEASON HANDS-ON -- an inference from three documents, stated as such. His Director's Report of 17 August 1973 is written in the first person of someone making operational decisions (recommendations to 'send at least two more people to the Canadian Canoe School', 'have less C.I.T.s in camp', and 'get a doctor... in the infirmary. With Medicare this is quite feasible at no cost to us') and names no on-site director above or below him. Two months later a news release of 26 October 1973 announcing Kanawana's winter season -- 'a lift, three downhill slopes, 20 miles of trails for cross-country skiing and snowshoeing, a club house and a baby-sitting service' -- states that 'INSTRUCTIONAL COURSES WILL BE DIRECTED BY LEO ROBITAILLE', and gives a residential contact number for 'Mrs. Elaine Robitaille'. A HANDOVER IS VISIBLE THE NEXT YEAR: the 1973-74 annual report lists the Camping and Outdoor Education Branch executive as 'T. Potts/L. Robitaille', both men named for the same post. DISAMBIGUATION: Georges Robitaille, president of the ACQ's French section in 1976-77 and a Recreation Canada consultant, appears repeatedly in Canadian Camping in these same years and is a DIFFERENT MAN. [CORRECTED 2026-12-23: the order of the change is now documented: Robitaille first, then Potts, in 1973-74 (f_6252).] [CORRECTED 2026-12-23: the report does name someone running the camp. Derek Walsh operated it in his absence and after he left early (f_6259). The October release announced courses he WOULD direct, and does not say the Robitaille number was a home. Georges Robitaille appears from 1975 to 1977, after Leo had left the branch.]",
       "sources": [
         "src_ia_kanawana_report_1973",
         "src_ia_ymca_montreal_annual_reports_collection",
@@ -70039,7 +70039,7 @@
     {
       "fact_id": "f_3979",
       "issue": 115,
-      "claim": "Leo Robitaille's Kanawana line \"All '73 staff could be re-hired unconditionally with the following exceptions\" is the last step of a nationally recommended procedure, written four years before Barry Lowes set that procedure out in print but describing the same practice.",
+      "claim": "Leo Robitaille's Kanawana line \"All '73 staff could be re-hired unconditionally with the following exceptions\" is the last step of a nationally recommended procedure, written four years before Barry Lowes set that procedure out in print but describing the same practice. [CORRECTED 2026-12-23: both articles in this comparison were printed in 1977, four years after his report, and nothing shows he knew of any such procedure.]",
       "category": "staff",
       "entities": [
         "Leo Robitaille",
@@ -96750,7 +96750,7 @@
         "YMCA of Montreal",
         "Sir George Williams College"
       ],
-      "claim": "THE ASSOCIATION'S TRAINING FELLOWSHIP AND ENROLMENT AT SIR GEORGE WILLIAMS COLLEGE WERE THE SAME THING SEEN FROM TWO ENDS, AND THIS WIKI HELD BOTH ENDS WITHOUT THE JOIN. wiki/people/murray-shantz.md quotes the Montreal YMCA's 1943 annual report: 'Murray Shantz, George Barker, Gordon Patrick and Lloyd Welton complete their Training Fellowships' -- the association's scheme for 'young men looking to the Assn. secretaryship as a career'. THREE OF THOSE FOUR NAMES ARE IN THE 1943 SIR GEORGE YEARBOOK as students of the college: Shantz and Barker under their own graduating entries, and 'L. Welton' beside 'M. Shantz' in the Georgian basketball team's player list. The fellows also acted as a body rather than as a category -- a volleyball team ('Mac Singleton's Fellowship men', 1942; 'the over confident Fellowship aspirants', 1943), a SIX-WEEK COURSE IN CLASS GYMNASTICS which 'each of the members of the group contributed to the instruction of', voluntary waiters at the athletic awards night 'under the able guidance of head-waiter G. N. Barker', a president and secretary of their own ('Pres. of Fellowship Men, '40, '41'; 'sec'y Fellowship 1942'), and an 'Executive Fellowship Secretaries Group' by 1943.",
+      "claim": "THE ASSOCIATION'S TRAINING FELLOWSHIP AND ENROLMENT AT SIR GEORGE WILLIAMS COLLEGE WERE THE SAME THING SEEN FROM TWO ENDS, AND THIS WIKI HELD BOTH ENDS WITHOUT THE JOIN. wiki/people/murray-shantz.md quotes the Montreal YMCA's 1943 annual report: 'Murray Shantz, George Barker, Gordon Patrick and Lloyd Welton complete their Training Fellowships' -- the association's scheme for 'young men looking to the Assn. secretaryship as a career'. THREE OF THOSE FOUR NAMES ARE IN THE 1943 SIR GEORGE YEARBOOK as students of the college: Shantz and Barker under their own graduating entries, and 'L. Welton' beside 'M. Shantz' in the Georgian basketball team's player list. The fellows also acted as a body rather than as a category -- a volleyball team ('Mac Singleton's Fellowship men', 1942; 'the over confident Fellowship aspirants', 1943), a SIX-WEEK COURSE IN CLASS GYMNASTICS which 'each of the members of the group contributed to the instruction of', voluntary waiters at the athletic awards night 'under the able guidance of head-waiter G. N. Barker', a president and secretary of their own ('Pres. of Fellowship Men, '40, '41'; 'sec'y Fellowship 1942'), and an 'Executive Fellowship Secretaries Group' by 1943. [CORRECTED 2026-12-23: the annual report quotation is wrong. It says the four \"complete their B.A. degree course at Sir George Williams College\" (f_6257), so it states the college link itself, for all four men.]",
       "sources": [
         "src_sgw_yearbook_1943"
       ],
@@ -101829,7 +101829,7 @@
     },
     {
       "fact_id": "f_5684",
-      "claim": "THE 1970 SUMMATION IS THE CAMP'S MOST CANDID SELF-ASSESSMENT IN THIS PROJECT, AND IT ARGUES FOR YEAR-ROUND STAFF FROM A SINGLE SENTENCE. James H. Turner closes the 1970 report with a stock-take. THE PRAISE IS REAL AND SPECIFIC: the camp has 'an excellent reputation through the relationships we have developed with campers, parents and staff', and 'our programs and activities are looked upon, BY OTHER CAMPS, as being of a superior quality'. THEN THE PLANT: 'we are basically trying to operate our camp with MOST OF ITS ORIGINAL FACILITIES. Our camp is INADEQUATE, OUT-DATED and at times GETS IN THE WAY of what we are trying to do - working with people. Our equipment is limited and at times there is not enough available to meet our program needs.' Written in the same report as the erosion passage about ground looking like 'a section of St. Catherine Street', it is a judgement on the whole physical camp and not one worn area. THE PROGRAMME CRITIQUE IS BLUNTER STILL: 'the program vehicles which we have used in relating to our campers have (a) DISINTEGRATED TO A BARE MINIMUM or (b) new innovative areas have been introduced in a LOW QUALITY MANNER (ie waterfront and tripping areas are the former and our riding program the latter)'. The waterfront and tripping -- the two things the 1971 report proposes rebuilding the whole camp around -- are here described as run down to a minimum. AND THE ARGUMENT FOR YEAR-ROUND STAFFING IS ONE RHETORICAL QUESTION, WITH THE SCALE OF THE PLACE IN IT: 'How then can we operate A $100,000 OPERATION WITH OVER 80 STAFF and involving APPROXIMATELY 800 CAMPERS on a PART-TIME BASIS?' That is the case behind the same report's recommendation to hire the Camp Director and Business Manager 'on a fulltime year round basis' and the senior staff on eight-month commitments. FINALLY, ON COEDUCATION: 'We have also moved into coeducational camping (for three years now) and NEED TO MAKE OUR POSITION VERY CLEAR AS TO WHERE WE STAND.' Three years in, the camp's own director says the institution has not settled what it thinks -- which is the request the long coed appendix (f_5678) then answers at length.",
+      "claim": "THE 1970 SUMMATION IS THE CAMP'S MOST CANDID SELF-ASSESSMENT IN THIS PROJECT, AND IT ARGUES FOR YEAR-ROUND STAFF FROM A SINGLE SENTENCE. James H. Turner closes the 1970 report with a stock-take. THE PRAISE IS REAL AND SPECIFIC: the camp has 'an excellent reputation through the relationships we have developed with campers, parents and staff', and 'our programs and activities are looked upon, BY OTHER CAMPS, as being of a superior quality'. THEN THE PLANT: 'we are basically trying to operate our camp with MOST OF ITS ORIGINAL FACILITIES. Our camp is INADEQUATE, OUT-DATED and at times GETS IN THE WAY of what we are trying to do - working with people. Our equipment is limited and at times there is not enough available to meet our program needs.' Written in the same report as the erosion passage about ground looking like 'a section of St. Catherine Street', it is a judgement on the whole physical camp and not one worn area. THE PROGRAMME CRITIQUE IS BLUNTER STILL: 'the program vehicles which we have used in relating to our campers have (a) DISINTEGRATED TO A BARE MINIMUM or (b) new innovative areas have been introduced in a LOW QUALITY MANNER (ie waterfront and tripping areas are the former and our riding program the latter)'. The waterfront and tripping -- the two things the 1971 report proposes rebuilding the whole camp around -- are here described as run down to a minimum. AND THE ARGUMENT FOR YEAR-ROUND STAFFING IS ONE RHETORICAL QUESTION, WITH THE SCALE OF THE PLACE IN IT: 'How then can we operate A $100,000 OPERATION WITH OVER 80 STAFF and involving APPROXIMATELY 800 CAMPERS on a PART-TIME BASIS?' That is the case behind the same report's recommendation to hire the Camp Director and Business Manager 'on a fulltime year round basis' and the senior staff on eight-month commitments. FINALLY, ON COEDUCATION: 'We have also moved into coeducational camping (for three years now) and NEED TO MAKE OUR POSITION VERY CLEAR AS TO WHERE WE STAND.' Three years in, the camp's own director says the institution has not settled what it thinks -- which is the request the long coed appendix (f_5678) then answers at length. [CORRECTED 2026-12-23: the 1971 proposal was for hikes and canoe trips only. Waterfront plus tripping was the 1970 recommendation. The 1971 report gives its own reasons (f_6261).]",
       "sources": [
         "src_ia_kanawana_report_1970"
       ],
@@ -101864,7 +101864,7 @@
     },
     {
       "fact_id": "f_5686",
-      "claim": "THE CAMP HAD TWO DOCTORS IN 1970 AND NONE IN 1971. The 1970 report: 'For campers health we had TWO EXCELLENT DOCTORS with us for the Summer. They were concerned about each camper and their personal problems and were an asset to us. Our Nurse worked extra duty because of her interest in the campers and her concern for our CYSTIC FIBROSIS CAMPERS.' The 1971 report, already recorded at f_2423, has NO DOCTOR IN RESIDENCE that year -- the nurse carrying the load alone, and sick campers, 'sometimes 8 at one time', driven to the doctor in St. Sauveur with a standing decision about whether to wait for consulting hours there or drive on to St. Jerome or Montreal. SO MEDICAL COVER WENT FROM TWO RESIDENT DOCTORS TO NONE IN A SINGLE YEAR, and neither report remarks on the change. Two further details join up across the same pair of reports. The 1970 nurse's extra duty is attributed to the C.F. campers, which is the same season recorded at f_5676 -- so the arrival of children needing daily therapy and the nurse's overwork are the same fact seen from two sections of one document. And by 1978 the camp is thanking an outside physician, Dr Don Smith, for 'covering the infirmary at the end of the summer' (f_5659), which suggests the 1970 arrangement of resident doctors did not return.",
+      "claim": "THE CAMP HAD TWO DOCTORS IN 1970 AND NONE IN 1971. The 1970 report: 'For campers health we had TWO EXCELLENT DOCTORS with us for the Summer. They were concerned about each camper and their personal problems and were an asset to us. Our Nurse worked extra duty because of her interest in the campers and her concern for our CYSTIC FIBROSIS CAMPERS.' The 1971 report, already recorded at f_2423, has NO DOCTOR IN RESIDENCE that year -- the nurse carrying the load alone, and sick campers, 'sometimes 8 at one time', driven to the doctor in St. Sauveur with a standing decision about whether to wait for consulting hours there or drive on to St. Jerome or Montreal. SO MEDICAL COVER WENT FROM TWO RESIDENT DOCTORS TO NONE IN A SINGLE YEAR, and neither report remarks on the change. Two further details join up across the same pair of reports. The 1970 nurse's extra duty is attributed to the C.F. campers, which is the same season recorded at f_5676 -- so the arrival of children needing daily therapy and the nurse's overwork are the same fact seen from two sections of one document. And by 1978 the camp is thanking an outside physician, Dr Don Smith, for 'covering the infirmary at the end of the summer' (f_5659), which suggests the 1970 arrangement of resident doctors did not return. [CORRECTED 2026-12-23: the 1971 report does remark on it: the nurse's responsibilities \"were increased this year due to the fact that we did not have a doctor in residence\". Resident doctors were back by 1976 (f_6262). The 1970 report does not call its two doctors resident.]",
       "sources": [
         "src_ia_kanawana_report_1970",
         "src_ia_kanawana_report_1971"
@@ -103161,7 +103161,7 @@
     },
     {
       "fact_id": "f_5756",
-      "claim": "THE VOLUNTEER WHO REBUILT CAMP PERROT'S BARN WAS A YMCA SECRETARY ON HIS WAY UP, AND THE 1947 REPORT GIVES HIS FIRST NAME. The 1948 Camp Perrot season report records that 'The Foremen's Club of Montreal, WITH THE LEADERSHIP OF MR. N. MILLINGTON, have taken over the old Barn as their service project. They came out several Saturday afternoons and have laid a new floor, installed electric lights' -- the start of the recreation hall that site/camp-perrot.md follows across two documents and that is never finished. The article had the club and the barn and not the man. He is NORMAN J. MILLINGTON: the Montreal annual report for the year ending 31 March 1947 has 'Central Branch was strengthened by the appointment of NORMAN J. MILLINGTON as Membership Secretary', so the barn project falls about a year into his Montreal career; and the 1954 report has 'Mr. N. A. Millington, Executive Secretary of Westmount Branch' appointed Metropolitan Assistant Secretary on 1 September 1954 AND SUCCEEDED AT WESTMOUNT BY R. D. LOCKE. The 1954 volume's middle initial A is very probably a scan of the J the 1947 volume spells out; both readings are shown. SO THE MAN ROY LOCKE FOLLOWED INTO THE WESTMOUNT CHAIR had led the volunteer club that rebuilt another of the association's camps six years earlier, and people/roy-locke.md had him only as the initials 'N. A. Millington'. WHAT THE JOIN SHOWS BEYOND THE NAME: a 'service project' at this association meant paid staff and lay members in the same club, working on a camp neither of them ran.",
+      "claim": "THE VOLUNTEER WHO REBUILT CAMP PERROT'S BARN WAS A YMCA SECRETARY ON HIS WAY UP, AND THE 1947 REPORT GIVES HIS FIRST NAME. The 1948 Camp Perrot season report records that 'The Foremen's Club of Montreal, WITH THE LEADERSHIP OF MR. N. MILLINGTON, have taken over the old Barn as their service project. They came out several Saturday afternoons and have laid a new floor, installed electric lights' -- the start of the recreation hall that site/camp-perrot.md follows across two documents and that is never finished. The article had the club and the barn and not the man. He is NORMAN J. MILLINGTON: the Montreal annual report for the year ending 31 March 1947 has 'Central Branch was strengthened by the appointment of NORMAN J. MILLINGTON as Membership Secretary', so the barn project falls about a year into his Montreal career; and the 1954 report has 'Mr. N. A. Millington, Executive Secretary of Westmount Branch' appointed Metropolitan Assistant Secretary on 1 September 1954 AND SUCCEEDED AT WESTMOUNT BY R. D. LOCKE. The 1954 volume's middle initial A is very probably a scan of the J the 1947 volume spells out; both readings are shown. SO THE MAN ROY LOCKE FOLLOWED INTO THE WESTMOUNT CHAIR had led the volunteer club that rebuilt another of the association's camps six years earlier, and people/roy-locke.md had him only as the initials 'N. A. Millington'. WHAT THE JOIN SHOWS BEYOND THE NAME: a 'service project' at this association meant paid staff and lay members in the same club, working on a camp neither of them ran. [CORRECTED 2026-12-23: the page images of the 1954 and 1955 reports both plainly print \"N.A. Millington\", so the A is not a scan fault. The 1956 report calls the Westmount executive Norman Millington.]",
       "sources": [
         "src_ymf_1948_camp_perrot_season_report",
         "src_ymf_sgw_ymca_annual_report_1947",
@@ -111940,9 +111940,9 @@
     },
     {
       "fact_id": "f_6250",
-      "claim": "A Montreal YMCA news release of 1965 on volunteers for refugee work in Jordan, Lebanon and the Gaza Strip names earlier participants: R.D. Sallery (Montreal, 1961), \"J.G. Anderson (North Toronto, now Regina 'Y' Youth Work Secretary)\", N.J. Griggs, M.A. Horn, and \"R.A. Patten (Montreal student Sir George Williams University)\", ending \"who were 1964 volunteers\". The wording does not make clear whether Anderson is one of the 1964 group. Read from the page image. That J.G. Anderson is Geoff Anderson is likely but not stated.",
+      "claim": "A Montreal YMCA news release of 1965 on volunteers for refugee work in Jordan, Lebanon and the Gaza Strip names earlier participants: R.D. Sallery (Montreal, 1961), \"J.G. Anderson (North Toronto, now Regina 'Y' Youth Work Secretary)\", N.J. Griggs, M.A. Horn, and \"R.A. Patten (Montreal student Sir George Williams University)\", ending \"who were 1964 volunteers\". The wording does not make clear whether Anderson is one of the 1964 group. Read from the page image. That J.G. Anderson is Geoff Anderson is likely but not stated. [CORRECTED 2026-12-23: first filed under the id of a different release, of 27 April 1965.]",
       "sources": [
-        "src_ia_news_release_1965"
+        "src_cache_news_release_1965"
       ],
       "confidence": "stated",
       "category": "people",
@@ -111993,6 +111993,201 @@
       "date_ref": "1973-1974",
       "conflicts_with": [],
       "added_version": "12.09",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6253",
+      "claim": "\"Roy D. Locke resigned as Executive Secretary of Westmount Branch in order to enter business, N.A. Millington returned to his former position as Executive Secretary of this Branch after a year as Public Relations Secretary in the Metropolitan Office.\" YMCA of Montreal annual report 1955.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1955"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Roy Locke",
+        "Norman Millington"
+      ],
+      "date_ref": "1955",
+      "conflicts_with": [],
+      "added_version": "12.10",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6254",
+      "claim": "Roy D. Locke joined the Notre Dame de Grace branch of the Montreal YMCA as Boys' Work Secretary in the year ended 31 March 1945, and as Executive Secretary of Eastern Communities was appointed Metropolitan Boys' Work Secretary in the year ended 31 March 1949.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1945",
+        "src_ymf_sgw_ymca_annual_report_1949"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Roy Locke"
+      ],
+      "date_ref": "1945-1949",
+      "conflicts_with": [],
+      "added_version": "12.10",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6255",
+      "claim": "The McMorris thesis cites \"Annual Report of Kamp Kanawana 1950 by Roy D. Locke\", YMCA of Montreal fonds, Kanawana General Administration, P145/12B01, Annual Reports 1950 (Concordia University).",
+      "sources": [
+        "src_mcmorris_thesis"
+      ],
+      "confidence": "stated",
+      "category": "documents",
+      "entities": [
+        "Roy Locke",
+        "Concordia University"
+      ],
+      "date_ref": "1950",
+      "conflicts_with": [],
+      "added_version": "12.10",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6256",
+      "claim": "A. ROSS SEAMAN HEADED THE NEW CAMPING BRANCH BEFORE LOCKE. A release of 28 November 1969 announces that Kanawana, Les Voyageurs and Perrot now form a special branch and that Seaman will direct it. The report for the year ended 31 May 1970 lists \"Camping Branch F.J. Nobbs A. Ross Seaman\". A release of 25 September 1970 announces Seaman is leaving for the Cornwall Y. R. Locke first appears for the branch in the report for the year ended 31 May 1971. No source gives the handover date.",
+      "sources": [
+        "src_ymf_news_release_1969_11_28",
+        "src_ymf_sgw_ymca_annual_report_1969",
+        "src_ymf_news_release_1970_09_25",
+        "src_ymf_sgw_ymca_annual_report_1970_1971"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "A. Ross Seaman",
+        "Roy Locke",
+        "James H. Turner"
+      ],
+      "date_ref": "1969-1971",
+      "conflicts_with": [],
+      "added_version": "12.10",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6257",
+      "claim": "The 1943 YMCA of Montreal annual report, read from the page image: \"We have continued our policy with respect to providing Training Fellowships to young men looking to the Assn. secretaryship as a career. Murray Shantz, George Barker, Gordon Patrick and Lloyd Welton complete their B.A. degree course at Sir George Williams College at the end of the current academic year.\"",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1943"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Murray Shantz",
+        "George Barker",
+        "Gordon Patrick",
+        "Lloyd Welton"
+      ],
+      "date_ref": "1943",
+      "conflicts_with": [],
+      "added_version": "12.10",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6258",
+      "claim": "Two captioned photographs of M. Shantz are in the 1942 Sir George Williams yearbook, read from the page images. \"(EXECUTIVES) STUDENTS' CHRISTIAN MOVEMENT. Back Row, left to right, G. Patrick, M. Shantz. Front Row, A. Wilkinson, A. Hooker, G. Barker.\" And \"GEORGIANS '42 INTERMED. PROV. CHAMPS\", basketball, top row: S. Armstrong, M. Ram, G. Pearson, L. Welton, M. Shantz, R. Germaney (Coach).",
+      "sources": [
+        "src_sgw_yearbook_1942"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Murray Shantz",
+        "Gordon Patrick",
+        "George Barker",
+        "Lloyd Welton"
+      ],
+      "date_ref": "1942",
+      "conflicts_with": [],
+      "added_version": "12.10",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6259",
+      "claim": "LEO ROBITAILLE WAS INVOLVED FOR THREE YEARS, LEFT CAMP EARLY IN 1973 AND WAS LEAVING THE YMCA. His 1973 report: \"my last report on Kamp Kanawana. To me, the summer of 1973 was the best one, in the three years I was involved\"; \"My reasons for leaving the Association are in no way connected with Kanawana\"; and of Derek Walsh, \"his supervision and operation of the camp in my absence ... It was a comfort to me, leaving camp early as I did, knowing he was there to carry-on.\"",
+      "sources": [
+        "src_ia_kanawana_report_1973"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Leo Robitaille",
+        "Derek Walsh"
+      ],
+      "date_ref": "1971-1973",
+      "conflicts_with": [],
+      "added_version": "12.10",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6260",
+      "claim": "The YMCA of Montreal's 1992 annual report records that in April 1992 the Gabrielle and Maurice A. Masse Award \"was dedicated posthumously to Mr. Roy D. Locke. His wife, Patricia Locke, accepted the award. Roy D. Locke devoted 54 years of his life to the YMCA\", and calls him a founding member of the Endowment and Planned Giving Program of the Foundation.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1992"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Roy Locke",
+        "Patricia Locke"
+      ],
+      "date_ref": "1992",
+      "conflicts_with": [],
+      "added_version": "12.10",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6261",
+      "claim": "JAMES H. TURNER GAVE HIS REASONS FOR THE 1971 PROPOSAL IN THE 1971 REPORT: \"It is not that something is missing but that too much is involved\"; the added programs came at the cost of \"our tripping quality\"; the camp could \"operate the best tripping ... camp in Quebec if not in Canada\" and should \"set our focus in this direction and eliminate all other areas\"; \"The hiking areas around St. Sauveur are rapidly disappearing\". The present property would be used for experimental programs or rentals, allowing time for major renovations.",
+      "sources": [
+        "src_ia_kanawana_report_1971"
+      ],
+      "confidence": "stated",
+      "category": "programs",
+      "entities": [
+        "James H. Turner"
+      ],
+      "date_ref": "1971",
+      "conflicts_with": [],
+      "added_version": "12.10",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6262",
+      "claim": "Kanawana had a resident doctor again in 1976, Seymour Blum, \"the first time in many years\", and in 1977, Sharon Levine and Don Smith.",
+      "sources": [
+        "src_ia_kanawana_directors_report_1976",
+        "src_ia_kanawana_report_1977"
+      ],
+      "confidence": "stated",
+      "category": "programs",
+      "entities": [
+        "Seymour Blum",
+        "Sharon Levine",
+        "Don Smith"
+      ],
+      "date_ref": "1976-1977",
+      "conflicts_with": [],
+      "added_version": "12.10",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6263",
+      "claim": "Geoff Anderson's 1969 report recommended appointing the camp director by 15 November and setting the capacity of Kamp Kanawana at 210 campers, and records the first coed C.I.T. program, with 12 male and 4 female C.I.T.s.",
+      "sources": [
+        "src_ia_kanawana_report_1969"
+      ],
+      "confidence": "stated",
+      "category": "programs",
+      "entities": [
+        "Geoff Anderson"
+      ],
+      "date_ref": "1969",
+      "conflicts_with": [],
+      "added_version": "12.10",
       "added_by": "ralph_loop"
     }
   ]

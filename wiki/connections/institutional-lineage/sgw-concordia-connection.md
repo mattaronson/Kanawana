@@ -48,14 +48,13 @@ its academic half. That is what A. Ross Seaman's obituary means when it says he 
 as a YMCA Fellowship Secretary" in the 1940s,^11 and it is what Ron Hupfield was doing while managing
 Strathcona Hall and directing Camp Otoreke.
 
-**This wiki already held the other end of it without the join.**
-[[people/murray-shantz|Murray B. Shantz]] quotes the Montreal YMCA's 1943 annual report: "Murray
-Shantz, George Barker, Gordon Patrick and Lloyd Welton complete their **Training Fellowships**" — the
-association's scheme for "young men looking to the Assn. secretaryship as a career." **Three of those
-four names are in the 1943 Sir George yearbook as students of the college**: Shantz and Barker under
-their own graduating entries, and "L. Welton" beside "M. Shantz" in the Georgian basketball team's
-player list.^12 The Training Fellowship and enrolment here were the same thing described from two
-ends, by the two institutions that shared the man.
+**The association's own report says the same.** The 1943 annual report, under Training Fellowships for
+"young men looking to the Assn. secretaryship as a career", records that "Murray Shantz, George Barker,
+Gordon Patrick and Lloyd Welton complete their **B.A. degree course at Sir George Williams College** at
+the end of the current academic year" [f_6257]. The 1943 yearbook has [[people/murray-shantz|Murray B.
+Shantz]] and Barker under their own graduating entries, and "L. Welton" beside "M. Shantz" in the
+basketball team's player list.^12 The 1942 yearbook pictures "G. Patrick" with Shantz and Barker
+[f_6258].
 
 **They behaved as a cohort, not a category.** The Fellowship students fielded a volleyball team
 ("Mac Singleton's Fellowship men" in 1942; "the over confident Fellowship aspirants" taken "down a

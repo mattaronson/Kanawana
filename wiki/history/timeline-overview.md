@@ -19,8 +19,8 @@ This is a navigation hub, not a new research article: it draws together what the
 | 1920s | Growth into a full physical camp; Council Ring built (1922); Woodcraft League charter (1922); totem pole (1927) | G.D. Brandon (1921), Ereaux (1922), Paterson (1923), Harold C. Cross (~1925–1928) | [[history/interwar-era\|The Interwar Era]] | ~161 |
 | 1930s | 1933: Ralph Dawson writes the first camp history; Depression-era finances undocumented, staffing record continues | Nelson McEwen (c.1927–1947, overseer), Ralph Dawson (1933?), Greig Macdiarmid (1935–1939) | [[history/interwar-era\|The Interwar Era]] | ~155 |
 | 1940s | Wartime operations, British evacuees (attended 1940, revealed in the June 1941 broadcast); 1946 polio outbreak | Howie Langille (1941), R.H. Hanagan (1942, 1946) | [[history/wartime-kanawana\|Wartime Kanawana]] | ~158 |
-| 1950s | Post-war gap in the directorial record | (gap 1947–1958; A. Ross Seaman by 1959) | [[history/postwar-gap\|The Postwar Gap]] | ~78 |
-| 1960s | Coeducation pilot begins (1967–1970), formalized 1968/1969; Canada's Centennial (1967 Centenary Journey) | A. Ross Seaman (1959–1968), Ross Bannerman (1969) | [[history/centennial-1967\|The 1967 Centennial]]; [[history/postwar-gap\|The Postwar Gap]] | ~168 |
+| 1950s | Thinly documented years; three directors now named | Roy D. Locke (1947–1954), Murray B. Shantz (1955–1958), A. Ross Seaman (from 1959) | [[history/postwar-gap\|The Postwar Gap]] | ~78 |
+| 1960s | Coeducation pilot begins (1967–1970), formalized 1968/1969; Canada's Centennial (1967 Centenary Journey) | A. Ross Seaman (1959–1968), Geoff Anderson (1969) | [[history/centennial-1967\|The 1967 Centennial]]; [[history/postwar-gap\|The Postwar Gap]] | ~168 |
 | 1970s | Coeducation consolidated; first all-female Voyageur trip (1972); section structure reorganized along gender lines by the early 1980s | Derek Walsh / Stuart McLean (asst., 1974–75), Dave Twynam (1979–1982) | [[history/between-centennials\|Between Centennials]] | ~124 |
 | 1980s | Section/program structure matures | Nancy Sawyer (asst., 1980), Peter Goddard (~1981–1985?), Jay Netherwood (1986–**1987, documented**), Bruce Netherwood (1988–) | [[history/between-centennials\|Between Centennials]] | ~105 |
 | 1990s | Bruce Netherwood directorship (to 1994); camp's Centennial (1994); Two-Tier Era begins (1995) | Bruce Netherwood (1989–1994); Arleen Boyer (Exec.) / Joanna Hoad (on-site) from 1995 | [[history/centennial-1994\|The 1994 Centennial]]; [[history/modern-era\|The Modern Era]] | ~93 |
@@ -44,7 +44,7 @@ Fully covered in [[history/wartime-kanawana|Wartime Kanawana]]: the 1941 season 
 
 ## The 1950s: The Post-War Gap
 
-Now covered in [[history/postwar-gap|The Postwar Gap]] — the thinnest-documented decade in the camp's history. Nelson McEwen departed in 1947; A. Ross Seaman's directorship is confirmed only from 1959. No director is documented for the intervening decade, and this remains an open question tracked there and in [[people/directors-index|Directors and Staff of Camp Kanawana]]'s Gap Periods section.
+Now covered in [[history/postwar-gap|The Postwar Gap]] — the thinnest-documented decade in the camp's history. Nelson McEwen departed in 1947; Roy D. Locke became Camp Chief that summer, Murray B. Shantz is named as director from 1956 to 1958, and A. Ross Seaman from 1959. A few seasons between them rest on inference; see that article and [[people/directors-index|Directors and Staff of Camp Kanawana]]'s Gap Periods section.
 
 ## The 1960s: Centennial and Coeducation
 
