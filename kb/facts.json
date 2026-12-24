@@ -1,8 +1,8 @@
 {
-  "version": "12.10",
-  "kb_version": "12.10",
+  "version": "12.11",
+  "kb_version": "12.11",
   "migrated_from": "3.3",
-  "fact_count": 6225,
+  "fact_count": 6259,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -14074,7 +14074,7 @@
     },
     {
       "fact_id": "f_0868",
-      "claim": "Edgar Smee's 30-year absence from Hamilton (c.1938-1968) aligns with his documented Kanawana service (1939 Juvenile section director, 1942 Resident Director), suggesting he may have been based in Montreal during that period for YMCA work.",
+      "claim": "Edgar Smee's 30-year absence from Hamilton (c.1938-1968) aligns with his documented Kanawana service (1939 Juvenile section director, 1942 Resident Director), suggesting he may have been based in Montreal during that period for YMCA work. [CORRECTED 2026-12-24: the 1939 annual report confirms the move: he came from three years at the Hamilton YMCA to Cote St. Paul (f_6282).]",
       "sources": [
         "src_mcmorris_thesis",
         "src_gazette_1942_parade",
@@ -36123,7 +36123,7 @@
     },
     {
       "fact_id": "f_2122",
-      "claim": "CATALOGUING DEFECT: the Kanawana orienteering map in the digitized fonds is catalogued as 1974 and cannot be. It shows KATIMAVIK (the 1978 director's report calls it \"the new recreation hall\"), the SAUNA (built summer 1974) and the GRAND PORTAGE (first named 1976). The map is c.1978-1982 at the earliest. Its 32-structure legend is the fullest building list the project has, and it reveals a compass-and-light naming scheme (North Wind, South Wind, Northern Light, Midi du Soleil, Lighthouse, Compass) confirmed live in the 1979 report.",
+      "claim": "CATALOGUING DEFECT: the Kanawana orienteering map in the digitized fonds is catalogued as 1974 and cannot be. It shows KATIMAVIK (the 1978 director's report calls it \"the new recreation hall\"), the SAUNA (built summer 1974) and the GRAND PORTAGE (first named 1976). The map is c.1978-1982 at the earliest. Its 32-structure legend is the fullest building list the project has, and it reveals a compass-and-light naming scheme (North Wind, South Wind, Northern Light, Midi du Soleil, Lighthouse, Compass) confirmed live in the 1979 report. [CORRECTED 2026-12-24: the map is signed and dated 1994 (f_6276).]",
       "sources": [
         "src_ia_ymca_montreal_fonds_collection",
         "src_ia_kanawana_report_1978"
@@ -85903,7 +85903,9 @@
         "src_ia_kanawana_report_1978"
       ],
       "confidence": "stated",
-      "conflicts_with": [],
+      "conflicts_with": [
+        "f_6280"
+      ],
       "added_version": "6.25",
       "added_by": "manual"
     },
@@ -87800,7 +87802,7 @@
     },
     {
       "fact_id": "f_4926",
-      "claim": "M. E. WILLIAMS IS NOT IDENTIFIED, AND THERE ARE THREE WILLIAMSES TO KEEP APART. The name \"M. E. Williams\" occurs EXACTLY ONCE in this project's entire source cache -- in the 1923 Gas-Bag Extra itself. The annual reports for 1917 through 1924 mention no cup, trophy or shield in a camp context, so neither the gift of the cups nor their lapse is documented. WHAT THE REPORTS DO CARRY IS A DIFFERENT MAN: GEORGE E. WILLIAMS, on the association's board list in 1913, 1914, 1915, 1916, 1917 and 1918, appointed in June 1915 an Advisory Member of the Board of the Italian Y.M.C.A. alongside W. E. Cushing, and from January 1916 Chairman of the new committee for Work Amongst Foreigners. HIS INITIALS ARE G. E., NOT M. E., AND NOTHING RECORDED OF HIM IS CAMP WORK. He is a candidate on dates alone -- the cups begin in 1917, in the middle of his board service -- and this fact does not identify him. THE THIRD WILLIAMS IS A TRAP: SIR GEORGE WILLIAMS, founder of the YMCA, died in England in 1905 and gave his name to Sir George Williams College; the 1916 report mentions his death in the same volume as George E. Williams. And a FOURTH, C. T. WILLIAMS, was the association's President around 1899-1902. Four Williamses, one of whom gave two cups, and the record does not say which.",
+      "claim": "M. E. WILLIAMS IS NOT IDENTIFIED, AND THERE ARE THREE WILLIAMSES TO KEEP APART. The name \"M. E. Williams\" occurs EXACTLY ONCE in this project's entire source cache -- in the 1923 Gas-Bag Extra itself. The annual reports for 1917 through 1924 mention no cup, trophy or shield in a camp context, so neither the gift of the cups nor their lapse is documented. WHAT THE REPORTS DO CARRY IS A DIFFERENT MAN: GEORGE E. WILLIAMS, on the association's board list in 1913, 1914, 1915, 1916, 1917 and 1918, appointed in June 1915 an Advisory Member of the Board of the Italian Y.M.C.A. alongside W. E. Cushing, and from January 1916 Chairman of the new committee for Work Amongst Foreigners. HIS INITIALS ARE G. E., NOT M. E., AND NOTHING RECORDED OF HIM IS CAMP WORK. He is a candidate on dates alone -- the cups begin in 1917, in the middle of his board service -- and this fact does not identify him. THE THIRD WILLIAMS IS A TRAP: SIR GEORGE WILLIAMS, founder of the YMCA, died in England in 1905 and gave his name to Sir George Williams College; the 1916 report mentions his death in the same volume as George E. Williams. And a FOURTH, C. T. WILLIAMS, was the association's President around 1899-1902. Four Williamses, one of whom gave two cups, and the record does not say which. [CORRECTED 2026-12-24: the name is not unique in the cache. The 1893 YMCA Year Book lists an M. E. Williams among American college associations, almost certainly someone else. The 1918 report also has a \"Mr. Williams\" acting part time as physical director at the Railroad Branch, with no initials.]",
       "sources": [
         "src_ymf_the_gas_bag_extra_vol_13_no_1",
         "src_ia_ymca_montreal_annual_reports_collection"
@@ -88147,7 +88149,7 @@
         "Universal Postal Union",
         "Post Office Department"
       ],
-      "claim": "THE KANAWANA POST OFFICE OPENED BETWEEN MARCH 1909 AND JUNE 1912, ON AN INTERNATIONAL AUTHORITY. The Universal Postal Union's International Bureau published its Dictionnaire des bureaux de poste at Lausanne in NOVEMBER 1909, listing \"les noms des bureaux de poste de tous les pays faisant partie de l'Union postale universelle, a la date du 1er mars 1909\". KANAWANA IS NOT IN IT. The same Internet Archive item carries a SUPPLEMENT of AOUT 1912, whose own Observations state that it contains \"les changements au Dictionnaire des bureaux de poste (edition de novembre 1909) qui ont ete notifies au Bureau international par les divers Offices de l'Union... depuis la publication de cet ouvrage jusqu'au 1er juin 1912\", divided into Bureaux a ajouter (pages 1-93), Bureaux a biffer (94-143) and Modifications (144-191). KANAWANA IS IN THE SUPPLEMENT, IN PART I, BUREAUX A AJOUTER, given as \"Canada, Quebec\". Verified by line number in the djvu text: the entry is at line 908066, the last \"Bureaux a ajouter\" heading before it at 907856, and the first \"Bureaux a biffer\" heading at 944546. SO THE OFFICE DID NOT EXIST ON 1 MARCH 1909 AND DID EXIST BY 1 JUNE 1912 -- a three-year window for its opening, which is the first bracket this project has on it and which sits exactly across the YMCA's purchase of the Saint-Sauveur site in 1910. THE COLUMN ALIGNMENT WAS CHECKED rather than assumed: the OCR prints the names and the countries as two separate runs, and counting back from the end gives Kanchen-Chekiang, Kanchausi-Etawah, Kancha-Pindi, Kanaya-Kazusa, KANAWYER-E.-U. d'Am. Cal., KANAWANA-CANADA QUEBEC, Kanada-Japon Buzen. Kanawyer is a real place in California, which is what the alignment assigns it; an offset of one would put Kanawyer in Canada and Kanawana in the United States. A TRAP WORTH RECORDING: the Internet Archive catalogues the whole item as \"1909\". Taken at face value that would put a Kanawana post office before the YMCA arrived and unsettle the account of how the place got its name. It is in the 1912 supplement. STILL NOT ESTABLISHED: the exact opening date, the closing date, the postmaster, and whether the office was the camp's own or served a wider seasonal settlement. || THE BRACKET NARROWED THE SAME DAY, at its closing end. Rand McNally's Indexed Pocket Map and Shippers' Guide of Quebec for 1911 carries \"Kanawana, Terrebonne, (Summer P. O.)\" (f_4936). So the office existed by 1911, not merely by June 1912, and the window for its opening is MARCH 1909 TO SOME POINT IN OR BEFORE 1911 -- which is to say, it opened either just before or just after the YMCA bought the Saint-Sauveur site in 1910.",
+      "claim": "THE KANAWANA POST OFFICE OPENED BETWEEN MARCH 1909 AND JUNE 1912, ON AN INTERNATIONAL AUTHORITY. The Universal Postal Union's International Bureau published its Dictionnaire des bureaux de poste at Lausanne in NOVEMBER 1909, listing \"les noms des bureaux de poste de tous les pays faisant partie de l'Union postale universelle, a la date du 1er mars 1909\". KANAWANA IS NOT IN IT. The same Internet Archive item carries a SUPPLEMENT of AOUT 1912, whose own Observations state that it contains \"les changements au Dictionnaire des bureaux de poste (edition de novembre 1909) qui ont ete notifies au Bureau international par les divers Offices de l'Union... depuis la publication de cet ouvrage jusqu'au 1er juin 1912\", divided into Bureaux a ajouter (pages 1-93), Bureaux a biffer (94-143) and Modifications (144-191). KANAWANA IS IN THE SUPPLEMENT, IN PART I, BUREAUX A AJOUTER, given as \"Canada, Quebec\". Verified by line number in the djvu text: the entry is at line 908066, the last \"Bureaux a ajouter\" heading before it at 907856, and the first \"Bureaux a biffer\" heading at 944546. SO THE OFFICE DID NOT EXIST ON 1 MARCH 1909 AND DID EXIST BY 1 JUNE 1912 -- a three-year window for its opening, which is the first bracket this project has on it and which sits exactly across the YMCA's purchase of the Saint-Sauveur site in 1910. THE COLUMN ALIGNMENT WAS CHECKED rather than assumed: the OCR prints the names and the countries as two separate runs, and counting back from the end gives Kanchen-Chekiang, Kanchausi-Etawah, Kancha-Pindi, Kanaya-Kazusa, KANAWYER-E.-U. d'Am. Cal., KANAWANA-CANADA QUEBEC, Kanada-Japon Buzen. Kanawyer is a real place in California, which is what the alignment assigns it; an offset of one would put Kanawyer in Canada and Kanawana in the United States. A TRAP WORTH RECORDING: the Internet Archive catalogues the whole item as \"1909\". Taken at face value that would put a Kanawana post office before the YMCA arrived and unsettle the account of how the place got its name. It is in the 1912 supplement. STILL NOT ESTABLISHED: the exact opening date, the closing date, the postmaster, and whether the office was the camp's own or served a wider seasonal settlement. || THE BRACKET NARROWED THE SAME DAY, at its closing end. Rand McNally's Indexed Pocket Map and Shippers' Guide of Quebec for 1911 carries \"Kanawana, Terrebonne, (Summer P. O.)\" (f_4936). So the office existed by 1911, not merely by June 1912, and the window for its opening is MARCH 1909 TO SOME POINT IN OR BEFORE 1911 -- which is to say, it opened either just before or just after the YMCA bought the Saint-Sauveur site in 1910. [CORRECTED 2026-12-24: the exact date is 13 July 1910 (f_6265).]",
       "sources": [
         "src_upu_dictionnaire_bureaux_poste_1909_1912"
       ],
@@ -90240,7 +90242,7 @@
         "Kamp Kanawana",
         "Ecology Centre"
       ],
-      "claim": "THE 1976 ECOLOGY CENTRE DOES NOT APPEAR AGAIN IN THE ASSOCIATION'S REPORTS, AND THE WORD 'ECOLOGY' OCCURS IN NONE OF THEM. p_448 asked whether the Ecology Centre at Kanawana promised in the 1976 campaign (f_5044) was ever built. WHAT WAS CHECKED: the YMCA of Montreal annual reports for 1977-78, 1978-79, 1979-80, 1980-81, 1981-82, 1982-83, 1984, 1985 and 1986, and the KAMP KANAWANA DIRECTORS' REPORTS for 1976, 1977, 1978 and 1979. 'ECOLOG' OCCURS IN EXACTLY ONE OF THEM AND IT IS NOT A BUILDING: the 1976 director's report sends 'Misty McKay, VERMONT ECOLOGY SCHOOL, Vermont' on a staff training course. 'Year-round' and 'outdoor education' as a Kanawana facility do not occur either -- the phrase 'Camping and Outdoor Education / Camping et education en plein air' in the 1977-78 and 1978-79 reports is the name of a BRANCH COMMITTEE (chairman J. P. Davey, executive D. Walsh, then D. Twynam / D. Walsh), not a centre. THIS IS A NULL ACROSS NINE ANNUAL REPORTS AND FOUR DIRECTORS' REPORTS AND IT IS RECORDED AS ONE. It does not prove the centre was never built; it proves the association did not report one. WHAT THE MONEY DID DO. The 1980-81 balance sheet still carries a line 'Due to 1976 CAPITAL CAMPAIGN FUND -- 342,526', so the campaign's fund was live four years on. The 1984 report says the Foundation 'has worked hard to lay the groundwork for a much needed MAJOR CAPITAL DEVELOPMENT PROGRAM to commence in 1985' -- a second campaign, not the first. And the 1985 report describes funds applied 'exclusively to repair the buildings and replace equipment at our branches and KAMP KANAWANA as planned in the Montreal YMCA's facilities development program'. SO CAPITAL WORK AT KANAWANA IS DOCUMENTED IN THE MID-1980s AS REPAIR AND REPLACEMENT, NOT AS AN ECOLOGY CENTRE OR A YEAR-ROUND FACILITY.",
+      "claim": "THE 1976 ECOLOGY CENTRE DOES NOT APPEAR AGAIN IN THE ASSOCIATION'S REPORTS, AND THE WORD 'ECOLOGY' OCCURS IN NONE OF THEM. p_448 asked whether the Ecology Centre at Kanawana promised in the 1976 campaign (f_5044) was ever built. WHAT WAS CHECKED: the YMCA of Montreal annual reports for 1977-78, 1978-79, 1979-80, 1980-81, 1981-82, 1982-83, 1984, 1985 and 1986, and the KAMP KANAWANA DIRECTORS' REPORTS for 1976, 1977, 1978 and 1979. 'ECOLOG' OCCURS IN EXACTLY ONE OF THEM AND IT IS NOT A BUILDING: the 1976 director's report sends 'Misty McKay, VERMONT ECOLOGY SCHOOL, Vermont' on a staff training course. 'Year-round' and 'outdoor education' as a Kanawana facility do not occur either -- the phrase 'Camping and Outdoor Education / Camping et education en plein air' in the 1977-78 and 1978-79 reports is the name of a BRANCH COMMITTEE (chairman J. P. Davey, executive D. Walsh, then D. Twynam / D. Walsh), not a centre. THIS IS A NULL ACROSS NINE ANNUAL REPORTS AND FOUR DIRECTORS' REPORTS AND IT IS RECORDED AS ONE. It does not prove the centre was never built; it proves the association did not report one. WHAT THE MONEY DID DO. The 1980-81 balance sheet still carries a line 'Due to 1976 CAPITAL CAMPAIGN FUND -- 342,526', so the campaign's fund was live four years on. The 1984 report says the Foundation 'has worked hard to lay the groundwork for a much needed MAJOR CAPITAL DEVELOPMENT PROGRAM to commence in 1985' -- a second campaign, not the first. And the 1985 report describes funds applied 'exclusively to repair the buildings and replace equipment at our branches and KAMP KANAWANA as planned in the Montreal YMCA's facilities development program'. SO CAPITAL WORK AT KANAWANA IS DOCUMENTED IN THE MID-1980s AS REPAIR AND REPLACEMENT, NOT AS AN ECOLOGY CENTRE OR A YEAR-ROUND FACILITY. [CORRECTED 2026-12-24: the 1977 director's report does describe a year-round facility: a \"new year round site\" beyond Farewell Rock for 98 juniors, at about $850,000 (f_2443, f_5817).]",
       "sources": [
         "src_cache_sgw_ymca_annual_report_1977_1978",
         "src_cache_sgw_ymca_annual_report_1978_1979",
@@ -93101,7 +93103,7 @@
         "International Branch",
         "Union United Church"
       ],
-      "claim": "CAMP MACAULAY BELONGED TO THE YMCA'S INTERNATIONAL BRANCH, NOT THE NORTH BRANCH -- AND THE NAME TURNS UP AGAIN IN A BLACK MONTREAL CHURCH HISTORY, WHICH IS NOT THE SAME THING AS A CONNECTION. FIRST, THE BRANCH, established by locating the passage inside the report rather than guessing from McGerrigle's usual posting. The 1933 annual report's sentence -- 'THE BOYS' SECTION AT CAMP MACAULAY WAS UNDER THE CHARGE OF C. J. McGERRIGLE, WHO CHOSE HIS STAFF OF COUNCILLORS FROM MEMBERS OF THIS BRANCH' -- sits under the heading INTERNATIONAL BRANCH, whose next paragraph describes its 'MAJOR TASK, VIZ., SERVICE TO THE FOREIGNER IN OUR MIDST, ENABLING HIM TO ADJUST HIMSELF TO HIS NEW SURROUNDINGS, TO LEARN THE LANGUAGE OF HIS ADOPTED HOMELAND'. So 'this branch' is the association's IMMIGRANT-SERVICES branch, and its boys went to camp under a man who was North Branch's Executive Secretary and Camp Otoreke's director. THAT MAKES CAMP MACAULAY A FIFTH MONTREAL YMCA CAMP OPERATION FOR THE EARLY 1930s -- alongside Kanawana, Otoreke, Becsies and the day camps -- and the only one this project has connected to immigrant communities. SECOND, THE NAME ELSEWHERE. A corpus search returns twenty books with 'Camp Macaulay'; two are Montreal-adjacent and one is real. Maranda Moses, *Proud Past, Bright Future* (Union United Church, 2008) -- the centennial history of MONTREAL'S HISTORIC BLACK CONGREGATION, in Little Burgundy -- has in a photo-caption list: 'Page 67. TOP: CAMP MACAULAY. Bottom: CGIT (Canadian Girls In Training)'. (The other, in Lynne Bowen's *Those Lake People*, is an ARMY Camp Macaulay at Cowichan Lake, British Columbia -- a false friend.) THE JOIN IS NOT MADE AND MUST NOT BE ASSERTED. Same name, same city, same era, and two communities that the association served through different structures -- but the YMCA's International Branch worked with immigrant Montrealers (the same report names Italian and Syrian Boy Scout work) and Union United served Black Montrealers, and those are not the same constituency. Nothing found says they are the same camp. WHAT WOULD SETTLE IT: page 67 of the Moses book, which this project cannot read; the Negro Community Centre / Charles H. Este fonds at Concordia; and the YMCA's own International Branch records. THE DONOR READING OF THE NAME still stands from f_5188 -- Robertson and T. B. Macaulay of Sun Life were the association's subscribers from the 1880s -- and is likewise unproven.",
+      "claim": "CAMP MACAULAY BELONGED TO THE YMCA'S INTERNATIONAL BRANCH, NOT THE NORTH BRANCH -- AND THE NAME TURNS UP AGAIN IN A BLACK MONTREAL CHURCH HISTORY, WHICH IS NOT THE SAME THING AS A CONNECTION. FIRST, THE BRANCH, established by locating the passage inside the report rather than guessing from McGerrigle's usual posting. The 1933 annual report's sentence -- 'THE BOYS' SECTION AT CAMP MACAULAY WAS UNDER THE CHARGE OF C. J. McGERRIGLE, WHO CHOSE HIS STAFF OF COUNCILLORS FROM MEMBERS OF THIS BRANCH' -- sits under the heading INTERNATIONAL BRANCH, whose next paragraph describes its 'MAJOR TASK, VIZ., SERVICE TO THE FOREIGNER IN OUR MIDST, ENABLING HIM TO ADJUST HIMSELF TO HIS NEW SURROUNDINGS, TO LEARN THE LANGUAGE OF HIS ADOPTED HOMELAND'. So 'this branch' is the association's IMMIGRANT-SERVICES branch, and its boys went to camp under a man who was North Branch's Executive Secretary and Camp Otoreke's director. THAT MAKES CAMP MACAULAY A FIFTH MONTREAL YMCA CAMP OPERATION FOR THE EARLY 1930s -- alongside Kanawana, Otoreke, Becsies and the day camps -- and the only one this project has connected to immigrant communities. SECOND, THE NAME ELSEWHERE. A corpus search returns twenty books with 'Camp Macaulay'; two are Montreal-adjacent and one is real. Maranda Moses, *Proud Past, Bright Future* (Union United Church, 2008) -- the centennial history of MONTREAL'S HISTORIC BLACK CONGREGATION, in Little Burgundy -- has in a photo-caption list: 'Page 67. TOP: CAMP MACAULAY. Bottom: CGIT (Canadian Girls In Training)'. (The other, in Lynne Bowen's *Those Lake People*, is an ARMY Camp Macaulay at Cowichan Lake, British Columbia -- a false friend.) THE JOIN IS NOT MADE AND MUST NOT BE ASSERTED. Same name, same city, same era, and two communities that the association served through different structures -- but the YMCA's International Branch worked with immigrant Montrealers (the same report names Italian and Syrian Boy Scout work) and Union United served Black Montrealers, and those are not the same constituency. Nothing found says they are the same camp. WHAT WOULD SETTLE IT: page 67 of the Moses book, which this project cannot read; the Negro Community Centre / Charles H. Este fonds at Concordia; and the YMCA's own International Branch records. THE DONOR READING OF THE NAME still stands from f_5188 -- Robertson and T. B. Macaulay of Sun Life were the association's subscribers from the 1880s -- and is likewise unproven. [CORRECTED 2026-12-24: the branch is wrong. The page image shows the sentence closing the North Branch section (f_6275). The camp belonged to the Church of All Nations, a United Church congregation (f_6273), so it was not a YMCA camp.]",
       "sources": [
         "src_ymf_sgw_ymca_annual_report_1933",
         "src_moses_union_united_proud_past_2008"
@@ -93793,7 +93795,7 @@
         "CUTV Montreal",
         "Concordia University"
       ],
-      "claim": "THE CAMP HOSTED AN INTERNATIONAL YOUTH ENGAGEMENT SUMMIT, AND THERE IS FILM OF IT. CUTV Montreal -- the campus and community television station serving Concordia and Montreal -- shot a 2 minute 9 second news item at Camp Kanawana for the YMCA's 'Sommet international de l'engagement jeunesse'. Its reporter, speaking to camera from a canoe on the lake, describes it: 'it's the second year that the Y has been doing this project, and basically it's a five-day summit for people ages 16 to 25 to get involved with their society, their community; it's to promote social engagement.' CUTV was there as a participant, not only as press: 'we were invited here to talk about the reappropriation of public space through media, citizen media, alternative media like what we do at CUTV, and basically teach the participants how to do just that.' SO THE CAMP WAS THE SITE OF A FIVE-DAY INTERNATIONAL YOUTH SUMMIT IN ITS SECOND YEAR, in a season other than the summer camp season if the item's date is the filming date. GREPPED: 'CUTV', 'Sommet international', 'engagement jeunesse' and 'youth summit' occur nowhere else in wiki/ or kb/facts.json. THE FIRST EDITION IS THEREFORE UNRECORDED HERE TOO, and so is whether the summit returned. LIMITS, AND THEY ARE REAL: the film has not been watched. What is held is its two caption tracks, both machine-generated, and the French one is a machine translation of the English rather than a transcription of the French speech. The interview at the centre of the piece is unrecoverable from either -- it degenerates into nonsense strings. NO NAME IN THE CAPTIONS IS RELIABLE; the reporter's own is rendered 'mohammed ur Tala'. The item's date of 17 September 2013 is the Internet Archive's date field for a YouTube capture and may be the upload date rather than the filming date, so the summit is dated to 2013 and not to September.",
+      "claim": "THE CAMP HOSTED AN INTERNATIONAL YOUTH ENGAGEMENT SUMMIT, AND THERE IS FILM OF IT. CUTV Montreal -- the campus and community television station serving Concordia and Montreal -- shot a 2 minute 9 second news item at Camp Kanawana for the YMCA's 'Sommet international de l'engagement jeunesse'. Its reporter, speaking to camera from a canoe on the lake, describes it: 'it's the second year that the Y has been doing this project, and basically it's a five-day summit for people ages 16 to 25 to get involved with their society, their community; it's to promote social engagement.' CUTV was there as a participant, not only as press: 'we were invited here to talk about the reappropriation of public space through media, citizen media, alternative media like what we do at CUTV, and basically teach the participants how to do just that.' SO THE CAMP WAS THE SITE OF A FIVE-DAY INTERNATIONAL YOUTH SUMMIT IN ITS SECOND YEAR, in a season other than the summer camp season if the item's date is the filming date. GREPPED: 'CUTV', 'Sommet international', 'engagement jeunesse' and 'youth summit' occur nowhere else in wiki/ or kb/facts.json. THE FIRST EDITION IS THEREFORE UNRECORDED HERE TOO, and so is whether the summit returned. LIMITS, AND THEY ARE REAL: the film has not been watched. What is held is its two caption tracks, both machine-generated, and the French one is a machine translation of the English rather than a transcription of the French speech. The interview at the centre of the piece is unrecoverable from either -- it degenerates into nonsense strings. NO NAME IN THE CAPTIONS IS RELIABLE; the reporter's own is rendered 'mohammed ur Tala'. The item's date of 17 September 2013 is the Internet Archive's date field for a YouTube capture and may be the upload date rather than the filming date, so the summit is dated to 2013 and not to September. [CORRECTED 2026-12-24: the first edition was held at the camp from 30 August to 3 September 2012 (f_6281).]",
       "sources": [
         "src_ia_cutv_ymca_youth_summit_2013"
       ],
@@ -112188,6 +112190,565 @@
       "date_ref": "1969",
       "conflicts_with": [],
       "added_version": "12.10",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6264",
+      "claim": "The Green Triangle of 9 July 1938 quotes an unnamed old camper writing from Toronto: \"The writer camped here every year from 1914 till 1930.\" Recollection, quoted at second hand.",
+      "sources": [
+        "src_ymf_the_green_triangle_1938_07_09"
+      ],
+      "confidence": "stated",
+      "category": "history",
+      "entities": [
+        "Camp Kanawana"
+      ],
+      "date_ref": "1914-1930",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6265",
+      "claim": "The Kanawana post office, Terrebonne, Quebec, opened on 13 July 1910 as a summer office: \"Opened 13-7-10; summer office.\" It took $5.00 in revenue in the year ended 31 March 1911, on a salary of $13.00.",
+      "sources": [
+        "src_po_dept_annual_report_1911"
+      ],
+      "confidence": "stated",
+      "category": "site",
+      "entities": [
+        "Kanawana post office"
+      ],
+      "date_ref": "1910-07-13",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6266",
+      "claim": "Francis DeKroninck is listed as new postmaster of \"Kanawana (Bureau d'été)\", Terrebonne, in the August 1927 supplement to the postal guide.",
+      "sources": [
+        "src_postal_guide_1927_08_fr"
+      ],
+      "confidence": "stated",
+      "category": "site",
+      "entities": [
+        "Kanawana post office",
+        "Francis DeKroninck"
+      ],
+      "date_ref": "1927-08",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6267",
+      "claim": "J. E. Pagé is listed as new postmaster of \"Kanawana (Summer Office)\", Terrebonne, in a 1939 supplement to the postal guide, probably August. Any tie to the landowning Pagé family is not shown.",
+      "sources": [
+        "src_postal_guide_1939"
+      ],
+      "confidence": "stated",
+      "category": "site",
+      "entities": [
+        "Kanawana post office",
+        "J. E. Pagé"
+      ],
+      "date_ref": "1939",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6268",
+      "claim": "H. Filion was paid $57.00 to carry the mail four miles between Kanawana (printed \"Kanawama\") and St. Sauveur des Monts, six trips a week, from 15 June to 15 September 1911.",
+      "sources": [
+        "src_po_dept_annual_report_1912"
+      ],
+      "confidence": "stated",
+      "category": "site",
+      "entities": [
+        "Kanawana post office",
+        "H. Filion"
+      ],
+      "date_ref": "1911",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6269",
+      "claim": "H. Filion was paid $57.00 for a summer mail service between Kanawana and St. Sauveur des Monts, four miles, six trips a week, in the year ended 31 March 1915, which covers the summer of 1914. The office took $21.00 that year.",
+      "sources": [
+        "src_po_dept_annual_report_1915"
+      ],
+      "confidence": "stated",
+      "category": "site",
+      "entities": [
+        "Kanawana post office",
+        "H. Filion"
+      ],
+      "date_ref": "1914",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6270",
+      "claim": "The Post Office's 1919 Quebec distribution list has \"6.20 reop\" handwritten beside \"Kanawana (S)\". It most likely means that the summer office reopened in June 1920.",
+      "sources": [
+        "src_po_quebec_distribution_1919"
+      ],
+      "confidence": "inferred",
+      "category": "site",
+      "entities": [
+        "Kanawana post office"
+      ],
+      "date_ref": "1920",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6271",
+      "claim": "Kanawana was post office number 72194, marked as a summer office, in the 1939 postal guide supplements.",
+      "sources": [
+        "src_postal_guide_1939"
+      ],
+      "confidence": "stated",
+      "category": "site",
+      "entities": [
+        "Kanawana post office"
+      ],
+      "date_ref": "1939",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6272",
+      "claim": "Kanawana was still listed as a summer post office in the August 1954 postal guide supplement.",
+      "sources": [
+        "src_postal_guide_1954"
+      ],
+      "confidence": "stated",
+      "category": "site",
+      "entities": [
+        "Kanawana post office"
+      ],
+      "date_ref": "1954-08",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6273",
+      "claim": "THE CHURCH OF ALL NATIONS, MONTREAL, HAD CAMP MACAULAY. Western Home Monthly, February 1931: the church has \"an excellent summer camp and bathing beach on the Ottawa River near Hawkesbury, the generous gift of Mr. T. B. Macaulay of Montreal. In particular it has been a boon to mothers and children.\" Photographs on p. 13 are captioned \"Sports at Camp Macaulay\" and \"Mothers bathing their babies at Camp Macaulay.\"",
+      "sources": [
+        "src_western_home_monthly_1931_02"
+      ],
+      "confidence": "stated",
+      "category": "related_camps",
+      "entities": [
+        "Camp Macaulay",
+        "Church of All Nations",
+        "T. B. Macaulay"
+      ],
+      "date_ref": "1931-02",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6274",
+      "claim": "A 1937 United Church book prints a photograph captioned \"Children at Play, Macaulay Camp, Montreal\" among \"Snapshots of United Church Fresh Air Camps.\"",
+      "sources": [
+        "src_before_they_call_1937"
+      ],
+      "confidence": "stated",
+      "category": "related_camps",
+      "entities": [
+        "Camp Macaulay"
+      ],
+      "date_ref": "1937",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6275",
+      "claim": "In the 1933 YMCA of Montreal annual report, read from the page image, the sentence on C. J. McGerrigle and Camp Macaulay closes the North Branch section. The heading \"INTERNATIONAL BRANCH:\" comes after it. The cached scan text had moved that heading to the top of the page.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1933"
+      ],
+      "confidence": "stated",
+      "category": "related_camps",
+      "entities": [
+        "Camp Macaulay",
+        "C. J. McGerrigle",
+        "North Branch"
+      ],
+      "date_ref": "1932",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6276",
+      "claim": "The pictorial Kanawana map catalogued as an orienteering map of 1974 is signed \"J.G. '94\" at the bottom left, so it dates from 1994.",
+      "sources": [
+        "src_ymf_kanawana_orienteering_map_1974"
+      ],
+      "confidence": "stated",
+      "category": "site",
+      "entities": [
+        "Camp Kanawana"
+      ],
+      "date_ref": "1994",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6277",
+      "claim": "The 1988 task-force report lists the camp's buildings with dates and names no ecology centre or year-round centre, only a \"nature room\" with the lodge [1938]. It says difficulties \"have stemmed from a lack of winterized facilities to host users or to create year round programmes.\"",
+      "sources": [
+        "src_ia_kanawana_place_to_grow_1988"
+      ],
+      "confidence": "stated",
+      "category": "site",
+      "entities": [
+        "Camp Kanawana"
+      ],
+      "date_ref": "1988",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6278",
+      "claim": "The 1988 task-force report dates a \"Forest Village Proposal\" to 1973. It recommended \"that a year round centre that houses 200 participants be constructed on the land between Lac Kanawana and Lac Wilson.\"",
+      "sources": [
+        "src_ia_kanawana_place_to_grow_1988"
+      ],
+      "confidence": "stated",
+      "category": "site",
+      "entities": [
+        "Forest Village"
+      ],
+      "date_ref": "1973",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6279",
+      "claim": "The YMCA of Montreal's 1976-77 annual report records the \"Commencement of the planning process for new facilities at Kamp Kanawana.\"",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1976_1977"
+      ],
+      "confidence": "stated",
+      "category": "site",
+      "entities": [
+        "Camp Kanawana"
+      ],
+      "date_ref": "1976-1977",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6280",
+      "claim": "The building list in the 1988 task-force report dates the gymnasium [1976].",
+      "sources": [
+        "src_ia_kanawana_place_to_grow_1988"
+      ],
+      "confidence": "stated",
+      "category": "site",
+      "entities": [
+        "Katimavik"
+      ],
+      "date_ref": "1976",
+      "conflicts_with": [
+        "f_4830"
+      ],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6281",
+      "claim": "The first International Youth Engagement Summit was held at YMCA Camp Kanawana from 30 August to 3 September 2012, with 50 youths aged 16 to 25, ten of them from international partners, paid for by the Peace Medals fund. Its theme was \"From well-being to community engagement!\"",
+      "sources": [
+        "src_ymf_sgw_ymca_community_report_2012"
+      ],
+      "confidence": "stated",
+      "category": "programs",
+      "entities": [
+        "International Youth Engagement Summit"
+      ],
+      "date_ref": "2012",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6282",
+      "claim": "Edgar Smee came to the Montreal YMCA in the year ended 31 March 1939 to work in Cote St. Paul, after three years as Assistant Boys' Work Secretary at the Hamilton YMCA.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1939"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Edgar Smee"
+      ],
+      "date_ref": "1939",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6283",
+      "claim": "\"J. M. Singleton, Edgar E. Smee and Ronald Hupfield secured their B.A. degrees at Sir George Williams College and their diplomas in Association Science.\" YMCA of Montreal annual report 1942.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1942"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Edgar Smee",
+        "Ronald Hupfield"
+      ],
+      "date_ref": "1942",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6284",
+      "claim": "Ronald Hupfield was already in Montreal by the year ended 31 March 1939. The annual report places him with the boys' work of the Religious Education Council, after six years in business and one year with the YMCA at Field, B.C.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1939"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Ronald Hupfield"
+      ],
+      "date_ref": "1939",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6285",
+      "claim": "H. M. Devenney was at Kanawana in July 1933. The Green Triangle of 8 July 1933 prints a Senior Section council notice signed by Bob Kneeland and H. M. Devenney.",
+      "sources": [
+        "src_ymf_the_green_triangle_1933_07_08"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Hart Devenney",
+        "Bob Kneeland"
+      ],
+      "date_ref": "1933-07",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6286",
+      "claim": "H. M. Devenney (printed \"Devenny\") resigned from the Montreal YMCA in 1939-40, \"after some eight years\" at the Southwestern and Central branches, for a post with the Manitoba government. Name, initials and post match Hart Devenney, later director of Bark Lake (f_3944).",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1940"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Hart Devenney"
+      ],
+      "date_ref": "1939-1940",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6287",
+      "claim": "Wilfred Buckley of Halifax, a graduate of the Association College at Chicago, became Boys' Work Secretary at Westmount YMCA in 1926-27.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1927"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Wilfred Buckley"
+      ],
+      "date_ref": "1927",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6288",
+      "claim": "W. A. Buckley left the Montreal YMCA in 1945-46 to become General Secretary at Kingston, Ontario.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1946"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Wilfred Buckley"
+      ],
+      "date_ref": "1946",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6289",
+      "claim": "A. T. Dodds resigned as Boys' Work Secretary of Central Branch in 1949-50 to become Program Secretary of the St. Catharines YMCA.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1950"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "A. T. Dodds"
+      ],
+      "date_ref": "1950",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6290",
+      "claim": "John G. MacKinnon, Executive Secretary of North Branch, resigned on 31 March 1929 \"after fourteen years of service in the Central, Cote St. Paul and North Branches.\"",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1929"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "J. G. MacKinnon"
+      ],
+      "date_ref": "1929",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6291",
+      "claim": "Phillip Paterson resigned in September 1925 as Boys' Work Secretary at Westmount \"to take up graduate studies at McMaster University.\"",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1926"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Philip G. Paterson"
+      ],
+      "date_ref": "1925",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6292",
+      "claim": "Langille came to Montreal's Central Branch as a Fellowship Secretary in 1932-33, when he entered McGill. The report calls him and Salter \"secretaries of the Association at Kenora and Midland.\"",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1933"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Howard Langille"
+      ],
+      "date_ref": "1933",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6293",
+      "claim": "Langille finished his training with the Montreal Association in 1936-37 and took a position with the Halifax YMCA.",
+      "sources": [
+        "src_cache_sgw_ymca_annual_report_1937"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Howard Langille"
+      ],
+      "date_ref": "1937",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6294",
+      "claim": "Miss Maureen McBride was appointed Women's and Girls' Work Secretary for the Rosemount and Montreal East branches of the Montreal YMCA in 1951-52.",
+      "sources": [
+        "src_ymf_sgw_ymca_annual_report_1952"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Maureen McBride"
+      ],
+      "date_ref": "1952",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6295",
+      "claim": "Richard Patten is named as Assistant Secretary, Northmount Branch, in the YMCA of Montreal's 1966-67 annual report.",
+      "sources": [
+        "src_cache_sgw_ymca_annual_report_1966_67"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Richard Patten"
+      ],
+      "date_ref": "1967",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6296",
+      "claim": "Mrs. Olga Hall joined the Kanawana office in spring 1965. The 1973 director's report thanks her for loyalty \"through four different Camp Directors.\" Four directors are known from spring 1965 to 1973: Seaman, Anderson, Turner and Robitaille.",
+      "sources": [
+        "src_ia_kanawana_report_1965",
+        "src_ia_kanawana_report_1973"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Olga Hall",
+        "Leo Robitaille"
+      ],
+      "date_ref": "1965-1973",
+      "conflicts_with": [],
+      "added_version": "12.11",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6297",
+      "claim": "The YMCA of Montreal's 1971-72 annual report lists R. Locke as the executive of the Camping Branch and T. Potts at Westmount.",
+      "sources": [
+        "src_cache_sgw_ymca_annual_report_1971_1972"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Roy Locke",
+        "Tom Potts"
+      ],
+      "date_ref": "1972",
+      "conflicts_with": [],
+      "added_version": "12.11",
       "added_by": "ralph_loop"
     }
   ]

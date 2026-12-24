@@ -1,7 +1,7 @@
 # Directors and Staff of Camp Kanawana
 
 *Status: E1-reviewed | Sources: 67*
-*Last Updated: 2026-09-15 (the Pip roll completed from the award's own plaque)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -557,6 +557,18 @@ The report also measures the group it lists: "the average age of program staff w
 
 The May 1980 issue of *Ka-News* provides the most complete modern staff snapshot. Under director "Dave," the staff included Nancy Sawyer (Assistant Director), Julian and Yves (maintenance), Chris Adams of Vanier (nature program), Dave O'Donnell (Master Canoeist), Kevin Forster (who later became Director of Camp Glenburn, New Brunswick), Dave Bennett, Dave Scammell, Bob Woodhouse, Sue Armstrong, Jeff Surette, Johanna, Doug Peets, Rosemary, Lynn Pryer, Steve Wells, Kitti Luce, and Lisa Crocker.^6
 
+### Where some of them went
+
+The association's annual reports have a staff section that follows its people after camp. **J. G. MacKinnon**
+resigned on 31 March 1929 after fourteen years [f_6290]. **Philip G. Paterson** left Westmount in September 1925 for
+graduate study at McMaster, which explains why the directorship ends there [f_6291]. **A. T. Dodds**, of Thunderbird
+and Perrot, went to the St. Catharines YMCA in 1949-50 [f_6289]. **Wilfred Buckley**, Junior Director in 1932 [f_2384],
+came from Halifax to Westmount in 1926-27 [f_6287] and left in 1945-46 to run the Kingston YMCA [f_6288].
+
+**H. M. Devenney** co-signed a Senior Section notice at Kanawana in July 1933 [f_6285] and left the Montreal
+association in 1939 for a post with the Manitoba government [f_6286]. This is almost certainly Hart Devenney, who
+later directed Ontario's Bark Lake camp [f_3944].
+
 ## Notable Alumni
 
 The "Pip" Alumni Award, named after Philip "Pip" Caddell (1913-2004, camper 1928), recognizes former Kanawana campers and staff for their achievements.
@@ -603,7 +615,7 @@ Rewritten 2026-08-14. **The 1947–2003 gap, which framed this project's researc
 - **1943-1945**: Between Hanagan's documented years
 - **1947-1958**: **Named at both ends but thin in between.** Roy Locke is stated for 1947 and held the camping portfolio to September 1954; Murray Shantz is stated for 1956, 1957 and 1958. Locke is also named for 1948, 1949, 1950 and 1952. The seasons still resting on inference are 1951, 1953, 1954 and 1955. **Re-tested 2026-09-08 with the right tools and the null holds** (p_490): every cached report for 1941 and 1944-1958 was searched, both its Kamp Kanawana paragraph and its personnel section, using a hyphenation-tolerant pattern rather than a plain grep. The camp paragraphs give attendance, acreage and facilities and **no personal names in any year**; the personnel sections mention the camps only twice in the whole postwar run, in 1965 and 1968. So this is a tested absence rather than an untested one. The annual reports of these years name no paid camp director at all — they list only volunteer chairmen
 - **1968**: **A single genuinely blank summer.** No document in the digitized corpus names an on-site director. Seaman appears in the branch officers table, but Geoff Anderson dates his own appointment to 1 February 1969, so 1968's on-site arrangement is unaccounted for. Checked: the 1968 annual report, and every 1968 news release and newsletter — none of which mentions Kanawana at all
-- **1972**: Tom Potts holds "part of" the year on a 1993 alumni recollection only. The 1972-73 report has Potts at the Westmount branch [f_6252]
+- **1972**: Tom Potts holds "part of" the year on a 1993 alumni recollection only. The reports for 1971-72 [f_6297] and 1972-73 [f_6252] both have Potts at the Westmount branch. Olga Hall's "four different Camp Directors" since 1965 leaves no room for a fifth if Robitaille counted themself [f_6296]
 - **1983-1985**: **No longer a gap in the evidence, though still one in the YMCA's own records.** The Canadian Camping Association documents Peter Goddard three times inside the span: at Kanawana in early 1983, when its Publicity report thanks "Peter Goddard and the staff of Kamp Kanawana in Montreal" for mailing the National Camping Day posters to every camp in Canada; on its International Youth Year Task Force as "Peter Goddard (Qué.)" in the winter of 1983-84; and on the same task force as "Peter Goddard, Montreal" in the spring of 1985, credited with "an excellent job over many months."^28 ^29 ^30 ^31 **None of the three states his title**, which is given only by the November 1982 newsletter signature and the FY1986 roster. *(Citation note, 2026-09-07: this group read `^28 ^30 ^31` in all three places it appears, and entry **32** — the Summer 1983 Publicity and Public Relations report by Marnie Ellis, which is the source for the poster-mailing sentence itself — was cited nowhere in the article. Added. **`^28` is left in place and flagged rather than removed:** entry 31 is Jay Netherwood's 1988 article plus the operator's oral history, and while neither can attest Goddard on a 1983-85 task force, entry 31's oral-history half may be carrying something else in these rows. Deciding that needs the underlying sources read, not inferred from the numbering.)* The YMCA of Montreal's annual reports for these years name no Kanawana director, and 1982-83 has no staff roster at all.
 - **2004-present**: The 2003-04 and 2004-05 Senior Management lists carry **no** Kanawana director — **re-checked 2026-09-08 against the French edition of the 2004-05 report, which prints the *Cadres supérieurs* roster in full: eighteen posts, nine of them branch directorships, and no camp among them**, while Gary White appears there as *Directeur, YMCA Westmount*, the branch he moved to after Kanawana. The camp keeps a volunteer advisory committee that year, which is a different thing from a director; the post appears to have been folded elsewhere after Carter's interim year. The modern record picks up again from other sources
 

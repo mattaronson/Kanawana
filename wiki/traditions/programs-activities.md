@@ -1,7 +1,7 @@
 # Programs and Activities at Kanawana
 
 *Status: E1-reviewed | Sources: 0 (bullet-style source list, not numbered — see below)*
-*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -204,7 +204,7 @@ Canada. Grepped against the whole project: this is the earliest **camper**-origi
 leaves Canada. The other foreign names the project holds — the six countries read off a Pathfinder
 paddle — are *staff* origins from 1964 [f_2388], and the 1935 *Westmount Examiner* line about a
 Mr. Buckley's experience "at other camps in Canada and the United States" is about where a man had
-worked, not where a boy came from [f_1328]. The report gives no explanation for White Plains or
+worked, not where a boy came from [f_1328]. (This was probably Wilfred Buckley of Halifax, who became Westmount's Boys' Work Secretary in 1926-27 [f_6287].) The report gives no explanation for White Plains or
 Jamaica Plain, names nobody, and nothing here should be read as American recruitment.
 
 **The camp actively discouraged rival church camps.** "Each year we encourage Sunday School classes

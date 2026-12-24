@@ -1,7 +1,7 @@
 # Camp Thunderbird
 
 *Status: draft | Sources: 6*
-*Last Updated: 2026-09-06 (the summers dated to 1942 and 1943 from the reports' title pages)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -102,7 +102,7 @@ camp's first ever.
 **A reading, offered as a reading.** [[site/camp-perrot|Camp Perrot]] opened in **1944** — a
 permanent, low-cost, branch-referral camp **for boys and girls**, near the city, on Île Perrot.
 That is precisely the camp the 1944 report says the Thunderbird experiment proved the need for,
-and A. T. Dodds directed both. **No document found says Perrot succeeded Thunderbird**, and none
+and A. T. Dodds directed both. Dodds left Montreal for the St. Catharines YMCA in 1949-50 [f_6289]. **No document found says Perrot succeeded Thunderbird**, and none
 is claimed here. The Camp Perrot founding papers (P0145/12H) or the 1944–45 camp committee minutes
 would settle it.
 

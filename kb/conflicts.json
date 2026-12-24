@@ -1241,6 +1241,23 @@
       "status": "open",
       "notes": "Both are association brochures. The 1960 one is closer to the season and prints its roll. Not settled.",
       "created_at": "2026-12-23"
+    },
+    {
+      "conflict_id": "c_080",
+      "description": "Katimavik gymnasium: opened in the 1978 season (1978 director's report) or dated [1976] (1988 task-force building list).",
+      "fact_ids": [
+        "f_4830",
+        "f_6280"
+      ],
+      "entity": "Katimavik",
+      "attribute": "date",
+      "values": [
+        "opened 1978",
+        "[1976]"
+      ],
+      "status": "open",
+      "notes": "The 1978 report describes the opening that year; the 1988 list was drawn up ten years later. The wiki keeps 1978. Not settled.",
+      "created_at": "2026-12-24"
     }
   ]
 }

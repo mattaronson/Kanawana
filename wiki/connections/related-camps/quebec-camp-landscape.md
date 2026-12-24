@@ -1,7 +1,7 @@
 # The Quebec Camping Landscape
 
 *Status: E1-reviewed | Sources: 30*
-*Last Updated: 2026-09-06*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -99,41 +99,26 @@ The YMCA of Montreal operated multiple camps alongside Kanawana. The Concordia U
 
 **[[site/camp-becsies|Camp Becsies]]**. Another YMCA Montreal camp on Lac des Becs-scie, approximately 1.5 km west of Camp Kanawana. Documented in P0145/12D, with records spanning 1929–1936 and 1960–1971.^2 The camp served youth (including children from the Montreal Protestant Orphans' Home) in its first period, and was repurposed for family camping in its second.
 
-**Camp Macaulay** (at least 1932). Named once, in the YMCA of Montreal's annual report for the year
-ending 31 March 1933: "the boys' section at **Camp Macaulay** was under the charge of **C. J.
-McGerrigle**, who chose his staff of councillors from members of this branch."^29 The sentence sits
-under **International Branch** — the association's immigrant-services branch, whose next paragraph
-describes its "major task, viz., service to the foreigner in our midst, enabling him to adjust
-himself to his new surroundings, to learn the language of his adopted homeland" — so its boys went to
-camp under the man who was North Branch's Executive Secretary and, from about 1935, Camp Otoreke's
-director. **This is the only Montreal YMCA camp operation this project has connected to immigrant
-communities**, and the name appears in no other document held here.
+**Camp Macaulay** (at least 1931 to 1937). Not a YMCA camp, though a Montreal YMCA man once ran part of it.
+It belonged to the Church of All Nations, a United Church congregation in Montreal. The *Western Home Monthly*
+of February 1931 calls it "an excellent summer camp and bathing beach on the Ottawa River near Hawkesbury, the
+generous gift of Mr. T. B. Macaulay of Montreal," and "a boon to mothers and children" [f_6273]. T. B. Macaulay was
+the Sun Life man who also gave to the YMCA.^30 A 1937 United Church book shows "Children at Play, Macaulay Camp,
+Montreal" [f_6274].
 
-*Two open questions about it, neither answered.* A corpus search finds "Camp Macaulay" in **Union
-United Church's centennial history** — Montreal's historic Black congregation, in Little Burgundy —
-as a photograph caption on page 67, beside a Canadian Girls In Training photograph.^29 Same name,
-same city, same era. **That is not evidence they are the same camp**: the International Branch worked
-with immigrant Montrealers (the same report describes Boy Scout work with Italian and Syrian boys) and
-Union United served Black Montrealers, and those are not one constituency. And the *name* itself is
-unexplained: Robertson and T. B. Macaulay of Sun Life were the association's subscribers from the
-1880s, which makes a donor naming plausible and nothing more. See `p_456`.
+The YMCA link is one sentence in the annual report for the year ending 31 March 1933: "the boys' section at
+**Camp Macaulay** was under the charge of **C. J. McGerrigle**, who chose his staff of councillors from members
+of this branch."^29 "This branch" is North Branch [f_6275]. The report does not say which Camp Macaulay it means, but
+the name, city and years all fit the church's.
 
-**The single attestation is now measured rather than assumed, and the donor context has a date and a
-number.** The exact phrase "Camp Macaulay" was counted across every cached annual report and returns
-**one hit**, the 1933 one above. The control that makes that mean something: the bare surname
-**Macaulay** returns hits in **twenty-seven volumes between 1878 and 1951**, and every one sampled is a
-person — "H. Macaulay" in an 1878 subscriber list, "Douglas L. Macaulay" as an Advisory Director in
-1930, an obituary in 1942. The corpus is full of Macaulays and contains exactly one Camp Macaulay.^30
+It is probably also the "Macaulay Camp" at L'Orignal, Ontario, five miles west of Hawkesbury, which the United
+Church's Montreal Presbytery was running for mothers and small children around 1960 [f_2966]. Union United
+Church's centennial history has a "Camp Macaulay" photograph caption on page 67.^29 That congregation is also in
+the United Church, which may explain it, but the page has not been read.
 
-And the giving can be dated. The report covering 1929-30: "complete our Building Campaign objective,
-toward which Messrs. **J. W. McConnell, Gerald W. Birks and T. B. Macaulay** had promised **$80,000.00**
-conditional on the goal being reached." A joint pledge of that size, two or three years before the
-camp's only attestation, from a man named beside two others this wiki already carries, is a sharper
-context than "subscriber" — and the 1942 report records his death: "In the death of **Thomas B.
-Macaulay**, we lost another old friend. Mr. Macaulay was deeply interested in the extension of the
-Kingdom of God in the world, and the Young Men's Christian Association…"^30 **None of that names the
-camp after him.** No document read here does. The hypothesis simply has a figure and a date attached
-now instead of a decade.
+*Corrected 2026-12-24.* This section used to place the 1933 sentence under the International Branch and called
+the camp the YMCA's only one connected to immigrant communities. The scan text had moved a heading; the page
+itself shows North Branch.
 
 **YMCA Day Camps**. In recent decades, the YMCA of Quebec ran day camps at Concordia University (Fine Arts Camp, Science and Engineering Camp) alongside Camp Kanawana programs, until discontinuing day camps in fall 2025.^4
 

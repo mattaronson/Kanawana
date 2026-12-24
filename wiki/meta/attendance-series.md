@@ -1,7 +1,7 @@
 # Attendance at Kanawana, 1894–2023
 
 *Status: draft | Sources: 57*
-*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -40,9 +40,10 @@ Two camps ran in parallel on one leased lake: the Junior Department's boys' camp
 | Season | Campers | Boy-weeks | Notes |
 |---|---|---|---|
 | 1910 | *(capacity 70)* | — | Opening season, 1 July – 15 Aug, under **W. J. Holliday** — whom the 1931 report calls "**the first camp director**" |
+| 1911 | *(ran)* | — | No figure found. The Post Office paid for a daily summer mail run to Kanawana from 15 June to 15 September 1911 [f_6268] |
 | 1912 | 187 | — | "Last summer **123 men and 187 boys** secured a most delightful vacation in these helpful surroundings" — the 123 is the men's camp at Lac St. Joseph the same summer, and the two must not be added^31. Of the boys, 35 came from the North Branch; the 1913 report also mentions Bible classes at camp and a Camp Kanawana Banquet [f_6232] |
 | 1913 | 162 | — | **In charge of the season: D. J. Evans, Harold Cross and H. A. Lordly, "for successive portions."** Open July and August. The staff names sit in the same sentence as this figure and had gone into [[people/directors-index|the directors index]] without ever being carried across to this row; Cross would direct the camp a decade later^36 |
-| 1914 | — | — | No figure found. The 1915 report was printed only as extracts and does not describe the season; its one trace of the camp is $93.00 under "Kamp" in the North Branch accounts for the year ending 30 April 1915 [f_6233] |
+| 1914 | *(ran)* | — | No figure found. An old camper recalled camping "every year from 1914 till 1930" [f_6264], and the summer mail service ran in 1914 [f_6269]. The 1915 report was printed only as extracts and does not describe the season; its one trace of the camp is $93.00 under "Kamp" in the North Branch accounts for the year ending 30 April 1915 [f_6233] |
 | 1915 | 167 | — | 26 June – 25 Aug. The 167 for 1915 includes **49 visitors**: Central 40, North 41, Westmount 34, Railroad 2, East End 1 [f_6080] |
 | 1916 | 175 | — | **Central Branch 68, Westmount 54, North 53** — a by-branch split that sums exactly (1915 has an earlier one).^55 Season **24 June – 18 August** per the annual report; the *advertised* season was 24 June – 12 August, at $5.00 a week^11 — see the note below. [f_5790] |
 | 1917 | 168 | — | The report calls this "a splendid increase over last year." **It was a decrease** — 175 the year before ⚠️ |
@@ -652,8 +653,9 @@ Business Boys' Camp, June 16-30; School Boys, June 30 to July 14, and Senior Cam
 total **216**. The page is spotted with blue ink, which is why the scan lost the four parts; the 1906
 figures were read from the page image on 2026-12-23 [f_6216].
 
-**What is still blank, after both fills: 1911, 1914 and 1920 — three seasons.** Each needs a volume this
-project does not hold: the reports covering the 1911, 1914 and 1920 seasons, which would be the annual
+**Three seasons have no attendance figure: 1911, 1914 and 1920.** Each now has evidence that the camp ran.
+For 1920 it is dated award ribbons [f_1581], the cup results [f_4925] and the 1938 letter from a camper of 1914
+to 1930 [f_6264]. The figures need volumes this project does not hold: the reports covering the 1911, 1914 and 1920 seasons, which would be the annual
 reports of 1912, 1915 and 1921. The digitized run jumps 1910 → 1913, 1914 → 1915 with no Kanawana
 content in the 1915, and 1920 → 1921-1922.
 
@@ -664,8 +666,8 @@ still evidence of operation, which is what the 126-consecutive-seasons claim nee
 attendance figure, and the tables do not pretend otherwise.
 
 **Seasons the reports alone left blank:** 1911, 1914, 1919 (as distinct from the disputed 289-boy
-season), 1920, 1981–1984, 1989–1993, 1995–1997 and most of 2010–2019. All but three are closed by the
-artefacts, in the section below.
+season), 1920, 1981–1984, 1989–1993, 1995–1997 and most of 2010–2019. All are now closed as *operating*,
+most by the artefacts in the section below and 1911, 1914 and 1920 by the evidence above.
 
 ## A note for anyone taking a figure from an annual report
 
@@ -770,8 +772,8 @@ from inside the camp office, in a year the camp was moving to coeducation.
 2. ~~[Important] What are the missing years?~~ **[Largely closed 2026-09-05.]** Twenty-three seasons were
    filled from documents already in this repository — 1900, 1902–03, 1905–08, 1950–51, 1960–62, 1970–71,
    1973–79 and 1985–87 — the 1974 figure was corrected, and the plaque corpus and the L&V trophy then
-   closed every remaining year from 1976 forward as *operating*. **Three seasons are still blank:
-   1911, 1914 and 1920.** Each needs a volume this project does not hold — the annual reports covering
+   closed every remaining year from 1976 forward as *operating*. **Three seasons still have no
+   attendance figure: 1911, 1914 and 1920.** Each needs a volume this project does not hold — the annual reports covering
    those seasons, published in 1912, 1915 and 1921 — and none is in the digitized run. That is now a
    question about three specific books, not about a scattered forty years.
 3. [Nice-to-have] Reconcile the 40,000 (1964) and 34,000 (1984) lifetime totals, or establish that both are institutional round numbers rather than counts.

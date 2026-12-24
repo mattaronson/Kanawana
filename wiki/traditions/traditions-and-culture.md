@@ -1,7 +1,7 @@
 # Traditions and Culture at Kanawana
 
 *Status: E1-reviewed | Sources: 61*
-*Last Updated: 2026-09-07 (twenty-four years of the camp's World Service giving, and a column that corrected itself)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -576,8 +576,9 @@ So in full: **Aquatics** — North Branch 1917–19, Central 1920, Westmount 192
 inference was right.^36 The heading above the table is a question, not a record — "Which branch will win
 the M. E. Williams cups?" — so 1923 itself is not a result.
 
-**Who M. E. Williams was is still unknown, and there are four Williamses to keep apart.** The name occurs
-**exactly once** in this project's entire source cache: here. The annual reports for 1917 through 1924
+**Who M. E. Williams was is still unknown, and there are four Williamses to keep apart.** In a camp
+context the name occurs only here. The one other M. E. Williams in the cache is in a list of American college
+associations in the 1893 YMCA Year Book, almost certainly someone else [f_4926]. The annual reports for 1917 through 1924
 mention no cup, trophy or shield in a camp context, so neither the gift of the cups nor their lapse is
 documented. The reports do carry a **George E. Williams** — on the board 1913–18, an advisory member of
 the Italian Y.M.C.A. board from June 1915, chairman of the committee for Work Amongst Foreigners from

@@ -1258,7 +1258,8 @@
         "f_5217",
         "f_5218",
         "f_5248",
-        "f_5256"
+        "f_5256",
+        "f_6287"
       ],
       "sources_cited": [
         "src_awesome_foundation_familles",
@@ -1322,7 +1323,7 @@
         "french-language-camping"
       ],
       "file_id": "1oqLoU6_bzWD_9jXwXQgYNm_EqLCEfNjR",
-      "word_count": 18712,
+      "word_count": 18720,
       "notes": "v4.75: Noosphere section expanded — Zinner thesis (McGill 1973), Third World Village model, Montreal-matin article. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, renamed the orphaned 'R3 Verification Notes' H2 to the standard 'Research Notes' heading and condensed its bullet list into a single HTML-comment process-log entry. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -1805,7 +1806,19 @@
         "f_5886",
         "f_6253",
         "f_6256",
-        "f_6259"
+        "f_6259",
+        "f_6297",
+        "f_6252",
+        "f_6296",
+        "f_6290",
+        "f_6291",
+        "f_6289",
+        "f_2384",
+        "f_6287",
+        "f_6288",
+        "f_6285",
+        "f_6286",
+        "f_3944"
       ],
       "sources_cited": [
         "src_application_2006",
@@ -1947,7 +1960,7 @@
         "geoffrey-guiton"
       ],
       "file_id": null,
-      "word_count": 31319,
+      "word_count": 31471,
       "notes": "v4.75: Peter Goddard confirmed (Peter Gilling Goddard 1953-2016, obituary condolence). Nelson McEwen tenure extended c.1927-1947. Derek Walsh exhausted. Gap periods updated. | 2026-07-07: applied operator's standing conflict-resolution policy (documented sources take precedence over oral history) to resolve c_004, c_015, c_016, c_017 -- Gary White's Kanawana tenure narrowed to FY2001-2002, Sean Day's start corrected to 2008, Nicolas Garcia's spelling/end-date corrected to March 2014, Rossy Foundation corrected to Tyndale St-Georges. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- standardized header, moved dated correction narrative from table cells into a new visible Revision History section, corrected open_questions count (was stale at 7, actual count is and remains 14). No facts, citations, or open questions dropped; status unchanged. | 2026-07-11: Added wiki-links to Howie Langille and Ross Bannerman table rows and Related Articles, pointing to their new standalone Workstream C1 articles. | 2026-07-11: Added wiki-links to Bruce Netherwood (Camp Directors table, Pip Award table, Related Articles) pointing to the new standalone article. | 2026-07-11: Added wiki-links to Gary White, David Leduc, Kate Taylor, Marie-Pierre Lacasse table rows and Related Articles, pointing to new standalone institutional-role-director articles. | 2026-07-11: Added wiki-links to Greig Macdiarmid, Francois Dauphin, Nicolas Garcia, Morgan Carter, Arleen Boyer, Justin Caldwell (Two-Tier Era + Staff by Era tables) and Matt/Dan Aronson (Related Articles), per the operator's revised C5 policy.",
       "tags": {
         "era": [
@@ -3494,7 +3507,7 @@
         "traditions/knights-of-kanawana"
       ],
       "file_id": null,
-      "word_count": 14369,
+      "word_count": 14380,
       "notes": "E1 REVIEW (2026-02-19): Fixed non-existent src_concordia_12B04 in header (removed; src_concordia_atom_12B04 already present). Fixed '131-year history' ambiguity to 'more than 130 years'. All claims cited, dates consistent, names cross-checked, tone encyclopedic. | 2026-08-14: cross-linked to the new traditions/order-of-owens.md. | 2026-08-14: NEW prose section on the Order of the Knights of Kanawana, giving the proclamation text and the six challenges for knighthood (previously the KB held the oath and the 1980-2009 roll but not the criteria). NOTE: this article is E1-reviewed and has received substantive new content; warrants a re-REVIEW pass. | 2026-08-14 (2nd pass): charter mined further -- A/B/C skill-grading system across named activities (f_2004), 'Kamp' spelling in challenge 5 corroborating the pre-2005 usage (f_2005), and the birchbark medium/composition (f_2006).",
       "tags": {
         "era": [
@@ -3676,7 +3689,15 @@
         "f_5345",
         "f_5346",
         "f_5347",
-        "f_5348"
+        "f_5348",
+        "f_6265",
+        "f_6266",
+        "f_6267",
+        "f_6268",
+        "f_6269",
+        "f_6271",
+        "f_6272",
+        "f_6276"
       ],
       "sources_cited": [
         "src_batshaw_camp_weredale",
@@ -3747,7 +3768,7 @@
         "places-and-locations"
       ],
       "file_id": null,
-      "word_count": 14006,
+      "word_count": 14117,
       "notes": "E1 REVIEW (2026-02-19): Added ^4 citation for 1921 brochure (railway route). Fixed 'gorgeous views' promotional language. Standardized 'Harold C. Cross'. Added camp-otoreke cross-link. Removed KB fact IDs from Sources section. All claims cited, tone neutral. 2026-06-20: Added Indigenous territory context (f_1315) and Mille-Isles regional history (f_1314). 2026-06-21: Added 1976 Lovell's directory listing (f_1331) and 2023 superintendent's house fire (f_1333). | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- fixed a malformed header (the 'Sources:' field was listing raw source IDs instead of a count), moved the embedded 'Correction (2026-07-10)' paragraph about the Weredale lease into a new Research Notes > Revision History section (this article previously had no Research Notes section at all). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -3904,7 +3925,11 @@
         "f_5200",
         "f_5246",
         "f_5374",
-        "f_5884"
+        "f_5884",
+        "f_6273",
+        "f_6275",
+        "f_6284",
+        "f_6283"
       ],
       "sources_cited": [
         "src_concordia_mirror_12c01",
@@ -3998,7 +4023,7 @@
         "the-kanawana-site"
       ],
       "file_id": null,
-      "word_count": 23041,
+      "word_count": 23021,
       "notes": "E1 REVIEW (2026-02-19): Removed unverifiable 'Google Maps' source and '20 km' distance claim. Expanded 'Multiple sources' citation into discrete references (Facts sheet + McMorris). Removed src_oral_aronson (no inline citation). Removed unsourced bullet. Fixed postcard inference. Fixed closure section process language. Split 1967 conference/reports sentence. Renumbered sources 1-10. Added camp-otoreke cross-link to centennial-1967. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, moved the c_008 editorial-resolution narrative into a new Research Notes > Revision History section (article had none before). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -5127,7 +5152,10 @@
         "f_5838",
         "f_5841",
         "f_5842",
-        "f_5844"
+        "f_5844",
+        "f_6276",
+        "f_6139",
+        "f_6280"
       ],
       "sources_cited": [
         "src_brochure_1921",
@@ -5193,7 +5221,7 @@
         "the-lookout"
       ],
       "file_id": null,
-      "word_count": 10534,
+      "word_count": 10582,
       "notes": "Stub created 2026-02-27. Comprehensive inventory of named places, buildings, structures (current and historical). Includes Grand Portage and Longhouse from oral tradition (no written documentation found). Superintendent's house fire May 2023. Infirmary (5 beds), 30ft climbing wall, workshop pavilion added from web research. 13 open questions.",
       "tags": {
         "era": [
@@ -6585,12 +6613,14 @@
         "f_0994",
         "f_0995",
         "f_0996",
-        "f_1953"
+        "f_1953",
+        "f_6282",
+        "f_6283"
       ],
       "sources_cited": [
         "src_grymca_manitoulin_history"
       ],
-      "open_questions": 4,
+      "open_questions": 3,
       "cross_links": [
         "rh-hanagan",
         "directors-index",
@@ -6598,7 +6628,7 @@
         "section-names"
       ],
       "file_id": null,
-      "word_count": 1276,
+      "word_count": 1280,
       "tags": {
         "era": [
           "1930s",
@@ -7216,7 +7246,11 @@
         "f_1766",
         "f_1954",
         "f_1955",
-        "f_1983"
+        "f_1983",
+        "f_6278",
+        "f_6279",
+        "f_5817",
+        "f_6277"
       ],
       "sources_cited": [
         "src_cache_sgw_ymca_annual_report_1977_1978",
@@ -7278,7 +7312,7 @@
         "acid-rain"
       ],
       "file_id": null,
-      "word_count": 8760,
+      "word_count": 8835,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- trimmed the header's dated parenthetical; fixed a genuine citation-numbering bug where the Sources list had two entries each numbered '17.' and '22.' (disambiguated as 17b./22b., three inline markers corrected to point at the right one). No facts, source content, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -7655,7 +7689,11 @@
         "f_4895",
         "f_4896",
         "f_4897",
-        "f_5201"
+        "f_5201",
+        "f_6273",
+        "f_6274",
+        "f_6275",
+        "f_2966"
       ],
       "sources_cited": [
         "src_camp_dorval_1928",
@@ -7687,7 +7725,7 @@
         "site/camp-dorval"
       ],
       "file_id": null,
-      "word_count": 6109,
+      "word_count": 5887,
       "notes": "2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- folded the former 'R3 Verification Notes'/'E1 Review Notes' H3 sub-headings into a proper '## Research Notes' section (HTML-comment process log), trimmed the header's dated parenthetical. This article's main body had no embedded prose sediment to begin with. No facts, citations, or open questions changed; status unchanged. | 2026-07-11 (Workstream B): added the \"Camps at a Glance\" summary table and an explanatory paragraph tying it to the places/-vs-context/ folder split, per the approved wiki-expansion plan -- this page now serves as the satellite/peer-camp hub. No new facts/sources; surfaced a new open question (#6, present-day status of several camps unconfirmed). | 2026-07-11: Linked \"Camp Pine Crest\" table row and prose bullet to the new standalone places/camp-pine-crest.md article. | 2026-08-14 p_226: L&V origin claim softened from 'direct origin/source' to the documented 'inspired by' (YMCA Quebec's own wording); duplicate Pine Crest blog source consolidated; quebec-camp-landscape's stale Hayo-Went-Ha reading, retracted in lv-games.md on 2026-07-09, corrected here too.",
       "tags": {
         "era": [
@@ -7862,7 +7900,8 @@
         "f_5855",
         "f_5856",
         "f_5857",
-        "f_5858"
+        "f_5858",
+        "f_6281"
       ],
       "sources_cited": [
         "src_cache_canadiancampingmagazine_vol29_no1_1977february",
@@ -7907,7 +7946,7 @@
         "wartime-kanawana"
       ],
       "file_id": null,
-      "word_count": 10817,
+      "word_count": 10810,
       "tags": {
         "era": [
           "1960s",
@@ -8763,7 +8802,9 @@
         "f_0048",
         "f_0078",
         "f_0092",
-        "f_0941"
+        "f_0941",
+        "f_6292",
+        "f_6293"
       ],
       "sources_cited": [
         "src_cfcf_1941",
@@ -8783,7 +8824,7 @@
         "wartime-kanawana"
       ],
       "file_id": null,
-      "word_count": 1306,
+      "word_count": 1325,
       "notes": "2026-07-11: Workstream C1 spawn. Synthesizes existing facts from directors-index.md and wartime-kanawana.md prior RESEARCH passes -- no new research conducted.",
       "tags": {
         "era": [
@@ -9143,7 +9184,8 @@
         "f_1127",
         "f_1588",
         "f_2022",
-        "f_6250"
+        "f_6250",
+        "f_6295"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
@@ -9162,7 +9204,7 @@
         "directors-index"
       ],
       "file_id": null,
-      "word_count": 1450,
+      "word_count": 1459,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. No new research conducted. Corrected two dangling source_id references (src_patten_wikipedia -> src_wikipedia_richard_patten; src_hpmcgarry_patten_obituary -> src_patten_obituary) in kb/facts.json while preparing this article. | 2026-08-14 p_225 research: deep web research resolved three long-standing questions against PRIMARY sources (YMCA of Montreal news release 1970 + annual reports 1977-79 on Internet Archive; Camp Pascobac's own history page; broadcasting-history.ca).",
       "tags": {
         "era": [
@@ -11246,7 +11288,8 @@
         "f_2305",
         "f_6196",
         "f_6252",
-        "f_6259"
+        "f_6259",
+        "f_6296"
       ],
       "sources_cited": [
         "src_cache_canadiancampingmagazine_vol24_no1_1971fall",
@@ -11277,7 +11320,7 @@
         "people/directors-index"
       ],
       "file_id": null,
-      "word_count": 1394,
+      "word_count": 1429,
       "notes": "Verified claim by claim 2026-12-23 (p_287)."
     },
     {
@@ -11335,7 +11378,12 @@
         "f_5195",
         "f_5203",
         "f_5173",
-        "f_5253"
+        "f_5253",
+        "f_6268",
+        "f_6264",
+        "f_6269",
+        "f_1581",
+        "f_4925"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
@@ -11441,7 +11489,7 @@
         "cca-statistics"
       ],
       "file_id": null,
-      "word_count": 17961,
+      "word_count": 18046,
       "notes": "Created 2026-08-14 (p_256) from the 114-annual-report sweep. ~60 seasons of camper counts and camper-weeks, 1894-2023, with SIX internal inconsistencies carried as flags rather than resolved -- every one of them the association contradicting itself. Kept as a separate article so the contradictions travel with the numbers. No aggregate totals computed: too many missing years, the 1998-2001 rows count a different population, and the two documented lifetime totals (40,000 in 1964, 34,000 in 1984) contradict each other. Marked draft, not stub, because it is transcription of primary figures rather than synthesis; NOT yet VERIFY-passed -- figures should be spot-checked against the OCR before advancing."
     },
     {
@@ -12120,7 +12168,12 @@
         "f_4862",
         "f_4950",
         "f_5249",
-        "f_5356"
+        "f_5356",
+        "f_6264",
+        "f_6268",
+        "f_6269",
+        "f_1581",
+        "f_4925"
       ],
       "sources_cited": [
         "src_cache_sgw_ymca_annual_report_1894_1895",
@@ -12176,7 +12229,7 @@
         "connections/related-camps/quebec-camp-landscape"
       ],
       "file_id": null,
-      "word_count": 10119
+      "word_count": 10136
     },
     {
       "article_id": "points-of-contact",
@@ -12408,7 +12461,8 @@
       "ralph_loops_completed": 1,
       "kb_facts_used": [
         "f_5009",
-        "f_5010"
+        "f_5010",
+        "f_6294"
       ],
       "sources_cited": [
         "src_ia_the_lookout_1993",
@@ -12429,7 +12483,7 @@
         "directors-index"
       ],
       "file_id": null,
-      "word_count": 1251,
+      "word_count": 1288,
       "notes": "Spawned 2026-09-06 under p_441 from the first cover-to-cover read of The Lookout Vol. 1 No. 3.",
       "tags": {
         "era": [
@@ -12473,7 +12527,8 @@
         "f_5036",
         "f_5037",
         "f_1366",
-        "f_5038"
+        "f_5038",
+        "f_6289"
       ],
       "sources_cited": [
         "src_ymf_1943_08_15_report_on_camp_thunderbird",
@@ -12493,7 +12548,7 @@
         "attendance-series"
       ],
       "file_id": null,
-      "word_count": 1653,
+      "word_count": 1652,
       "notes": "Spawned 2026-09-06 under p_441 from the first read of the 1943 season report. The camp was previously known to this project only as a Concordia sub-series number.",
       "tags": {
         "era": [
@@ -13214,7 +13269,8 @@
         "f_5841",
         "f_5842",
         "f_5843",
-        "f_5844"
+        "f_5844",
+        "f_6276"
       ],
       "sources_cited": [
         "src_brochure_1922",
@@ -13250,7 +13306,7 @@
         "myths-and-legends"
       ],
       "file_id": null,
-      "word_count": 3435
+      "word_count": 3446
     },
     {
       "article_id": "robb-evis",

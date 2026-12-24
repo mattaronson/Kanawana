@@ -1,7 +1,7 @@
 # Edgar E. Smee
 
 *Status: E1-reviewed | Sources: 9*
-*Last Updated: 2026-07-09 (Batch 6 research pass: 1942-1968 gap and educational background re-confirmed as genuine dead ends; a comparative cross-camp data point found for the Resident Director/Camp Director title distinction)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -9,7 +9,7 @@ Edgar E. "Ed" Smee (c. 1912–2002) served at Camp Kanawana as Juvenile section 
 
 ## Early Life
 
-Smee was born circa 1912–1913 in Hamilton, Ontario, where he grew up swimming in Red Hill Creek.^5 He left Hamilton around 1938 at approximately age 25.^3 ^5
+Smee was born circa 1912–1913 in Hamilton, Ontario, where he grew up swimming in Red Hill Creek.^5 He left Hamilton around 1938 at approximately age 25.^3 ^5 By then he had spent three years as Assistant Boys' Work Secretary at the Hamilton YMCA. The Montreal YMCA took him on in 1938-39 to work in Cote St. Paul [f_6282]. He earned his B.A. at Sir George Williams College, and a diploma in Association Science, by 1942 [f_6283].
 
 ## Kanawana Service (1939–1942)
 
@@ -19,7 +19,7 @@ This two-tier directorship — Camp Director and Resident Director — is one of
 
 ## The 30-Year Absence (c. 1938–1968)
 
-The Environmentalist of the Year biography states that Smee returned to Hamilton "after a 30-year absence" in 1968.^3 His departure from Hamilton around 1938 aligns precisely with his earliest documented Kanawana service in 1939, strongly suggesting he relocated to Montreal for YMCA work.^7 *That is this article's inference and not a statement in either source*, which is why it carries its own note. His activities during the years between 1942 and 1968 are entirely undocumented in publicly available sources. Given his YMCA camp experience, he may have continued in YMCA or youth-service work, but this remains speculative pending archival research.
+The Environmentalist of the Year biography states that Smee returned to Hamilton "after a 30-year absence" in 1968.^3 His departure from Hamilton around 1938 aligns precisely with his earliest documented Kanawana service in 1939, and the Montreal YMCA's 1939 report confirms that he moved there for YMCA work [f_6282].^7 His activities during the years between 1942 and 1968 are entirely undocumented in publicly available sources. Given his YMCA camp experience, he may have continued in YMCA or youth-service work, but this remains speculative pending archival research.
 
 ## Environmental Career (1968–2002)
 
@@ -51,7 +51,7 @@ Smee died peacefully on February 7, 2002, at the Glebe Centre in Ottawa, at age 
 
 1. [Important, re-confirmed dead end 2026-07-09] What was Smee's role between 1942 and 1968? Did he remain in YMCA or youth-service work? An 8-query sweep across web search, a direct Concordia finding-aid fetch (no "Smee" mention anywhere in its indexed text), and genealogy/obituary sites found nothing. This is a genuine finding-aid-level dead end — likely resolvable only by an in-person or mail request to Concordia Archives.
 2. [Important, partially advanced 2026-07-09] What was the operational distinction between "Resident Director" and "Camp Director" in the 1942 two-tier structure? A comparative case at YMCA Camp Manitou-Lin (Michigan) suggests "Resident Director" may have been a subordinate/precursor rank to "Camp Director" elsewhere in YMCA camping — see above. Circumstantial only; no Montreal-YMCA-specific definition found.
-3. [Nice-to-have, re-confirmed dead end 2026-07-09] What was Smee's educational background? Checked directly against the EOY Award profile, Conserver Society materials, and Hamilton Community Foundation page — none mention education.
+3. ~~[Nice-to-have] What was Smee's educational background?~~ **[Resolved 2026-12-24]** A B.A. from Sir George Williams College and a diploma in Association Science, reported in 1942 [f_6283].
 4. [Nice-to-have] Did any of Smee's four daughters attend Camp Kanawana or other YMCA programs? No source found either way. One geographic/name coincidence (a family-law practitioner in Ottawa, the city where Smee died, sharing a first name with daughter Sonia) surfaced but is unconfirmed and not pursued further, consistent with the project's living-private-person research constraint. A separate, partially-verified lead: a 2020 obituary for "Elizabeth 'Betty' Smee," devoted wife of Norman Smee (Edgar's brother, per the 2002 obituary) for 65 years, corroborates the family's continued Hamilton-area base — full text blocked (HTTP 403), confirmed only via search snippet.
 
 ## Related Articles

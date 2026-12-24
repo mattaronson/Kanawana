@@ -1,7 +1,7 @@
 # Camp Otoreke
 
 *Status: E1-reviewed | Sources: 70*
-*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -751,15 +751,14 @@ branch secretaryships — generalised into a statement about the man. A student 
 Hall managership and a branch secretaryship while enrolled at the college on a Training Fellowship
 would not be in those lists at all. **The blog's chronology was right and the annual reports were the
 wrong instrument for testing it.** The rest of that paragraph stands: the spelling is one *p*, and
-the McGerrigle dates are unaffected. Valma is still unattested anywhere here.
+the McGerrigle dates are unaffected. Hupfield was in Montreal earlier than 1947, too: the 1939 report has him in
+church boys' work [f_6284], and he took his B.A. at Sir George Williams by 1942 [f_6283]. Valma is still unattested anywhere here.
 
 **One loose end, raised as `p_456`.** The 1933 report has "the boys' section at **Camp Macaulay** was
 under the charge of C. J. McGerrigle, who chose his staff of councillors from members of this
-branch."^46 That camp name occurs nowhere else in this project. The surname does: the association's
-own subscriber lists for 1883 and 1887-88 carry "Macaulay, R." and "Macaulay, T. B." — Robertson
-Macaulay of Sun Life and his son Thomas Bassett — and Robertson's daughter Lily married Charles
-Cushing, of the family that began the camping programme this camp descends from. A donor naming is the
-better of the two readings and it is still only a reading.
+branch."^46 The camp has since been identified. It
+belonged to Montreal's Church of All Nations and was the gift of T. B. Macaulay [f_6273], and "this branch" is
+North Branch [f_6275]. See [[connections/related-camps/quebec-camp-landscape|Quebec's camp landscape]].
 
 ### Four seasons between the wars, and the association dating its own camp to about 1891
 

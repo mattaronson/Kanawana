@@ -7318,3 +7318,12 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Also wrong:** Locke over Turner in 1970 (it was Seaman, f_6256); Robitaille limited to 1973 with no one under him (f_6259); Turner's 1971 reasons said to be missing (f_6261); the 1965 release cited under another release's id.
 **New:** Locke left for business in 1955 (f_6253) and his 1950 Kanawana report is at Concordia (f_6255); two 1942 yearbook photographs of Shantz (f_6258).
 **Not read at source:** the YMCA Year Book lines (host not reachable; our transcription used), the Locke obituary (search snippets only) and the Gazette obituary.
+
+
+## 2026-12-24 -- Twelve open research tasks (p_233, p_261, p_418, p_420, p_428, p_446, p_448, p_455, p_456, p_460, p_490, p_506)
+
+**Method:** four readers working in parallel, each told to report nulls. The findings that change an article most were then re-checked on the page images.
+**Answered:** evidence for the 1911, 1914 and 1920 seasons; the post office opened 13 July 1910; Camp Macaulay belonged to the Church of All Nations; the first youth summit was in 2012; the ecology centre was almost certainly not built.
+**Corrected:** the 1933 Camp Macaulay sentence is North Branch, not International Branch. The scan text had moved a heading, so other branch attributions from the 1931-1933 reports deserve a look at the page. The "1974" map is from 1994.
+**Not found:** the 1972 director by name, M. E. Williams, Thunderbird's island, Van Wagner's camp, why Camp Lewis was used in 1921, the post office's closing date, the origin of the name Katimavik.
+**Searched without result:** archive.org full text for "M. E. Williams", "Plage Laval", "Van Wagner" with Otoreke; 247 issues of the McGill Daily, 1920-25; The Paper, February and March 1972. The film host dn720309.ca.archive.org is refused here.

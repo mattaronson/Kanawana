@@ -175,6 +175,13 @@ Faubourg Building FG A112, 1250 Guy.
 > years. Locke also wrote a "Manual of Operations" for the camp by 1953, and I would be glad to know
 > whether a copy is there.
 >
+> **Also, the "Camping and Outdoor Education Branch Director's Report," 1972**, which your finding aid lists.
+> I cannot name Kanawana's director for the 1972 season with confidence.
+>
+> **Also, in P145/12B03 — Kanawana, facilities:** three files I understand are in your box list: "Sod-turning-Forest
+> Village Outdoor Centre, October 1977," "Opening-Katimavik longhouse" (1978) and "Longhouse replacement"
+> (1978-1979). They may show whether a year-round centre was ever started, and how the Katimavik got its name.
+>
 > **Also, in P145/12C04 — Camp Otoreke, Communications:** Box HA160 "Film labeled Otoreke," Box HA2321
 > "Sound recordings related to Camp Otoreke," and Box HA2652 "Film reels related to Camp Otoreke." My
 > request 5 above covers the P0145-11 audio reels; these Otoreke holdings are a separate cluster, and I

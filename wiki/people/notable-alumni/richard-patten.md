@@ -1,7 +1,7 @@
 # Richard Patten
 
 *Status: draft | Sources: 9*
-*Last Updated: 2026-09-07 (a 1965 camp publication spelling the name Patten, and a staff career that fits)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -14,6 +14,8 @@ An "Advance Guard '63" plaque names a **"Rick Patten"** alongside Julien Tassé,
 ## YMCA Career
 
 Patten's YMCA career before politics was extensive: he trained YMCA staff in Guyana (1969–71), served as Director of International Programs at the Metropolitan YMCA in Montreal (1971–76), then as Executive Director of the YMCA's Centre-ville/Downtown **branch** in Montreal (1976–79), and then as Director of International Programs for the Canadian National Council of YMCAs in Ottawa (1979–87).^6 ^7 He worked with Palestinian youth in refugee camps in Syria, Lebanon, Jordan, and Gaza under the UNRWA/World Alliance of YMCAs, and coordinated support for Ugandan Asian refugees expelled by Idi Amin.^6 A 1965 Montreal YMCA news release dates the start of the refugee work: it lists "R.A. Patten (Montreal student Sir George Williams University)" among the 1964 volunteers [f_6250]. His family rented a cottage at YMCA Geneva Park on Lake Couchiching every summer, reflecting a lifelong YMCA affiliation independent of his professional roles.^5 The Canadian Parliamentary Guide's compressed "Exec. Dir., YMCA, Montreal, 1976-79" — the phrasing his Wikipedia entry and obituary inherit — omits the branch. The YMCA of Montreal's own 1977-78 and 1978-79 annual reports list him under "Branch Chairmen and Executive Directors" while separately naming the association's General Secretary and CEO (D. Ross Bannerman, then Kerry W. Johnston). Camping and Outdoor Education was a separate parallel branch under D. Walsh and then D. Twynam, so **Patten held no line authority over Camp Kanawana**.^8
+
+He was on the Montreal YMCA's staff before Guyana: the 1966-67 report lists Richard Patten as Assistant Secretary of the Northmount branch [f_6295].
 
 ## Political and Later Career
 

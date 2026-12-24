@@ -1,7 +1,7 @@
 # Maureen McBride
 
 *Status: draft | Sources: 3*
-*Last Updated: 2026-09-08 (the committee she sat on, by name)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -64,6 +64,10 @@ project holds for the YWCA of Montreal's girls' camp, after Mary S. Edgar (1915-
 blank spans — 1919-1945, or after 1979 — she belongs in is unknown. Her Kanawana service in the
 late 1980s and the "long career" the obituary describes point at the later end, but that is
 inference and nothing more.
+
+**A Maureen McBride worked for the Montreal YMCA in 1952.** The annual report appoints "Miss Maureen McBride" as
+Women's and Girls' Work Secretary for the Rosemount and Montreal East branches [f_6294]. The name and employer fit.
+Nothing yet proves it is the same person.
 
 **She has been looked for outside the association, and she is not findable there.** Four queries on 2026-09-06 across general web search, the obituary aggregators Legacy.com and Dignity Memorial, and the YWCA of Montreal's own history pages — on her name with Dawson College, with Oolahwan, with the Kanawana endowment, and with "obituary 1993" — returned nothing about her.^3 That is four short of this project's own exhaustion standard of eight queries across three surfaces, so it is **recorded as a null that has been run, not as a subject exhausted**. The *Gazette* for 1993, Dawson's own records and the YWCA of Montreal are all still untried, and they are where the questions below point.
 
