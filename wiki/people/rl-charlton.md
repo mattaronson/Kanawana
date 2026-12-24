@@ -1,7 +1,7 @@
 # R.L. Charlton
 
 *Status: draft | Sources: 10*
-*Last Updated: 2026-09-06 (he chaired the Junior Department in the camp's founding year)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -51,6 +51,8 @@ association board committee in **the year the camp syndicate was formed**, besid
 the assistant secretary who ran boys' work, the man who took out the 1891 camp, and the physical
 director who took out the 1894 one.
 
+Charlton was active earlier than this. The 1888-89 report prints R. L. Charlton as chairman of the Reception committee [f_5973].
+
 **He chaired boys' work in the year the camp began.** The annual report for the year ending 30 April 1894 prints the committee in full:^8
 
 > **JUNIOR DEPARTMENT. R. L. CHARLTON, Chairman. P. H. CUSHING, Secretary.** F. W. Sharpe · R. C. Paterson · R. B. Ross, Jr. · G. W. Jones · Jno. J. Lomax · L. Winter · E. Evans · A. Arthur · **W. E. Cushing** · A. J. Lee · J. Radford · Geo. A. McBean · T. S. Somers · F. L. Whitby
@@ -63,6 +65,8 @@ members **W. E. Cushing**, who wrote the companion 1943 manuscript, along with t
 That is closer to the camp than Training Classes was: the Junior Department is boys' work, and the same
 report prints the **Permanent Camp Committee** under **Chas. Cushing** with W. E. Cushing on it too.
 Charlton is not on the camp committees themselves.
+
+**A third seat, in 1912.** R. L. Charlton is on the Board of Management of the YMCA's North Branch in the programme for its opening week, April 1912 [f_6140].
 
 **This answers half of Open Question 2 and not the other half.** He held a documented formal position in
 the association. **It is not a camp role**: Training Classes is not a camp committee, and nothing here

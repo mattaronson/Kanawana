@@ -1,11 +1,11 @@
 # Daniel Andrew Budge (1851-1933)
 
 *Status: E1-reviewed | Sources: 8*
-*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
-Daniel Andrew Budge was born April 16, 1851, in Newmarket, Ontario, and served as General Secretary of the Montreal YMCA from 1874 until 1913, a tenure of 39 years. He died February 13, 1933, in Montreal (exact date confirmed 2026-07-09 via direct fetch of the McGill Archival Collections Catalogue).^1 He married Annie Margaret Watson (1852-1931) in 1876. In 1937, four years after his death, the Montreal Central YMCA on Drummond Street renamed its Association Hall the D. A. Budge Memorial Hall in his honour.
+Daniel Andrew Budge was born April 16, 1851, in Newmarket, Ontario, and served as General Secretary of the Montreal YMCA from 1874 until 1913, a tenure of 39 years. He died February 13, 1933, in Montreal (exact date confirmed 2026-07-09 via direct fetch of the McGill Archival Collections Catalogue).^1 He married Annie Margaret Watson (1852-1931) in 1876. In 1937, four years after his death, the Montreal Central YMCA on Drummond Street renamed its Association Hall the D. A. Budge Memorial Hall in his honour. The bronze tablet marking the renaming was unveiled at a service of dedication on 11 December 1938 [f_6141].
 
 Budge's career at the Montreal YMCA encompassed virtually every significant development of the organization's first half-century: the construction of the Dominion Square building (1892), the founding of Camp Jubilee (1894), the establishment of evening educational courses that would eventually become Sir George Williams College (later Concordia University), and the expansion of the branch system across Montreal. His influence extended internationally through YMCA war work during World War I, where he played a significant role in organizing Red Triangle activities in England and France.
 
@@ -24,7 +24,7 @@ John Roy, the earliest identified camp director (1901), addressed letters to "Mr
 
 ## How the job ended
 
-Budge resigned as General Secretary in a letter dated 21 February 1913 [f_6144]. The board wanted Budge to stay to the end of 1913 and then take a new post, Consulting Secretary [f_6145]. C. K. Calhoun took over on 1 June, according to the 1914-15 report [f_6146]. Budge's paid employment ended on 1 August 1922, after forty-eight years and ten months [f_6147], and the board accepted Budge's resignation as a director on 20 September 1926 [f_6148]. Budge was away for the summer of 1906, lent to the Australian associations [f_6149].
+Budge resigned as General Secretary in a letter dated 21 February 1913 [f_6144]. The board wanted Budge to stay to the end of 1913 and then take a new post, Consulting Secretary [f_6145]. C. K. Calhoun took over on 1 June, according to the 1914-15 report [f_6146]. Budge's paid employment ended on 1 August 1922, after forty-eight years and ten months [f_6147], and the board accepted Budge's resignation as a director on 20 September 1926 [f_6148]. Budge was away for the summer of 1906, lent to the Australian associations [f_6149]. The annual report for 1910-1911 thanks Budge for carrying on "the work of two men" for nearly the whole year after C. K. Calhoun's resignation [f_6143]. On 25 November 1918 Sir John Kennedy, for the Board, presented a framed portrait of Budge to hang permanently in the YMCA building [f_6142].
 
 Budge also had experience of camps before 1894. In the summer of 1883 D. A. Budge took charge of the association's work at the Brockville militia camp [f_5934].
 
@@ -44,13 +44,14 @@ Budge also authored a "Memorandum of the Early Beginnings of the YMCA Work Canad
 - Concordia University Archives, P145/01B: "The Early Beginning of the Young Men's Christian Association in Montreal" by D. A. Budge
 - Concordia University Archives, P145/12L: John Roy letters to Mr. Budge (1901)
 - Concordia University Archives, P145/01B: Letter D. A. Budge to E. M. Taylor (May 12, 1875)
+- A typed appreciation of Budge by Holliday, Montreal, dated 8 April 1924, listed in a 1940 compilation about Budge [f_6150]
 
 ## Open Questions
 
 - Did Budge write specifically about the founding of Camp Jubilee or the camping program?
 - [Confirmed dead end for burial location, 2026-07-09] Where is Budge buried? Are there other biographical records beyond the McGill archives entry? No FindAGrave, Genealogy Quebec, or Mount Royal Cemetery record located — would require a Genealogy Quebec paid subscription or a direct Mount Royal Cemetery Commemorative Services records request. **New lead**: Concordia Archives sub-series 13D, Box HA2330, holds "research reports on D.A. Budge" as part of Joyce Oliver's 1939-40 "Book of Remembrance and History" project — not yet read, requires physical archive access.
 - What was Budge's role in the decision to acquire the Saint-Sauveur site?
-- Are there photographs of Budge?
+- Are there photographs of Budge? A framed portrait was given to the YMCA in 1918 [f_6142]. Where is it now?
 
 ## Related Articles
 

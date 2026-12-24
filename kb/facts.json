@@ -1,6 +1,6 @@
 {
-  "version": "12.11",
-  "kb_version": "12.11",
+  "version": "12.12",
+  "kb_version": "12.12",
   "migrated_from": "3.3",
   "fact_count": 6259,
   "facts": [
@@ -17971,7 +17971,7 @@
     },
     {
       "fact_id": "f_1089",
-      "claim": "Richard Patten (1942-2021) served as Director of International Programs at the Metropolitan YMCA in Montreal from 1971 to 1976, and as Executive Director of YMCA Montreal from 1976 to 1979. As Executive Director during 1976-79, Patten would have been the senior YMCA official overseeing Camp Kanawana during Dave Twynam's directorship (~1979).",
+      "claim": "Richard Patten (1942-2021) served as Director of International Programs at the Metropolitan YMCA in Montreal from 1971 to 1976, and as Executive Director of YMCA Montreal from 1976 to 1979. As Executive Director during 1976-79, Patten would have been the senior YMCA official overseeing Camp Kanawana during Dave Twynam's directorship (~1979). [CORRECTED 2026-12-24: the 1976-79 post was Executive Director of the Centre-ville/Downtown branch, not of the association (f_2022).]",
       "sources": [
         "src_wikipedia_richard_patten",
         "src_patten_obituary"
@@ -18635,7 +18635,7 @@
     },
     {
       "fact_id": "f_1127",
-      "claim": "Richard Patten had an extensive YMCA career before entering politics: Director of International Programs, Montreal YMCA (1971-76); Executive Director of the YMCA in Montreal (1976-79); Director of International Programs, Canadian National Council of YMCAs, Ottawa (1979-87). He worked with Palestinian youth in refugee camps (Syria, Lebanon, Jordan, Gaza) under UNRWA/World Alliance of YMCAs, trained YMCA staff in Guyana (1969-71), and coordinated support for Ugandan Asian refugees expelled by Idi Amin.",
+      "claim": "Richard Patten had an extensive YMCA career before entering politics: Director of International Programs, Montreal YMCA (1971-76); Executive Director of the YMCA in Montreal (1976-79); Director of International Programs, Canadian National Council of YMCAs, Ottawa (1979-87). He worked with Palestinian youth in refugee camps (Syria, Lebanon, Jordan, Gaza) under UNRWA/World Alliance of YMCAs, trained YMCA staff in Guyana (1969-71), and coordinated support for Ugandan Asian refugees expelled by Idi Amin. [CORRECTED 2026-12-24: the 1976-79 post was Executive Director of the Centre-ville/Downtown branch, not of the association (f_2022).]",
       "sources": [
         "src_wikipedia_richard_patten",
         "src_patten_obituary"
@@ -22198,7 +22198,7 @@
     },
     {
       "fact_id": "f_1325",
-      "claim": "The Association des camps du Québec (ACQ) was founded in 1961. The QCA (formed 1937 as a CCA provincial unit) and the ACQ appear to be the same organizational lineage under English/French naming. Camp YMCA Kanawana is described as 'a founding member of the Association des camps du Québec.'",
+      "claim": "The Association des camps du Québec (ACQ) was founded in 1961. The QCA (formed 1937 as a CCA provincial unit) and the ACQ appear to be the same organizational lineage under English/French naming. Camp YMCA Kanawana is described as 'a founding member of the Association des camps du Québec.' [CORRECTED 2026-12-24: the finding aid gives no founding date for the ACQ. Other sources make it a separate francophone body of 1958 that joined the QCA in 1961.]",
       "sources": [
         "src_trent_qca_fonds_85_013"
       ],
@@ -24087,7 +24087,7 @@
     },
     {
       "fact_id": "f_1432",
-      "claim": "Joanna Hode/Houde (director 1995-2000 per oral history) has zero web presence connecting her to Camp Kanawana, YMCA, or any camp director role. 25+ distinct queries across Google, LinkedIn, Facebook, Find A Grave, FamilySearch, and obituary databases all returned null. The only person matching 'Joanna Houde' is in Exeter, NH (b.1977), too young for a 1995 directorship. Spelling variants (Hode/Houde/Johanne/Johanna) and variant roles all returned null. [LOCAL CORPUS CHECKED 2026-09-07 under p_492, and the null now covers more than the web. 'Houde' occurs in six cached files and NONE is her: 'Houde, Jean' in a 1987 branch board of management list; 'Camillien-Houde', the Montreal road, twice in a 1441 newsletter; and 'Mr. J. Oscar Houde', a Hydro-Quebec public relations officer who won the 1966 Carling Quebec Conservation Trophy, in Canadian Camping for June 1966. 'Hode' returns nothing. So the director this project holds only from oral history is absent from the YMCA of Montreal fonds and from 164 issues of the national camping magazine as well as from the open web. THAT IS NOT EVIDENCE SHE DID NOT EXIST -- the fonds thins badly after 1990 and the magazine stops in 1988, so neither corpus covers a 1995-2000 directorship at all. The null is about the corpora's coverage, not about her.]",
+      "claim": "Joanna Hode/Houde (director 1995-2000 per oral history) has zero web presence connecting her to Camp Kanawana, YMCA, or any camp director role. 25+ distinct queries across Google, LinkedIn, Facebook, Find A Grave, FamilySearch, and obituary databases all returned null. The only person matching 'Joanna Houde' is in Exeter, NH (b.1977), too young for a 1995 directorship. Spelling variants (Hode/Houde/Johanne/Johanna) and variant roles all returned null. [LOCAL CORPUS CHECKED 2026-09-07 under p_492, and the null now covers more than the web. 'Houde' occurs in six cached files and NONE is her: 'Houde, Jean' in a 1987 branch board of management list; 'Camillien-Houde', the Montreal road, twice in a 1441 newsletter; and 'Mr. J. Oscar Houde', a Hydro-Quebec public relations officer who won the 1966 Carling Quebec Conservation Trophy, in Canadian Camping for June 1966. 'Hode' returns nothing. So the director this project holds only from oral history is absent from the YMCA of Montreal fonds and from 164 issues of the national camping magazine as well as from the open web. THAT IS NOT EVIDENCE SHE DID NOT EXIST -- the fonds thins badly after 1990 and the magazine stops in 1988, so neither corpus covers a 1995-2000 directorship at all. The null is about the corpora's coverage, not about her.] [CORRECTED 2026-12-24: superseded. The director was Joanna Hoad, named in YMCA annual reports from 1995 (f_5717).]",
       "sources": [
         "src_web_search_exhausted"
       ],
@@ -35194,8 +35194,11 @@
     },
     {
       "fact_id": "f_2069",
-      "claim": "UNCONFIRMED IDENTIFICATION: the \"Advance Guard '63\" dining-hall plaque names a \"Rick Patten\" alongside Julien Tasse, Wally Leemans, Rusty McKay, Buppy Warren, John Clement and Ron Parker. richard-patten.md stated as fact that this is the Ontario MPP Richard Patten (1942-2021) until 2026-08-14. Nothing links them. Against: directors-index.md independently records Patten's camp involvement as the Montreal YMCA DAY camps, not residential Kanawana, and he would have been 21 in 1963. For: \"Rick\" is a standard short form of Richard, the surname is uncommon, and he was a Montreal YMCA figure in that period. Plausible, unproven.",
-      "sources": [],
+      "claim": "UNCONFIRMED IDENTIFICATION: the \"Advance Guard '63\" dining-hall plaque names a \"Rick Patten\" alongside Julien Tasse, Wally Leemans, Rusty McKay, Buppy Warren, John Clement and Ron Parker. richard-patten.md stated as fact that this is the Ontario MPP Richard Patten (1942-2021) until 2026-08-14. Nothing links them. Against: directors-index.md independently records Patten's camp involvement as the Montreal YMCA DAY camps, not residential Kanawana, and he would have been 21 in 1963. For: \"Rick\" is a standard short form of Richard, the surname is uncommon, and he was a Montreal YMCA figure in that period. Plausible, unproven. [CORRECTED 2026-12-24: the plaque reads Bumpy Warren, and the 1965 Chestnut gives some support for the identification (f_5489).]",
+      "sources": [
+        "src_flickr_kanawana_plaque_album",
+        "src_patten_obituary"
+      ],
       "confidence": "inferred",
       "category": "people",
       "entities": [
@@ -37757,7 +37760,7 @@
     },
     {
       "fact_id": "f_2219",
-      "claim": "NULL RESULT (p_263), the whole Terry Mosher cluster: six sources -- Wikipedia, The Canadian Encyclopedia, the Canada Post stamp feature, the Concordia honorary-degree citation, the Canadian Geographic Levesque-cartoon retrospective and the NFB catalogue page for 'Nothing Sacred' -- were fetched and read, and NOT ONE mentions Camp Kanawana, a summer camp or the YMCA. Keyword scans returned zero substantive hits; every 'camp' string was 'campus' or 'utm_campaign'. Mosher's camp connection is real but is documented only by the YMCA itself, never by his mainstream biography.",
+      "claim": "NULL RESULT (p_263), the whole Terry Mosher cluster: six sources -- Wikipedia, The Canadian Encyclopedia, the Canada Post stamp feature, the Concordia honorary-degree citation, the Canadian Geographic Levesque-cartoon retrospective and the NFB catalogue page for 'Nothing Sacred' -- were fetched and read, and NOT ONE mentions Camp Kanawana, a summer camp or the YMCA. Keyword scans returned zero substantive hits; every 'camp' string was 'campus' or 'utm_campaign'. Mosher's camp connection is real but is documented only by the YMCA itself, never by his mainstream biography. [CORRECTED 2026-12-24: The Suburban (2015) and The Montrealer (2016) also document the camp link, so the YMCA is not the only source.]",
       "sources": [
         "src_wikipedia_mosher",
         "src_canadian_encyclopedia_mosher",
@@ -38136,7 +38139,7 @@
     },
     {
       "fact_id": "f_2241",
-      "claim": "NULL RESULT (p_263) with real adjacent content: Canadian Camping Magazine Vol 11 No 2 (February 1959) contains NO reference to Kanawana across 108KB of OCR. It does establish that the Canadian Camping Association's national office was then at 2233 Belgrave Avenue, Montreal, with a Montreal president (F. M. VanWagner) and Montreal office secretary, corresponding secretary and treasurer. It also records the CCA's own 1959 belief that 'the first Canadian Y.M.C.A. boys' camp... was organized by the Y.M.C.A. Committee of the Maritime Province and held at Chance Harbour, N.S., in the summer of 1889' -- five years before Kanawana, and stated as belief ('so far as we can discover'), not established fact.",
+      "claim": "NULL RESULT (p_263) with real adjacent content: Canadian Camping Magazine Vol 11 No 2 (February 1959) contains NO reference to Kanawana across 108KB of OCR. It does establish that the Canadian Camping Association's national office was then at 2233 Belgrave Avenue, Montreal, with a Montreal president (F. M. VanWagner) and Montreal office secretary, corresponding secretary and treasurer. It also records the CCA's own 1959 belief that 'the first Canadian Y.M.C.A. boys' camp... was organized by the Y.M.C.A. Committee of the Maritime Province and held at Chance Harbour, N.S., in the summer of 1889' -- five years before Kanawana, and stated as belief ('so far as we can discover'), not established fact. [CORRECTED 2026-12-24: the 1889 Chance Harbour text is a found piece by \"Ace\" Milks printed in that issue, not the association's own claim (f_2843).]",
       "sources": [
         "src_archive_org_canadian_camping_1959"
       ],
@@ -40425,7 +40428,9 @@
     {
       "fact_id": "f_2370",
       "claim": "THE NEAR-MISS NAME PAIRS IN THE PLAQUE INDEX ARE NOW GENERATED AND EVIDENCED RATHER THAN LISTED (scripts/plaque/candidate_pairs.py, kb/plaque-audit/candidate-pairs.json). 39 pairs. Three mechanical tests are applied. CO-OCCURRENCE -- both spellings on the same board would mean two people, since a roster does not list one person twice -- rules out NONE of them: every near-miss pair sits on different boards, including the four that share a year. ATTESTED ELSEWHERE separates four: 'Buppy Warren', 'Shaun Leggett', 'Simon Heller' and 'Sir Adrian Di Giovanni' each appear in the KB or wiki from non-plaque sources while their counterpart appears nowhere else. LOW-CONFIDENCE READING separates two: the audit itself flagged 'Nikki Bohbot' and 'Simon Hiller' as uncertain while not flagging their counterparts. SIMON HELLER / SIMON HILLER CARRIES BOTH SIGNALS and would give Staff 1990 -> CIT Director 1993 -> CIT Director 1995. The remaining 33 have no mechanical evidence either way. NOTE ON THE ATTESTATION TEST: its first version counted the whole of facts.json and found nothing, because p_292 folded the plaque transcriptions into the fact claims -- a test whose corpus contains the thing it is testing always passes. || SETTLED 2026-12-22: the 1990 board reads Simon HELLER from an enlargement (f_5890).",
-      "sources": [],
+      "sources": [
+        "src_flickr_kanawana_plaque_album"
+      ],
       "confidence": "stated",
       "category": "people",
       "entities": [
@@ -107767,7 +107772,7 @@
     },
     {
       "fact_id": "f_6005",
-      "claim": "The report of May 1900 prints the Permanent Camp Committee as John W. Ross (chairman), C. S. Paterson, L. H. Packard, C. T. Williams and one name the scan reads as 'FL: Boker'. Source text, line 441: \"PERMANENT CAMP CoMMITTEE. Joun W. Ross, -- oe ee ee) e Chairman. Cc. S. Paterson. FL: Boker L. H. Packard. Cc. T. Williams.\"",
+      "claim": "The report of May 1900 prints the Permanent Camp Committee as John W. Ross (chairman), C. S. Paterson, L. H. Packard, C. T. Williams and one name the scan reads as 'FL: Boker'. Source text, line 441: \"PERMANENT CAMP CoMMITTEE. Joun W. Ross, -- oe ee ee) e Chairman. Cc. S. Paterson. FL: Boker L. H. Packard. Cc. T. Williams.\" [CORRECTED 2026-12-24: the page image reads F. L. Benedict for the garbled name, and the list is headed Officers and Directors, 1900-1901.]",
       "sources": [
         "src_ymf_sgw_ymca_annual_report_1900"
       ],

@@ -1,7 +1,7 @@
 # The Canadian Camping Movement
 
 *Status: E1-reviewed | Sources: 23*
-*Last Updated: 2026-12-22 (Van Wagner's unnamed YMCA camp, 1920-24)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -263,6 +263,8 @@ The **Camper's Health Certificate is reproduced in full** in the same issue, and
 **The one named individual on both sides of the Kanawana-Nominingue connection was Hay Finlay**, Kanawana's senior section director of 1922, who co-founded Camp Nominingue with F. M. Van Wagner two or three years later and was the Canadian Camping Association's Secretary-Treasurer by February 1949. A McGill memoir anthology names the two of them developing Nominingue in the off season and records that the district called it "Camp McGill"; Finlay was the university's gymnastics and soccer coach.^15 His career is at [[people/hay-finlay|Hay Finlay]]. It answers the open question this article carried through several revisions, which had recorded that Camp Nominingue's counsellor Marc Beique was checked specifically and produced nothing — the answer was in this project's own knowledge base the whole time, and nobody had put the pieces beside each other.
 
 **Van Wagner may have been a second.** G. H. Merrill, signing as Director of Camp Nominingue, wrote in February 1963 that Van Wagner "was Director of the Y.M.C.A. camp from 1920 until 1924."^23 The camp is not named, and it cannot have been an unbroken directorship of either Montreal YMCA camp. For 1920 the association appointed J. G. MacKinnon to Kanawana and released Herb Patterson to run the men's camp; Kanawana then had G. D. Brandon in 1921, Lemuel Ereaux in 1922 and Philip Paterson in 1923 and 1924 (see [[people/directors-index|Directors and Staff]]). That leaves a lesser post at Kanawana, the men's camp in one of its undocumented years, a YMCA camp elsewhere, or an error in a profile written some forty years later. [f_5885] The operator independently recalls a "Wagner" at Kanawana in the 1920s or 1930s who went on to found Nominingue. [f_5882]
+
+McGill's Athletics Hall of Fame gives the outline of Van Wagner's life. Floyd Marcellus Van Wagner was born in Hyde Park, New York, on 27 March 1894 and died in Montreal on 15 June 1989 [f_5868]. The profile dates the Springfield College degree to 1920. Van Wagner was then McGill's assistant physical education director and track coach from September 1920 until 1944, and a professor until 1954 [f_5869]. Merrill's 1963 profile puts the Springfield degree in 1917 instead [f_3040]. A post for the academic year does not rule out summer camp work, so the 1920 to 1924 question stays open.
 
 **The CCA's national office was in Montreal from 1958 to 1961**, for the length of Van Wagner's presidency.^8x And the association's **annual meeting of October 1974 was held in Montreal** — stated twice in the same issue, in the tributes to Van Wagner and to Charles Plewman.^8x Both are periods and events for which minutes would name Quebec camps and camp people.
 

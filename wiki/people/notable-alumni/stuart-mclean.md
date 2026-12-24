@@ -1,7 +1,7 @@
 # Stuart McLean
 
 *Status: E1-reviewed | Sources: 19*
-*Last Updated: 2026-09-08 (his director's own account of him, 1975)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -40,6 +40,8 @@ put it in. It also confirms **1969** from his own hand, where this article had t
 This is not a Dave and Morley story — it is an essay in the *Notebooks* — but it is Vinyl Cafe material
 that names Kanawana, and it was found only because a search paired the camp's name with Sir George
 Williams University, which McLean writes about on the same page.
+
+The YMCA's article of 16 February 2017 quotes McLean on the first summer, 1969: "there were no parents here", and "before long I started to trust myself. And believe in my self. And most importantly, like myself" [f_2211]. It says McLean told the story on air on *The Vinyl Cafe*.
 
 ### What he told an interviewer in 2010, at length
 

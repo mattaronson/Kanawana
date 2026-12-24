@@ -1,7 +1,7 @@
 # Sean Day
 
 *Status: E1-reviewed | Sources: 18*
-*Last Updated: 2026-09-07 (a fellow naturalist named, and where the songs were first tried)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -86,7 +86,7 @@ In May 2022, Day reported significant staffing shortages: "I'm usually fully sta
 
 ## Departure and Subsequent Career
 
-Day left YMCA Quebec around April 2023.^1 The Association des camps du Québec subsequently described him as a "former director of Camp YMCA Kanawana."^10 Kate Taylor and Kevin Slezak (Assistant Director) assumed camp leadership.^11
+Day left YMCA Quebec around April 2023.^1 The Association des camps du Québec already called Day a "former director of camp YMCA Kanawana" on 14 March 2023, a few weeks before that April date [f_2216]. The two dates have not been reconciled.^10 The same notice said 18 English-language songs would join the association's "Repère culturel" repertoire in May 2023, performed by Day and by Alyssia Morin of Camp Amy Molson [f_2216]. Kate Taylor and Kevin Slezak (Assistant Director) assumed camp leadership.^11
 
 Day became Director of Fund Development at **Tyndale St-Georges Community Centre**, a nonprofit organization in the Little Burgundy neighbourhood of Montreal's South-West borough.^7
 

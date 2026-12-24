@@ -105,7 +105,30 @@
         "f_1938",
         "f_1939",
         "f_5255",
-        "f_5163"
+        "f_5163",
+        "f_6012",
+        "f_5979",
+        "f_5930",
+        "f_5944",
+        "f_5916",
+        "f_6025",
+        "f_5962",
+        "f_5922",
+        "f_5910",
+        "f_5968",
+        "f_5929",
+        "f_5911",
+        "f_5927",
+        "f_5938",
+        "f_5941",
+        "f_5963",
+        "f_5976",
+        "f_5935",
+        "f_2261",
+        "f_5966",
+        "f_5965",
+        "f_5969",
+        "f_1776"
       ],
       "sources_cited": [
         "src_gazette_1897",
@@ -155,7 +178,7 @@
         "timeline-overview"
       ],
       "file_id": "1h-vki1U2tjYj8-zZ5gzuyW6kQXelcUnB",
-      "word_count": 7994,
+      "word_count": 8499,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- replaced the bold-field header convention with the standardized two-line header, moved the embedded c_005 editorial-resolution paragraph into the existing Revision History section (merged the separate 'Research Notes'/'Revision History' H2 sections into one, per the wiki-wide convention). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -224,7 +247,11 @@
         "f_0431",
         "f_1289",
         "f_1912",
-        "f_1913"
+        "f_1913",
+        "f_6143",
+        "f_6150",
+        "f_6142",
+        "f_6141"
       ],
       "sources_cited": [
         "src_concordia_13D_joyce_oliver",
@@ -239,7 +266,7 @@
         "harold-cross"
       ],
       "file_id": "1iOHcDJeDgo5VFTfb46EQ6JrFYuZaZie5",
-      "word_count": 1227,
+      "word_count": 1323,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, nested the standalone 'Revision History' heading under a new parent 'Research Notes' heading per the wiki-wide convention. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -355,7 +382,9 @@
         "f_4091",
         "f_4092",
         "f_5135",
-        "f_5257"
+        "f_5257",
+        "f_5017",
+        "f_5052"
       ],
       "sources_cited": [
         "src_concordia_fonds",
@@ -401,7 +430,7 @@
         "traditions/order-of-owens"
       ],
       "file_id": "13MmwA1lO_3J3rJ7yEZjwsvT--vWooITy",
-      "word_count": 10187,
+      "word_count": 10221,
       "tags": {
         "era": [
           "1920s",
@@ -1259,7 +1288,12 @@
         "f_5218",
         "f_5248",
         "f_5256",
-        "f_6287"
+        "f_6287",
+        "f_1528",
+        "f_1526",
+        "f_1529",
+        "f_5878",
+        "f_1494"
       ],
       "sources_cited": [
         "src_awesome_foundation_familles",
@@ -1376,7 +1410,15 @@
         "f_5103",
         "f_5113",
         "f_5114",
-        "f_5115"
+        "f_5115",
+        "f_6159",
+        "f_6190",
+        "f_6210",
+        "f_6189",
+        "f_6187",
+        "f_6211",
+        "f_6212",
+        "f_6188"
       ],
       "sources_cited": [
         "src_cache_sgw_ymca_annual_report_1971_1972",
@@ -1404,7 +1446,7 @@
         "french-language-camping-national"
       ],
       "file_id": null,
-      "word_count": 5052,
+      "word_count": 5308,
       "open_questions": 5
     },
     {
@@ -1477,7 +1519,9 @@
         "f_1043",
         "f_1151",
         "f_1792",
-        "f_1940"
+        "f_1940",
+        "f_6015",
+        "f_6016"
       ],
       "sources_cited": [
         "src_concordia_13D_joyce_oliver",
@@ -1493,7 +1537,7 @@
         "myths-and-legends"
       ],
       "file_id": "1sAGFRKb22uggFeMgrSJLllgpSZoAGxa4",
-      "word_count": 1594,
+      "word_count": 1628,
       "notes": "v47 protocol test subject. Formal RALPH caught factual conflation. v4.24 RALPH loop (2026-03-15): 8-query web search saturation. No biographical details found online. New facts f_0927-f_0931. Resolution requires Concordia Archives physical/remote access. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -1818,7 +1862,19 @@
         "f_6288",
         "f_6285",
         "f_6286",
-        "f_3944"
+        "f_3944",
+        "f_6013",
+        "f_6016",
+        "f_5932",
+        "f_6015",
+        "f_2022",
+        "f_6213",
+        "f_6198",
+        "f_5997",
+        "f_6006",
+        "f_6007",
+        "f_1492",
+        "f_6197"
       ],
       "sources_cited": [
         "src_application_2006",
@@ -1960,7 +2016,7 @@
         "geoffrey-guiton"
       ],
       "file_id": null,
-      "word_count": 31471,
+      "word_count": 31694,
       "notes": "v4.75: Peter Goddard confirmed (Peter Gilling Goddard 1953-2016, obituary condolence). Nelson McEwen tenure extended c.1927-1947. Derek Walsh exhausted. Gap periods updated. | 2026-07-07: applied operator's standing conflict-resolution policy (documented sources take precedence over oral history) to resolve c_004, c_015, c_016, c_017 -- Gary White's Kanawana tenure narrowed to FY2001-2002, Sean Day's start corrected to 2008, Nicolas Garcia's spelling/end-date corrected to March 2014, Rossy Foundation corrected to Tyndale St-Georges. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- standardized header, moved dated correction narrative from table cells into a new visible Revision History section, corrected open_questions count (was stale at 7, actual count is and remains 14). No facts, citations, or open questions dropped; status unchanged. | 2026-07-11: Added wiki-links to Howie Langille and Ross Bannerman table rows and Related Articles, pointing to their new standalone Workstream C1 articles. | 2026-07-11: Added wiki-links to Bruce Netherwood (Camp Directors table, Pip Award table, Related Articles) pointing to the new standalone article. | 2026-07-11: Added wiki-links to Gary White, David Leduc, Kate Taylor, Marie-Pierre Lacasse table rows and Related Articles, pointing to new standalone institutional-role-director articles. | 2026-07-11: Added wiki-links to Greig Macdiarmid, Francois Dauphin, Nicolas Garcia, Morgan Carter, Arleen Boyer, Justin Caldwell (Two-Tier Era + Staff by Era tables) and Matt/Dan Aronson (Related Articles), per the operator's revised C5 policy.",
       "tags": {
         "era": [
@@ -2467,7 +2523,8 @@
         "f_1507",
         "f_1900",
         "f_1902",
-        "f_1981"
+        "f_1981",
+        "f_1426"
       ],
       "sources_cited": [
         "src_concordia_13E_expo67",
@@ -2842,7 +2899,13 @@
         "f_5358",
         "f_3040",
         "f_5882",
-        "f_5885"
+        "f_5885",
+        "f_5868",
+        "f_5869",
+        "f_1413",
+        "f_1414",
+        "f_1415",
+        "f_1325"
       ],
       "sources_cited": [
         "src_acq_about_page",
@@ -2881,7 +2944,7 @@
         "wallace-forgie"
       ],
       "file_id": null,
-      "word_count": 20294,
+      "word_count": 20388,
       "notes": "v4.75: McEwen as CCA co-founder with Taylor Statten added. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- added the standardized two-line header (previously had only the old-style HTML-comment header), moved the c_020 (OCA founding-date reconciliation) editorial-resolution narrative into a new visible Revision History section. Corrected open_questions count (was stale at 5, actual is 6). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -3041,7 +3104,9 @@
         "f_1830",
         "f_1831",
         "f_1832",
-        "f_1833"
+        "f_1833",
+        "f_6025",
+        "f_6014"
       ],
       "sources_cited": [
         "src_ia_autobiographical_sketch_1919",
@@ -3070,7 +3135,7 @@
         "founding-1894"
       ],
       "file_id": null,
-      "word_count": 4220,
+      "word_count": 4273,
       "notes": "E1 REVIEW (2026-02-19): PASS — all 7 checklist items satisfied. No fixes needed. Advanced R3-verified → E1-reviewed. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed the old-style HTML-comment header (article had no standardized header at all), softened a dated bold-label marker in prose. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -3203,7 +3268,15 @@
         "f_1909",
         "f_1910",
         "f_1911",
-        "f_4837"
+        "f_4837",
+        "f_6008",
+        "f_5908",
+        "f_5906",
+        "f_5985",
+        "f_5964",
+        "f_5905",
+        "f_5907",
+        "f_5903"
       ],
       "sources_cited": [
         "src_familysearch_cushing_supp",
@@ -3231,7 +3304,7 @@
         "founding-1894"
       ],
       "file_id": null,
-      "word_count": 4931,
+      "word_count": 5143,
       "notes": "E1 REVIEW (2026-02-19): Fixed Frederick row in Eight Sons table (birthplace clarified in Occupation column). All 7 checklist items satisfied. Advanced R3-verified → E1-reviewed. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed the old-style HTML-comment header, moved the c_019 contradiction/editorial-resolution narrative into a new Research Notes > Revision History section. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -3433,7 +3506,14 @@
         "f_2005",
         "f_2006",
         "f_4925",
-        "f_4926"
+        "f_4926",
+        "f_5995",
+        "f_5996",
+        "f_5244",
+        "f_1420",
+        "f_1422",
+        "f_1423",
+        "f_1421"
       ],
       "sources_cited": [
         "src_camper_oath_2010_2013",
@@ -3507,7 +3587,7 @@
         "traditions/knights-of-kanawana"
       ],
       "file_id": null,
-      "word_count": 14380,
+      "word_count": 14495,
       "notes": "E1 REVIEW (2026-02-19): Fixed non-existent src_concordia_12B04 in header (removed; src_concordia_atom_12B04 already present). Fixed '131-year history' ambiguity to 'more than 130 years'. All claims cited, dates consistent, names cross-checked, tone encyclopedic. | 2026-08-14: cross-linked to the new traditions/order-of-owens.md. | 2026-08-14: NEW prose section on the Order of the Knights of Kanawana, giving the proclamation text and the six challenges for knighthood (previously the KB held the oath and the 1980-2009 roll but not the criteria). NOTE: this article is E1-reviewed and has received substantive new content; warrants a re-REVIEW pass. | 2026-08-14 (2nd pass): charter mined further -- A/B/C skill-grading system across named activities (f_2004), 'Kamp' spelling in challenge 5 corroborating the pre-2005 usage (f_2005), and the birchbark medium/composition (f_2006).",
       "tags": {
         "era": [
@@ -3697,7 +3777,10 @@
         "f_6269",
         "f_6271",
         "f_6272",
-        "f_6276"
+        "f_6276",
+        "f_6270",
+        "f_1525",
+        "f_2198"
       ],
       "sources_cited": [
         "src_batshaw_camp_weredale",
@@ -3768,7 +3851,7 @@
         "places-and-locations"
       ],
       "file_id": null,
-      "word_count": 14117,
+      "word_count": 14143,
       "notes": "E1 REVIEW (2026-02-19): Added ^4 citation for 1921 brochure (railway route). Fixed 'gorgeous views' promotional language. Standardized 'Harold C. Cross'. Added camp-otoreke cross-link. Removed KB fact IDs from Sources section. All claims cited, tone neutral. 2026-06-20: Added Indigenous territory context (f_1315) and Mille-Isles regional history (f_1314). 2026-06-21: Added 1976 Lovell's directory listing (f_1331) and 2023 superintendent's house fire (f_1333). | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- fixed a malformed header (the 'Sources:' field was listing raw source IDs instead of a count), moved the embedded 'Correction (2026-07-10)' paragraph about the Weredale lease into a new Research Notes > Revision History section (this article previously had no Research Notes section at all). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -3929,7 +4012,29 @@
         "f_6273",
         "f_6275",
         "f_6284",
-        "f_6283"
+        "f_6283",
+        "f_6005",
+        "f_6001",
+        "f_5991",
+        "f_5990",
+        "f_6021",
+        "f_6019",
+        "f_6185",
+        "f_6002",
+        "f_6199",
+        "f_5999",
+        "f_6020",
+        "f_6004",
+        "f_5994",
+        "f_6000",
+        "f_6023",
+        "f_2206",
+        "f_6022",
+        "f_6186",
+        "f_5993",
+        "f_6200",
+        "f_2207",
+        "f_5987"
       ],
       "sources_cited": [
         "src_concordia_mirror_12c01",
@@ -4023,7 +4128,7 @@
         "the-kanawana-site"
       ],
       "file_id": null,
-      "word_count": 23021,
+      "word_count": 23561,
       "notes": "E1 REVIEW (2026-02-19): Removed unverifiable 'Google Maps' source and '20 km' distance claim. Expanded 'Multiple sources' citation into discrete references (Facts sheet + McMorris). Removed src_oral_aronson (no inline citation). Removed unsourced bullet. Fixed postcard inference. Fixed closure section process language. Split 1967 conference/reports sentence. Renumbered sources 1-10. Added camp-otoreke cross-link to centennial-1967. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, moved the c_008 editorial-resolution narrative into a new Research Notes > Revision History section (article had none before). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -4159,7 +4264,9 @@
         "f_1895",
         "f_1896",
         "f_1897",
-        "f_1898"
+        "f_1898",
+        "f_2211",
+        "f_1488"
       ],
       "sources_cited": [
         "src_mclean_vinyl_cafe_notebooks_2010",
@@ -4178,7 +4285,7 @@
         "sean-day"
       ],
       "file_id": null,
-      "word_count": 3381,
+      "word_count": 3424,
       "notes": "E1 REVIEW (2026-02-19): Fixed header source IDs. All 7 checklist items PASS. RALPH R1: 26 new facts, 10 new sources. Pip Award year resolved (2009). Full biography: 1400 words, 13 sources, 9 sections. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header again (had drifted back to raw IDs since the 2026-02-19 fix). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -4335,7 +4442,8 @@
         "f_2359",
         "f_5364",
         "f_5365",
-        "f_5886"
+        "f_5886",
+        "f_2022"
       ],
       "sources_cited": [
         "src_cbc_sam_jam_2015",
@@ -4358,7 +4466,7 @@
         "traditions/order-of-owens"
       ],
       "file_id": null,
-      "word_count": 5311,
+      "word_count": 5304,
       "notes": "v4.75: Pip Caddell full genealogy (The Peerage). James Caddell biography expanded (CMAT memorial). Andrew Caddell career timeline. Tara Newell post-2005 career. Pip Award 2019-2023 exhausted. OQ3 resolved. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header (was listing raw source IDs). Body prose was already clean. No facts, citations, or open questions dropped; status unchanged. | 2026-08-14: cross-linked to the new traditions/order-of-owens.md.",
       "tags": {
         "era": [
@@ -4560,7 +4668,8 @@
         "f_1091",
         "f_1874",
         "f_1875",
-        "f_1877"
+        "f_1877",
+        "f_1431"
       ],
       "sources_cited": [
         "src_concordia_12L",
@@ -4924,7 +5033,8 @@
         "f_1934",
         "f_2725",
         "f_4869",
-        "f_4870"
+        "f_4870",
+        "f_1496"
       ],
       "sources_cited": [
         "src_aca_camp_songs_history",
@@ -5360,7 +5470,8 @@
         "f_1879",
         "f_1880",
         "f_1881",
-        "f_4858"
+        "f_4858",
+        "f_1455"
       ],
       "sources_cited": [
         "src_aca_dimock_award_recipients_2022_2026",
@@ -5477,7 +5588,8 @@
         "f_1957",
         "f_1958",
         "f_5174",
-        "f_5202"
+        "f_5202",
+        "f_2217"
       ],
       "sources_cited": [
         "src_batshaw_timeline_page",
@@ -5615,7 +5727,8 @@
         "f_1774",
         "f_1775",
         "f_1914",
-        "f_1981"
+        "f_1981",
+        "f_6214"
       ],
       "sources_cited": [
         "src_camp_perrot_1959_fresh_look",
@@ -5646,7 +5759,7 @@
         "section-names"
       ],
       "file_id": null,
-      "word_count": 9852,
+      "word_count": 9905,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6095,7 +6208,23 @@
         "f_1979",
         "f_1980",
         "f_1981",
-        "f_1963"
+        "f_1963",
+        "f_6107",
+        "f_6109",
+        "f_6183",
+        "f_6089",
+        "f_6114",
+        "f_6181",
+        "f_6096",
+        "f_6105",
+        "f_6192",
+        "f_6099",
+        "f_6103",
+        "f_6097",
+        "f_6108",
+        "f_6113",
+        "f_6094",
+        "f_1367"
       ],
       "sources_cited": [
         "src_camp_perrot_1959_fresh_look",
@@ -6144,7 +6273,7 @@
         "site/camp-dorval"
       ],
       "file_id": null,
-      "word_count": 11841,
+      "word_count": 12199,
       "notes": "RALPH R1 complete (2026-06-21): 30+ web searches returned zero new facts. Article meets draft criteria (Overview summary, 3 content sections, 3 sources). All remaining open questions require physical Concordia Archives access (P0145/12G). BAnQ newspaper facts (f_1326-f_1339) checked — none mention Camp Perrot. Advanced stub→draft. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- removed duplicate old-style HTML-comment header, moved the '12G sub-series' correction and the Batch 7 research-pass summary into a new Research Notes > Revision History section (this article previously had no Research Notes section). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6301,7 +6430,9 @@
         "f_1859",
         "f_1860",
         "f_5240",
-        "f_5241"
+        "f_5241",
+        "f_1320",
+        "f_1321"
       ],
       "sources_cited": [
         "src_chenier_junior_league_chr",
@@ -6426,7 +6557,9 @@
         "f_0977",
         "f_0988",
         "f_1922",
-        "f_1923"
+        "f_1923",
+        "f_2222",
+        "f_2223"
       ],
       "sources_cited": [
         "src_ia_kanawana_report_1974",
@@ -6534,7 +6667,9 @@
         "f_1004",
         "f_1005",
         "f_1900",
-        "f_1902"
+        "f_1902",
+        "f_2224",
+        "f_2225"
       ],
       "sources_cited": [],
       "open_questions": 4,
@@ -6545,7 +6680,7 @@
         "taylor-statten"
       ],
       "file_id": null,
-      "word_count": 1587,
+      "word_count": 1620,
       "tags": {
         "era": [
           "1960s"
@@ -6615,7 +6750,8 @@
         "f_0996",
         "f_1953",
         "f_6282",
-        "f_6283"
+        "f_6283",
+        "f_2221"
       ],
       "sources_cited": [
         "src_grymca_manitoulin_history"
@@ -6713,7 +6849,9 @@
         "f_0986",
         "f_0987",
         "f_1920",
-        "f_1921"
+        "f_1921",
+        "f_2219",
+        "f_2229"
       ],
       "sources_cited": [
         "src_montrealer_mosher_2016_kerr",
@@ -6726,7 +6864,7 @@
         "directors-index"
       ],
       "file_id": null,
-      "word_count": 1147,
+      "word_count": 1146,
       "tags": {
         "era": [
           "1950s",
@@ -6834,7 +6972,9 @@
         "f_0992",
         "f_1797",
         "f_5376",
-        "f_5377"
+        "f_5377",
+        "f_2216",
+        "f_1472"
       ],
       "sources_cited": [
         "src_mcgill_daily_1993_11_25",
@@ -6850,7 +6990,7 @@
         "stuart-mclean"
       ],
       "file_id": null,
-      "word_count": 2756,
+      "word_count": 2792,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- trimmed the header's dated parenthetical, moved the c_017 editorial-resolution narrative into a new Research Notes > Revision History section, fixed two Sources entries (13, 14) that still labeled the conflict 'unresolved', and fixed Open Questions numbering (was out of sequence: 1, 5, 2, 3, 4). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6930,7 +7070,15 @@
         "f_1929",
         "f_1930",
         "f_1931",
-        "f_1982"
+        "f_1982",
+        "f_6152",
+        "f_6169",
+        "f_5917",
+        "f_6168",
+        "f_5905",
+        "f_5909",
+        "f_6154",
+        "f_1452"
       ],
       "sources_cited": [
         "src_concordia_drummond_ymca_building",
@@ -6948,7 +7096,7 @@
         "association-founding-dates"
       ],
       "file_id": null,
-      "word_count": 2409,
+      "word_count": 2585,
       "tags": {
         "era": [
           "1850s",
@@ -7079,7 +7227,11 @@
         "f_1237",
         "f_1562",
         "f_1890",
-        "f_1882"
+        "f_1882",
+        "f_1438",
+        "f_1454",
+        "f_1437",
+        "f_1439"
       ],
       "sources_cited": [
         "src_ia_kanawana_report_1977",
@@ -7527,7 +7679,10 @@
         "f_1864",
         "f_1865",
         "f_1866",
-        "f_1867"
+        "f_1867",
+        "f_6246",
+        "f_1474",
+        "f_1473"
       ],
       "sources_cited": [
         "src_ia_ymca_annual_1989_fr",
@@ -7568,7 +7723,7 @@
         "oldest-camp-question"
       ],
       "file_id": null,
-      "word_count": 3104,
+      "word_count": 3124,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header, softened two dated bold-label markers in prose ('Resolved 2026-07-09', 'Important disambiguation (2026-07-09)') into plain encyclopedic prose since they weren't corrections requiring a Revision History move. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -7693,7 +7848,9 @@
         "f_6273",
         "f_6274",
         "f_6275",
-        "f_2966"
+        "f_2966",
+        "f_1551",
+        "f_1477"
       ],
       "sources_cited": [
         "src_camp_dorval_1928",
@@ -7901,7 +8058,12 @@
         "f_5856",
         "f_5857",
         "f_5858",
-        "f_6281"
+        "f_6281",
+        "f_1546",
+        "f_1471",
+        "f_1475",
+        "f_1545",
+        "f_5608"
       ],
       "sources_cited": [
         "src_cache_canadiancampingmagazine_vol29_no1_1977february",
@@ -7946,7 +8108,7 @@
         "wartime-kanawana"
       ],
       "file_id": null,
-      "word_count": 10810,
+      "word_count": 10855,
       "tags": {
         "era": [
           "1960s",
@@ -8214,7 +8376,8 @@
         "f_5373",
         "f_5374",
         "f_6257",
-        "f_6258"
+        "f_6258",
+        "f_1457"
       ],
       "sources_cited": [
         "src_ia_mcgill_daily",
@@ -8546,7 +8709,8 @@
         "f_1754",
         "f_1755",
         "f_1756",
-        "f_1757"
+        "f_1757",
+        "f_1924"
       ],
       "sources_cited": [],
       "open_questions": 4,
@@ -9185,7 +9349,9 @@
         "f_1588",
         "f_2022",
         "f_6250",
-        "f_6295"
+        "f_6295",
+        "f_5489",
+        "f_2069"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
@@ -9204,7 +9370,7 @@
         "directors-index"
       ],
       "file_id": null,
-      "word_count": 1459,
+      "word_count": 1481,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. No new research conducted. Corrected two dangling source_id references (src_patten_wikipedia -> src_wikipedia_richard_patten; src_hpmcgarry_patten_obituary -> src_patten_obituary) in kb/facts.json while preparing this article. | 2026-08-14 p_225 research: deep web research resolved three long-standing questions against PRIMARY sources (YMCA of Montreal news release 1970 + annual reports 1977-79 on Internet Archive; Camp Pascobac's own history page; broadcasting-history.ca).",
       "tags": {
         "era": [
@@ -9377,7 +9543,9 @@
         "f_4909",
         "f_4910",
         "f_5206",
-        "f_5359"
+        "f_5359",
+        "f_6140",
+        "f_5973"
       ],
       "sources_cited": [
         "src_ia_kanawana_history_1951",
@@ -9399,7 +9567,7 @@
         "founding-1894"
       ],
       "file_id": null,
-      "word_count": 2291,
+      "word_count": 2330,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md \"Other Notable Alumni\" section. Synthesizes existing research including myths-and-legends.md Batch 7 finding (1951 primary source naming Charlton as the person who proposed the camp name). Fixed a pre-existing link-text bug in myths-and-legends.md (text \"R.L. Charlton\" was linked to people/ralph-dawson instead of a Charlton article). Corrected a dangling source_id reference (src_concordia_fonds_12A -> src_concordia_p0145_12a_finding_aid, affecting f_1151) in kb/facts.json while preparing this article. | 2026-07-11: p_214 VERIFY -- Open Question 3 marked exhausted (5-surface Furness fleet search, zero matches).",
       "tags": {
         "era": [
@@ -10262,7 +10430,10 @@
         "f_1614",
         "f_1705",
         "f_2327",
-        "f_2328"
+        "f_2328",
+        "f_6172",
+        "f_6174",
+        "f_6173"
       ],
       "sources_cited": [
         "src_canadian_summer_job_directory_2006_2008",
@@ -10333,7 +10504,7 @@
         "timeline-overview"
       ],
       "file_id": null,
-      "word_count": 9294,
+      "word_count": 9362,
       "notes": "2026-07-11: Workstream C4 spawn (4 of 4, final). Connective-narrative synthesis, no new research conducted. Ties together this session's institutional-role-director spawns into continuous narrative history. This completes Workstream C4 and the full operator-approved plan. | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -10393,7 +10564,8 @@
         "f_1763",
         "f_2324",
         "f_2325",
-        "f_2329"
+        "f_2329",
+        "f_1495"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
@@ -11383,7 +11555,9 @@
         "f_6264",
         "f_6269",
         "f_1581",
-        "f_4925"
+        "f_4925",
+        "f_6171",
+        "f_6167"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
@@ -11489,7 +11663,7 @@
         "cca-statistics"
       ],
       "file_id": null,
-      "word_count": 18046,
+      "word_count": 18091,
       "notes": "Created 2026-08-14 (p_256) from the 114-annual-report sweep. ~60 seasons of camper counts and camper-weeks, 1894-2023, with SIX internal inconsistencies carried as flags rather than resolved -- every one of them the association contradicting itself. Kept as a separate article so the contradictions travel with the numbers. No aggregate totals computed: too many missing years, the 1998-2001 rows count a different population, and the two documented lifetime totals (40,000 in 1964, 34,000 in 1984) contradict each other. Marked draft, not stub, because it is transcription of primary figures rather than synthesis; NOT yet VERIFY-passed -- figures should be spot-checked against the OCR before advancing."
     },
     {
@@ -11599,7 +11773,8 @@
         "f_4905",
         "f_4906",
         "f_4907",
-        "f_5205"
+        "f_5205",
+        "f_5943"
       ],
       "sources_cited": [
         "src_camp_stephens_alumni_blog",
@@ -11632,7 +11807,7 @@
         "camp-otoreke"
       ],
       "file_id": null,
-      "word_count": 5055
+      "word_count": 5072
     },
     {
       "article_id": "multi-year-index",
@@ -11670,7 +11845,8 @@
         "f_2341",
         "f_2356",
         "f_2357",
-        "f_2358"
+        "f_2358",
+        "f_2370"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
@@ -12620,7 +12796,9 @@
         }
       ],
       "ralph_loops_completed": 0,
-      "kb_facts_used": [],
+      "kb_facts_used": [
+        "f_6201"
+      ],
       "sources_cited": [
         "src_ia_canadian_camping_collection",
         "src_kk_prep_guide_2025",
@@ -12642,7 +12820,7 @@
         "movement-archive-turn"
       ],
       "file_id": null,
-      "word_count": 9524,
+      "word_count": 9576,
       "open_questions": 8
     },
     {
@@ -12810,7 +12988,14 @@
         "f_5329",
         "f_5330",
         "f_5331",
-        "f_5883"
+        "f_5883",
+        "f_6027",
+        "f_6078",
+        "f_6011",
+        "f_6079",
+        "f_6009",
+        "f_6024",
+        "f_6010"
       ],
       "sources_cited": [
         "src_umedia_ymca_yearbook_series",
@@ -12844,7 +13029,7 @@
         "history/wartime-kanawana"
       ],
       "file_id": null,
-      "word_count": 5034
+      "word_count": 5181
     },
     {
       "article_id": "wallace-forgie",
@@ -12989,7 +13174,11 @@
         }
       ],
       "ralph_loops_completed": 0,
-      "kb_facts_used": [],
+      "kb_facts_used": [
+        "f_6124",
+        "f_6125",
+        "f_6121"
+      ],
       "sources_cited": [
         "src_cache_sgw_ymca_annual_report_1966_67",
         "src_cache_sgw_ymca_annual_report_1967",
@@ -13026,7 +13215,7 @@
         "traditions/lv-games"
       ],
       "file_id": null,
-      "word_count": 12823,
+      "word_count": 12925,
       "tags": [
         "spinout"
       ],

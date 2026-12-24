@@ -406,6 +406,8 @@ Petite-Bourgogne — Little Burgundy, the working-class district southwest of do
 
 A man who had spent two years supervising forty-eight refugee youth centres across four Middle Eastern territories came home to run a family camp in the Laurentians. The Y connection runs both ways: he built the programme that sent twenty-two Canadian students, three of them Sir George men, to the Middle East as YMCA summer service volunteers. His wife is named as Janet Marilyn, née Pickford of Westmount.
 
+**In September 1966 it housed a training week for future YMCA staff.** A news release of 12 September 1966 says thirty-three university undergraduates preparing for YMCA careers finished a week-long orientation programme at the camp, which it spells "Otereke" [f_6185]. They unanimously backed adding a tour of overseas duty to the training. The week included three days of almost non-stop study and discussion for students aged 17 to 30, and R. G. Rogers, assistant general secretary of the Montreal YMCA, was one of its staff advisors [f_6186].
+
 ### The ski club before Christieville: Piedmont, then Ste-Adèle
 
 The club did not start at Christieville and did not start in 1945. It ran for four seasons in two other
@@ -777,6 +779,8 @@ representatives from seven Branches and Professor **J. O. Watts of Queen's Unive
 leader — off-season conference use of the site, twenty years before the ski lodge review describes
 the same pattern.^48
 
+A postcard dated 3 August 1944 shows what the summer camp had by then. Its writer, "Betty", calls the picture "our new lodge": "We eat upstairs, also have parties there. Downstairs are the shower and changing rooms" [f_2206]. The Quebec Anglophone Heritage Network holds the image and transcribes the back of the card.
+
 **And the 1931 report calls Otoreke decades old, in a phrase that will not carry a date.** Its
 programme, the report says, "was carried through along lines which have been followed during the
 **forty years of its history**."^48 *That sentence cannot be turned into 1891 by subtraction, and this
@@ -989,6 +993,8 @@ rented by the end of October," the better ones $500–$600 for the season and "s
 tank, rented to six girls at $500. One shack near the Lodge with no water supply at all has been
 rented for this season."^30
 
+**A second ski lodge name, 1968-69.** The Montreal YMCA's newsletter of 3 January 1969 says its Red Gate Ski Lodge, between St. Agathe and St. Adolphe d'Howard, was operating again that winter and could hold up to 75 people [f_6199]. A night at Red Gate cost $1.25 a person for groups of at least ten, and bookings went to the Downtown YMCA [f_6200]. The newsletter does not connect it with Camp Otoreke or the Christieville lodge.
+
 ## Newly Read Finding Aids for Otoreke Itself
 
 The same walk fetched six sub-sub-series covering Otoreke's own administration, none previously held:
@@ -1057,6 +1063,10 @@ Committee's Corresponding Member for Quebec in 1893–95 [f_4837]. And it settle
 day earlier: the 1900 report's signature was transcribed with its chairman's middle initial marked
 uncertain, "L or B." The 1899 report prints **F. L. Benedict** twice in type. It is **Frank L.
 Benedict**, and he chaired the Summer Camp committee the year before he signed.^23
+
+*Corrected 2026-12-24.* The list above is from 1899. The next one, for 1900-1901, prints John W. Ross as
+chairman of the Permanent Camp Committee, with C. S. Paterson, F. L. Benedict, L. H. Packard and C. T. Williams
+[f_6005]. The camp report is dated December 1900, so the chairman it addresses was most likely Ross.
 
 **Two of the camp's later historians were sitting in these rooms.** **W. E. Cushing**, who wrote
 "Historical sketches — Lake St. Joseph" in 1943, was on both the Permanent Camp Committee and the Junior
@@ -1276,6 +1286,12 @@ governed it as its own thing rather than as part of a camping department.
 These reports were read whole for the first time on 2026-12-23.
 
 In 1895 the camp was open all of July and August with a cook and tents, and a house was already wanted [f_5981]. The committee that year was chaired by J. W. Ross [f_5983]. By spring 1898 a log kitchen and ice-house stood on the islands, built for $75.00 [f_5986], and a contract for $450.00 had been let for a log cabin 40 by 22 feet with a large open fireplace [f_5989]. The committee had also leased the fishing rights of Lake St. Mary for ten years [f_5988]. The log club house opened in 1899 at a cost of $700 [f_5998], and by spring 1900 the property was valued at $750.00 [f_6003]. Most of the committee's report for the following year is missing here: pages 40 and 41 of the 1901 volume were left out of the scan [f_6215].
+
+The Permanent Camp Committee appointed a Current Camp Committee each season to run the summer camp, according to the 1897-98 report [f_5991]. The 1897 season cost $593.53 and took in $628.77, leaving $35.24 [f_5993]. Two more parties used the camp in 1897, one on the Queen's Birthday and one for ten days in September. They numbered seven and eight members [f_5994]. In 1897-98 the committee also bought blankets and tents for about one hundred dollars [f_5990].
+
+In 1899 the senior camp ran from 15 July to 1 September with 72 members, though the same report's summary page starts it on 1 July [f_6000]. The senior camp of 1899 took $871.61 and kept a balance of four cents [f_6001]. The junior camp of 1899 took $331.14 from its campers and kept $2.22 [f_6002]. The report gives a total of 106 members at camp in 1899, but its own counts of 37 juniors and 72 seniors add to 109 [f_5999].
+
+For 1900 the association advertised a camp open from 22 June to 1 September [f_6004]. The Permanent Camp Committee says the juniors had the club house from 1 to 14 July 1900, while the Junior Department dates its camp from 28 June [f_6019]. The senior camp of 1900 ran from 14 July to 4 September, with extra parties in May and September [f_6021]. The committee said 1900 broke all former records for attendance, but gave no senior number [f_6023]. The junior camp of 1900 took $441.23 and spent $433.32, leaving $7.91 [f_6020]. The senior camp of 1900 took $1,175.99 and spent $1,190.05, leaving $14.06 owed to the Permanent Camp Committee [f_6022].
 
 The camp then lived on what it earned. In 1902 the boys' camp cleared $65.97 and the men's $328.48 [f_6033]. The 1905 report has the camp owing the association $562.34 [f_6044]. The 1907 season's balance of $471.60 cleared the debt [f_6061].
 

@@ -315,6 +315,8 @@ had nothing for 2024, and nothing anywhere in the 2010s beyond the plaque-derive
 association-published number with no breakdown by session and no statement of what counts as a stay, so it
 carries the same caution as every annual-report figure in this series — see *A note for anyone taking a figure from an annual report*, below.
 
+The French edition splits its 2024 camp total of 3,556 into 2,774 at the day camps and 782 at Kanawana [f_6167]. The 2023 report also keeps the two apart: its 2,500 children at day camps are listed separately from those who stayed at Kanawana [f_6171].
+
 **2025: 862.** The French impact report for 2025 says "862 jeunes ont vécu la magie de Kanawana" [f_6156]. It does not say what it counts, so day campers may be included.
 
 **And 2011: over 700.** The 2011 community report's chronology — "Summer is set to begin for **over 700

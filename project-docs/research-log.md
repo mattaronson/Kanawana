@@ -7327,3 +7327,10 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Corrected:** the 1933 Camp Macaulay sentence is North Branch, not International Branch. The scan text had moved a heading, so other branch attributions from the 1931-1933 reports deserve a look at the page. The "1974" map is from 1994.
 **Not found:** the 1972 director by name, M. E. Williams, Thunderbird's island, Van Wagner's camp, why Camp Lewis was used in 1921, the post office's closing date, the origin of the name Katimavik.
 **Searched without result:** archive.org full text for "M. E. Williams", "Plage Laval", "Van Wagner" with Otoreke; 247 issues of the McGill Daily, 1920-25; The Paper, February and March 1972. The film host dn720309.ca.archive.org is refused here.
+
+## 2026-12-24 -- Unused facts placed in articles (p_492)
+
+**Method:** five readers compared 249 facts that no article used with the articles they would belong in.
+**Results:** 177 placed or linked, 72 left out on purpose.
+**Corrected on the way:** the camp committee chairman of 1900-1901 was John W. Ross, not Charles Cushing (read from the page image); Richard Patten ran a branch in 1976-79, not the association; the 1959 Voyageurs base was at Lake Wilson, not Lac Landron.
+**Left open:** Sean Day is "former director" in a notice of 14 March 2023 but left around April 2023 by the wiki's account; the author of the 1944 letter credited to T. James Claxton.

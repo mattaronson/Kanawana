@@ -25,13 +25,15 @@ A systematic search for post-2005 "Kamp Kanawana" usage (2026-07-07) found no ge
 
 The YMCA's Christian character shaped daily routines throughout the camp's early decades. Morning devotions were held around the flagpole, and evening vespers provided a contemplative close to each day.^4 An open-air chapel held its first service of the 1935 season on June 30, with an organized choir documented in the 1938 Green Triangle.^5 ^6 On final nights of the camp season, conversion commitments were sought from campers.^4 The extent to which formal spiritual observances continue in the modern camp is undocumented.
 
-**The camp gave money away, and the association printed how much.** From at least 1940 to 1963, the
+**The camp gave money away, and the association printed how much.** From at least 1939 to 1963, the
 YMCA of Montreal's World Service tables list Kanawana as a contributing unit in its own right, on the
 same page as Central, Westmount, Notre Dame de Grace and Lachine.^61 The line runs in the tens of
 dollars through the war (**$47.34** in 1942, **$55.85** in 1943, **$63.36** in 1944, **$79.03** in 1945,
 **$62.14** in 1946), crosses a hundred at the end of the decade (**$154.64** secured in 1948 against an
 objective of $100), and reaches **$280.40** in 1957 and **$485** in 1958. By 1961 the association set the
 camp no target at all and it turned in **$400** anyway.
+
+The earliest listing found is for 1939. The *News Bulletin*'s table of World Service objectives for 1939 names Camp Kanawana and Camp Otoreke as separate lines under Montreal, beside the city branches and Sir George Williams College [f_5244]. The scan does not match names to amounts safely, so no 1939 figure is given here.
 
 Two things about that series are worth keeping. **Camp Otoreke's line is several times larger
 throughout** — budgeted at $1,000 in 1955 and 1957 where Kanawana was budgeted $165 and $250 — which is
@@ -479,6 +481,8 @@ in St. Sauveur.**"^54 [[documents/green-triangle|The Green Triangle]] records th
 reunion of "old Kanawanians" in October 1936, counting the series from about 1909. Forty-five years
 later the camp was still holding one — two, in fact, a campers' reunion in the city and a staff
 reunion at the camp itself, five weeks apart.
+
+Camp reunions are older than the series counted from about 1909. The Junior Department held a reunion of its 1897 campers on 10 January 1898, with a meal and a camp-fire in the game-room [f_5995]. Another reunion, in January 1899, was attended by 18 [f_5996]. Both were for the boys' camp at Lac St. Joseph, before the move to Lake Kanawana.
 
 ## L&V Games
 

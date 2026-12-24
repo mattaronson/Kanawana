@@ -156,3 +156,13 @@ published is the four classes and the instruction to sort by hand.
 | `f_5228` | media | p_457 WORKED THE SAME DAY IT WAS RAISED. THE MAGAZINE IS ALMOST CERTAINLY 'OUTDOOR CANADA', NOT 'OUTDOORS CANADA'. Ka-News of December 1978 writes "'O… |
 | `f_5244` | institutional | THE CAMPS WERE THEIR OWN FUNDRAISING UNITS IN THE NATIONAL YMCA'S OVERSEAS PROGRAMME. A sample of nine of the forty-seven unread texts was pulled to t… |
 | `f_5608` | documents | THE CAMP'S FLICKR ACCOUNT LISTS TWENTY-FOUR ALBUMS, AND THE TWO THIS PROJECT WORKS FROM ARE NOT AMONG THEM. flickr.com/photos/kanawana/albums fetched … |
+
+
+## Pass of 2026-12-24 (KB v12.12): 249 candidates, all read by hand
+
+Test used: the fact id appears in no article and in no `kb_facts_used` list, and none of its source ids is cited. Method, meta and sources records were left out. That gave 249. Each was compared with the article it would belong in.
+
+- 177 went into articles, or were already there in other words and are now linked through `kb_facts_used`.
+- 72 were left out on purpose, and should not be triaged again: f_1371, f_1373, f_1432, f_1434, f_1435, f_1436, f_1453, f_1522, f_1523, f_1547, f_2196, f_2197, f_2200, f_2201, f_2202, f_2220, f_2241, f_2243, f_5116, f_5726, f_5727, f_5728, f_5729, f_5730, f_5732, f_5733, f_5734, f_5735, f_5870, f_5876, f_5912, f_5913, f_5914, f_5915, f_5918, f_5919, f_5921, f_5923, f_5925, f_5926, f_5928, f_5933, f_5939, f_5942, f_5945, f_5961, f_5970, f_5971, f_5977, f_5978, f_6017, f_6026, f_6110, f_6111, f_6112, f_6115, f_6116, f_6117, f_6153, f_6160, f_6170, f_6176, f_6177, f_6191, f_6193, f_6202, f_6204, f_6205, f_6206, f_6207, f_6208, f_6209.
+
+Reasons for leaving a fact out: a record of this project's own work; city association business with no camp content; another camp with no Kanawana link; a private living person; or embargoed (f_6110, f_6111, f_6112, f_6160, f_6176, f_6191).

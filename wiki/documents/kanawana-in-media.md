@@ -524,6 +524,8 @@ fetched from a public listing, so those albums are unlisted, private, or gone. T
 source records because it points honestly at the account; an album URL invented to look tidier would resolve
 to nothing.
 
+Concordia's Records Management and Archives has its own Flickr account, with two Kanawana photographs from about 1910. One shows a flag-raising and is captioned "FLAG RAISING KAMP KANAWANA / MONTREAL Y.M.C.A. BOYS CAMP". The other shows a camp truck. Both carry the reference P145 [f_1546].
+
 **YouTube.** The camp operates a YouTube channel ("Kamp Kanawana") with promotional and archival video content.^15
 
 **COVID-19 coverage (CBC, 2021).** During the pandemic, Camp Kanawana's closure for 2020 and 2021 was covered extensively by CBC News. Sean Day, regional director of camps for YMCA Québec, told CBC that offering overnight services to more than 250 campers at once was not feasible with Kanawana's facilities under pandemic conditions.^16

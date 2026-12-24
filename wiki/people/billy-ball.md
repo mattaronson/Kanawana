@@ -1,7 +1,7 @@
 # Billy Ball
 
 *Status: E1-reviewed | Sources: 18*
-*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -87,6 +87,8 @@ same branch. That is a straight exchange between two associations, and it is the
 destination this project has ever had for him. *It is also the lead his Open Question 4 needs*: a
 Brooklyn association's own records, city directories and press for 1902 onward are a searchable place for
 the Montreal-era detail and the dates that are still missing.
+
+Two earlier reports add to this. The report of May 1900 welcomes "Mr. and Mrs. Ball", so W. H. Ball had recently married [f_6014]. The staff list for 1901-1902, printed in the Jubilee report of 1901, has J. E. Merritt as Physical Director and does not list Ball [f_6025]. Ball had therefore been replaced by the time that list was printed.
 
 **AND IT CORRECTS [[people/directors-index|the directors index]].** That article, tracing him through the
 *Year Book*, warns that "an exact-phrase search for 'W. H. Ball' returns forty-four pages across the

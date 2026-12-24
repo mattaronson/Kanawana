@@ -1,7 +1,7 @@
 # The Pip Alumni Award
 
 *Status: E1-reviewed | Sources: 28*
-*Last Updated: 2026-09-15 (the award's own plaque: the roll completed, and the missing recipient named)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -40,7 +40,7 @@ Caddell died on October 16, 2005 in Tupiza, Bolivia, at age 32, of pulmonary ede
 | Year | Recipient | Kanawana Connection | Achievement |
 |------|-----------|-------------------|-------------|
 | 2007 | Richard "Itche" Kerr | Camper; camp song composer | Volunteer work with the physically challenged^3 |
-| 2008 | Richard Patten | YMCA day camps alumnus | MPP for Ottawa Centre; Montreal YMCA Executive Director (1976–79); CHEO Foundation CEO^9 |
+| 2008 | Richard Patten | YMCA day camps alumnus | MPP for Ottawa Centre; Executive Director of the Montreal YMCA's Centre-ville/Downtown branch (1976–79) [f_2022]; CHEO Foundation CEO^9 |
 | 2009 | Stuart McLean | Counsellor 1969–73; Asst. Director 1974–75 | CBC broadcaster, *Vinyl Cafe* host, Officer of the Order of Canada^3 |
 | 2010 | — | *No entry on the plaque* | — |
 | 2011 | Bruce Netherwood | Staff, late 1980s–1990s | VP Camping Services, South Shore YMCA (Massachusetts)^3 |
