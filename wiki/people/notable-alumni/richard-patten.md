@@ -1,7 +1,7 @@
 # Richard Patten
 
 *Status: draft | Sources: 9*
-*Last Updated: 2026-09-07 (a 1965 camp publication spelling the name Patten, and a staff career that fits)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -9,11 +9,13 @@ Richard Andrew Patten (born May 13, 1942; died December 30, 2021) was a Liberal 
 
 ## Camp Kanawana and Early YMCA Career
 
-An "Advance Guard '63" plaque names a **"Rick Patten"** alongside Julien Tassé, Wally Leemans, Rusty McKay, Bumpy Warren, John Clement, and Ron Parker.^3 **This article previously stated as fact that the plaque names this Richard Patten. It does not — it names a Rick Patten, and nothing links the two.** Two things cut against the identification and one for it. Against: [[people/directors-index|the directors index]] independently records Patten's own camp involvement as the Montreal YMCA's **day camps**, not residential Kanawana; and he would have been twenty-one in 1963, older than a typical Advance Guard camper. For: "Rick" is a standard short form of Richard, the surname is uncommon, and he was a Montreal YMCA figure in exactly that period. The identification is plausible and unproven, and is recorded here as such rather than asserted. What is documented without qualification is that he worked in summer day camps for the Montreal YMCA while a student at Sir George Williams University (now Concordia University), and later worked at different YMCA branches — a career that would carry him through international YMCA work for two decades.^4 ^5
+An "Advance Guard '63" plaque names a **"Rick Patten"** alongside Julien Tassé, Wally Leemans, Rusty McKay, Bumpy Warren, John Clement, and Ron Parker.^3 **This article previously stated as fact that the plaque names this Richard Patten. It does not. It names a Rick Patten, and no source proves they are the same person.** A 1965 camp publication gives some support: it describes a Ric Patten with seven years on camp staff [f_5489]. Two things cut against the identification and one for it. Against: [[people/directors-index|the directors index]] independently records Patten's own camp involvement as the Montreal YMCA's **day camps**, not residential Kanawana; and he would have been twenty-one in 1963, older than a typical Advance Guard camper. For: "Rick" is a standard short form of Richard, the surname is uncommon, and he was a Montreal YMCA figure in exactly that period. The identification is plausible and unproven, and is recorded here as such rather than asserted. What is documented without qualification is that he worked in summer day camps for the Montreal YMCA while a student at Sir George Williams University (now Concordia University), and later worked at different YMCA branches — a career that would carry him through international YMCA work for two decades.^4 ^5
 
 ## YMCA Career
 
 Patten's YMCA career before politics was extensive: he trained YMCA staff in Guyana (1969–71), served as Director of International Programs at the Metropolitan YMCA in Montreal (1971–76), then as Executive Director of the YMCA's Centre-ville/Downtown **branch** in Montreal (1976–79), and then as Director of International Programs for the Canadian National Council of YMCAs in Ottawa (1979–87).^6 ^7 He worked with Palestinian youth in refugee camps in Syria, Lebanon, Jordan, and Gaza under the UNRWA/World Alliance of YMCAs, and coordinated support for Ugandan Asian refugees expelled by Idi Amin.^6 A 1965 Montreal YMCA news release dates the start of the refugee work: it lists "R.A. Patten (Montreal student Sir George Williams University)" among the 1964 volunteers [f_6250]. His family rented a cottage at YMCA Geneva Park on Lake Couchiching every summer, reflecting a lifelong YMCA affiliation independent of his professional roles.^5 The Canadian Parliamentary Guide's compressed "Exec. Dir., YMCA, Montreal, 1976-79" — the phrasing his Wikipedia entry and obituary inherit — omits the branch. The YMCA of Montreal's own 1977-78 and 1978-79 annual reports list him under "Branch Chairmen and Executive Directors" while separately naming the association's General Secretary and CEO (D. Ross Bannerman, then Kerry W. Johnston). Camping and Outdoor Education was a separate parallel branch under D. Walsh and then D. Twynam, so **Patten held no line authority over Camp Kanawana**.^8
+
+He was on the Montreal YMCA's staff before Guyana: the 1966-67 report lists Richard Patten as Assistant Secretary of the Northmount branch [f_6295].
 
 ## Political and Later Career
 
@@ -40,7 +42,7 @@ as a camper.
 ## Open Questions
 
 1. [New 2026-08-14, Important] Is the "Rick Patten" on the Advance Guard '63 dining-hall plaque this Richard Patten? The article asserted it as fact until 2026-08-14 and now records it as plausible-but-unproven. Resolvable by an obituary or biography that names Kanawana specifically (his 2021 obituary does not), or by a camper roster for 1963.
-2. [Nice-to-have] What years, if any, did Patten attend residential Kanawana as a camper? The only candidate evidence is the 1963 "Rick Patten" plaque, whose identification is now open (question 0). His documented camp work is the Montreal YMCA **day camps**.
+2. [Nice-to-have] What years, if any, did Patten attend residential Kanawana as a camper? The only candidate evidence is the 1963 "Rick Patten" plaque, whose identification is now open (question 1). His documented camp work is the Montreal YMCA **day camps**.
 3. [Nice-to-have, **premise corrected 2026-08-14**] What connection, if any, existed between Patten's 1976–79 YMCA role and his earlier camp years? The premise as previously written — that he was "YMCA Montreal Executive Director (overseeing Kanawana)" — is **wrong**. He was Executive Director of the **Centre-ville/Downtown branch**, one branch among several; the association's chief executive across those years was Ross Bannerman, and Camping and Outdoor Education was a separate parallel branch under Derek Walsh and then G. David Twynam. Patten had no line authority over Kanawana.
 
 ## Related Articles

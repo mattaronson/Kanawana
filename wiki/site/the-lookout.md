@@ -88,9 +88,9 @@ first map to carry the name.
 | **1940** | *The Green Triangle*, 27 June^6 | "the **veranda rail of the Lookout at Senior Camp**"; "armchairs on **the Lookout veranda**"; "the Senior Section invites the whole camp to **the Lookout** for fun, games and stuff... and **the Lookout band**" |
 | **1952** | YMCA of Montreal annual report^7 | "Kamp Kanawana: ...**new roof on gallery and new steps at the Lookout**" |
 | **1962** | Camp map^9 | **"LOOK OUT"** on a signboard beside a building |
-| **1974** | Camp orienteering map^10 | **"Lookout"** among the numbered features |
 | **1976** | Director's report^11 | "repairing and replacing **balconies** on the chief's cabin, **lookout** and grand portage" |
 | **1980–2001** | Site map^12 | **"LOOKOUT"**, above the Beach & Swimming Waterfront |
+| **1994** | Camp orienteering map, catalogued as 1974 but signed "J.G. '94" [f_6276]^10 | **"Lookout"** among the numbered features |
 | **2007–2010** | Dining-hall plaques | **"Lookout"** as the senior girls' section name; a 2008 board reads "To the women that filled the lookout with love and friendship" |
 | **2025** | Camp facilities list^13 | **F18, Lookout**, marked as restricted access |
 
@@ -240,7 +240,7 @@ gathering place from at least 1940, with its own band.
    Kanawana n.d." See [f_1811], [f_5840] and [f_5841].
 9. **Kamp Kanawana map, 1962**, reproduced as Figure 2.6 in McMorris [src_mcmorris_thesis]. Concordia
    P145/12B07. See [f_1812] and [f_5839].
-10. **Kamp Kanawana orienteering map, 1974** [src_ymf_kanawana_orienteering_map_1974].
+10. **Kamp Kanawana orienteering map, 1994** (catalogued as 1974) [src_ymf_kanawana_orienteering_map_1974].
 11. **Kamp Kanawana Director's Report 1976** [src_ia_kanawana_directors_report_1976], maintenance section.
 12. **Kamp Kanawana site map, 1980–2001**, Concordia historical album
     [src_flickr_kanawana_concordia_historical_album]. See [f_1573] and [f_1791].

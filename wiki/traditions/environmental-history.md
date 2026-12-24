@@ -1,7 +1,7 @@
 # Environmental Education and Stewardship at Kanawana
 
 *Status: E1-reviewed | Sources: 48*
-*Last Updated: 2026-09-08 (the 1975 bacteria count and the girls' septic field; the encroaching city, 1988)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -26,11 +26,17 @@ and costed in 1976. The French text uses the same words: *un centre d'écologie 
 reports for 1977-78 through 1986 and Kanawana's own directors' reports for 1976 through 1979 were
 searched for it. "Ecolog" occurs in exactly one of the thirteen documents, and it is a staff
 training course — the 1976 director's report sends "Misty McKay, Vermont Ecology School, Vermont."
-There is no ecology centre, no year-round facility and no northern base camp in any of them; the
+There is no ecology centre and no northern base camp in any of them; the
 "Camping and Outdoor Education" that does appear is the name of a branch committee.^39
 
-**That is a null, not a demolition.** It shows the association never reported building the thing,
-which is not the same as showing it was never built. What the money demonstrably did: the 1980-81
+**A year-round site was planned, though.** The idea was older than the campaign: a "Forest Village Proposal" of
+1973 wanted a year-round centre for 200 people between Lac Kanawana and Lac Wilson [f_6278]. The 1976-77 annual
+report records the start of planning for new facilities [f_6279], and the 1977 director's report describes a "new
+year round site" beyond Farewell Rock for 98 juniors, at about $850,000 [f_5817]. By 1988 a task force could
+list no such centre among the camp's buildings, only a nature room, and complained of "a lack of winterized
+facilities" [f_6277]. *(Corrected 2026-12-24: this section said no year-round facility appears in these reports.)*
+
+**So it was almost certainly never built.** No report says so outright. What the money demonstrably did: the 1980-81
 balance sheet still carries "Due to 1976 Capital Campaign Fund — 342,526"; the 1984 report has the
 Foundation laying groundwork for "a much needed major Capital Development Program to commence in
 1985," a second campaign; and the 1985 report describes funds applied "exclusively to repair the

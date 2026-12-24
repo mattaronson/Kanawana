@@ -1,7 +1,7 @@
 # Is Kanawana the Oldest Camp in Canada?
 
 *Status: draft | Sources: 32*
-*Last Updated: 2026-09-07 (both age-conventions in 1938; and the Y's own 2001 anniversary book dating the camp twice)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -522,8 +522,10 @@ camp's own directors' reports and the association's annual reports — covering 
 1907-08, 1950-51, 1960-62, 1970-71, 1973-79 and 1985-87, with the 1970s now unbroken and carrying a
 camper-week figure for every season [f_4843, f_4846, f_4848]. A second pass read the plaque corpus and
 the L&V trophy as season records and closed every remaining year from 1976 forward [f_4850, f_4851].
-**Three seasons are still blank: 1911, 1914 and 1920**, each needing an annual-report volume this
-project does not hold. One caveat travels with the trophy: a 2020 shield exists and the camp did not run
+**The last three, 1911, 1914 and 1920, now have evidence too, though no attendance figure.** An old camper
+wrote in 1938 of camping there "every year from 1914 till 1930" [f_6264]. The Post Office paid for a summer
+mail run to Kanawana in 1911 [f_6268] and 1914 [f_6269]. For 1920 there are dated award ribbons [f_1581] and M. E.
+Williams cup results [f_4925]. The mail runs show the summer post office was served, not that boys came. One caveat travels with the trophy: a 2020 shield exists and the camp did not run
 in 2020, so a shield attests a season, not necessarily a residential one.
 
 **One published source outside the YMCA does award Kanawana a primacy, and it moves nothing in the
@@ -612,10 +614,8 @@ the only place this project has found the Y making the provincial claim in a for
 
 1. [Critical, advanced 2026-09-05] Close the operation gaps in [[meta/attendance-series|the attendance
    series]] for 1894-2019 so that the 126-season figure rests on evidence of operation rather than on
-   the absence of evidence of closure (`p_403`). Twenty-two seasons closed; **1911, 1914, 1919, 1920,
-   1981-1984, 1989-1993, 1995-1997, 2002-04 and most of 2006-19 remain**. The 1990s are within reach
-   through the plaque corpus and the L&V winners roll, the 2010s through the YMCAs of Quebec annual
-   reports; 1911, 1914 and 1915 need annual-report volumes this project does not hold.
+   the absence of evidence of closure (`p_403`). **Every season now has some evidence.**
+   What is missing is attendance for 1911, 1914 and 1920, which needs annual reports this project does not hold.
 2. [Important] Did Camp Stephens operate in the summer of 2021? Currently an explicit null [f_4747].
 3. ~~[Important] Was Camp Stephens' wartime closure in 1917 or 1918?~~ **[Resolved 2026-09-05 — 1918.]**
    The camp's own 125th Anniversary Chapel Service and the Lake of the Woods Museum newsletter both give

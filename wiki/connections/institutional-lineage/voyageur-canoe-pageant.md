@@ -1,7 +1,7 @@
 # The Centennial Voyageur Canoe Pageant (1967)
 
 *Status: E1-reviewed | Sources: 12*
-*Last Updated: 2026-03-16*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -89,6 +89,8 @@ The CCA fonds at Trent University Archives hold extensive records: national comm
 ### Connection to Kanawana
 
 The CCA fonds include materials on "agency liaison with the Quebec section" of the CCA, indicating Quebec camps participated in the Journey.^11 Six boys and two counsellors from Camp Kanawana paddled the 150-mile Montreal-to-Ottawa section; a busload of campers greeted them singing upon their arrival.^4 The detailed participant lists remain in the archival records at Trent University and have not been digitized.
+
+That link is to the Centenary Journey, not to the pageant. Four sources on the 1967 pageant and its planners were checked, and none mentions Kanawana, the Quebec YMCA or any camp [f_2224].
 
 ## Academic Study
 

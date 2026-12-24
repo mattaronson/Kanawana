@@ -1,7 +1,7 @@
 # Montreal's Boys' Work Secretaries, 1900–1939
 
 *Status: draft | Sources: 9*
-*Last Updated: 2026-09-08 (the 1919 and 1920 staff-changes sections, under p_490)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -57,6 +57,8 @@ series in print," an assumption standing in for a finding, and that is what kept
 | 1914-15 | *"Boys," printed with no name* | |
 | 1915-16 through 1918-19 | **John G. MacKinnon**, Central Br., Boys | **And he directed the camp in 1916, 1917, 1918 and 1920** |
 | 1920-21 | **R. E. G. Davis**, Central Br., Boys | MacKinnon has moved up to Industrial Secretary |
+
+**The association's own report fills the blank of 1900.** F. A. Crowe resigned as Junior Secretary in November 1899 to enter business [f_6009]. Geo. E. Winter, of Halifax, became secretary of the Junior Department and assistant physical director in October 1899, and resigned in April 1900 [f_6010]. John Brown came from the West-End Branch, Toronto, to succeed Winter in spring 1900 [f_6011]. A. B. Dawson took over Winter's work as assistant physical director [f_6027]. R. B. Ross Jr., the department's former chairman, had moved away from the city by May 1901 [f_6024].
 
 **Read that table with its own caution attached.** From 1910 these are the **Central** branch's boys'
 workers, and the 1909-10 volume prints "Boys' Work Dir." as a line distinct from the branch "Boys" lines —
@@ -118,6 +120,8 @@ Evans, formerly Provincial Secretary of the Boy Scouts' Movement**. **Mr. H. A. 
 Department staff in July, succeeding **Mr. H. W. Rittenhouse**."^4 So the succession runs Brooks to mid-1910,
 Hollinshead from mid-1910 to 1 August 1913, Evans from that August, **matching the *Year Book* volume for
 volume**.
+
+A Mr. Evans of the Central Branch staff enlisted in October 1914 and was in England by May 1915 [f_6078]. The report gives no initials, so it does not say whether this was D. J. Evans.
 
 ## Murray Brooks, forty years of him
 
@@ -196,6 +200,8 @@ camp season, into Association work in **1904**, Montreal's **Boys' Work Director
 the **Fairmount** branch by 1909, and out in **March 1919** as Membership Secretary, for a general
 secretaryship of his own. **Fifteen years, of which the boys' work is one rung near the bottom** — which is
 the shape this article's other careers keep taking.
+
+MacLaren had also run another branch. W. A. MacLaren, "a former member of our Staff", became Secretary of the East End Branch on 1 September 1914 [f_6079].
 
 **G. D. Brandon leaves the boys' department two years before he runs the camp.** The same section: "Mr. G. D.
 Brandon resigned as Physical Director of Boys' Work to become Community Secretary at Point St. Charles and

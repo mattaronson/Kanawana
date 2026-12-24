@@ -1,7 +1,7 @@
 # The Cushing Family and YMCA Camping
 
 *Status: E1-reviewed | Sources: 15*
-*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -26,7 +26,7 @@ Lemuel Cushing was born April 29, 1806 in Trois-Rivières, Lower Canada, the eig
 
 ## Lemuel Cushing Jr. and the YMCA (1842-1881)
 
-Lemuel Jr. was called to the Montreal bar in 1865 and served as president of the main Montreal YMCA in 1867-68 — the first documented Cushing-YMCA connection.^11 A Wikipedia-sourced claim (citing Morgan's 1875 *Canadian Parliamentary Companion*) instead dates his YMCA presidency to 1869-1870;^2 this was logged as conflict c_012. A direct reading of the 1901 *Historical Sketch*'s own presidents list (2026-07-08) shows T. James Claxton, not Cushing, holding the main-organization presidency in 1869-73, and separately documents "Lemuel Cushing, jr." as president of a distinct, short-lived Point St. Charles branch YMCA — likely the actual source of the 1869-1870 date, if a later secondary source conflated the branch role with the main presidency. The association's own report settles it: the officers adopted on 5 November 1867 for the year 1868 begin "President—L. Cushing, Jr." [f_5902], and by 1870 Claxton was President [f_5909]. Conflict c_012 is resolved. Cushing had been at this since the winter of 1863-64, when a Mr. Cushing superintended the Point St. Charles district of its cottage-meeting mission [f_5904]. He married Ellen Myra Macdougall in 1869 and represented Argenteuil as a Member of Parliament from 1874 to 1875. In 1877 he published *The Genealogy of the Cushing Family*, tracing the lineage from 1638.^2 He died March 1, 1881 at age 39.
+Lemuel Jr. was called to the Montreal bar in 1865 and served as president of the main Montreal YMCA in 1867-68, after several years in lesser posts.^11 A Wikipedia-sourced claim (citing Morgan's 1875 *Canadian Parliamentary Companion*) instead dates his YMCA presidency to 1869-1870;^2 this was logged as conflict c_012. A direct reading of the 1901 *Historical Sketch*'s own presidents list (2026-07-08) shows T. James Claxton, not Cushing, holding the main-organization presidency in 1869-73, and separately documents "Lemuel Cushing, jr." as president of a distinct, short-lived Point St. Charles branch YMCA — likely the actual source of the 1869-1870 date, if a later secondary source conflated the branch role with the main presidency. The association's own report settles it: the officers adopted on 5 November 1867 for the year 1868 begin "President—L. Cushing, Jr." [f_5902], and by 1870 Claxton was President [f_5909]. Conflict c_012 is resolved. Cushing had been at this since the winter of 1863-64, when a Mr. Cushing superintended the Point St. Charles district of its cottage-meeting mission [f_5904]. L. Cushing was one of the members who represented the association at the Boston convention of 1 June 1864 [f_5905]. After the annual meeting of 22 November 1864, L. Cushing, Jun., was put on the Mission Committee for 1865 [f_5903]. The report adopted on 28 November 1865 lists L. Cushing as a Vice-President for 1866 [f_5906]. The Point St. Charles Branch began with a public meeting on 20 December 1866, with Lemuel Cushing, Jr., as President and Robt. McGlaughlin as Secretary-Treasurer [f_5907]. The 1901 *Historical Sketch* names J. R. Dougall as the branch's secretary instead [f_1779]. J. Redpath Dougall sat on the main committee for 1868 as the branch's representative [f_5908]. He married Ellen Myra Macdougall in 1869 and represented Argenteuil as a Member of Parliament from 1874 to 1875. In 1877 he published *The Genealogy of the Cushing Family*, tracing the lineage from 1638.^2 He died March 1, 1881 at age 39.
 
 Lemuel Jr. and Ellen had four children, all born in Montreal: Walter Edgar (b. 1870), Harold Beveridge (b. 1873, later a physician at Royal Victoria Hospital), Florence Ethelwyn (b. 1874), and James Stevenson (b. 1878).^6 None were named Lemuel.
 
@@ -62,9 +62,11 @@ What it changes is the shape of the family's presence. Across the whole founding
 
 **And "Percy H. Cushing" probably has a first name, a father, and a reason for disappearing.**^14 The *Year Book* volumes for 1894 and 1895 give Montreal's assistant secretaries as **Percy H. Cushing** and W. F. Chapman; from 1896 he is gone, C. K. Calhoun in his place. The 1905 genealogy already cited here gives, among the children of **Col. James Brock Cushing** — another of the eight sons — "**Percy Hill, b. 9 July 1872; d. 22 Dec. 1896**", born at Chatham.^1
 
-Four things converge. The name, with the H matching **Hill**. The timing of the city: the genealogy says James Brock Cushing "resided at Cushing until October, 1890, when he removed with his family to Montreal" — so a Percy H. Cushing becomes available for a Montreal post exactly when one appears. The age: twenty-two in 1894, which is what an assistant secretary was. And the disappearance: he **dies on 22 December 1896**, which accounts for a man leaving the rosters without surfacing at another association, as secretaries who merely change jobs do.
+Four things converge. The name, with the H matching **Hill**. The timing of the city: the genealogy says James Brock Cushing "resided at Cushing until October, 1890, when he removed with his family to Montreal" — so a Percy H. Cushing was in the city before the post of 1894. One caution: a Percy Cushing was on a Montreal YMCA committee by 1888-89 [f_5964], before that move. The age: twenty-two in 1894, which is what an assistant secretary was. And the disappearance: he **dies on 22 December 1896**, which accounts for a man leaving the rosters without surfacing at another association, as secretaries who merely change jobs do.
 
 Cushing is not a rare surname in Montreal and no source joins the two men, so this is an identification on four converging fields and nothing stronger. If it holds, the family sat in the association more densely than this article has recorded: Lemuel Jr. as president in 1867-68, his brother Charles in the Quebec chair in 1887, and their nephew on the paid staff in the two seasons immediately after the camp was founded.
+
+The association recorded a death that fits. Its report for 1896-97 names P. H. Cushing, "Formerly Assistant Secretary", in its list of members who had died [f_5985]. The genealogy's Percy Hill Cushing died on 22 December 1896, inside that report year.
 
 ## Four Cushings inside the association at once, 1890-1893
 
@@ -132,6 +134,8 @@ A different **Walter Edgar Cushing** (Dartmouth College, Class of 1909) served w
 ## W. E. Cushing, from boys' work to the board
 
 W. E. Cushing was on the boys' work committee in the 1887-88 report [f_5972], chaired the Junior Department's executive in the report for the year ending 30 April 1896 [f_5984], and sat on the camp committee for 1908 beside Lemuel Cushing [f_6067]. By 1928 a W. E. Cushing was second vice-president of the whole association [f_6155]. None of these lists says they are the same man, though the run of years makes it likely.
+
+The 1888-89 report has Walter E. Cushing and Percy Cushing together on the Junior Department committee, under Percy C. Leslie as chairman [f_5964]. The report of May 1900 prints Lemuel Cushing as chairman of the Junior Department and John Brown as its secretary [f_6008]. It does not say which Lemuel this was.
 
 ## Open Questions
 

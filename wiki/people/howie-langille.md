@@ -1,7 +1,7 @@
 # Howie Langille
 
 *Status: draft | Sources: 6*
-*Last Updated: 2026-09-08 (his first name, his Halifax and McGill years, and where he went)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -44,7 +44,9 @@ there. He took his degree at **McGill** while working for the Montreal associati
 Secretary**, which is the association's own training scheme — so he was a Montreal YMCA man before Halifax
 as well as after. And the post he was appointed to is the one that ran the camp's own department:
 **Boys' Work Secretary of Central Branch**, the desk traced at [[people/boys-work-secretaries|Montreal's
-Boys' Work Secretaries]]. *That is also why he was at camp in 1933 as a "Mr." and on the leadership staff
+Boys' Work Secretaries]]. The 1933 report has him arriving that year as a
+Fellowship Secretary at Central and entering McGill [f_6292]; the 1937 report has him finishing his training and
+leaving for Halifax [f_6293]. *That is also why he was at camp in 1933 as a "Mr." and on the leadership staff
 by 1935*: he was a Fellowship Secretary of the association then, not a visitor.
 
 **He is also the man who replaced a Kidd.** John P. Kidd, of the two brothers at

@@ -1,7 +1,7 @@
 # Les Voyageurs de la Vérendrye
 
 *Status: draft | Sources: 20*
-*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -82,7 +82,7 @@ rain and ignored by the CIP men they met on the water.^1
 
 ## The 1963 brochure
 
-The 1963 brochure names W. F. Halliday as Director of Les Voyageurs [f_6119]. Boys had to be 14 to 17 and able to swim at least 150 yards [f_6122]. Ten groups of five were planned for July and August 1963, at $185 and $150 [f_6120]. In an emergency they relied on Canadian International Paper Company bush telephones and Fire Ranger communications [f_6123].
+The 1963 brochure names W. F. Halliday as Director of Les Voyageurs [f_6119]. Boys had to be 14 to 17 and able to swim at least 150 yards [f_6122]. Ten groups of five were planned for July and August 1963, at $185 and $150 [f_6120]. In an emergency they relied on Canadian International Paper Company bush telephones and Fire Ranger communications [f_6123]. The 1963 brochure also says a permanent training Base Camp "has been established" on Lac Landron, to give Voyageurs "complete freedom from any formal camp program setting" [f_6121]. It does not mention a lease.
 
 It also gives the first season differently. In 1959, it says, there were eight trips and 38 boys [f_6118], where the 1960 brochure has six trips and thirty boys [f_5482]. The earlier brochure is closer to the event, but nothing found settles it (c_079).
 
@@ -128,6 +128,8 @@ So the sequence is four steps, not one: trips into the park from a base at Kanaw
 inside the park at **Lac Nanouaton** by about 1960; the move to **Lac Landron** in **1963**; and a
 lease still unobtained in 1963, unresolved in 1966, and being urged again in 1969 in the language of
 land the camp did not hold.
+
+**A map shows the land that was wanted.** An undated map titled "Proposed Base Camp of Les Voyageurs" marks the land desired, the good campsites and the excellent ones [f_6124]. The Voyageurs map marks two spots, A and B, with an excellent sandy beach and two more, C and D, where a landing beach could be made [f_6125]. The site lies at about 47°37' N, 76°29' W. No lake name can be read in the scan.
 
 Landron had a cost the report is blunt about — "it is quite a distance from the main highway" — so
 campers were trucked in from the **Barrière Gate** in the camp's own vehicle, "extremely hard on the

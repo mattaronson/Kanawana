@@ -1,7 +1,7 @@
 # Ralph Dawson
 
 *Status: E1-reviewed | Sources: 10*
-*Last Updated: 2026-09-06 (the 1899 Permanent Camp Committee's membership is known, and he is not on it)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -32,6 +32,8 @@ A second, previously unexplored lead surfaced in the same pass: Concordia's find
 **The Permanent Camp Committee's membership is now known for one year, and Dawson is not on it.** The lead above — that the committee "is a plausible venue for his role to be documented" — can be narrowed without opening the file series at all. The association's *printed* annual report for the year ending 30 April 1899 gives the committee in full: "**Chas. Cushing, Chairman. John W. Ross. W. E. Cushing. C. S. Paterson. F. L. Benedict.**"^10 Five men, and no Dawson — in the year after the 1898 Camp Jubilee photograph that is this project's earliest sighting of him. The same report names the men in charge of the camps themselves that season (A. MacKellar, C. B. Powter, A. R. Ross and W. H. Ball for the senior camp; W. F. Chapman and C. S. Paterson for the junior), and Dawson is not among those either.
 
 That is a negative and it is worth having: **in 1898-99 he was neither on the committee nor running a camp**, which fits McMorris's "alumnus" and fits the 1898 photograph, and which makes the unread minute books a test of the later years rather than of these. One printed year is not the file series, and the committee's membership certainly changed across 1895-1926.
+
+The report of May 1900 prints both forms of the name. R. H. Dawson was 2nd Lieutenant of the association's Bicycle Club [f_6015]. A Ralph Dawson sat on the Social Committee in the same May 1900 report [f_6016]. The report does not say whether they were one person.
 
 ## Open Questions
 

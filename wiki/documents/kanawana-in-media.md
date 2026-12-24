@@ -1,7 +1,7 @@
 # Kanawana in Media and Culture
 
 *Status: E1-reviewed | Sources: 42*
-*Last Updated: 2026-09-27 (staff-designed merchandise back to 2019; the mug, the two shirts, and a designer not yet named)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -57,7 +57,7 @@ sentence and not a finding.
 
 **2013 community-television news item, and the newest film of the camp this project holds.** **CUTV Montreal** — the campus and community station serving Concordia and Montreal — sent a reporter to Kanawana for the YMCA's **Sommet international de l'engagement jeunesse**, and the two-minute piece survives on the Internet Archive.^27 Speaking to camera from a canoe on the lake, the reporter describes the event: "**it's the second year that the Y has been doing this project, and basically it's a five-day summit for people ages 16 to 25 to get involved with their society, their community; it's to promote social engagement.**" CUTV was there as a participant and not only as press: "**we were invited here to talk about the reappropriation of public space through media, citizen media, alternative media like what we do at CUTV, and basically teach the participants how to do just that.**"
 
-Two things follow. **The camp was the site of a five-day international youth summit, in its second year**, which means a first edition this project has no record of either; and the summit was residential use of the site outside the summer camp season. *What the film would add is the interview at its centre, which is where the summit's own organisers speak.* It has not been watched here: what is held is the item's two machine-generated caption tracks, and the French one turns out to be a machine translation of the English rather than a transcription of the French speech, so both fail in the same places. **No name in them is reliable** — the reporter's own is rendered "mohammed ur Tala." The 2013 date is the Internet Archive's date for a YouTube capture and may be the upload rather than the filming.^27
+Two things follow. **The camp was the site of a five-day international youth summit, in its second year**, and the first was held at the camp too, from 30 August to 3 September 2012, with 50 young people [f_6281]; and the summit was residential use of the site outside the summer camp season. *What the film would add is the interview at its centre, which is where the summit's own organisers speak.* It has not been watched here: what is held is the item's two machine-generated caption tracks, and the French one turns out to be a machine translation of the English rather than a transcription of the French speech, so both fail in the same places. **No name in them is reliable** — the reporter's own is rendered "mohammed ur Tala." The 2013 date is the Internet Archive's date for a YouTube capture and may be the upload rather than the filming.^27
 
 ## The Archived Recordings
 
@@ -523,6 +523,8 @@ this index URL, and **neither album is in it**. They were delivered by the opera
 fetched from a public listing, so those albums are unlisted, private, or gone. The index URL is kept on both
 source records because it points honestly at the account; an album URL invented to look tidier would resolve
 to nothing.
+
+Concordia's Records Management and Archives has its own Flickr account, with two Kanawana photographs from about 1910. One shows a flag-raising and is captioned "FLAG RAISING KAMP KANAWANA / MONTREAL Y.M.C.A. BOYS CAMP". The other shows a camp truck. Both carry the reference P145 [f_1546].
 
 **YouTube.** The camp operates a YouTube channel ("Kamp Kanawana") with promotional and archival video content.^15
 

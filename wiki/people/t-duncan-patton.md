@@ -1,7 +1,7 @@
 # Thomas Duncan Patton (1865–1944)
 
 *Status: draft | Sources: 18*
-*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -56,6 +56,8 @@ apprenticed to the machinist trade, then worked at **Drysdale & Co's Book Store*
 the **Riel Rebellion in 1885** he enlisted with the Montreal Garrison Artillery "as a full private in
 the rear rank," serving about three months — his corps "was the last called out and only went as far as
 Long Lake, Sask."^1
+
+The association's 1884 report supports the memoir's dates. It lists T. D. Patton on the sub-committee for the Sunday afternoon Bible class for 1884-85 [f_5943].
 
 In 1888 he was admitted to the YMCA College at Springfield, but an unexpected vacancy led the Montreal
 Executive to offer him the Assistant Secretaryship instead, at **$40.00 per month**, accepted 1

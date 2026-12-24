@@ -1,7 +1,7 @@
 # Leo J. Robitaille
 
 *Status: R3-verified | Sources: 19*
-*Last Updated: 2026-12-23*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -61,7 +61,7 @@ Four years later Barry Lowes described a similar practice in *Canadian Camping*:
 
 ## Open Questions
 
-1. [Important] Who directed the 1972 season? There are two candidates. A 1993 alumni newsletter has Tom Potts for "part of 72",^19 but the 1972-73 report still has Potts at Westmount. Robitaille headed the camping branch that year and counts three years with the camp, which makes him the likelier one. That is an inference. No document names the 1972 director.
+1. [Important] Who directed the 1972 season? There are two candidates. A 1993 alumni newsletter has Tom Potts for "part of 72",^19 but the 1972-73 report still has Potts at Westmount. Robitaille headed the camping branch that year and counts three years with the camp, which makes him the likelier one. The office secretary, Olga Hall, points the same way. She came in spring 1965, and his 1973 report says she had served "through four different Camp Directors"; Seaman, Anderson, Turner and Robitaille make four [f_6296]. That is an inference. No document names the 1972 director.
 2. [Important] What was his role in 1971, when [[people/james-h-turner|James H. Turner]] was camp director?
 3. [Nice-to-have] Why did he leave the association, and what did he do next?
 

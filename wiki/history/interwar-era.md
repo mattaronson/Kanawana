@@ -1,7 +1,7 @@
 # The Interwar Era (1920s–1930s)
 
 *Status: draft | Sources: 15*
-*Last Updated: 2026-09-07 (Harry Smith surnamed and placed in 1918, and a second Spinney)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -37,6 +37,8 @@ script and the 2026 daily schedule both still carry.
 ## The Woodcraft League Charter (1922)
 
 In 1922, Kanawana obtained a charter as a tribe of the Woodcraft League of America, the youth movement founded by naturalist and author Ernest Thompson Seton.^5 A charter cost $3.00 annually, obtained by application to the Council of Guidance at the League's National Headquarters in New York City, and entitled the tribe to be recognized within the national organization's structure.^6 The League itself had grown to roughly 5,000 members at its peak in the 1920s–1930s, with groups in some 20 countries, before going out of existence after Seton's death in 1946.^7 ^8 A Kanawana season report from 1925, quoted in Grace McMorris's thesis, describes the Woodcraft program as "easily adapted to camp."^9 By contrast, the camp's 1923 brochure mentions only "a large Council Ring where woodcraft meetings are held," without explicitly citing the League charter — possibly indicating that the formal affiliation was already being de-emphasized by 1923, or simply that the brochure's author did not think it worth naming.^4 An earlier, informal connection predates the charter: in summer 1918, Philip D. Fagans, the League's Executive Secretary, personally visited Kanawana and demonstrated Woodcraft League activities to the boys.^10
+
+**Stars at the campfire.** The 1922 brochure mentions a Royal Astronomical Society visit [f_0293]. The speaker may have been Robert Milford Motherwell of the Dominion Observatory in Ottawa: Motherwell's 1940 obituary says he lectured on astronomy at summer camps from 1921 on, and names Kanawana among them [f_6300]. It gives no year for the Kanawana talks.
 
 ## The Council Ring and Totem Pole (1922, 1927)
 

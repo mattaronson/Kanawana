@@ -1,7 +1,7 @@
 # The 1994 Centennial
 
 *Status: E1-reviewed | Sources: 18*
-*Last Updated: 2026-09-08 (the camp's first board of management, 1989, and the committee to 1996)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -35,7 +35,7 @@ In 1993, one year before the centennial, a documentary titled *Kamp Kanawana: Th
 
 ## Context
 
-The centennial was the camp's first major milestone celebration to be documented in surviving materials. The 95th anniversary reunion on April 7, 1989 (with "95 years of sharing" promotional materials) preceded it. Later milestone events include the 120th anniversary reunion at Victoria Hall, Westmount on September 5, 2014 (announced via YMCA Quebec newsroom August 11, 2014), and the 125th anniversary "Family, Alumni, and Friends Weekend" at camp in summer 2019.^1 ^4 ^5 The anniversary formats varied: the 95th and 120th were off-site urban venues, the 100th (per the newly-found annual-report evidence above) was an on-site Labor Day weekend reunion, and the 125th was also on-site at camp.
+The centennial was the camp's first major milestone celebration to be documented in surviving materials. The 95th anniversary reunion on April 7, 1989 (with "95 years of sharing" promotional materials) preceded it. Later milestone events include the 120th anniversary reunion at Victoria Hall, Westmount on September 5, 2014 (announced via YMCA Quebec newsroom August 11, 2014), and the 125th anniversary "Family, Alumni, and Friends Weekend" at camp in summer 2019.^1 ^4 ^5 The anniversary formats varied: the 95th and 120th were off-site urban venues, the 100th (per the newly-found annual-report evidence above) was an on-site Labor Day weekend reunion, and the 125th was also on-site at camp. The announcement of the 2014 reunion named former directors Gary White and Derek Walsh as confirmed speakers, with then-director Sean Day [f_6246]. That page was read only through a search engine's index.
 
 A separate, easily-confused event exists in the same era's records: the YMCA of Montreal's 1989 Annual Report describes a "Centenary of YMCA Camping in Canada" (1889-1989), marking 100 years since Big Cove (Halifax YMCA, 1889) -- an institution-wide event, NOT Kanawana's own centennial. Kanawana and 28 other YMCA camps participated in a relay campfire: ashes from a fire lit at Big Cove were distributed to every YMCA camp, each burning a campfire for 29 hours (one hour per camp) comparing songs/legends/customs, culminating in a time capsule buried at the October Canadian Camping Association congress. This 1889-1989 institutional centenary, the April 7, 1989 "95 years of sharing" Kanawana-specific reunion, and Kanawana's own 1994 (1894-1994) centennial are three distinct events, all clustered within a few years of each other -- care should be taken not to conflate them.^12
 

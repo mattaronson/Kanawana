@@ -1,7 +1,7 @@
 # Terry Mosher (Aislin)
 
 *Status: E1-reviewed | Sources: 12*
-*Last Updated: 2026-07-09 (Batch 5 research pass: parents and schools added from 2015 interview coverage; Pip Award ceremony date corrected to August 8, 2015 (day-of-week check: Aug 3, 2015 was a Monday, Aug 8 a Saturday; two independent sources confirm Aug 8))*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -17,7 +17,7 @@ He graduated from the École des Beaux-arts in 1967 (now part of UQAM), having f
 
 ## Kanawana Connection
 
-Mosher was a camper at Kanawana during the 1952 and 1953 seasons, when the pre-1959 section naming scheme (Bantam, Junior, Intermediate, Senior) would have been in effect.^4 ^5 His return to camp in 2015 for the Pip Award ceremony marked his first visit in more than 60 years.^6 On Saturday, August 8, 2015, he was the eighth recipient of the award, presented at Saint-Sauveur, Quebec — the ceremony date is corrected here from the previously cited "August 3, 2015" (which was in fact a Monday); two independent 2015 sources give August 8.^6 ^11 ^12
+Mosher was a camper at Kanawana during the 1952 and 1953 seasons, when the pre-1959 section naming scheme (Bantam, Junior, Intermediate, Senior) would have been in effect.^4 ^5 His return to camp in 2015 for the Pip Award ceremony marked his first visit in more than 60 years.^6 Six general sources on Mosher were read for any mention of Kanawana, a summer camp or the YMCA, and none has one: Wikipedia, *The Canadian Encyclopedia*, Canada Post, Concordia University, *Canadian Geographic* and the National Film Board [f_2219]. On Saturday, August 8, 2015, he was the eighth recipient of the award, presented at Saint-Sauveur, Quebec — the ceremony date is corrected here from the previously cited "August 3, 2015" (which was in fact a Monday); two independent 2015 sources give August 8.^6 ^11 ^12
 
 ## Career
 

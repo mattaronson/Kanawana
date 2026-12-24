@@ -1,7 +1,7 @@
 # The Kanawana Site
 
 *Status: E1-reviewed | Sources: 78*
-*Last Updated: 2026-12-23 (YMCA reports and papers read whole under p_441)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -69,7 +69,18 @@ The parenthesis is the Department's own, and it appears in the same list against
 Kawartha Park, both Ontario cottage-country offices. So the office opened with the season and closed
 with it.
 
-**It opened between March 1909 and June 1912.** The Universal Postal Union's International Bureau
+**It opened on 13 July 1910**, in the camp's first summer on the lake. The Department's report for the year
+ended 31 March 1911 lists it with the note "Opened 13-7-10; summer office," $5.00 in revenue and a $13.00
+salary [f_6265]. Two of its postmasters are named in postal guide supplements: Francis DeKroninck in August
+1927 [f_6266] and J. E. Pagé in 1939 [f_6267]. A contractor carried the mail four miles to St. Sauveur, six
+trips a week. In the summers of 1911 and 1914 that was H. Filion, for $57.00 [f_6268] [f_6269]. In
+1912 Filion had a second route as well, from Kanawana to Tamaracouta, for July and August [f_6301]. The office was
+number 72194 in 1939 [f_6271] and was still listed in August 1954 [f_6272]. The Post
+Office's 1919 Quebec distribution list has "6.20 reop" handwritten beside "Kanawana (S)", which most likely
+means the summer office reopened in June 1920 [f_6270].
+
+*How the date was first narrowed.* Before that note was found, the opening was bracketed between March 1909
+and June 1912. The Universal Postal Union's International Bureau
 published a *Dictionnaire des bureaux de poste* at Lausanne in **November 1909**, listing the post
 offices of every member country "à la date du **1er mars 1909**". **Kanawana is not in it.** The same
 volume carries a **Supplément of August 1912**, containing the changes "notifiés au Bureau international
@@ -127,7 +138,7 @@ still, the *Atlas of Canada* (1981) indexes "Kanawana, UP (Que.)" — UP for uni
 
 What this adds to the site's history is a matter of standing rather than detail. **A place gets a post office when enough mail moves through it to be worth a contract**, and Kanawana
 had one within a few years of the YMCA's arrival, with its own named route down to Saint-Sauveur, and
-kept it for about forty-five years, from 1910 or 1911 to 1956. The boys' letters home, which the camp's own publications treat as a
+kept it for about forty-five years, from 1910 to 1956. The boys' letters home, which the camp's own publications treat as a
 domestic detail, were federal mail on a Dominion route — including the long ones a boy wrote from here
 in the 1950s that a Montreal memoir still remembered sixty years later (see
 [[history/postwar-gap|The Postwar Gap]]).
@@ -177,11 +188,10 @@ one of them 1966, exactly as it dates every volume of the *Canadian Almanac* 184
 supplement of 1912 to 1909 — a catalogue date that, taken at face value, would have put a Kanawana
 post office here before the YMCA was.
 
-Three things are still not established and should not be inferred: **the exact opening and closing
-dates**, **who the postmaster was**, and whether the office served the camp alone or a wider seasonal
-settlement around the lakes. Library and Archives Canada's Post Offices and Postmasters database is the
-authority on all three; it refused this project's requests at the network gateway (HTTP 403), which is a
-fact about the gateway. Tracked as `p_428`.
+Still not established: **the exact closing date**, the postmasters other than DeKroninck and Pagé, and
+whether the office served the camp alone or a wider seasonal settlement around the lakes. Library and
+Archives Canada's Post Offices and Postmasters database is the authority on all three; it refused this
+project's requests at the network gateway (HTTP 403). Tracked as `p_428`.
 
 The camp was administered from the YMCA Montreal's central branch downtown. Lovell's Montreal City Directory for 1976 listed "Kamp Kanawana" at 1441 Drummond Street, Montreal (H3G 1WS), telephone 849-5331 — the address of the YMCA's Drummond Street building. A second directory listing appeared under Châteauguay with telephone 692-2801.^27
 
@@ -489,7 +499,7 @@ The equipment is what a small ward needed: a wash basin for each infirmary bed, 
 
 The drug list is the striking part. Beyond the expected — 500 five-grain ASA, milk of magnesia, calamine, petrolatum, kaopectate, ear and toothache drops — a camp infirmary was expected to stock **ASA with codeine, 100 tablets of phenobarbital, 100 tablets of penicillin at 250,000 units, 100 tablets of triple sulpha, and 100 capsules of Achromycin**, with the attending doctor separately supplying "narcotic drugs, penicillin for injection," anaesthetic material, adrenalin, steroids and intravenous sets, plus **a snake bite kit** where required and arrangements for tetanus toxoid and rabies information. Ebbs adds that "the director in consultation with the doctor should have suitable and adequate **illness and accident record forms**" — another category of camp record this project has not yet located for Kanawana.
 
-A 1928 Kanawana map and a 1962 Kanawana map were both analyzed in the McMorris thesis.^12 A 1974 orienteering map (6 photocopies) is held in the Concordia Archives.^13
+A 1928 Kanawana map and a 1962 Kanawana map were both analyzed in the McMorris thesis.^12 An orienteering map catalogued as 1974 (6 photocopies) is held in the Concordia Archives.^13 If it is the digitized one, it is signed 1994 [f_6276]. A real orienteering map did exist by then: a 1986 magazine mentions a Kanawana map "revised 1974" [f_6302].
 
 ### Desjardins Pavilion (2018)
 In 2018, Desjardins donated $1 million to the YMCA for renovations at Camp Kanawana, including a new community pavilion described as the "new heart of Kanawana" to increase the camp's capacity and expand its environmental education mission.^14

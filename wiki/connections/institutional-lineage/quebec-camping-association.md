@@ -1,7 +1,7 @@
 # The Quebec Camping Association / Association des Camps du Québec
 
 *Status: draft | Sources: 27*
-*Last Updated: 2026-09-06 (spun out of [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]; the 1982-84 Quebec material followed on 2026-09-06)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -59,6 +59,10 @@ This matters for Kanawana directly. Kanawana was an accredited Quebec camp, and 
 **The association's own corporate history, and two incorporations.** The Canadian Camping Association's January 1975 national Directory Issue prints the Quebec association's self-description in both languages: "The QUEBEC CAMPING ASSOCIATION INC. — L'ASSOCIATION DES CAMPS DU QUEBEC INC. is a bilingual non-profit organization **incorporated under Quebec law, January 23rd, 1961**. **The English Section was started in 1937, and was incorporated by Federal Charter in 1949.**"^3
 
 That gives the exact date of the provincial incorporation Alta Kahn was credited with securing, and adds a step this project had not recorded at all: **a Federal Charter for the English Section in 1949**, twelve years before the provincial one. Two separate incorporations, and the 1937 founding date corroborated a third independent time.
+
+## 1969: a warning about drugs
+
+A Montreal YMCA release of 22 January 1969 reports what its general secretary, R. G. Rogers, told the Quebec Camping Association about drug-taking [f_6201]. Rogers said the age at which youngsters began experimenting was falling, and that use was also growing among adults. Kanawana's own 1970 report raised drug use too, in its argument for coeducation; see [[history/coeducation-gender|Coeducation and Gender]].
 
 ## Abbé Raoul Cloutier and the 1975 officer list
 

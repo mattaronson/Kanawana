@@ -1,7 +1,7 @@
 # French-Language Camping and Kanawana, 1967-1973
 
 *Status: draft | Sources: 0 (bullet-style source list, not numbered — see below; six documents, carried over from the parent article's lettered scheme)*
-*Last Updated: 2026-09-07 (French at the camp in 2026; the 1962 Otoreke prehistory; and Little Burgundy, 1971)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -48,11 +48,15 @@ And the same failure as 1967, admitted again and followed through to what it cos
 
 That is a camp noticing that two of its own principles — children planning their own programme, and speaking only French — were pulling against each other, and writing it down rather than choosing between them.
 
+**Westmount planned a camp for the other group, English-speaking children.** A news release of 13 May 1968 says Westmount Branch would run a French-language day camp that summer, following the International Branch's example of 1967 [f_6187]. The Westmount camp of 1968 was for children whose native tongue was English, while the International Branch's was for immigrants' children who already spoke English [f_6188]. The release is a plan, not a report that the camp ran.
+
 **They solved it by hiring counsellors who could not speak English.** A submission of 25 January 1971 — three months after the October Crisis, and framed by it — traces the whole arc: thirty children in 1967, and "in the summer of 1970, the International Branch, which had initiated the program, extended the program to include **some 300 children**," on money from the federal Secretary of State's Citizenship Department. "The program of 1970 differed from the previous years in that it **emphasized exposure to the Quebec culture rather than the French language**... **The use of unilingual counsellors** was another innovation which **proved highly successful** and created a minimum of difficulties."^mew
 
 The 1971 plan was for **4,500 children** across twenty decentralised sites "from St. Lawrence Boulevard to Baie d'Urfé," in groups of twelve to fifteen under a unilingual French student counsellor, with a bilingual supervisor at each site "to intervene and assist when problems arise with communications." Budget $196,000, subsidy requested $96,000.^mew
 
 None of this is Kanawana — the word does not appear in the document. It is here because it is the trunk the camp's own 1969 section grew off, and because it shows the scale that section sat inside. Whether the 4,500 happened is not in this submission; a season report for 1971, on the Petite-Bourgogne project, survives separately.
+
+**The forecast for 1970 was higher than the later count.** On 8 June 1970 the International Branch expected some 400 boys and girls in its French-language day camp [f_6189]. The January 1971 submission quoted above puts the summer's figure at some 300. The 1970 camp cost $5.00 a child for four weeks, and most of the children were expected to be of Greek descent [f_6190].
 
 
 
@@ -122,6 +126,8 @@ is the settlement those questions arrived at: Kanawana's summer remained angloph
 capability attached to the year-round operation that serves a Quebec institutional clientele rather than to
 the camp season that serves its own campers. Whether that was decided or simply happened is not documented
 anywhere read here.
+
+The association still described the camp this way in 2025. Its 2025 impact report calls Kanawana an English-speaking environment that supports learning, and a place where young people disconnect from screens [f_6159].
 
 Two smaller things from the same page belong with it. Leadership-programme applications may be submitted
 "**in English OR French**," so the entry point to the camp's own staff pipeline is bilingual even where the
@@ -200,12 +206,12 @@ work the policy documents of 1975 onward describe was being done, in 1971, in co
 2. **How many boys took it in 1969?** No figure has been found. The 24 April release says the
    season still had "a limited number of openings", which dates the announcement but counts nothing.
 3. **Who was R. S. Wilson, and what was the International Branch?** Neither appears anywhere else in
-   this project, and Wilson signed both the 1968 proposal and the season report that answered it.
+   this project, and Wilson signed both the 1968 proposal and the season report that answered it. *Partly answered.* R. S. Wilson is also named as director in the International YMCA's report on its Mile End Alley Project, a city recreation programme that ran from 30 June to 22 August 1969 [f_6211]. A 1970 paper gives a Bob Wilson as Youth Program Director of the International YMCA, and does not say whether this is the same person [f_6212].
 4. **Was there any staff overlap between the day camps and Kanawana's section?** The two programmes
    were run by different parts of the same association in the same summers, and the day camps had
    solved the reversion-to-English problem before Kanawana announced its own section.
 5. **Did the Mile End West proposal for 4,500 children go anywhere?** It is dated three months after
-   the October Crisis and framed by it. Nothing here follows it past January 1971.
+   the October Crisis and framed by it. One later document does. The Mile End West Project's progress report of 31 March 1971 says the summer 1970 French programme was run jointly with the Hellenic Parents Federation, and that it was not yet known whether it would be available in summer 1971 [f_6210].
 
 ## Related Articles
 

@@ -1,7 +1,7 @@
 # Traditions and Culture at Kanawana
 
 *Status: E1-reviewed | Sources: 61*
-*Last Updated: 2026-09-07 (twenty-four years of the camp's World Service giving, and a column that corrected itself)*
+*Last Updated: 2026-12-24*
 
 ## Overview
 
@@ -25,13 +25,15 @@ A systematic search for post-2005 "Kamp Kanawana" usage (2026-07-07) found no ge
 
 The YMCA's Christian character shaped daily routines throughout the camp's early decades. Morning devotions were held around the flagpole, and evening vespers provided a contemplative close to each day.^4 An open-air chapel held its first service of the 1935 season on June 30, with an organized choir documented in the 1938 Green Triangle.^5 ^6 On final nights of the camp season, conversion commitments were sought from campers.^4 The extent to which formal spiritual observances continue in the modern camp is undocumented.
 
-**The camp gave money away, and the association printed how much.** From at least 1940 to 1963, the
+**The camp gave money away, and the association printed how much.** From at least 1939 to 1963, the
 YMCA of Montreal's World Service tables list Kanawana as a contributing unit in its own right, on the
 same page as Central, Westmount, Notre Dame de Grace and Lachine.^61 The line runs in the tens of
 dollars through the war (**$47.34** in 1942, **$55.85** in 1943, **$63.36** in 1944, **$79.03** in 1945,
 **$62.14** in 1946), crosses a hundred at the end of the decade (**$154.64** secured in 1948 against an
 objective of $100), and reaches **$280.40** in 1957 and **$485** in 1958. By 1961 the association set the
 camp no target at all and it turned in **$400** anyway.
+
+The earliest listing found is for 1939. The *News Bulletin*'s table of World Service objectives for 1939 names Camp Kanawana and Camp Otoreke as separate lines under Montreal, beside the city branches and Sir George Williams College [f_5244]. The scan does not match names to amounts safely, so no 1939 figure is given here.
 
 Two things about that series are worth keeping. **Camp Otoreke's line is several times larger
 throughout** — budgeted at $1,000 in 1955 and 1957 where Kanawana was budgeted $165 and $250 — which is
@@ -480,6 +482,8 @@ reunion of "old Kanawanians" in October 1936, counting the series from about 190
 later the camp was still holding one — two, in fact, a campers' reunion in the city and a staff
 reunion at the camp itself, five weeks apart.
 
+Camp reunions are older than the series counted from about 1909. The Junior Department held a reunion of its 1897 campers on 10 January 1898, with a meal and a camp-fire in the game-room [f_5995]. Another reunion, in January 1899, was attended by 18 [f_5996]. Both were for the boys' camp at Lac St. Joseph, before the move to Lake Kanawana.
+
 ## L&V Games
 
 The L&V (Lumbermen vs. Voyageurs) Games have been held at Kanawana since 1947, adopted from YMCA Camp Pine Crest in Ontario where they originated in 1940.^8 The games occupy the final week of the camp season, dividing the entire camp into two teams: Voyageurs (symbol: paddle) and Lumbermen (symbol: axe). Alumna Leigh Evans described it as "a 3-day event in which every person, camper and staff alike, is placed on either the Lumberman or Voyageur team and every activity at camp becomes a competition."^20 By 1958, teams were decided on Friday with captains picked that evening and competition running through the week.^8 Campers made model paddles or axes to wear around their necks.^8 The role of "Capitaine" — leader of the Voyageur team — is considered one of the highest honours a staff member can receive.^9 The 78th edition of the L&V Games was held in 2025.^8
@@ -576,8 +580,9 @@ So in full: **Aquatics** — North Branch 1917–19, Central 1920, Westmount 192
 inference was right.^36 The heading above the table is a question, not a record — "Which branch will win
 the M. E. Williams cups?" — so 1923 itself is not a result.
 
-**Who M. E. Williams was is still unknown, and there are four Williamses to keep apart.** The name occurs
-**exactly once** in this project's entire source cache: here. The annual reports for 1917 through 1924
+**Who M. E. Williams was is still unknown, and there are four Williamses to keep apart.** In a camp
+context the name occurs only here. The one other M. E. Williams in the cache is in a list of American college
+associations in the 1893 YMCA Year Book, almost certainly someone else [f_4926]. The annual reports for 1917 through 1924
 mention no cup, trophy or shield in a camp context, so neither the gift of the cups nor their lapse is
 documented. The reports do carry a **George E. Williams** — on the board 1913–18, an advisory member of
 the Italian Y.M.C.A. board from June 1915, chairman of the committee for Work Amongst Foreigners from

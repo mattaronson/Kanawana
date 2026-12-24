@@ -7318,3 +7318,26 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Also wrong:** Locke over Turner in 1970 (it was Seaman, f_6256); Robitaille limited to 1973 with no one under him (f_6259); Turner's 1971 reasons said to be missing (f_6261); the 1965 release cited under another release's id.
 **New:** Locke left for business in 1955 (f_6253) and his 1950 Kanawana report is at Concordia (f_6255); two 1942 yearbook photographs of Shantz (f_6258).
 **Not read at source:** the YMCA Year Book lines (host not reachable; our transcription used), the Locke obituary (search snippets only) and the Gazette obituary.
+
+
+## 2026-12-24 -- Twelve open research tasks (p_233, p_261, p_418, p_420, p_428, p_446, p_448, p_455, p_456, p_460, p_490, p_506)
+
+**Method:** four readers working in parallel, each told to report nulls. The findings that change an article most were then re-checked on the page images.
+**Answered:** evidence for the 1911, 1914 and 1920 seasons; the post office opened 13 July 1910; Camp Macaulay belonged to the Church of All Nations; the first youth summit was in 2012; the ecology centre was almost certainly not built.
+**Corrected:** the 1933 Camp Macaulay sentence is North Branch, not International Branch. The scan text had moved a heading, so other branch attributions from the 1931-1933 reports deserve a look at the page. The "1974" map is from 1994.
+**Not found:** the 1972 director by name, M. E. Williams, Thunderbird's island, Van Wagner's camp, why Camp Lewis was used in 1921, the post office's closing date, the origin of the name Katimavik.
+**Searched without result:** archive.org full text for "M. E. Williams", "Plage Laval", "Van Wagner" with Otoreke; 247 issues of the McGill Daily, 1920-25; The Paper, February and March 1972. The film host dn720309.ca.archive.org is refused here.
+
+## 2026-12-24 -- Unused facts placed in articles (p_492)
+
+**Method:** five readers compared 249 facts that no article used with the articles they would belong in.
+**Results:** 177 placed or linked, 72 left out on purpose.
+**Corrected on the way:** the camp committee chairman of 1900-1901 was John W. Ross, not Charles Cushing (read from the page image); Richard Patten ran a branch in 1976-79, not the association; the 1959 Voyageurs base was at Lake Wilson, not Lac Landron.
+**Left open:** Sean Day is "former director" in a notice of 14 March 2023 but left around April 2023 by the wiki's account; the author of the 1944 letter credited to T. James Claxton.
+
+## 2026-12-24 -- Archive.org full text for "Kanawana" (p_463)
+
+**Route:** archive.org/services/search/beta/page_production/ with service_backend=fts. 621 hits, 606 items: 359 already known here, 247 not held, about 40 of those about the camp.
+**Limits:** misses "Kanawana's" and at least one plain hit; often fails with HTTP 502. A failure is not a null.
+**Used:** the 1994 director's job advertisement, George Barker 1942, the astronomer R. M. Motherwell, the 1912 mail contracts, the 1974 orienteering map, Dimock in 1963 and 1969.
+**True nulls:** Kanawanna, Kanawanans. **Failed, not nulls:** Kanawana's, Kanawanaians, Lac Kanawana, Lake Kanawana and the split spellings.
