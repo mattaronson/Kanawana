@@ -200,3 +200,9 @@ destination named once, with the identification flagged as probable. [f_5806]
 #### Research Notes
 
 <!-- Created as stub 2026-06-24 from existing KB facts (Phase 2 autonomous spawning). Advanced stub → draft → R3-verified 2026-06-26: VERIFY pass confirmed every claim cited (etymology f_0248-f_0250/f_0672; Otoreke f_0426; Oolahwan; Indian programming f_0689/f_0692; land history f_1516/f_1557-f_1559; Mohawk/Weskarini territory). Dates cross-checked against timeline. Sources are McMorris thesis, QAHN, Concordia fonds, and recovered Phase 2 research. Remaining for E1: REVIEW pass for tone/cross-link reciprocity, and the [Critical] open question on the actual linguistic origin of "Kanawana" (needs Mohawk/Algonquin language specialist). -->
+
+## Review, 2026-12-25
+
+- Explained the côte Saint-Elmire on first use, and cut a closing passage that treated Manawan as certain.
+- The two meanings of Otoreke rest on f_0426 and f_0811. The cached copy of the QAHN page contains neither phrase. "Home in the North" is in the YMCA annual report for 1952.
+- Oolahwan and Lakota *olówaŋ*: no source is on record for the suggestion, and the footnote now says that it is only a suggestion.

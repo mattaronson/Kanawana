@@ -1,6 +1,6 @@
 # Lake Wilson
 
-*Status: draft | Sources: 16*
+*Status: draft | Sources: 17*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -26,36 +26,36 @@ It is not the only one. Quebec has several other lakes called Wilson, including 
 
 At the bottom of the lake the water goes over a waterfall, and near the falls there was once an empty house. Campers walked out there for picnics and ghosts, as [[traditions/myths-and-legends|Kanawana Myths and Legends]] tells.
 
-A dam held up the water for the summer. In 1935, on the last week of camp, the whole camp went out to cook its supper at the Haunted House, and that same afternoon the dam "which had kept the water in Lakes Kanawana and Wilson at a desirable height was let out before the eyes of the assembled campers."[^6] Letting out the water became one of the ways to end a summer. The beavers had other plans. In 1978 the director's report listed "weekly battles with the beavers and their dams at Lake Wilson."[^7]
+A dam held up the water for the summer. In 1935, on the last week of camp, the whole camp went out to cook its supper at the Haunted House, and that same afternoon the dam "which had kept the water in Lakes Kanawana and Wilson at a desirable height was let out before the eyes of the assembled campers."[^6] People at camp remember the letting-out of the water as one of the ways a summer ended.[^7] The beavers had other plans. In 1978 the director's report listed "weekly battles with the beavers and their dams at Lake Wilson."[^8]
 
 ## Balsam boughs
 
-By 1923 "Lac Wilson" was one of the places that parties set out for in Hike Week.[^8] In the summer of 1940 two "bush campsites" were finished on its shore, for the younger boys to try before they went any farther. *The Green Triangle* described how it worked:[^9]
+By 1923 "Lac Wilson" was one of the places that parties set out for in Hike Week.[^9] In the summer of 1940 two "bush campsites" were finished on its shore, for the younger boys to try before they went any farther. *The Green Triangle* described how it worked:[^10]
 
 > "They sleep on balsam bough beds, cook their own meals, and generally fend for themselves. From this first experience they then venture further afield."
 
-The Seniors used the lake differently. One Tuesday evening that July, nine of them went out in three canoes for "a moonlight cruise." They lay back and listened to Meredith Willson's music on a portable radio, and then one of the leaders read them a story. By that time the mist was so thick that it had nearly blotted out the shore. They paddled home and had a swim in the moonlight.[^10]
+The Seniors used the lake differently. One Tuesday evening that July, nine of them went out for "a moonlight cruise." They listened to Meredith Willson's music on a portable radio, "comfortably nestled in three canoes," and then one of the party, Robie, read them a story called "Call Me Spike." By that time the mist was so thick that it had nearly blotted out the shore. They paddled home and had a swim in the moonlight.[^11]
 
-The nature study class went that summer too, to visit the pitcher plant, "Kanawana's Insect Eating plant."[^11]
+The nature study class went that summer too, to visit the pitcher plant, "Kanawana's Insect Eating plant."[^12]
 
 ![An outpost camp](../../assets/images/historical/concordia-1940-1960-outpost.jpg)
 *Campers at an outpost camp, some time between 1940 and 1960. Where it was is not recorded. Copyright All rights reserved by Kanawana.*
 
 ## Learning the woods
 
-The lake has been a schoolroom ever since. In 1959 it was the base for a new canoe-tripping camp for older boys, which soon moved off to wilder country and became [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]].[^12] In 1969 the counsellors-in-training built a small camp there "from scratch," with a log shelter to sleep in, another for meals, and a fireplace. The report said that they "did a tremendous job."[^13]
+The lake has been a schoolroom ever since. In 1959 it was the base for a new canoe-tripping camp for older boys, which soon moved off to wilder country and became [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]].[^13] In 1969 the counsellors-in-training built a small camp there "from scratch," with a log shelter to sleep in, another for meals, and a fireplace. The report said that they "did a tremendous job."[^14]
 
 ## Two hundred cottages
 
 In 1964 the quiet nearly came to an end. The owner of the land at the south end of the lake planned to sell it off for a summer colony of some 200 lots, and to offer the buyers the use of Lake Wilson.
 
-The camp bought the land instead, about 120 acres of it, "to protect Lake Wilson." Part of the purchase was made together with the Boy Scouts, whose Camp Tamaracouta was on the other side.[^14]
+The camp bought the land instead, about 120 acres of it, "to protect Lake Wilson." Part of the purchase was made together with the Boy Scouts, whose Camp Tamaracouta was on the other side.[^15]
 
-The two camps were now neighbours, and in the summer of 1965 they opened a trail between them. The Factor of Tamaracouta and the Chief of Kanawana did the honours. Then campers from both "met at the end of Lake Wilson, pitched camp and for a day joined in a program together."[^15]
+The two camps were now neighbours, and in the summer of 1965 they opened a trail between them. The Factor of Tamaracouta and the Chief of Kanawana did the honours. Then campers from both "met at the end of Lake Wilson, pitched camp and for a day joined in a program together."[^16]
 
 ## One night out
 
-A camper who comes to Kanawana for two weeks still spends a night on Lake Wilson, in a tent, with a fire to build and a supper to cook on it.[^16] [[traditions/a-day-at-camp|A Day at Camp]] tells how it is done now. The beds are no longer balsam boughs, but the idea is the same as it was in 1940. You start here, a short paddle from home, and then you go farther.
+A camper who comes to Kanawana for two weeks still spends a night on Lake Wilson, in a tent, with a fire to build and a supper to cook on it.[^17] [[traditions/a-day-at-camp|A Day at Camp]] tells how it is done now. The beds are no longer balsam boughs, but the idea is the same as it was in 1940. You start here, a short paddle from home, and then you go farther.
 
 ## Related Articles
 
@@ -77,15 +77,16 @@ A camper who comes to Kanawana for two weeks still spends a night on Lake Wilson
 [^2]: MySummerCamps.com, "YMCA Kamp Kanawana." <!-- src_mysummercamps_kanawana -->
 [^3]: "Kamp Kanawana History," read at a staff training course, 6 June 1951. <!-- f_2371 src_ia_kanawana_history_1951 -->
 [^4]: William Fong, *J. W. McConnell: Financier, Philanthropist, Patriot* (McGill-Queen's University Press, 2008), which gives the date and says that the lake was named for "his first son"; *Kanawana... A Place to Grow*, 1988. Neither spells out the son's full name. Wilson Griffith McConnell was born in 1908. <!-- f_4934 src_fong_mcconnell_2008 src_ia_kanawana_place_to_grow_1988 -->
-[^5]: Commission de toponymie du Québec, entries for the Lacs Wilson at Brownsburg-Chatham, Saint-Théophile and Grenville-sur-la-Rouge. The camp's own lake is not in the register. <!-- src_toponymie_lac_wilson_additional -->
+[^5]: Commission de toponymie du Québec, entries for the Lacs Wilson at Brownsburg-Chatham, Saint-Théophile and Grenville-sur-la-Rouge. The camp's own lake has a file too, but it says that the origin of the name could not be determined. <!-- f_4875 src_toponymie_lac_wilson_additional src_ct_fiches_kanawana_2026 -->
 [^6]: "A History of Kamp Kanawana," 1935. When the dam was first built is not known. <!-- src_history_1935 -->
-[^7]: *Kamp Kanawana Director's Annual Report*, 1978. <!-- src_ia_kanawana_report_1978 -->
-[^8]: *The Gas Bag*, Re-union Number, 1923. <!-- src_gas_bag_1923 -->
-[^9]: *The Green Triangle*, 21 July 1940. <!-- src_ymf_the_green_triangle_1940_07_21 -->
-[^10]: *The Green Triangle*, 21 July 1940, which spells the bandleader's name "Wilson." <!-- src_ymf_the_green_triangle_1940_07_21 -->
-[^11]: *The Green Triangle*, 12 August 1940. <!-- src_ymf_the_green_triangle_1940_08_12 -->
-[^12]: YMCA of Montreal, report on the Older Boys' Camp, summer 1959. <!-- src_ymf_1959_report_of_older_boys_camps_summer -->
-[^13]: *Kamp Kanawana Annual Report*, 1969. <!-- src_ia_kanawana_report_1969 -->
-[^14]: *Kamp Kanawana Annual Report*, 1964. Two of the lots had already been sold. <!-- src_ia_kanawana_report_1964 -->
-[^15]: *Kamp Kanawana Annual Report*, 1965. <!-- src_ia_kanawana_report_1965 -->
-[^16]: YMCA of Quebec, "Camp YMCA Kanawana," ymcaquebec.org.
+[^7]: Oral history. <!-- f_2352 -->
+[^8]: *Kamp Kanawana Director's Annual Report*, 1978. <!-- src_ia_kanawana_report_1978 -->
+[^9]: *The Gas Bag*, Re-union Number, 1923. <!-- src_gas_bag_1923 -->
+[^10]: *The Green Triangle*, 21 July 1940. <!-- src_ymf_the_green_triangle_1940_07_21 -->
+[^11]: *The Green Triangle*, 21 July 1940, which spells the bandleader's name "Wilson." <!-- src_ymf_the_green_triangle_1940_07_21 -->
+[^12]: *The Green Triangle*, 12 August 1940. <!-- src_ymf_the_green_triangle_1940_08_12 -->
+[^13]: YMCA of Montreal, report on the Older Boys' Camp, summer 1959. <!-- src_ymf_1959_report_of_older_boys_camps_summer -->
+[^14]: *Kamp Kanawana Annual Report*, 1969. <!-- src_ia_kanawana_report_1969 -->
+[^15]: *Kamp Kanawana Annual Report*, 1964. Two of the lots had already been sold. <!-- src_ia_kanawana_report_1964 -->
+[^16]: *Kamp Kanawana Annual Report*, 1965. <!-- src_ia_kanawana_report_1965 -->
+[^17]: YMCA of Quebec, "Camp YMCA Kanawana," ymcaquebec.org.

@@ -24,7 +24,7 @@ Has anyone looked for traces of that older life at the camp itself? There is no 
 
 ## The farmers
 
-The next people to settle on the côte Saint-Elmire came in about 1837, "fleeing the rebellion to seek calm and security in the mountains." Among them were Jean-Baptiste Desjardins and Magloire Pagé.[^6] Both names stayed on the land. There was once a Lake Desjardins, and the [[people/page-family|Pagé family]] farm at the camp gate was the YMCA's neighbour for half a century. How the camp bought its shoreline is told in [[site/kanawana-land|How Kanawana Got Its Land]].
+The next people to settle here were farmers. They came in about 1837 to the côte Saint-Elmire, the farm road that runs by the camp, "fleeing the rebellion to seek calm and security in the mountains." Among them were Jean-Baptiste Desjardins and Magloire Pagé.[^6] Both names stayed on the land. There was once a Lake Desjardins, and the [[people/page-family|Pagé family]] farm at the camp gate was the YMCA's neighbour for half a century. How the camp bought its shoreline is told in [[site/kanawana-land|How Kanawana Got Its Land]].
 
 ## A committee chooses a name
 
@@ -71,7 +71,7 @@ The maps tell a story of their own. McMorris counted the people drawn on them. I
 
 In the summer of 1976 the camp sent out more than 85 trips. The director's report lists some of the places they went, and among them is the "Manewan Indian Reservation."[^21] This was probably Manawan, a community of the Atikamekw nation, well to the north in Lanaudière.
 
-The report says nothing more. Who welcomed the campers, and what they talked about, would be a story worth having. For once these were not Indians on a map or around a campfire. They were people at home.
+The report gives only the name. If it was Manawan, those campers had paddled to a place where Indigenous people were living, and not a mark on a camp map.
 
 ## Related Articles
 
@@ -99,7 +99,7 @@ The report says nothing more. Who welcomed the campers, and what they talked abo
 [^11]: Commission de toponymie du Québec, files for Lac Kanawana and Camp Kanawana, updated 7 October 2020. The file for Lac Wilson says it too. <!-- f_4875 src_ct_fiches_kanawana_2026 -->
 [^12]: Commission de toponymie du Québec, open data. <!-- f_4878 src_donneesquebec_bnlq_2026 -->
 [^13]: Quebec Anglophone Heritage Network, "The YMCA Camp of Saint-Adolphe d'Howard," which gives both meanings. <!-- f_0426 f_0811 src_qahn_howard -->
-[^14]: The camp's own explanation of the name is not recorded.
+[^14]: This is only a suggestion. Lakota was never spoken in the Laurentians, and the camp's own explanation of the name is not recorded.
 [^15]: "What's in a Name?", *Canadian Camping*, Fall 1986. <!-- src_ia_canadian_camping_collection -->
 [^16]: Frances Parish, "The Journey to Reconciliation in North American Summer Camps," *McGill International Review*, 24 January 2024. <!-- f_2205 src_mironline_reconciliation_camps -->
 [^17]: Waaseyaa Consulting, "A Necessary Movement: The Creation of Culturally Appropriate Summer Camp Traditions," 2023; Parish, 2024. <!-- f_0831 f_2205 src_waaseyaa_camp_traditions_2023 -->

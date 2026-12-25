@@ -643,3 +643,10 @@ From 1977 to 1980, plans existed for a proposed two-site camping operation using
 32. Kamp Kanawana director's report for **1977** [src_ia_kanawana_report_1977], acknowledgements section: "The Drug Companies who so generously donated medications and supplies for our infirmary — Burroughs Wellcome, Cooper Laboratories, Connaught, Parke-Davis, A. H. Robins, Schering Corporation, Sterling Drug, Syntex, Upjohn Company, Winthrop Laboratories." At [f_5649], with the rest of that season's named donors.
 
 33. **Les YMCA du Québec, rapport communautaire 2010** [src_ymf_sgw_ymca_community_report_2010_fr]. The June chronology entry — the season opening on 28 June "embelli de 12 cabines 3 saisons" — and the Foundation section, where private support for accessibility at the camp "le rend désormais admissible à des subventions gouvernementales" and "au moins un des deux pavillons écologiques éducatifs verra" the light of day. Read 2026-09-08 under p_487. See [f_5759].
+
+## Review, 2026-12-25
+
+- The Suez has had its name since at least 1923 (*Gas-Bag Extra*; annual report, 1924), not "the 1930s."
+- The Council Ring is drawn beside the chapel on the maps of 1928 and 1962, not behind it on a hill.
+- The 1936 memory of the Suez at sunset now cites *The Green Triangle* of 30 March 1937.
+- The Lighthouse on the 1962 map was checked on the map itself. f_1812 leaves it out.

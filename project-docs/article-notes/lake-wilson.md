@@ -147,3 +147,9 @@ The dam between Lake Kanawana and Lake Wilson is a longstanding camp feature.^3 
 #### Research Notes
 
 <!-- RALPH R1 completed 2026-02-26. Two parallel research agents. Key findings: Lake Wilson is one of 3 private lakes on Kanawana's 550-acre property. Connected to Lake Kanawana by a dam (ceremonial opening since at least 1935). First documented reference 1923 (Gas Bag — as hiking destination). TWO separate Lac Wilsons exist in the region — one at camp (Mille-Isles area), one in Saint-Adolphe-d'Howard 20-30 km away. Commission de toponymie has no entry for camp's Lac Wilson. Naming origin: UNKNOWN — no source found. McConnell connection is plausible but unverified. Highest-priority sources for naming: Dawson 1933, Charlton 1943, McMorris thesis full text. Research SATURATED for online sources. -->
+
+## Review, 2026-12-25
+
+- The footnote said that the camp's Lac Wilson is not in the toponymy register. It is, as file 67247, with the origin undetermined (f_4874, f_4875). The statement above in these notes that the Commission has no entry for it is also wrong.
+- "They lay back" and "one of the leaders read" were not in the source, which says "Comfortably nestled in three canoes" and "Robie read."
+- That letting out the water was a yearly custom rests on oral history (f_2352). Only 1935 is documented.

@@ -28,7 +28,7 @@ The following year the ring itself was rebuilt, under Karol Perry, to hold 325 p
 
 It did not last. In 1932 the ring was pulled down and rebuilt "with stronger foundations." The work took a crew of leaders a month, "hampered by rain and other activities." Jim Carnegie was in charge, and *The Green Triangle* gave the credit to "the Carnegie Construction Co."[^7]
 
-On a Thursday night that August "the braves of the tribe of Kanawana" tried it out. The firelighter, Basil Burgess, "had to be extinguished by Big Cheese." Some Seniors arrived late from a raid, and the Tally Keeper had trouble counting up their scalps. Carnegie and the helpers received Feathers of Honour. When it was time for suggestions, two campers complained about the food, and hinted at the disappearance of one of the horses of [[people/page-family|Pagé]], the farmer at the gate. The evening closed with "the traditional Omaha tribal prayer," and the paper predicted that it would "linger long."[^8]
+On a Thursday night that August "the braves of the tribe of Kanawana" tried it out. The firelighter, Basil Burgess, "had to be extinguished by Big Cheese." Some Seniors arrived late from a raid, and the Tally Keeper had trouble counting up their scalps. Carnegie and the helpers received Feathers of Honour. When it was time for suggestions, two of those present complained about the food, and hinted at the disappearance of one of the horses of [[people/page-family|Pagé]], the farmer at the gate. The evening closed with "the traditional Omaha tribal prayer," and the paper predicted that it would "linger long."[^8]
 
 ## The Tribes of Kanawana in Council
 
@@ -107,7 +107,7 @@ The title of "Chief" for the on-site director, a leftover from the days of the p
 [^11]: "Tribes of Kanawana in Council," quoted in McMorris, 2023. The camp song was sung to the tune of the "Battle Hymn of the Republic." <!-- f_0690 src_mcmorris_thesis -->
 [^12]: Ernest Thompson Seton, *The Book of Woodcraft and Indian Lore* (1912), p. 145, reprinted by permission from Alice C. Fletcher's *Indian Story and Song*. <!-- f_4855 src_seton_book_of_woodcraft_1912 -->
 [^13]: "Zuni Council," 1931, described in McMorris, 2023. <!-- f_0692 src_mcmorris_thesis -->
-[^14]: *The Green Triangle*, 17 August 1935. The paper names only the beginning of the list of virtues. In Seton's ceremony they are truth, beauty, fortitude and love. The camp's history of the 1935 season speaks of the Council of the Tribes as an "introduction," although the script is some ten years older. <!-- f_5595 src_ymf_the_green_triangle_1935_08_17 -->
+[^14]: *The Green Triangle*, 17 August 1935. The paper names only the beginning of the list of virtues. In Seton's ceremony they are truth, beauty, fortitude and love. <!-- f_5595 src_ymf_the_green_triangle_1935_08_17 -->
 [^15]: *The Green Triangle*, 21 July 1940. <!-- src_ia_green_triangle_collection -->
 [^16]: *The Green Triangle*, 29 July 1940. <!-- src_ia_green_triangle_collection -->
 [^17]: Edgar Smee, juvenile section report, 1939, quoted in McMorris, 2023. <!-- src_mcmorris_thesis -->

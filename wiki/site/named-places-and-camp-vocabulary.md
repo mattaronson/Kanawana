@@ -34,7 +34,7 @@ The word is older than that. The camp map of 1962 has a cabin called the "Sancta
 
 ## PAP and LAV
 
-Trips have a shorthand of their own. **LAV** is La Vérendrye, the great wildlife reserve in the north. **PAP** is Papineau-Labelle, which is closer to home. "Seven Days in LAV," says one plaque. A tent called Pink Flamingo went on a "PAP-5" in 2007, which was five days in Papineau-Labelle.[^9] There does not seem to be a short form for the Ashuapmushuan, the river north-west of Lac Saint-Jean that is the farthest place named on any of the plaques. [[traditions/canoe-trips|Canoe Trips at Kanawana]] follows the trips themselves.
+Trips have a shorthand of their own. **LAV** is La Vérendrye, the great wildlife reserve in the north. **PAP** is Papineau-Labelle, which is closer to home. "Seven Days in LAV," says one plaque. A tent called Pink Flamingo went on a "PAP-5" in 2007, which was five days in Papineau-Labelle.[^9] [[traditions/canoe-trips|Canoe Trips at Kanawana]] follows the trips themselves.
 
 ## Letters and numbers
 
@@ -56,8 +56,6 @@ One of those plaques, from a tent named Talahassee, has two small words painted 
 *The Pathfinder Section's paddle, below, hanging in the dining hall under one from 2008. Copyright All rights reserved by Kanawana.*
 
 An old paddle from the Pathfinder section has the names of the staff, worn almost away, and beside them a column of places: Australia, England, Holland, Cape Breton, France, Virginia. There is no date on it. But the camp's report for 1964 says that in one section alone the staff came from six countries, and it mentions every one of those places.[^13] Three were English students who flew over on a chartered plane, worked for nine weeks at camp, and then went off to see the rest of the continent.
-
-They would have had to learn what the Suez was, like everybody else.
 
 ## Related Articles
 

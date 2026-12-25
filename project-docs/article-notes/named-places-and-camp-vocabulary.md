@@ -97,3 +97,7 @@ None of this dates the practice, and the Pathfinder paddle carries no year at al
 #### Research Notes
 
 <!-- p_296. Every place-name and code here comes from a photograph this project has held for years; nothing was researched outward. The "Wolf" section is kept as a correction rather than quietly rewritten because the mistake is instructive: an unfamiliar word in a list of familiar job titles read as another job title, when two boards already transcribed in the same audit showed programme names being credited the same way. -->
+
+## Review, 2026-12-25
+
+- Cut the statement that the Ashuapmushuan is the farthest place on any plaque, which nothing supports, and a throwaway last line.

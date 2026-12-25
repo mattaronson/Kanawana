@@ -324,3 +324,10 @@ same relation on the 1928, 1941 and 1962 plates.
 Searches run and null: "Pathfinder" within 60 characters of cabin/lodge/house/club, zero matches across
 1,020 cached texts; "Charlton Lodge", zero outside the photograph; "Log Club House", two matches, both the
 1898 Lake St. Joseph building; McMorris thesis, zero for lookout, Charlton, or farmhouse. -->
+
+## Review, 2026-12-25
+
+- On the 2025 map the Lookout (F18) stands in the LIT area, beside the Pathfinders, not in the Pathfinder section.
+- The invitation "for fun, games and stuff" had been left to the 1952 footnote. It now has its own, to *The Green Triangle* of 27 June 1940.
+- Cut the closing paragraph, which repeated the opening and joined up things no source joins.
+- That the Lookout is the Senior Log Cabin of 1923 is still an inference (f_5844), and the article says so.

@@ -24,7 +24,7 @@ By the summer of 1922 the camp had a hospital, a dining pavilion and a second pa
 
 ## Cabins for the youngest
 
-Until 1936 everyone slept in tents. That year the smallest boys, those under twelve, got cabins, with bunks for seven boys and a counsellor and screens on the windows. They cost $1,250.[^6]
+Until 1936 the campers all slept in tents. That year the smallest boys, those under twelve, got cabins, with bunks for seven boys and a counsellor and screens on the windows. They cost $1,250.[^6]
 
 The big building season was in the middle of the war. In the fall of 1942 the camp board got permission from the government's construction controller to put up seven open-sided cabins for the Juniors and fourteen tent platforms for the older boys. Ross Wiggs supervised the design, and E. C. Page was the contractor.[^7]
 
@@ -58,7 +58,7 @@ The fifties were busy. The camp got an administration building in 1954 and a foo
 
 ## The hospital
 
-A doctor has been part of the camp since at least 1919.[^18] The hospital of 1922 promised "comfortable quarters should any boy become ill," and an old photograph shows the line for the nurse.[^19]
+A doctor has been part of the camp since at least 1919.[^18] The brochure of 1922 said that the new hospital "assures comfortable quarters for any slight cases of illness," and an old photograph shows the line for the nurse.[^19]
 
 ![The line at the infirmary](../../assets/images/historical/concordia-1940-1960-triage.jpg)
 *Outside the infirmary, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
@@ -112,7 +112,7 @@ There was one loss. Early in the morning of May 16, 2023, the superintendent's h
 ## Sources
 
 [^1]: "Kamp Kanawana History," read at a staff training course, 6 June 1951. <!-- src_ia_kanawana_history_1951 -->
-[^2]: Kamp Kanawana brochure, 1923. <!-- src_brochure_1923 -->
+[^2]: Kamp Kanawana brochures, 1922 and 1923. <!-- src_brochure_1922 src_brochure_1923 -->
 [^3]: Canadian Centre for Architecture, Ross & Macdonald fonds, fourteen drawings, 1913-1921. <!-- f_1530 src_cca_ross_macdonald_kanawana -->
 [^4]: Kamp Kanawana brochures, 1922 and 1923. <!-- src_brochure_1922 src_brochure_1923 -->
 [^5]: "Kamp Kanawana History," 1951. A list made in 1988 dates the Lodge to the 1880s, which would make it older than the camp. <!-- f_2120 src_ia_kanawana_history_1951 src_ia_kanawana_place_to_grow_1988 -->

@@ -257,3 +257,9 @@ The "1970s photograph" showing a standing totem pole is McMorris's thesis Figure
 ##### R3 Verification Notes
 
 Council Ring existence confirmed by 1935 History (independent of McMorris). Construction date (1922), totem pole addition (1927), and 1929 rebuild for 325 seats are single-sourced from McMorris citing P145 season reports and annual reports. These are primary archival sources but filtered through a single scholarly pathway.
+
+## Review, 2026-12-25
+
+- The 1927-28 complaint about the food: the paper names Harris and Turfus and does not say they were campers. Now "two of those present."
+- Removed from the footnote on the 1935 council the statement that the 1935 history calls the Council of the Tribes an "introduction." The history says only that the season "speaks well for their introduction again next year."
+- Not checked against a cached text: Seton's own wording and the oral-history items, which rest on the KB facts.

@@ -5,7 +5,7 @@
 
 ## Overview
 
-On Thursday, 16 July 1959, five teenagers from Kanawana and their leader broke camp on Camatose Lake, in northern Quebec, "and dug our paddles to the water for the first time." By nightfall they had lost their way, been set right by some fishermen from Pennsylvania, fought through a log jam a mile long, and seen three moose. One of them had also lost a moccasin.
+On Thursday, 16 July 1959, five teenagers from Kanawana and their leader broke camp on Camatose Lake, in northern Quebec, "and dug our paddles to the water for the first time." By nightfall they had lost their way, been set right by some fishermen from Pennsylvania, fought through a log jam a mile long, and seen two moose and a deer. One of them had also lost a moccasin.
 
 They were Outfit 3 of the Voyageurs. There were six outfits that summer, with thirty boys aged 14 to 17, and they were the start of [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]].[^1]
 
@@ -16,7 +16,7 @@ They were Outfit 3 of the Voyageurs. There were six outfits that summer, with th
 
 "By the time a lad has had five or six years of organized camp program, he feels he has 'had the course,'" the Montreal YMCA explained. It wanted to offer something to "a boy who stands shorn of childish pursuits yet unprepared and unaccepted in the adult world." It had to be hard, and it had to be an adventure.[^2]
 
-La Vérendrye Park had both. It was thousands of square miles of bush and lakes, 300 miles north of Montreal. Apart from some Algonquin camps, a few Hudson's Bay posts, the lumber camps and the fire rangers, there was nobody there.
+La Vérendrye Park had both. It was thousands of square miles of bush and lakes, 300 miles north of Montreal. Apart from some Algonquin camps, a few Hudson's Bay posts, the lumber camps and the fire rangers, the YMCA said, there was no sign of civilization.
 
 The YMCA settled on six trips, of three weeks each, with five boys and a leader on every one. The camp itself did not call them Voyageurs yet. That summer's report speaks of the "Older Boys Camp," or OBC for short.[^3]
 
@@ -46,7 +46,7 @@ On Tuesday they "saw four 'meese'" in the morning, and by night the count was ni
 
 On Wednesday they "rose early to pleasant sound of millions of mosquitos." They did a portage of four miles and then another through bush and fallen logs, and came out on Lake Camashigama, where they were greeted by "a welcoming committee of 10,000 gulls who staged a protest demonstration against our arrival." There was a long, beautiful beach. They "swam for hours, ate, and swam again."
 
-It was not all beaches. On Friday they crossed the same lake in a storm, and Dave's canoe went under at the bow every time it plunged into a wave. At the far end a fire ranger gave them tea in a log cabin, which "seemed luxurious," and took them up the tower, a hundred feet high. On Saturday the rapids "were rough! We cracked the ribs of Dave's canoe and tore a hole in the canvas." They mended it and went on.
+It was not all beaches. On Friday they crossed the same lake in a storm, and Dave's canoe went under at the bow every time it plunged into a wave. Farther on, past a portage, a fire ranger gave them tea in a log cabin, which "seemed luxurious," and took them up the tower, a hundred feet high. On Saturday the rapids "were rough! We cracked the ribs of Dave's canoe and tore a hole in the canvas." They mended it and went on.
 
 On Sunday, 26 July, they ran into Pete's group at a beach. "We swapped stories and also took a lot of food from them, who had an excessive amount of goodies."
 
@@ -54,9 +54,9 @@ On Sunday, 26 July, they ran into Pete's group at a beach. "We swapped stories a
 
 The other crews had their own adventures. Outfit 1, with Jack Organ, had pizza from the reflector oven. One evening they looked up to find two large owls above the tent, "which gave us all an eerie few moments until identified." When their trip was over they were "in good spirits, but a little sad to leave."
 
-Outfit 4 went out in August, when it rained nearly every night. One sunnier afternoon they crossed the lake for blueberries. "About 10 quarts were picked, and about 5 quarts eaten, before the remains were made into blueberry jam." There were raisin bread and chocolate pie, too.
+Outfit 4 went out in August, when it rained nearly every night. One Sunday afternoon they crossed the lake for blueberries. "About 10 quarts were picked, and about 5 quarts eaten, before the remains were made into blueberry jam." There were raisin bread and chocolate pie, too.
 
-Their best friend in the north was a forest ranger named Emile, at Lac Bouchette. Emile let them climb the tower, showed one of them how to portage properly, and "enjoyed the antics of the fellows." On his last evening at their fire he taught them a few words of Algonquin.
+At Lac Bouchette they made friends with a forest ranger named Emile. Emile let them climb the tower, showed one of them how to portage properly, and "enjoyed the antics of the fellows." On his last evening at their fire he taught them a few words of Algonquin.
 
 Around another fire, one night in August, the crew "discussed future prospects of this Older Boys Camp, camp's purpose, and ended up in a vigorous discussion of religions."[^4]
 
