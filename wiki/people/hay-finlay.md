@@ -50,13 +50,13 @@ Nothing is known of Finlay after that, not even when the partnership at Camp Nom
 
 ## Related Articles
 
-- [[people/staff-1920s|The Staff of the 1920s]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[history/interwar-era|The Interwar Era]]
+- [[people/staff-1920s|On Staff in the 1920s]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
-- [[connections/related-camps/points-of-contact|Points of Contact]]
+- [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and Other Camps]]
 
 ## Sources
 

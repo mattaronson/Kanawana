@@ -37,11 +37,11 @@ No goats are required.
 
 ## Related Articles
 
-- [[traditions/programs-activities|Programs and Activities]]
+- [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[people/julien-tasse|Julien Tassé]]
 - [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
-- [[traditions/environmental-history|Environmental Education and Stewardship]]
+- [[traditions/environmental-history|Nature and the Environment at Kanawana]]
 
 ## Sources
 

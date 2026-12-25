@@ -49,16 +49,16 @@ At the South Shore YMCA he looked after Camp Burgess and Hayward and the day cam
 
 ## Related Articles
 
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
-- [[history/centennial-1994|The Centennial of 1994]]
+- [[history/centennial-1994|Kanawana Turns a Hundred: The 1994 Centennial]]
 - [[people/kanawana-committee|The Kanawana Committee]]
 - [[people/joanna-hoad|Joanna Hoad]]
-- [[traditions/cit-lit-program|The CIT Program]]
+- [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 - [[traditions/pip-alumni-award|The Pip Award]]
-- [[traditions/acid-rain|Acid Rain]]
+- [[traditions/acid-rain|The Stranger with the Chainsaw: Acid Rain and Kanawana]]
 - [[site/council-ring|The Council Ring]]
-- [[documents/kanawana-t-shirts-and-camp-art|Kanawana T-Shirts and Camp Art]]
+- [[documents/kanawana-t-shirts-and-camp-art|T-Shirts and Camp Art]]
 
 ## Sources
 

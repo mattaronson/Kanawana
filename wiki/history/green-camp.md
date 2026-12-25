@@ -55,12 +55,12 @@ The summer campers changed as well. In 2004 about four in every hundred had help
 
 - [[traditions/environmental-history|Nature and the Environment at Kanawana]]
 - [[site/kanawana-buildings|The Buildings of Kanawana]]
-- [[history/modern-era|The Modern Era]]
-- [[history/camperships|Camperships]]
-- [[traditions/groups-at-kanawana|Groups at Kanawana]]
+- [[history/modern-era|The Modern Era (1995-Present)]]
+- [[history/camperships|Camperships: Helping Families Pay for Camp]]
+- [[traditions/groups-at-kanawana|Visiting Groups at Kanawana]]
 - [[traditions/winter-programming|Winter at Kanawana]]
 - [[people/sean-day|Sean Day]]
-- [[meta/attendance-series|The Attendance Series]]
+- [[meta/attendance-series|How Many Came to Camp]]
 
 ## Sources
 

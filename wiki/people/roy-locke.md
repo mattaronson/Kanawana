@@ -54,13 +54,13 @@ He died on 19 September 1991, aged 71.[^2] The next spring the YMCA's foundation
 - [[people/rh-hanagan|R. H. Hanagan]]
 - [[people/james-h-turner|James H. Turner]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[history/postwar-gap|The Postwar Years]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[history/postwar-gap|The Postwar Years (1947-1969)]]
 - [[site/kanawana-buildings|The Buildings of Kanawana]]
 - [[site/camp-perrot|Camp Perrot]]
 - [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
-- [[connections/institutional-lineage/mary-edgar|Mary Edgar]]
+- [[connections/institutional-lineage/mary-edgar|Mary S. Edgar]]
 - [[connections/related-camps/camp-lighthall|Camp Lighthall]]
 
 ## Sources

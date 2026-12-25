@@ -81,7 +81,7 @@ Something of Oolahwan is still there. The original building of 1917 has become a
 - [[connections/related-camps/camp-ouareau|Camp Ouareau]]
 - [[connections/related-camps/camp-lighthall|Camp Lighthall]]
 - [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
-- [[history/girls-at-a-boys-camp|Girls at a Boys' Camp]]
+- [[history/girls-at-a-boys-camp|Girls at a Boys' Camp (1923-1967)]]
 - [[traditions/swimming-at-kanawana|Swimming at Kanawana]]
 - [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 - [[people/maureen-mcbride|Maureen McBride]]

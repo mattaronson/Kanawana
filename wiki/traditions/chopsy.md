@@ -94,7 +94,7 @@ Chopsy's is still on the camp map of 2025.[^16] On the board of 2006 the sun is 
 - [[people/matt-aronson|Matt Aronson]]
 - [[site/dining-hall|The Dining Hall]]
 - [[traditions/section-names|Section Names at Kanawana]]
-- [[traditions/plaque-culture|Plaques at Kanawana]]
+- [[traditions/plaque-culture|What the Plaques Say]]
 
 ## Sources
 

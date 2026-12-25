@@ -46,7 +46,7 @@ If he was the same man, he had been well prepared for sleeping in wet tents.
 - [[people/staff-1920s|On Staff in the 1920s]]
 - [[people/w-j-holliday|W. J. Holliday]]
 - [[documents/green-triangle|The Green Triangle]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana]]
+- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1923)]]
 
 ## Sources
 

@@ -79,14 +79,14 @@ The association now counts nine centres and more than 120,000 people a year.[^1]
 
 ## Related Articles
 
-- [[history/founding-1894|The Founding of Camp Kanawana]]
+- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
 - [[people/da-budge|D. A. Budge]]
 - [[people/harold-cross|Harold C. Cross]]
 - [[people/kanawana-committee|The Kanawana Committee]]
 - [[people/local-advisory-committee|The Local Advisory Committee]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[connections/institutional-lineage/association-founding-dates|When Were the Camping Associations Founded?]]
 - [[connections/related-camps/camp-weredale|Camp Weredale]]
 - [[people/notable-alumni/stuart-mclean|Stuart McLean]]

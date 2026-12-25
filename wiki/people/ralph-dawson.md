@@ -35,7 +35,7 @@ One small thing from it is known. Dawson said that the meaning of the word Kanaw
 ## Related Articles
 
 - [[site/otoreke-early-years|The Island Camp on Lake Saint-Joseph (1894-1909)]]
-- [[history/interwar-era|Kanawana Between the Wars]]
+- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
 - [[people/rl-charlton|R. L. Charlton]]
 - [[people/cushing-family|The Cushing Family]]
 - [[people/directors-index|Who Ran Kanawana]]

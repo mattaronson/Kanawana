@@ -99,7 +99,7 @@ Closer to home, the camps of the province met through [[connections/institutiona
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[site/camp-perrot|Camp Perrot]]
 - [[site/camp-becsies|Camp Becsies]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
 
 ## Sources

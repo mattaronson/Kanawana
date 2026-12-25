@@ -86,10 +86,7 @@ DERIVED = [
   r'\*\*([\d,]+) people can be traced from a junior position', _progressions,
   'documented junior-to-staff progressions'),
  ('wiki/meta/plaque-audit.md',
-  r'all ([\d,]+) images \[src_', lambda: len(AUDIT), 'images in the audit'),
- ('wiki/meta/plaque-audit.md',
-  r'\*\*(\d+)\*\* \|\s*\n\| Fact complete', lambda: sum(1 for r in AUDIT if r['verdict'] == 'PARTIAL'),
-  'PARTIAL verdicts'),
+  r'photographs of ([\d,]+) of them were read', lambda: len(AUDIT), 'images in the audit'),
 ]
 
 # --- SPAN rule ---------------------------------------------------------------

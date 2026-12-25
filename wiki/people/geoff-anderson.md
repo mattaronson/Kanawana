@@ -50,16 +50,16 @@ The alumni still had Anderson on their list in 1993, though they spelled the nam
 
 ## Related Articles
 
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[people/james-h-turner|James H. Turner]]
 - [[people/ross-bannerman|Ross Bannerman]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
-- [[history/postwar-gap|The Postwar Years]]
+- [[history/postwar-gap|The Postwar Years (1947-1969)]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
-- [[history/founding-1894|The Founding]]
+- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
 - [[traditions/french-language-camping|French at Kanawana]]
-- [[traditions/cit-lit-program|Counsellors in Training]]
-- [[traditions/horses-and-farm-animals|Horses and Farm Animals]]
+- [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
+- [[traditions/horses-and-farm-animals|Horses and Farm Animals at Kanawana]]
 
 ## Sources
 

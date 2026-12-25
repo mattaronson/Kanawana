@@ -87,14 +87,14 @@ Kanawana's own directors left no such confessions. All that survives is the word
 - [[traditions/chopsy|The Legend of Chopsy]]
 - [[connections/institutional-lineage/camp-storytelling|How Camps Make Their Legends]]
 - [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]
-- [[history/founding-1894|The Founding of Camp Kanawana]]
+- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
 - [[site/places-and-locations|Places and Names at Kanawana]]
 - [[site/indigenous-names-and-land|Indigenous Names and the Land]]
 - [[site/council-ring|The Council Ring]]
 - [[documents/green-triangle|The Green Triangle]]
 - [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]
-- [[traditions/fires-of-friendship|The Fires of Friendship]]
-- [[traditions/traditions-and-culture|Traditions and Culture]]
+- [[traditions/fires-of-friendship|Fires of Friendship]]
+- [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 
 ## Sources
 

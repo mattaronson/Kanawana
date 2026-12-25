@@ -112,8 +112,8 @@ Nancy Sawyer, who had helped with the hikes and trips in 1977, was assistant dir
 - [[people/derek-walsh|Derek Walsh]]
 - [[people/julien-tasse|Julien Tassé]]
 - [[people/section-directors|The Section Directors]]
-- [[people/multi-year-index|Named People Across Multiple Years]]
-- [[history/between-centennials|Between Centennials]]
+- [[people/multi-year-index|The Names That Come Back]]
+- [[history/between-centennials|Between Centennials: Kanawana from 1968 to 1979]]
 - [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 
 ## Sources

@@ -77,13 +77,13 @@ Even the date of 1894 has not always been the camp's own answer. For much of its
 
 - [[connections/related-camps/early-ymca-camps|Canada's Early YMCA Camps]]
 - [[history/kanawana-birthdays|Kanawana's Two Birthdays]]
-- [[history/before-1894|Before Kanawana: The Road to the First Camp]]
-- [[history/founding-1894|The Founding of Camp Kanawana]]
-- [[history/timeline-overview|Timeline: Camp Kanawana Decade by Decade]]
+- [[history/before-1894|Before Kanawana: The Road to the First Camp (1873-1893)]]
+- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/timeline-overview|Kanawana Year by Year]]
 - [[people/t-duncan-patton|T. Duncan Patton]]
 - [[site/camp-otoreke|Camp Otoreke]]
-- [[meta/attendance-series|Attendance, 1894-2023]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
+- [[meta/attendance-series|How Many Came to Camp]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
 - [[site/kanawana-post-office|The Kanawana Post Office]]
 

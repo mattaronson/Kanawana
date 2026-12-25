@@ -42,9 +42,9 @@ He came home to one more job, as Secretary for Christian Emphasis, and retired i
 
 ## Related Articles
 
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana]]
+- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1923)]]
 - [[people/directors-index|Who Ran Kanawana]]
-- [[site/otoreke-between-the-wars|Otoreke Between the Wars]]
+- [[site/otoreke-between-the-wars|Otoreke Between the Wars (1910-1945)]]
 - [[people/geoffrey-guiton|Geoffrey Guiton]]
 - [[people/da-budge|D. A. Budge]]
 - [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]

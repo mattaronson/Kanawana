@@ -62,7 +62,7 @@ The summer of 1971 was Turner's last as director. Why he left, and where he went
 
 ## Related Articles
 
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[people/roy-locke|Roy D. Locke]]
 - [[people/geoff-anderson|Geoff Anderson]]

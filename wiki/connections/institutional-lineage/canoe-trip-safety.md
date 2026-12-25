@@ -73,8 +73,8 @@ Today the parents of a Kanawana tripper are told before the summer who would fly
 
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[site/voyageurs-later-years|The Later Voyageurs (1970-1988)]]
-- [[traditions/environmental-history|Environmental Education and Stewardship]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
+- [[traditions/environmental-history|Nature and the Environment at Kanawana]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
 - [[history/kanawana-today|Kanawana Today]]
 

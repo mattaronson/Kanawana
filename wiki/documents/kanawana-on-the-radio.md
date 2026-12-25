@@ -68,7 +68,7 @@ Later still came *The Vinyl Cafe*. In July 2005 [[people/notable-alumni/stuart-m
 - [[documents/kanawana-in-media|Kanawana in Film, Print and Art]]
 - [[documents/selling-kanawana|How Kanawana Found Its Campers]]
 - [[traditions/camp-songs-cheers|Camp Songs]]
-- [[traditions/music-between-the-wars|Music Between the Wars]]
+- [[traditions/music-between-the-wars|Music at Camp Between the Wars]]
 - [[people/greig-macdiarmid|Greig Macdiarmid]]
 - [[people/howie-langille|Howie Langille]]
 - [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]

@@ -50,9 +50,9 @@ So on Saturday, 8 August 2015, he went back to Saint-Sauveur.[^11] He was 72. Th
 
 - [[traditions/pip-alumni-award|The Pip Award]]
 - [[people/notable-alumni/stuart-mclean|Stuart McLean]]
-- [[history/postwar-gap|The Postwar Years]]
+- [[history/postwar-gap|The Postwar Years (1947-1969)]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 
 ## Sources
 

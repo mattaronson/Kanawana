@@ -69,7 +69,7 @@ A camper who comes to Kanawana for two weeks still spends a night on Lake Wilson
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 - [[site/voyageurs-1959|The First Voyageurs (1959)]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
-- [[history/founding-1894|The Founding of Camp Kanawana]]
+- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
 
 ## Sources
 

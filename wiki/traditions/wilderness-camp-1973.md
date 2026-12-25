@@ -62,7 +62,7 @@ The list is a small record of a good week. It is set apart because it grades boy
 
 ## Related Articles
 
-- [[traditions/programs-activities|Programs and Activities]]
+- [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]

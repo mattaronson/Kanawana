@@ -90,7 +90,7 @@ Those who managed it were knighted in a secret ceremony and kept their titles fo
 - [[traditions/order-of-owens|The Order of Owens]]
 - [[traditions/pip-alumni-award|The Pip Award]]
 - [[traditions/lv-games|The L&V Games]]
-- [[traditions/programs-activities|Programs and Activities]]
+- [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[documents/green-triangle|The Green Triangle]]
 - [[site/council-ring|The Council Ring]]
 - [[traditions/swimming-at-kanawana|Swimming at Kanawana]]

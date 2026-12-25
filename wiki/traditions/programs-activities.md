@@ -97,8 +97,8 @@ And some of the best things are on no list. "Creatives" are activities that coun
 
 - [[traditions/a-day-at-camp|A Day at Camp]]
 - [[traditions/swimming-at-kanawana|Swimming at Kanawana]]
-- [[traditions/values-for-living|Values for Living]]
-- [[traditions/horses-and-farm-animals|Horses and Farm Animals]]
+- [[traditions/values-for-living|Values for Living: The Tent Group in the 1950s]]
+- [[traditions/horses-and-farm-animals|Horses and Farm Animals at Kanawana]]
 - [[traditions/wilderness-camp-1973|Wilderness Camp, 1973]]
 - [[traditions/groups-at-kanawana|Visiting Groups at Kanawana]]
 - [[traditions/section-names|Section Names at Kanawana]]
@@ -107,10 +107,10 @@ And some of the best things are on no list. "Creatives" are activities that coun
 - [[traditions/lv-games|The L&V Games]]
 - [[traditions/winter-programming|Winter at Kanawana]]
 - [[traditions/french-language-camping|French at Kanawana]]
-- [[traditions/environmental-history|Environmental Education and Stewardship]]
+- [[traditions/environmental-history|Nature and the Environment at Kanawana]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[site/council-ring|The Council Ring]]
-- [[history/project-noosphere|Project Noosphere (1971)]]
+- [[history/project-noosphere|Project Noosphere: The Summer Kanawana Became the World (1971)]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
 

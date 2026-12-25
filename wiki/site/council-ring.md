@@ -85,11 +85,11 @@ The title of "Chief" for the on-site director, a leftover from the days of the p
 
 - [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" at Canadian Camps]]
 - [[site/indigenous-names-and-land|Indigenous Names and the Land]]
-- [[traditions/traditions-and-culture|Traditions and Culture]]
+- [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[traditions/fires-of-friendship|Fires of Friendship]]
 - [[traditions/lv-games|The L&V Games]]
 - [[traditions/myths-and-legends|Kanawana Myths and Legends]]
-- [[site/places-and-locations|Places and Locations]]
+- [[site/places-and-locations|Places and Names at Kanawana]]
 - [[people/harold-cross|Harold C. Cross]]
 
 ## Sources

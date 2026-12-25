@@ -76,7 +76,7 @@ The money for the national office gave out soon afterwards, and the magazine sto
 - [[connections/institutional-lineage/wallace-forgie|Wallace Forgie, the Commodore]]
 - [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and Other Camps]]
 - [[people/cushing-family|The Cushing Family]]
-- [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 
 ## Sources
 

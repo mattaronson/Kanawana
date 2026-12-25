@@ -67,9 +67,9 @@ Cross retired at the end of February 1953, "after 41 years of loyal and devoted 
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/staff-1920s|On Staff in the 1920s]]
 - [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]
-- [[history/interwar-era|Kanawana Between the Wars]]
+- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
 - [[site/council-ring|The Council Ring]]
-- [[site/otoreke-ski-lodge|The Ski Lodge at Otoreke]]
+- [[site/otoreke-ski-lodge|The Otoreke Ski Lodge]]
 - [[connections/institutional-lineage/ymca-quebec-history|The Montreal YMCA, Kanawana's Parent]]
 
 ## Sources

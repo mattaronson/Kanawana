@@ -89,8 +89,8 @@ Langille had worked at Kanawana too, and by 1941 he was its Camp Chief. That was
 - [[people/geoffrey-guiton|Geoffrey Guiton]]
 - [[people/nelson-mcewen|Nelson McEwen]]
 - [[people/section-directors|The Section Directors]]
-- [[history/before-1894|Before Kanawana: The Road to the First Camp]]
-- [[history/wartime-kanawana|Kanawana in Wartime]]
+- [[history/before-1894|Before Kanawana: The Road to the First Camp (1873-1893)]]
+- [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
 
 ## Sources
 

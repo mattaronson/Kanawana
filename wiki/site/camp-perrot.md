@@ -80,7 +80,7 @@ By the next summer the day campers had moved in. [[site/camp-perrot-later-years|
 
 ## Related Articles
 
-- [[site/camp-perrot-summers|Summers at Camp Perrot (1944-1959)]]
+- [[site/camp-perrot-summers|Summers at Camp Perrot]]
 - [[site/camp-perrot-girls-camp|The Girls' Camp at Perrot]]
 - [[site/camp-perrot-later-years|Camp Perrot's Second Life (1960-1982)]]
 - [[site/camp-dorval|Camp Dorval]]
@@ -88,8 +88,8 @@ By the next summer the day campers had moved in. [[site/camp-perrot-later-years|
 - [[site/camp-becsies|Camp Becsies]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[people/rh-hanagan|R. H. Hanagan]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
 - [[connections/institutional-lineage/ymca-quebec-history|The Montreal YMCA, Kanawana's Parent]]
 

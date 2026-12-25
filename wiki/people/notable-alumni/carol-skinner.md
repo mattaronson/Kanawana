@@ -41,9 +41,9 @@ Carol Skinner died on the last weekend of January 2021.[^6] "Carol," the ALS Soc
 ## Related Articles
 
 - [[traditions/pip-alumni-award|The Pip Award]]
-- [[traditions/motto-and-spelling|The Motto and the Spelling]]
+- [[traditions/motto-and-spelling|Non Nobis Solum and the K in Kamp]]
 - [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and Other Camps]]
-- [[history/centennial-1994|The 1994 Centennial]]
+- [[history/centennial-1994|Kanawana Turns a Hundred: The 1994 Centennial]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
 
 ## Sources

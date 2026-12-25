@@ -57,10 +57,10 @@ Ross Seaman died on 23 October 1987, at 66. Concordia's magazine called him a "c
 ## Related Articles
 
 - [[people/ross-seaman-fund|The A. Ross Seaman Fund and Cup]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[people/hedley-dimock|Hedley Dimock and the Kanawana Counsellors]]
-- [[people/murray-shantz|Murray Shantz]]
+- [[people/murray-shantz|Murray B. Shantz]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 
 ## Sources

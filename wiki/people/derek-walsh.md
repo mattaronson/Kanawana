@@ -67,18 +67,18 @@ He had one more turn at Kanawana. In 1989, ten years after he resigned, the YMCA
 
 ## Related Articles
 
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[people/leo-robitaille|Leo J. Robitaille]]
 - [[people/dave-twynam|Dave Twynam]]
 - [[people/staff-of-1977|The Staff of 1977]]
 - [[people/notable-alumni/stuart-mclean|Stuart McLean]]
-- [[history/between-centennials|Between Centennials]]
+- [[history/between-centennials|Between Centennials: Kanawana from 1968 to 1979]]
 - [[traditions/wilderness-camp-1973|Wilderness Camp, 1973]]
 - [[documents/selling-kanawana|How Kanawana Found Its Campers]]
 - [[people/kanawana-committee|The Kanawana Committee]]
 - [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 
 ## Sources
 

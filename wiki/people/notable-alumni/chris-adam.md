@@ -41,7 +41,7 @@ He had helped to make both halves of that sentence true.
 - [[traditions/environmental-history|Nature and the Environment at Kanawana]]
 - [[traditions/pip-alumni-award|The Pip Award]]
 - [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
-- [[history/green-camp|The Green Camp]]
+- [[history/green-camp|Quebec's First Green Camp]]
 - [[people/kanawana-committee|The Kanawana Committee]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
 

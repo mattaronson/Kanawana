@@ -29,12 +29,12 @@ In the summer of 2002 the YMCA started up the camp's advisory council again, and
 
 ## Related Articles
 
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[people/local-advisory-committee|The Local Advisory Committee]]
 - [[people/joanna-hoad|Joanna Hoad]]
 - [[people/gary-white|Gary White]]
 - [[people/david-leduc|David Leduc]]
-- [[history/modern-era|The Modern Era]]
+- [[history/modern-era|The Modern Era (1995-Present)]]
 
 ## Sources
 

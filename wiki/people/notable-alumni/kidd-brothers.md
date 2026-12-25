@@ -59,10 +59,10 @@ John died in the early 1960s.[^14] Roby lived until 1982. A long book was writte
 
 ## Related Articles
 
-- [[history/interwar-era|Between the Wars]]
-- [[history/wartime-kanawana|Kanawana in Wartime]]
+- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
+- [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
 - [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]
-- [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries]]
+- [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]
 - [[people/howie-langille|Howie Langille]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]

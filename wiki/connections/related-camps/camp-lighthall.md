@@ -72,11 +72,11 @@ The directory of January 1976 is the last sign of Camp Lighthall. When it closed
 
 ## Related Articles
 
-- [[history/girls-at-a-boys-camp|Girls at a Boys' Camp]]
+- [[history/girls-at-a-boys-camp|Girls at a Boys' Camp (1923-1967)]]
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]
 - [[connections/related-camps/camp-weredale|Camp Weredale]]
-- [[connections/related-camps/quebec-camp-landscape|The Quebec Camp Landscape]]
-- [[people/a-ross-seaman|Ross Seaman]]
+- [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
+- [[people/a-ross-seaman|A. Ross Seaman]]
 
 ## Sources
 

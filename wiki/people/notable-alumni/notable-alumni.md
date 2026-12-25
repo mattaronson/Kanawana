@@ -55,7 +55,7 @@ There must be many more. Boys, and later girls, have been going to Kanawana sinc
 ## Related Articles
 
 - [[traditions/pip-alumni-award|The Pip Award]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 

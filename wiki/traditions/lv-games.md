@@ -74,13 +74,13 @@ The Games now last three days instead of a week.[^16] The axe and the paddle are
 - [[traditions/lv-games-trophy|The L&V Trophy]]
 - [[traditions/cheers-and-yells|Cheers and Yells]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
-- [[traditions/programs-activities|Programs and Activities]]
-- [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
+- [[traditions/programs-activities|Programs and Activities at Kanawana]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[site/council-ring|The Council Ring]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[connections/related-camps/camp-pine-crest|Camp Pine Crest]]
 - [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and Other Camps]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 
 ## Sources
 

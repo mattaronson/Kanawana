@@ -96,12 +96,12 @@ The habit continued. In the spring of 1981 the campers' reunion was set for 2 Ma
 - [[traditions/plaque-culture|What the Plaques Say]]
 - [[site/council-ring|The Council Ring]]
 - [[traditions/lv-games|The L&V Games]]
-- [[traditions/camp-songs-cheers|Camp Songs and Cheers]]
+- [[traditions/camp-songs-cheers|Camp Songs]]
 - [[traditions/myths-and-legends|Kanawana Myths and Legends]]
-- [[traditions/programs-activities|Programs and Activities]]
-- [[traditions/section-names|Section Names and Age Groups]]
-- [[people/directors-index|Directors of Camp Kanawana]]
-- [[history/centennial-1967|The 1967 Centennial and Kanawana]]
+- [[traditions/programs-activities|Programs and Activities at Kanawana]]
+- [[traditions/section-names|Section Names at Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[history/centennial-1967|Paddling to Ottawa: Kanawana in Canada's Centennial Year (1967)]]
 - [[site/kanawana-post-office|The Kanawana Post Office]]
 
 ## Sources

@@ -55,12 +55,12 @@ Edgar Smee died in Ottawa on 7 February 2002, aged 89.[^14] His friends met to r
 ## Related Articles
 
 - [[people/rh-hanagan|R. H. Hanagan]]
-- [[people/section-directors|Section Directors]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/section-directors|The Section Directors]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[site/council-ring|The Council Ring]]
-- [[history/wartime-kanawana|Kanawana in Wartime]]
+- [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
 - [[traditions/section-names|Section Names at Kanawana]]
-- [[traditions/environmental-history|Environmental Education and Stewardship]]
+- [[traditions/environmental-history|Nature and the Environment at Kanawana]]
 
 ## Sources
 

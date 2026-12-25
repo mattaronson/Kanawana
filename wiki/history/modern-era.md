@@ -85,11 +85,11 @@ The YMCA itself had a hard 2025. It lost a major source of income early in the y
 - [[history/kanawana-today|Kanawana Today]]
 - [[history/camperships|Camperships: Helping Families Pay for Camp]]
 - [[people/local-advisory-committee|The Local Advisory Committee]]
-- [[history/centennial-1994|The 1994 Centennial]]
-- [[history/between-centennials|Between Centennials]]
-- [[traditions/environmental-history|Environmental Education and Stewardship at Kanawana]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[history/timeline-overview|Timeline: Camp Kanawana Decade by Decade]]
+- [[history/centennial-1994|Kanawana Turns a Hundred: The 1994 Centennial]]
+- [[history/between-centennials|Between Centennials: Kanawana from 1968 to 1979]]
+- [[traditions/environmental-history|Nature and the Environment at Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[history/timeline-overview|Kanawana Year by Year]]
 
 ## Sources
 

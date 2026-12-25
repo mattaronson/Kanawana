@@ -17,9 +17,9 @@ The camp's website went on giving Garcia as a person to call, as "Chef de Camp" 
 
 ## Related Articles
 
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[history/green-camp|Quebec's First Green Camp]]
-- [[history/modern-era|The Modern Era]]
+- [[history/modern-era|The Modern Era (1995-Present)]]
 - [[people/sean-day|Sean Day]]
 - [[people/francois-dauphin|François Dauphin]]
 - [[people/david-leduc|David Leduc]]

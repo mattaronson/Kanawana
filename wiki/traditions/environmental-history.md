@@ -78,14 +78,14 @@ The rest of the camping world was changing its habits too. [[connections/institu
 - [[history/green-camp|Quebec's First Green Camp]]
 - [[connections/institutional-lineage/no-trace-camping|How the Camps Learned to Leave No Trace]]
 - [[traditions/acid-rain|The Stranger with the Chainsaw: Acid Rain and Kanawana]]
-- [[site/kanawana-land|The Land at Kanawana]]
+- [[site/kanawana-land|How Kanawana Got Its Land]]
 - [[site/the-kanawana-site|The Kanawana Site]]
-- [[traditions/wilderness-camp-1973|The Wilderness Camp of 1973]]
-- [[traditions/groups-at-kanawana|Groups at Kanawana]]
+- [[traditions/wilderness-camp-1973|Wilderness Camp, 1973]]
+- [[traditions/groups-at-kanawana|Visiting Groups at Kanawana]]
 - [[traditions/winter-programming|Winter at Kanawana]]
 - [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
-- [[history/timeline-overview|Timeline Overview]]
+- [[history/timeline-overview|Kanawana Year by Year]]
 
 ## Sources
 

@@ -69,7 +69,7 @@ For all this counting, nobody was sure how many children the camp could hold. "I
 - [[history/postwar-gap|The Postwar Years (1947-1969)]]
 - [[history/between-centennials|Between Centennials: Kanawana from 1968 to 1979]]
 - [[history/camperships|Camperships: Helping Families Pay for Camp]]
-- [[traditions/section-names|Section Names]]
+- [[traditions/section-names|Section Names at Kanawana]]
 
 ## Sources
 

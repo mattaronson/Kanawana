@@ -25,9 +25,9 @@ The staff board of 2002 is a wavy piece of wood crowded with names in four colum
 
 ## Related Articles
 
-- [[traditions/cit-lit-program|The CIT and LIT Program]]
-- [[traditions/plaque-culture|Plaque Culture at Kanawana]]
-- [[people/multi-year-index|Named People Across Multiple Years]]
+- [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
+- [[traditions/plaque-culture|What the Plaques Say]]
+- [[people/multi-year-index|The Names That Come Back]]
 - [[people/local-advisory-committee|The Local Advisory Committee]]
 - [[people/matt-aronson|Matt Aronson]]
 

@@ -58,12 +58,12 @@ There was one more thing to do for the camp. That October the Y announced Kanawa
 
 ## Related Articles
 
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[people/james-h-turner|James H. Turner]]
 - [[people/ross-bannerman|Ross Bannerman]]
 - [[people/julien-tasse|Julien Tassé]]
-- [[traditions/cit-lit-program|Counsellors in Training]]
+- [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 - [[traditions/wilderness-camp-1973|Wilderness Camp, 1973]]
 - [[traditions/winter-programming|Winter at Kanawana]]
 

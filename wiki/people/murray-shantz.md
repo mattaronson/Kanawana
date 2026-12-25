@@ -42,12 +42,12 @@ The camp did not forget him. When its alumni made a list of old friends for thei
 
 - [[people/roy-locke|Roy D. Locke]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[history/postwar-gap|The Postwar Years]]
-- [[traditions/values-for-living|Values for Living]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[history/postwar-gap|The Postwar Years (1947-1969)]]
+- [[traditions/values-for-living|Values for Living: The Tent Group in the 1950s]]
 - [[site/camp-perrot|Camp Perrot]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
-- [[connections/institutional-lineage/sgw-concordia-connection|The Sir George Williams Connection]]
+- [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]
 
 ## Sources
 

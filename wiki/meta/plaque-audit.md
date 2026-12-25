@@ -1,119 +1,89 @@
-# The Plaque Audit
+# Reading the Plaques
 
-*Status: R3-verified | Sources: 2*
-*Last Updated: 2026-12-22*
+*Status: draft | Sources: 11*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-Kanawana's dining hall walls carry about 151 surviving painted and carved boards — section rosters, canoe-trip records, honour rolls, novelty objects — photographed in an album this project has held for years. In August 2026 every one of them was read against the knowledge-base fact that cites it. **Eighty-three of those facts under-recorded their object.** Roughly 1,825 names were recovered, most of which had never been written down anywhere in this project.^1
+Kanawana's largest book of memories is nailed to its walls. For generations campers and staff have been painting boards and hanging them in the dining hall, with everybody's names on them. The paint fades, and some of the boards hang high up in the rafters. In 2026 photographs of 151 of them were read, one by one, and about 1,800 names were written down.[^1]
 
-This article records what the audit found and, more usefully, how the collection failed to be read the first time.
+This is how that was done, and what it turned up. For what the boards say apart from names, see [[traditions/plaque-culture|What the Plaques Say]]. For the people who come back on board after board, see [[people/multi-year-index|The Names That Come Back]].
 
-## How it started
+## Six friends from 1995
 
-Not with a plan. The operator, asked to place a former staff member at camp, named six 1995 Counsellors-in-Training from memory. Three matched the wiki's transcription of the "CITS 95" plaque and three did not — so the plaque image was opened. Two of the three "missing" names were on the board all along, in a portion of the photograph nobody had transcribed. The fact carried eleven names. The plaque carries twenty-nine.
+It began with a question about one former staff member. Asked who had been a counsellor-in-training in 1995, Matt Aronson named six people from memory. Three of them were on the list that had been copied from that summer's board, and three were not.
 
-That raised the obvious question: how many of the other 150 were like this? The answer was most of them.
+So the photograph was opened again. Two of the missing three had been there all along, in a part of it that nobody had copied out. The list had eleven names. The board has twenty-nine.[^2]
 
-## What the audit found
+That raised an awkward question about the other 150. The answer was that more than half of the lists were too short. The one for the staff of 1990 had five names, and the board has 102.
 
-*Verdicts as of the first pass, August 2026.*
+![The Staff of 1990 board](../../assets/images/plaques/staff-1990.jpg)
+*The staff of 1990, all 102 of them. Copyright All rights reserved by Kanawana.*
 
-| Verdict | Count |
-|---|---|
-| Fact under-records the object | **83** |
-| Fact complete | 37 |
-| Object genuinely carries no names | 13 |
-| Names present but not readable | 8 |
-| Read in full, not line-compared | 6 |
-| **No fact described the object at all** | **4** |
+## Looking closer
 
-The worst ratios were on the largest boards, where the loss is greatest: the Staff '97 plaque's fact held three names of 83; Staff 1990, five of about 102; Staff 02, six of 94; the Knights of Kanawana honour roll, three of twenty-nine.
+Finding a name is one thing, and reading it is another. In December 2026 all 151 boards were read a second time, from enlargements. For most of them the new reading was written down before anyone looked at the old one, so that the first guess could not steer the second.[^3]
 
-## The re-reading of December 2026
+It was as well. On the 1990 board 22 names had been wrong.[^4] The staff board of 1997 turned out to have 83 names on it, and not about a hundred, and one "Zoura Lessard" was only Louis Lessard, whose capital L is painted with a flourish.[^5]
 
-The audit found the missing names, but it did not read all of them correctly. On 2026-12-22, 62 of the boards, including every one with ten names or more, were read again from crops enlarged five to eight times. For 55 of them the new reading was written down before the old one was looked at. Forty-three needed changes [f_5888].
+One board could be checked against paper. The camp's report for 1979 has a typed list of that summer's staff, and it put right 25 names that had been misread from the wall.[^6]
 
-The Staff of 1990 board was the worst of the big ones, with 22 of 102 names wrong: "Dickinson" is Schinasi, "Gardner" is Gamberg, "Leilani" is Julian. The Staff '97 board turned out to hold 83 names and not roughly one hundred, and one of the names on the earlier list, "Zoura Lessard", was Louis Lessard read twice [f_5889]. The first reading of the Staff of '79 board had already been checked against a typed staff list [f_2450]. The enlargements reached most of the same corrections without the list, which is the best evidence that the method works.
+## Two boards that gave up their secrets
 
-Readings that are probable and not certain are marked in `kb/plaque-audit/audit.jsonl`.
+The staff board of 2000 had been written off as impossible to read. Enlarged, it gave up 66 names.[^7]
 
-The other 89 boards were read the same way on 2026-12-23, so all 151 have now been read twice [f_5900]. Two boards this audit had given up on turned out to be readable. The Staff 2000 board holds 66 names, most of them clear when enlarged [f_5895]. The JC 65 board had been treated as one unbroken ring of letters. It is nine separate circles, one for each junior counsellor of 1965, and all nine can be named [f_5894].
+![The Staff 2000 board](../../assets/images/plaques/staff-2000.jpg)
+*The staff of 2000, on an oval board with the camp motto. Copyright All rights reserved by Kanawana.*
 
-## Findings that are not name counts
+The junior counsellors of 1965 had been a puzzle too. Their board has a red lamp in the middle, with letters running around it that seemed to go on without a beginning or an end. They are nine separate circles. Each has a first name curving over the top and a last name underneath, one for each junior counsellor of that summer. They were Owen Menzel, Peter Hassall, John Sved, Glenn Hector, Eric Jacques, David Rouatt, Kent Harding, Tom Roberts and John Rejhon.[^8]
 
-**A correct fact can still fail.** The Rangers 1956 plaque was transcribed completely and correctly. It names **John Cleghorn** — and [[people/notable-alumni/john-cleghorn|his article]] carried an open question asking which years he attended camp, answered only as "approximately the 1950s." Nothing had ever carried the fact to the article that needed it. An audit that only counted names would have marked that row clean and moved on.
+![The junior counsellors' board of 1965](../../assets/images/plaques/jc-1965.jpg)
+*The junior counsellors of 1965, in nine circles. Copyright All rights reserved by Kanawana.*
 
-**Things the camp recorded that this wiki did not know existed.** A "Wolf" credit beneath Counsellor and Tripper on two separate 2009 boards — read during the audit as a third *staff* role, and corrected afterwards to a rank on the leadership track, of the same kind as CIT and LIT. See [[site/named-places-and-camp-vocabulary|Named Places and Camp Vocabulary]]. An epitaph — "May the Sanctum R.I.P." — for a camp structure that ended in 2007 and appeared nowhere in [[site/the-kanawana-site|the site article]] until this audit put it there. A place called the Suez Bridge — since identified by the operator as the crossing over the channel between Lake Kanawana and Lake Wilson. A column of six national origins on the Pathfinder paddle — Australia, England, Holland, Cape Breton, France, Virginia — and a 2009 board that calls itself the "International Tent," together the only documentation this project has of international staffing.
+## What the names led to
 
-**Coeducation in the campers' own handwriting.** "The 1st Ladies of the Barracks" (2007). "To the women that filled the Lookout with love and friendship" (2008). And an all-female Voyageur crew in 2010 whose board does not remark on it at all — thirty-eight years after the first all-female canoe trip was worth painting a plaque about. See [[history/coeducation-gender|Coeducation and Gender at Kanawana]].
+Some of the boards answered old questions. The Rangers' board of 1956 has the name of [[people/notable-alumni/john-cleghorn|John Cleghorn]], later the head of the Royal Bank, and so gives one of his summers at camp.[^9]
 
-**Culture the roster-facts had discarded.** A Robert Frost epigraph on the 1984 CIT board. Thirteen catchphrases from the summer of 1985. A dated 2006 setlist that turns out to be pop covers, not camp songs. Kanawoodstock running across at least three widely separated years. And a bone-shaped board with a paw print painted on it, which is how we know Raku was a dog.
+![The Rangers' board of 1956](../../assets/images/plaques/rangers-1956.jpg)
+*The Rangers of 1956. John Cleghorn is fifth on the list, and Ben Hannan is last. Copyright All rights reserved by Kanawana.*
 
-## What a span measures, in one man
+Others had places on them that are on no map. There is a "Suez Bridge," which crosses the channel between Lake Kanawana and Lake Wilson, and there is an epitaph, "May the Sanctum R.I.P.," for a building that was gone by 2007. [[site/named-places-and-camp-vocabulary|Kanawana Words]] explains these and others.
 
-[[people/multi-year-index|The multi-year index]] gives **Ben Hannan** two years, 1955 and 1956, and a
-span of one. That is what the boards say: two of them survived with his name on.
+A Pathfinder paddle lists where its people came from: Australia, England, Holland, Cape Breton, France and Virginia. One tent of 2009 called itself the "International Tent."
 
-The camp's own annual report for 1964 has him in his **fifth year as Assistant Camp Director** and his
-**fifteenth on the Kanawana staff**, which reaches back to about **1949**.^2 The report gives him a full
-paragraph — "a unique and outstanding contribution… a warm outgoing personality and an ability to help
-that has endeared him to all… **a school teacher by vocation, a Kanawanian by avocation**" — and he was
-the man who gave the commentary at the camp's parent meetings.
+The boards also tell the story of [[history/coeducation-gender|girls at Kanawana]] without meaning to. In 1972 the first all-female canoe trip painted a flower and the words "Power to the Women!" In 2007 there were "The 1st Ladies of the Barracks." In 2010 an all-female Voyageur crew painted its board and did not mention the fact at all.
 
-**The index is not wrong about him and cannot be fixed.** It measures which boards survived, which is
-exactly what this article says it measures, and the table is generated rather than written. What Hannan
-gives it is a calibration: a fifteen-year career showing up as a one-year span, an error of thirteen
-years in the only direction the corpus can err. **Every span in that table is a floor.** Where a
-documentary record exists for the same person, it will almost always be longer, and the two should be
-read together rather than one against the other.
+The names alone do not say much about anybody. The last man on the Rangers' board, Ben Hannan, is on just one other. For more, one has to go to the camp's report for 1964, which says that he was then in his fifteenth year on the staff and calls him "a school teacher by vocation, a Kanawanian by avocation."[^10]
 
-*(Concordia's finding aid lists "Kanawana Reminiscence (of 1948), by **Ben T. Hannah** — 1989," one
-letter different and consistent with a staff career beginning in the late 1940s. Whether that is the
-same man is not settled here.)*
+## Still in the dark
 
-## Errors found, including my own
+A few boards have kept their secrets. The best of them is a red wooden bird with "Nature Trip 1994" across its wings in white. Under the title are about fifteen lines of dark writing that nobody has been able to read. It may be names, or it may be a poem.[^11] It matters because 1994 was the camp's hundredth summer, and no CIT board from that year has been found.
 
-Three facts pointed at the wrong object, all among the undated files with non-descriptive names — including two facts that describe the front and back of a single birdhouse as though they were separate boards, one of them calling it undated when the other carries the year. Twelve names and roles were corrected.
+![The Nature Trip board of 1994](../../assets/images/plaques/nature-trip-1994.jpg)
+*The Nature Trip board of 1994. The dark lines are on the wings and the tail. Copyright All rights reserved by Kanawana.*
 
-Six readings made *during* the audit were later overturned by other plaques in the same collection: a nickname read as "Sassim" is "Saddam"; a surname read as "Waff" is "Watt"; a carving dated by style to the 1940s is from 1999; and both boards flagged as uncatalogued turned out to be objects the knowledge base already held, seen obliquely from the side. These are recorded rather than quietly fixed, because an audit that hides its own error rate is not evidence of anything.
-
-## Method notes
-
-Four rules came out of this pass, each of them learned by getting it wrong first:
-
-1. **Alphabetical order on these boards is a tendency, not a rule.** Late additions get appended out of sequence at the foot of a column. Ordering may *suggest* a reading for a faint name; it must never be used to *exclude* one.
-2. **The shape of an object is evidence.** A bone, a guitar pick, a birdhouse, a drum head, a moose antler, a route map — several boards carry their meaning in their form rather than their text.
-3. **Check whether a central device is a divider or a spine.** One board splits given names to the left and surnames to the right; read as two lists it is nonsense.
-4. **"No names" and "names unreadable" are different claims.** The first closes a question. The second keeps it open — which matters most on the 1994 Nature Trip board, recorded as carrying no names, which in fact carries about fifteen effaced lines. 1994 is the one year with no CIT plaque, so any names on those wings would be the only surviving ones from that season. Enlarged, the centre block looks like running text beginning "Look", so it may be a verse and not a roster.
-
-## What this audit changed about how the project checks itself
-
-Two tools came out of the verify pass on the articles above, and both exist because the existing harness passed those articles clean while they were wrong.
-
-**`scripts/verify/consistency.py`** checks numbers asserted in prose against the data they are drawn from. The plaque articles stated a name count, a traced-people count and a progression count that the index behind them contradicted — every one of the three correct when written, every one stale because a later fix moved the index and nobody walked back through the sentences. A citation checker cannot catch this: both halves are properly sourced, they simply disagree. The check has two halves of its own — a registry of *derived* numbers (this phrase in this article should equal this expression over this data file) and a general *table* check that compares a stated count against the rows beside it. Its first three hits were all false positives, which is how a check gets switched off, so it now discounts placeholder rows, ignores ratio phrasings like "three names of roughly one hundred", and lets an author silence a line only by writing down the reason.
-
-**`scripts/verify/renumber_sources.py`** repairs source lists whose numbering has drifted. Widening two existing checks past draft status found sixteen articles with broken numbering, including two carrying the same source number twice — an ambiguity that makes a citation marker point at whichever entry a reader hits first. The lesson is the one this whole audit keeps producing: **restricting a check to the work in front of you tells you nothing about the work behind you**, and a source list is most likely to break *after* an article is finished, when things get appended to it.
-
-## Open Questions
-
-1. [Important] Can the 1994 Nature Trip board be re-photographed under raking light? It is the only object from that season. Part of its lettering may be a verse and not names.
-2. [Important] Several other boards would give up more to a better photograph: the second 1999 CIT board, the 1979 CIT board, the 2006 J.B.C. 2x6, the 2001 Malibu canoe (obscured by electrical conduit rather than by wear), and the effaced Kanawana board.
-3. [Nice-to-have] Two facts describe one birdhouse. How many other pairs in this knowledge base are two records of a single object?
+Somebody who was on that trip may well remember what it says.
 
 ## Related Articles
 
-- [[people/multi-year-index|Named People Across Multiple Years]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[traditions/traditions-and-culture|Traditions and Culture]]
-- [[traditions/plaque-culture|What the Plaques Say Besides Names]] — what the boards carry when they are not listing people
+- [[traditions/plaque-culture|What the Plaques Say]]
+- [[people/multi-year-index|The Names That Come Back]]
 - [[site/dining-hall|The Dining Hall]]
+- [[site/named-places-and-camp-vocabulary|Kanawana Words]]
+- [[people/section-directors|The Section Directors]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[meta/sources-index|Where the History Comes From]]
 
 ## Sources
 
-1. Kanawana Flickr "Plaque" album, all 151 images [src_flickr_kanawana_plaque_album]. Per-image audit records in `kb/plaque-audit/audit.jsonl`; full account in `kb/plaque-audit/FINDINGS.md`.
-2. Kamp Kanawana's own annual report for **1964** [src_ia_kanawana_report_1964], which gives **Ben T. Hannan** his fifth year as Assistant Camp Director and his **fifteenth** on the staff, against the **two** years the plaque corpus records for him. The full paragraph the report devotes to him, and the note on the "Hannah" spelling in Concordia's finding aid, are at [f_2386]. Brought in 2026-09-07 under p_492.
-
-## Research Notes
-
-<!-- p_291 (audit) and p_292 (fold-in). No new research: every finding here comes from photographs this project has held since long before the audit, which is the uncomfortable part and is stated in the article body rather than buried here. -->
+[^1]: Camp Kanawana, Flickr album "Plaque," photographed about 2010. The boards quoted here without a note of their own are in the same album. <!-- src_flickr_kanawana_plaque_album -->
+[^2]: "CITS 95," dining-hall board. <!-- src_flickr_kanawana_plaque_album -->
+[^3]: Sixty-two of the boards were read again on 22 December 2026, and the other 89 the next day. <!-- src_flickr_kanawana_plaque_album -->
+[^4]: "The Staff of 1990," dining-hall board. <!-- src_flickr_kanawana_plaque_album -->
+[^5]: "Kanawana Staff 97," dining-hall board. <!-- f_5889 src_flickr_kanawana_plaque_album -->
+[^6]: Kamp Kanawana director's report, 1979, and the staff board of the same year. <!-- f_2450 src_flickr_kanawana_plaque_album -->
+[^7]: "Staff 2000," dining-hall board. <!-- f_5895 src_flickr_kanawana_plaque_album -->
+[^8]: "JC 65," dining-hall board. <!-- f_5894 src_flickr_kanawana_plaque_album -->
+[^9]: "Rangers 56," dining-hall board. <!-- src_flickr_kanawana_plaque_album -->
+[^10]: *Kamp Kanawana Annual Report 1964*. <!-- f_2386 src_ia_kanawana_report_1964 -->
+[^11]: "Nature Trip 1994," dining-hall board. The middle part may begin with the word "Look." <!-- src_flickr_kanawana_plaque_album -->

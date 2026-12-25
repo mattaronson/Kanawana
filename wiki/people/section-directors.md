@@ -20,7 +20,7 @@ Reiko Webster's name is on the board of the Counsellors in Training, or CITs, fo
 
 David Leduc directed the Leaders in Training with Avigail Aronoff in 2002, and two years later [[people/david-leduc|Leduc]] was running the camp. One of the leaders they trained that summer was Matt Hamerman, who by 2006 was a section director too.[^3]
 
-These are not rare cases. The names on the plaques include 43 people who can be followed from a camper's or trainee's board to a staff job on a later one.[^4]
+These are not rare cases. The names on the plaques include 86 people who can be followed from a camper's or trainee's board to a staff job on a later one.[^4]
 
 ![The Coureurs de Bois staff paddle of 2006](../../assets/images/plaques/c-de-bs-staff-2006.jpg)
 *The Coureurs de Bois staff of 2006, with Matt Hamerman as "SD," the section director. Copyright All rights reserved by Kanawana.*
@@ -43,7 +43,7 @@ The directors of the canoe-tripping camp at Lac Landron are listed in [[site/les
 
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/staff-of-1977|The Staff of 1977]]
-- [[people/multi-year-index|Named People Across Multiple Years]]
+- [[people/multi-year-index|The Names That Come Back]]
 - [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 - [[traditions/section-names|Section Names at Kanawana]]
 - [[traditions/plaque-culture|What the Plaques Say]]

@@ -56,13 +56,13 @@ He retired from Concordia in 1980 and moved his work to Puslinch, Ontario, near 
 
 - [[connections/institutional-lineage/hedley-s-dimock|Hedley S. Dimock, Who Studied Summer Camp]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[traditions/values-for-living|Values for Living: The Tent Group in the 1950s]]
 - [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
-- [[site/voyageurs-lac-landron|The Voyageurs at Lac Landron]]
+- [[site/voyageurs-lac-landron|The Voyageurs at Lac Landron (1960-1969)]]
 - [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]
 - [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 
 ## Sources
 

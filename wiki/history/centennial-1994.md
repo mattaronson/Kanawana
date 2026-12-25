@@ -56,15 +56,15 @@ The camp has kept counting from 1894. For the 120th anniversary there was a reun
 ## Related Articles
 
 - [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
-- [[history/modern-era|The Modern Era]]
-- [[history/founding-1894|The Founding of Camp Kanawana]]
+- [[history/modern-era|The Modern Era (1995-Present)]]
+- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
 - [[people/kanawana-committee|The Kanawana Committee]]
 - [[people/billy-ball|Billy Ball]]
 - [[people/bruce-netherwood|Bruce Netherwood]]
-- [[documents/kanawana-in-media|Kanawana in Media and Culture]]
+- [[documents/kanawana-in-media|Kanawana in Film, Print and Art]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
-- [[history/timeline-overview|Timeline: Camp Kanawana Decade by Decade]]
+- [[history/timeline-overview|Kanawana Year by Year]]
 
 ## Sources
 

@@ -84,8 +84,8 @@ First prize was "a large hollow bull's horn filled with stale chocolates, which 
 - [[traditions/fires-of-friendship|Fires of Friendship]]
 - [[traditions/plaque-culture|What the Plaques Say]]
 - [[documents/green-triangle|The Green Triangle]]
-- [[history/interwar-era|Kanawana Between the Wars]]
-- [[history/girls-at-a-boys-camp|Girls at a Boys' Camp]], for Marois Day
+- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
+- [[history/girls-at-a-boys-camp|Girls at a Boys' Camp (1923-1967)]], for Marois Day
 - [[people/howie-langille|Howie Langille]]
 - [[people/rh-hanagan|R. H. Hanagan]]
 

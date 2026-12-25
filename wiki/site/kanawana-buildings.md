@@ -107,7 +107,7 @@ There was one loss. Early in the morning of May 16, 2023, the superintendent's h
 - [[site/places-and-locations|Places and Names at Kanawana]]
 - [[site/kanawana-land|How Kanawana Got Its Land]]
 - [[people/julien-tasse|Julien Tassé]]
-- [[history/modern-era|The Modern Era]]
+- [[history/modern-era|The Modern Era (1995-Present)]]
 
 ## Sources
 

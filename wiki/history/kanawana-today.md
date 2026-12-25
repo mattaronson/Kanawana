@@ -44,10 +44,10 @@ The circumstances were renovations. Late in the spring Pierre-Laporte told the c
 ## Related Articles
 
 - [[documents/kanawana-t-shirts-and-camp-art|T-Shirts and Camp Art]]
-- [[history/modern-era|The Modern Era]]
+- [[history/modern-era|The Modern Era (1995-Present)]]
 - [[history/camperships|Camperships: Helping Families Pay for Camp]]
 - [[people/local-advisory-committee|The Local Advisory Committee]]
-- [[traditions/programs-activities|Programs and Activities]]
+- [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[traditions/a-day-at-camp|A Day at Camp]]
 

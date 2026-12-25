@@ -69,9 +69,9 @@ His family asked that, instead of flowers, people give to a fund for children wh
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[people/ross-seaman-fund|The A. Ross Seaman Fund and Cup]]
-- [[history/camperships|Camperships]]
+- [[history/camperships|Camperships: Helping Families Pay for Camp]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 
 ## Sources
 

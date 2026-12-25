@@ -72,14 +72,14 @@ It was the last issue the magazine ever published.
 
 ## Related Articles
 
-- [[traditions/environmental-history|Kanawana and the Environment]]
+- [[traditions/environmental-history|Nature and the Environment at Kanawana]]
 - [[connections/institutional-lineage/no-trace-camping|How the Camps Learned to Leave No Trace]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[site/lake-wilson|Lake Wilson]]
 - [[people/julien-tasse|Julien Tassé]]
 - [[people/bruce-netherwood|Bruce Netherwood]]
 - [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 
 ## Sources
 

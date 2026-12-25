@@ -87,12 +87,12 @@ Others took their patterns from elsewhere. One old shield has nothing on it but 
 
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]
-- [[traditions/camp-songs-cheers|Camp Songs and Cheers]]
+- [[traditions/camp-songs-cheers|Camp Songs]]
 - [[traditions/lv-games|The L&V Games]]
 - [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 - [[people/joanna-hoad|Joanna Hoad]]
 - [[site/indigenous-names-and-land|Indigenous Names and the Land]]
-- [[meta/plaque-audit|The Plaque Audit]]
+- [[meta/plaque-audit|Reading the Plaques]]
 - [[site/dining-hall|The Dining Hall]]
 
 ## Sources

@@ -49,9 +49,9 @@ It was not a new idea. The YMCA had said much the same in the 1920s, when it ren
 - [[site/camp-dorval|Camp Dorval]]
 - [[site/camp-becsies|Camp Becsies]]
 - [[site/camp-otoreke|Camp Otoreke]]
-- [[history/wartime-kanawana|Wartime Kanawana]]
+- [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 
 ## Sources
 

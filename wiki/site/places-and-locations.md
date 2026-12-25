@@ -94,7 +94,7 @@ Some of these will be gone in a few summers. The Suez has lasted since at least 
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 - [[traditions/chopsy|The Legend of Chopsy]]
 - [[traditions/myths-and-legends|Kanawana Myths and Legends]]
-- [[traditions/section-names|Section Names]]
+- [[traditions/section-names|Section Names at Kanawana]]
 - [[site/voyageurs-lac-landron|The Voyageurs at Lac Landron (1960-1969)]]
 
 ## Sources

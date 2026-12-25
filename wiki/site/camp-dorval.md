@@ -59,9 +59,9 @@ The YMCA went on looking. During the war it tried an island in the Rivière des 
 - [[site/camp-perrot|Camp Perrot]]
 - [[site/camp-becsies|Camp Becsies]]
 - [[site/camp-otoreke|Camp Otoreke]]
-- [[people/boys-work-secretaries|The Boys' Work Secretaries]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[history/wartime-kanawana|Wartime Kanawana]]
+- [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
 - [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
 
 ## Sources

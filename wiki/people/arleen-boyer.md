@@ -19,12 +19,12 @@ Boyer was one of six volunteers on the camp's [[people/local-advisory-committee|
 
 ## Related Articles
 
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[people/joanna-hoad|Joanna Hoad]]
 - [[people/gary-white|Gary White]]
 - [[people/bruce-netherwood|Bruce Netherwood]]
 - [[people/local-advisory-committee|The Local Advisory Committee]]
-- [[history/modern-era|The Modern Era]]
+- [[history/modern-era|The Modern Era (1995-Present)]]
 
 ## Sources
 

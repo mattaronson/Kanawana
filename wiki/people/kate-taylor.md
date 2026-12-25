@@ -27,14 +27,14 @@ Taylor directed through the third session of 2023, and Slezak took over for the 
 
 ## Related Articles
 
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[people/sean-day|Sean Day]]
 - [[people/marie-pierre-lacasse|Marie-Pierre Lacasse]]
 - [[people/nicolas-garcia|Nicolas Garcia]]
 - [[people/justin-caldwell|Justin Caldwell]]
-- [[history/modern-era|The Modern Era]]
+- [[history/modern-era|The Modern Era (1995-Present)]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
-- [[documents/kanawana-t-shirts-and-camp-art|Kanawana T-Shirts and Camp Art]]
+- [[documents/kanawana-t-shirts-and-camp-art|T-Shirts and Camp Art]]
 
 ## Sources
 

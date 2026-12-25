@@ -21,12 +21,12 @@ When the camp turned 120, White was announced as one of the speakers for the reu
 
 ## Related Articles
 
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[history/modern-era|The Modern Era]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[history/modern-era|The Modern Era (1995-Present)]]
 - [[people/arleen-boyer|Arleen Boyer]]
 - [[people/morgan-carter|Morgan Carter]]
 - [[people/sean-day|Sean Day]]
-- [[history/centennial-1994|The Centennial of 1994]]
+- [[history/centennial-1994|Kanawana Turns a Hundred: The 1994 Centennial]]
 - [[traditions/winter-programming|Winter at Kanawana]]
 
 ## Sources

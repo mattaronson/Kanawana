@@ -26,12 +26,12 @@ For eleven years Leduc was director of operations of a McGill University program
 
 ## Related Articles
 
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[people/morgan-carter|Morgan Carter]]
 - [[people/sean-day|Sean Day]]
 - [[people/section-directors|The Section Directors]]
-- [[traditions/cit-lit-program|The CIT and LIT Program]]
-- [[history/modern-era|The Modern Era]]
+- [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
+- [[history/modern-era|The Modern Era (1995-Present)]]
 
 ## Sources
 

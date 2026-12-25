@@ -56,8 +56,8 @@ As for how many campers Kanawana itself has had, summer by summer, [[meta/attend
 - [[connections/institutional-lineage/cca-national-office|"Will We Survive?" The National Camping Office]]
 - [[connections/institutional-lineage/quebec-camp-accreditation|Inspecting a Quebec Camp]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
-- [[connections/related-camps/points-of-contact|Points of Contact]]
-- [[meta/attendance-series|Attendance]]
+- [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and Other Camps]]
+- [[meta/attendance-series|How Many Came to Camp]]
 
 ## Sources
 

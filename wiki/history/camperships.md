@@ -45,7 +45,7 @@ One of the fund's prizes, the Gabrielle et Maurice Massé Award, went in March 2
 
 ## Related Articles
 
-- [[history/modern-era|The Modern Era]]
+- [[history/modern-era|The Modern Era (1995-Present)]]
 - [[people/maureen-mcbride|Maureen McBride]]
 - [[people/ross-seaman-fund|The A. Ross Seaman Fund and Cup]]
 - [[people/local-advisory-committee|The Local Advisory Committee]]

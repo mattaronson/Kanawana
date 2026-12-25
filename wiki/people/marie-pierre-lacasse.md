@@ -28,12 +28,12 @@ Her favourite spot is the boating rock: "It's a beautiful place with views over 
 ## Related Articles
 
 - [[history/kanawana-today|Kanawana Today]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[people/sean-day|Sean Day]]
 - [[people/justin-caldwell|Justin Caldwell]]
 - [[people/kate-taylor|Kate Taylor]]
-- [[history/modern-era|The Modern Era]]
-- [[traditions/canoe-trips|Canoe Trips]]
+- [[history/modern-era|The Modern Era (1995-Present)]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 
 ## Sources
 

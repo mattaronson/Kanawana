@@ -39,11 +39,11 @@ And once a year the town is invited. The *Journée plein air* is a day at the la
 
 ## Related Articles
 
-- [[traditions/programs-activities|Programs and Activities]]
+- [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[traditions/winter-programming|Winter at Kanawana]]
-- [[history/project-noosphere|Project Noosphere (1971)]]
+- [[history/project-noosphere|Project Noosphere: The Summer Kanawana Became the World (1971)]]
 - [[traditions/french-language-camping|French at Kanawana]]
-- [[traditions/environmental-history|Environmental Education and Stewardship]]
+- [[traditions/environmental-history|Nature and the Environment at Kanawana]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 
 ## Sources

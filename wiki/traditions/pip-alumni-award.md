@@ -75,7 +75,7 @@ Jared MacSween, the seventeenth and most recent recipient, was a camper for five
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
 - [[traditions/order-of-owens|The Order of Owens]]
 - [[traditions/knights-of-kanawana|The Order of the Knights of Kanawana]]
-- [[traditions/motto-and-spelling|The Motto and the Two Ks]]
+- [[traditions/motto-and-spelling|Non Nobis Solum and the K in Kamp]]
 - [[people/sam-lazarus|Sam Lazarus]]
 
 ## Sources

@@ -64,14 +64,14 @@ By then the camp was getting ready for a party. That story is in [[history/cente
 
 - [[connections/institutional-lineage/national-camping-day|National Camping Day]]
 - [[history/between-centennials|Between Centennials: Kanawana from 1968 to 1979]]
-- [[history/centennial-1994|The 1994 Centennial]]
+- [[history/centennial-1994|Kanawana Turns a Hundred: The 1994 Centennial]]
 - [[people/bruce-netherwood|Bruce Netherwood]]
-- [[people/dave-twynam|G. David Twynam]]
+- [[people/dave-twynam|Dave Twynam]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 - [[traditions/acid-rain|The Stranger with the Chainsaw: Acid Rain and Kanawana]]
 - [[history/camperships|Camperships: Helping Families Pay for Camp]]
 - [[connections/institutional-lineage/movement-archive-turn|When the Camps Looked Back]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 
 ## Sources
 

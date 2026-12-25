@@ -56,9 +56,9 @@ The Weredale Foundation runs the camp for boys and girls. Four groups of about e
 - [[site/kanawana-land|How Kanawana Got Its Land]]
 - [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
 - [[site/camp-otoreke|Camp Otoreke]]
-- [[traditions/french-language-camping|French-Language Camping]]
+- [[traditions/french-language-camping|French at Kanawana]]
 - [[connections/related-camps/camp-lighthall|Camp Lighthall]]
-- [[connections/related-camps/quebec-camp-landscape|The Quebec Camp Landscape]]
+- [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
 
 ## Sources
 

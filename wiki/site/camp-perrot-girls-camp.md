@@ -44,8 +44,8 @@ There was no time to try it. The resident camp closed after that summer. Nine ye
 ## Related Articles
 
 - [[site/camp-perrot|Camp Perrot]]
-- [[site/camp-perrot-summers|Summers at Camp Perrot (1944-1959)]]
-- [[history/girls-at-a-boys-camp|Girls at a Boys' Camp]]
+- [[site/camp-perrot-summers|Summers at Camp Perrot]]
+- [[history/girls-at-a-boys-camp|Girls at a Boys' Camp (1923-1967)]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 

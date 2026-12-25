@@ -79,13 +79,13 @@ The next chapter is [[history/wartime-kanawana|Kanawana in Wartime]].
 - [[people/staff-1920s|On Staff in the 1920s]]
 - [[traditions/music-between-the-wars|Music at Camp Between the Wars]]
 - [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1923)]]
-- [[history/wartime-kanawana|Kanawana in Wartime]]
+- [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
 - [[site/council-ring|The Council Ring]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[people/ralph-dawson|Ralph Dawson]]
 - [[people/rl-charlton|R. L. Charlton]]
-- [[history/timeline-overview|Timeline: Camp Kanawana Decade by Decade]]
+- [[history/timeline-overview|Kanawana Year by Year]]
 - [[traditions/a-day-at-camp|A Day at Camp]]
 
 ## Sources

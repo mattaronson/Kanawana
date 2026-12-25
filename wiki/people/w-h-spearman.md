@@ -48,10 +48,10 @@ In 1949 Spearman became executive secretary of the Central Branch,[^11] and reti
 
 ## Related Articles
 
-- [[history/interwar-era|Kanawana Between the Wars]]
+- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
 - [[documents/green-triangle|The Green Triangle]]
 - [[people/greig-macdiarmid|Greig Macdiarmid]]
-- [[people/harold-cross|Harold Cross]]
+- [[people/harold-cross|Harold C. Cross]]
 - [[people/nelson-mcewen|Nelson McEwen]]
 - [[people/directors-index|Who Ran Kanawana]]
 

@@ -48,7 +48,7 @@ The magazine stopped in 1988. That story belongs to [[connections/institutional-
 ## Related Articles
 
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
-- [[people/roy-locke|Roy Locke]]
+- [[people/roy-locke|Roy D. Locke]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[connections/institutional-lineage/cca-director-certification|Certifying the Camp Director]]
 - [[connections/institutional-lineage/canoe-trip-safety|How Canoe Trips Got Safer (1975-1982)]]

@@ -57,12 +57,12 @@ His record in oranges may still stand.
 
 - [[people/greig-macdiarmid|Greig Macdiarmid]]
 - [[people/rh-hanagan|R. H. Hanagan]]
-- [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries]]
+- [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]
 - [[people/notable-alumni/kidd-brothers|The Kidd Brothers]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[history/wartime-kanawana|Kanawana in Wartime]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
-- [[documents/kanawana-in-media|Kanawana in Media and Culture]]
+- [[documents/kanawana-in-media|Kanawana in Film, Print and Art]]
 - [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]
 - [[traditions/section-names|Section Names at Kanawana]]
 

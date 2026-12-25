@@ -92,13 +92,13 @@ The counsellors-in-training of 1984 painted this one. It has their names, and a 
 
 ## Related Articles
 
-- [[history/before-1894|Before Kanawana: The Road to the First Camp]]
-- [[history/founding-1894|The Founding of Camp Kanawana]]
+- [[history/before-1894|Before Kanawana: The Road to the First Camp (1873-1893)]]
+- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
 - [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]
 - [[history/kanawana-today|Kanawana Today]]
-- [[traditions/traditions-and-culture|Traditions and Culture]]
-- [[traditions/plaque-culture|What the Plaques Say Besides Names]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
+- [[traditions/plaque-culture|What the Plaques Say]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[site/kanawana-post-office|The Kanawana Post Office]]
 - [[traditions/motto-and-spelling|Non Nobis Solum and the K in Kamp]]
 

@@ -52,8 +52,8 @@ The tent leaders were Henri Denis, Douglas Scott, John Large, Jim Brophy, Bob Br
 ## Related Articles
 
 - [[people/directors-index|Who Ran Kanawana]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana]]
-- [[history/interwar-era|Kanawana Between the Wars]]
+- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1923)]]
+- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
 - [[people/hay-finlay|Hay Finlay]]
 - [[people/harold-cross|Harold C. Cross]]
 - [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]

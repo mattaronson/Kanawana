@@ -51,10 +51,10 @@ In 1943, about fifty years after he first took charge of the YMCA's boys, Charlt
 
 - [[site/kanawana-land|How Kanawana Got Its Land]]
 - [[site/the-lookout|The Lookout]]
-- [[history/founding-1894|The Founding of the Camp, 1894]]
+- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
 - [[people/cushing-family|The Cushing Family]]
 - [[people/ralph-dawson|Ralph Dawson]]
-- [[traditions/myths-and-legends|Myths and Legends of Kanawana]]
+- [[traditions/myths-and-legends|Kanawana Myths and Legends]]
 
 ## Sources
 

@@ -69,7 +69,7 @@ The association did survive. It is still at work today, without its magazine.[^1
 - [[connections/institutional-lineage/cca-statistics|Counting the Camps of Canada]]
 - [[connections/institutional-lineage/movement-archive-turn|When the Camps Looked Back]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
-- [[traditions/acid-rain|Acid Rain at Kanawana]]
+- [[traditions/acid-rain|The Stranger with the Chainsaw: Acid Rain and Kanawana]]
 - [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
 
 ## Sources

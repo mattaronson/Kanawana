@@ -36,7 +36,7 @@ In the last of these years Hanagan was executive secretary of the YMCA in Montre
 
 ## Related Articles
 
-- [[history/wartime-kanawana|Kanawana in Wartime]]
+- [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
 - [[people/edgar-smee|Edgar E. Smee]]
 - [[people/roy-locke|Roy D. Locke]]
 - [[people/howie-langille|Howie Langille]]

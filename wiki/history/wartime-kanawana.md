@@ -79,14 +79,14 @@ The next year brought a new chief. That story is in [[history/postwar-gap|The Po
 ## Related Articles
 
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
-- [[history/interwar-era|Kanawana Between the Wars]]
-- [[history/postwar-gap|The Postwar Years]]
+- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
+- [[history/postwar-gap|The Postwar Years (1947-1969)]]
 - [[people/howie-langille|Howie Langille]]
 - [[people/rh-hanagan|R. H. Hanagan]]
 - [[people/cushing-family|The Cushing Family]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[documents/kanawana-in-media|Kanawana in Media]]
-- [[history/timeline-overview|Timeline: Camp Kanawana Decade by Decade]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[documents/kanawana-in-media|Kanawana in Film, Print and Art]]
+- [[history/timeline-overview|Kanawana Year by Year]]
 
 ## Sources
 

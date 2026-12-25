@@ -62,8 +62,8 @@ The same year his name went up on the board of the Pip Award, given to former ca
 
 ## Related Articles
 
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[history/modern-era|The Modern Era]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[history/modern-era|The Modern Era (1995-Present)]]
 - [[history/green-camp|Quebec's First Green Camp]]
 - [[people/notable-alumni/stuart-mclean|Stuart McLean]]
 - [[people/matt-aronson|Matt Aronson]]

@@ -76,7 +76,7 @@ Over the trophy hangs a plaque that reads "Kanawana Stampede 1976 Champions." Wh
 ## Related Articles
 
 - [[traditions/lv-games|The L&V Games]]
-- [[traditions/plaque-culture|Plaque Culture at Kanawana]]
+- [[traditions/plaque-culture|What the Plaques Say]]
 - [[traditions/order-of-owens|The Order of Owens]]
 - [[connections/related-camps/camp-pine-crest|Camp Pine Crest]]
 

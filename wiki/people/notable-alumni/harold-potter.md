@@ -53,7 +53,7 @@ He was not the only one to go from Kanawana's cabins to that college's lecture h
 - [[traditions/music-between-the-wars|Music at Camp Between the Wars]]
 - [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]
 - [[people/notable-alumni/kidd-brothers|The Kidd Brothers]]
-- [[history/interwar-era|Between the Wars]]
+- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
 - [[people/hedley-dimock|Hedley Dimock and the Kanawana Counsellors]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
 

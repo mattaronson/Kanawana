@@ -71,14 +71,14 @@ Greig Macdiarmid died suddenly on 21 May 1962. *Canadian Camping* closed its not
 
 ## Related Articles
 
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[people/w-h-spearman|W. H. Spearman]]
 - [[people/howie-langille|Howie Langille]]
 - [[people/page-family|The Pagé Family of Saint-Sauveur]]
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
 - [[documents/green-triangle|The Green Triangle]]
-- [[history/interwar-era|The Interwar Era]]
-- [[history/wartime-kanawana|Wartime Kanawana]]
+- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
+- [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
 - [[site/camp-becsies|Camp Becsies]]
 - [[traditions/fires-of-friendship|Fires of Friendship]]
 - [[connections/related-camps/camp-pine-crest|Camp Pine Crest]]

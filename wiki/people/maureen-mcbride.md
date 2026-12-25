@@ -41,7 +41,7 @@ What became of the fund later is not recorded. [[history/camperships|Camperships
 - [[people/kanawana-committee|The Kanawana Committee]]
 - [[traditions/camp-songs-cheers|Camp Songs]]
 - [[history/camperships|Camperships: Helping Families Pay for Camp]]
-- [[history/centennial-1994|The 1994 Centennial]]
+- [[history/centennial-1994|Kanawana Turns a Hundred: The 1994 Centennial]]
 
 ## Sources
 

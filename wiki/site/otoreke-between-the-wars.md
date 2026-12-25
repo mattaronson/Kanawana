@@ -95,7 +95,7 @@ A postcard has survived from 3 August 1944. "Betty" wrote it, and the picture on
 - [[site/otoreke-ski-lodge|The Otoreke Ski Lodge]]
 - [[people/w-j-holliday|W. J. Holliday]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
-- [[traditions/camp-songs-cheers|Camp Songs and Cheers]]
+- [[traditions/camp-songs-cheers|Camp Songs]]
 - [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]
 
 ## Sources

@@ -46,9 +46,9 @@ On 13 August 1982 the association sold its property on Île Perrot for $46,500. 
 ## Related Articles
 
 - [[site/camp-perrot|Camp Perrot]]
-- [[site/camp-perrot-summers|Summers at Camp Perrot (1944-1959)]]
-- [[site/otoreke-later-years|Otoreke's Later Years]]
-- [[history/centennial-1967|Kanawana's Centennial]]
+- [[site/camp-perrot-summers|Summers at Camp Perrot]]
+- [[site/otoreke-later-years|Otoreke's Later Years (1946-1982)]]
+- [[history/centennial-1967|Paddling to Ottawa: Kanawana in Canada's Centennial Year (1967)]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 
 ## Sources

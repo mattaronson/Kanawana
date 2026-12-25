@@ -59,7 +59,7 @@ The Montreal YMCA had been working in both languages since 1975, and other YMCAs
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[connections/related-camps/camp-ouareau|Camp Ouareau]]
-- [[traditions/acid-rain|Acid Rain at Kanawana]]
+- [[traditions/acid-rain|The Stranger with the Chainsaw: Acid Rain and Kanawana]]
 
 ## Sources
 

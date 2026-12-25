@@ -64,11 +64,11 @@ He had learned a new cry over the winter, very like a child calling "mama." Yard
 ## Related Articles
 
 - [[traditions/lv-games|The L&V Games]]
-- [[connections/related-camps/points-of-contact|Points of Contact]]
+- [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and Other Camps]]
 - [[people/greig-macdiarmid|Greig Macdiarmid]]
-- [[connections/institutional-lineage/taylor-statten|Taylor Statten]]
+- [[connections/institutional-lineage/taylor-statten|Taylor Statten, the Chief]]
 - [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" at Canadian Camps]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 
 ## Sources
 

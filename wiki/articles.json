@@ -202,7 +202,7 @@
         "site/camp-otoreke"
       ],
       "file_id": "1h-vki1U2tjYj8-zZ5gzuyW6kQXelcUnB",
-      "word_count": 1684,
+      "word_count": 1680,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- replaced the bold-field header convention with the standardized two-line header, moved the embedded c_005 editorial-resolution paragraph into the existing Revision History section (merged the separate 'Research Notes'/'Revision History' H2 sections into one, per the wiki-wide convention). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -311,7 +311,7 @@
         "people/w-j-holliday"
       ],
       "file_id": "1iOHcDJeDgo5VFTfb46EQ6JrFYuZaZie5",
-      "word_count": 1046,
+      "word_count": 1047,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, nested the standalone 'Revision History' heading under a new parent 'Research Notes' heading per the wiki-wide convention. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -503,7 +503,7 @@
         "traditions/programs-activities"
       ],
       "file_id": "13MmwA1lO_3J3rJ7yEZjwsvT--vWooITy",
-      "word_count": 2099,
+      "word_count": 2107,
       "tags": {
         "era": [
           "1920s",
@@ -641,7 +641,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": "13YtmB0kQvK5oBY-Kz_88vIgztYAH5x2e",
-      "word_count": 2177,
+      "word_count": 2181,
       "notes": "v4.75: 2020 Opening Campfire confirmed (Facebook Live). Tamaracouta totem pole theft noted.",
       "tags": {
         "era": [
@@ -779,7 +779,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": "1EmzjwZxmQKJhFrNsbFGn1HbdseFBM9E7",
-      "word_count": 1407,
+      "word_count": 1411,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed header (Status casing 'E1 Reviewed' -> 'E1-reviewed', Sources field was free-text descriptions instead of a count), moved the 'Correction, 2026-07-09' paragraph into a new Research Notes > Revision History section, folded the orphaned 'R3 Verification Notes' H3 (no parent heading) into Research Notes. No facts, citations, or open questions dropped; status unchanged. | 2026-07-11: Added wiki-link to Camp Pine Crest (now a standalone article) in prose and Related Articles. | 2026-08-14: NEW Annual Trophy section from operator photographs -- the L&V perpetual trophy (winners shields 1947-2025) documented for the first time; no winners table published as the shields are not reliably legible in the current images. NOTE: this article is E1-reviewed and has received substantive new content; warrants a re-REVIEW pass. | 2026-08-14 (2nd pass): winners roll TRANSCRIBED from the trophy photos -- 74 of 79 seasons legible; 1949/1958/1961 obscured, 1952 team illegible, no 2021 shield found. Surfaced conflict c_021 (trophy 2020 shield vs Owens skipping both 2020-21 vs Day's documented two-season closure vs YMCA's '78th edition'). New lead: 'Kanawana Stampede 1976 Champions' plaque, undocumented anywhere. | 2026-08-14 (3rd pass): c_021 RESOLVED -- the 2020 Games were played remotely, 2021 not held. Corrected the body's standing inference that the skipped season was 'most likely 2020' to the now-documented 2021. | 2026-08-14 (4th pass): winners roll now 78 of 79 contested seasons -- 1949/1952/1958 supplied, 2026 (Lumbermen) added. Only 1961 unknown. Standings L41 V37. | 2026-08-14 (5th pass): added a Balance of the Series analysis (running lead 1947-2026, Lumbermen peak +7 in 1978, Voyageur recovery 1979-95). 1961 kept UNKNOWN -- operator recalls Voyageurs but the reasoning is abductive and cannot confirm the run it would create. | 2026-08-14 (6th pass): CORRECTED the balance section -- running totals had omitted the unknown 1961 rather than treating it as displacing all later totals, making the published 'Voyageurs led only in the first two seasons' claim false under either reading. Now given both ways. Added a levelling analysis: earliest possible tie 2029 (if 1961=V) or 2031 (if 1961=L).",
       "tags": {
         "era": [
@@ -1005,7 +1005,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": "1vObPDCKcgzCi8HVCEMuBzQCMPd0jk2ua",
-      "word_count": 1299,
+      "word_count": 1298,
       "tags": {
         "era": [
           "1920s",
@@ -1181,7 +1181,7 @@
         "traditions/section-names"
       ],
       "file_id": "1KW2yhoZ-wr_71sTPbLJ3v81KW4ZEJ_p-",
-      "word_count": 2085,
+      "word_count": 2091,
       "notes": "E1 REVIEW (2026-02-19): Fixed source header (src_ymca_facts→src_kanawana_facts), added Spectrum URL for McMorris thesis, added IA URLs for Facts sheet and Gas Bag. All claims cited, dates consistent, names cross-checked, tone encyclopedic. Advanced R3-verified → E1-reviewed. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, moved the c_001 editorial-resolution narrative into a new Research Notes > Revision History section, folded the orphaned 'R3 Verification Notes' H2 into Research Notes. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -1522,7 +1522,7 @@
         "traditions/winter-programming"
       ],
       "file_id": "1oqLoU6_bzWD_9jXwXQgYNm_EqLCEfNjR",
-      "word_count": 2328,
+      "word_count": 2344,
       "notes": "v4.75: Noosphere section expanded — Zinner thesis (McGill 1973), Third World Village model, Montreal-matin article. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, renamed the orphaned 'R3 Verification Notes' H2 to the standard 'Research Notes' heading and condensed its bullet list into a single HTML-comment process-log entry. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -1625,7 +1625,7 @@
         "traditions/horses-and-farm-animals"
       ],
       "file_id": null,
-      "word_count": 1027,
+      "word_count": 1029,
       "open_questions": 5
     },
     {
@@ -1731,7 +1731,7 @@
         "site/otoreke-early-years"
       ],
       "file_id": "1sAGFRKb22uggFeMgrSJLllgpSZoAGxa4",
-      "word_count": 628,
+      "word_count": 629,
       "notes": "v47 protocol test subject. Formal RALPH caught factual conflation. v4.24 RALPH loop (2026-03-15): 8-query web search saturation. No biographical details found online. New facts f_0927-f_0931. Resolution requires Concordia Archives physical/remote access. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -2195,7 +2195,7 @@
         "site/les-voyageurs-de-la-verendrye"
       ],
       "file_id": null,
-      "word_count": 2602,
+      "word_count": 2604,
       "notes": "v4.75: Peter Goddard confirmed (Peter Gilling Goddard 1953-2016, obituary condolence). Nelson McEwen tenure extended c.1927-1947. Derek Walsh exhausted. Gap periods updated. | 2026-07-07: applied operator's standing conflict-resolution policy (documented sources take precedence over oral history) to resolve c_004, c_015, c_016, c_017 -- Gary White's Kanawana tenure narrowed to FY2001-2002, Sean Day's start corrected to 2008, Nicolas Garcia's spelling/end-date corrected to March 2014, Rossy Foundation corrected to Tyndale St-Georges. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- standardized header, moved dated correction narrative from table cells into a new visible Revision History section, corrected open_questions count (was stale at 7, actual count is and remains 14). No facts, citations, or open questions dropped; status unchanged. | 2026-07-11: Added wiki-links to Howie Langille and Ross Bannerman table rows and Related Articles, pointing to their new standalone Workstream C1 articles. | 2026-07-11: Added wiki-links to Bruce Netherwood (Camp Directors table, Pip Award table, Related Articles) pointing to the new standalone article. | 2026-07-11: Added wiki-links to Gary White, David Leduc, Kate Taylor, Marie-Pierre Lacasse table rows and Related Articles, pointing to new standalone institutional-role-director articles. | 2026-07-11: Added wiki-links to Greig Macdiarmid, Francois Dauphin, Nicolas Garcia, Morgan Carter, Arleen Boyer, Justin Caldwell (Two-Tier Era + Staff by Era tables) and Matt/Dan Aronson (Related Articles), per the operator's revised C5 policy.",
       "tags": {
         "era": [
@@ -2281,14 +2281,14 @@
         "people/staff-1920s"
       ],
       "file_id": null,
-      "word_count": 1034,
+      "word_count": 1039,
       "open_questions": 4
     },
     {
       "article_id": "sources-index",
-      "title": "Sources and Archives",
+      "title": "Where the History Comes From",
       "wiki_folder": "meta",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -2337,6 +2337,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "REVIEW"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -2418,31 +2424,51 @@
         "f_1966",
         "f_1967",
         "f_1968",
-        "f_1983"
+        "f_1983",
+        "f_4940"
       ],
       "sources_cited": [
-        "src_ballantyne_1944",
-        "src_banq_numerique_general",
-        "src_concordia_12N_camping_associations",
-        "src_concordia_finding_aid_master_pdf",
+        "src_brochure_1921",
+        "src_brochure_1922",
+        "src_brochure_1923",
+        "src_concordia_fonds",
+        "src_flickr_kanawana_plaque_album",
+        "src_gas_bag_1923",
+        "src_gazette_1897",
+        "src_ia_canadian_camping_collection",
+        "src_ia_green_triangle_collection",
+        "src_ia_kanawana_report_1964",
+        "src_ia_kanawana_report_1979",
+        "src_ia_kanawana_report_1987",
+        "src_ia_sgw_annual_report_1894_1895",
+        "src_ia_ymca_montreal_fonds_collection",
+        "src_ka_news_1980",
         "src_kk_prep_guide_2025",
         "src_kk_prep_guide_2026",
-        "src_three_books_naming_kanawana_2026",
-        "src_trent_qca_fonds"
+        "src_mcmorris_thesis",
+        "src_oral_aronson",
+        "src_three_books_naming_kanawana_2026"
       ],
       "open_questions": 2,
       "cross_links": [
-        "founding-1894",
-        "centennial-1967",
-        "canadian-camping-movement",
-        "kanawana-in-media",
-        "harold-cross",
-        "pip-alumni-award",
-        "stuart-mclean",
-        "timeline-overview"
+        "connections/institutional-lineage/canadian-camping-magazine",
+        "connections/institutional-lineage/movement-archive-turn",
+        "connections/institutional-lineage/sgw-concordia-connection",
+        "documents/green-triangle",
+        "documents/kanawana-in-media",
+        "documents/selling-kanawana",
+        "history/founding-1894",
+        "history/timeline-overview",
+        "meta/attendance-series",
+        "meta/plaque-audit",
+        "people/harold-cross",
+        "people/matt-aronson",
+        "site/camp-becsies",
+        "site/camp-dorval",
+        "site/les-voyageurs-de-la-verendrye"
       ],
       "file_id": null,
-      "word_count": 5467,
+      "word_count": 1393,
       "notes": "E1 REVIEW (2026-02-19): Fixed source counts (85 total, 74 extracted, 11 IA documents). Restructured with newspaper sources, Pip Award pages, biographical sources. 2026-06-21: Added 1966-67 annual report (f_1335), expanded 12B01/14D holdings detail (f_1337), expanded Kautz YMCA Archives entry (f_1339). Updated statistics to 138 sources, 1355 facts, KB v4.74. 2026-07-09: Resolved/clarified 3 of 7 open questions (McMorris thesis now read in full; Trent OCA/CCA fonds largely resolved via Derek Walsh; BAnQ Advitam notice clarified as a separate deposit from the Concordia fonds). Refreshed Source/KB Statistics tables to current totals (580 sources, 1790 facts, KB v5.02) -- the detailed primary/secondary/tertiary category breakdown remains a March-2026 tally, flagged stale, not recomputed this pass. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed the old-style HTML-comment header, replaced with the standardized header (Sources field uses the project's current total-sources count, since this meta article is itself a sources catalog rather than a cited-source article). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -2764,7 +2790,7 @@
         "traditions/environmental-history"
       ],
       "file_id": null,
-      "word_count": 1542,
+      "word_count": 1547,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed the old-style HTML-comment header, replaced with the standardized two-line header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -3247,7 +3273,7 @@
         "traditions/acid-rain"
       ],
       "file_id": null,
-      "word_count": 1301,
+      "word_count": 1306,
       "open_questions": 4
     },
     {
@@ -3290,7 +3316,7 @@
         "meta/attendance-series"
       ],
       "file_id": null,
-      "word_count": 1050,
+      "word_count": 1058,
       "open_questions": 3
     },
     {
@@ -3397,7 +3423,7 @@
         "site/otoreke-early-years"
       ],
       "file_id": null,
-      "word_count": 1281,
+      "word_count": 1287,
       "notes": "E1 REVIEW (2026-02-19): PASS — all 7 checklist items satisfied. No fixes needed. Advanced R3-verified → E1-reviewed. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed the old-style HTML-comment header (article had no standardized header at all), softened a dated bold-label marker in prose. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -3597,7 +3623,7 @@
         "site/kanawana-land"
       ],
       "file_id": null,
-      "word_count": 1511,
+      "word_count": 1513,
       "notes": "E1 REVIEW (2026-02-19): Fixed Frederick row in Eight Sons table (birthplace clarified in Occupation column). All 7 checklist items satisfied. Advanced R3-verified → E1-reviewed. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed the old-style HTML-comment header, moved the c_019 contradiction/editorial-resolution narrative into a new Research Notes > Revision History section. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -3863,7 +3889,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 2053,
+      "word_count": 2055,
       "notes": "E1 REVIEW (2026-02-19): Fixed non-existent src_concordia_12B04 in header (removed; src_concordia_atom_12B04 already present). Fixed '131-year history' ambiguity to 'more than 130 years'. All claims cited, dates consistent, names cross-checked, tone encyclopedic. | 2026-08-14: cross-linked to the new traditions/order-of-owens.md. | 2026-08-14: NEW prose section on the Order of the Knights of Kanawana, giving the proclamation text and the six challenges for knighthood (previously the KB held the oath and the 1980-2009 roll but not the criteria). NOTE: this article is E1-reviewed and has received substantive new content; warrants a re-REVIEW pass. | 2026-08-14 (2nd pass): charter mined further -- A/B/C skill-grading system across named activities (f_2004), 'Kamp' spelling in challenge 5 corroborating the pre-2005 usage (f_2005), and the birchbark medium/composition (f_2006).",
       "tags": {
         "era": [
@@ -4540,7 +4566,7 @@
         "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 1572,
+      "word_count": 1574,
       "notes": "E1 REVIEW (2026-02-19): Fixed header source IDs. All 7 checklist items PASS. RALPH R1: 26 new facts, 10 new sources. Pip Award year resolved (2009). Full biography: 1400 words, 13 sources, 9 sections. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header again (had drifted back to raw IDs since the 2026-02-19 fix). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -4749,7 +4775,7 @@
         "traditions/order-of-owens"
       ],
       "file_id": null,
-      "word_count": 1243,
+      "word_count": 1245,
       "notes": "v4.75: Pip Caddell full genealogy (The Peerage). James Caddell biography expanded (CMAT memorial). Andrew Caddell career timeline. Tara Newell post-2005 career. Pip Award 2019-2023 exhausted. OQ3 resolved. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header (was listing raw source IDs). Body prose was already clean. No facts, citations, or open questions dropped; status unchanged. | 2026-08-14: cross-linked to the new traditions/order-of-owens.md.",
       "tags": {
         "era": [
@@ -5005,7 +5031,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1223,
+      "word_count": 1224,
       "notes": "RALPH R1 (2026-02-26): Two parallel research agents. First reference 1923 (Gas Bag). Dam ceremony since 1935. Two separate Lac Wilsons in region (camp vs Saint-Adolphe-d'Howard). Naming origin UNKNOWN. Added Lac Desjardins oral history (f_1206) 2026-06-20. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, removed a minor dated-label sediment marker from prose. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -5209,7 +5235,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1970,
+      "word_count": 1972,
       "notes": "R1-R2 RALPH completed 2026-02-27. Four myths documented (oldest camp, name meaning, Indian heritage, founding narrative). Legends: haunted house (1935), Cropsey archetype, Anson Minor (Canadian parallel), Chopsy (Kanawana-local). Quebec folklore context. Fireside Canada podcast as source. 17 KB facts cited. 19 sources. Chopsy needs oral history. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- trimmed the header's dated parenthetical, moved the embedded 'Update (2026-07-10)' and 'Correction (2026-07-10)' paragraphs into a new Research Notes > Revision History section (article had none before). No facts, citations, or open questions dropped; status unchanged. | 2026-07-11: Fixed link-text bug (\"R.L. Charlton\" text was linked to people/ralph-dawson); now correctly points to the new people/rl-charlton.md. | 2026-07-11: p_214 VERIFY -- searched Furness Withy/Bermuda Line fleet records for a ship named Kanawana (5 surfaces, zero matches); updated Myth 2 prose and Sources with the null result.",
       "tags": {
         "era": [
@@ -5633,7 +5659,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1551,
+      "word_count": 1553,
       "notes": "Stub created 2026-02-27. Comprehensive inventory of named places, buildings, structures (current and historical). Includes Grand Portage and Longhouse from oral tradition (no written documentation found). Superintendent's house fire May 2023. Infirmary (5 beds), 30ft climbing wall, workshop pavilion added from web research. 13 open questions.",
       "tags": {
         "era": [
@@ -5938,7 +5964,7 @@
         "traditions/french-language-camping"
       ],
       "file_id": null,
-      "word_count": 1134,
+      "word_count": 1137,
       "notes": "2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass (final article of 8) -- fixed a malformed header (the 'Sources:' field was listing raw source IDs instead of a count), moved the embedded 'Correction (2026-07-10)' paragraph into a new Research Notes > Revision History section, and fixed a real inconsistency the sediment had introduced: the Overview still described the two-site plan as 'ultimately abandoned' even though the article's own later correction established a signed 1979 lease and joint files through 1981-82 -- rewritten to match. Corrected open_questions count (was stale at 5, actual is 6, counting sub-item 2a). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6121,7 +6147,7 @@
         "traditions/order-of-owens"
       ],
       "file_id": null,
-      "word_count": 1473,
+      "word_count": 1471,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6274,7 +6300,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1671,
+      "word_count": 1673,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, moved the c_020 editorial-resolution narrative into a new Research Notes > Revision History section. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6393,7 +6419,7 @@
         "traditions/circus-and-cuckoo-day"
       ],
       "file_id": null,
-      "word_count": 795,
+      "word_count": 796,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6530,7 +6556,7 @@
         "traditions/french-language-camping"
       ],
       "file_id": null,
-      "word_count": 1724,
+      "word_count": 1727,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed a malformed header (Sources field was listing raw source IDs, and a duplicate 'Last Updated' line existed), moved the c_002 editorial-resolution parenthetical into a new Research Notes > Revision History section. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6684,7 +6710,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 1848,
+      "word_count": 1844,
       "notes": "RALPH R1 complete (2026-06-21): 30+ web searches returned zero new facts. Article meets draft criteria (Overview summary, 3 content sections, 3 sources). All remaining open questions require physical Concordia Archives access (P0145/12G). BAnQ newspaper facts (f_1326-f_1339) checked — none mention Camp Perrot. Advanced stub→draft. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- removed duplicate old-style HTML-comment header, moved the '12G sub-series' correction and the Batch 7 research-pass summary into a new Research Notes > Revision History section (this article previously had no Research Notes section). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6878,7 +6904,7 @@
         "traditions/swimming-at-kanawana"
       ],
       "file_id": null,
-      "word_count": 1765,
+      "word_count": 1766,
       "notes": "2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- removed duplicate old-style HTML-comment header, moved the c_018 and c_002 editorial-resolution narratives out of prose into a new visible Revision History section, trimmed the header's dated parenthetical. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -7009,7 +7035,7 @@
         "traditions/environmental-history"
       ],
       "file_id": null,
-      "word_count": 1010,
+      "word_count": 1011,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- trimmed the header's dated parenthetical, and fixed staleness: this article still described conflict c_007 as unresolved when it had actually been resolved (1979) back in Campaign 25 -- updated the Directorship section and Open Question 1 to state the resolved understanding, added a Research Notes > Revision History section. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -7123,7 +7149,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 1332,
+      "word_count": 1335,
       "tags": {
         "era": [
           "1960s"
@@ -7225,7 +7251,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1209,
+      "word_count": 1210,
       "tags": {
         "era": [
           "1930s",
@@ -7342,7 +7368,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 943,
+      "word_count": 941,
       "tags": {
         "era": [
           "1950s",
@@ -7486,7 +7512,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 1413,
+      "word_count": 1411,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- trimmed the header's dated parenthetical, moved the c_017 editorial-resolution narrative into a new Research Notes > Revision History section, fixed two Sources entries (13, 14) that still labeled the conflict 'unresolved', and fixed Open Questions numbering (was out of sequence: 1, 5, 2, 3, 4). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -7814,7 +7840,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1151,
+      "word_count": 1148,
       "tags": {
         "era": [
           "1910s",
@@ -7995,7 +8021,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 1718,
+      "word_count": 1720,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- trimmed the header's dated parenthetical; fixed a genuine citation-numbering bug where the Sources list had two entries each numbered '17.' and '22.' (disambiguated as 17b./22b., three inline markers corrected to point at the right one). No facts, source content, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8268,7 +8294,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1130,
+      "word_count": 1131,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header, softened two dated bold-label markers in prose ('Resolved 2026-07-09', 'Important disambiguation (2026-07-09)') into plain encyclopedic prose since they weren't corrections requiring a Revision History move. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8432,7 +8458,7 @@
         "traditions/lv-games"
       ],
       "file_id": null,
-      "word_count": 1672,
+      "word_count": 1674,
       "notes": "2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- folded the former 'R3 Verification Notes'/'E1 Review Notes' H3 sub-headings into a proper '## Research Notes' section (HTML-comment process log), trimmed the header's dated parenthetical. This article's main body had no embedded prose sediment to begin with. No facts, citations, or open questions changed; status unchanged. | 2026-07-11 (Workstream B): added the \"Camps at a Glance\" summary table and an explanatory paragraph tying it to the places/-vs-context/ folder split, per the approved wiki-expansion plan -- this page now serves as the satellite/peer-camp hub. No new facts/sources; surfaced a new open question (#6, present-day status of several camps unconfirmed). | 2026-07-11: Linked \"Camp Pine Crest\" table row and prose bullet to the new standalone places/camp-pine-crest.md article. | 2026-08-14 p_226: L&V origin claim softened from 'direct origin/source' to the documented 'inspired by' (YMCA Quebec's own wording); duplicate Pine Crest blog source consolidated; quebec-camp-landscape's stale Hayo-Went-Ha reading, retracted in lv-games.md on 2026-07-09, corrected here too.",
       "tags": {
         "era": [
@@ -8888,7 +8914,7 @@
         "traditions/music-between-the-wars"
       ],
       "file_id": null,
-      "word_count": 1075,
+      "word_count": 1077,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass (FINAL article of Wave 2) -- removed a duplicate old-style HTML-comment header, softened a dated bold-label marker in prose. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -9006,7 +9032,7 @@
         "site/otoreke-ski-lodge"
       ],
       "file_id": null,
-      "word_count": 1572,
+      "word_count": 1570,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header, corrected the Sources count in the header (was 8, actual is 9). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -9154,7 +9180,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 2089,
+      "word_count": 2093,
       "tags": {
         "era": [
           "1970s",
@@ -9470,7 +9496,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 615,
+      "word_count": 616,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header. No facts, citations, or open questions dropped; status unchanged (draft). | 2026-08-12 (p_218 VERIFY): removed the \"Possible Family Connection\" section and its obituary source per CLAUDE.md Phase 2 privacy rule -- it published genealogy about private individuals who were minors, on a disputed-confidence inference, and concluded no link to the subject existed. f_1952 preserved in KB, no longer reproduced in prose. See article Research Notes. | 2026-08-14 p_225 research: deep web research resolved three long-standing questions against PRIMARY sources (YMCA of Montreal news release 1970 + annual reports 1977-79 on Internet Archive; Camp Pascobac's own history page; broadcasting-history.ca).",
       "tags": {
         "era": [],
@@ -9485,7 +9511,7 @@
     },
     {
       "article_id": "timeline-overview",
-      "title": "Timeline Overview: Camp Kanawana Decade by Decade",
+      "title": "Kanawana Year by Year",
       "wiki_folder": "history",
       "status": "draft",
       "status_history": [
@@ -9500,28 +9526,152 @@
           "at": "2026-08-14T00:00:00Z",
           "by": "auto",
           "task": "VERIFY"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 0,
-      "kb_facts_used": [],
-      "sources_cited": [],
+      "kb_facts_used": [
+        "f_0233",
+        "f_0304",
+        "f_0439",
+        "f_1564",
+        "f_1577",
+        "f_2036",
+        "f_2117",
+        "f_2120",
+        "f_2291",
+        "f_5102",
+        "f_5266",
+        "f_5345",
+        "f_5586",
+        "f_5631",
+        "f_5717",
+        "f_5830",
+        "f_5883",
+        "f_5937",
+        "f_6265",
+        "f_6305"
+      ],
+      "sources_cited": [
+        "src_brochure_1922",
+        "src_canadian_almanac_1917_1918",
+        "src_cfcf_1941",
+        "src_flickr_kanawana_plaque_album",
+        "src_gazette_1897",
+        "src_history_1935",
+        "src_ia_autobiographical_sketch_1919",
+        "src_ia_canadian_camping_1962_12",
+        "src_ia_canadian_camping_collection",
+        "src_ia_cfcf_1939",
+        "src_ia_kanawana_directors_report_1976",
+        "src_ia_kanawana_history_1951",
+        "src_ia_kanawana_place_to_grow_1988",
+        "src_ia_kanawana_report_1969",
+        "src_ia_kanawana_report_1970",
+        "src_ia_kanawana_report_1971",
+        "src_ia_kanawana_report_1973",
+        "src_ia_kanawana_report_1974",
+        "src_ia_kanawana_report_1975",
+        "src_ia_kanawana_report_1979",
+        "src_ia_sgw_annual_report_1894_1895",
+        "src_ia_sgw_annual_report_1910",
+        "src_ia_the_lookout_1993",
+        "src_ia_ymca_annual_1994",
+        "src_ia_ymca_montreal_annual_reports_collection",
+        "src_ia_ymca_montreal_fonds_collection",
+        "src_kanawana_physical_archive_scans_2026",
+        "src_mcgill_daily_1972_10_27",
+        "src_mcmorris_thesis",
+        "src_newspapers_gazette_1918",
+        "src_oral_aronson",
+        "src_photo_knights_charter_challenges",
+        "src_photo_pip_award_plaque_2026",
+        "src_po_dept_annual_report_1911",
+        "src_umedia_ymca_yearbook_series",
+        "src_ymca_kanawana_team_2025",
+        "src_ymca_website",
+        "src_ymf_1928_come_to_kanawana_brochure",
+        "src_ymf_1959_report_of_older_boys_camps_summer",
+        "src_ymf_news_release_1967_07_28_202412",
+        "src_ymf_sgw_ymca_annual_report_1920",
+        "src_ymf_sgw_ymca_annual_report_1927",
+        "src_ymf_sgw_ymca_annual_report_1995",
+        "src_ymf_sgw_ymca_annual_report_2006",
+        "src_ymf_sgw_ymca_annual_report_2009",
+        "src_ymf_the_green_triangle_1932_07_23",
+        "src_ymf_the_green_triangle_1932_08_06",
+        "src_ymf_the_green_triangle_1932_08_13",
+        "src_ymf_ymca_impact_report_2024",
+        "src_ymf_ymca_rapport_impact_2025"
+      ],
       "open_questions": 1,
       "cross_links": [
-        "between-centennials",
-        "centennial-1967",
-        "centennial-1994",
-        "coeducation-gender",
-        "directors-index",
-        "environmental-history",
-        "founding-1894",
-        "interwar-era",
-        "modern-era",
-        "postwar-gap",
-        "sources-index",
-        "wartime-kanawana"
+        "connections/institutional-lineage/national-camping-day",
+        "documents/green-triangle",
+        "documents/kanawana-on-the-radio",
+        "history/before-1894",
+        "history/between-centennials",
+        "history/centennial-1967",
+        "history/centennial-1994",
+        "history/coeducation-gender",
+        "history/first-years-at-lake-kanawana",
+        "history/founding-1894",
+        "history/green-camp",
+        "history/interwar-era",
+        "history/kanawana-birthdays",
+        "history/kanawana-in-the-1980s",
+        "history/kanawana-today",
+        "history/modern-era",
+        "history/oldest-camp-question",
+        "history/postwar-gap",
+        "history/project-noosphere",
+        "history/wartime-kanawana",
+        "meta/attendance-series",
+        "meta/sources-index",
+        "people/a-ross-seaman",
+        "people/arleen-boyer",
+        "people/billy-ball",
+        "people/bruce-netherwood",
+        "people/dave-twynam",
+        "people/derek-walsh",
+        "people/directors-index",
+        "people/geoff-anderson",
+        "people/greig-macdiarmid",
+        "people/harold-cross",
+        "people/howie-langille",
+        "people/j-w-mcconnell",
+        "people/james-h-turner",
+        "people/joanna-hoad",
+        "people/justin-caldwell",
+        "people/leo-robitaille",
+        "people/marie-pierre-lacasse",
+        "people/murray-shantz",
+        "people/notable-alumni/stuart-mclean",
+        "people/roy-locke",
+        "people/sean-day",
+        "people/w-j-holliday",
+        "site/council-ring",
+        "site/dining-hall",
+        "site/kanawana-land",
+        "site/kanawana-post-office",
+        "site/lake-wilson",
+        "site/voyageurs-1959",
+        "traditions/acid-rain",
+        "traditions/environmental-history",
+        "traditions/fires-of-friendship",
+        "traditions/knights-of-kanawana",
+        "traditions/lv-games",
+        "traditions/order-of-owens",
+        "traditions/pip-alumni-award",
+        "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1499,
+      "word_count": 2125,
       "notes": "2026-07-11: Workstream B hub page. Synthesizes existing wiki articles into a decade-by-decade navigation hub per the approved wiki-expansion plan; adds no new facts or sources of its own (kb_facts_used/sources_cited intentionally empty -- every claim is already cited in the linked articles). Status left at 'draft' rather than following the normal RESEARCH+RALPH draft bar, since this is explicitly a hub/navigation page, not a primary-content article. | 2026-07-11: Linked all four new Workstream C4 era articles into the Decades-at-a-Glance table and decade prose sections, replacing \"no dedicated article yet\" placeholders. This delivers the hub-splitting stretch goal flagged in Open Question 2 (now resolved and removed). | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -9632,7 +9782,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1123,
+      "word_count": 1131,
       "notes": "2026-07-11: Workstream C1 spawn. Synthesizes an already-completed formal RALPH campaign (documented in directors-index.md's R8/R9 research notes, 2026-06-22) into a standalone article -- no new research conducted. Single-source reliance on the Camp Stephens Alumni blog for most biographical detail is preserved as an explicit limitation.",
       "tags": {
         "era": [
@@ -9740,6 +9890,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -9755,7 +9911,9 @@
         "f_2021",
         "f_2023",
         "f_2025",
-        "f_2026"
+        "f_2026",
+        "f_2094",
+        "f_6178"
       ],
       "sources_cited": [
         "src_camp_pascobac_history",
@@ -9764,17 +9922,24 @@
         "src_concordia_fonds",
         "src_ia_ymca_annual_report_1977_78",
         "src_ia_ymca_annual_report_1978_79",
-        "src_ia_ymca_news_release_1970_11_27"
+        "src_ia_ymca_montreal_annual_reports_collection",
+        "src_ia_ymca_news_release_1970_11_27",
+        "src_ymf_metropolitan_building_committee_1966_10_26"
       ],
       "open_questions": 2,
       "cross_links": [
-        "nelson-mcewen",
-        "directors-index",
-        "a-ross-seaman",
-        "centennial-1967"
+        "history/centennial-1967",
+        "people/a-ross-seaman",
+        "people/directors-index",
+        "people/geoff-anderson",
+        "people/leo-robitaille",
+        "people/nelson-mcewen",
+        "people/notable-alumni/richard-patten",
+        "site/camp-perrot",
+        "site/camp-perrot-later-years"
       ],
       "file_id": null,
-      "word_count": 951,
+      "word_count": 894,
       "notes": "2026-07-11: Workstream C1 spawn. Synthesizes existing facts from directors-index.md and nelson-mcewen.md -- no new research conducted. Corrected dangling source_id references (src_concordia_12B01 / src_concordia_ymca_fonds_12B01 -> src_concordia_atom_12B01) in kb/facts.json while preparing this article. | 2026-08-14 p_225 research: deep web research resolved three long-standing questions against PRIMARY sources (YMCA of Montreal news release 1970 + annual reports 1977-79 on Internet Archive; Camp Pascobac's own history page; broadcasting-history.ca).",
       "tags": {
         "era": [
@@ -9840,7 +10005,7 @@
         "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 719,
+      "word_count": 722,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. Public figure (Nobel Peace Prize acceptance on behalf of MSF, Order of Canada) -- no new research conducted, synthesizes already-cited facts.",
       "tags": {
         "era": [
@@ -9909,7 +10074,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 654,
+      "word_count": 657,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. Combines oral history (src_oral_aronson) with documented sources (Wikipedia, Canadian Encyclopedia); no conflict exists between them so no resolution needed. Corrected dangling source_id reference (src_cleghorn_wikipedia -> src_wikipedia_john_cleghorn) in kb/facts.json while preparing this article.",
       "tags": {
         "era": [
@@ -9979,7 +10144,7 @@
         "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 768,
+      "word_count": 769,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. No new research conducted, synthesizes already-cited facts. Corrected dangling source_id reference (src_ymca_quebec_pip_adam_2017 -> src_ymca_pip_adam) in kb/facts.json while preparing this article.",
       "tags": {
         "era": [
@@ -10070,7 +10235,7 @@
         "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 826,
+      "word_count": 837,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md AND from directors-index.md Camp Directors table (Bruce Netherwood was already a fully-documented Director 1988-1994, richer than the plan's Pip-Award-only framing suggested). Jay Netherwood folded in as a section rather than a separate stub given near-total absence of independent biographical material. Corrected a dangling source_id reference (src_concordia_p0145_12b04_finding_aid -> src_concordia_atom_12B04, also affecting f_1066) in kb/facts.json while preparing this article.",
       "tags": {
         "era": [
@@ -10149,7 +10314,7 @@
         "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 814,
+      "word_count": 812,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. No new research conducted. Corrected two dangling source_id references (src_patten_wikipedia -> src_wikipedia_richard_patten; src_hpmcgarry_patten_obituary -> src_patten_obituary) in kb/facts.json while preparing this article. | 2026-08-14 p_225 research: deep web research resolved three long-standing questions against PRIMARY sources (YMCA of Montreal news release 1970 + annual reports 1977-79 on Internet Archive; Camp Pascobac's own history page; broadcasting-history.ca).",
       "tags": {
         "era": [
@@ -10220,7 +10385,7 @@
         "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 707,
+      "word_count": 714,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. Set to stub (not draft) per CLAUDE.md pipeline requirements -- only 2 genuinely distinct sources exist, below the 3+ threshold for draft.",
       "tags": {
         "era": [
@@ -10248,6 +10413,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -10258,26 +10429,32 @@
         "f_1135",
         "f_1140",
         "f_1141",
-        "f_1416"
+        "f_1416",
+        "f_2035",
+        "f_4953",
+        "f_5786",
+        "f_5830"
       ],
       "sources_cited": [
         "src_amazon_dear_sam",
         "src_cbc_sam_jam_2015",
         "src_legacy_lazarus_obituary_2004",
         "src_myjewishlearning_lazarus",
-        "src_zeffy_lazarus_fund",
+        "src_photo_pip_award_plaque_2026",
         "src_torge_dear_sam_2007",
         "src_ymf_sgw_ymca_annual_report_2003_2004",
+        "src_ymf_ymca_impact_report_2022_eng",
         "src_ymf_ymca_impact_report_2022_fr",
-        "src_ymf_ymca_impact_report_2022_eng"
+        "src_zeffy_lazarus_fund"
       ],
       "open_questions": 3,
       "cross_links": [
-        "notable-alumni",
-        "pip-alumni-award"
+        "history/camperships",
+        "people/notable-alumni/notable-alumni",
+        "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 2377,
+      "word_count": 834,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. No new research conducted. Noted but did not fix a pre-existing fact-to-source mis-citation (f_0611 cites src_newspapers_gazette_1913, an unrelated 1913 article) -- flagged as a KB cleanup item rather than guessed at.",
       "tags": {
         "era": [
@@ -10367,7 +10544,7 @@
         "traditions/myths-and-legends"
       ],
       "file_id": null,
-      "word_count": 944,
+      "word_count": 943,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md \"Other Notable Alumni\" section. Synthesizes existing research including myths-and-legends.md Batch 7 finding (1951 primary source naming Charlton as the person who proposed the camp name). Fixed a pre-existing link-text bug in myths-and-legends.md (text \"R.L. Charlton\" was linked to people/ralph-dawson instead of a Charlton article). Corrected a dangling source_id reference (src_concordia_fonds_12A -> src_concordia_p0145_12a_finding_aid, affecting f_1151) in kb/facts.json while preparing this article. | 2026-07-11: p_214 VERIFY -- Open Question 3 marked exhausted (5-surface Furness fleet search, zero matches).",
       "tags": {
         "era": [
@@ -10440,7 +10617,7 @@
         "traditions/cit-lit-program"
       ],
       "file_id": null,
-      "word_count": 384,
+      "word_count": 385,
       "notes": "2026-07-11: Workstream C (institutional-role director) spawn, split from directors-index.md Two-Tier Era On-Site Directors table. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -10615,7 +10792,7 @@
         "people/sean-day"
       ],
       "file_id": null,
-      "word_count": 605,
+      "word_count": 602,
       "notes": "2026-07-11: Workstream C (institutional-role director) spawn, split from directors-index.md Two-Tier Era On-Site Directors table. No new research conducted. One fact (f_1109) cites a genuinely un-cached source_id (src_ymca_kanawana_town_hall, no obvious real equivalent) -- deliberately left uncited, flagged as a KB cleanup item. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -10682,7 +10859,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 388,
+      "word_count": 389,
       "notes": "2026-07-11: Workstream C (institutional-role director) spawn, split from directors-index.md. Set to stub given genuine thinness beyond annual-report tenure records. Follows the already-resolved conflict c_015 (documented dates over oral history, per operator directive 2026-07-07) rather than re-litigating it.",
       "tags": {
         "era": [
@@ -10772,7 +10949,7 @@
         "traditions/lv-games"
       ],
       "file_id": null,
-      "word_count": 1443,
+      "word_count": 1451,
       "notes": "2026-07-11: Workstream C2 spawn -- the one genuine new-place candidate on the approved shortlist (Camp Stephens and Camp Dorval held/folded into the satellite hub per the plan). Synthesizes already-cited facts from lv-games.md and quebec-camp-landscape.md; no new research conducted. | 2026-08-14 p_226: L&V origin claim softened from 'direct origin/source' to the documented 'inspired by' (YMCA Quebec's own wording); duplicate Pine Crest blog source consolidated; quebec-camp-landscape's stale Hayo-Went-Ha reading, retracted in lv-games.md on 2026-07-09, corrected here too.",
       "tags": {
         "era": [
@@ -11006,7 +11183,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1727,
+      "word_count": 1731,
       "notes": "2026-07-11: Workstream C3 spawn -- structured, decades-spanning program synthesized from 5 scattered articles into a standalone article. No new research conducted. Individual plaque-roster names deliberately not reproduced here (privacy carve-out for C5-listed names already collectively catalogued in directors-index.md). | 2026-08-14 p_226: applied the programs/places BLOCKING fixes from the p_218 audit.",
       "tags": {
         "era": [
@@ -11106,7 +11283,7 @@
         "traditions/music-between-the-wars"
       ],
       "file_id": null,
-      "word_count": 1554,
+      "word_count": 1552,
       "notes": "2026-07-11: Workstream C4 spawn (1 of 4). Connective-narrative synthesis, no new research conducted. | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -11195,7 +11372,7 @@
         "traditions/cit-lit-program"
       ],
       "file_id": null,
-      "word_count": 1412,
+      "word_count": 1417,
       "notes": "2026-07-11: Workstream C4 spawn (2 of 4). Connective-narrative synthesis, no new research conducted. Directly addresses CLAUDE.md-named \"1947-2003 director gap\" for its earliest, thinnest span. | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -11302,7 +11479,7 @@
         "site/les-voyageurs-de-la-verendrye"
       ],
       "file_id": null,
-      "word_count": 1522,
+      "word_count": 1526,
       "notes": "2026-07-11: Workstream C4 spawn (3 of 4). Connective-narrative synthesis, no new research conducted. | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit. | 2026-08-14 p_225 research: deep web research resolved three long-standing questions against PRIMARY sources (YMCA of Montreal news release 1970 + annual reports 1977-79 on Internet Archive; Camp Pascobac's own history page; broadcasting-history.ca).",
       "tags": {
         "era": [
@@ -11447,7 +11624,7 @@
         "traditions/lv-games"
       ],
       "file_id": null,
-      "word_count": 1562,
+      "word_count": 1566,
       "notes": "2026-07-11: Workstream C4 spawn (4 of 4, final). Connective-narrative synthesis, no new research conducted. Ties together this session's institutional-role-director spawns into continuous narrative history. This completes Workstream C4 and the full operator-approved plan. | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -11604,7 +11781,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 312,
+      "word_count": 315,
       "notes": "2026-07-11: Spawned per operator's direct authorization revising the C5 privacy policy. Only 2 bare plaque-transcription facts exist; per operator's explicit choice, no invented tenure/roles/biography beyond what the plaques show. No new research conducted.",
       "tags": {
         "era": [
@@ -11689,7 +11866,7 @@
         "traditions/lv-games"
       ],
       "file_id": null,
-      "word_count": 1760,
+      "word_count": 1761,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy -- mis-categorized originally, since he's a substantially-documented 1935-1938 Camp Chief, not a plaque-only name. No new research conducted.",
       "tags": {
         "era": [
@@ -11744,7 +11921,7 @@
         "people/sean-day"
       ],
       "file_id": null,
-      "word_count": 287,
+      "word_count": 285,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy. Genuinely thin -- single-year annual-report title only. No new research conducted.",
       "tags": {
         "era": [
@@ -11809,7 +11986,7 @@
         "people/sean-day"
       ],
       "file_id": null,
-      "word_count": 312,
+      "word_count": 310,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -11884,7 +12061,7 @@
         "people/local-advisory-committee"
       ],
       "file_id": null,
-      "word_count": 492,
+      "word_count": 490,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -11952,7 +12129,7 @@
         "people/local-advisory-committee"
       ],
       "file_id": null,
-      "word_count": 266,
+      "word_count": 264,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -12021,7 +12198,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 402,
+      "word_count": 401,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -12165,7 +12342,7 @@
         "people/nelson-mcewen"
       ],
       "file_id": null,
-      "word_count": 728,
+      "word_count": 730,
       "notes": "Created 2026-08-14 from the digitized Montreal YMCA annual reports (complete 1929-1955) and Green Triangle run. Fills the previously-blank 1932-1934 directorship slot; carries a standing caution against merging two different W.H. Spearmans."
     },
     {
@@ -12262,7 +12439,7 @@
         "site/kanawana-buildings"
       ],
       "file_id": null,
-      "word_count": 1443,
+      "word_count": 1442,
       "notes": "Verified claim by claim 2026-12-23 (p_287)."
     },
     {
@@ -12334,7 +12511,7 @@
         "traditions/values-for-living"
       ],
       "file_id": null,
-      "word_count": 948,
+      "word_count": 953,
       "notes": "Verified claim by claim 2026-12-23 (p_287)."
     },
     {
@@ -12407,7 +12584,7 @@
         "traditions/lv-games"
       ],
       "file_id": null,
-      "word_count": 1096,
+      "word_count": 1105,
       "notes": "Verified claim by claim 2026-12-23 (p_287)."
     },
     {
@@ -12486,7 +12663,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 1250,
+      "word_count": 1247,
       "notes": "Verified claim by claim 2026-12-23 (p_287)."
     },
     {
@@ -12577,7 +12754,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 1503,
+      "word_count": 1505,
       "notes": "Verified claim by claim 2026-12-23 (p_287)."
     },
     {
@@ -12729,7 +12906,7 @@
         "site/camp-otoreke"
       ],
       "file_id": null,
-      "word_count": 2410,
+      "word_count": 2415,
       "notes": "Created 2026-08-14 (p_256) from the 114-annual-report sweep. ~60 seasons of camper counts and camper-weeks, 1894-2023, with SIX internal inconsistencies carried as flags rather than resolved -- every one of them the association contradicting itself. Kept as a separate article so the contradictions travel with the numbers. No aggregate totals computed: too many missing years, the 1998-2001 rows count a different population, and the two documented lifetime totals (40,000 in 1964, 34,000 in 1984) contradict each other. Marked draft, not stub, because it is transcription of primary figures rather than synthesis; NOT yet VERIFY-passed -- figures should be spot-checked against the OCR before advancing."
     },
     {
@@ -12796,7 +12973,7 @@
         "site/camp-perrot"
       ],
       "file_id": null,
-      "word_count": 1473
+      "word_count": 1477
     },
     {
       "article_id": "t-duncan-patton",
@@ -12880,13 +13057,13 @@
         "people/ross-bannerman"
       ],
       "file_id": null,
-      "word_count": 1600
+      "word_count": 1603
     },
     {
       "article_id": "multi-year-index",
-      "title": "Named People Across Multiple Years",
+      "title": "The Names That Come Back",
       "wiki_folder": "people",
-      "status": "R3-verified",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -12905,6 +13082,12 @@
           "at": "2026-09-02T11:46:42Z",
           "by": "auto",
           "task": "VERIFY"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -12919,27 +13102,33 @@
         "f_2356",
         "f_2357",
         "f_2358",
-        "f_2370"
+        "f_2370",
+        "f_5890"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
-        "src_oral_aronson_tasse_family",
-        "src_oral_aronson_julien_tasse_caretaker"
+        "src_ia_kanawana_report_1964",
+        "src_oral_aronson_julien_tasse_caretaker",
+        "src_oral_aronson_tasse_family"
       ],
       "open_questions": 3,
       "cross_links": [
+        "meta/plaque-audit",
         "people/directors-index",
+        "people/julien-tasse",
+        "people/section-directors",
+        "site/dining-hall",
         "traditions/cit-lit-program",
-        "meta/plaque-audit"
+        "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 5229
+      "word_count": 3912
     },
     {
       "article_id": "plaque-audit",
-      "title": "The Plaque Audit",
+      "title": "Reading the Plaques",
       "wiki_folder": "meta",
-      "status": "R3-verified",
+      "status": "draft",
       "status_history": [
         {
           "status": "draft",
@@ -12952,6 +13141,12 @@
           "at": "2026-09-02T11:46:42Z",
           "by": "auto",
           "task": "VERIFY"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -12961,7 +13156,12 @@
         "f_2332",
         "f_2333",
         "f_2334",
-        "f_2335"
+        "f_2335",
+        "f_2386",
+        "f_2450",
+        "f_5889",
+        "f_5894",
+        "f_5895"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
@@ -12969,12 +13169,18 @@
       ],
       "open_questions": 3,
       "cross_links": [
-        "people/multi-year-index",
+        "history/coeducation-gender",
+        "meta/sources-index",
         "people/directors-index",
-        "traditions/traditions-and-culture"
+        "people/multi-year-index",
+        "people/notable-alumni/john-cleghorn",
+        "people/section-directors",
+        "site/dining-hall",
+        "site/named-places-and-camp-vocabulary",
+        "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 2093
+      "word_count": 1104
     },
     {
       "article_id": "knights-of-kanawana",
@@ -13179,7 +13385,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1553
+      "word_count": 1551
     },
     {
       "article_id": "julien-tasse",
@@ -13380,7 +13586,7 @@
         "traditions/wilderness-camp-1973"
       ],
       "file_id": null,
-      "word_count": 1771
+      "word_count": 1775
     },
     {
       "article_id": "oldest-camp-question",
@@ -13555,7 +13761,7 @@
         "site/camp-otoreke"
       ],
       "file_id": null,
-      "word_count": 1925
+      "word_count": 1930
     },
     {
       "article_id": "points-of-contact",
@@ -13679,19 +13885,25 @@
         "traditions/lv-games-trophy"
       ],
       "file_id": null,
-      "word_count": 1766
+      "word_count": 1768
     },
     {
       "article_id": "jared-macsween",
       "title": "Jared MacSween",
       "wiki_folder": "people",
-      "status": "stub",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
           "at": "2026-09-05T00:00:00Z",
           "by": "auto",
           "task": "RESEARCH"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -13702,19 +13914,19 @@
         "f_5881"
       ],
       "sources_cited": [
-        "src_ymca_quebec_pip_macsween_2026",
-        "src_flickr_kanawana_plaque_album"
+        "src_flickr_kanawana_plaque_album",
+        "src_ymca_quebec_pip_macsween_2026"
       ],
       "open_questions": 4,
       "cross_links": [
-        "traditions/pip-alumni-award",
+        "connections/related-camps/points-of-contact",
         "people/bruce-netherwood",
-        "people/notable-alumni/carol-skinner",
         "people/hedley-dimock",
-        "connections/related-camps/points-of-contact"
+        "people/notable-alumni/carol-skinner",
+        "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 1004,
+      "word_count": 679,
       "tags": [
         "people",
         "pip-award",
@@ -13731,6 +13943,12 @@
         {
           "status": "draft",
           "at": "2026-09-05T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
         }
@@ -13758,19 +13976,24 @@
       ],
       "open_questions": 4,
       "cross_links": [
+        "connections/institutional-lineage/canadian-camping-magazine",
         "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/french-language-camping-national",
+        "connections/institutional-lineage/quebec-camp-accreditation",
+        "connections/institutional-lineage/quebec-camping-association",
+        "connections/related-camps/quebec-camp-landscape",
+        "people/a-ross-seaman",
         "people/directors-index"
       ],
       "file_id": null,
-      "word_count": 1358,
+      "word_count": 1212,
       "tags": [
         "people",
         "quebec-camping-association",
         "acq",
         "institutions"
       ],
-      "notes": "Created 2026-09-05 (p_336). Draft rather than stub: six sources, a dated chronology in his own words and a career across three decades of the provincial association. NO Kanawana connection is asserted -- he is here because the association he built accredits Kanawana and because this wiki's account of that association's descent rests on his testimony, and Open Question 3 says plainly that no source puts him and Kanawana's people in a room together.",
-      "reader_facing": true
+      "notes": "Created 2026-09-05 (p_336). Draft rather than stub: six sources, a dated chronology in his own words and a career across three decades of the provincial association. NO Kanawana connection is asserted -- he is here because the association he built accredits Kanawana and because this wiki's account of that association's descent rests on his testimony, and Open Question 3 says plainly that no source puts him and Kanawana's people in a room together."
     },
     {
       "article_id": "maureen-mcbride",
@@ -13820,7 +14043,7 @@
         "traditions/camp-songs-cheers"
       ],
       "file_id": null,
-      "word_count": 539,
+      "word_count": 543,
       "notes": "Spawned 2026-09-06 under p_441 from the first cover-to-cover read of The Lookout Vol. 1 No. 3.",
       "tags": {
         "era": [
@@ -13893,7 +14116,7 @@
         "site/camp-perrot"
       ],
       "file_id": null,
-      "word_count": 1088,
+      "word_count": 1087,
       "notes": "Spawned 2026-09-06 under p_441 from the first read of the 1943 season report. The camp was previously known to this project only as a Concordia sub-series number.",
       "tags": {
         "era": [
@@ -13958,7 +14181,7 @@
         "people/tony-shorgan"
       ],
       "file_id": null,
-      "word_count": 1244,
+      "word_count": 1243,
       "open_questions": 3
     },
     {
@@ -14051,7 +14274,7 @@
         "traditions/cit-lit-program"
       ],
       "file_id": null,
-      "word_count": 1184,
+      "word_count": 1181,
       "open_questions": 4
     },
     {
@@ -14091,7 +14314,7 @@
         "traditions/french-language-camping"
       ],
       "file_id": null,
-      "word_count": 1139,
+      "word_count": 1144,
       "open_questions": 4
     },
     {
@@ -14130,7 +14353,7 @@
         "traditions/badges-and-honours"
       ],
       "file_id": null,
-      "word_count": 1076,
+      "word_count": 1079,
       "open_questions": 4
     },
     {
@@ -14183,7 +14406,7 @@
         "people/w-j-holliday"
       ],
       "file_id": null,
-      "word_count": 744
+      "word_count": 745
     },
     {
       "article_id": "boys-work-secretaries",
@@ -14272,7 +14495,7 @@
         "people/w-j-holliday"
       ],
       "file_id": null,
-      "word_count": 1934
+      "word_count": 1936
     },
     {
       "article_id": "wallace-forgie",
@@ -14326,7 +14549,7 @@
         "people/directors-index"
       ],
       "file_id": null,
-      "word_count": 1459
+      "word_count": 1458
     },
     {
       "article_id": "indian-lore-programming",
@@ -14406,7 +14629,7 @@
         "traditions/myths-and-legends"
       ],
       "file_id": null,
-      "word_count": 1966
+      "word_count": 1968
     },
     {
       "article_id": "acid-rain",
@@ -14448,7 +14671,7 @@
         "traditions/environmental-history"
       ],
       "file_id": null,
-      "word_count": 1434
+      "word_count": 1438
     },
     {
       "article_id": "les-voyageurs-de-la-verendrye",
@@ -14527,7 +14750,7 @@
         "traditions/wilderness-camp-1973"
       ],
       "file_id": null,
-      "word_count": 1403,
+      "word_count": 1406,
       "tags": [
         "spinout"
       ],
@@ -14573,7 +14796,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 1236,
+      "word_count": 1238,
       "tags": [
         "spinout"
       ],
@@ -14632,7 +14855,7 @@
         "site/otoreke-between-the-wars"
       ],
       "file_id": null,
-      "word_count": 773,
+      "word_count": 775,
       "notes": "Created 2026-09-07 by a p_452 spinout from people/directors-index.md, where 1,143 words about Holliday had accumulated under a heading naming the research episode rather than the man. Entered as draft per project-docs/spinout-rule.md: the prose was reviewed in the index, the structure was not."
     },
     {
@@ -14700,7 +14923,7 @@
         "traditions/circus-and-cuckoo-day"
       ],
       "file_id": null,
-      "word_count": 1339,
+      "word_count": 1343,
       "notes": "Created 2026-09-07. The two Kidds were on Kanawana's staff six years apart and were brothers; the material had accumulated inside traditions-and-culture.md's 1940 circus passage, which does not fit two biographies. Filed under notable-alumni on the hub-and-spoke test: J. Roby Kidd would warrant an article if Kanawana had never existed. One article rather than two, on the cushing-family and page-family precedent, because the Kanawana story is one story.",
       "tags": {
         "era": [
@@ -14862,19 +15085,25 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1472
+      "word_count": 1473
     },
     {
       "article_id": "robb-evis",
       "title": "Robb Evis",
       "wiki_folder": "people",
-      "status": "stub",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
           "at": "2026-12-22T00:00:00Z",
           "by": "auto",
           "task": "RESEARCH"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -14892,23 +15121,24 @@
         "f_5880"
       ],
       "sources_cited": [
-        "src_oral_aronson",
-        "src_paddlefoot_history",
-        "src_flickr_kanawana_plaque_album",
         "src_corp_registry_paddlefoot",
+        "src_flickr_kanawana_plaque_album",
+        "src_oral_aronson",
         "src_paddlefoot_director",
+        "src_paddlefoot_history",
         "src_paddlefoot_home",
         "src_wss_our_staff"
       ],
       "open_questions": 3,
       "cross_links": [
+        "connections/institutional-lineage/taylor-statten",
         "people/directors-index",
         "people/jared-macsween",
-        "connections/institutional-lineage/taylor-statten",
-        "people/notable-alumni/notable-alumni"
+        "people/notable-alumni/notable-alumni",
+        "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 570,
+      "word_count": 410,
       "tags": [
         "people"
       ],
@@ -14918,13 +15148,19 @@
       "article_id": "steve-leckman",
       "title": "Steve Leckman",
       "wiki_folder": "people",
-      "status": "stub",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
           "at": "2026-12-22T00:00:00Z",
           "by": "auto",
           "task": "RESEARCH"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -14937,19 +15173,21 @@
         "f_5867"
       ],
       "sources_cited": [
+        "src_leckman_fb_resiliencendg2020",
         "src_leckman_fb_ykanawana2011",
         "src_leckman_wilderness_awareness",
-        "src_programmescoyote_campsquebec",
-        "src_leckman_fb_resiliencendg2020"
+        "src_programmescoyote_campsquebec"
       ],
       "open_questions": 3,
       "cross_links": [
+        "history/modern-era",
         "people/directors-index",
         "people/notable-alumni/notable-alumni",
-        "history/modern-era"
+        "traditions/camp-songs-cheers",
+        "traditions/environmental-history"
       ],
       "file_id": null,
-      "word_count": 485,
+      "word_count": 395,
       "tags": [
         "people"
       ],
@@ -15069,7 +15307,7 @@
         "site/the-kanawana-site"
       ],
       "file_id": null,
-      "word_count": 1283,
+      "word_count": 1282,
       "tags": [
         "history"
       ],
@@ -15127,7 +15365,7 @@
         "traditions/cit-lit-program"
       ],
       "file_id": null,
-      "word_count": 791,
+      "word_count": 792,
       "tags": [
         "history"
       ],
@@ -15176,7 +15414,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 779,
+      "word_count": 782,
       "tags": [
         "history"
       ],
@@ -15239,7 +15477,7 @@
         "people/sean-day"
       ],
       "file_id": null,
-      "word_count": 577,
+      "word_count": 575,
       "tags": [
         "people"
       ],
@@ -15351,7 +15589,7 @@
         "site/camp-otoreke"
       ],
       "file_id": null,
-      "word_count": 1067,
+      "word_count": 1073,
       "tags": [
         "history"
       ],
@@ -15433,7 +15671,7 @@
         "people/t-duncan-patton"
       ],
       "file_id": null,
-      "word_count": 1287,
+      "word_count": 1290,
       "tags": [
         "connections"
       ],
@@ -15497,7 +15735,7 @@
         "site/camp-perrot"
       ],
       "file_id": null,
-      "word_count": 1277,
+      "word_count": 1281,
       "tags": [
         "history"
       ],
@@ -15564,7 +15802,7 @@
         "site/otoreke-between-the-wars"
       ],
       "file_id": null,
-      "word_count": 1792,
+      "word_count": 1793,
       "tags": [
         "site"
       ],
@@ -15644,7 +15882,7 @@
         "traditions/camp-songs-cheers"
       ],
       "file_id": null,
-      "word_count": 1957,
+      "word_count": 1955,
       "tags": [
         "site"
       ],
@@ -15781,7 +16019,7 @@
         "traditions/french-language-camping"
       ],
       "file_id": null,
-      "word_count": 1651,
+      "word_count": 1655,
       "tags": [
         "site"
       ],
@@ -15896,7 +16134,7 @@
         "people/maureen-mcbride"
       ],
       "file_id": null,
-      "word_count": 545,
+      "word_count": 542,
       "tags": [
         "people"
       ],
@@ -15990,7 +16228,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 2342,
+      "word_count": 2341,
       "tags": [
         "history"
       ],
@@ -16156,7 +16394,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 2042,
+      "word_count": 2043,
       "tags": [
         "site"
       ],
@@ -16281,7 +16519,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 798,
+      "word_count": 799,
       "tags": [
         "site"
       ],
@@ -16324,7 +16562,7 @@
         "traditions/swimming-at-kanawana"
       ],
       "file_id": null,
-      "word_count": 1188,
+      "word_count": 1189,
       "tags": [
         "traditions"
       ],
@@ -16381,7 +16619,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1008,
+      "word_count": 1012,
       "tags": [
         "traditions"
       ],
@@ -16427,7 +16665,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 906,
+      "word_count": 908,
       "tags": [
         "traditions"
       ],
@@ -16472,7 +16710,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 785,
+      "word_count": 789,
       "tags": [
         "traditions"
       ],
@@ -16507,7 +16745,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 901,
+      "word_count": 903,
       "tags": [
         "traditions"
       ],
@@ -16556,7 +16794,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 905,
+      "word_count": 915,
       "tags": [
         "traditions"
       ],
@@ -16677,7 +16915,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1793,
+      "word_count": 1795,
       "tags": [
         "traditions"
       ],
@@ -16726,7 +16964,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1519,
+      "word_count": 1521,
       "tags": [
         "traditions"
       ],
@@ -16781,7 +17019,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1662,
+      "word_count": 1664,
       "tags": [
         "traditions"
       ],
@@ -16985,7 +17223,7 @@
         "traditions/environmental-history"
       ],
       "file_id": null,
-      "word_count": 1571,
+      "word_count": 1575,
       "tags": [
         "connections"
       ],
@@ -17097,7 +17335,7 @@
         "traditions/badges-and-honours"
       ],
       "file_id": null,
-      "word_count": 975,
+      "word_count": 977,
       "tags": [
         "people"
       ],
@@ -17140,7 +17378,7 @@
         "traditions/cit-lit-program"
       ],
       "file_id": null,
-      "word_count": 1118,
+      "word_count": 1123,
       "tags": [
         "people"
       ],
@@ -17197,7 +17435,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1145,
+      "word_count": 1147,
       "tags": [
         "history"
       ],
@@ -17291,7 +17529,7 @@
         "traditions/cheers-and-yells"
       ],
       "file_id": null,
-      "word_count": 1078,
+      "word_count": 1080,
       "tags": [
         "traditions"
       ],
@@ -17452,7 +17690,7 @@
         "traditions/environmental-history"
       ],
       "file_id": null,
-      "word_count": 939,
+      "word_count": 940,
       "tags": [
         "connections"
       ],
@@ -17506,7 +17744,7 @@
         "traditions/music-between-the-wars"
       ],
       "file_id": null,
-      "word_count": 1404,
+      "word_count": 1406,
       "tags": [
         "documents"
       ],
@@ -17554,7 +17792,7 @@
         "people/derek-walsh"
       ],
       "file_id": null,
-      "word_count": 1054,
+      "word_count": 1055,
       "tags": [
         "documents"
       ],
@@ -17772,7 +18010,7 @@
         "site/otoreke-later-years"
       ],
       "file_id": null,
-      "word_count": 873,
+      "word_count": 880,
       "tags": [
         "site"
       ],
@@ -17825,7 +18063,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 1137,
+      "word_count": 1146,
       "tags": [
         "history"
       ],
@@ -17864,7 +18102,7 @@
         "traditions/environmental-history"
       ],
       "file_id": null,
-      "word_count": 1088,
+      "word_count": 1090,
       "tags": [
         "connections"
       ],
@@ -17903,7 +18141,7 @@
         "site/council-ring"
       ],
       "file_id": null,
-      "word_count": 1256,
+      "word_count": 1270,
       "tags": [
         "connections"
       ],
@@ -17939,7 +18177,7 @@
         "traditions/cit-lit-program"
       ],
       "file_id": null,
-      "word_count": 1495,
+      "word_count": 1492,
       "tags": [
         "connections"
       ],
@@ -17990,7 +18228,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1493,
+      "word_count": 1494,
       "tags": [
         "traditions"
       ],
@@ -18093,7 +18331,7 @@
         "traditions/french-language-camping"
       ],
       "file_id": null,
-      "word_count": 1519,
+      "word_count": 1521,
       "tags": [
         "connections"
       ],
@@ -18235,12 +18473,67 @@
         "people/roy-locke"
       ],
       "file_id": null,
-      "word_count": 997,
+      "word_count": 1000,
       "tags": [
         "connections"
       ],
       "notes": "Split from hedley-dimock 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "canadian-camping-magazine",
+      "title": "*Canadian Camping* Magazine",
+      "wiki_folder": "connections/institutional-lineage",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_2475",
+        "f_3358",
+        "f_3385",
+        "f_3564",
+        "f_3565",
+        "f_3566",
+        "f_3569",
+        "f_3570",
+        "f_3571",
+        "f_3594",
+        "f_4487",
+        "f_4525",
+        "f_4558",
+        "f_4559",
+        "f_4589",
+        "f_4708",
+        "f_4713",
+        "f_4722",
+        "f_4930"
+      ],
+      "sources_cited": [
+        "src_ia_canadian_camping_collection"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "connections/institutional-lineage/camp-directors-in-print",
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/cca-national-office",
+        "connections/institutional-lineage/mary-edgar",
+        "history/between-centennials",
+        "meta/sources-index",
+        "traditions/acid-rain"
+      ],
+      "file_id": null,
+      "word_count": 1065,
+      "tags": [
+        "connections"
+      ],
+      "notes": "Split from canadian-camping-movement 2026-12-25 (project-docs/spinout-rule.md)."
     }
   ],
-  "article_count": 190
+  "article_count": 191
 }

@@ -41,7 +41,7 @@ In the summer of 2024 he became the fifteenth person to receive [[traditions/pip
 
 - [[traditions/pip-alumni-award|The Pip Award]]
 - [[people/derek-walsh|Derek Walsh]]
-- [[traditions/motto-and-spelling|The Motto and the Spelling]]
+- [[traditions/motto-and-spelling|Non Nobis Solum and the K in Kamp]]
 - [[people/notable-alumni/john-cleghorn|John Cleghorn]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
 

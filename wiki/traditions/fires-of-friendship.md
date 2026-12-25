@@ -77,10 +77,10 @@ A camper had the last word, in *The Chestnut* of 1965:[^16]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[site/council-ring|The Council Ring]]
 - [[people/greig-macdiarmid|Greig Macdiarmid]]
-- [[history/interwar-era|Kanawana Between the Wars]]
+- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
 - [[traditions/french-language-camping|French at Kanawana]]
-- [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
-- [[history/girls-at-a-boys-camp|Girls at a Boys' Camp]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
+- [[history/girls-at-a-boys-camp|Girls at a Boys' Camp (1923-1967)]]
 
 ## Sources
 

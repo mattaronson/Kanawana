@@ -62,8 +62,8 @@ The program had a skit and a story too. [[documents/kanawana-on-the-radio|Kanawa
 - [[traditions/camp-songs-cheers|Camp Songs]]
 - [[traditions/cheers-and-yells|Cheers and Yells]]
 - [[documents/otoreke-songbook|The Otoreke Songbook]]
-- [[history/interwar-era|Kanawana Between the Wars]]
-- [[people/notable-alumni/harold-potter|Harold Potter]]
+- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
+- [[people/notable-alumni/harold-potter|Harold H. Potter]]
 - [[documents/green-triangle|The Green Triangle]]
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
 

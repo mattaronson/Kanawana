@@ -80,11 +80,11 @@ The boys of 1936 had their lean-to across the lake. It is the same idea: sooner 
 
 ## Related Articles
 
-- [[traditions/programs-activities|Programs and Activities]]
+- [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[traditions/swimming-at-kanawana|Swimming at Kanawana]]
-- [[traditions/camp-songs-cheers|Camp Songs and Cheers]]
+- [[traditions/camp-songs-cheers|Camp Songs]]
 - [[site/council-ring|The Council Ring]]
-- [[history/interwar-era|Kanawana Between the Wars]]
+- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
 - [[history/kanawana-today|Kanawana Today]]
 
 ## Sources

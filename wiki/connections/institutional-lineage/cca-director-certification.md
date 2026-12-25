@@ -65,7 +65,7 @@ No staff manual of Kanawana's from those years has turned up. The camp had been 
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
 - [[connections/institutional-lineage/cca-national-office|"Will We Survive?" The National Camping Office]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[people/derek-walsh|Derek Walsh]]
 
 ## Sources

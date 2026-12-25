@@ -51,9 +51,9 @@ French is never far away. The camp asks its summer staff to "speak English and h
 - [[connections/institutional-lineage/french-language-camping-national|French Joins the Canadian Camping Association]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[traditions/groups-at-kanawana|Visiting Groups at Kanawana]]
-- [[site/otoreke-later-years|Otoreke's Later Years]]
+- [[site/otoreke-later-years|Otoreke's Later Years (1946-1982)]]
 - [[people/geoff-anderson|Geoff Anderson]]
-- [[history/modern-era|The Modern Era]]
+- [[history/modern-era|The Modern Era (1995-Present)]]
 
 ## Sources
 

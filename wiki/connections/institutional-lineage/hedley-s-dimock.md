@@ -44,9 +44,9 @@ Since 1965 the American Camp Association has given a Hedley S. Dimock Award to p
 - [[people/hedley-dimock|Hedley Dimock and the Kanawana Counsellors]]
 - [[connections/institutional-lineage/taylor-statten|Taylor Statten, the Chief]]
 - [[connections/institutional-lineage/wallace-forgie|Wallace Forgie, the Commodore]]
-- [[people/roy-locke|Roy Locke]]
+- [[people/roy-locke|Roy D. Locke]]
 - [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
 
 ## Sources

@@ -52,12 +52,12 @@ William Henry Ball died on 17 December 1955.[^19] It was more than sixty years s
 
 ## Related Articles
 
-- [[history/before-1894|Before Kanawana: The Road to the First Camp]]
-- [[history/founding-1894|The Founding of Camp Kanawana]]
+- [[history/before-1894|Before Kanawana: The Road to the First Camp (1873-1893)]]
+- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
 - [[people/t-duncan-patton|T. Duncan Patton]]
 - [[people/da-budge|D. A. Budge]]
 - [[people/cushing-family|The Cushing Family]]
-- [[site/otoreke-early-years|Otoreke's Early Years]]
+- [[site/otoreke-early-years|The Island Camp on Lake Saint-Joseph (1894-1909)]]
 - [[people/directors-index|Who Ran Kanawana]]
 
 ## Sources

@@ -26,7 +26,7 @@ What made it work, the writer thought, was "the companionship of an older counse
 
 [[people/murray-shantz|Murray B. Shantz]] came from the Cornwall YMCA that same month. The agenda of a meeting in April 1956 calls him "Director of Kamp Kanawana," and the YMCA's *Year Books* list him in the post in 1957 and 1958.[^4] He left in 1959 for the YMCA's National Council.
 
-Others who would matter to Kanawana were at different camps in those years. [[people/ross-bannerman|Ross Bannerman]], whom McEwen recruited in 1951 for Camp Pascobac, went on to direct Camp Stephens in Winnipeg, and in 1969 wrote a report on Kanawana. [[people/a-ross-seaman|Ross Seaman]] had been director of [[site/camp-perrot|Camp Perrot]], where he had planted trees himself "about 1950."[^5]
+Others who would matter to Kanawana were at different camps in those years. [[people/ross-bannerman|Ross Bannerman]], who came into YMCA work through McEwen, directed Camp Pascobac in New Brunswick in 1951 and later Camp Stephens in Manitoba, and in 1969 wrote a report on Kanawana. [[people/a-ross-seaman|Ross Seaman]] had been director of [[site/camp-perrot|Camp Perrot]], where he had planted trees himself "about 1950."[^5]
 
 ## Long letters about canoes
 
@@ -65,14 +65,14 @@ The report does not give the camper's name, or say when or where it happened. No
 ## Related Articles
 
 - [[history/who-came-to-camp|Who Came to Camp, 1955–1979]]
-- [[history/wartime-kanawana|Kanawana in Wartime]]
+- [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[people/roy-locke|Roy D. Locke]]
 - [[people/murray-shantz|Murray B. Shantz]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
-- [[history/centennial-1967|The 1967 Centennial and Kanawana]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[history/timeline-overview|Timeline: Camp Kanawana Decade by Decade]]
+- [[history/centennial-1967|Paddling to Ottawa: Kanawana in Canada's Centennial Year (1967)]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[history/timeline-overview|Kanawana Year by Year]]
 
 ## Sources
 

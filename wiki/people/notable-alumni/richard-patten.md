@@ -41,12 +41,12 @@ Kanawana remembered him as well. In 2008 he was the second person ever to receiv
 ## Related Articles
 
 - [[traditions/pip-alumni-award|The Pip Award]]
-- [[history/postwar-gap|The Postwar Years]]
+- [[history/postwar-gap|The Postwar Years (1947-1969)]]
 - [[people/dave-twynam|Dave Twynam]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 
 ## Sources
 

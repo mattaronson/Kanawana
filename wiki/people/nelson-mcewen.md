@@ -46,15 +46,15 @@ McEwen himself went west once more. In 1951 he became the first Metropolitan Gen
 
 ## Related Articles
 
-- [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[people/w-h-spearman|W. H. Spearman]]
 - [[people/ross-bannerman|Ross Bannerman]]
 - [[people/howie-langille|Howie Langille]]
-- [[history/interwar-era|The Interwar Era]]
-- [[connections/related-camps/points-of-contact|Points of Contact]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
-- [[connections/institutional-lineage/taylor-statten|Taylor Statten]]
+- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
+- [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and Other Camps]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
+- [[connections/institutional-lineage/taylor-statten|Taylor Statten, the Chief]]
 - [[site/camp-perrot|Camp Perrot]]
 
 ## Sources

@@ -64,8 +64,8 @@ He died a few years later, some time between about 1992 and 1995. The camp named
 - [[people/derek-walsh|Derek Walsh]]
 - [[traditions/acid-rain|The Stranger with the Chainsaw: Acid Rain and Kanawana]]
 - [[traditions/horses-and-farm-animals|Horses and Farm Animals at Kanawana]]
-- [[traditions/plaque-culture|Plaque Culture at Kanawana]]
-- [[people/multi-year-index|Named People Across Multiple Years]]
+- [[traditions/plaque-culture|What the Plaques Say]]
+- [[people/multi-year-index|The Names That Come Back]]
 
 ## Sources
 

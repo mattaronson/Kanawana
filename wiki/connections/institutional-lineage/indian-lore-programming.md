@@ -89,7 +89,7 @@ Some camps have since changed or dropped these programs. The historian Grace McM
 - [[connections/institutional-lineage/taylor-statten|Taylor Statten, the Chief]]
 - [[connections/institutional-lineage/mary-edgar|Mary S. Edgar]]
 - [[connections/institutional-lineage/camp-storytelling|How Camps Make Their Legends]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[connections/related-camps/camp-pine-crest|Camp Pine Crest]]
 - [[traditions/myths-and-legends|Kanawana Myths and Legends]]
 

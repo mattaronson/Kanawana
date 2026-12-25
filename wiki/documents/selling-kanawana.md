@@ -66,7 +66,7 @@ One line from those student papers lasted. The *McGill Daily* advertisement of 2
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
 - [[documents/green-triangle|The Green Triangle]]
 - [[people/derek-walsh|Derek Walsh]]
-- [[meta/attendance-series|Attendance at Kanawana, 1894-2023]]
+- [[meta/attendance-series|How Many Came to Camp]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
 
 ## Sources

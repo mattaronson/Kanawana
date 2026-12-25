@@ -31,10 +31,10 @@ And in 2007, when the camp wanted someone to tell new families what a summer the
 
 ## Related Articles
 
-- [[history/centennial-1967|The 1967 Centennial and Kanawana]]
-- [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
+- [[history/centennial-1967|Paddling to Ottawa: Kanawana in Canada's Centennial Year (1967)]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 
 ## Sources
 

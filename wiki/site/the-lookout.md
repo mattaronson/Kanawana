@@ -74,7 +74,7 @@ Either way, it is the Lookout that keeps the memory of that night. The man who g
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[people/page-family|The Pagé Family of Saint-Sauveur]]
 - [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1923)]]
-- [[history/founding-1894|The Founding of Camp Kanawana]]
+- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
 - [[traditions/section-names|Section Names at Kanawana]]
 - [[traditions/myths-and-legends|Kanawana Myths and Legends]]
 

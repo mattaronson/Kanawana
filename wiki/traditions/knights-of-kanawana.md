@@ -79,7 +79,7 @@ The last knights on the board are Sir Dylan Applebaum and Sir Dylan O'Brien, of 
 - [[traditions/chopsy|The Legend of Chopsy]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
-- [[people/multi-year-index|Named People Across Multiple Years]]
+- [[people/multi-year-index|The Names That Come Back]]
 
 ## Sources
 

@@ -170,9 +170,9 @@ Nobody knows how many people have been to Kanawana altogether. In its report for
 
 - [[documents/selling-kanawana|How Kanawana Found Its Campers]]
 - [[history/who-came-to-camp|Who Came to Camp, 1955–1979]]
-- [[history/timeline-overview|Timeline Overview]]
-- [[history/founding-1894|The Founding of Camp Kanawana]]
-- [[history/wartime-kanawana|Wartime Kanawana]]
+- [[history/timeline-overview|Kanawana Year by Year]]
+- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
 - [[history/postwar-gap|The Postwar Years (1947-1969)]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[history/modern-era|The Modern Era (1995-Present)]]

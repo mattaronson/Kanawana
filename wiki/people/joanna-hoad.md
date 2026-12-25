@@ -30,14 +30,14 @@ In 2000 Hoad moved to Lower Canada College, a Montreal school, as its Director o
 
 ## Related Articles
 
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[people/arleen-boyer|Arleen Boyer]]
 - [[people/bruce-netherwood|Bruce Netherwood]]
 - [[people/morgan-carter|Morgan Carter]]
 - [[people/local-advisory-committee|The Local Advisory Committee]]
-- [[history/modern-era|The Modern Era]]
+- [[history/modern-era|The Modern Era (1995-Present)]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
-- [[traditions/plaque-culture|Plaque Culture]]
+- [[traditions/plaque-culture|What the Plaques Say]]
 
 ## Sources
 

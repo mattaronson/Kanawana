@@ -77,12 +77,12 @@ The people who have led the sections are listed in [[people/directors-index|Dire
 ## Related Articles
 
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
-- [[traditions/programs-activities|Programs and Activities]]
+- [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 
 ## Sources
 

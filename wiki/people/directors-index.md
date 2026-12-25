@@ -107,10 +107,10 @@ Justin Caldwell, the present camp director, has been part of Kanawana since 2004
 - [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]
 - [[people/kanawana-committee|The Kanawana Committee]]
 - [[people/local-advisory-committee|The Local Advisory Committee]]
-- [[people/multi-year-index|Named People Across Multiple Years]]
+- [[people/multi-year-index|The Names That Come Back]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 - [[connections/institutional-lineage/cca-director-certification|Certifying the Camp Director]]
-- [[history/timeline-overview|Timeline Overview]]
+- [[history/timeline-overview|Kanawana Year by Year]]
 
 ## Sources
 

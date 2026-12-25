@@ -82,7 +82,7 @@ It had neighbours as well. C. B. Powter, who helped run the YMCA's camp in 1898,
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[people/billy-ball|Billy Ball]]
 - [[people/cushing-family|The Cushing Family]]
-- [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 
 ## Sources
 

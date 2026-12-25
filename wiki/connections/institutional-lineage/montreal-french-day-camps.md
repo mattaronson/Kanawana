@@ -65,8 +65,8 @@ The next year's annual report said that the N.D.G. and Westmount branches had "a
 
 - [[traditions/french-language-camping|French at Kanawana]]
 - [[connections/institutional-lineage/french-language-camping-national|French Joins the Canadian Camping Association]]
-- [[site/otoreke-later-years|Otoreke's Later Years]]
-- [[history/modern-era|The Modern Era]]
+- [[site/otoreke-later-years|Otoreke's Later Years (1946-1982)]]
+- [[history/modern-era|The Modern Era (1995-Present)]]
 
 ## Sources
 

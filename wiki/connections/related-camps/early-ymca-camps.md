@@ -53,10 +53,10 @@ Fannie L. Case took her students from Rochester camping in Algonquin Park in 190
 - [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]
 - [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and Other Camps]]
 - [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[people/t-duncan-patton|T. Duncan Patton]]
 - [[people/nelson-mcewen|Nelson McEwen]]
-- [[history/before-1894|Before Kanawana: The Road to the First Camp]]
+- [[history/before-1894|Before Kanawana: The Road to the First Camp (1873-1893)]]
 
 ## Sources
 

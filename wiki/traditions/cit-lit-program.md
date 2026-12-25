@@ -78,10 +78,10 @@ Once they arrive, LITs may not get to share a cabin with the friend they came wi
 ## Related Articles
 
 - [[people/section-directors|The Section Directors]]
-- [[traditions/badges-and-honours|Badges and Honours]]
+- [[traditions/badges-and-honours|Badges, Cups and the Large K]]
 - [[traditions/section-names|Section Names at Kanawana]]
-- [[traditions/plaque-culture|Plaques at Kanawana]]
-- [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
+- [[traditions/plaque-culture|What the Plaques Say]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[people/staff-of-1977|The Staff of 1977]]
 - [[people/howie-langille|Howie Langille]]

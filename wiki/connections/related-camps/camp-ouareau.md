@@ -78,8 +78,8 @@ In September 2017 the women of Camp Oolahwan, whose own camp had closed, held th
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]
 - [[connections/institutional-lineage/quebec-camp-accreditation|Inspecting a Quebec Camp]]
 - [[connections/institutional-lineage/mary-edgar|Mary S. Edgar]]
-- [[traditions/french-language-camping|French-Language Camping]]
-- [[connections/related-camps/quebec-camp-landscape|The Quebec Camp Landscape]]
+- [[traditions/french-language-camping|French at Kanawana]]
+- [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
 
 ## Sources
 

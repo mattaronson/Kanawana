@@ -43,7 +43,7 @@ Campers have gone on writing. These days it is [[history/kanawana-today|one lett
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[site/places-and-locations|Places and Names at Kanawana]]
 - [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1923)]]
-- [[history/postwar-gap|The Postwar Years]]
+- [[history/postwar-gap|The Postwar Years (1947-1969)]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 
 ## Sources

@@ -66,9 +66,9 @@ What became of the islands is not certain either. On a blog that former campers 
 - [[site/otoreke-ski-lodge|The Otoreke Ski Lodge]]
 - [[connections/institutional-lineage/montreal-french-day-camps|The French Day Camps of Montreal]]
 - [[traditions/french-language-camping|French at Kanawana]]
-- [[history/centennial-1967|The 1967 Centennial and Kanawana]]
+- [[history/centennial-1967|Paddling to Ottawa: Kanawana in Canada's Centennial Year (1967)]]
 - [[connections/related-camps/camp-weredale|Camp Weredale]]
-- [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 
 ## Sources
 

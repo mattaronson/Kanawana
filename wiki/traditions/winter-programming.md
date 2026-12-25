@@ -90,14 +90,14 @@ More than half a century after the West Island families, it is still partly abou
 ## Related Articles
 
 - [[history/green-camp|Quebec's First Green Camp]]
-- [[site/kanawana-land|The Land at Kanawana]]
+- [[site/kanawana-land|How Kanawana Got Its Land]]
 - [[site/kanawana-buildings|The Buildings of Kanawana]]
 - [[site/otoreke-ski-lodge|The Otoreke Ski Lodge]]
 - [[traditions/groups-at-kanawana|Visiting Groups at Kanawana]]
 - [[traditions/environmental-history|Nature and the Environment at Kanawana]]
-- [[traditions/programs-activities|Programs and Activities]]
+- [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[site/the-kanawana-site|The Kanawana Site]]
-- [[people/leo-robitaille|Leo Robitaille]]
+- [[people/leo-robitaille|Leo J. Robitaille]]
 - [[people/geoff-anderson|Geoff Anderson]]
 
 ## Sources

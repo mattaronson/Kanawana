@@ -80,7 +80,7 @@ Two other things have similar names. The [[connections/institutional-lineage/voy
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[site/camp-otoreke|Camp Otoreke]]
-- [[history/centennial-1967|Kanawana in Canada's Centennial Year (1967)]]
+- [[history/centennial-1967|Paddling to Ottawa: Kanawana in Canada's Centennial Year (1967)]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[connections/institutional-lineage/voyageur-canoe-pageant|Across Canada by Canoe: The Voyageur Pageant of 1967]]
 - [[traditions/lv-games|The L&V Games]]

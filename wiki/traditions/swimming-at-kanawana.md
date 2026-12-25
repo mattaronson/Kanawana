@@ -61,10 +61,10 @@ In 2026 most campers go in the water twice a day, at General Swim. The guards on
 
 ## Related Articles
 
-- [[traditions/programs-activities|Programs and Activities]]
+- [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[traditions/a-day-at-camp|A Day at Camp]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
-- [[traditions/plaque-culture|Plaque Culture]]
+- [[traditions/plaque-culture|What the Plaques Say]]
 - [[site/lake-wilson|Lake Wilson]]
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]
 

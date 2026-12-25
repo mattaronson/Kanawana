@@ -38,7 +38,7 @@ It was called the Kamp Kanawana Committee until 1993, the Advisory Board in 1994
 - [[people/maureen-mcbride|Maureen McBride]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[people/bruce-netherwood|Bruce Netherwood]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 
 ## Sources
 

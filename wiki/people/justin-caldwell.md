@@ -24,11 +24,11 @@ The motto to go with it is "Money can't buy you happiness, but it can buy you a 
 ## Related Articles
 
 - [[history/kanawana-today|Kanawana Today]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[people/marie-pierre-lacasse|Marie-Pierre Lacasse]]
 - [[people/kate-taylor|Kate Taylor]]
 - [[people/section-directors|The Section Directors]]
-- [[traditions/canoe-trips|Canoe Trips]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 
 ## Sources
 

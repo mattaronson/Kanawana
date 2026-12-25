@@ -66,7 +66,7 @@ Perrot did not have fifteen years. The resident camp closed after the summer of 
 - [[site/camp-perrot-later-years|Camp Perrot's Second Life (1960-1982)]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[traditions/a-day-at-camp|A Day at Camp]]
-- [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[site/council-ring|The Council Ring]]
 
 ## Sources

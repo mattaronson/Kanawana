@@ -42,10 +42,10 @@ Next came British Columbia. Twynam was dean of the School of Tourism at what is 
 
 ## Related Articles
 
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[people/julien-tasse|Julien Tassé]]
-- [[history/between-centennials|Between the Centennials]]
+- [[history/between-centennials|Between Centennials: Kanawana from 1968 to 1979]]
 - [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
 - [[traditions/camp-songs-cheers|Camp Songs]]
 - [[traditions/environmental-history|Nature and the Environment at Kanawana]]

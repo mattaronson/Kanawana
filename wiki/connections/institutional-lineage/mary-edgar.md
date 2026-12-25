@@ -64,11 +64,11 @@ Barbara and John Gilchrist sold Glen Bernard to Jocelyn Palm, who also became pr
 - [[connections/institutional-lineage/camp-storytelling|How Camps Make Their Legends]]
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]
 - [[connections/related-camps/camp-ouareau|Camp Ouareau]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[connections/institutional-lineage/taylor-statten|Taylor Statten, the Chief]]
 - [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" at Canadian Camps]]
-- [[connections/institutional-lineage/no-trace-camping|No-Trace Camping]]
-- [[history/centennial-1967|Kanawana's Centennial (1967)]]
+- [[connections/institutional-lineage/no-trace-camping|How the Camps Learned to Leave No Trace]]
+- [[history/centennial-1967|Paddling to Ottawa: Kanawana in Canada's Centennial Year (1967)]]
 
 ## Sources
 

@@ -65,8 +65,8 @@ There is no record of what Kanawana's trippers made of all this. They were relea
 - [[history/green-camp|Quebec's First Green Camp]]
 - [[traditions/acid-rain|The Stranger with the Chainsaw: Acid Rain and Kanawana]]
 - [[connections/institutional-lineage/canoe-trip-safety|How Canoe Trips Got Safer (1975-1982)]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
-- [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]
 
 ## Sources

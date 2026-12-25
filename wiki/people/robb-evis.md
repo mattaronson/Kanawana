@@ -1,47 +1,42 @@
 # Robb Evis
 
-*Status: stub | Sources: 7*
-*Last Updated: 2026-12-22*
+*Status: draft | Sources: 8*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-Robb Evis was on the Kanawana staff in the early 1990s and in 1996 co-founded Paddlefoot, a canoe-tripping and wilderness-education organization based at Baysville, Ontario.^2 The camp years rest on two sources that agree: the operator worked alongside Evis at camp in 1993 and 1994,^1 and a **Robert Evis** is painted on the camp's "Staff of 1990" board.^3
+Robert Evis, known as Robb, worked at Kanawana in the early 1990s and went on to a career teaching people how to travel safely in the wilderness. In 1996 Evis helped to found Paddlefoot, an outdoor school and canoe-tripping outfit at Baysville, Ontario.
 
 ## At Kanawana
 
-The board is the older evidence and the only documentary evidence. "Robert Evis" is the fifth name in its second column.^3 Robb Evis's formal name is Robert Charles Evis,^4 the surname is a rare one, and Evis's own biography gives a Montreal upbringing.^5 The operator confirms they are the same person,^1 which puts Evis on staff by 1990, three years before the operator's own account begins. No source gives a role.
+Evis grew up in Montreal.[^1] By 1990 Evis was on the camp's staff. "Robert Evis" is the fifth name in the second column of the board that lists the staff of that summer.[^2] Matt Aronson worked alongside Evis at camp in 1993 and 1994.[^3] The board gives only names, so Evis's job at Kanawana is not known.
 
-Evis does not appear on the 1993 "C.I.T.'s of '93" board, which lists trainees and their directors rather than the staff at large.^3
+![The Staff of 1990 board](../../assets/images/plaques/staff-1990.jpg)
+*The staff of 1990. Robert Evis is the fifth name in the second column. Copyright All rights reserved by Kanawana.*
 
-## Paddlefoot and Wilderness Safety Systems
+## Paddlefoot
 
-Paddlefoot's own history says it was founded in 1996 by "Robb and Sue" and added wilderness-education programs, including whitewater rescue, first aid and paddling courses, in 1997.^2 It was federally incorporated on 28 May 1997 with Robert Charles Evis as director of record.^4 Its site describes it as "originally a summer camp for youth."^6 Evis is Director and Head Instructor there and at its affiliate, Wilderness Safety Systems, holds a degree from the University of Western Ontario, and is a certified Ontario paramedic.^5
+Evis has a degree from the University of Western Ontario, and founded Paddlefoot in 1996 with Susan O'Rorke Evis. "Robb and Sue," as the company's history calls them, had both studied international development and travelled abroad before coming home to Canada.[^4]
 
-The co-founder, Susan "Sue" O'Rorke Evis, "began her canoe tripping life as a camper at Taylor Statten Camps."^7 So a Kanawana staff member and a Taylor Statten camper together founded a third canoe-tripping camp. Paddlefoot's own pages do not mention Kanawana.
+Paddlefoot was "originally a summer camp for youth."[^5] In 1997 it began to teach as well, with courses in paddling, first aid and whitewater rescue, and in May of that year it became a company.[^6] Its website offers canoe trips and training for young people, adults, families and groups. Evis is its director and head instructor, and does the same job at its sister company, Wilderness Safety Systems.[^7]
 
-## Open Questions
-
-1. [Important] What was Evis's role at camp in 1990, 1993 and 1994?
-2. [Nice-to-have] Was Evis a Kanawana camper first? No board earlier than 1990 has been found with the name.
-3. [Nice-to-have] The operator also recalled a Tim Van Dam in connection with Paddlefoot and Kanawana. A Tim Van Dam appears with Evis in Wilderness Safety Systems training photographs dated 2009; nothing found connects that name to Kanawana. [f_5875] [f_5877]
+The two founders came to canoes by different roads. Evis had worked at Kanawana. Sue O'Rorke Evis "began her canoe tripping life as a camper at Taylor Statten Camps," in Algonquin Park.[^8] The founder of those camps is the subject of [[connections/institutional-lineage/taylor-statten|Taylor Statten, the Chief]].
 
 ## Related Articles
 
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[people/jared-macsween|Jared MacSween]], on the same 1990 board
+- [[people/directors-index|Who Ran Kanawana]]
+- [[people/jared-macsween|Jared MacSween]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[connections/institutional-lineage/taylor-statten|Taylor Statten, the Chief]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
 
 ## Sources
 
-1. Oral history, the operator [src_oral_aronson]. See [f_5871], [f_5872].
-2. Paddlefoot, "Our History," http://paddlefoot.ca/our-history [src_paddlefoot_history]. See [f_5860].
-3. Kanawana Flickr "Plaque" album [src_flickr_kanawana_plaque_album]: the "Staff of 1990" board, `assets/images/plaques/staff-1990.jpg`, and the "C.I.T.'s of '93" board. See [f_5880], [f_1568].
-4. Corporate registry record, Paddlefoot Inc., https://federalcorporation.ca/corporation/3378454 [src_corp_registry_paddlefoot]. See [f_5862].
-5. Paddlefoot, "Our Directors," http://paddlefoot.ca/our-director [src_paddlefoot_director]. See [f_5861].
-6. Paddlefoot, home page, https://paddlefoot.ca/ [src_paddlefoot_home]. See [f_5859].
-7. Wilderness Safety Systems, "Our Staff," https://www.wildernesssafetysystems.com/our-staff/ [src_wss_our_staff]. See [f_5873].
-
-## Research Notes
-
-<!-- Researched 2026-07-13 on an unmerged branch (PR #5) and ported 2026-12-22 (p_505). That research ran 31 web queries, found no Kanawana link, and rested the camp years on oral history alone. The link was on the 1990 staff board, which had been transcribed in August 2026 on another branch at reduced confidence ("Evis/Evix"); the two were never set side by side until the port. The web pages were read in July 2026 and not re-fetched. Core people/ rather than notable-alumni/, on the same folder test as jared-macsween. -->
+[^1]: Paddlefoot, "Our Directors," http://paddlefoot.ca/our-director. <!-- f_5861 src_paddlefoot_director -->
+[^2]: "The Staff of 1990," board in the Kanawana dining hall. <!-- f_5880 src_flickr_kanawana_plaque_album -->
+[^3]: Recollection of Matt Aronson. <!-- f_5871 src_oral_aronson -->
+[^4]: Paddlefoot, "Our History," http://paddlefoot.ca/our-history. <!-- f_5860 src_paddlefoot_history -->
+[^5]: Paddlefoot, https://paddlefoot.ca/. <!-- src_paddlefoot_home -->
+[^6]: Paddlefoot, "Our History"; Corporations Canada, Paddlefoot Inc., incorporated 28 May 1997. <!-- f_5860 f_5862 src_paddlefoot_history src_corp_registry_paddlefoot -->
+[^7]: Paddlefoot, "Our Directors." <!-- f_5861 src_paddlefoot_director -->
+[^8]: Wilderness Safety Systems, "Our Staff," https://www.wildernesssafetysystems.com/our-staff/. <!-- f_5873 src_wss_our_staff -->

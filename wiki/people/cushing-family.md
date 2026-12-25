@@ -58,12 +58,12 @@ This was almost certainly Harold Beveridge Cushing, a son of the president of 18
 
 ## Related Articles
 
-- [[history/before-1894|Before Kanawana: The Road to the First Camp]]
+- [[history/before-1894|Before Kanawana: The Road to the First Camp (1873-1893)]]
 - [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
 - [[site/kanawana-land|How Kanawana Got Its Land]]
 - [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]
 - [[people/rl-charlton|R. L. Charlton]]
-- [[history/wartime-kanawana|Kanawana in Wartime]]
+- [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
 
 ## Sources
 

@@ -60,9 +60,9 @@ It has counted from Lake Saint-Joseph since.
 ## Related Articles
 
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
-- [[history/founding-1894|The Founding of Camp Kanawana]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana]]
-- [[history/centennial-1994|The 1994 Centennial]]
+- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1923)]]
+- [[history/centennial-1994|Kanawana Turns a Hundred: The 1994 Centennial]]
 - [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[documents/green-triangle|The Green Triangle]]

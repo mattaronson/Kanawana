@@ -74,8 +74,8 @@ So by the time anyone proposed bringing girls to Kanawana, its parent associatio
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]
 - [[connections/related-camps/camp-lighthall|Camp Lighthall]]
 - [[documents/green-triangle|The Green Triangle]]
-- [[history/interwar-era|The Interwar Era]]
-- [[history/wartime-kanawana|Wartime Kanawana]]
+- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
+- [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
 
 ## Sources
 

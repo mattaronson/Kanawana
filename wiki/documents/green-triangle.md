@@ -109,15 +109,15 @@ And it is still in the marching cheer. "What's the matter with the Green Triangl
 ## Related Articles
 
 - [[traditions/cheers-and-yells|Cheers and Yells]]
-- [[traditions/music-between-the-wars|Music Between the Wars]]
+- [[traditions/music-between-the-wars|Music at Camp Between the Wars]]
 - [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]
 - [[traditions/badges-and-honours|Badges, Cups and the Large K]]
 - [[traditions/myths-and-legends|Kanawana Myths and Legends]]
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
 - [[documents/selling-kanawana|How Kanawana Found Its Campers]]
-- [[history/interwar-era|Kanawana Between the Wars]]
+- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
 - [[people/page-family|The Pagé Family of Saint-Sauveur]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 
 ## Sources
 

@@ -77,9 +77,9 @@ Kanawana had the Ottawa River. That August a crew of its boys paddled from Deep 
 
 ## Related Articles
 
-- [[history/centennial-1967|Paddling to Ottawa: Kanawana in Canada's Centennial Year]]
+- [[history/centennial-1967|Paddling to Ottawa: Kanawana in Canada's Centennial Year (1967)]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[connections/institutional-lineage/taylor-statten|Taylor Statten, the Chief]]
 
 ## Sources

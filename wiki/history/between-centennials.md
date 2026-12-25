@@ -88,17 +88,17 @@ In December came news for the staff of 1979. Counsellors' pay would go up by a q
 ## Related Articles
 
 - [[people/staff-of-1977|The Staff of 1977]]
-- [[history/centennial-1967|Paddling to Ottawa: Kanawana in Canada's Centennial Year]]
+- [[history/centennial-1967|Paddling to Ottawa: Kanawana in Canada's Centennial Year (1967)]]
 - [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
-- [[history/project-noosphere|Project Noosphere]]
+- [[history/project-noosphere|Project Noosphere: The Summer Kanawana Became the World (1971)]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[history/camperships|Camperships: Helping Families Pay for Camp]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[people/notable-alumni/stuart-mclean|Stuart McLean]]
-- [[people/dave-twynam|G. David Twynam]]
+- [[people/dave-twynam|Dave Twynam]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
 
 ## Sources
 
