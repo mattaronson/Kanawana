@@ -1,39 +1,34 @@
 # Arleen Boyer
 
 *Status: draft | Sources: 4*
-*Last Updated: 2026-07-11*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-Arleen Boyer served as Kanawana's first Executive Director under the Two-Tier Era structure introduced in 1995, holding the role from 1995 to 2000. Her name was long recorded in this KB as "Arlene Boyle" before an operator correction and independent archival confirmation established the correct spelling.
+Arleen Boyer was the first Executive Director of Kanawana, from 1995 to 2000.[^1] Later Boyer came back as a volunteer, on the committee that advised the camp.
 
-## Executive Directorship (1995–2000)
+## A new kind of job
 
-Boyer became Kanawana's first Executive Director when the camp split its single directorship into a year-round Executive Director and a three-season on-site Director in 1995, with [[people/joanna-hoad|Joanna A.A. Hoad]] serving as on-site Director for the same span.^1 She was succeeded as Executive Director by [[people/gary-white|Gary White]] in 2001.^1
+Until the end of 1994 one person had directed Kanawana, winter and summer. When [[people/bruce-netherwood|Bruce Netherwood]] left, after the [[history/centennial-1994|centennial]], the YMCA made two jobs out of one. The Executive Director would work all year from Montreal. A second director would live at the lake for the season, and be the one the campers called "Chief."[^2]
 
-## The Name Correction
+Boyer was the first to do the Montreal half. The director at the lake for all of those years was [[people/joanna-hoad|Joanna Hoad]], the first woman to run the camp.[^3] Kanawana still has two directors today. [[people/gary-white|Gary White]] was the next Executive Director.
 
-Boyer's name was originally recorded in this KB, via oral history, as "Arlene Boyle." An "Arleen Boyer" was independently found on Kamp Kanawana's fiscal-year-2003-2004 local volunteer advisory committee in the Montreal YMCA's own annual report — initially flagged only as a phonetically-close, unconfirmed lead.^2 On 2026-07-07 the operator corrected both the first name ("Arlene" to "Arleen") and surname ("Boyle" to "Boyer"), confirming that the annual report's spelling had been correct all along, and that this is a positive identification of the same person rather than a coincidental match.^3 Her committee appearance three to four years after her Executive Directorship ended is consistent with a pattern seen with several other former Kanawana directors who remained connected to the camp as volunteers. A 2005 Camp YMCA Kanawana Parent Handbook carries the document-author metadata "aboyer" — a plausible but unconfirmed further trace, postdating her documented tenure by about five years.^4
+## On the committee
 
-## Open Questions
-
-1. [Nice-to-have] What was Boyer's career before and after her Kanawana Executive Directorship?
-2. [Nice-to-have] Does the 2005 Parent Handbook's "aboyer" document-author metadata reflect continued institutional involvement, or an unrelated coincidence?
+Boyer was one of six volunteers on the camp's [[people/local-advisory-committee|Local Advisory Committee]] in 2003–2004, when Toni Cochand was in the chair, and was still a member the year after.[^4]
 
 ## Related Articles
 
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[people/joanna-hoad|Joanna A.A. Hoad]]
+- [[people/joanna-hoad|Joanna Hoad]]
 - [[people/gary-white|Gary White]]
+- [[people/bruce-netherwood|Bruce Netherwood]]
+- [[people/local-advisory-committee|The Local Advisory Committee]]
 - [[history/modern-era|The Modern Era]]
 
 ## Sources
 
-1. Oral history, Matt Aronson [src_oral_aronson].
-2. Montreal YMCA Annual Report, fiscal year 2003–2004 (Wayback Machine) [src_wayback_ymcamontreal_annualreport_2003_2004].
-3. Oral history, Matt Aronson, name correction confirmation [src_oral_aronson].
-4. Camp YMCA Kanawana Parent Handbook, 2005 — document-author metadata "aboyer" [src_ymcakanawana_2005_handbook].
-
-## Research Notes
-
-<!-- RALPH process log (informal, not reader-facing). This article was spawned per the operator's 2026-07-11 revision to the C5 privacy policy (see plan file Status Update). Synthesizes already-researched facts (f_1729, f_1730, f_1731, f_1751, f_1758, f_1827), the product of the operator's own 2026-07-07 name correction plus the R13/R14 direct-fetch verification campaigns that independently confirmed it. No new web research was conducted for this spawn. -->
+[^1]: Oral history, Matt Aronson. The YMCA's annual reports for those years name only Joanna Hoad, as "Director, Kamp Kanawana." <!-- src_oral_aronson -->
+[^2]: Oral history, Matt Aronson. <!-- src_oral_aronson -->
+[^3]: Oral history, Matt Aronson; YMCA of Montreal, annual report, 1995. <!-- f_1730 src_oral_aronson -->
+[^4]: YMCA of Montreal, annual reports, 2003–2004 and 2004–2005. <!-- f_1751 src_wayback_ymcamontreal_annualreport_2003_2004 -->

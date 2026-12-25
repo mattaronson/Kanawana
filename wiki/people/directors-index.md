@@ -46,7 +46,7 @@ This is a guide to those people. The table gives the names and the years, and th
 | 1974–1979 | [[people/derek-walsh\|Derek Walsh]] | Until February 1979[^31] |
 | 1979–1982 | [[people/dave-twynam\|G. David Twynam]] | [^32] |
 | 1982–1986 | Peter Goddard | [^33] |
-| 1986–1989 | Jay Netherwood | [^34] |
+| 1986–1989 | [[people/bruce-netherwood\|Jay Netherwood]] | [^34] |
 | 1989–1994 | [[people/bruce-netherwood\|Bruce Netherwood]] | [^35] |
 | 1995–2000 | [[people/joanna-hoad\|Joanna Hoad]] | Executive Director: [[people/arleen-boyer\|Arleen Boyer]][^36] |
 | 2001–2003 | [[people/morgan-carter\|Morgan Carter]] | Executive Director: [[people/gary-white\|Gary White]], 2000–2002[^37] |

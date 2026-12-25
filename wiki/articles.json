@@ -5355,7 +5355,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1604,
+      "word_count": 1603,
       "notes": "R1 RALPH completed 2026-02-27. 14 new KB facts. 23 KB facts total. 15 sources. Key findings: Marching Song traced to Alabama Jubilee (1915), lost verses found at Concordia 2006; full 1922 Yo Triumphy cheer; 1923 Gas Bag original songs; 1935 musicale; 1938 choir by Leshley; Kerr song on CD P145/SR0001 (4:30). Blocked on: oral history for section cheers/Grace/campfire repertoire; Concordia archives for song books 1925-1945. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, moved the 'Correction (2026-07-09)' paragraph into a new Research Notes > Revision History section. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6856,9 +6856,9 @@
     },
     {
       "article_id": "dave-twynam",
-      "title": "G. David Twynam",
+      "title": "Dave Twynam",
       "wiki_folder": "people",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -6895,6 +6895,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "REVIEW"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 3,
@@ -6927,28 +6933,30 @@
         "f_1922",
         "f_1923",
         "f_2222",
-        "f_2223"
+        "f_2223",
+        "f_5558",
+        "f_5559",
+        "f_5799"
       ],
       "sources_cited": [
-        "src_ia_kanawana_report_1974",
-        "src_ia_kanawana_report_1978",
         "src_ia_kanawana_report_1979",
-        "src_ia_kanawana_report_1987",
-        "src_twynam_johnston_2004",
-        "src_ymf_ka_news_1981_02_06",
-        "src_ymf_ka_news_1981_04_21",
         "src_ymf_ka_news_1979_12_01",
-        "src_ymf_ka_news_1978_01"
+        "src_ymf_ka_news_1981_02_06",
+        "src_ymf_ka_news_1981_04_21"
       ],
       "open_questions": 4,
       "cross_links": [
-        "directors-index",
-        "programs-activities",
-        "a-ross-seaman",
-        "canadian-camping-movement"
+        "history/between-centennials",
+        "history/kanawana-in-the-1980s",
+        "people/derek-walsh",
+        "people/directors-index",
+        "people/julien-tasse",
+        "people/notable-alumni/chris-adam",
+        "traditions/camp-songs-cheers",
+        "traditions/environmental-history"
       ],
       "file_id": null,
-      "word_count": 2600,
+      "word_count": 1010,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- trimmed the header's dated parenthetical, and fixed staleness: this article still described conflict c_007 as unresolved when it had actually been resolved (1979) back in Campaign 25 -- updated the Directorship section and Open Question 1 to state the resolved understanding, added a Research Notes > Revision History section. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -7390,7 +7398,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 1415,
+      "word_count": 1413,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- trimmed the header's dated parenthetical, moved the c_017 editorial-resolution narrative into a new Research Notes > Revision History section, fixed two Sources entries (13, 14) that still labeled the conflict 'unresolved', and fixed Open Questions numbering (was out of sequence: 1, 5, 2, 3, 4). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8153,7 +8161,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1131,
+      "word_count": 1130,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header, softened two dated bold-label markers in prose ('Resolved 2026-07-09', 'Important disambiguation (2026-07-09)') into plain encyclopedic prose since they weren't corrections requiring a Revision History move. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -9201,9 +9209,9 @@
     },
     {
       "article_id": "joanna-hoad",
-      "title": "Joanna A.A. Hoad",
+      "title": "Joanna Hoad",
       "wiki_folder": "people",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -9228,6 +9236,12 @@
           "at": "2026-09-06T03:50:00Z",
           "by": "auto",
           "task": "REVIEW"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 4,
@@ -9238,17 +9252,30 @@
         "f_1755",
         "f_1756",
         "f_1757",
-        "f_1924"
+        "f_1924",
+        "f_5717"
       ],
-      "sources_cited": [],
+      "sources_cited": [
+        "src_cache_sgw_ymca_annual_report_1996",
+        "src_ymf_sgw_ymca_annual_report_1995",
+        "src_ymf_sgw_ymca_annual_report_1997",
+        "src_ymf_sgw_ymca_annual_report_1998",
+        "src_ymf_sgw_ymca_annual_report_1998_1999",
+        "src_ymf_sgw_ymca_annual_report_1999_2000"
+      ],
       "open_questions": 4,
       "cross_links": [
-        "directors-index",
-        "arleen-boyer",
-        "modern-era"
+        "history/coeducation-gender",
+        "history/modern-era",
+        "people/arleen-boyer",
+        "people/bruce-netherwood",
+        "people/directors-index",
+        "people/local-advisory-committee",
+        "people/morgan-carter",
+        "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 1693,
+      "word_count": 505,
       "tags": {
         "era": [
           "1990s",
@@ -9788,6 +9815,12 @@
           "by": "auto",
           "task": "VERIFY",
           "note": "Directorship dates corrected to 1989-1994, with Jay Netherwood 1986-1989. The directors index had corrected exactly these figures on 2026-08-14 from the 1995 annual report and the Metropolitan Staff rosters, and the correction was never propagated here. Superseded in place, not overwritten. The error mattered beyond this page: it made Jay's Winter 1988 acid-rain article look like the work of a former director rather than a sitting one."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -9809,30 +9842,35 @@
         "f_1866",
         "f_1867",
         "f_5378",
-        "f_6298"
+        "f_6298",
+        "f_5769"
       ],
       "sources_cited": [
-        "src_concordia_atom_12B04",
         "src_flickr_kanawana_plaque_album",
-        "src_ia_ymca_annual_1989_fr",
+        "src_ia_the_lookout_1993",
         "src_ia_ymca_annual_1990",
-        "src_ia_ymca_annual_1993",
         "src_oral_aronson",
         "src_ssymca_netherwood",
-        "src_ymca_quebec_pip_skinner",
-        "src_ia_the_lookout_1993",
-        "src_umedia_ymca_yearbook_series"
+        "src_umedia_ymca_yearbook_series",
+        "src_ymca_quebec_pip_skinner"
       ],
       "open_questions": 3,
       "cross_links": [
-        "directors-index",
-        "notable-alumni",
-        "pip-alumni-award",
-        "centennial-1994",
-        "maureen-mcbride"
+        "documents/kanawana-t-shirts-and-camp-art",
+        "history/centennial-1994",
+        "history/kanawana-in-the-1980s",
+        "people/directors-index",
+        "people/joanna-hoad",
+        "people/kanawana-committee",
+        "site/council-ring",
+        "traditions/acid-rain",
+        "traditions/cit-lit-program",
+        "traditions/horses-and-farm-animals",
+        "traditions/lv-games",
+        "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 1633,
+      "word_count": 826,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md AND from directors-index.md Camp Directors table (Bruce Netherwood was already a fully-documented Director 1988-1994, richer than the plan's Pip-Award-only framing suggested). Jay Netherwood folded in as a section rather than a separate stub given near-total absence of independent biographical material. Corrected a dangling source_id reference (src_concordia_p0145_12b04_finding_aid -> src_concordia_atom_12B04, also affecting f_1066) in kb/facts.json while preparing this article.",
       "tags": {
         "era": [
@@ -10206,6 +10244,12 @@
           "at": "2026-08-14T00:00:00Z",
           "by": "auto",
           "task": "VERIFY"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -10219,25 +10263,28 @@
         "f_1400",
         "f_1738",
         "f_1743",
-        "f_1805"
+        "f_1805",
+        "f_5611"
       ],
       "sources_cited": [
         "src_latribune_lacasse_2018",
         "src_nouvelles_laurentides_2024",
         "src_oral_aronson",
-        "src_rocketreach_lacasse",
-        "src_ymca_website",
-        "src_ymcaquebec_kanawana_adventure_2024",
-        "src_ymcaq_kanawana_our_team_2026"
+        "src_ymcaq_kanawana_our_team_2026",
+        "src_ymcaquebec_kanawana_adventure_2024"
       ],
       "open_questions": 2,
       "cross_links": [
-        "directors-index",
-        "sean-day",
-        "lv-games"
+        "history/kanawana-today",
+        "history/modern-era",
+        "people/directors-index",
+        "people/justin-caldwell",
+        "people/kate-taylor",
+        "people/sean-day",
+        "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 617,
+      "word_count": 462,
       "notes": "2026-07-11: Workstream C (institutional-role director) spawn, split from directors-index.md Two-Tier Era Executive Directors table. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -10282,6 +10329,12 @@
           "by": "auto",
           "task": "RESEARCH",
           "note": "Operator supplied the design history behind the 2022 and 2023 staff shirts: Kanawana merchandise is almost always staff-designed, Camp Director Kate \"Wawa\" Taylor drew both of these and kept them from the YMCA's in-house marketing team, and the Y mark sits on the back of each over PERSONNEL/STAFF with the French above the English at equal size. That last point corrects f_5847, which had read the wordmark as absent from front-only photographs; conflict c_074, resolved in favour of the physical examination."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -10305,14 +10358,14 @@
         "f_5848",
         "f_5849",
         "f_5850",
-        "f_5851"
+        "f_5851",
+        "f_1109"
       ],
       "sources_cited": [
         "src_campcode_95",
         "src_camphacker_147",
         "src_gazette_covid_2021",
         "src_gocamp_pro_kate",
-        "src_linkedin_kate_taylor",
         "src_mtl_families_gender",
         "src_oral_aronson",
         "src_oral_aronson_merch_design_2026",
@@ -10320,12 +10373,17 @@
       ],
       "open_questions": 4,
       "cross_links": [
-        "directors-index",
-        "sean-day",
-        "coeducation-gender"
+        "documents/kanawana-t-shirts-and-camp-art",
+        "history/coeducation-gender",
+        "history/modern-era",
+        "people/directors-index",
+        "people/justin-caldwell",
+        "people/marie-pierre-lacasse",
+        "people/nicolas-garcia",
+        "people/sean-day"
       ],
       "file_id": null,
-      "word_count": 924,
+      "word_count": 605,
       "notes": "2026-07-11: Workstream C (institutional-role director) spawn, split from directors-index.md Two-Tier Era On-Site Directors table. No new research conducted. One fact (f_1109) cites a genuinely un-cached source_id (src_ymca_kanawana_town_hall, no obvious real equivalent) -- deliberately left uncited, flagged as a KB cleanup item. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -10350,11 +10408,17 @@
       "article_id": "gary-white",
       "title": "Gary White",
       "wiki_folder": "people",
-      "status": "stub",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
           "at": "2026-07-11T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
         }
@@ -10365,20 +10429,28 @@
         "f_1749",
         "f_1750",
         "f_1751",
-        "f_1760"
+        "f_1760",
+        "f_5719"
       ],
       "sources_cited": [
         "src_wayback_ymcamontreal_annualreport_2001_2002",
         "src_wayback_ymcamontreal_annualreport_2002_2003",
-        "src_ymcaquebec_annualreport_2007"
+        "src_ymcaquebec_annualreport_2007",
+        "src_ymf_sgw_ymca_annual_report_2000_2001"
       ],
       "open_questions": 2,
       "cross_links": [
-        "directors-index",
-        "sean-day"
+        "history/centennial-1994",
+        "history/modern-era",
+        "people/arleen-boyer",
+        "people/derek-walsh",
+        "people/directors-index",
+        "people/morgan-carter",
+        "people/sean-day",
+        "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 610,
+      "word_count": 388,
       "notes": "2026-07-11: Workstream C (institutional-role director) spawn, split from directors-index.md. Set to stub given genuine thinness beyond annual-report tenure records. Follows the already-resolved conflict c_015 (documented dates over oral history, per operator directive 2026-07-07) rather than re-litigating it.",
       "tags": {
         "era": [
@@ -11456,6 +11528,12 @@
           "at": "2026-08-14T00:00:00Z",
           "by": "auto",
           "task": "VERIFY"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -11471,12 +11549,16 @@
       ],
       "open_questions": 2,
       "cross_links": [
-        "directors-index",
-        "sean-day",
-        "modern-era"
+        "history/green-camp",
+        "history/modern-era",
+        "people/david-leduc",
+        "people/directors-index",
+        "people/francois-dauphin",
+        "people/kate-taylor",
+        "people/sean-day"
       ],
       "file_id": null,
-      "word_count": 488,
+      "word_count": 312,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -11576,6 +11658,12 @@
           "at": "2026-08-14T00:00:00Z",
           "by": "auto",
           "task": "VERIFY"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -11589,18 +11677,20 @@
       ],
       "sources_cited": [
         "src_oral_aronson",
-        "src_wayback_ymcamontreal_annualreport_2003_2004",
-        "src_ymcakanawana_2005_handbook"
+        "src_wayback_ymcamontreal_annualreport_2003_2004"
       ],
       "open_questions": 2,
       "cross_links": [
-        "directors-index",
-        "joanna-hoad",
-        "gary-white",
-        "modern-era"
+        "history/centennial-1994",
+        "history/modern-era",
+        "people/bruce-netherwood",
+        "people/directors-index",
+        "people/gary-white",
+        "people/joanna-hoad",
+        "people/local-advisory-committee"
       ],
       "file_id": null,
-      "word_count": 424,
+      "word_count": 266,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -11636,6 +11726,12 @@
           "at": "2026-08-14T00:00:00Z",
           "by": "auto",
           "task": "VERIFY"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -11648,22 +11744,22 @@
         "f_1805"
       ],
       "sources_cited": [
-        "src_facebook_ykanawana",
         "src_fb_kanawana_tripper_caldwell_2018",
         "src_kk_prep_guide_2025",
         "src_oral_aronson",
-        "src_ymca_kanawana_team_2025",
-        "src_zoominfo_justin_caldwell"
+        "src_ymca_kanawana_team_2025"
       ],
       "open_questions": 1,
       "cross_links": [
-        "directors-index",
-        "marie-pierre-lacasse",
-        "kate-taylor",
-        "modern-era"
+        "history/kanawana-today",
+        "people/directors-index",
+        "people/kate-taylor",
+        "people/marie-pierre-lacasse",
+        "people/section-directors",
+        "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 411,
+      "word_count": 402,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -12624,7 +12720,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1166
+      "word_count": 1165
     },
     {
       "article_id": "named-places-and-camp-vocabulary",
@@ -15370,13 +15466,13 @@
         "src_cache_sgw_ymca_annual_report_1993",
         "src_concordia_fonds",
         "src_ia_canadian_camping_collection",
+        "src_ia_kanawana_report_1979",
+        "src_ia_the_lookout_1993",
         "src_ia_ymca_annual_1989_fr",
         "src_ia_ymca_annual_1990",
         "src_oral_aronson",
         "src_porter_sargent_guides_1983_1987",
         "src_summer_camps_and_programs_1983",
-        "src_ymf_ka_news_1981_02_06",
-        "src_ymf_ka_news_1981_04_21",
         "src_ymf_sgw_ymca_annual_report_1986_fr",
         "src_ymf_sgw_ymca_annual_report_1993_fr",
         "src_ymf_sgw_ymca_annual_report_1995"
@@ -15384,6 +15480,7 @@
       "open_questions": 0,
       "cross_links": [
         "connections/institutional-lineage/movement-archive-turn",
+        "connections/institutional-lineage/national-camping-day",
         "connections/related-camps/camp-weredale",
         "history/between-centennials",
         "history/camperships",
@@ -15396,7 +15493,7 @@
         "traditions/acid-rain"
       ],
       "file_id": null,
-      "word_count": 1083,
+      "word_count": 1081,
       "tags": [
         "history"
       ],

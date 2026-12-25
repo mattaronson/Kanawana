@@ -11,7 +11,7 @@ The story starts where [[history/between-centennials|Between Centennials]] leave
 
 ## A new decade
 
-[[people/dave-twynam|Dave Twynam]] had taken over as director in 1979 and was still signing the camp's letters in the spring of 1981.[^1] In 1980 the YMCA had reports drawn up on three camps side by side: Kanawana, [[site/camp-otoreke|Camp Otoreke]] and [[connections/related-camps/camp-weredale|Camp Weredale]]. No document explains why.[^2]
+[[people/dave-twynam|Dave Twynam]] had taken over as director in 1979 and stayed until 1982.[^1] In 1980 the YMCA had reports drawn up on three camps side by side: Kanawana, [[site/camp-otoreke|Camp Otoreke]] and [[connections/related-camps/camp-weredale|Camp Weredale]]. No document explains why.[^2]
 
 Teenagers could still go off into the wilderness with [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]] on fourteen-day canoe trips. An American camp guide told parents that Kanawana's trips ran "from 2 mile hikes to 100 mile wilderness canoe trips through northern Quebec according to age and ability of campers."[^3]
 
@@ -33,7 +33,7 @@ Two weeks at Kanawana cost $370 in 1983, or $385 for the wilderness program.[^7]
 
 ## The Netherwood brothers
 
-Jay Netherwood became director in 1986. In 1989 [[people/bruce-netherwood|Bruce Netherwood]] took over from his brother and stayed until the end of 1994, the centennial year.[^8] Jay did not go far. The YMCA's report for 1990 lists him as the camp's supervisor.[^9]
+[[people/bruce-netherwood|Jay Netherwood]] became director in 1986. In 1989 Bruce Netherwood took over from his brother and stayed until the end of 1994, the centennial year.[^8] Jay did not go far. The YMCA's report for 1990 lists him as the camp's supervisor.[^9]
 
 ![Staff design, 1986](../../assets/images/art/staff-art-1986.jpg)
 *Artwork for the staff of 1986, Jay Netherwood's first year as director. Copyright All rights reserved by Kanawana.*
@@ -75,7 +75,7 @@ By then the camp was getting ready for a party. That story is in [[history/cente
 
 ## Sources
 
-[^1]: *Ka-News*, 6 February and 21 April 1981. <!-- src_ymf_ka_news_1981_02_06 src_ymf_ka_news_1981_04_21 -->
+[^1]: Kamp Kanawana director's report, 1979; list of directors in *The Lookout*, autumn 1993. <!-- src_ia_kanawana_report_1979 src_ia_the_lookout_1993 -->
 [^2]: YMCA of Montreal fonds, Concordia University Archives, sub-series 12A: "Situation reports profiling Kamp Kanawana, Camp Otoreke and Camp Weredale," 1980. <!-- src_concordia_fonds -->
 [^3]: Porter Sargent, *The Guide to Summer Camps and Summer Schools*, 1983-1984 edition. The edition of December 1987 says the same. <!-- f_4946 src_porter_sargent_guides_1983_1987 -->
 [^4]: Kanawana newsletter, 15 November 1982; YMCA of Montreal, annual report, 1986. The exact dates of Goddard's time as director are not known. An American guide of 1983 names the director as "Louis Jean," a name found nowhere else, while another guide of the same season names Goddard. <!-- f_4946 f_4945 src_ymf_sgw_ymca_annual_report_1986_fr src_oral_aronson -->

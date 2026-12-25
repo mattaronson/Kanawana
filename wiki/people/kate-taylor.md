@@ -1,69 +1,50 @@
 # Kate Taylor
 
-*Status: draft | Sources: 9*
-*Last Updated: 2026-09-27 (the camp merchandise she drew herself)*
+*Status: draft | Sources: 10*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-Kate Taylor, known by the camp alias "Wawa,"^4 served as on-site Director of Camp Kanawana from 2013 until partway through the 2023 season, under Executive Directors Sean Day and later Marie-Pierre Lacasse. She led the camp through both the 2020 and 2021 COVID-19 closures and introduced a gender-expansive sleeping option for transgender, non-binary, and gender-questioning campers.
+Kate Taylor, known at camp as "Wawa," directed Kanawana at the lake from 2013 until the summer of 2023.[^1] That is ten years, two of them without any campers. In Taylor's time the camp came back from the pandemic, opened a tent for campers of every gender, and wore shirts that the director had designed.
 
-## Background and Directorship (2013–2023)
+## Two silent summers
 
-Taylor holds an Honours BA in Psychology from Trent University in Peterborough, Ontario, and previously directed Camp Ta-Wa-Si Inc. in New Brunswick.^1 (The camp's 1940 founding date and Johnston's Point location, previously stated here, are not supported by the cited LinkedIn source and have been removed pending a source that carries them.) She also served as Consultant & Graphic Designer at Stephane Richard Development Consulting.^1 (Whether that role ran concurrently with her Kanawana tenure is not stated by any cited source and is no longer asserted here.) Taylor was Director during both the 2020 and 2021 COVID-19 closure decisions, and was quoted in a 2021 Montreal Gazette article on the camp's closure.^3 She left partway through the 2023 season, after the third session, and was succeeded on-site for the remainder of that summer by Kevin Slezak, previously her Assistant Director.^4
+Taylor ran the camp from the lake while [[people/sean-day|Sean Day]] looked after it all year round from Montreal. In 2020 and again in 2021 the pandemic kept Quebec's children at home. "It is with a heavy heart," the YMCA wrote the second time, "that we must announce that once again all our Camp YMCA Kanawana programs are cancelled for the summer." In an ordinary year about 900 campers would have come.[^2] Taylor, Day and Kevin Slezak, the assistant director, held a meeting online to talk with families about what came next.[^3]
 
-**Her 2013 start overlaps a documented Nicolas Garcia span.** [[people/nicolas-garcia|Nicolas Garcia]] is recorded in the on-site role through March 2014 via the camp's own archived contact pages, so the two accounts overlap by roughly a year — logged as conflict **c_022** and deliberately not resolved by shortening either range. One economical reading is that Garcia's 2012 title change to "Coordonnateur du camp de vacances" marks him moving out of the directorship while remaining on staff, which would dissolve the overlap; that is testable against the 2013–2014 archived contact pages but has not been checked.
+## A tent for everyone
 
-## Gender-Inclusive Programming
+In 2022 Kanawana offered campers who were transgender, non-binary or still working it out a tent that was neither the boys' nor the girls'. Anyone who liked the idea could choose it. Taylor said that it was mostly teenagers who had asked, and that Kanawana was not the first camp in Quebec to do it.[^4] [[history/coeducation-gender|Coeducation and Gender at Kanawana]] tells how the camp got there.
 
-Under Taylor's directorship, Kanawana introduced a gender-expansive tent option — a co-ed sleeping arrangement open to transgender, non-binary, and gender-questioning campers, or anyone who preferred it.^5
+## Talking about camp
 
-## Public Profile
+Taylor was a guest on three podcasts made for people who run camps. On *Beyond Camp* the subject was speaking up for causes on social media. On *CampHacker* it was how directors can look after themselves in the summer. On *Camp Code* it was how to help a staff that had fallen out of practice.[^5]
 
-Taylor appeared on three camping-industry podcasts: Go Camp Pro's "Beyond Camp" episode 18 (on social media advocacy), CampHacker episode 147 (on summer self-care for camp directors), and Camp Code episode 95 (on combating learning loss in staff teams).^6 ^2 ^7
+## The director's shirts
 
-## The Merchandise She Drew
+Most of the camp's shirts have been designed by somebody on staff, and in 2022 and 2023 that was Taylor.[^6] The 2022 shirt has a badge with the lines of a trail map, a row of dark pines, a red sun going down and the words "est. 1894." The one for 2023 is purple, with a striped sunset and a big K cut out of it.[^7] Campers had the same designs on another colour.[^8] There is more in [[documents/kanawana-t-shirts-and-camp-art|Kanawana T-Shirts and Camp Art]].
 
-**Taylor designed the 2022 and 2023 Kanawana staff t-shirts herself, and kept those years' designs from
-being produced by the YMCA's in-house marketing team.**^8 That sits against the graphic-design work in her
-outside record,^1 and against a longer camp habit: Kanawana merchandise has almost always been designed by
-a member of camp staff, with a few exceptions.^8 The camper shirts of both years carried the same logo on
-a different shirt colour.^8
-
-Both garments survive in an alumnus's possession and are described in full at
-[[documents/kanawana-in-media|Kanawana in Media and Culture]]: a hexagonal topographic badge with a brush-script
-"Kanawana" and "est. 1894" for 2022, and a banded sunset disc with an angular K for 2023.^9 Each carries the
-YMCA wordmark on the back only, over "PERSONNEL / STAFF" with the French above the English at equal size, an
-arrangement the oral record says was the norm until the wordmark moved to a more prominent position in the
-last two or three years before 2026.^8 ^9
-
-These are the last two staff shirts of her tenure. She left partway through the 2023 season.^4
-
-## Open Questions
-
-1. [Nice-to-have] What prompted Taylor's departure partway through the 2023 season?
-2. [Nice-to-have] What years specifically did Taylor direct Camp Ta-Wa-Si before coming to Kanawana?
-3. Did Taylor design camp merchandise in years other than 2022 and 2023, and if so which?^8
-4. Do the rights to the 2022 and 2023 artwork rest with the YMCA or with Taylor as designer?
+Taylor directed through the third session of 2023, and Slezak took over for the fourth.[^9] The map of the camp from 2025 shows a building by the water called Wawa's Cabin.[^10]
 
 ## Related Articles
 
-- [[documents/kanawana-t-shirts-and-camp-art|T-Shirts and Camp Art]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[people/sean-day|Sean Day]]
-- [[history/coeducation-gender|Coeducation and Gender at Camp Kanawana]]
+- [[people/marie-pierre-lacasse|Marie-Pierre Lacasse]]
+- [[people/nicolas-garcia|Nicolas Garcia]]
+- [[people/justin-caldwell|Justin Caldwell]]
+- [[history/modern-era|The Modern Era]]
+- [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
+- [[documents/kanawana-t-shirts-and-camp-art|Kanawana T-Shirts and Camp Art]]
 
 ## Sources
 
-1. LinkedIn profile, Kate Taylor [src_linkedin_kate_taylor].
-2. CampHacker episode 147 [src_camphacker_147].
-3. MSN/Montreal Gazette (2021), camp closure coverage [src_gazette_covid_2021].
-4. Oral history, Matt Aronson [src_oral_aronson].
-5. Montreal Families, gender-expansive tent coverage [src_mtl_families_gender].
-6. Go Camp Pro podcast, "Beyond Camp" episode 18 [src_gocamp_pro_kate].
-7. Camp Code episode 95 [src_campcode_95].
-8. Oral history, Matt Aronson, on camp merchandise design, 27 September 2026 [src_oral_aronson_merch_design_2026]: Taylor as the designer of the 2022 and 2023 staff shirts, her keeping them from the YMCA's in-house marketing team, the staff-design norm, the camper shirts, and the wordmark's recent move to the front. See [f_5848], [f_5849] and [f_5851].
-9. Physical examination and photographs of the 2022 and 2023 staff t-shirts, 27 September 2026 [src_photo_staff_shirts_2022_2023]. Fronts photographed and filed under `assets/images/art/`; back prints described from the garments. See [f_5845], [f_5846] and [f_5850].
-
-## Research Notes
-
-<!-- RALPH process log (informal, not reader-facing). This article synthesizes an already-documented table row in directors-index.md's "Two-Tier Era" On-Site Directors table (facts f_0422, f_0743, f_0759, f_0854, f_1107, f_1390-f_1395, f_1489, f_1490, f_1493), the product of prior RESEARCH passes on LinkedIn, three camping-industry podcasts, and Montreal news coverage. No new web research was conducted for this spawn. One fact (f_1109, describing a January 2022 Zoom town hall) cites a source_id ("src_ymca_kanawana_town_hall") that does not exist in sources.json and has no obvious already-cached equivalent (unlike the typo'd variants fixed elsewhere this campaign) -- this looks like a genuinely un-cached source rather than a naming error, so it was deliberately left uncited in this article rather than guessed at, and is flagged here as a KB cleanup item. -->
+[^1]: Oral history, Matt Aronson; "Beyond Camp," episode 18, Go Camp Pro. The start of Taylor's time is not certain: the camp's website still listed Nicolas Garcia as coordinator in March 2014, and by April 2015 it named Kristen Whitelaw. <!-- f_1390 src_oral_aronson src_gocamp_pro_kate -->
+[^2]: Montreal *Gazette*, 2021. <!-- src_gazette_covid_2021 -->
+[^3]: YMCAs of Québec, notice of a town hall meeting for Kanawana families, 27 January, probably 2022. <!-- f_1109 -->
+[^4]: *Montreal Families*, 2022. <!-- src_mtl_families_gender -->
+[^5]: "Beyond Camp," episode 18, Go Camp Pro; *CampHacker*, episode 147; *Camp Code*, episode 95. <!-- src_gocamp_pro_kate src_camphacker_147 src_campcode_95 -->
+[^6]: Oral history, Matt Aronson. <!-- f_5849 src_oral_aronson_merch_design_2026 -->
+[^7]: Staff shirts of 2022 and 2023. <!-- f_5845 f_5846 src_photo_staff_shirts_2022_2023 -->
+[^8]: Oral history, Matt Aronson. <!-- src_oral_aronson_merch_design_2026 -->
+[^9]: Oral history, Matt Aronson. <!-- src_oral_aronson -->
+[^10]: Camp YMCA Kanawana, preparation guide, 2025. The guide does not say whom the cabin is named for.

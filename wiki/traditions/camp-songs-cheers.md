@@ -67,7 +67,7 @@ By 1981 it was in the camp's medley, between two nonsense chants. A handwritten 
 
 Whenever the song was introduced, his old Kamp nickname went with it, as "the mysterious author of long ago." About 1992 Kerr turned up early and unannounced to give a song workshop, met three of the staff on the trails, and mentioned the nickname. He was surprised by "the obvious awe and amazement in the faces of those three staff." "You wrote that song!" they said.[^10]
 
-Kerr's own recording, four and a half minutes long, is in the archives at Concordia University, and the song is heard in the camp's film of 1993, *The Experience that Lasts a Lifetime*.[^12] In 2007 Kerr received the first [[traditions/pip-alumni-award|Pip Alumni Award]].
+Kerr's own recording, four and a half minutes long, is in the archives at Concordia University, and the song is heard in the camp's film of 1993, *The Experience that Lasts a Lifetime*.[^12] In 2007 Kerr received the first [[traditions/pip-alumni-award|Pip Award]].
 
 ## Grace
 

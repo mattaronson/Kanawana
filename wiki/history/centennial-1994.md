@@ -47,7 +47,7 @@ The centennial poster read "Kanawana: 100 years of spirit and leadership." A cop
 
 The summer had more in it than nostalgia. Forty campers came with help from the YMCA, a tenth more than the year before.[^1] Then, on the Labour Day weekend, the alumni arrived.
 
-At the end of the year Bruce Netherwood left, after six summers as director, and moved to a job with the South Shore YMCA in Massachusetts.[^12] In 2011 the camp gave Netherwood its [[traditions/pip-alumni-award|Pip Alumni Award]]. From 1995 Kanawana was run in a new way, by two directors at once. [[history/modern-era|The Modern Era]] picks up the story there.
+At the end of the year Bruce Netherwood left, after six summers as director, and moved to a job with the South Shore YMCA in Massachusetts.[^12] In 2011 the camp gave Netherwood its [[traditions/pip-alumni-award|Pip Award]]. From 1995 Kanawana was run in a new way, by two directors at once. [[history/modern-era|The Modern Era]] picks up the story there.
 
 ## Later birthdays
 

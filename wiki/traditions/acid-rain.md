@@ -54,7 +54,7 @@ The big trees were another matter. The Tassé family looked after the camp's lan
 
 ## The stranger
 
-Jay Netherwood was Kanawana's director. In the winter of 1988 *Canadian Camping* printed an article of his, in French and then in English, called "L'Étranger," or "The Stranger." It begins like a campfire story:[^9]
+[[people/bruce-netherwood|Jay Netherwood]] was Kanawana's director. In the winter of 1988 *Canadian Camping* printed an article of his, in French and then in English, called "L'Étranger," or "The Stranger." It begins like a campfire story:[^9]
 
 > "Would you let a stranger walk around your camp with a chain saw, cutting down all the mature trees? Of course not. Well in fact we camp directors in Quebec are doing exactly that. The stranger's name is acid rain."
 

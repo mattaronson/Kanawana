@@ -1,46 +1,40 @@
 # Gary White
 
-*Status: stub | Sources: 4*
-*Last Updated: 2026-09-08 (the Senior Management neighbour identified)*
+*Status: draft | Sources: 7*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-Gary White served as Director of Camp Kanawana across fiscal years **2000–2001 and 2001–2002**, per the Montreal YMCA's own annual reports, before moving to lead the Westmount YMCA branch. He is one of the more thinly-documented figures in the camp's "Two-Tier Era" leadership.
+Gary White was director of Kanawana at the start of the 2000s, working for the camp all year round from the YMCA in Montreal. White then spent more than ten years as director of the Westmount YMCA.
 
-## Kanawana Directorship (FY2000–2002)
+## A year of firsts
 
-**The start moves back a year.** Until 2026-09-07 this article dated his directorship to FY2001–2002 alone,
-because that is the volume it had been shown. The **FY2000–2001** report already names him: its Senior
-Management roster ends, alphabetically after St-Yves, Tremblay and Weil, with "**White. Gary / Director, /
-Kamp Kanawana**."^4 *That alphabetical
-neighbour is worth a second look: "Weil" there is **Michael Weil**, the association's President and Chief
-Executive Officer from April 1997, whose wife **Judy Weil** chaired Camp Kanawana's advisory committee in
-FY2004-05 [f_5764]. Noted 2026-09-08; see [[people/directors-index|the directors index]].* Set against the same rosters naming [[people/joanna-hoad|Joanna A.A. Hoad]] through
-1999–2000, **the handover falls between the two volumes**, with no gap and no overlap. [f_5719]
+White is listed as the camp's director in the YMCA of Montreal's annual reports for 2000–2001 and 2001–2002.[^1] It was a job for two people by then. White was the Executive Director, and [[people/morgan-carter|Morgan Carter]] ran the camp at the lake in summer.[^2]
 
-The Montreal YMCA's Annual Report for fiscal year 2001–2002 lists, in its Senior Management section: "White, Gary — Director, YMCA Kamp Kanawana."^1 By the following fiscal year's report (2002–2003), White appears instead as "Director, Westmount YMCA," with Morgan Carter listed as "Interim Director, YMCA Kamp Kanawana" — indicating White had moved to a different branch entirely within roughly a year of his documented Kanawana directorship.^2 The 2003–2004 report confirms him continuing at Westmount, not Kanawana.^2 His Westmount YMCA tenure is independently extended through at least 2007 by that year's annual report, which lists him on the Westmount YMCA board.^3
+The YMCA called 2001–2002 "A Year of Firsts" at Kanawana. "Registration has never been this high!" it reported. In November many of the summer's campers met again at the Westmount YMCA for Kamp Kabaret, "an evening of songs, skits and laughs." That winter the camp opened its first winter camp, with four days of skiing, snowshoeing and sledding for children from 7 to 16. And counsellors past and present put on Kanapalooza, a concert at Club Soda that raised $2,000 for the camp.[^3]
 
-## A Note on Sourcing
+## Westmount
 
-Oral history originally recorded White's Kanawana tenure as running from 2001 to 2005. Per the operator's standing policy that documented sources take precedence over oral history where the two directly conflict, this article follows the annual reports' narrower, independently corroborated FY2001–2002 window; the oral-history-recorded 2001–2005 span is preserved in the KB as a superseded record, not deleted. See [[people/directors-index|Directors and Staff of Camp Kanawana]]'s Revision History for the full resolution record (conflict c_015).
+By the next annual report White had moved to the Westmount YMCA as its director, and Morgan Carter was the camp's Interim Director.[^4] White was still in charge at Westmount in 2013.[^5] [[people/sean-day|Sean Day]] became Executive Director at Kanawana in 2005.[^6]
 
-## Open Questions
-
-1. [Important] Whether the annual reports' single "Director" listing for Kanawana in FY2001-2002 tracks the Executive Director tier or the on-site Director tier (the two-tier split is documented from 1995 onward, but the annual reports themselves show only one "Director" per branch, not an explicit two-tier structure) remains an open structural question.
-2. [Nice-to-have] No biographical detail beyond his YMCA branch-director career (Kanawana, then Westmount) has been found for White — no obituary, LinkedIn profile, or other independent record.
+When the camp turned 120, White was announced as one of the speakers for the reunion at Victoria Hall in Westmount on 5 September 2014. [[people/derek-walsh|Derek Walsh]], who had directed the camp in the 1970s, was another.[^7]
 
 ## Related Articles
 
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[history/modern-era|The Modern Era]]
+- [[people/arleen-boyer|Arleen Boyer]]
+- [[people/morgan-carter|Morgan Carter]]
 - [[people/sean-day|Sean Day]]
+- [[history/centennial-1994|The Centennial of 1994]]
+- [[traditions/winter-programming|Winter at Kanawana]]
 
 ## Sources
 
-1. Montreal YMCA Annual Report, fiscal year 2001–2002 (Wayback Machine) [src_wayback_ymcamontreal_annualreport_2001_2002].
-2. Montreal YMCA Annual Reports, fiscal years 2002–2003 and 2003–2004 (Wayback Machine) [src_wayback_ymcamontreal_annualreport_2002_2003].
-3. Montreal YMCA Annual Report, 2007 [src_ymcaquebec_annualreport_2007].
-4. YMCA of Montreal annual report for **2000–2001** [src_ymf_sgw_ymca_annual_report_2000_2001], its Senior Management roster; cached at `sources/cache/ymca-montreal-fonds/sgw-ymca-annual-report-2000-2001.txt`, read 2026-09-07 under `p_259`. See [f_5719].
-
-## Research Notes
-
-<!-- RALPH process log (informal, not reader-facing). This article synthesizes an already-documented table row in directors-index.md's "Two-Tier Era" Executive Directors table (facts f_1731, f_1749, f_1750, f_1751, f_1760), the product of the R13/R14 direct-fetch annual-report verification campaigns (2026-07-07) that resolved conflict c_015 in favour of the documented dates per the operator's standing oral-history-vs-document policy. No new web research was conducted for this spawn. Kept at "stub" status (not draft) given the genuine thinness of independent biographical material beyond the annual-report tenure records -- consistent with the plan's own characterization of White as "thinner" than the other institutional-role director candidates. -->
+[^1]: YMCA of Montreal, annual reports, 2000–2001 and 2001–2002. <!-- f_5719 f_1749 src_ymf_sgw_ymca_annual_report_2000_2001 src_wayback_ymcamontreal_annualreport_2001_2002 -->
+[^2]: Oral history, Matt Aronson. <!-- f_1731 -->
+[^3]: YMCA of Montreal, annual report, 2001–2002. <!-- src_wayback_ymcamontreal_annualreport_2001_2002 -->
+[^4]: YMCA of Montreal, annual report, 2002–2003. <!-- f_1750 src_wayback_ymcamontreal_annualreport_2002_2003 -->
+[^5]: YMCAs of Québec, annual report, 2007, and community report, 2013. <!-- f_1760 src_ymcaquebec_annualreport_2007 -->
+[^6]: Matt Aronson remembers White as Executive Director until then, though the YMCA's reports have White at Westmount from 2002–2003. <!-- f_1731 -->
+[^7]: YMCAs of Québec, announcement of the 120th anniversary reunion, 2014.

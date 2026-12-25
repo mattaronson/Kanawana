@@ -75,7 +75,7 @@ The last knights on the board are Sir Dylan Applebaum and Sir Dylan O'Brien, of 
 
 - [[traditions/badges-and-honours|Badges, Cups and the Large K]]
 - [[traditions/order-of-owens|The Order of Owens]]
-- [[traditions/pip-alumni-award|The Pip Alumni Award]]
+- [[traditions/pip-alumni-award|The Pip Award]]
 - [[traditions/chopsy|The Legend of Chopsy]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]

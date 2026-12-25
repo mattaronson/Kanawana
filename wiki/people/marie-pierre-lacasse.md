@@ -1,42 +1,45 @@
 # Marie-Pierre Lacasse
 
 *Status: draft | Sources: 6*
-*Last Updated: 2026-09-07 (February 2023, and the team page given its own source record)*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-Marie-Pierre Lacasse has served as Executive Director of Camp Kanawana since spring 2023, succeeding Sean Day. She first worked at the camp as director of expeditions from 2007 to 2010, developing its current expedition program, before returning after a 13-year break to lead the organization.
+Marie-Pierre Lacasse has been the director of Camp YMCA Kanawana since 2023. It was a homecoming. She had directed the camp's expeditions from 2007 to 2010, and counts herself "part of the Kanawana family" from the first of those years.[^1]
 
-## Career Before and Between Kanawana
+## The expeditions
 
-Lacasse holds a BA in Leisure Sciences from Concordia University (2004–2006) and also studied at Université Laval.^1 She is a certified Leave No Trace Master Educator, Wilderness First Responder, and Red Cross First Aid Monitor.^1 Her career includes Wilderness Safety Systems (Assistant Director, 2007–2012), Camp Boisjoli (Directrice générale, 2011–2014), Camp Odyssée/Minogami (Director, 2014–2015), and Camp Portneuf (Directrice générale, 2015–2018), along with roles at Loisirs Saint-Sacrement, Domaine du Lac bleu, and the Unité de loisir et de sport de la Capitale-Nationale.^1 At Camp Portneuf in 2018 she launched the first ADHD-adapted summer camp in the greater Quebec City region, collaborating with Lyne Guillemette of the Panda Association.^2
+Lacasse has worked at summer camps since 1996. She studied recreation and leisure at Concordia University, and the camp's website has her own account of how she got to Kanawana:[^2]
 
+> "From camp counsellor to expedition guide, I started integrating the summer camp management team in 2002. I was actually the director of expeditions at Kanawana from 2007 to 2010, where I put in place the current expedition program."
 
-Her earlier Kanawana role is documented by YMCA Quebec's own team page, which records her as director of expeditions at the camp from 2007 to 2010, before a thirteen-year break and her 2023 return.^6 The page puts a **month** on the return that this article had only as "spring": she gives her own dates as "part of the Kanawana family since 2007, **with a break from 2010 to February 2023**." It also sets her career wider than the Kanawana record does — "working in the camp industry **since 1996**" and joining a summer-camp management team in **2002**, five years before her first Kanawana post — and names her favourite place at camp, **the boating rock**, "a beautiful place with views over Lake Kanawana."^6
-## Return to Kanawana (2023–present)
+Then she went to other camps. In 2018, at Camp Portneuf, she started what was reported as the first summer camp in the Quebec City region adapted for children with attention deficit disorder. She worked on it with Lyne Guillemette of the Panda association. There was one counsellor for every three children, where the regular groups had one for five.[^3]
 
-Lacasse became Executive Director of Camp Kanawana in spring 2023.^3 In 2024 she oversaw the launch of "Aventure à Kanawana" (Kanawana Adventure) — the first day camp in the camp's 130-year history, an English-immersion program for ages 5 to 12 with a maximum capacity of 48 children and shuttle service from Saint-Sauveur.^4 ^5 Her own YMCA Quebec team-page bio titles her "Director, Camp YMCA Kanawana," a Kanawana-specific title distinct from the org-wide "Directeur principal, Les YMCA du Québec" title that appears on LinkedIn; the discrepancy between the two titles is unexplained.^6
+## Back to the lake
 
-## Open Questions
+She returned in 2023, when [[people/sean-day|Sean Day]] left after eighteen years.[^4] The next summer Kanawana opened a day camp, the first in its 130 years. Kanawana Adventure was for children from 5 to 12, with room for 48 at most. They spent their days in English, learning about the woods and the water, and a shuttle brought them up from Saint-Sauveur.[^5]
 
-1. [Nice-to-have] What prompted Lacasse's 13-year break from Kanawana between her 2007–2010 expedition-director role and her 2023 return as Executive Director?
-2. [Nice-to-have] Why do her YMCA Quebec team-page bio and LinkedIn profile give different job titles ("Director, Camp YMCA Kanawana" vs. "Directeur principal, Les YMCA du Québec")?
+In 2026 it fell to Lacasse to find a new place for the camp bus to leave from, at very short notice. That story is in [[history/kanawana-today|Kanawana Today]].
+
+Her favourite spot is the boating rock: "It's a beautiful place with views over Lake Kanawana and where you can meditate to the sounds of the waves and noises of camp." Her motto is "It's gonna be OK." And this is why she does it:[^6]
+
+> "Summer camp creates this constructive community where everyone can take calculated risks and where failure is seen as a positive thing."
 
 ## Related Articles
 
+- [[history/kanawana-today|Kanawana Today]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[people/sean-day|Sean Day]]
-- [[traditions/lv-games|The L&V Games]]
+- [[people/justin-caldwell|Justin Caldwell]]
+- [[people/kate-taylor|Kate Taylor]]
+- [[history/modern-era|The Modern Era]]
+- [[traditions/canoe-trips|Canoe Trips]]
 
 ## Sources
 
-1. RocketReach, Marie-Pierre Lacasse profile [src_rocketreach_lacasse].
-2. La Tribune (2018), ADHD-adapted camp launch [src_latribune_lacasse_2018].
-3. Oral history, Matt Aronson [src_oral_aronson].
-4. Nouvelles Laurentides (2024), "Aventure à Kanawana" launch [src_nouvelles_laurentides_2024].
-5. YMCA Quebec, "Kanawana Adventure" announcement (2024) [src_ymcaquebec_kanawana_adventure_2024].
-6. Camp YMCA Kanawana, "Our Team" [src_ymcaq_kanawana_our_team_2026], https://www.ymcaquebec.org/en/find-a-y/summer-camp-ymca-kanawana/our-team, as at 7 September 2026; cached at `sources/cache/web-pages/ymcaquebec-kanawana-our-team-2026.txt`. **Cited here as [src_ymca_website] until 2026-09-07**, a single record standing for the whole site — the footnote knew which page it meant and the record could not say so. See [f_5611].
-
-## Research Notes
-
-<!-- RALPH process log (informal, not reader-facing). This article synthesizes an already-documented table row in directors-index.md's "Two-Tier Era" Executive Directors table (facts f_0580, f_1313, f_1396-f_1400, f_1738, f_1743, f_1805), the product of prior RESEARCH passes on RocketReach, La Tribune, Nouvelles Laurentides, and the YMCA Quebec team page, plus oral-history tenure refinement. No new web research was conducted for this spawn. -->
+[^1]: "Our Team," Camp YMCA Kanawana, YMCAs of Québec, 2026. <!-- f_5611 src_ymcaq_kanawana_our_team_2026 -->
+[^2]: "Our Team," Camp YMCA Kanawana, YMCAs of Québec, 2026. <!-- f_5611 src_ymcaq_kanawana_our_team_2026 -->
+[^3]: *La Tribune*, 28 February 2018. <!-- src_latribune_lacasse_2018 -->
+[^4]: Oral history, Matt Aronson; "Our Team," Camp YMCA Kanawana, which gives February 2023. <!-- f_1738 src_oral_aronson src_ymcaq_kanawana_our_team_2026 -->
+[^5]: *Nouvelles Laurentides*, 2024; "Kanawana Adventure," YMCAs of Québec, 2024. <!-- f_0580 f_1400 src_nouvelles_laurentides_2024 src_ymcaquebec_kanawana_adventure_2024 -->
+[^6]: "Our Team," Camp YMCA Kanawana, YMCAs of Québec, 2026. <!-- src_ymcaq_kanawana_our_team_2026 -->
