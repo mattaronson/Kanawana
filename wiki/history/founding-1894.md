@@ -1,6 +1,6 @@
 # The Founding of Camp Kanawana (1894-1909)
 
-*Status: draft | Sources: 10*
+*Status: draft | Sources: 12*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -35,29 +35,34 @@ Going to camp took most of a day. The boys rode the train to Sainte-Agathe and t
 
 It caught on quickly. By 1895 the camp was sending out promotional letters and had rules for its Labour Day fishing competition. By 1898 it had a printed brochure and plans for permanent buildings. That year it acquired 33 acres, including the main island, at a dollar an acre.[^4] By 1903 there were 210 campers in a summer.[^3]
 
+In July 1897 the Montreal *Gazette* gave it a paragraph. That summer, it said, was "the fourth annual holiday encampment," and "each and every one has been most enjoyable."[^5] The boys, "under the care of Mr. Calhoun," were due home on Saturday to make room for the men.[^6]
+
+![Y.M.C.A. Summer Camp, Montreal Gazette, 7 July 1897](../../assets/images/documents/1897-gazette-ymca-summer-camp.png)
+*The Montreal* Gazette*, 7 July 1897, page 3. The prices were "within the compass of any young man's pocket."*
+
 ## A wet July: the junior camp of 1900
 
-The best look inside those early summers comes from the Junior Camp Committee's report for 1900. The camp ran from June 28 to July 14, with 45 boys, 6 leaders and 17 visitors. It was "a record Camp in point of numbers," and it rained almost the whole time: "11 days out of 16 being wet, and consequently it was very hard to keep the boys amused and in control."[^5]
+The best look inside those early summers comes from the Junior Camp Committee's report for 1900. The camp ran from June 28 to July 14, with 45 boys, 6 leaders and 17 visitors. It was "a record Camp in point of numbers," and it rained almost the whole time: "11 days out of 16 being wet, and consequently it was very hard to keep the boys amused and in control."[^7]
 
 Most of the boys slept in six tents, and the rest in the house. Prayers were said morning and evening. Sunday had three services, Bible class and an evening song service. When the books were closed, the camp was $5.05 ahead.
 
 ![Report of Junior Camp Committee, 1900](../../assets/images/documents/1900-junior-camp-committee-report.jpg)
 *The first page of the committee's report. The cook is near the bottom. YMCA of Montreal fonds, Concordia University.*
 
-Then there was the cook. He "was only fairly satisfactory," the committee wrote, "and was disgustingly dirty in his work," though it allowed that the kitchen was too small to feed so many. Its list of things to fix reads like every camp's list since: a mail box, a chimney that smoked, "more butter plates and salt cellars," rubber sheets for the tents, an athletic field "as soon as possible." It also asked for a rain barrel or a pump beside the kitchen, "in order that the cook may have no excuse for not washing the dishes properly."[^5]
+Then there was the cook. He "was only fairly satisfactory," the committee wrote, "and was disgustingly dirty in his work," though it allowed that the kitchen was too small to feed so many. Its list of things to fix reads like every camp's list since: a mail box, a chimney that smoked, "more butter plates and salt cellars," rubber sheets for the tents, an athletic field "as soon as possible." It also asked for a rain barrel or a pump beside the kitchen, "in order that the cook may have no excuse for not washing the dishes properly."[^7]
 
 ## Who was in charge
 
 ![Men of Montreal, 1904](../../assets/images/documents/1904-men-of-montreal-summer-camp-number-cover.jpg)
 *The camp club house on the cover of* Men of Montreal*, the association's annual report and "Summer Camp Number" for 1904. YMCA of Montreal fonds, Concordia University.*
 
-The camp had no permanent director in these years. The YMCA's own staff took turns. Mr. Calhoun and Mr. Brown ran the junior camp in 1900. John Roy, the assistant secretary, wrote to head office from the camp in 1901.[^6] C. M. Daggett was announced for 1904, and [[people/w-j-holliday|W. J. Holliday]] ran the junior camp in 1908. The [[people/directors-index|index of directors and staff]] has the full list.
+The camp had no permanent director in these years. The YMCA's own staff took turns. Mr. Calhoun and Mr. Brown ran the junior camp in 1900. John Roy, the assistant secretary, wrote to head office from the camp in 1901.[^8] C. M. Daggett was announced for 1904, and [[people/w-j-holliday|W. J. Holliday]] ran the junior camp in 1908. The [[people/directors-index|index of directors and staff]] has the full list.
 
 One early camper stayed interested all his life. [[people/ralph-dawson|Ralph Dawson]] is in a camp photograph of 1898, and in 1933 he wrote a history of the place.
 
 ## Camp Jubilee?
 
-Most accounts call the Lake Saint-Joseph camp "Camp Jubilee." The YMCA movement turned fifty in 1894, and a local history says the camp was named for the anniversary.[^7] The boys may well have called it that. The association did not. In its reports it is simply "the summer camp at Ste. Agathe" or "the Summer Camp at Lake St. Joseph," and neither of the camp's own early histories, written in 1935 and 1951, uses the name.[^8] It survives largely because the archives at Concordia University file the camp's papers under it.
+Most accounts call the Lake Saint-Joseph camp "Camp Jubilee." The YMCA movement turned fifty in 1894, and a local history says the camp was named for the anniversary.[^9] The boys may well have called it that. The association did not. In its reports it is simply "the summer camp at Ste. Agathe" or "the Summer Camp at Lake St. Joseph," and neither of the camp's own early histories, written in 1935 and 1951, uses the name.[^10] It survives largely because the archives at Concordia University file the camp's papers under it.
 
 ## The move
 
@@ -65,9 +70,9 @@ By 1910 the boys' camp had outgrown the lake it shared. That spring the associat
 
 ## How old is Kanawana?
 
-It depends which beginning you count from, and the camp has used both. Counted from 1894, it had its 75th season in 1968. Counted from 1910, it celebrated its 75th again in 1984.[^9] The hundredth was claimed twice too, in 1993 and in [[history/centennial-1994|1994]].
+It depends which beginning you count from, and the camp has used both. Counted from 1894, it had its 75th season in 1968. Counted from 1910, it celebrated its 75th again in 1984.[^11] The hundredth was claimed twice too, in 1993 and in [[history/centennial-1994|1994]].
 
-People have also misremembered. Over the years the association's own reports have put the first camp in 1891, 1892, 1893 and 1898.[^10] The report written the year after it happened says 1894, and that is the date the camp uses now.
+People have also misremembered. Over the years the association's own reports have put the first camp in 1891, 1892, 1893 and 1898.[^12] The report written the year after it happened says 1894, the *Gazette*'s count of 1897 agrees, and that is the date the camp uses now.
 
 ## Related Articles
 
@@ -84,10 +89,12 @@ People have also misremembered. Over the years the association's own reports hav
 [^1]: YMCA of Montreal, annual report, 1894-95, Internet Archive. The figure of 23 is in the Junior Department's section and the 53 members in the Physical Department's. <!-- src_ia_sgw_annual_report_1894_1895 -->
 [^2]: *Year Book* of the Young Men's Christian Associations of North America, 1891 and 1906. <!-- f_4970 f_4967 src_ymca_yearbook_1891 src_ymca_yearbook_1906 src_ymca_yearbook_1907 src_ymca_yearbook_1908 -->
 [^3]: Grace McMorris, *An Experience That Lasts a Lifetime: Building Modernity, Man, and Nation at the YMCA of Montreal's Kamp Kanawana, 1894-1967*, MA thesis, Concordia University, 2023. <!-- src_mcmorris_thesis -->
-[^4]: McMorris, *An Experience That Lasts a Lifetime*. The association's 1902 report dates an auction of the islands to 26 November 1901, so the purchase may have been made in stages. A camp history of 1988 says the islands were bought in 1894, but the land was only leased then. <!-- src_mcmorris_thesis -->
-[^5]: *Report of the Junior Camp Committee, 1900*, 30 November 1900. The tent leaders were A. Peden, H. Beall, D. McGavin, G. Shaw, W. K. L. Greig and Mr. Brown. <!-- f_2322 f_2323 src_ymf_1900_11_30_report_of_the_junior_camp_committee -->
-[^6]: Letters in the YMCA of Montreal fonds, Concordia University Archives, P145/12L. The 1901-1902 staff list names John Roy as Assistant Secretary. <!-- f_0019 f_6025 -->
-[^7]: Quebec Anglophone Heritage Network, "The YMCA Camp of Saint-Adolphe d'Howard," qahn.org. Concordia's catalogue lists the papers as "Lac St-Joseph/Camp Jubilee." <!-- src_qahn_howard src_concordia_atom_kanawana -->
-[^8]: YMCA of Montreal, annual reports, 1895-96 to 1902, Internet Archive; *History of Kamp Kanawana*, 1935; "Kamp Kanawana History," 1951. <!-- src_ia_ymca_montreal_annual_reports_collection src_ia_kanawana_history_1951 -->
-[^9]: YMCA of Montreal, annual reports, 1968 and 1984. Two looser counts fit neither beginning: a news release of 1963 gives 68 years, and the camp's report for 1970 gives 78. <!-- f_5680 f_5105 src_ymf_news_release_1963_04_22 src_ia_kanawana_report_1970 -->
-[^10]: YMCA of Montreal, annual reports of 1931 to 1965. The municipality of Saint-Adolphe-d'Howard gives 1893; Quebec's register of cultural heritage gives 1894. <!-- f_5163 src_stadolphedhoward_patrimoine src_rpcq_ymca_8364 -->
+[^4]: McMorris, *An Experience That Lasts a Lifetime*. The association's 1902 report dates an auction of the islands to 26 November 1901, so the purchase may have been made in stages. The *Gazette* of July 1897 already calls the camp's island "owned by the association." A camp history of 1988 says the islands were bought in 1894, but the land was only leased then. <!-- src_mcmorris_thesis -->
+[^5]: "Y.M.C.A. Summer Camp," *The Gazette* (Montreal), 7 July 1897, p. 3, Google News Archive. A clipping of this article online is titled "YMCA Summer Camp Kanawana," but the name is not in the article. <!-- f_6305 src_gazette_1897 -->
+[^6]: *The Gazette*, 7 July 1897, p. 3. <!-- f_6306 -->
+[^7]: *Report of the Junior Camp Committee, 1900*, 30 November 1900. The tent leaders were A. Peden, H. Beall, D. McGavin, G. Shaw, W. K. L. Greig and Mr. Brown. <!-- f_2322 f_2323 src_ymf_1900_11_30_report_of_the_junior_camp_committee -->
+[^8]: Letters in the YMCA of Montreal fonds, Concordia University Archives, P145/12L. The 1901-1902 staff list names John Roy as Assistant Secretary. <!-- f_0019 f_6025 -->
+[^9]: Quebec Anglophone Heritage Network, "The YMCA Camp of Saint-Adolphe d'Howard," qahn.org. Concordia's catalogue lists the papers as "Lac St-Joseph/Camp Jubilee." <!-- src_qahn_howard src_concordia_atom_kanawana -->
+[^10]: YMCA of Montreal, annual reports, 1895-96 to 1902, Internet Archive; *History of Kamp Kanawana*, 1935; "Kamp Kanawana History," 1951. <!-- src_ia_ymca_montreal_annual_reports_collection src_ia_kanawana_history_1951 -->
+[^11]: YMCA of Montreal, annual reports, 1968 and 1984. Two looser counts fit neither beginning: a news release of 1963 gives 68 years, and the camp's report for 1970 gives 78. <!-- f_5680 f_5105 src_ymf_news_release_1963_04_22 src_ia_kanawana_report_1970 -->
+[^12]: YMCA of Montreal, annual reports of 1931 to 1965. The municipality of Saint-Adolphe-d'Howard gives 1893; Quebec's register of cultural heritage gives 1894. <!-- f_5163 src_stadolphedhoward_patrimoine src_rpcq_ymca_8364 -->

@@ -13,6 +13,8 @@
 
 ## Needs a decision
 
+**Item 1 settled 2026-12-25:** the page was read in the Google News Archive. The printed article is headed "Y.M.C.A. Summer Camp." and never says Kanawana (f_6305, src_gazette_1897).
+
 1. **The *Gazette* clipping of 7 July 1897** (f_0441, f_0948, f_1466). The article called it the earliest newspaper reference to "Camp Kanawana", and also said the name was adopted about 1910 and that the Lake St. Joseph camp was "never called Kanawana". Both cannot be right as they stand. The only cached copy is a newspapers.com page whose visible text is site navigation and the clipping title, so the title may be the clipper's. The article now says "if the title is the newspaper's own". The page image would settle it.
 2. **Directors between 1901 and 1923.** The article said no director between John Roy and Philip Paterson had been identified. The directors' index names several (Ballantyne 1903, Daggett 1904, Holliday 1908 and 1910, Brandon 1921, Ereaux 1922). The article now follows the index.
 3. **The memoir of 1919.** One passage said its signature was illegible and its author unknown; another, later, identified the author as T. Duncan Patton. The article follows the identification.

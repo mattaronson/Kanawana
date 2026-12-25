@@ -3677,20 +3677,20 @@
     {
       "source_id": "src_gazette_1897",
       "type": "periodical",
-      "title": "YMCA Summer Camp Kanawana (Montreal Gazette, July 7, 1897)",
+      "title": "\"Y.M.C.A. Summer Camp.\" The Gazette (Montreal), 7 July 1897, p. 3",
       "date": "1897-07-07",
       "date_precision": "exact",
       "origin": "web",
-      "origin_url": null,
-      "cache_path": null,
-      "char_count": 0,
+      "origin_url": "https://news.google.com/newspapers?nid=Fr8DH2VBP9sC&dat=18970707&printsec=frontpage&hl=en",
+      "cache_path": "sources/cache/web-pages/gazette-1897-07-07-p3-ymca-summer-camp.txt",
+      "char_count": 1222,
       "ingested_at": "2026-03-15T18:30:00Z",
-      "extracted": false,
-      "extraction_version": null,
+      "extracted": true,
+      "extraction_version": "12.14",
       "reliability": "primary",
-      "notes": "Earliest known newspaper reference to Camp Kanawana, found via Newspapers.com. Three years after founding. Full text not yet retrieved — requires Newspapers.com paid access.",
+      "notes": "Earliest known newspaper reference to Camp Kanawana, found via Newspapers.com. Three years after founding. Full text not yet retrieved — requires Newspapers.com paid access. || CORRECTED 2026-12-25: read in full from the page image in the Google News Archive. The heading is \"Y.M.C.A. Summer Camp.\" and the word Kanawana does not occur. It came from the title of a Newspapers.com clipping.",
       "read_state": "extracted",
-      "read_state_basis": "derived:cited-by-fact"
+      "read_state_basis": "read in full 2026-12-25"
     },
     {
       "source_id": "src_gazette_1918",
@@ -7324,7 +7324,7 @@
       "extracted": true,
       "extraction_version": "v4.84",
       "reliability": "tertiary",
-      "notes": "MERGED 2026-09-07 under p_303: `src_newspapers_gazette_1897` held THIS SAME URL and described the same document, so a [src_] citation did not name one object and two passes could read the same page twice without either seeing the other. Folded in here; facts and wiki citations repointed. Dates held by the merged records: 1897-07-07. Their notes follow. || Five Gazette articles found via Newspapers.com. Full text behind paywall; facts extracted from search snippets. Articles dated: Jul 7 1897, Jul 7 1913, Jul 11 1918, Aug 5 1942, Nov 17 1962. || One of the earliest newspaper references to Camp Kanawana. From The Gazette (Montreal), available via Newspapers.com. BAnQ holds digitized Gazette issues — this article may also be accessible via numerique.banq.qc.ca. Paywall prevents extraction. || CACHE PATH RECOVERED 2026-09-07 under p_303, by folding in the twin record `src_cache_newspapers_gazette_1897`, which is now deleted. That record held THIS SAME DOCUMENT's cached text and was marked `unread`, while this record held the citations and was marked `extracted`. The pair asserted that one document was both read and never read, and neither record referenced the other, so anything starting from a citation saw no cache and would have re-fetched from a network this environment only half-reaches. Twenty-eight pairs had exactly this shape and every one was uniform: cache record `unread` with a file, cited record `extracted` with none. The twin's own note read: \"Text was already OCR'd and on disk in web-pages; no record pointed at it, so nothing downstream could see it. Catalogued by scripts/reread/catalog_orphans.py for the p_304 re-read.\" || CONTENT AUDITED 2026-09-07 under p_492, AND THE CACHE IS A PAYWALL SHELL. The file is 533,742 bytes of which 2,148 are visible text: newspapers.com navigation chrome and the line 'YMCA Summer Camp Kanawana / Article from 07 Jul 1897'. It supports the EXISTENCE and DATE of the 1897 article (f_0441, f_1466) and nothing else. The title above claiming 1897, 1913, 1918, 1942 and 1962 describes a COLLECTION while origin_url names ONE CLIPPING PAGE -- the same defect as src_ymca_website in p_489, a citation naming a site rather than a document. The four content facts f_1467, f_1468, f_1469 and f_1470 are stamped in place with what covers them instead; three of the four duplicate better-held facts on year-specific records. char_count is NOT a measure of content here and should not be read as one.",
+      "notes": "MERGED 2026-09-07 under p_303: `src_newspapers_gazette_1897` held THIS SAME URL and described the same document, so a [src_] citation did not name one object and two passes could read the same page twice without either seeing the other. Folded in here; facts and wiki citations repointed. Dates held by the merged records: 1897-07-07. Their notes follow. || Five Gazette articles found via Newspapers.com. Full text behind paywall; facts extracted from search snippets. Articles dated: Jul 7 1897, Jul 7 1913, Jul 11 1918, Aug 5 1942, Nov 17 1962. || One of the earliest newspaper references to Camp Kanawana. From The Gazette (Montreal), available via Newspapers.com. BAnQ holds digitized Gazette issues — this article may also be accessible via numerique.banq.qc.ca. Paywall prevents extraction. || CACHE PATH RECOVERED 2026-09-07 under p_303, by folding in the twin record `src_cache_newspapers_gazette_1897`, which is now deleted. That record held THIS SAME DOCUMENT's cached text and was marked `unread`, while this record held the citations and was marked `extracted`. The pair asserted that one document was both read and never read, and neither record referenced the other, so anything starting from a citation saw no cache and would have re-fetched from a network this environment only half-reaches. Twenty-eight pairs had exactly this shape and every one was uniform: cache record `unread` with a file, cited record `extracted` with none. The twin's own note read: \"Text was already OCR'd and on disk in web-pages; no record pointed at it, so nothing downstream could see it. Catalogued by scripts/reread/catalog_orphans.py for the p_304 re-read.\" || CONTENT AUDITED 2026-09-07 under p_492, AND THE CACHE IS A PAYWALL SHELL. The file is 533,742 bytes of which 2,148 are visible text: newspapers.com navigation chrome and the line 'YMCA Summer Camp Kanawana / Article from 07 Jul 1897'. It supports the EXISTENCE and DATE of the 1897 article (f_0441, f_1466) and nothing else. The title above claiming 1897, 1913, 1918, 1942 and 1962 describes a COLLECTION while origin_url names ONE CLIPPING PAGE -- the same defect as src_ymca_website in p_489, a citation naming a site rather than a document. The four content facts f_1467, f_1468, f_1469 and f_1470 are stamped in place with what covers them instead; three of the four duplicate better-held facts on year-specific records. char_count is NOT a measure of content here and should not be read as one. || 2026-12-25: the clipping title for 7 July 1897 is the clipper's own; the printed article does not say Kanawana. See src_gazette_1897.",
       "read_state": "extracted",
       "read_state_basis": "derived:cited-by-fact"
     },

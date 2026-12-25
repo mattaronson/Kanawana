@@ -5382,6 +5382,30 @@
       "status": "acquired",
       "priority": null,
       "acquisition_batch": "article-restyle-2026-12-25"
+    },
+    {
+      "id": "img_gazette_ymca_summer_camp_1897",
+      "title": "\"Y.M.C.A. Summer Camp,\" Montreal Gazette, 7 July 1897",
+      "date": "1897-07-07",
+      "date_precision": "exact",
+      "source": "The Gazette (Montreal), 7 July 1897, p. 3",
+      "source_ref": "Google News Archive",
+      "source_url": "https://news.google.com/newspapers?nid=Fr8DH2VBP9sC&dat=18970707&printsec=frontpage&hl=en",
+      "rights": "Published 1897 -- public domain in Canada.",
+      "linked_facts": [
+        "f_6305",
+        "f_6306",
+        "f_6307"
+      ],
+      "suggested_articles": [
+        "founding-1894",
+        "kanawana-in-media"
+      ],
+      "target_filename": "1897-gazette-ymca-summer-camp.png",
+      "filename": "1897-gazette-ymca-summer-camp.png",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "article-restyle-2026-12-25"
     }
   ],
   "moving_images": [
