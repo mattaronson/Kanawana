@@ -86,3 +86,10 @@ droits et sa dignité en tant qu'être humain**."
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article synthesizes an already-well-documented paragraph in notable-alumni.md (facts f_0423, f_0953, f_1006, f_1075, f_1080, f_1130, f_1235, f_1562), itself the product of prior RESEARCH passes citing YMCA Quebec press releases, Wikipedia, and Concordia's Notable Concordians page. No new web research was conducted for this spawn. notable-alumni.md's "Pip Award Recipients Without Standalone Articles" section has been trimmed accordingly and now points here. -->
+
+## Review, 2026-12-25
+
+- No factual errors found. The bulletin does say "médaille de la paix".
+- Reworded the line about the motto, and "run into him" is now "seen him", as *Ka-News* has it.
+- Not checked at first hand: Wikipedia and the Concordia page (KB facts).
+- No source shows Orbinski as a camper, although f_0423 and f_1006 say so.

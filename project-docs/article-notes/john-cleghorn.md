@@ -69,3 +69,10 @@ And it records an award this project did not have. At the **Heritage Club's 13th
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article synthesizes an already-documented paragraph in notable-alumni.md (facts f_0157, f_0160-f_0163, f_1069, f_1093, f_1126), combining oral history from the operator (src_oral_aronson) with independently-documented facts from Wikipedia and the Canadian Encyclopedia. The oral-history-sourced facts (birth date, education, canoe-tripping detail, corporate roles) are corroborated rather than contradicted by the documented sources -- no conflict exists requiring resolution under the operator's oral-history-vs-document directive. No new web research was conducted for this spawn. While preparing this article, two facts (f_1093, f_1126) were found citing the non-existent source_id "src_cleghorn_wikipedia" -- a typo'd variant of the already-cached, already-verified "src_wikipedia_john_cleghorn" record -- and have been remapped to it in kb/facts.json. No claim content was altered, only the broken source pointer. notable-alumni.md's "Pip Award Recipients Without Standalone Articles" section has been trimmed accordingly and now points here. -->
+
+## Review, 2026-12-25
+
+- "Ran the biggest bank in Canada" had no source. Now "ran the Royal Bank of Canada".
+- The 2012 date of the Pip Award was cited to a release that does not give it. The award board (f_5830) is now cited too.
+- Explained what a Ranger was, and rewrote the last sentence.
+- Not checked at first hand: the *Canadian Encyclopedia* and Wikipedia (f_1093, f_1126). The yearly canoe trips with his children are oral history only.

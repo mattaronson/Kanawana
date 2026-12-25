@@ -94,3 +94,10 @@ L: CONCLUDE. The stub's own blocking condition — "only 2 genuinely distinct so
    independent originators, three of them read.
 P: facts f_4821-f_4825; article rewritten; status stub -> draft.
 H: the Wayback recovery of the blog is the highest-value follow-up and needs only a browser. -->
+
+## Review, 2026-12-25
+
+- The "more than $26,000" was cited to the ALS Society's memorial, which does not give it. It comes from f_4821 (the *Gazette*, 2016, and *Ottawa Citizen*, 2018), and now has its own note and "over four years".
+- The 7 July and September 2016 presentations come from a release dated 15 June, so they are now described as planned.
+- "So that patients would have a say" was an inference. The council is one of patients and caregivers, and the article now says that.
+- Not checked at first hand: the two newspaper features (f_4821 rests on search summaries of them) and the ALS Society memorial (KB facts f_4823, f_4824).

@@ -85,3 +85,10 @@ as a camper.
 <!-- FOLDER PLACEMENT, 2026-08-14 (p_230, operator concurrence): MOVED from core people/ to people/notable-alumni/.
      Patten passes the CLAUDE.md test cleanly: Liberal MPP for Ottawa Centre (1987-90, 1995-2007), a documented public career that would warrant an article whether or not Kanawana existed. His YMCA connection is real but organizationally adjacent -- the 1976-1979 role was Executive Director of the Centre-ville/Downtown branch, an office with NO line authority over the camp (Camping and Outdoor Education was a separate parallel branch). He held no camp role.
      This move corrects the mirror-image error to the sam-lazarus one: a person whose defining life is lived outside camp had been filed as core, while a person whose significance is entirely a camp institution had been filed as an outside notable. -->
+
+## Review, 2026-12-25
+
+- The overview said "summer camps"; the obituary has day camps. Corrected.
+- The work with young Palestinians was cited to a 1965 release that only names him as a volunteer. Wikipedia (f_1127) is now cited too.
+- The 2008 Pip date now cites the award board (f_5830).
+- Not checked at first hand: the obituary and Wikipedia (KB facts).

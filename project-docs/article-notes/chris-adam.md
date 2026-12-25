@@ -53,3 +53,9 @@ Adam has spent 25 years in Dawson College's Community Recreation and Leadership 
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article synthesizes an already-documented paragraph in notable-alumni.md (facts f_0109, f_0114, f_1008, f_1073, f_1116, f_1129, f_1264-f_1266, f_1417), itself the product of prior RESEARCH passes on Dawson College's own pages and YMCA Quebec press releases. No new web research was conducted for this spawn. notable-alumni.md's "Pip Award Recipients Without Standalone Articles" section has been trimmed accordingly and now points here. -->
+
+## Review, 2026-12-25
+
+- The Pip presentation of 20 July 2017 rests on a release dated 18 July. The article now says "to be presented", and the note gives the date.
+- Cut the closing line about the two halves of the sentence.
+- Not checked at first hand: the Dawson and CBC pages (KB facts f_1116, f_1129, f_1264).

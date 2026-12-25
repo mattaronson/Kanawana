@@ -250,3 +250,7 @@ warrant an article if Kanawana had never existed. Entered as **draft**: the pros
 written, this article's structure and open questions are new. Written as one article rather than two
 because the Kanawana story is one story and the brothers are the point of it, following the precedent of
 `people/cushing-family.md` and `people/page-family.md`.
+
+## Review, 2026-12-25
+
+- No factual errors found and no change made. Every quotation was compared with the cached texts. The biography gives John's death as 1963 in one place and 1962 in another, and the note says so.

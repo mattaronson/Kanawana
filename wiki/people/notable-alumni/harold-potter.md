@@ -1,6 +1,6 @@
 # Harold H. Potter
 
-*Status: draft | Sources: 11*
+*Status: draft | Sources: 12*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -20,7 +20,7 @@ On Sunday, 11 August 1935, the camp tried something it had never done before. On
 ![The big log dining hall at Kanawana, with people along the railing](../../../assets/images/historical/concordia-1914-1940-dining-hall.jpg)
 *The Kanawana dining hall, some time between 1914 and 1940. YMCA of Montreal fonds, Concordia University.*
 
-He was back in 1936, and at the end of that season "the piano recitals of Hal Potter" went into the paper's list of things worth remembering.[^3] By 1939, with his degree in hand, he was still at it. One Sunday evening that July he gave a talk on how music began. There were three kinds of instruments, he explained, the ones you hit, the ones you blow and the ones with strings. Then he and two others, on piano, violin and clarinet, showed the campers how harmony works. The tune they chose, in the middle of July, was "Silent Night."[^4]
+He was back in 1936, and the next spring the paper put "the piano recitals of Hal Potter" on its list of things worth remembering from the season.[^3] By 1939, with his degree in hand, he was still at it. One Sunday evening that July he gave a talk on how music began. There were three kinds of instruments, he explained, the ones you hit, the ones you blow and the ones with strings. Then he and two others, on piano, violin and clarinet, showed the campers how harmony works. The tune they chose, in July, was "Silent Night."[^4]
 
 The paper called it "one of the most interesting and informative musicales we have had this year."[^4]
 
@@ -34,17 +34,17 @@ To which Miss Dix replied that after you were married, you listened.
 
 The next summer the paper ran the week's news in verse, and reported on "a man by Potter named who scurried out of sight" one evening, off along the trail to the village of Marois "with thoughts of love and what it cost mixing up his head."[^6]
 
-That fall it noted that he was at Sir George Williams with several others from camp: Buell Flaherty, Hal Betts, Gordie Appleton and [[people/notable-alumni/kidd-brothers|John Kidd]].[^7] He edited the student newspaper, *The Georgian*, in his last year. Mordecai Richler had the job later on. Potter's own review of the paper under Potter was that it had been "a dull, straight, serious and earnest newspaper."[^1]
+That fall it noted that he was at Sir George Williams with several others from camp: Buell Flaherty, Hal Betts, Gordie Appleton and [[people/notable-alumni/kidd-brothers|John Kidd]].[^7] He edited the student newspaper, *The Georgian*, in his last year. Mordecai Richler had the job ten years later. In his own year, Potter said, it had been "a dull, straight, serious and earnest newspaper."[^1]
 
 ## The professor
 
-After the war he went to McGill for a master's degree. His thesis, finished in 1949, was about the work that Black Montrealers were able to get. He found that nearly half of the men who earned wages in the early 1940s were sleeping-car porters, and that almost four out of five of the women worked as domestic servants.[^1] For decades it was the standard work on the subject.[^8]
+In 1942-43 a Harold Potter resigned as Boys' Work Secretary of the YMCA's Central Branch, and it may have been him.[^8] After the war he went to McGill for a master's degree. His thesis, finished in 1949, was about the work that Black Montrealers were able to get. He found that nearly half of the men who earned wages in the early 1940s were sleeping-car porters, and that almost four out of five of the women worked as domestic servants.[^1] For decades it was the standard work on the subject.[^9]
 
-By then he was already a teacher. In 1947 Sir George Williams had hired him to lecture in sociology. In 1960 the college asked him to set up a department of sociology and anthropology, and he later chaired it. One of the first people he hired was Kurt Jonassohn, in 1961. He "knew him from the Y."[^8]
+By then he was already a teacher. In 1947 Sir George Williams had hired him to lecture in sociology. In 1960 the college asked him to set up a department of sociology and anthropology, and he later chaired it. One of the first people he hired was Kurt Jonassohn, in 1961. He "knew him from the Y."[^9]
 
-He wrote on Black Canadians for the journal *Race* in 1961, and with Daniel G. Hill he wrote a history of Black settlement in Canada for the Royal Commission on Bilingualism and Biculturalism in 1966.[^9] Camps came into his work as well. In 1953 he and Renée Morin published a study of Camp Laquemac, a summer camp for adults run by Laval and McGill, where people learned in both languages.[^10]
+He wrote on Black Canadians for the journal *Race* in 1961, and with Daniel G. Hill he wrote a history of Black settlement in Canada for the Royal Commission on Bilingualism and Biculturalism in 1966.[^10] Camps came into his work as well. In 1953 he and Renée Morin published a study of Camp Laquemac, a summer camp for adults run by Laval and McGill, where people learned in both languages.[^11]
 
-Potter retired in 1977. He died in 2004, and his papers are at Concordia University, which Sir George Williams had become.[^11]
+Potter retired in 1977. He died in 2004, and his papers are at Concordia University, which Sir George Williams had become.[^12]
 
 He was not the only one to go from Kanawana's cabins to that college's lecture halls. [[people/hedley-dimock|Hedley G. Dimock]] and [[people/a-ross-seaman|Ross Seaman]] did the same, sixteen years after him. [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]] tells how close the camp and the college were.
 
@@ -66,7 +66,8 @@ He was not the only one to go from Kanawana's cabins to that college's lecture h
 [^5]: *The Green Triangle*, 13 July 1935. <!-- src_ymf_the_green_triangle_1935_07_13 -->
 [^6]: *The Green Triangle*, 1 August 1936. <!-- src_ymf_the_green_triangle_1936_08_01 -->
 [^7]: *The Green Triangle*, 17 October 1936. <!-- src_ymf_the_green_triangle_1936_10_17 -->
-[^8]: Jean-Philippe Warren and others, "Reflections: Sociology and Anthropology at Concordia," Concordia University. A Harold Potter also resigned as Boys' Work Secretary of the YMCA's Central Branch in 1942-43. He may have been the same man, but the YMCA's report does not say. <!-- src_warren_reflections src_ymf_sgw_ymca_annual_report_1943 -->
-[^9]: Harold H. Potter, "Negroes in Canada," *Race* 3:1 (1961); Harold H. Potter and Daniel G. Hill, *Negro Settlement in Canada, 1628-1965: A Survey* (Ottawa, 1966). <!-- src_wikipedia_potter -->
-[^10]: Harold H. Potter and Renée Morin, *Camp Laquemac: A Bilingual Adult Education Training Centre* (Toronto: Canadian Association for Adult Education, 1953). <!-- src_potter_camp_laquemac -->
-[^11]: Concordia University Records Management and Archives, Harold Potter fonds. <!-- src_concordia_potter_fonds -->
+[^8]: YMCA of Montreal, annual report for the year ending 31 March 1943, which does not say whether he was the same man. <!-- f_5746 src_ymf_sgw_ymca_annual_report_1943 -->
+[^9]: Jean-Philippe Warren and others, "Reflections: Sociology and Anthropology at Concordia," Concordia University. <!-- src_warren_reflections -->
+[^10]: Harold H. Potter, "Negroes in Canada," *Race* 3:1 (1961); Harold H. Potter and Daniel G. Hill, *Negro Settlement in Canada, 1628-1965: A Survey* (Ottawa, 1966). <!-- src_wikipedia_potter -->
+[^11]: Harold H. Potter and Renée Morin, *Camp Laquemac: A Bilingual Adult Education Training Centre* (Toronto: Canadian Association for Adult Education, 1953). <!-- src_potter_camp_laquemac -->
+[^12]: "Harold H. Potter," Wikipedia; Concordia University Records Management and Archives, Harold Potter fonds. <!-- src_wikipedia_potter src_concordia_potter_fonds -->

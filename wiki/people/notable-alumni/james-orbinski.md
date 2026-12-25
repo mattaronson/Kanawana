@@ -29,13 +29,13 @@ Every year the Montreal YMCA gives a peace medal, and its branches send in names
 
 The YMCA's staff bulletin explained why he was the camp's to nominate. He had been "moniteur au Kamp Kanawana avant de se joindre à MSF en 1990," a counsellor at Kamp Kanawana before he joined MSF in 1990. Then it quoted a line from his Nobel speech. More than simply offering aid, he had said, "nous visons à permettre à chaque personne de regagner ses droits et sa dignité en tant qu'être humain": we aim to let every person regain their rights and their dignity as a human being.[^5]
 
-The camp's motto is *Non Nobis Solum*, "Not for ourselves alone." It would be hard to find a better gloss on it.
+It sits well beside the camp's motto, *Non Nobis Solum*, "Not for ourselves alone."
 
 ## The fifteenth name
 
 Orbinski kept at it. In 2004 he helped to found Dignitas International, which treats people with HIV and tuberculosis and studies how to do it better.[^1] In 2008 he wrote a book about what he had seen, *An Imperfect Offering: Humanitarian Action for the 21st Century*, and it won the Shaughnessy Cohen prize for political writing.[^4] He was made an Officer of the Order of Canada in 2009,[^1] and Concordia University gave him its Loyola Medal in 2017.[^4]
 
-In the summer of 2024 he became the fifteenth person to receive [[traditions/pip-alumni-award|the Pip Award]], which honours people who carry the values of Kanawana into the wider world.[^6] By then he was directing a global health institute at York University in Toronto. It was forty-five years since Derek Walsh had run into him near Banff and reported that he was doing well.
+In the summer of 2024 he became the fifteenth person to receive [[traditions/pip-alumni-award|the Pip Award]], which honours people who carry the values of Kanawana into the wider world.[^6] By then he was directing a global health institute at York University in Toronto. It was forty-five years since Derek Walsh had seen him near Banff and reported that he was doing well.
 
 ## Related Articles
 

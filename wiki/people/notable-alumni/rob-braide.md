@@ -5,29 +5,29 @@
 
 ## Overview
 
-For a good part of the 1980s and 1990s, if you had the radio on in English in Montreal, there was a fair chance that Rob Braide had something to do with it. Braide ran the music at CHOM and later managed CJAD and Mix 96. One of the hardest weeks of Braide's life came long before any of that. It was spent in a canoe, at the age of fourteen.
+For a good part of the 1980s and 1990s, if you had the radio on in English in Montreal, there was a fair chance that Rob Braide had something to do with it. He ran the music at CHOM and later managed CJAD and Mix 96. One of the hardest weeks of his life came long before any of that. He spent it in a canoe, at the age of fourteen.
 
 ## Nine summers
 
-Braide was born in Montreal in April 1953 and grew up in Westmount.[^1] There were nine summers at Kanawana, all of them as a camper.[^2]
+Braide was born in Montreal in April 1953 and grew up in Westmount.[^1] He had nine summers at Kanawana, all of them as a camper.[^2]
 
 In 1967 Canada turned a hundred. The Canadian Camping Association marked it with a relay of canoes across the country, each camp paddling one leg of the old fur-trade route. [[history/centennial-1967|Kanawana's leg]] was on the Ottawa River, from Deep River down to Ottawa: 150 miles in a week. Eight people went, and Braide was one of the boys.[^3]
 
-It was no pleasure cruise. There were rapids, high waves and long portages, and some days they were still paddling at eight in the evening. Braide called it "one of the most challenging weeks of my life." But then they came into Ottawa. The joy and the pride of that arrival, Braide wrote forty years later, were "indelibly marked" in memory.[^2]
+It was no pleasure cruise. There were rapids, high waves and long portages, and some days they were still paddling at eight in the evening. Braide called it "one of the most challenging weeks of my life." But then they came into Ottawa. The joy and the pride of that arrival, he wrote forty years later, were "indelibly marked" in his memory.[^2]
 
 ## All night at CHOM
 
-After Westmount High and Dawson College, Braide spent five years at Carleton University studying electronic music. In September 1977 CHOM, the rock station in Montreal, offered a job on the air. It was the all-night show. Braide left school and took it.[^1]
+After Westmount High and Dawson College, Braide spent five years at Carleton University studying electronic music. In September 1977 CHOM, the rock station in Montreal, offered him a job on the air. It was the all-night show. He left school and took it.[^1]
 
-From there it was a climb. Braide became CHOM's music director and then its program director, and in 1987 vice-president and general manager of CJAD and its FM sister, the station that became Mix 96.[^4] Later there were senior jobs at Astral Media and at Stingray, the music company, and then a consulting business called Braide Media.[^1]
+From there he climbed. He became CHOM's music director and then its program director, and in 1987 vice-president and general manager of CJAD and its FM sister, the station that became Mix 96.[^4] Later he had senior jobs at Astral Media and at Stingray, the music company, and then a consulting business called Braide Media.[^1]
 
-The industry said thank you in the usual way, with halls of fame. The Canadian Association of Broadcasters put Braide in its own in 2009, and Braide is in the Canadian Music and Broadcasting Hall of Fame too.[^1] In Calgary Braide chaired the board of Studio Bell, home of the National Music Centre.[^5]
+The industry said thank you in the usual way, with halls of fame. The Canadian Association of Broadcasters put him in its own in 2009, and he is in the Canadian Music and Broadcasting Hall of Fame too.[^1] In Calgary he chaired the board of Studio Bell, home of the National Music Centre.[^5]
 
 ## Giving some of it back
 
-Braide did not forget the lake. When Kanawana held a Capital Campaign, Braide was its chair.[^6]
+Braide did not forget the lake. When Kanawana held a Capital Campaign to raise money, he was its chair.[^6]
 
-And in 2007, when the camp wanted someone to tell new families what a summer there could do, it asked a boy from the canoe trip of 1967. Braide's account of the week on the Ottawa River, with its rapids and its eight o'clock landings, went out to parents who were wondering whether to send a child to Kanawana.[^2] It is an honest advertisement. It promises that some of it will be hard.
+And in 2007 he wrote down his week on the Ottawa River, rapids and long evenings and all, and the camp used his story in the material it gave out about itself.[^2] It is an honest advertisement. It makes plain that some of camp will be hard.
 
 ## Related Articles
 

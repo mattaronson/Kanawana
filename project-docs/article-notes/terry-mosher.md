@@ -112,3 +112,9 @@ In 1993, MP Robert Layton denounced an Aislin cartoon depicting outgoing Prime M
 10. Terry Mosher — Wikipedia. URL: https://en.wikipedia.org/wiki/Terry_Mosher
 11. *The Suburban* (2015): Mosher/Aislin profile ahead of his Pip Award return to Kanawana — parents Jack and Norma Mosher, schools, quotes; Pip Award ceremony date given as August 8, 2015 [src_suburban_mosher_2015].
 12. *The Montrealer* (2016): profile referencing Richard Kerr and the 2015 Pip Award ceremony, independently confirming the August 8, 2015 date [src_montrealer_mosher_2016_kerr].
+
+## Review, 2026-12-25
+
+- "That was what caught the eye of the Pip Award committee" gave the shelter work as the only reason. The release credits both his volunteer work and his career. Corrected.
+- He told *The Suburban* that he had not been back since 1954, but his camper years are given as 1952 and 1953. A note now says where each comes from.
+- Not checked at first hand: the *Canadian Encyclopedia*, Wikipedia, the McCord, Concordia, *Suburban* and *Montrealer* pages (KB facts f_0978 to f_0987, f_1920, f_1921).

@@ -32,9 +32,7 @@ A college in the middle of downtown Montreal is an unlikely place for a nature r
 
 ## Back in front of the campers
 
-On 20 July 2017 he stood in front of the campers at Kanawana again, to receive [[traditions/pip-alumni-award|the Pip Award]]. He was the tenth person to have it. "Camp YMCA Kanawana has established itself as a leader in the environment," said Andrew Caddell, who sponsors the award, "so it is highly appropriate that we should recognize someone who has given so much of his life to protecting our planet and teaching others about it."[^9]
-
-He had helped to make both halves of that sentence true.
+In July 2017 Kanawana gave him [[traditions/pip-alumni-award|the Pip Award]], to be presented in front of the campers. He was the tenth person to have it.[^9] "Camp YMCA Kanawana has established itself as a leader in the environment," said Andrew Caddell, who sponsors the award, "so it is highly appropriate that we should recognize someone who has given so much of his life to protecting our planet and teaching others about it."[^9]
 
 ## Related Articles
 
@@ -55,4 +53,4 @@ He had helped to make both halves of that sentence true.
 [^6]: "Chris Adam," Dawson College research pages. https://www.dawsoncollege.qc.ca/research/researchers/adam-chris/ <!-- src_dawson_chris_adam -->
 [^7]: "Dawson's Chris Adam to receive Governor General's Meritorious Service Decoration," Dawson College. https://www.dawsoncollege.qc.ca/news/dawsons-chris-adam-to-receive-governor-generals-meritorious-service-decoration/ <!-- src_dawson_adam_ggmsm -->
 [^8]: "Montreal's Dawson College wins international sustainability award," CBC News, 2022. https://www.cbc.ca/news/canada/montreal/montreal-dawson-college-wins-international-sustainability-award-1.6518120 <!-- src_cbc_dawson_green_gown -->
-[^9]: YMCAs of Québec, "Environmentalist, Teacher Chris Adam Receives Camp YMCA Kanawana 'Pip' Award," 18 July 2017. https://www.ymcaquebec.org/en/news/environmentalist-teacher-chris-adam-receives-camp-ymca-kanawana-pip-award <!-- src_ymca_pip_adam -->
+[^9]: YMCAs of Québec, "Environmentalist, Teacher Chris Adam Receives Camp YMCA Kanawana 'Pip' Award," 18 July 2017, which set the presentation for 20 July. https://www.ymcaquebec.org/en/news/environmentalist-teacher-chris-adam-receives-camp-ymca-kanawana-pip-award <!-- src_ymca_pip_adam -->

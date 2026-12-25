@@ -41,7 +41,7 @@ His stories were about families, neighbours and small kindnesses, and he thought
 
 ## Where I found my sea legs
 
-He was generous with the credit. In 1997 he came back to Concordia, as Sir George Williams had become, to speak at the tenth anniversary of the award named for [[people/a-ross-seaman|Ross Seaman]]. Seaman had run Kanawana in the 1960s, and had taught at the university when McLean was a student there. McLean told stories about him, and gave copies of his own books to an auction for [[people/ross-seaman-fund|the Seaman fund]].[^11] At a lunch for graduates in 2004 he put his courses and his "summers working at Camp Kanawana" side by side as the things that had meant the most.[^12]
+He was generous with the credit. In 1997 he came back to Concordia, as Sir George Williams had become, to speak at the tenth anniversary of the award named for [[people/a-ross-seaman|Ross Seaman]]. Seaman had run Kanawana in the 1960s, and had taught at the university when McLean was a student there. McLean talked about his memories of him, and gave copies of his own books to an auction for [[people/ross-seaman-fund|the Seaman fund]].[^11] At a lunch for graduates in 2004 he put his courses and his "summers working at Camp Kanawana" side by side as the things that had meant the most.[^12]
 
 In an interview in May 2010 he said it at more length:[^13]
 
@@ -89,7 +89,7 @@ His family asked that, instead of flowers, people give to a fund for children wh
 [^12]: *Concordia's Thursday Report*, 7 October 2004. <!-- src_concordia_thursday_report_2004_10_07 -->
 [^13]: Unpublished interview of 19 May 2010, quoted by David C. Greer in *Canadian Literary Humorists* (Gale, 2011). <!-- f_4949 src_dlb_362_canadian_literary_humorists_2011 -->
 [^14]: "Why the Family of Late Vinyl Café Host Stuart McLean Asks for Donations for Camp Kanawana," *Samaritanmag*, 2017. *Canadian Literary Humorists* gives the month. <!-- src_samaritanmag_mclean src_dlb_362_canadian_literary_humorists_2011 -->
-[^15]: YMCAs of Québec, news releases on the Pip Award. <!-- src_ymca_pip_adam -->
+[^15]: Pip Award board, Camp YMCA Kanawana, photographed in September 2026; YMCAs of Québec, news releases on the Pip Award. <!-- f_5830 src_photo_pip_award_plaque_2026 src_ymca_pip_adam -->
 [^16]: Stuart McLean, "A Letter from Camp," *The Vinyl Cafe: Up & Away* (2016), disc three. <!-- src_mclean_letter_from_camp -->
 [^17]: McMaster University Library, Stuart McLean fonds. The gift was made in May 2016. <!-- src_mcmaster_mclean_fonds -->
 [^18]: McMaster University Library, Stuart McLean fonds, finding aid, boxes 90 and 92. <!-- src_mcmaster_mclean_fonds src_mcmaster_mclean -->

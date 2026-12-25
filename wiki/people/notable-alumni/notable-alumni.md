@@ -9,9 +9,9 @@ Put them all around one campfire and you would have a doctor who accepted a Nobe
 
 ## The storyteller and the cartoonist
 
-Start with [[people/notable-alumni/stuart-mclean|Stuart McLean]], who came to visit a friend in 1969, was hired on the spot, and stayed five summers. Later he was the voice of *The Vinyl Cafe* on CBC Radio. He said that Kanawana was where he grew up.
+Start with [[people/notable-alumni/stuart-mclean|Stuart McLean]], who came to visit a friend in 1969, was hired on the spot, and worked five summers in all. Later he was the voice of *The Vinyl Cafe* on CBC Radio. He said that Kanawana was where he grew up.
 
-[[people/notable-alumni/terry-mosher|Terry Mosher]] signs his cartoons "Aislin." He was a camper in 1952 and 1953, and he did not see the place again until his own grandchildren were campers. [[people/notable-alumni/rob-braide|Rob Braide]] spent nine summers at camp, and at fourteen helped paddle a canoe 150 miles down the Ottawa River for Canada's hundredth birthday. Radio came later, at CHOM and CJAD.
+[[people/notable-alumni/terry-mosher|Terry Mosher]] signs his cartoons "Aislin." He was a camper in 1952 and 1953, and went back in 2015, when his own grandchildren were campers. [[people/notable-alumni/rob-braide|Rob Braide]] spent nine summers at camp, and at fourteen helped paddle a canoe 150 miles down the Ottawa River for Canada's hundredth birthday. Radio came later, at CHOM and CJAD.
 
 ## The doctor, the minister and the banker
 
@@ -30,9 +30,9 @@ Many of these names are on one board at camp. [[traditions/pip-alumni-award|The 
 ![A wooden board with small brass strips, each with a year and a name](../../../assets/images/plaques/pip-award-2026.jpg)
 *The Pip Award board in September 2026, with seventeen names. Photograph supplied by Matt Aronson.*
 
-The first name on it is Richard Kerr, whom everybody at camp called "Itche." Kerr has given years of volunteer work to people with physical disabilities, and also wrote "On My Way to Kanawana," which is still the camp's own song.[^1] You can read how it came to be written in [[traditions/camp-songs-cheers|the article on the camp's songs]].
+The first name on it is Richard Kerr, known at camp as "Itche." Kerr was honoured for volunteer work with people who have physical disabilities, and also wrote "On My Way to Kanawana," the camp's own song.[^1] You can read how it came to be written in [[traditions/camp-songs-cheers|the article on the camp's songs]].
 
-Jeniene Phillips-Birks, honoured in 2014, was a television journalist at CBC Montreal and a community volunteer.[^2] Marina Sharpe, a camper and then on the staff, is a lawyer and professor who has spent her career on the rights of refugees, and wrote a book about how the law protects them in Africa.[^3] Amy Ornstein is a pediatrician who speaks up for abused children. Karl Cernovitch is a leader in emergency medicine. Alexandra Olshefsky, a Ranger of 2002, became a public defender.[^4]
+Jeniene Phillips-Birks, honoured in 2014, was a television journalist at CBC Montreal and a community volunteer.[^2] Marina Sharpe, a camper and then on the staff, is a lawyer and professor, an authority on the rights of refugees, who wrote a book about how the law protects them in Africa.[^3] Amy Ornstein is a pediatrician who speaks up for abused children. Karl Cernovitch is a leader in emergency medicine. Alexandra Olshefsky, a Ranger of 2002, became a public defender.[^4]
 
 Others on the board gave their best work to camps themselves. [[people/sam-lazarus|Sam Lazarus]] was a counsellor the younger campers ran to, and children still go to camp in his name. [[people/bruce-netherwood|Bruce Netherwood]] and [[people/sean-day|Sean Day]] each ran Kanawana for years, and [[people/jared-macsween|Jared MacSween]] runs a YMCA outdoor centre in Ontario.
 
@@ -42,7 +42,7 @@ You do not have to be famous to have been changed by a summer. Smillie Buckland,
 
 The obituary of the Reverend John Tudor Harries, who ran a United Church conference centre near Bolton, Ontario, said that the career had been "seeded at" Kanawana, along with a church and a neighbourhood house in Toronto.[^6] George Clouston and Douglas Marston, who both died in 2011, had their time at Kamp Kanawana remembered in their obituaries.[^7]
 
-And it goes on. Xavier Maclaren had six summers as a camper and then became a counsellor and a canoe tripper. In 2026 Maclaren told a writer about one of those summers:[^8]
+And it goes on. Xavier Maclaren had six summers as a camper and then became a counsellor and a canoe tripper. In 2026 Maclaren looked back on it for an article about the camp:[^8]
 
 > "I remember the first time I went down a rapid in a canoe, and I was so scared. But when I got down, I thought it was awesome."
 
@@ -61,11 +61,11 @@ There must be many more. Boys, and later girls, have been going to Kanawana sinc
 
 ## Sources
 
-[^1]: YMCAs of Québec, news releases on the Pip Award, 2015 to 2026; Concordia University Records Management and Archives, YMCA of Montreal fonds. <!-- src_ymca_pip_mosher src_ymca_quebec_pip_macsween_2026 -->
+[^1]: YMCAs of Québec, news releases on the Pip Award, 2015 to 2026; *The Lookout*, the camp's alumni newsletter, autumn 1993. <!-- f_1066 f_2111 src_ymca_pip_mosher src_ymca_quebec_pip_macsween_2026 src_ia_the_lookout_1993 -->
 [^2]: YMCAs of Québec, "Terry 'Aislin' Mosher Receives YMCA Kanawana Pip Alumni Award," 2015; Fagstein, "Michel Godbout to leave CBC Montreal anchor chair," 21 August 2009. The name is also printed as "Philips Birks." <!-- src_ymca_pip_mosher src_fagstein_cbc_montreal -->
 [^3]: YMCAs of Québec, "Refugee Advocate Marina Sharpe Receives Camp YMCA Kanawana 'Pip' Award," 2 August 2018. The book is *The Regional Law of Refugee Protection in Africa* (Oxford University Press, 2018). <!-- src_ymca_pip_sharpe -->
 [^4]: YMCAs of Québec, "Jared MacSween Receives Camp YMCA Kanawana 'Pip' Award," 31 August 2026; Rangers plaque, 2002. <!-- src_ymca_quebec_pip_macsween_2026 src_flickr_kanawana_plaque_album -->
 [^5]: Smillie Buckland, "How Summer Camp Shapes Lives," *Reader's Digest Canada*. https://www.readersdigest.ca/culture/how-summer-camp-shapes-lives/ <!-- src_readers_digest_camp_shapes_lives src_prabook_buckland -->
 [^6]: Obituary of John Tudor Harries, Aurora, Ontario. <!-- src_harries_obituary -->
 [^7]: Obituaries of George Clouston and Douglas Warren Marston, 2011. <!-- src_clouston_obituary src_marston_obituary -->
-[^8]: Ursula Leonowicz, "Rewilding childhood: How one summer camp is tackling nature-deficit disorder among Montreal youth," Postmedia, 4 March 2026. <!-- src_postmedia_nature_deficit_2026 -->
+[^8]: Ursula Leonowicz, "Rewilding childhood: How one summer camp is tackling nature-deficit disorder among Montreal youth," Postmedia Content Works, 4 March 2026, an article paid for by the YMCAs of Québec. <!-- src_postmedia_nature_deficit_2026 -->

@@ -250,3 +250,12 @@ establishes: a former counsellor and section leader, and a camp parent.
 - **2026-07-11**: John Cleghorn, Chris Adam, and James Orbinski were split out into standalone articles ([[people/notable-alumni/john-cleghorn|John Cleghorn]], [[people/notable-alumni/chris-adam|Chris Adam]], [[people/notable-alumni/james-orbinski|James Orbinski]]) as part of Workstream C (new-article spawning); their entries here were trimmed to short pointers. No facts were dropped — all three articles were written from the same KB facts already cited here. Sources 7, 12, 14, 18, 21, 22, 31, and 32 remain in this article's Sources list even though no longer directly cited in-text, since they retain provenance value for the article's overall subject; they are now also cited directly in the three new standalone articles.
 
 <!-- RALPH process log (informal, not reader-facing). 2026-07-09 open-questions research pass: an 18-query, 7-surface sweep for additional notable alumni reconfirmed the existing list as genuinely saturated for the public web; the Pip Award 2019 recipient gap's two candidate names were explicitly debunked. -->
+
+## Review, 2026-12-25
+
+- Mosher "did not see the place again until" 2015 was stronger than the sources. Now "went back in 2015".
+- "Whom everybody at camp called Itche" and "years of" volunteer work were unsupported and are gone. The song now cites Kerr's own account in *The Lookout*, 1993 (f_2111).
+- Marina Sharpe also practised commercial law, so "spent her career on the rights of refugees" is now "an authority on the rights of refugees".
+- Maclaren's rapid was "during my teenage years", not certainly one of six camper summers, and the article quoted was paid for by the YMCAs of Québec. The text and note say so.
+- McLean "stayed five summers" is now "worked five summers in all" (1969-71, 1974-75).
+- Not checked at first hand: the *Reader's Digest* memoir, the three obituaries and Fagstein (KB facts). The words "seeded at" and "camp changed my life" are only in the longer version above.

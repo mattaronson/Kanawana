@@ -1,11 +1,11 @@
 # Carol Skinner
 
-*Status: draft | Sources: 6*
+*Status: draft | Sources: 7*
 *Last Updated: 2026-12-25*
 
 ## Overview
 
-Carol Skinner looked after campers at Kanawana in the early 1990s, and she went on looking after people for the rest of her life. In her last years she was a voice for Canadians living with ALS. She was one of them.
+Carol Skinner looked after campers at Kanawana in the early 1990s, and she went on looking after people for the rest of her life. In her last years, living with ALS herself, she became a voice for other Canadians who had it.
 
 ## Carol Sharman of the staff
 
@@ -22,21 +22,21 @@ She had a degree in art history from McGill.[^3] After her years on the Cape she
 
 In 2013 she was told that she had amyotrophic lateral sclerosis, or ALS, a disease that takes away the use of the muscles and has no cure. "Soon after," the ALS Society of Canada wrote, she "became an ALS advocate and an ambassador for ALS Canada."[^4]
 
-There was a great deal to do. In November 2016 she was on Parliament Hill for the first meeting of a caucus on ALS with members from every party, and she went back for many more meetings with the government. She and others organized a campaign of letters asking Ottawa to pay for research into the disease. She was a regular speaker at the Walk to End ALS in Ottawa, where her teams raised more than $26,000. She sat on an advisory council of the international alliance of ALS associations, so that patients would have a say there too.[^4]
+There was a great deal to do. In November 2016 she was on Parliament Hill for the first meeting of a caucus on ALS with members from every party, and she went back for many more meetings with the government. She and others organized a campaign of letters asking Ottawa to pay for research into the disease. She was a regular speaker at the Walk to End ALS in Ottawa, where her teams raised more than $26,000 over four years.[^5] She sat on the international alliance of ALS associations' advisory council of patients and caregivers.[^4]
 
 She also wrote. Her blog was called *Live Love Laugh with Carol*. It was "a source of positivity and strength for many," the society said.[^4]
 
 ## Not for ourselves alone
 
-In 2016 Kanawana gave her [[traditions/pip-alumni-award|the Pip Award]], for people who take what they learned at camp and use it for others. She was the ninth to receive it, on 7 July in front of the campers and again at the alumni weekend in September.[^1]
+In 2016 Kanawana gave her [[traditions/pip-alumni-award|the Pip Award]], for people who take what they learned at camp and use it for others. She was the ninth person to receive it. The presentation was set for 7 July, in front of the campers, with another at the alumni weekend in September.[^1]
 
 "In her personal and professional life, Carol has always been a leader, and now she has taken on a greater role," said Andrew Caddell, who sponsors the award.[^1]
 
-She answered with the camp's motto:[^5]
+She answered with the camp's motto:[^6]
 
 > "Never has 'Non Nobis Solum' (Not For Ourselves Alone) meant so much to me. Kamp Kanawana staff and campers have never failed to stand by me as I live with this devastating illness."
 
-Carol Skinner died on the last weekend of January 2021.[^6] "Carol," the ALS Society wrote that week, "your contributions were many, and so very meaningful."[^4]
+Carol Skinner died on the last weekend of January 2021.[^7] "Carol," the ALS Society wrote that week, "your contributions were many, and so very meaningful."[^4]
 
 ## Related Articles
 
@@ -52,5 +52,6 @@ Carol Skinner died on the last weekend of January 2021.[^6] "Carol," the ALS Soc
 [^2]: Staff plaque, 1990, Kanawana dining hall. <!-- src_flickr_kanawana_plaque_album -->
 [^3]: "A voice for those who don't have one," *Montreal Gazette*, 20 September 2016. <!-- src_gazette_skinner_als_2016 -->
 [^4]: ALS Society of Canada, memorial to Carol Skinner, 4 February 2021. <!-- f_4824 src_alscanada_skinner_memorial_2021 -->
-[^5]: YMCAs of Québec, news release, 15 June 2016. The release misspells the motto as "Non Nobus Solum." <!-- src_ymca_quebec_pip_skinner -->
-[^6]: ALS Society of Canada, 4 February 2021, a Thursday, which says "last weekend." That was 30 and 31 January. <!-- f_4823 src_alscanada_skinner_memorial_2021 -->
+[^5]: "A voice for those who don't have one," *Montreal Gazette*, 20 September 2016, and a feature on Carol Skinner in the *Ottawa Citizen*, 16 June 2018. <!-- f_4821 src_gazette_skinner_als_2016 src_ottawa_citizen_skinner_als_2018 -->
+[^6]: YMCAs of Québec, news release, 15 June 2016. The release misspells the motto as "Non Nobus Solum." <!-- src_ymca_quebec_pip_skinner -->
+[^7]: ALS Society of Canada, 4 February 2021, a Thursday, which says "last weekend." That was 30 and 31 January. <!-- f_4823 src_alscanada_skinner_memorial_2021 -->

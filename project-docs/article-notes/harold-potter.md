@@ -167,3 +167,11 @@ Potter married Theresia (Theresa) Hebein, an Austrian emigre, in 1970. Their son
 9. Chapin, Miriam. *Quebec Now*, Chapter 6 ("The Cleric and the Layman"), 1955; McLean, Scott. "No 'haughty and inaccessible ivory tower': Laval University and Adult Education, 1930–1965." *Canadian Journal of Education/Revue canadienne de l'éducation* 46:2 (2023), pp. 442-465. Camp Laquémac institutional history.
 10. *The Green Triangle*, **17 August 1935** and **30 March 1937** [src_ymf_the_green_triangle_1935_08_17, src_ymf_the_green_triangle_1937_03_30]. Cached under `sources/cache/ymca-montreal-fonds/`; read word for word 2026-09-07. See [f_5590], [f_5594].
 11. YMCA of Montreal annual report for the year ending **31 March 1943** [src_ymf_sgw_ymca_annual_report_1943], the staff paragraph. The resignation of "Harold Potter as Boys' Work Secretary of Central Branch," read 2026-09-08 under p_490. The identification with this article's subject is **not** made; see the section above. See [f_5746].
+
+## Review, 2026-12-25
+
+- The piano recitals were listed in the issue of 30 March 1937, so "at the end of that season" is now "the next spring".
+- "Silent Night" was "in the middle of July". The issue of 29 July 1939 does not support the middle of the month, so it now says "in July".
+- The Harold Potter who resigned from Central Branch in 1942-43 (f_5746) was hidden in a note about something else. It is now one hedged sentence with its own note. A search of the cached 1943 report did not find the name, probably because of the scan, so this rests on the KB fact.
+- The retirement and death dates now cite Wikipedia as well as the Concordia fonds.
+- Not checked at first hand: Wikipedia, the Warren article and the *Georgian* quotation (KB facts and the longer version above).

@@ -4530,7 +4530,8 @@
         "f_1488",
         "f_4941",
         "f_4949",
-        "f_5457"
+        "f_5457",
+        "f_5830"
       ],
       "sources_cited": [
         "src_canadian_encyclopedia_mclean",
@@ -4547,6 +4548,7 @@
         "src_mcmaster_mclean_fonds",
         "src_montrealer_mclean",
         "src_ourkids_mclean",
+        "src_photo_pip_award_plaque_2026",
         "src_samaritanmag_mclean",
         "src_wikipedia_stuart_mclean",
         "src_ymca_john_island_mclean_speech",
@@ -4566,7 +4568,7 @@
         "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 1574,
+      "word_count": 1588,
       "notes": "E1 REVIEW (2026-02-19): Fixed header source IDs. All 7 checklist items PASS. RALPH R1: 26 new facts, 10 new sources. Pip Award year resolved (2009). Full biography: 1400 words, 13 sources, 9 sections. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header again (had drifted back to raw IDs since the 2026-02-19 fix). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -7368,7 +7370,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 941,
+      "word_count": 979,
       "tags": {
         "era": [
           "1950s",
@@ -7798,13 +7800,15 @@
         "f_1438",
         "f_1454",
         "f_1437",
-        "f_1439"
+        "f_1439",
+        "f_2111"
       ],
       "sources_cited": [
         "src_clouston_obituary",
         "src_fagstein_cbc_montreal",
         "src_flickr_kanawana_plaque_album",
         "src_harries_obituary",
+        "src_ia_the_lookout_1993",
         "src_marston_obituary",
         "src_postmedia_nature_deficit_2026",
         "src_prabook_buckland",
@@ -7840,7 +7844,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1148,
+      "word_count": 1154,
       "tags": {
         "era": [
           "1910s",
@@ -8889,7 +8893,8 @@
         "f_1449",
         "f_1450",
         "f_5590",
-        "f_5594"
+        "f_5594",
+        "f_5746"
       ],
       "sources_cited": [
         "src_concordia_potter_fonds",
@@ -8915,7 +8920,7 @@
         "traditions/music-between-the-wars"
       ],
       "file_id": null,
-      "word_count": 1077,
+      "word_count": 1094,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass (FINAL article of Wave 2) -- removed a duplicate old-style HTML-comment header, softened a dated bold-label marker in prose. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -9497,7 +9502,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 616,
+      "word_count": 593,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header. No facts, citations, or open questions dropped; status unchanged (draft). | 2026-08-12 (p_218 VERIFY): removed the \"Possible Family Connection\" section and its obituary source per CLAUDE.md Phase 2 privacy rule -- it published genealogy about private individuals who were minors, on a disputed-confidence inference, and concluded no link to the subject existed. f_1952 preserved in KB, no longer reproduced in prose. See article Research Notes. | 2026-08-14 p_225 research: deep web research resolved three long-standing questions against PRIMARY sources (YMCA of Montreal news release 1970 + annual reports 1977-79 on Internet Archive; Camp Pascobac's own history page; broadcasting-history.ca).",
       "tags": {
         "era": [],
@@ -10006,7 +10011,7 @@
         "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 722,
+      "word_count": 713,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. Public figure (Nobel Peace Prize acceptance on behalf of MSF, Order of Canada) -- no new research conducted, synthesizes already-cited facts.",
       "tags": {
         "era": [
@@ -10054,13 +10059,15 @@
         "f_1093",
         "f_1126",
         "f_1670",
-        "f_5221"
+        "f_5221",
+        "f_5830"
       ],
       "sources_cited": [
         "src_cache_sgw_ymca_annual_report_1996",
         "src_canadian_encyclopedia_cleghorn",
         "src_flickr_kanawana_plaque_album",
         "src_oral_aronson",
+        "src_photo_pip_award_plaque_2026",
         "src_wikipedia_john_cleghorn",
         "src_ymca_quebec_pip_skinner",
         "src_ymf_ka_news_1979_02"
@@ -10075,7 +10082,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 657,
+      "word_count": 687,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. Combines oral history (src_oral_aronson) with documented sources (Wikipedia, Canadian Encyclopedia); no conflict exists between them so no resolution needed. Corrected dangling source_id reference (src_cleghorn_wikipedia -> src_wikipedia_john_cleghorn) in kb/facts.json while preparing this article.",
       "tags": {
         "era": [
@@ -10145,7 +10152,7 @@
         "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 769,
+      "word_count": 763,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. No new research conducted, synthesizes already-cited facts. Corrected dangling source_id reference (src_ymca_quebec_pip_adam_2017 -> src_ymca_pip_adam) in kb/facts.json while preparing this article.",
       "tags": {
         "era": [
@@ -10290,7 +10297,8 @@
         "f_6250",
         "f_6295",
         "f_5489",
-        "f_2069"
+        "f_2069",
+        "f_5830"
       ],
       "sources_cited": [
         "src_cache_news_release_1965",
@@ -10299,6 +10307,7 @@
         "src_ia_ymca_annual_report_1977_78",
         "src_ia_ymca_annual_report_1978_79",
         "src_patten_obituary",
+        "src_photo_pip_award_plaque_2026",
         "src_wikipedia_richard_patten",
         "src_ymca_quebec_pip_skinner",
         "src_ymf_1965_the_chestnut",
@@ -10315,7 +10324,7 @@
         "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 812,
+      "word_count": 834,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. No new research conducted. Corrected two dangling source_id references (src_patten_wikipedia -> src_wikipedia_richard_patten; src_hpmcgarry_patten_obituary -> src_patten_obituary) in kb/facts.json while preparing this article. | 2026-08-14 p_225 research: deep web research resolved three long-standing questions against PRIMARY sources (YMCA of Montreal news release 1970 + annual reports 1977-79 on Internet Archive; Camp Pascobac's own history page; broadcasting-history.ca).",
       "tags": {
         "era": [
@@ -10368,12 +10377,14 @@
         "f_1128",
         "f_1460",
         "f_4823",
-        "f_4824"
+        "f_4824",
+        "f_4821"
       ],
       "sources_cited": [
         "src_alscanada_skinner_memorial_2021",
         "src_flickr_kanawana_plaque_album",
         "src_gazette_skinner_als_2016",
+        "src_ottawa_citizen_skinner_als_2018",
         "src_ymca_pip_skinner",
         "src_ymca_quebec_pip_skinner"
       ],
@@ -10386,7 +10397,7 @@
         "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 714,
+      "word_count": 747,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. Set to stub (not draft) per CLAUDE.md pipeline requirements -- only 2 genuinely distinct sources exist, below the 3+ threshold for draft.",
       "tags": {
         "era": [
@@ -18404,17 +18415,22 @@
         "f_2227",
         "f_4811",
         "f_5364",
-        "f_5365"
+        "f_5365",
+        "f_0466",
+        "f_1064",
+        "f_1535"
       ],
       "sources_cited": [
         "src_care_canada_newell",
         "src_cmat_caddell_memorial",
         "src_flickr_kanawana_plaque_album",
+        "src_ia_ymca_annual_1993",
         "src_mcgill_news_caddell",
         "src_the_goal_caddell",
         "src_thepeerage_caddell",
         "src_ymca_pip_skinner",
-        "src_ymca_quebec_pip_macsween_2026"
+        "src_ymca_quebec_pip_macsween_2026",
+        "src_ymca_quebec_pip_skinner"
       ],
       "open_questions": 0,
       "cross_links": [
@@ -18424,7 +18440,7 @@
         "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 1062,
+      "word_count": 1097,
       "tags": [
         "people"
       ],

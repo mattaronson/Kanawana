@@ -195,3 +195,9 @@ McLean recorded "A Letter from Camp" for the *Vinyl Cafe* album *Up & Away* (201
 #### Research Notes
 
 <!-- RALPH R1 completed 2026-02-19. 11 web searches, 15+ pages consulted. 26 new KB facts (f_0490-f_0515). Key findings: Pip Award year resolved (2009), full biography assembled from Wikipedia/Canadian Encyclopedia/Montrealer/OurKids/Samaritan Mag/Concordia tribute, John Island Newsletter speech excerpt located, McMaster fonds identified (100 boxes). Mother's name conflict: Canadian Encyclopedia says "Patricia Godkin" vs other sources "Margaret Godkin". Camp years: "five summers" consistent across sources but exact counsellor vs assistant director years uncertain beyond 1974-75 as assistant director. Research SATURATED for online sources. -->
+
+## Review, 2026-12-25
+
+- In 1997 he "told stories about" Seaman. The source (f_5457) says that he talked about his memories of him. Corrected.
+- The 2009 Pip date now cites the award board (f_5830).
+- Not checked at first hand: the speech to camp directors (the cached PDF could not be read as text; f_0496, f_0497), and the *Thursday Report* items of 1997 and 2004 (f_5457), Wikipedia and CBC (KB facts).
