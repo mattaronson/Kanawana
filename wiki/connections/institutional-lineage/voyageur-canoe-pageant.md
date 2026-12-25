@@ -45,7 +45,7 @@ The men were lawyers, farmers, miners, trappers, musicians, students and more, a
 
 They set off from Rocky Mountain House, Alberta, on 24 May 1967, in pouring rain. Judy LaMarsh, the Secretary of State, sent them on their way. Cars were parked bumper to bumper for five kilometres along the river to see them go.[^4]
 
-Manitoba soon took the lead and hardly ever lost it. Nine of its ten men were from the Flin Flon country. When the race came to The Pas, down the road from home, they were two hours early and there was almost nobody there. Word got around, and soon there were more than a thousand. The captain, Norm Crerar, had asked his mother to bring some of her banana nut loaf. More than a hundred loaves arrived, and Manitoba shared them with the other teams.[^4]
+Manitoba soon took the lead and hardly ever lost it. Nine of its ten men were from the Flin Flon country. When the race came to The Pas, down the road from home, they were two hours early and fewer than a hundred people were there to meet them. Word got around, and soon there were more than a thousand. The captain, Norm Crerar, had asked his mother to bring some of her banana nut loaf. More than a hundred loaves arrived, and Manitoba shared them with the other teams.[^4]
 
 At the other end of the race was Nova Scotia, the one team without money from its province. None of its men had done much canoeing.[^5] The captain, John Bothwell, saw the bright side:[^4]
 
@@ -55,9 +55,9 @@ There were 70 portages. The longest was 19 miles, to Portage la Prairie.[^2] The
 
 A few weeks later somebody stole the New Brunswick canoe while the team slept. The thieves had poles but no paddles, and the police caught them the same night.[^4]
 
-At North Bay on 21 August the racers camped with 24 young Jesuits, who were following the canoe route of the missionaries of the 1600s. In Ottawa on 29 August John Fisher, the head of the centennial commission, called them "the harbingers of the centennial."[^4]
+At North Bay on 21 August the racers camped with 24 young Jesuits, who were following the canoe route of the missionaries of the 1600s. In Ottawa on 29 August John Fisher, the head of the centennial commission, called them the harbingers of the centennial.[^4]
 
-The last test was the Lachine Rapids, which swamped the Yukon canoe. Its crew had to be rescued. Then came Expo and the finish, with LaMarsh there again to meet them. They gave her a buffalo robe made into a cape.[^4]
+The last test was the Lachine Rapids, which swamped the Yukon canoe. Its crew had to be rescued. Then came Expo and the finish, with LaMarsh there again to meet them. The Alberta team gave her a bison cape.[^4]
 
 Manitoba had won in 507 hours, 21 minutes and 51 seconds of racing. British Columbia was second, a little over two hours behind, and Alberta third. Every man who finished got $1,000 and an Expo watch, and each of the winners got $1,500 more.[^2]
 

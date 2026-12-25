@@ -73,9 +73,9 @@ In January 2009 the Montreal association and its branches around the province to
 
 The old building on Drummond Street had come down in 2002.[^8] In November 2019 the association closed two centres, Guy-Favreau and Hochelaga-Maisonneuve, and said it would put less of its effort into large gyms and more into work in the neighbourhoods.[^19] A few months later came the pandemic. Kanawana lost two summers, 2020 and 2021. In October 2023 the association announced that it meant to sell its downtown building, and the next year it chose a broker.[^20]
 
-In the summer of 2024 it tried something new at Saint-Sauveur, a day camp called Kanawana Adventure.[^21] But in 2025, after 40 years, it gave up its day camps altogether.[^22] That left Kanawana. In the summer of 2025 the camp had 862 campers, and a new outdoor library, a natural playground and a place to fish.[^22]
+In the summer of 2024 it tried something new at Saint-Sauveur, a day camp called Kanawana Adventure.[^21] But in 2025, after 40 years, it gave up its day camps altogether.[^22] That left Kanawana as its only camp. In 2025 it had 862 campers, and a new outdoor library, a natural playground and a place to fish.[^22]
 
-The association now counts nine centres and more than 120,000 people a year.[^1] In 1862 it had ten in a little room.
+The association now counts nine centres and more than 120,000 people a year.[^1]
 
 ## Related Articles
 

@@ -7,7 +7,7 @@
 
 In the summer of 1967 the International Branch of the Montreal YMCA, in Mile End, took thirty children of immigrants and tried to teach them French by playing with them. "It was not really learning at all," one of them said afterwards. "Even when the leaders made you speak French, it was fun."[^1]
 
-Within three years there were about three hundred children, and by 1971 someone had drawn up a plan for 4,500. The idea also travelled to the mountains. In 1969 the YMCA's overnight camp announced [[traditions/french-language-camping|a French section of its own]].
+Within three years there were about three hundred children, and in 1971 the YMCA had a plan for 4,500. The idea also travelled to the mountains. In 1969 Kanawana announced [[traditions/french-language-camping|a French section of its own]].
 
 ## The third language
 
@@ -25,7 +25,7 @@ For the next summer Wilson hoped for 200 children and an outside sponsor. The br
 
 So the fee went up to $12 for three weeks, or $10 for members. That was still too much for families who in many cases lived on less than $3,000 a year. Six counsellors agreed to work the whole summer for $200 each. Seventy-three children came to the first session and fifty-three to the second.[^8]
 
-Those who came had a wonderful time. They went to the Granby Zoo, to Oka Beach and to Man and His World, the exhibition that had followed Expo 67. Every day began with about an hour of the French words they would need for that day's fun. They listened to the records of Gilles Vigneault. Twenty-seven of them learned to swim.[^9]
+By Wilson's account, those who came had a wonderful time. They went to the Granby Zoo, to Oka Beach and to Man and His World, the exhibition that had followed Expo 67. Every day began with about an hour of the French words they would need for that day's fun. They listened to the records of Gilles Vigneault. Twenty-seven of them learned to swim.[^9]
 
 Some had been sent by their parents and arrived on their guard. It took them five or six days to stop expecting that "a formal, repressive, atmosphere might be established." After that, Wilson reported, children who had flatly refused to say a word of French "were begging for more words."[^10]
 
@@ -33,7 +33,7 @@ On the last day the children put on *Cinderella* in French. They had produced, d
 
 ## The idea spreads
 
-Westmount's YMCA opened a French day camp in the same summer, and turned the idea around. Its campers were to be children whose own language was English.[^12] By 1969 four branches had day camps that were bilingual or had French sections.[^13]
+Westmount's YMCA announced a French day camp for the same summer, and turned the idea around. Its campers were to be children whose own language was English.[^12] For the summer of 1969 the YMCA promised day camps that were bilingual or had French sections at four of its branches.[^13]
 
 In 1970 the International Branch expected some 400 children, most of them from Greek families, at $5 for four weeks.[^14] About 300 came, with help from the federal government. The camp was run with the Hellenic Parents Federation, and there were evening programs for the parents too.[^15]
 
@@ -45,21 +45,21 @@ In January 1971 Montreal was still shaken by the October Crisis. Kerry W. Johnst
 
 Johnston proposed taking the little day camp from Mile End to the whole western half of the island, "from St. Lawrence Boulevard to Baie d'Urfé." There would be 4,500 children at some twenty sites, with French-speaking students as their counsellors. It would cost $196,000, and the YMCA would need a subsidy of $96,000.[^19]
 
-At the end of March 1971 the Mile End West Project still could not say whether there would be a program that summer.[^20]
+At the end of March 1971 parents were asking the Mile End West Project whether there would be a program that summer.[^20]
 
 ## Little Burgundy, 1971
 
-There was at least one French camp. Jacques Dessureault ran it in Little Burgundy, in the southwest of the city, and wrote an honest account of a hard summer.[^21]
+There was a French program that summer after all, though nothing on the scale of Johnston's plan. Jacques Dessureault ran its camp in Little Burgundy, in the southwest of the city, and wrote an honest account of a hard summer.[^21]
 
 The camp had been given three classrooms, the gymnasium and the yard of the Royal Arthur school. It had to share the yard with another organization, though, and kept being moved out of its rooms for cleaning and repairs. It spent its last two weeks "dans les douches attenantes au gymnase," in the showers next to the gym. With nowhere to pin up the children's pictures, the mood had to be made over again each time: "l'ambiance était toujours à recréer."
 
 There were fifteen boys and nine girls, and fewer came on any given day. The neighbourhood turned out to be full of free summer projects, many of them set up that year by young people with federal grants. Five of the seven counsellors ended up working for other projects at least part of the time.
 
-The best of it came in the evenings. The team helped to open a children's house behind St. Joseph's church, for the hours after the daytime programs had ended. More than twenty-five children came on the first evenings to play darts, Monopoly and Mille Bornes. All of them, the report noted, already spoke French.
+The best of it came in the evenings. Behind St. Joseph's church there was a children's house, a project of young people working under the Company of Young Canadians, that was only half used. The team began running it for the hours after the daytime programs had ended. More than twenty-five children came on the first evenings to play darts, Monopoly and Mille Bornes. All of them, the report noted, already spoke French.
 
 Dessureault did not think that the camp had failed. A program was a tool, the report concluded, and if it no longer suited the children it should be dropped.
 
-The next year's annual report said that the N.D.G. and Westmount branches had "again operated French-language sections for English-speaking youngsters," and that the day camp at Verdun-LaSalle was completely bilingual.[^22] [[site/otoreke-later-years|Camp Otoreke]], meanwhile, had begun taking families from Little Burgundy to the country. What other cities did is told in [[connections/institutional-lineage/french-language-camping-national|French-Language Camping in the National Association]].
+The next year's annual report said that the N.D.G. and Westmount branches had "again operated French-language sections for English-speaking youngsters," and that the day camp at Verdun-LaSalle was completely bilingual.[^22] [[site/otoreke-later-years|Camp Otoreke]], meanwhile, had taken families from Little Burgundy to the country in 1969. What other cities did is told in [[connections/institutional-lineage/french-language-camping-national|French Joins the Canadian Camping Association]].
 
 ## Related Articles
 

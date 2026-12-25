@@ -42,11 +42,11 @@ The two sections went on running their own affairs, with a joint board for whate
 
 ## Kanawana's presidents
 
-[[people/roy-locke|Roy Locke]], who directed Kanawana after the war, was president of the association by 1951. [[people/a-ross-seaman|A. Ross Seaman]], who directed the camp from 1959 to 1968, was president in 1967. [[people/derek-walsh|Derek Walsh]], director from 1974 to 1979, was president in 1977, when the English section held its fortieth anniversary conference and telegrams came in "from several spots around the world." Among the past presidents at the party was Norrey Owens, who had just endowed [[traditions/order-of-owens|the Order of Owens]] at Kanawana.[^10]
+[[people/roy-locke|Roy Locke]], who directed Kanawana after the war, was president of the association by 1951. [[people/a-ross-seaman|A. Ross Seaman]], who directed the camp from 1959 to 1968, was president in 1967. [[people/derek-walsh|Derek Walsh]], director from 1974 to 1979, was president in 1977, when the English section held its fortieth anniversary conference and telegrams came in "from several spots around the world." Among the past presidents at the party was Norrey Owens, who the summer before had presented [[traditions/order-of-owens|the Order of Owens]] at Kanawana for the first time.[^10]
 
-The executive's calendar for 1978 shows how close the ties were. On five Mondays between February and June it gathered at the Montreal YMCA, the camp's parent. The program included an meeting in February called "Looking at Camp Thru the Eyes of a Camper," with a panel of four campers, and another in April called "Let's Get Ready for the Summer."[^11]
+The executive's calendar for 1978 shows how close the ties were. On five Mondays between February and June it gathered at the Montreal YMCA, the camp's parent. There was a general meeting in February called "Looking at Camp Thru the Eyes of a Camper," with a panel of four campers, and another in April called "Let's Get Ready for the Summer."[^11]
 
-These gatherings were where directors heard what was coming. On 22 January 1969 R. G. Rogers, the head of the Montreal YMCA, warned the association that youngsters were trying drugs at a younger and younger age. Counsellors who found out about it should, "above all, remember to 'keep their cool'." Rogers had advice for them:[^12]
+These gatherings were where directors heard what was coming. On 22 January 1969 R. G. Rogers, the head of the Montreal YMCA, warned the association that youngsters were trying drugs at a younger and younger age. Youth workers who found out about it should, "above all, remember to 'keep their cool'." Rogers had advice for them:[^12]
 
 > "Approach them with warmth and understanding. Make it clear you are really interested in their viewpoint."
 
@@ -56,9 +56,9 @@ The association's best-known work was its camp inspections. By 1975 every camp i
 
 In October 1978 the national association's list of provincial bodies had three entries for Quebec: the English section, the French section and the joint board. In December 1979 it had one, the Association des camps du Québec, on rue Jarry in Montreal.[^13]
 
-Nobody seems to have recorded the end of the English section. By March 1982 it was being spoken of in the past. That month Frances Kelly, who had been its secretary, was given a national Certificate of Appreciation as "former secretary of the English Section."[^14] The next January Walsh received one too, as a past president of "the former English Section."[^15]
+Nobody seems to have recorded the end of the English section. By the spring of 1982 it was being spoken of in the past. Frances Kelly, who had been its secretary, was given a national Certificate of Appreciation as "former secretary of the English Section."[^14] The next January Walsh received one too, as a past president of "the former English Section."[^15]
 
-English-speaking directors did not drop out. Ken Willis, the English section's last known president, worked on in the ACQ for years. When Willis stepped down from its board at the start of 1988, Madelene Allen of [[connections/related-camps/camp-ouareau|Camp Ouareau]] took the seat.[^16] How the national association learned to speak French is told in [[connections/institutional-lineage/french-language-camping-national|French-Language Camping in the National Association]].
+English-speaking directors did not drop out. Ken Willis, the English section's last known president, worked on in the ACQ for years. When Willis stepped down from its board at the start of 1988, Madelene Allen of [[connections/related-camps/camp-ouareau|Camp Ouareau]] took the seat.[^16] How the national association learned to speak French is told in [[connections/institutional-lineage/french-language-camping-national|French Joins the Canadian Camping Association]].
 
 ## No vacancy
 

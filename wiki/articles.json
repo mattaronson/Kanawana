@@ -6302,7 +6302,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1673,
+      "word_count": 1676,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, moved the c_020 editorial-resolution narrative into a new Research Notes > Revision History section. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -7151,7 +7151,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 1335,
+      "word_count": 1338,
       "tags": {
         "era": [
           "1960s"
@@ -7659,7 +7659,7 @@
         "people/notable-alumni/stuart-mclean"
       ],
       "file_id": null,
-      "word_count": 1829,
+      "word_count": 1820,
       "tags": {
         "era": [
           "1850s",
@@ -9038,7 +9038,7 @@
         "site/otoreke-ski-lodge"
       ],
       "file_id": null,
-      "word_count": 1570,
+      "word_count": 1572,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header, corrected the Sources count in the header (was 8, actual is 9). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -14248,7 +14248,7 @@
         "traditions/order-of-owens"
       ],
       "file_id": null,
-      "word_count": 1852,
+      "word_count": 1859,
       "open_questions": 8
     },
     {
@@ -14367,7 +14367,7 @@
         "traditions/badges-and-honours"
       ],
       "file_id": null,
-      "word_count": 1079,
+      "word_count": 1078,
       "open_questions": 4
     },
     {
@@ -14563,7 +14563,7 @@
         "people/directors-index"
       ],
       "file_id": null,
-      "word_count": 1458
+      "word_count": 1451
     },
     {
       "article_id": "indian-lore-programming",
@@ -17670,7 +17670,11 @@
         }
       ],
       "ralph_loops_completed": 1,
-      "kb_facts_used": [],
+      "kb_facts_used": [
+        "f_3635",
+        "f_3651",
+        "f_3766"
+      ],
       "sources_cited": [
         "src_ia_canadian_camping_collection"
       ],
@@ -17683,7 +17687,7 @@
         "history/kanawana-in-the-1980s"
       ],
       "file_id": null,
-      "word_count": 637,
+      "word_count": 762,
       "tags": [
         "connections"
       ],
@@ -18140,6 +18144,7 @@
       "cross_links": [
         "connections/institutional-lineage/canadian-camping-movement",
         "connections/institutional-lineage/canoe-trip-safety",
+        "connections/institutional-lineage/mary-edgar",
         "connections/related-camps/camp-oolahwan",
         "history/centennial-1967",
         "history/green-camp",
@@ -18148,7 +18153,7 @@
         "traditions/environmental-history"
       ],
       "file_id": null,
-      "word_count": 1090,
+      "word_count": 1084,
       "tags": [
         "connections"
       ],
@@ -18223,7 +18228,7 @@
         "traditions/cit-lit-program"
       ],
       "file_id": null,
-      "word_count": 1492,
+      "word_count": 1468,
       "tags": [
         "connections"
       ],
@@ -18377,7 +18382,7 @@
         "traditions/french-language-camping"
       ],
       "file_id": null,
-      "word_count": 1521,
+      "word_count": 1558,
       "tags": [
         "connections"
       ],

@@ -167,3 +167,9 @@ The YMCA of Montreal established Camp Kanawana in 1894, making it one of the old
 #### Research Notes
 
 <!-- RALPH R1 completed 2026-03-16. Web research on YMCA Quebec organizational history. 7 KB facts (f_1019-f_1025). Sources: YMCA Quebec website, Canadian Encyclopedia, Concordia history page, Canada NewsWire 2019, YMCA Quebec leadership announcement 2024. Key findings: Founded Nov 25 1851 at St. Helen Street Baptist Church, first in North America. Purpose-built buildings at Victoria Square (1873), Dominion Square (1891), Drummond Street (1912). SGWU organized 1926 as YMCA education arm. Renamed Le Y du Québec c.2009. Major restructuring Nov 2019. Pascale Audette first woman CEO Nov 2024. Research SATURATED for online sources — deeper institutional history would require YMCA Quebec archives or the Concordia P0145 fonds. -->
+
+## Review, 2026-12-25
+
+- Checked against the *Historical Sketch* (cached at sources/cache/ymca-montreal-fonds/historical-sketch-ymca-of-montreal-1901.txt, though sources.json gives no path), the annual reports used, the 1928 prospectus, the 2001 publication and the impact reports. No factual errors found.
+- "That left Kanawana" now says as its only camp. Cut the closing joke.
+- Not cached, not checked beyond KB facts: the association's history page, Audette's appointment, the 2009 name, the 2019 closures, the 2023 sale notice, Kanawana Adventure, the Drummond Street building history.

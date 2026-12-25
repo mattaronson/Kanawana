@@ -145,3 +145,11 @@ Glenn Fallis, an Ontario team member, created an hour-long documentary using sti
 10. Guysborough Journal: "Guysborough's Centennial paddlers." Nova Scotia team background. URL: https://guysboroughjournal.ca/?page=post&ID=938
 11. Trent University Archives: OCA fonds (72-007), CCA fonds (78-004). CCA Centenary Journey records, Bruce Hodgins involvement. URL: https://archives.trentu.ca/index.php/72-007
 12. Dean, Misao. "The Centennial Voyageur Canoe Pageant as Historical Re-enactment." *Journal of Canadian Studies* 40:3 (Fall 2006): 43–67. Later in *Inheriting a Canoe Paddle* (U of T Press, 2013).
+
+## Review, 2026-12-25
+
+- Checked against the cached Wikipedia pages and Craig Baird's article. Route, dates, times and distances hold.
+- The Pas: "almost nobody there" is now "fewer than a hundred people", as in Baird.
+- The cape was bison, and it came from the Alberta team. The article had a buffalo robe from all the racers.
+- "Harbingers of the centennial" is Baird's report, not a quotation. Quotation marks removed.
+- Not cached: Paddling Magazine, the Guysborough Journal, Eric Morse, the CBC and Dean. The canoe builder, the explorers' names, Rheaume and the fate of the canoes rest on KB facts f_0998 to f_1004. The planning meeting, Bill Mason, the prize money and Nova Scotia's inexperience could not be checked.

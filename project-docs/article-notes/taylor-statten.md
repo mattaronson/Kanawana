@@ -133,3 +133,12 @@ Taylor Statten Camps first sent groups to Quetico in 1965 as part of the OCA Cen
 ##### Revision History
 
 - **2026-07-10** — Conflict c_020 (OCA founding: three different dates across three sources) resolved editorially: read as three distinct milestones rather than one disputed date — informal organization in 1930, formal chartering in 1933, Statten's first full presidency in 1938. An editorial judgment, not new evidence; offered as the more parsimonious reconciliation rather than a forced choice between sources.
+
+## Review, 2026-12-25
+
+- Checked against *Canadian Camping* June 1955, April 1958, June 1962 and Summer 1986, and the C.S.E.T. transcripts. The quotations hold.
+- "Learned to paddle at Ahmek" changed: the note on Pierre Trudeau says only that he was a camper there.
+- Statten's help to the Quebec association is a remark by the interviewer in 1986, which Ebbs did not confirm. Now "is said to have".
+- "The only Canadian it had ever chosen" is true as of 1962 (Edmison). Dated.
+- The war canoes were described twice. Cut from the caption.
+- Not cached, not checked: the Burry thesis, the Taylor Statten Camps history page (1912 holiday, 60 boys, 1926 canoes, 1937 fire), McMorris, the camping association pages, Wikipedia on Tuxis.

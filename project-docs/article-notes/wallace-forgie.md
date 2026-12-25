@@ -219,3 +219,9 @@ sources.
 5. *A pointer, not a source, and deliberately uncited.* Both 1918 and 1929 passages are quoted in full, with the leads not followed, at `sources/cache/cset/2026-09-07-forgie-and-the-origin-of-cset.txt`. It says where the working text is; the documents themselves are cited above.
 6. *A pointer, not a source, and deliberately uncited.* The disagreement about CSET's founding date and authorship is recorded as conflict **c_069** in `kb/conflicts.json` and is not resolved here.
 7. "Bible Study Supper Was Held Yesterday: Mr. Bradford Spoke on Boys' Work in Canada," *The McGill Daily* Vol. 7 No. 112, 26 February 1918, p. 3 [src_mcgill_daily_1918_02_26]. Reporting the supper of 25 February. Transcribed complete in `sources/cache/mcgill/2026-09-07-mcgill-daily-1918-cset-at-kanawana.txt`. Found by the whole-corpus sweep of 9,890 McGill student publication items under p_479. The OCR renders Y.M.C.A. as "T.M.C.A." throughout. See [f_5391]–[f_5395].
+
+## Review, 2026-12-25
+
+- Checked against *Canadian Camping* June 1952, April 1958, April 1967, Winter 1968 and Summer 1986, the C.S.E.T. transcripts and the McGill Daily. No factual errors found.
+- Removed two "not known" lines from the notes (the initial A, and Busby's identity). Both are still open.
+- Tonakela: 1958 and 1986 give the meaning as "you first". The June 1952 issue gives "Others First" and "Not for Self". The article keeps "you first".

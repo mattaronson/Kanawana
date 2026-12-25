@@ -74,16 +74,16 @@ He died on 1 December 1967. The head of the Child Health Institute in Madras sai
 
 ## Sources
 
-[^1]: *Canadian Camping*, April 1958 and Winter 1968. The YMCA's yearbooks list him as "A. W. Forgie." What the A stood for is not known. <!-- f_5327 src_umedia_ymca_yearbook_series -->
+[^1]: *Canadian Camping*, April 1958 and Winter 1968. The YMCA's yearbooks list him as "A. W. Forgie." <!-- f_5327 src_umedia_ymca_yearbook_series -->
 [^2]: Adele Statten Ebbs, profile of Wallace Forgie, *Canadian Camping*, vol. 10, no. 3, April 1958, from p. 114. <!-- src_cache_canadiancampingmagazine_vol10_no3_1958april -->
 [^3]: "Personality Profile: Taylor Statten," interview with Adele Ebbs, *Canadian Camping Magazine*, vol. 38, no. 1, Summer 1986. <!-- src_cache_canadiancampingmagazine_vol38_no1_1986summer -->
 [^4]: *The Boy's Own Book* (Toronto: National Boys' Work Board of the Religious Education Council of Canada, 1929). <!-- f_5350 src_boys_own_book_1929 -->
 [^5]: *The Boy's Own Book* (1929). Two later articles in *Canadian Camping*, in 1955 and 1962, give 1914 as the year the program began. <!-- f_5351 src_boys_own_book_1929 -->
 [^6]: *The C.S.E.T. Manual for Tuxis Boys* (Toronto: National Council of Young Men's Christian Associations of Canada, 1918), acknowledgements. <!-- f_5349 src_cset_manual_tuxis_1918 -->
 [^7]: "Bible Study Supper Was Held Yesterday: Mr. Bradford Spoke on Boys' Work in Canada," *McGill Daily*, 26 February 1918, p. 3. <!-- f_5392 f_5393 f_5394 src_mcgill_daily_1918_02_26 -->
-[^8]: *McGill Daily*, 26 February 1918, p. 3. Who Busby was is not known. <!-- f_5391 src_mcgill_daily_1918_02_26 -->
+[^8]: *McGill Daily*, 26 February 1918, p. 3. <!-- f_5391 src_mcgill_daily_1918_02_26 -->
 [^9]: *The International Council of Religious Education Yearbook*, 1924. <!-- f_5352 src_icre_yearbook_1924 -->
 [^10]: J. Harry Ebbs, "Wallace Forgie, International Camper," *Canadian Camping*, vol. 20, no. 2, Winter 1968, p. 50. <!-- src_cache_canadiancampingmagazine_vol20_no2_1968winter -->
-[^11]: *Canadian Camping*, vol. 19, no. 3, April 1967.
+[^11]: Profile of Adele Ebbs, *Canadian Camping*, vol. 19, no. 3, April 1967. <!-- src_ia_canadian_camping_collection -->
 [^12]: Harry Ebbs (1968) says 1935. Adele Ebbs (1958) counts the camp's birthdays from February 1937. <!-- src_cache_canadiancampingmagazine_vol20_no2_1968winter src_cache_canadiancampingmagazine_vol10_no3_1958april -->
 [^13]: *Canadian Camping*, vol. 4, no. 3, June 1952, p. 32. <!-- src_ia_canadian_camping_collection -->

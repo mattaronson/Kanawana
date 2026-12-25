@@ -26,11 +26,11 @@ On a family holiday in 1912, Statten had fallen for Canoe Lake.[^7] In 1921 he m
 Three years later came a camp for girls, Wapomeo, on an island in the same lake.[^7] His wife, Ethel, ran it, and everybody called her Tonakela. He had been warned that putting girls so near would ruin the boys' camp.[^9] It did no such thing. Both camps are still there.
 
 ![Kanawana boys in a war canoe, between 1940 and 1960](../../../assets/images/historical/concordia-1940-1960-warcanoegroup.jpg)
-*A war canoe at Kanawana, some time between 1940 and 1960. Statten's camps ordered 42-foot war canoes in 1926. Copyright All rights reserved by Kanawana.*
+*A war canoe at Kanawana, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
 
 The naturalist Ernest Thompson Seton came to Canoe Lake in 1922 and taught the campers what was then called "Indian lore." Statten took the Ojibwe name Gitchi-Ahmek and held council rings that ran like theatre.[^10] He taught the ceremony to other camp leaders, and it spread across the country, Kanawana included. It was an invention, put together from the customs of several nations by people who belonged to none of them. [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" at Canadian Camps]] tells how that came about and how it ended.
 
-In 1926 the Peterborough Canoe Company built the camps a set of 42-foot war canoes.[^7] Among the boys who learned to paddle at Ahmek was Pierre Trudeau.[^10]
+In 1926 the Peterborough Canoe Company built the camps a set of 42-foot war canoes.[^7] One of the boys who went to Ahmek was Pierre Trudeau.[^10]
 
 In 1937, three days before the campers were due, a fire took the dining hall, the kitchen and the storehouse. Statten ordered 50 wooden tables, 300 rented chairs and two circus tents. Camp opened on the Saturday, on time, with more than 200 campers.[^7]
 
@@ -54,7 +54,7 @@ In the 1920s Statten let researchers into his camp. Hedley S. Dimock and Charles
 
 In the early 1930s six people who ran private camps in Ontario used to meet at one another's houses, four or five times a year. Statten was one, and [[connections/institutional-lineage/mary-edgar|Mary Edgar]] was another. Ebbs went along as secretary. It was mostly social, she said, because "they had secrets." Nobody would tell the others what they paid their staff.[^11]
 
-Out of that circle grew the Ontario Camping Association, with Statten among its founders.[^14] On 20 May 1936 the Canadian Camping Association was founded at the Central YMCA in Toronto, with Statten as president and Edgar as first vice-president.[^15] He helped the Quebec camps set up their own association as well.[^11] In 1942 the American Camping Association elected him president, the only Canadian it had ever chosen, though he resigned before long.[^16]
+Out of that circle grew the Ontario Camping Association, with Statten among its founders.[^14] On 20 May 1936 the Canadian Camping Association was founded at the Central YMCA in Toronto, with Statten as president and Edgar as first vice-president.[^15] He is said to have helped the Quebec camps set up their own association as well.[^11] In 1942 the American Camping Association elected him president, and twenty years later he was still the only Canadian it had chosen, though he had resigned before long.[^16]
 
 In January 1938 he and Ethel were in India, opening a camp for poor children near Madras that Wallace Forgie had built. Forgie had named it Tonakela.[^17]
 
@@ -71,7 +71,7 @@ Taylor Statten died in his sleep on 1 November 1956, on Canoe Lake, after a day 
 
 Four hundred people gave more than $20,000 for a memorial fund at the University of Toronto, to help students who meant to work with the young.[^1] Hendry gave the first memorial lecture, on 24 March 1962.[^1]
 
-One of Statten's sons, also Taylor, but known as Dr. Tay, had become director of the camps in 1954.[^7] He was a doctor in Montreal, and he died in 2016.
+One of Statten's sons, also Taylor, but known as Dr. Tay, had become director of the camps in 1954.[^7] He was a doctor in Montreal,[^1] and he died in 2016.
 
 ## Related Articles
 
@@ -99,7 +99,7 @@ One of Statten's sons, also Taylor, but known as Dr. Tay, had become director of
 [^11]: "Personality Profile: Taylor Statten," interview with Adele Ebbs, *Canadian Camping Magazine*, vol. 38, no. 1, Summer 1986. <!-- src_ia_canadian_camping_collection -->
 [^12]: Hedley S. Dimock and Charles E. Hendry, *Camping and Character: A Camp Experiment in Character Education* (Association Press, 1929).
 [^13]: Hedley S. Dimock and Taylor Statten, *Talks to Counselors* (Association Press, 1939).
-[^14]: Ontario Camps Association, "History," https://ontariocampsassociation.ca/about/history/. The founders were meeting by 1930, and the association dates itself from 1933. See [[connections/institutional-lineage/association-founding-dates|When the Camping Associations Began]]. <!-- src_burry_thesis_1985 -->
+[^14]: Ontario Camps Association, "History," https://ontariocampsassociation.ca/about/history/. The founders were meeting by 1930, and the association dates itself from 1933. See [[connections/institutional-lineage/association-founding-dates|When Were the Camping Associations Founded?]]. <!-- src_burry_thesis_1985 -->
 [^15]: Canadian Camping Association, "History," https://www.ccamping.org/history.
 [^16]: American Camp Association, "Presidents," https://www.acacamps.org/about/history/presidents; Edmison, *Canadian Camping*, June 1962.
 [^17]: Adele Statten Ebbs, *Canadian Camping*, vol. 10, no. 3, April 1958. <!-- src_ia_canadian_camping_collection -->
