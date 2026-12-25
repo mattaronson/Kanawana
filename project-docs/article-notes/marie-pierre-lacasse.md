@@ -49,3 +49,7 @@ Lacasse became Executive Director of Camp Kanawana in spring 2023.^3 In 2024 she
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article synthesizes an already-documented table row in directors-index.md's "Two-Tier Era" Executive Directors table (facts f_0580, f_1313, f_1396-f_1400, f_1738, f_1743, f_1805), the product of prior RESEARCH passes on RocketReach, La Tribune, Nouvelles Laurentides, and the YMCA Quebec team page, plus oral-history tenure refinement. No new web research was conducted for this spawn. -->
+
+## Review, 2026-12-25
+
+No factual errors found. Quotations compared with the cached team page. La Tribune (2018) and Nouvelles Laurentides (2024) are not cached, so the Camp Portneuf paragraph could not be checked against the original.

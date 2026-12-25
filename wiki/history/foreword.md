@@ -13,7 +13,7 @@ North of Montreal, near Saint-Sauveur, there is a lake, and beside the lake ther
 
 They are painted on planks, mostly. There's a set on a moose antler. There's a board cut in the shape of a bone, from 1995, which was Joanna Hoad's first summer as director. Hoad was the first woman to have the job.[^1] She also had a dog.
 
-Officially the room is called Salle Julien Tassé, after the caretaker, who looked after the place for more than thirty years and outlasted six directors.[^2] Everybody calls it the dining hall.
+Officially the room is called Salle Julien Tassé, after the caretaker, who looked after the place for more than thirty years and outlasted at least eight directors.[^2] Everybody calls it the dining hall.
 
 If you grew up in Montreal there's a fair chance you know somebody on that wall. You may have married one. It's possible you are one, in which case you've stopped listening and started looking for yourself. I'm up there too, with the C.I.T.s of '93.[^3] We'll wait.
 
@@ -109,7 +109,7 @@ Written with a tip of the hat to Stuart McLean. The scenes and people in the cam
 [^1]: YMCA of Montreal, annual report, 1995. <!-- f_5717 src_ymf_sgw_ymca_annual_report_1995 --> The board reads "We saved Raku and the red-day tuck!" Raku was the dog: oral history, Matt Aronson. <!-- f_2353 src_oral_aronson_sanctum_suez_raku src_flickr_kanawana_plaque_album -->
 [^2]: See [[people/julien-tasse|Julien Tassé]]. <!-- src_flickr_kanawana_plaque_album -->
 [^3]: "C.I.T.'s of '93" plaque, Kanawana dining hall. <!-- f_1568 src_flickr_kanawana_plaque_album -->
-[^4]: *Camp Kanawana Preparation Guide, Summer 2026*, ymcaquebec.org. <!-- src_kk_prep_guide_2026 -->
+[^4]: *Camp Kanawana Preparation Guide, Summer 2026*, ymcaquebec.org. The 550 acres are from the camp's pages on the same site. <!-- src_kk_prep_guide_2026 src_ymcaq_kanawana_facilities_2026 -->
 [^5]: Kamp Kanawana reunion banquet menu card, 26 November 1913, camp archive. <!-- f_1577 src_kanawana_physical_archive_scans_2026 -->
 [^6]: The camp's website, as archived on 24 March and 10 May 2005. <!-- f_1767 src_wayback_ymcakanawana_homepage_2005_2015 -->
 [^7]: Quoted by a former staff member on a blog. Its origin is not known. <!-- f_1102 src_leigh_evans_blog -->
@@ -119,7 +119,7 @@ Written with a tip of the hat to Stuart McLean. The scenes and people in the cam
 [^11]: *Report of the Junior Camp Committee, 1900*, 30 November 1900. The committee asked for a rain barrel or a pump. <!-- f_2323 src_ymf_1900_11_30_report_of_the_junior_camp_committee -->
 [^12]: YMCA of Montreal, annual report for the year ended 31 May 1969. Seaman's remark is in the report for 1967. <!-- f_5109 src_ymf_sgw_ymca_annual_report_1968 -->
 [^13]: One count starts at Lake Saint-Joseph in 1894, the other at the present site in about 1909. The second seventy-fifth is in the report for the year ended 31 May 1984, which covers the summer of 1983. YMCA of Montreal, annual reports, 1968, 1984, 1993 and 1994. <!-- f_2145 f_5047 src_ia_ymca_montreal_annual_reports_collection -->
-[^14]: Kamp Kanawana advertisement, 1982: "the first boys camp in Canada." The film is *Kamp Kanawana: The Experience that Lasts a Lifetime*, 1993. <!-- f_1574 src_kanawana_physical_archive_scans_2026 -->
+[^14]: Kamp Kanawana advertisement, 1982: "the first boys camp in Canada." The film is *Kamp Kanawana: The Experience that Lasts a Lifetime*, 1993. <!-- f_1574 f_5630 src_kanawana_physical_archive_scans_2026 -->
 [^15]: See [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]] Some early seasons between 1894 and 2019 are known only from slight evidence, but no record of a missed one has been found. <!-- f_4751 -->
 [^16]: *The Green Triangle*, July 1935. <!-- f_5509 src_ymf_the_green_triangle_1935_07_13 -->
 [^17]: *The Green Triangle*, 6 August 1938. <!-- f_5524 src_ymf_the_green_triangle_1938_08_06 -->
@@ -130,9 +130,9 @@ Written with a tip of the hat to Stuart McLean. The scenes and people in the cam
 [^22]: YMCA of Montreal, news release, 22 April 1963. <!-- f_5105 src_ymf_news_release_1963_04_22 -->
 [^23]: YMCA of Montreal, annual report for the year ended 31 May 1984. <!-- f_5047 src_ymf_sgw_ymca_annual_report_1984 -->
 [^24]: *The Chestnut*, 1965, a camp publication. <!-- src_ia_ymca_montreal_fonds_collection -->
-[^25]: YMCAs of Québec, on the Stuart McLean Fund, 16 February 2017. <!-- f_2211 src_ymca_mclean_fund -->
+[^25]: YMCAs of Québec, on the Stuart McLean Fund, 16 February 2017. <!-- f_2211 f_1015 src_ymca_mclean_fund -->
 [^26]: *The Green Triangle*, Re-union Number, 17 October 1936. <!-- f_5514 src_ymf_the_green_triangle_1936_10_17 -->
-[^27]: YMCAs of Québec, impact report, 2022. There were 655 campers. <!-- f_2134 src_ia_ymca_montreal_fonds_collection -->
+[^27]: YMCAs of Québec, impact report, 2022. There were 655 campers. <!-- f_2134 src_ymf_ymca_impact_report_2022_eng src_ia_ymca_montreal_fonds_collection -->
 [^28]: Cicero, *De Officiis* 1:22. <!-- f_0444 src_ymca_mclean_fund -->
 [^29]: YMCAs of Québec, annual report, 2009. The figure was 26 per cent. <!-- f_5780 src_ymf_sgw_ymca_annual_report_2009 -->
 [^30]: YMCAs of Québec, on the Pip Alumni Award, 2016. <!-- f_1062 src_ymca_quebec_pip_skinner -->

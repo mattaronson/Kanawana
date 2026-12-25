@@ -82,3 +82,7 @@ These are the last two staff shirts of her tenure. She left partway through the 
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article synthesizes an already-documented table row in directors-index.md's "Two-Tier Era" On-Site Directors table (facts f_0422, f_0743, f_0759, f_0854, f_1107, f_1390-f_1395, f_1489, f_1490, f_1493), the product of prior RESEARCH passes on LinkedIn, three camping-industry podcasts, and Montreal news coverage. No new web research was conducted for this spawn. One fact (f_1109, describing a January 2022 Zoom town hall) cites a source_id ("src_ymca_kanawana_town_hall") that does not exist in sources.json and has no obvious already-cached equivalent (unlike the typo'd variants fixed elsewhere this campaign) -- this looks like a genuinely un-cached source rather than a naming error, so it was deliberately left uncited in this article rather than guessed at, and is flagged here as a KB cleanup item. -->
+
+## Review, 2026-12-25
+
+No factual errors found. The town hall notice does not give Slezak's title (f_1109); the note now says so, and that Slezak was assistant director rests on Matt Aronson (f_1737). The Gazette, Montreal Families and podcast items are not cached; checked against the KB only.

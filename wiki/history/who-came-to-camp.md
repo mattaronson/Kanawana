@@ -80,7 +80,7 @@ For all this counting, nobody was sure how many children the camp could hold. "I
 [^5]: Kamp Kanawana annual report, 1964. <!-- f_2389 src_ia_kanawana_report_1964 -->
 [^6]: Kamp Kanawana annual report, 1966. <!-- f_6219 src_ia_kanawana_annual_report_1966 -->
 [^7]: Kamp Kanawana annual reports, 1966 and 1969. <!-- f_6219 src_ia_kanawana_annual_report_1966 src_ia_kanawana_report_1969 -->
-[^8]: YMCA of Montreal annual reports. <!-- src_ia_ymca_montreal_annual_reports_collection -->
+[^8]: YMCA of Montreal, annual report for the year ending 31 May 1973. <!-- src_cache_sgw_ymca_annual_report_1972_1973 -->
 [^9]: Kamp Kanawana director's report, 1976. <!-- f_4843 src_ia_kanawana_directors_report_1976 -->
 [^10]: Kamp Kanawana annual report, 1966, "Ten Year Summary." The camp counted weeks spent at camp, not children. <!-- f_5666 src_ia_kanawana_annual_report_1966 -->
 [^11]: Kamp Kanawana annual report, 1970, "Ten Year Summary." <!-- f_6218 src_ia_kanawana_report_1970 -->

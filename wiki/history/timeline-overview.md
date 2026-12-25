@@ -17,7 +17,7 @@ This is the short version of the story. Each entry leads to an article that tell
 | 1891 | T. Duncan Patton takes a party of boys camping on Jones' Island, in the first Montreal boys' camp anyone recorded. See [[history/before-1894\|Before Kanawana]].[^2] |
 | 1894 | The first summer camp, for "23 workers and boys," at Lake Saint-Joseph. [[people/billy-ball\|Billy Ball]] is in charge. See [[history/founding-1894\|The Founding of Camp Kanawana]].[^3] |
 | 1897 | *The Gazette* sends its readers news of "the fourth annual holiday encampment."[^4] |
-| 1898 | The camp acquires 33 acres, including its main island, at a dollar an acre.[^5] |
+| 1898 | The YMCA buys land at Lake Saint-Joseph that it has been leasing from the government, 33 acres at a dollar an acre.[^5] |
 
 ![The cover of Men of Montreal, 1904](../../assets/images/documents/1904-men-of-montreal-summer-camp-number-cover.jpg)
 *The camp's club house at Lake Saint-Joseph, on the cover of the YMCA's magazine in 1904. YMCA of Montreal fonds, Concordia University.*
@@ -93,7 +93,7 @@ This is the short version of the story. Each entry leads to an article that tell
 |---|---|
 | 1995 | The job is split in two. [[people/arleen-boyer\|Arleen Boyer]] works from the city and [[people/joanna-hoad\|Joanna Hoad]], the first woman to direct the camp, runs it at the lake.[^47] |
 | 2005 | [[people/sean-day\|Sean Day]] becomes Executive Director.[^48] |
-| 2006 | Plans begin for [[history/green-camp\|Quebec's first green camp]].[^49] |
+| 2006 | Building begins in December on [[history/green-camp\|Quebec's first green camp]].[^49] |
 | 2007 | The first [[traditions/pip-alumni-award\|Pip Award]] goes to Itche Kerr, who wrote the camp song.[^50] |
 | 2010 | Campers move into twelve new cabins.[^51] |
 | 2014 | Camp turns 120.[^52] |
@@ -121,7 +121,7 @@ What a summer there is like now is in [[history/kanawana-today|Kanawana Today]].
 [^2]: T. Duncan Patton, "Brief Autobiographical Sketch of Association Career," August 1919. <!-- f_2291 src_ia_autobiographical_sketch_1919 -->
 [^3]: YMCA of Montreal, annual report, 1894-95. The municipality of Saint-Adolphe-d'Howard dates the first camp to 1893. <!-- src_ia_sgw_annual_report_1894_1895 -->
 [^4]: *The Gazette* (Montreal), 7 July 1897. <!-- f_6305 src_gazette_1897 -->
-[^5]: Grace McMorris, *An Experience That Lasts a Lifetime*, MA thesis, Concordia University, 2023. The purchase may have been made in stages. <!-- src_mcmorris_thesis -->
+[^5]: Grace McMorris, *An Experience That Lasts a Lifetime*, MA thesis, Concordia University, 2023. The association's report for the year ending in the spring of 1898 says that it had bought two of the islands it was leasing. It bought another at auction in 1901. <!-- f_0663 src_mcmorris_thesis src_ymf_sgw_ymca_annual_report_1897_1898 -->
 [^6]: YMCA of Montreal, annual report for the year ending 30 April 1910. <!-- src_ia_sgw_annual_report_1910 -->
 [^7]: Post Office Department, annual report for the year ended 31 March 1911; *The Canadian Almanac and Directory*, 1956 and 1957. <!-- f_6265 f_5345 src_po_dept_annual_report_1911 src_canadian_almanac_1917_1918 -->
 [^8]: *Kanawana... A Place to Grow*, YMCA of Montreal, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->
@@ -145,7 +145,7 @@ What a summer there is like now is in [[history/kanawana-today|Kanawana Today]].
 [^26]: YMCA *Year Book*, 1959 to 1968. <!-- f_5266 src_umedia_ymca_yearbook_series -->
 [^27]: "Report of Older Boys Camp, Summer 1959." <!-- src_ymf_1959_report_of_older_boys_camps_summer -->
 [^28]: McMorris, 2023. <!-- src_mcmorris_thesis -->
-[^29]: Montreal YMCA news release, 28 July 1967. <!-- f_5102 src_ymf_news_release_1967_07_28_202412 -->
+[^29]: McMorris, 2023, following the director's letter to parents. A YMCA news release of 28 July 1967 and the association's annual report say seven boys. <!-- f_5102 src_mcmorris_thesis src_ymf_news_release_1967_07_28_202412 -->
 [^30]: *Kanawana... A Place to Grow*, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->
 [^31]: Kamp Kanawana annual report, 1969. <!-- src_ia_kanawana_report_1969 -->
 [^32]: Kamp Kanawana annual report, 1970, and director's report, 1971. <!-- src_ia_kanawana_report_1970 src_ia_kanawana_report_1971 -->
@@ -165,10 +165,10 @@ What a summer there is like now is in [[history/kanawana-today|Kanawana Today]].
 [^46]: YMCA of Montreal, annual report, 1994. <!-- src_ia_ymca_annual_1994 -->
 [^47]: YMCA of Montreal, annual report, 1995; recollections of Matt Aronson. <!-- f_5717 src_ymf_sgw_ymca_annual_report_1995 src_oral_aronson -->
 [^48]: Camp YMCA Kanawana website, December 2005; recollections of Matt Aronson. <!-- src_oral_aronson -->
-[^49]: YMCA of Montreal, annual report, 2006. <!-- src_ymf_sgw_ymca_annual_report_2006 -->
+[^49]: YMCA of Montreal, annual report, 2006. The idea dates from the fall of 2005. <!-- src_ymf_sgw_ymca_annual_report_2006 -->
 [^50]: Pip Award board, Camp Kanawana. <!-- f_5830 src_photo_pip_award_plaque_2026 -->
 [^51]: YMCA of Montreal, annual report, 2009. <!-- src_ymf_sgw_ymca_annual_report_2009 -->
-[^52]: YMCA Quebec, announcement of 11 August 2014.
+[^52]: YMCA Quebec, announcement of 11 August 2014. <!-- src_ymca_quebec_newsroom_2014 -->
 [^53]: YMCAs of Québec, community and impact reports. <!-- src_ia_ymca_montreal_fonds_collection -->
 [^54]: YMCAs of Québec, impact report, 2022, and summer camp pages. <!-- src_ia_ymca_montreal_fonds_collection src_ymca_website -->
 [^55]: Recollections of Matt Aronson. <!-- src_oral_aronson -->

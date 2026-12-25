@@ -43,3 +43,7 @@ The Montreal YMCA's 2007 Annual Report lists, in its Senior Management ("Cadres 
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article was spawned per the operator's 2026-07-11 revision to the C5 privacy policy. Synthesizes already-researched facts (f_1759, f_1762) from directors-index.md's Two-Tier Era table. No new web research was conducted for this spawn. Kept at stub status given genuine thinness -- only a single-year annual-report title, no independent corroboration of any Kanawana-specific role. -->
+
+## Review, 2026-12-25
+
+No factual errors found. Cut the line saying Dauphin's part is not recorded (the next section says as much), corrected an out-of-date link label, and added source ids to note 3. The 2007 and 2008 French reports were checked through f_1759 and f_1762.

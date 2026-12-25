@@ -150,3 +150,9 @@ Day became Director of Fund Development at **Tyndale St-Georges Community Centre
 ##### Revision History
 
 - **2026-07-10** — Conflict c_017 (Day's directorship start: 2005 vs. 2008) resolved editorially in favour of 2005, weighing the camp's own contemporaneous public website (naming Day continuously from December 2005) above the Montreal YMCA's 2007 annual report, which instead names François Dauphin in Senior Management that year. An editorial judgment between two documented sources, not new evidence; open to revision.
+
+## Review, 2026-12-25
+
+- "Helping kids to understand their potential" was credited to Samaritanmag; the KB (f_0861) has it from CBC News, 2017. Changed.
+- Source ids added to the notes that had none.
+- The CBC, Samaritanmag, Mediaterre, YouTube and Facebook items are not cached. Those quotations agree with the KB or the earlier version of the article, but could not be compared with the originals.

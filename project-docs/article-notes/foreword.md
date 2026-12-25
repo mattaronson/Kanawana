@@ -48,3 +48,10 @@ None of these is a record.
 1. When did *Non Nobis Solum* replace "Each for all and all for each"? A dated photograph or crest from before 1988 would narrow it.
 2. Does anyone from the 1984 C.I.T. group remember whether the change from "I" to "we" was deliberate?
 3. Can the pennant be dated from its maker or its felt?
+
+## Review, 2026-12-25
+
+Facts checked, voice left alone.
+- "Outlasted six directors" corrected to "at least eight". The directors' list has Seaman, Anderson, Turner, Robitaille, Walsh, Twynam, Goddard and Jay Netherwood all leaving between 1968 and 1989, inside Tasse's years at camp (about 1958 to at least 1990).
+- The 550 acres were cited to the 2026 guide, which does not give them. The camp's facilities page does.
+- Quotations from the 1900 report, The Green Triangle, the 1967 report, The Chestnut, the 1913 menu, the 1984 board and the pennant were compared with the text or the picture.

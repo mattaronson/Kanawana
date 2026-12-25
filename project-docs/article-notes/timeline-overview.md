@@ -103,3 +103,12 @@ Now narrated as continuous history in [[history/modern-era|The Modern Era]], bey
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[traditions/environmental-history|Environmental Education and Stewardship at Kanawana]]
 - [[meta/sources-index|Sources and Archives]]
+
+## Review, 2026-12-25
+
+Every row was checked against its cited source and against the article it links to.
+- 1898: "33 acres, including its main island" is now "land ... that it has been leasing". McMorris gives the acreage and price; the 1897-98 report says two leased islands were bought from the government, and the 1902 report has a third bought at auction in 1901. No source checked says "main island".
+- 2006: "Plans begin" corrected to "Building begins in December". The 2006 report puts the idea in the fall of 2005 and construction in December 2006.
+- 1967: the note cited a news release that says seven boys for a row that says six. Six (McMorris, from the director's letter) is kept to agree with history/centennial-1967, and the note now gives both. Two YMCA documents of 1967 say seven (f_5097, f_5102); the owner may want to change both articles.
+- The Council Ring was rebuilt in 1928 according to The Green Triangle and in 1929 according to McMorris. 1928 kept.
+- The Canadian Camping obituary of Macdiarmid, the YMCA Year Books and the 2014 announcement are not cached here; those rows rest on KB facts.

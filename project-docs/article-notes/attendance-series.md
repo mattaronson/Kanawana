@@ -896,3 +896,13 @@ own, one of those three is its source.
      The six flags are the point of the article as much as the data is. Every one of them is the association contradicting itself, not a transcription problem on this project's side -- which is worth saying, because the instinct with a dataset is to pick the likelier figure and move on.
      DELIBERATELY NOT DONE: no attempt to compute a lifetime total or a decade-average from these figures. The series has too many missing years, the 1998-2001 rows count a different population, and the two documented lifetime totals (40,000 in 1964, 34,000 in 1984) contradict each other and the series. Any aggregate would be false precision.
      Status "stub"/"draft": marked draft because it has a summary, multiple substantive sections, five sources and a full open-questions list, and because its content is transcription of primary figures rather than synthesis -- the failure mode p_218 found (synthesis drift) does not apply the same way to a table of quoted numbers. It has NOT had a VERIFY pass; the figures should be spot-checked against the OCR before it advances further. -->
+
+## Review, 2026-12-25
+
+Every row was compared with the annual, directors', community and impact reports where cached.
+- 1987: "No figure" replaced by 566 ("Total campers (Summer 1987): 566", director's report, 1987).
+- 1946: the drop is now given in camper-weeks (1,360 to 1,150). 302 campers was not a sharp fall by itself, since 1942 had 319.
+- Overview put back in date order: the late-1930s peak came before the war.
+- 1949: the scan's text reads 557, but f_2161 and f_6224 record 357 from the page image in two places. 357 kept.
+- 2010: note added.
+- 1952: the annual report's scanned text has lost the first digit ("In all, 06 boys"), which fits the 406 in the table.

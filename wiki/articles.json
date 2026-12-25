@@ -2124,6 +2124,7 @@
         "src_brochure_1923",
         "src_camp_stephens_alumni_blog",
         "src_cfcf_1941",
+        "src_concordia_12L",
         "src_gas_bag_1923",
         "src_gazette_1897",
         "src_green_triangle_1938",
@@ -2172,7 +2173,8 @@
         "src_ymf_sgw_ymca_annual_report_1995",
         "src_ymf_sgw_ymca_annual_report_2000_2001",
         "src_ymf_sgw_ymca_annual_report_2001_2002",
-        "src_ymf_sgw_ymca_annual_report_2002_2003"
+        "src_ymf_sgw_ymca_annual_report_2002_2003",
+        "src_ymf_the_green_triangle_1940_07_29"
       ],
       "open_questions": 7,
       "cross_links": [
@@ -2219,7 +2221,7 @@
         "site/les-voyageurs-de-la-verendrye"
       ],
       "file_id": null,
-      "word_count": 2604,
+      "word_count": 2618,
       "notes": "v4.75: Peter Goddard confirmed (Peter Gilling Goddard 1953-2016, obituary condolence). Nelson McEwen tenure extended c.1927-1947. Derek Walsh exhausted. Gap periods updated. | 2026-07-07: applied operator's standing conflict-resolution policy (documented sources take precedence over oral history) to resolve c_004, c_015, c_016, c_017 -- Gary White's Kanawana tenure narrowed to FY2001-2002, Sean Day's start corrected to 2008, Nicolas Garcia's spelling/end-date corrected to March 2014, Rossy Foundation corrected to Tyndale St-Georges. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- standardized header, moved dated correction narrative from table cells into a new visible Revision History section, corrected open_questions count (was stale at 7, actual count is and remains 14). No facts, citations, or open questions dropped; status unchanged. | 2026-07-11: Added wiki-links to Howie Langille and Ross Bannerman table rows and Related Articles, pointing to their new standalone Workstream C1 articles. | 2026-07-11: Added wiki-links to Bruce Netherwood (Camp Directors table, Pip Award table, Related Articles) pointing to the new standalone article. | 2026-07-11: Added wiki-links to Gary White, David Leduc, Kate Taylor, Marie-Pierre Lacasse table rows and Related Articles, pointing to new standalone institutional-role-director articles. | 2026-07-11: Added wiki-links to Greig Macdiarmid, Francois Dauphin, Nicolas Garcia, Morgan Carter, Arleen Boyer, Justin Caldwell (Two-Tier Era + Staff by Era tables) and Matt/Dan Aronson (Related Articles), per the operator's revised C5 policy.",
       "tags": {
         "era": [
@@ -2469,6 +2471,7 @@
         "src_ka_news_1980",
         "src_kk_prep_guide_2025",
         "src_kk_prep_guide_2026",
+        "src_lapresse_ymca_2018",
         "src_mcmorris_thesis",
         "src_oral_aronson",
         "src_three_books_naming_kanawana_2026"
@@ -2492,7 +2495,7 @@
         "site/les-voyageurs-de-la-verendrye"
       ],
       "file_id": null,
-      "word_count": 1393,
+      "word_count": 1409,
       "notes": "E1 REVIEW (2026-02-19): Fixed source counts (85 total, 74 extracted, 11 IA documents). Restructured with newspaper sources, Pip Award pages, biographical sources. 2026-06-21: Added 1966-67 annual report (f_1335), expanded 12B01/14D holdings detail (f_1337), expanded Kautz YMCA Archives entry (f_1339). Updated statistics to 138 sources, 1355 facts, KB v4.74. 2026-07-09: Resolved/clarified 3 of 7 open questions (McMorris thesis now read in full; Trent OCA/CCA fonds largely resolved via Derek Walsh; BAnQ Advitam notice clarified as a separate deposit from the Concordia fonds). Refreshed Source/KB Statistics tables to current totals (580 sources, 1790 facts, KB v5.02) -- the detailed primary/secondary/tertiary category breakdown remains a March-2026 tally, flagged stale, not recomputed this pass. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed the old-style HTML-comment header, replaced with the standardized header (Sources field uses the project's current total-sources count, since this meta article is itself a sources catalog rather than a cited-source article). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -7534,12 +7537,28 @@
         "f_2216",
         "f_1472",
         "f_5450",
-        "f_5584"
+        "f_5584",
+        "f_1735",
+        "f_1740",
+        "f_1759"
       ],
       "sources_cited": [
+        "src_cbc_2021_kanawana",
+        "src_cbc_camp_staffing_2022",
+        "src_cbc_mclean_fund_2017",
+        "src_cbc_pandemic_camps_2021",
         "src_concordia_link_1993_11_26",
         "src_mcgill_daily_1993_11_25",
-        "src_ymf_sgw_ymca_community_report_2013"
+        "src_mediaterre_kanawana_2009",
+        "src_oral_aronson",
+        "src_photo_pip_award_plaque_2026",
+        "src_samaritanmag_mclean",
+        "src_ymca_mclean_fund",
+        "src_ymcakanawana_com_wayback_2005_2007",
+        "src_ymcaquebec_annualreport_2007",
+        "src_ymcaquebec_annualreport_2008",
+        "src_ymf_sgw_ymca_community_report_2013",
+        "src_youtube_live_a_lot"
       ],
       "open_questions": 3,
       "cross_links": [
@@ -7560,7 +7579,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 1411,
+      "word_count": 1471,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- trimmed the header's dated parenthetical, moved the c_017 editorial-resolution narrative into a new Research Notes > Revision History section, fixed two Sources entries (13, 14) that still labeled the conflict 'unresolved', and fixed Open Questions numbering (was out of sequence: 1, 5, 2, 3, 4). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -9616,7 +9635,8 @@
         "f_5883",
         "f_5937",
         "f_6265",
-        "f_6305"
+        "f_6305",
+        "f_0663"
       ],
       "sources_cited": [
         "src_brochure_1922",
@@ -9655,10 +9675,12 @@
         "src_po_dept_annual_report_1911",
         "src_umedia_ymca_yearbook_series",
         "src_ymca_kanawana_team_2025",
+        "src_ymca_quebec_newsroom_2014",
         "src_ymca_website",
         "src_ymf_1928_come_to_kanawana_brochure",
         "src_ymf_1959_report_of_older_boys_camps_summer",
         "src_ymf_news_release_1967_07_28_202412",
+        "src_ymf_sgw_ymca_annual_report_1897_1898",
         "src_ymf_sgw_ymca_annual_report_1920",
         "src_ymf_sgw_ymca_annual_report_1927",
         "src_ymf_sgw_ymca_annual_report_1995",
@@ -9732,7 +9754,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 2125,
+      "word_count": 2189,
       "notes": "2026-07-11: Workstream B hub page. Synthesizes existing wiki articles into a decade-by-decade navigation hub per the approved wiki-expansion plan; adds no new facts or sources of its own (kb_facts_used/sources_cited intentionally empty -- every claim is already cited in the linked articles). Status left at 'draft' rather than following the normal RESEARCH+RALPH draft bar, since this is explicitly a hub/navigation page, not a primary-content article. | 2026-07-11: Linked all four new Workstream C4 era articles into the Decades-at-a-Glance table and decade prose sections, replacing \"no dedicated article yet\" placeholders. This delivers the hub-splitting stretch goal flagged in Open Question 2 (now resolved and removed). | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -10836,17 +10858,20 @@
         "f_5849",
         "f_5850",
         "f_5851",
-        "f_1109"
+        "f_1109",
+        "f_1737"
       ],
       "sources_cited": [
         "src_campcode_95",
         "src_camphacker_147",
         "src_gazette_covid_2021",
         "src_gocamp_pro_kate",
+        "src_kk_prep_guide_2025",
         "src_mtl_families_gender",
         "src_oral_aronson",
         "src_oral_aronson_merch_design_2026",
-        "src_photo_staff_shirts_2022_2023"
+        "src_photo_staff_shirts_2022_2023",
+        "src_ymca_kanawana_town_hall"
       ],
       "open_questions": 4,
       "cross_links": [
@@ -10860,7 +10885,7 @@
         "people/sean-day"
       ],
       "file_id": null,
-      "word_count": 602,
+      "word_count": 615,
       "notes": "2026-07-11: Workstream C (institutional-role director) spawn, split from directors-index.md Two-Tier Era On-Site Directors table. No new research conducted. One fact (f_1109) cites a genuinely un-cached source_id (src_ymca_kanawana_town_hall, no obvious real equivalent) -- deliberately left uncited, flagged as a KB cleanup item. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -12005,9 +12030,12 @@
       "ralph_loops_completed": 1,
       "kb_facts_used": [
         "f_1759",
-        "f_1762"
+        "f_1762",
+        "f_1734"
       ],
       "sources_cited": [
+        "src_oral_aronson",
+        "src_ymcakanawana_com_wayback_2005_2007",
         "src_ymcaquebec_annualreport_2007",
         "src_ymcaquebec_annualreport_2008"
       ],
@@ -12020,7 +12048,7 @@
         "people/sean-day"
       ],
       "file_id": null,
-      "word_count": 285,
+      "word_count": 278,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy. Genuinely thin -- single-year annual-report title only. No new research conducted.",
       "tags": {
         "era": [
@@ -12976,6 +13004,7 @@
         "src_ymf_sgw_ymca_annual_report_1944",
         "src_ymf_sgw_ymca_annual_report_1945",
         "src_ymf_sgw_ymca_annual_report_1946",
+        "src_ymf_sgw_ymca_annual_report_1947",
         "src_ymf_sgw_ymca_annual_report_1953",
         "src_ymf_sgw_ymca_annual_report_1957",
         "src_ymf_sgw_ymca_annual_report_1962",
@@ -12986,8 +13015,11 @@
         "src_ymf_sgw_ymca_annual_report_2002_2003_fr",
         "src_ymf_sgw_ymca_annual_report_2008",
         "src_ymf_sgw_ymca_annual_report_2009",
+        "src_ymf_sgw_ymca_community_report_2010",
         "src_ymf_sgw_ymca_community_report_2016",
         "src_ymf_sgw_ymca_community_report_2017",
+        "src_ymf_ymca_impact_report_2022_eng",
+        "src_ymf_ymca_impact_report_2023_eng",
         "src_ymf_ymca_impact_report_2024",
         "src_ymf_ymca_rapport_impact_2025"
       ],
@@ -13006,7 +13038,7 @@
         "site/camp-otoreke"
       ],
       "file_id": null,
-      "word_count": 2415,
+      "word_count": 2459,
       "notes": "Created 2026-08-14 (p_256) from the 114-annual-report sweep. ~60 seasons of camper counts and camper-weeks, 1894-2023, with SIX internal inconsistencies carried as flags rather than resolved -- every one of them the association contradicting itself. Kept as a separate article so the contradictions travel with the numbers. No aggregate totals computed: too many missing years, the 1998-2001 rows count a different population, and the two documented lifetime totals (40,000 in 1964, 34,000 in 1984) contradict each other. Marked draft, not stub, because it is transcription of primary figures rather than synthesis; NOT yet VERIFY-passed -- figures should be spot-checked against the OCR before advancing."
     },
     {
@@ -16347,7 +16379,9 @@
         "f_5524",
         "f_5717",
         "f_5780",
-        "f_5917"
+        "f_5917",
+        "f_1015",
+        "f_5630"
       ],
       "sources_cited": [
         "src_brochure_1922",
@@ -16365,6 +16399,7 @@
         "src_ymca_mclean_fund",
         "src_ymca_quebec_history",
         "src_ymca_quebec_pip_skinner",
+        "src_ymcaq_kanawana_facilities_2026",
         "src_ymf_1900_11_30_report_of_the_junior_camp_committee",
         "src_ymf_news_release_1963_04_22",
         "src_ymf_sgw_ymca_annual_report_1863",
@@ -16374,7 +16409,8 @@
         "src_ymf_sgw_ymca_annual_report_2009",
         "src_ymf_the_green_triangle_1935_07_13",
         "src_ymf_the_green_triangle_1936_10_17",
-        "src_ymf_the_green_triangle_1938_08_06"
+        "src_ymf_the_green_triangle_1938_08_06",
+        "src_ymf_ymca_impact_report_2022_eng"
       ],
       "open_questions": 3,
       "cross_links": [
@@ -16389,12 +16425,14 @@
         "people/notable-alumni/carol-skinner",
         "people/notable-alumni/stuart-mclean",
         "site/council-ring",
-        "traditions/lv-games",
+        "site/kanawana-post-office",
+        "traditions/lv-games-trophy",
+        "traditions/motto-and-spelling",
         "traditions/plaque-culture",
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 2341,
+      "word_count": 2359,
       "tags": [
         "history"
       ],
@@ -17591,6 +17629,7 @@
         "f_6220"
       ],
       "sources_cited": [
+        "src_cache_sgw_ymca_annual_report_1972_1973",
         "src_ia_kanawana_annual_report_1966",
         "src_ia_kanawana_directors_report_1976",
         "src_ia_kanawana_report_1964",
@@ -17600,7 +17639,6 @@
         "src_ia_kanawana_report_1975",
         "src_ia_kanawana_report_1978",
         "src_ia_kanawana_report_1979",
-        "src_ia_ymca_montreal_annual_reports_collection",
         "src_ymf_sgw_ymca_annual_report_1958"
       ],
       "open_questions": 0,
@@ -17613,7 +17651,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1147,
+      "word_count": 1154,
       "tags": [
         "history"
       ],

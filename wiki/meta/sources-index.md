@@ -46,7 +46,7 @@ So is *Canadian Camping*, the magazine of the national camping association, in 1
 
 ## Newspapers
 
-The earliest known newspaper story about the camp is in *The Gazette* of 7 July 1897. It is about the "Y.M.C.A. Summer Camp," because there was no Kanawana yet.[^11] The paper was back in the summers of 1913 and 1918. *La Presse* reported a gift of a million dollars from Desjardins for a new pavilion in 2018.[^12] [[documents/kanawana-in-media|Kanawana in Film, Print and Art]] has many more.
+The earliest known newspaper story about the camp is in *The Gazette* of 7 July 1897. It is about the "Y.M.C.A. Summer Camp," because there was no Kanawana yet.[^11] The paper was back in the summers of 1913 and 1918. In 2018 *La Presse* reported that Desjardins was giving the YMCAs of Québec a million dollars, part of it for a new pavilion at camp.[^12] [[documents/kanawana-in-media|Kanawana in Film, Print and Art]] has many more.
 
 ## The first full study
 
@@ -95,7 +95,7 @@ Hardly anything is known about who was in charge in many of the early summers, o
 [^9]: Internet Archive, YMCA of Montreal fonds, https://archive.org/details/ymca-montreal-fonds. <!-- src_ia_ymca_montreal_fonds_collection -->
 [^10]: *Canadian Camping*, February 1949 to Winter 1988, Internet Archive. <!-- src_ia_canadian_camping_collection -->
 [^11]: "Y.M.C.A. Summer Camp," *The Gazette* (Montreal), 7 July 1897, p. 3. <!-- src_gazette_1897 -->
-[^12]: *La Presse*, 15 May 2018.
+[^12]: "Un million pour les YMCA," *La Presse*, 15 May 2018. <!-- src_lapresse_ymca_2018 -->
 [^13]: Grace McMorris, MA thesis, Concordia University, 2023, https://spectrum.library.concordia.ca/id/eprint/992763/. <!-- src_mcmorris_thesis -->
 [^14]: Mike Gutwillig, *My Canada: Such a Mechiah!* (Prize Books, 1967); L. Ian MacDonald, *Politics, People & Potpourri* (McGill-Queen's University Press, 2009); *Les Laurentides, peintures et paysage* (1977), translated from the French: "comme le camp Kanawana de la YMCA." <!-- f_4940 src_three_books_naming_kanawana_2026 -->
 [^15]: Camp Kanawana, Flickr album "Plaque." <!-- src_flickr_kanawana_plaque_album -->

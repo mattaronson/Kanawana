@@ -39,7 +39,7 @@ McLean died in February 2017. He, his family and his friends had just set up a f
 
 "That was Stuart's experience," he said, "and he's so kindly asked people to support making sure that any kid who wants to experience that magic can."[^13] The camp tried to keep at least one place in five for children from families with little money, and in 2016 alone the YMCAs of Québec gave more than $150,000 to help campers come.[^14]
 
-The same interviews have his shortest answer to what a camp is for:[^15]
+The same interviews have Sean Day's shortest answer to what a camp like Kanawana is for:[^15]
 
 > "Helping kids to understand their potential in the context of community and nature is what the camp is all about."
 
@@ -77,25 +77,25 @@ The same year his name went up on the board of the Pip Award, given to former ca
 
 ## Sources
 
-[^1]: Oral history, Matt Aronson.
+[^1]: Oral history, Matt Aronson. <!-- f_0909 src_oral_aronson -->
 [^2]: Sarah Musgrave, "Folk rhythm and light spirits," *The Link*, 26 November 1993. <!-- f_5450 src_concordia_link_1993_11_26 -->
 [^3]: Julie Crysler, "Do it yourself, environmental style," *The McGill Daily*, 25 November 1993. The naturalist is not named. <!-- f_5376 f_5377 src_mcgill_daily_1993_11_25 -->
 [^4]: Musgrave, "Folk rhythm and light spirits," *The Link*, 26 November 1993. <!-- f_5450 src_concordia_link_1993_11_26 -->
-[^5]: Oral history, Matt Aronson; and the contact page of the camp's website, December 2005 to December 2007, which calls Day "directeur du camp estival et des programmes." The YMCA's annual report for 2007 names François Dauphin as director of YMCA Kanawana, and Day appears in that list from 2008.
+[^5]: Oral history, Matt Aronson; and the contact page of the camp's website, December 2005 to December 2007, which calls Day "directeur du camp estival et des programmes." The YMCA's annual report for 2007 names François Dauphin as director of YMCA Kanawana, and Day appears in that list from 2008. <!-- f_1735 f_1759 src_oral_aronson src_ymcakanawana_com_wayback_2005_2007 src_ymcaquebec_annualreport_2007 src_ymcaquebec_annualreport_2008 -->
 [^6]: CBC News, February 2017; and YMCAs of Québec, community report for 2013, where Day is "Director, Camp YMCA Kanawana and YMCA Ski School." <!-- f_5584 src_ymf_sgw_ymca_community_report_2013 -->
-[^7]: "Camp Y Kanawana poursuit sa revitalisation," Médiaterre, March 2009.
-[^8]: "Live a lot - Camp YMCA Kanawana," video on YouTube.
+[^7]: "Camp Y Kanawana poursuit sa revitalisation," Médiaterre, March 2009. <!-- src_mediaterre_kanawana_2009 -->
+[^8]: "Live a lot - Camp YMCA Kanawana," video on YouTube. <!-- src_youtube_live_a_lot -->
 [^9]: "Sean Day against Bullying," video on the Camp YMCA Kanawana Facebook page, about 2013 or 2014.
 [^10]: Camp YMCA Kanawana Facebook page, 5 September 2014.
-[^11]: "Stuart McLean fund to help kids in need attend Quebec camp," CBC News, February 2017.
-[^12]: "Why the Family of Stuart McLean Asks for Donations for Camp Kanawana," Samaritanmag, 2017.
-[^13]: Samaritanmag, 2017.
-[^14]: "The Stuart McLean Camp YMCA Kanawana Fund," YMCAs of Québec, February 2017.
-[^15]: Samaritanmag, 2017.
-[^16]: "Summer sleepaway camps in jeopardy as pandemic's grip on Quebec tightens," CBC News, April 2021.
-[^17]: "Quebec sleepaway camps given greenlight, but some say it's too late," CBC News, May 2021.
-[^18]: CBC News, April 2021.
-[^19]: "Quebec summer camps face staff shortages," CBC News, May 2022.
+[^11]: "Stuart McLean fund to help kids in need attend Quebec camp," CBC News, February 2017. <!-- f_1740 src_cbc_mclean_fund_2017 -->
+[^12]: "Why the Family of Stuart McLean Asks for Donations for Camp Kanawana," Samaritanmag, 2017. <!-- src_samaritanmag_mclean -->
+[^13]: Samaritanmag, 2017. <!-- src_samaritanmag_mclean -->
+[^14]: "The Stuart McLean Camp YMCA Kanawana Fund," YMCAs of Québec, February 2017. <!-- src_ymca_mclean_fund -->
+[^15]: Sean Day to CBC News, February 2017. <!-- f_0861 src_cbc_mclean_fund_2017 -->
+[^16]: "Summer sleepaway camps in jeopardy as pandemic's grip on Quebec tightens," CBC News, April 2021. <!-- src_cbc_pandemic_camps_2021 -->
+[^17]: "Quebec sleepaway camps given greenlight, but some say it's too late," CBC News, May 2021. <!-- f_0923 src_cbc_2021_kanawana -->
+[^18]: CBC News, April 2021. <!-- src_cbc_pandemic_camps_2021 -->
+[^19]: "Quebec summer camps face staff shortages," CBC News, May 2022. <!-- f_0859 src_cbc_camp_staffing_2022 -->
 [^20]: Oral history, Matt Aronson, who puts the departure at about April. The Association des camps du Québec was already calling Day a "former director" on 14 March 2023. <!-- f_2216 -->
 [^21]: Association des camps du Québec, 14 March 2023. <!-- f_2216 -->
-[^22]: Board of the Pip Award, Camp YMCA Kanawana.
+[^22]: Board of the Pip Award, Camp YMCA Kanawana. <!-- src_photo_pip_award_plaque_2026 -->

@@ -40,11 +40,11 @@ Taylor directed through the third session of 2023, and Slezak took over for the 
 
 [^1]: Oral history, Matt Aronson; "Beyond Camp," episode 18, Go Camp Pro. The start of Taylor's time is not certain: the camp's website still listed Nicolas Garcia as coordinator in March 2014, and by April 2015 it named Kristen Whitelaw. <!-- f_1390 src_oral_aronson src_gocamp_pro_kate -->
 [^2]: Montreal *Gazette*, 2021. <!-- src_gazette_covid_2021 -->
-[^3]: YMCAs of Québec, notice of a town hall meeting for Kanawana families, 27 January, probably 2022. <!-- f_1109 -->
+[^3]: YMCAs of Québec, notice of a town hall meeting for Kanawana families, 27 January, probably 2022. The notice does not give Slezak's title. <!-- f_1109 f_1737 src_ymca_kanawana_town_hall src_oral_aronson -->
 [^4]: *Montreal Families*, 2022. <!-- src_mtl_families_gender -->
 [^5]: "Beyond Camp," episode 18, Go Camp Pro; *CampHacker*, episode 147; *Camp Code*, episode 95. <!-- src_gocamp_pro_kate src_camphacker_147 src_campcode_95 -->
 [^6]: Oral history, Matt Aronson. <!-- f_5849 src_oral_aronson_merch_design_2026 -->
 [^7]: Staff shirts of 2022 and 2023. <!-- f_5845 f_5846 src_photo_staff_shirts_2022_2023 -->
 [^8]: Oral history, Matt Aronson. <!-- src_oral_aronson_merch_design_2026 -->
 [^9]: Oral history, Matt Aronson. <!-- src_oral_aronson -->
-[^10]: Camp YMCA Kanawana, preparation guide, 2025. The guide does not say whom the cabin is named for.
+[^10]: Camp YMCA Kanawana, preparation guide, 2025. The guide does not say whom the cabin is named for. <!-- src_kk_prep_guide_2025 -->
