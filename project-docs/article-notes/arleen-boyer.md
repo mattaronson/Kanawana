@@ -46,3 +46,7 @@ Boyer's name was originally recorded in this KB, via oral history, as "Arlene Bo
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article was spawned per the operator's 2026-07-11 revision to the C5 privacy policy (see plan file Status Update). Synthesizes already-researched facts (f_1729, f_1730, f_1731, f_1751, f_1758, f_1827), the product of the operator's own 2026-07-07 name correction plus the R13/R14 direct-fetch verification campaigns that independently confirmed it. No new web research was conducted for this spawn. -->
+
+## Review, 2026-12-25
+
+- No factual errors found. The 1995-2000 dates and the Executive Director title are oral history only, as the footnote says.

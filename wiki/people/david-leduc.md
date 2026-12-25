@@ -5,7 +5,7 @@
 
 ## Overview
 
-David Leduc, called Dave at camp, directed Kanawana in the summer of 2004. Two years earlier Leduc had been training its young leaders. Work of a wider kind came afterwards, with community groups in the Middle East and then at the head of a Canadian aid organization.
+David Leduc, called Dave at camp, directed Kanawana in the summer of 2004. Two years earlier Leduc had been training its young leaders. Afterwards Leduc worked with community groups in the Middle East, and then headed a Canadian aid organization.
 
 ## The leaders of 2002
 
@@ -39,4 +39,4 @@ For eleven years Leduc was director of operations of a McGill University program
 [^2]: "Staff 02" plaque, Kanawana dining hall. <!-- f_1707 src_flickr_kanawana_plaque_album -->
 [^3]: Oral history, Matt Aronson, the only source for the year. <!-- src_oral_aronson -->
 [^4]: David Leduc, professional profile, which does not date the job. <!-- f_1478 src_linkedin_leduc -->
-[^5]: Development and Peace, news release, 28 July 2015. The McGill program was the International Community Action Network. <!-- f_1483 src_devp_leduc_2015 -->
+[^5]: Development and Peace, news release, 28 July 2015. The McGill program was the International Community Action Network. <!-- f_1482 f_1483 src_linkedin_leduc src_devp_leduc_2015 -->

@@ -7070,9 +7070,12 @@
       ],
       "sources_cited": [
         "src_ia_kanawana_report_1979",
+        "src_ia_the_lookout_1993",
+        "src_ka_news_1980",
         "src_ymf_ka_news_1979_12_01",
         "src_ymf_ka_news_1981_02_06",
-        "src_ymf_ka_news_1981_04_21"
+        "src_ymf_ka_news_1981_04_21",
+        "src_ymf_the_green_triangle_1982_11_15_eng"
       ],
       "open_questions": 4,
       "cross_links": [
@@ -7086,7 +7089,7 @@
         "traditions/environmental-history"
       ],
       "file_id": null,
-      "word_count": 1011,
+      "word_count": 1042,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- trimmed the header's dated parenthetical, and fixed staleness: this article still described conflict c_007 as unresolved when it had actually been resolved (1979) back in Campaign 25 -- updated the Directorship section and Open Question 1 to state the resolved understanding, added a Research Notes > Revision History section. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8348,6 +8351,7 @@
         "src_ia_ymca_annual_1994",
         "src_ia_ymca_annual_1994_fr",
         "src_mcgill_daily_1989_02_20",
+        "src_ymf_annual_report_1989_202301",
         "src_ymf_sgw_ymca_annual_report_1984",
         "src_ymf_sgw_ymca_annual_report_1985",
         "src_ymf_sgw_ymca_annual_report_1995"
@@ -8370,7 +8374,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1131,
+      "word_count": 1151,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header, softened two dated bold-label markers in prose ('Resolved 2026-07-09', 'Important disambiguation (2026-07-09)') into plain encyclopedic prose since they weren't corrections requiring a Revision History move. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -9506,7 +9510,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 505,
+      "word_count": 501,
       "tags": {
         "era": [
           "1990s",
@@ -10293,10 +10297,14 @@
         "f_1867",
         "f_5378",
         "f_6298",
-        "f_5769"
+        "f_5769",
+        "f_2091",
+        "f_2290",
+        "f_5772"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
+        "src_ia_kanawana_report_1987",
         "src_ia_the_lookout_1993",
         "src_ia_ymca_annual_1990",
         "src_oral_aronson",
@@ -10320,7 +10328,7 @@
         "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 837,
+      "word_count": 859,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md AND from directors-index.md Camp Directors table (Bruce Netherwood was already a fully-documented Director 1988-1994, richer than the plan's Pip-Award-only framing suggested). Jay Netherwood folded in as a section rather than a separate stub given near-total absence of independent biographical material. Corrected a dangling source_id reference (src_concordia_p0145_12b04_finding_aid -> src_concordia_atom_12B04, also affecting f_1066) in kb/facts.json while preparing this article.",
       "tags": {
         "era": [
@@ -10707,7 +10715,7 @@
         "traditions/cit-lit-program"
       ],
       "file_id": null,
-      "word_count": 385,
+      "word_count": 380,
       "notes": "2026-07-11: Workstream C (institutional-role director) spawn, split from directors-index.md Two-Tier Era On-Site Directors table. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -10932,13 +10940,15 @@
         "f_1750",
         "f_1751",
         "f_1760",
-        "f_5719"
+        "f_5719",
+        "f_6246"
       ],
       "sources_cited": [
         "src_wayback_ymcamontreal_annualreport_2001_2002",
         "src_wayback_ymcamontreal_annualreport_2002_2003",
         "src_ymcaquebec_annualreport_2007",
-        "src_ymf_sgw_ymca_annual_report_2000_2001"
+        "src_ymf_sgw_ymca_annual_report_2000_2001",
+        "src_ymf_sgw_ymca_community_report_2013"
       ],
       "open_questions": 2,
       "cross_links": [
@@ -10952,7 +10962,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 389,
+      "word_count": 407,
       "notes": "2026-07-11: Workstream C (institutional-role director) spawn, split from directors-index.md. Set to stub given genuine thinness beyond annual-report tenure records. Follows the already-resolved conflict c_015 (documented dates over oral history, per operator directive 2026-07-07) rather than re-litigating it.",
       "tags": {
         "era": [
@@ -11692,13 +11702,18 @@
         "f_6163",
         "f_6164",
         "f_6165",
-        "f_6222"
+        "f_6222",
+        "f_0588",
+        "f_0923",
+        "f_1472",
+        "f_1510"
       ],
       "sources_cited": [
         "src_canadian_summer_job_directory_2006_2008",
+        "src_cbc_2021_kanawana",
+        "src_cbc_pandemic_camps_2021",
         "src_cbc_wong_camps_2021",
         "src_clivus_multrum_projects",
-        "src_gazette_covid_2021",
         "src_ia_ymca_montreal_fonds_collection",
         "src_mediaterre_kanawana_2009",
         "src_mtl_families_gender",
@@ -11725,6 +11740,7 @@
         "history/camperships",
         "history/centennial-1994",
         "history/coeducation-gender",
+        "history/green-camp",
         "history/kanawana-today",
         "history/timeline-overview",
         "people/arleen-boyer",
@@ -11744,7 +11760,7 @@
         "traditions/lv-games"
       ],
       "file_id": null,
-      "word_count": 1566,
+      "word_count": 1615,
       "notes": "2026-07-11: Workstream C4 spawn (4 of 4, final). Connective-narrative synthesis, no new research conducted. Ties together this session's institutional-role-director spawns into continuous narrative history. This completes Workstream C4 and the full operator-approved plan. | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -12188,7 +12204,7 @@
         "people/local-advisory-committee"
       ],
       "file_id": null,
-      "word_count": 490,
+      "word_count": 493,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -15505,21 +15521,32 @@
         "f_5780",
         "f_5788",
         "f_6157",
-        "f_6222"
+        "f_6222",
+        "f_1140",
+        "f_5763",
+        "f_5764"
       ],
       "sources_cited": [
+        "src_ia_kanawana_report_1987",
+        "src_ia_the_lookout_1993",
+        "src_ia_ymca_annual_1994",
+        "src_ymf_sgw_ymca_annual_report_1997",
+        "src_ymf_sgw_ymca_annual_report_1998",
         "src_ymf_sgw_ymca_annual_report_1998_1999",
         "src_ymf_sgw_ymca_annual_report_1999_2000",
         "src_ymf_sgw_ymca_annual_report_2000_2001",
         "src_ymf_sgw_ymca_annual_report_2001_2002",
         "src_ymf_sgw_ymca_annual_report_2002_2003",
         "src_ymf_sgw_ymca_annual_report_2002_2003_fr",
+        "src_ymf_sgw_ymca_annual_report_2003_2004",
         "src_ymf_sgw_ymca_annual_report_2004_2005",
         "src_ymf_sgw_ymca_annual_report_2006",
         "src_ymf_sgw_ymca_annual_report_2007",
         "src_ymf_sgw_ymca_annual_report_2008",
         "src_ymf_sgw_ymca_annual_report_2009",
         "src_ymf_sgw_ymca_community_report_2010",
+        "src_ymf_sgw_ymca_community_report_2012",
+        "src_ymf_sgw_ymca_community_report_2013",
         "src_ymf_sgw_ymca_community_report_2014",
         "src_ymf_sgw_ymca_community_report_2014_fr",
         "src_ymf_sgw_ymca_community_report_2016",
@@ -15531,10 +15558,11 @@
         "people/local-advisory-committee",
         "people/maureen-mcbride",
         "people/ross-seaman-fund",
+        "people/sam-lazarus",
         "traditions/cit-lit-program"
       ],
       "file_id": null,
-      "word_count": 792,
+      "word_count": 1010,
       "tags": [
         "history"
       ],
@@ -15574,16 +15602,18 @@
       ],
       "open_questions": 0,
       "cross_links": [
+        "documents/kanawana-t-shirts-and-camp-art",
         "history/camperships",
         "history/modern-era",
         "people/local-advisory-committee",
         "people/marie-pierre-lacasse",
         "people/matt-aronson",
         "site/the-kanawana-site",
+        "traditions/a-day-at-camp",
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 782,
+      "word_count": 796,
       "tags": [
         "history"
       ],
@@ -16227,7 +16257,11 @@
         "f_4946",
         "f_5772",
         "f_5779",
-        "f_5789"
+        "f_5789",
+        "f_2091",
+        "f_2093",
+        "f_4390",
+        "f_4506"
       ],
       "sources_cited": [
         "src_cache_sgw_ymca_annual_report_1990",
@@ -16241,9 +16275,13 @@
         "src_oral_aronson",
         "src_porter_sargent_guides_1983_1987",
         "src_summer_camps_and_programs_1983",
+        "src_ymf_1982_les_voyageurs_de_la_verendrye_review",
+        "src_ymf_annual_report_1989_202301",
+        "src_ymf_sgw_ymca_annual_report_1986",
         "src_ymf_sgw_ymca_annual_report_1986_fr",
         "src_ymf_sgw_ymca_annual_report_1993_fr",
-        "src_ymf_sgw_ymca_annual_report_1995"
+        "src_ymf_sgw_ymca_annual_report_1995",
+        "src_ymf_the_green_triangle_1982_11_15_eng"
       ],
       "open_questions": 0,
       "cross_links": [
@@ -16261,7 +16299,7 @@
         "traditions/acid-rain"
       ],
       "file_id": null,
-      "word_count": 1081,
+      "word_count": 1174,
       "tags": [
         "history"
       ],
@@ -18269,9 +18307,15 @@
         "f_5780",
         "f_5781",
         "f_5782",
-        "f_5787"
+        "f_5787",
+        "f_0572",
+        "f_1239",
+        "f_1508"
       ],
       "sources_cited": [
+        "src_clivus_multrum_projects",
+        "src_oral_aronson",
+        "src_telus_kanawana",
         "src_ymf_sgw_ymca_annual_report_2005_2006_fr",
         "src_ymf_sgw_ymca_annual_report_2006",
         "src_ymf_sgw_ymca_annual_report_2007",
@@ -18295,7 +18339,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 1146,
+      "word_count": 1166,
       "tags": [
         "history"
       ],

@@ -152,3 +152,10 @@ cards** because "parents are calling wondering what happened to them."
 ##### Revision History
 
 - **2026-07-09** — Conflict c_007 (Twynam's Concordia correspondence date: 1979 vs. a search-snippet-derived 1976) resolved in favour of 1979, per a full raw fetch of the 12B01 finding aid showing exactly one Twynam entry and no separate 1976 entry.
+
+## Review, 2026-12-25
+
+- Quotation fixed: the source reads "its been found hiding on top of the ski hill".
+- The Ka-News letter of 6 February 1981 mentions Dave Bennet by name, so it is not Bennet's; Twynam is the likelier writer. This answers the question under "Needs a decision".
+- Last summer probably 1981: Peter Goddard's first was 1982.
+- University pages and journal papers are not cached; those claims rest on KB facts. No source seen gives pronouns.

@@ -16,14 +16,16 @@ The junior boys' counsellors of 2003 painted the whole chain of command on their
 ![The JBC's plaque of 2003, red lettering on blue](../../assets/images/plaques/junior-boys-counsellors-2003.jpg)
 *The junior boys' counsellors of 2003, with "Camp Director Morgan" at the top of the list on the right. Copyright All rights reserved by Kanawana.*
 
-There is a canoe trip on the walls too. A board called "Seven Days in Lav" has a birchbark canoe on it, ten names, and Morgan M. Carter's among them. It has no date.[^4] [[people/david-leduc|David Leduc]] took over as director at camp in 2004.[^1]
+Carter went canoe tripping as well. "Seven Days in Lav" is an undated board about a trip in La Vérendrye, the big wildlife reserve that Kanawana calls Lav for short. It has a birchbark canoe on it and ten names, with Morgan M. Carter's at the lower right of the list.[^4]
+
+[[people/david-leduc|David Leduc]] took over as director at camp in 2004.[^1]
 
 ![The Seven Days in Lav plaque, with a small birchbark canoe and crossed paddles](../../assets/images/plaques/seven-days-in-lav.jpg)
 *"May the sun be at your face and the wind at your back." Copyright All rights reserved by Kanawana.*
 
 ## In the chair
 
-In the summer of 2002 the YMCA started up the camp's advisory council again, and Carter was one of its six members while directing the camp.[^5] Carter was not on it for the next two years. By 2011 the name was back on the list.[^6] The YMCA's reports for 2014, 2015 and 2017 all have Carter at the head of the committee, so the last of them is fourteen years after that last summer as director.[^7]
+In the summer of 2002 the YMCA started up the camp's advisory council again, and Carter was one of its six members while directing the camp.[^5] Carter was not on it for the next two years. By 2011 the name was back on the list.[^6] The YMCA's reports for 2014, 2015 and 2017 all have Carter at the head of the committee.[^7]
 
 [[people/local-advisory-committee|The Local Advisory Committee]] has the names of the others who served.
 

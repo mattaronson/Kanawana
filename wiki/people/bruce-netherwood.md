@@ -5,7 +5,7 @@
 
 ## Overview
 
-For nearly ten years a Netherwood ran Kanawana. Jay Netherwood was director from 1986 to 1989, and Jay's brother Bruce followed, from 1989 to 1994.[^1] Bruce Netherwood's last summer was the camp's hundredth. He went on to run camps for a YMCA in Massachusetts, and in 2011 Kanawana gave him its Pip Award.
+For nine summers a Netherwood ran Kanawana. Jay Netherwood was director from 1986 to 1989, and his brother Bruce followed, from 1989 to 1994.[^1] Bruce Netherwood's last summer was the camp's hundredth. He went on to run camps for a YMCA in Massachusetts, and in 2011 Kanawana gave him its Pip Award.
 
 ## Promises to keep
 
@@ -18,11 +18,11 @@ In 1984, before either of them was director, Bruce Netherwood was in charge of t
 
 Jay Netherwood wrote a cheerful report on the summer of 1987, when 566 campers came. There was a new nature room with 75 species in it, "from Jaws (our glutinous bullfrog) to Lee (our pet catfish)." There were bird feeders, and two "rambunctious junior boys" who sat "motionless for fifteen minutes watching evening grosbeaks." Of the four big days for the whole camp, one had flopped: "Sir Kay, or Arthur's Lost Knight, was slightly less than mediocre. Oh well, three out of four aren't bad."[^3]
 
-Jay Netherwood gave the credit to everybody at once:[^4]
+He gave the credit to everybody at once:[^4]
 
 > "we didn't have one or two superstars... we had eighty good people all working their best. It was definitely a summer for the campers."
 
-In those years too the [[site/council-ring|council ring]] was rebuilt, the [[traditions/horses-and-farm-animals|farm animals]] had their day, and Jay Netherwood wrote about [[traditions/acid-rain|acid rain]] on the lake. After 1989 Jay Netherwood kept an eye on Kanawana for the YMCA, as its supervisor.[^5]
+In those years too the [[site/council-ring|council ring]] was rebuilt, the [[traditions/horses-and-farm-animals|farm animals]] had their day, and Jay wrote about [[traditions/acid-rain|acid rain]] on the lake. After Bruce took over, Jay stayed on for a time as the camp's supervisor.[^5]
 
 ![T-shirt designs, 1987](../../assets/images/art/tshirt-mockup-1987.jpg)
 *Designs for the camp shirts of 1987, when Jay Netherwood was director. Copyright All rights reserved by Kanawana.*
@@ -33,7 +33,7 @@ Bruce Netherwood's own report on a season was printed in the alumni newsletter, 
 
 > "the nature room and other indoor programs remained virtually vacant, the infirmary had a surplus of cough drops and a constant shortage of sunscreen. Campers and staff alike actually stayed in the water during Lumberman-Voyageur morning dip!"
 
-The camp was more than 99 per cent full for the fifth year running, which is to say every year since he had taken over. Four counsellors in five had come back, joined by others from Vancouver, Halifax, England and Scotland. More than four hundred people had gone canoe tripping, in Papineau-Labelle and La Vérendrye. In the [[traditions/lv-games|Lumberman-Voyageur games]], the Voyageurs won by a little.[^7]
+The camp was more than 99 per cent full for the fifth year running, which is to say every year since he had taken over. Four out of five of the staff had come back, joined by others from Vancouver, Calgary, Halifax, England and Scotland. More than four hundred Kanawanians had gone canoe tripping, in Papineau-Labelle and La Vérendrye. In the [[traditions/lv-games|Lumberman-Voyageur games]], the Voyageurs won by a little.[^7]
 
 He worked with a [[people/kanawana-committee|committee of alumni]] who were getting ready for the camp's [[history/centennial-1994|hundredth birthday]]. When that summer was over, he left.
 
@@ -62,10 +62,10 @@ At the South Shore YMCA he looked after Camp Burgess and Hayward and the day cam
 
 ## Sources
 
-[^1]: YMCA of Montreal, annual reports for 1986 to 1989 and 1995. That the two were brothers is the recollection of Matt Aronson, who has Jay Netherwood starting in 1985. <!-- src_oral_aronson -->
+[^1]: YMCA of Montreal, annual reports for 1986 to 1989 and 1995. That the two were brothers is the recollection of Matt Aronson, who has Jay Netherwood starting in 1985. The 1986 report lists both Peter Goddard and Jay Netherwood as director. <!-- f_1211 f_2091 f_2290 f_5772 src_oral_aronson -->
 [^2]: "'84 CIT's" board, Camp Kanawana. <!-- f_1610 src_flickr_kanawana_plaque_album -->
-[^3]: Kamp Kanawana director's report, 1987.
-[^4]: Kamp Kanawana director's report, 1987.
+[^3]: Kamp Kanawana director's report, 1987. <!-- src_ia_kanawana_report_1987 -->
+[^4]: Kamp Kanawana director's report, 1987. <!-- src_ia_kanawana_report_1987 -->
 [^5]: YMCA of Montreal, annual report, 1990. <!-- f_1867 src_ia_ymca_annual_1990 -->
 [^6]: Bruce Netherwood, "Summer Report," *The Lookout* Vol. 1 No. 3, autumn 1993. <!-- src_ia_the_lookout_1993 -->
 [^7]: *The Lookout*, autumn 1993. <!-- src_ia_the_lookout_1993 -->

@@ -112,3 +112,8 @@ article, and the modern-era article that covers this period, are now both linked
 
 Every claim was checked against its note; the 1995–2000 tenure and Arleen Boyer as Executive Director
 still match `directors-index.md`'s Two-Tier Era table. Advanced R3-verified → E1-reviewed.
+
+## Review, 2026-12-25
+
+- Cut "The camp grew busier in Hoad's time": 92% in 1996 against 101% in 1994.
+- The 1996 "first" for outside groups is the YMCA's claim; school groups used the camp in the 1970s. Now attributed.

@@ -61,3 +61,7 @@ Carter appears again on the 2011 roster, nine years after the founding one and e
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article was spawned per the operator's 2026-07-11 revision to the C5 privacy policy (see plan file Status Update). Synthesizes already-researched facts (f_1214, f_1732, f_1733, f_1750, f_1764, f_1765). No new web research was conducted for this spawn. -->
+
+## Review, 2026-12-25
+
+- No factual errors found. Plaque readings checked against the pictures. "Lav" is now explained, and an awkward sentence about dates was cut. The reports of 2012 and 2013 list Carter as a member under Valerie Cordemans.

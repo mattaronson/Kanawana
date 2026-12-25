@@ -20,9 +20,9 @@ Six values come after it: caring, inclusion, solidarity, boldness, performance a
 
 ## A letter home, once a week
 
-Kanawana calls itself an "unplugged environment." Campers leave their phones at home, there are no computers to use, and the camp telephone is not for calling home. They write home once a week on a sheet of paper. The office then scans it and emails it to their parents, which is a fair picture of 2026.[^1]
+Kanawana calls itself an "unplugged environment." Campers leave their phones at home, there are no computers to use, and the camp telephone is not for calling home. Parents can write by post or by email, and the camp prints the emails and hands them out. Campers can post a letter back, or once a week write home on a sheet of paper that the office scans and emails to their parents.[^1]
 
-Before camp, families read through a behaviour agreement with their children. It has seven promises, and the last is the best: "Contribute with my happiness, enthusiasm and humour."
+Before camp, families read through a behaviour agreement with their children. It has seven promises, and the last is to "Contribute with my happiness, enthusiasm and humour."
 
 ## The fine print
 

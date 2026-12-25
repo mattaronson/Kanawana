@@ -85,3 +85,9 @@ description of where the camping ran. [f_5769]
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article synthesizes already-researched facts (f_0156, f_0179, f_0180, f_1068, f_1082, f_1083, f_1211, f_1212, f_1216, f_1223, f_1500, f_1535, f_1610, f_1728, f_1866, f_1867), most originating from the operator's own oral history plus archival annual-report and plaque-photo research. No new web research was conducted for this spawn. Jay Netherwood is covered within this article rather than as a separate stub, given the near-total absence of independently-documented biographical material about him beyond his confirmed tenure dates -- a standalone article would consist almost entirely of restated facts already given fuller context here. While preparing this article, one fact (f_1083) was found citing the non-existent source_id "src_concordia_p0145_12b04_finding_aid" -- a typo'd variant of the already-cached, already-verified "src_concordia_atom_12B04" record -- and has been remapped to it in kb/facts.json (along with f_1066, which cited the same broken id). No claim content was altered, only the broken source pointer. -->
+
+## Review, 2026-12-25
+
+- "Four counsellors in five" changed to four out of five staff (80% return rate); Calgary added.
+- "Kept an eye on Kanawana for the YMCA, as its supervisor" changed: the 1990 list says only "Supervisor, Kamp Kanawana".
+- Source ids added for the 1987 report. The South Shore YMCA page is not cached.

@@ -19,7 +19,7 @@ Hoad had a dog named Raku, who found a place in camp history that first summer. 
 
 ## Five years at the lake
 
-The camp grew busier in Hoad's time. In 1996 it was 92 per cent full, with campers from as far away as the Arctic, Iceland, Russia and Hungary. Fifty students from Korea came for four days of sleeping in tents and cooking over open fires, the first time Kanawana had run a program for a group from outside the summer camp.[^5] By her last year there were campers "between the ages of 3 and 60," as the YMCA put it, and two new cabins.[^6]
+In 1996 the camp was 92 per cent full, with campers from as far away as the Arctic, Iceland, Russia and Hungary. Fifty students from Korea came for four days of sleeping in tents and cooking over open fires. The YMCA called it the first time that Kanawana had offered programs to groups other than summer campers.[^5] By her last year there were campers "between the ages of 3 and 60," as the YMCA put it, and two new cabins.[^6]
 
 ![Staff board, 1997](../../assets/images/plaques/staff-1997.jpg)
 *The staff of 1997, on a slab of wood with the bark left on. Joanna Hoad's name is in the second column. Copyright All rights reserved by Kanawana.*

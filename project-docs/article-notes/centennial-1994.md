@@ -172,3 +172,10 @@ telephone at Saint-Sauveur as 1-227-2414.
 16. YMCA of Montreal annual reports for **1991**, **1992**, **1994**, **1995** and **1996** [src_cache_sgw_ymca_annual_report_1991, src_ymf_sgw_ymca_annual_report_1992, src_cache_sgw_ymca_annual_report_1994, src_ymf_sgw_ymca_annual_report_1995, src_cache_sgw_ymca_annual_report_1996], the branch committee pages, and the 1995 volume's Kamp Kanawana page for Bruce Netherwood's 1989-1994 span. The **French edition of the 1991 report** [src_ymf_sgw_ymca_annual_report_1991_fr] was read alongside and gives the same ten names under the heading *Comité du Kamp Kanawana*. Read 2026-09-08 under p_487. See [f_5771] and [f_5772].
 17. YMCA of Montreal annual reports for **1985**, **1986**, **1987**, **1988**, **1989** and **1990** [src_ymf_sgw_ymca_annual_report_1985, src_ymf_sgw_ymca_annual_report_1986, src_ymf_sgw_ymca_annual_report_1987, src_ymf_sgw_ymca_annual_report_1988, src_ymf_annual_report_1989_202301, src_cache_sgw_ymca_annual_report_1990], the *Branch Boards of Management* pages. Read 2026-09-08 under p_487. The camp is absent from the first four lists, heads its own board of ten in the fifth, and is down to four in the sixth. See [f_5779] for the 1990 contraction, confirmed against the French edition already cited above. See [f_5777].
 18. *Kamp Kanawana Director's Annual Report* for **1976**, **1977** and **1978** [src_ia_kanawana_directors_report_1976, src_ia_kanawana_report_1977, src_ia_kanawana_report_1978], their closing acknowledgements. Read 2026-09-08 under p_441. See [f_5794].
+
+## Review, 2026-12-25
+
+- The 1989 Big Cove campfires and time capsule: the annual report was written beforehand in the future tense. The article now gives them as plans. [f_1864] states them as done.
+- "Seven out of ten campers had been there before" changed to the report's 70 per cent return rate.
+- Added a footnote for the 1929 brochure ("20th season").
+- Not checkable here: the Le Devoir items (index only), the 2014 announcement (search index only), the camp history page for 2019. Neither names what took place on the day.

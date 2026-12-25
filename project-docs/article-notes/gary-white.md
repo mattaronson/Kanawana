@@ -57,3 +57,8 @@ Oral history originally recorded White's Kanawana tenure as running from 2001 to
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article synthesizes an already-documented table row in directors-index.md's "Two-Tier Era" Executive Directors table (facts f_1731, f_1749, f_1750, f_1751, f_1760), the product of the R13/R14 direct-fetch annual-report verification campaigns (2026-07-07) that resolved conflict c_015 in favour of the documented dates per the operator's standing oral-history-vs-document policy. No new web research was conducted for this spawn. Kept at "stub" status (not draft) given the genuine thinness of independent biographical material beyond the annual-report tenure records -- consistent with the plan's own characterization of White as "thinner" than the other institutional-role director candidates. -->
+
+## Review, 2026-12-25
+
+- The 2001-02 winter camp is now given as the YMCA's own "first"; "White Kanawana" was offered in December 1982.
+- White at Westmount in 2013 confirmed in the community report. White is also on the staff plaque of 2002. The reunion announcement was read only through a search index.

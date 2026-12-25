@@ -48,3 +48,7 @@ Leduc holds an undergraduate degree in International Development from Dalhousie 
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article synthesizes an already-documented table row in directors-index.md's "Two-Tier Era" On-Site Directors table (facts f_0755, f_0853, f_1478-f_1483, f_1650, f_1707, f_1733), itself the product of R4's 2026-03-15 LinkedIn deep search plus later oral-history refinement (f_1733 corrected the tenure to the single summer of 2004, superseding an earlier "late 1990s" estimate). No new web research was conducted for this spawn. -->
+
+## Review, 2026-12-25
+
+- No factual errors found. The year 2004 is oral history only. Plaque readings checked against the pictures. The profile and the Development and Peace release are not cached.
