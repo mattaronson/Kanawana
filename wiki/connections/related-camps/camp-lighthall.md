@@ -195,7 +195,7 @@ neither Lighthall nor Kanawana as institutions.
 
 ## Related Articles
 
-- [[connections/related-camps/quebec-camp-landscape|The Quebec Camping Landscape]]
+- [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]
 - [[history/girls-at-a-boys-camp|Girls at a Boys' Camp]]
 - [[documents/green-triangle|The Green Triangle]]

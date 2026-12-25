@@ -35,7 +35,8 @@ Those two roles — Westmount councillor and Kanawana alumnus — met in the spr
 ## Related Articles
 
 - [[people/sean-day|Sean Day]]
-- [[traditions/myths-and-legends|Myths and Legends of Camp Kanawana]]
+- [[traditions/chopsy|The Legend of Chopsy]]
+- [[traditions/myths-and-legends|Kanawana Myths and Legends]]
 - [[documents/green-triangle|The Green Triangle]]
 - [[traditions/camp-songs-cheers|Camp Songs and Cheers]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]

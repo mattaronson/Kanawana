@@ -84663,7 +84663,7 @@
     },
     {
       "fact_id": "f_4762",
-      "claim": "The 1989 relay campfire marking the Centenary of YMCA Camping in Canada involved Kanawana and twenty-eight other YMCA camps, each burning a campfire for one hour of a twenty-nine hour relay. That gives a count of approximately twenty-nine YMCA camps in Canada in 1989.",
+      "claim": "The 1989 relay campfire marking the Centenary of YMCA Camping in Canada involved Kanawana and twenty-eight other YMCA camps, each burning a campfire for one hour of a twenty-nine hour relay. That gives a count of approximately twenty-nine YMCA camps in Canada in 1989. [Corrected 2026-12-25: the annual report for 1989, written before the event, says each of the 29 camps would run its own 29-hour campfire, one hour for each camp, after ashes from a fire at Big Cove were sent to all of them. It was not a relay of one hour each.]",
       "category": "camping_movement",
       "entities": [
         "Camp Kanawana",

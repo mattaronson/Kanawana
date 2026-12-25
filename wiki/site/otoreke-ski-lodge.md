@@ -50,7 +50,7 @@ The lodge outlived the review. In 1967 Camp Otoreke was still running "a weekend
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[site/otoreke-between-the-wars|Otoreke Between the Wars (1910-1945)]]
 - [[site/otoreke-later-years|Otoreke's Later Years (1946-1982)]]
-- [[traditions/winter-programming|Winter Programming]]
+- [[traditions/winter-programming|Winter at Kanawana]]
 - [[people/harold-cross|Harold C. Cross]]
 
 ## Sources

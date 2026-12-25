@@ -86,6 +86,8 @@ A parallel or overlapping "Leader-in-Training" (LIT) designation is also documen
 
 ## A Quebec camp handed its CITs the accreditation standards, 1974
 
+*See also [[connections/institutional-lineage/quebec-camp-accreditation|Inspecting a Quebec Camp]].*
+
 Three years before the association set out what a CIT was owed, the director of a Quebec camp did
 something with CITs that no Kanawana record describes and that is worth setting beside anything this
 wiki says about what CIT training was for.

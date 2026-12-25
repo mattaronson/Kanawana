@@ -105,14 +105,14 @@ And some of the best things are on no list. "Creatives" are activities that coun
 - [[traditions/badges-and-honours|Badges, Cups and the Large K]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[traditions/lv-games|The L&V Games]]
-- [[traditions/winter-programming|Winter and Year-Round Programming]]
+- [[traditions/winter-programming|Winter at Kanawana]]
 - [[traditions/french-language-camping|French-Language Camping and Kanawana]]
 - [[traditions/environmental-history|Environmental Education and Stewardship]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[site/council-ring|The Council Ring]]
 - [[history/project-noosphere|Project Noosphere (1971)]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
-- [[connections/related-camps/quebec-camp-landscape|The Quebec Camping Landscape]]
+- [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
 
 ## Sources
 

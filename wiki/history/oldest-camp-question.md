@@ -32,7 +32,7 @@ Winnipeg's YMCA camped on a beach at the Lake of the Woods in 1891, found its is
 | Summers known to be missed before 2020 | 1976 to 1979 | 1918 | None |
 | Longest unbroken run | About 87 | 101 | 126 |
 
-By first season, then, Kanawana comes third. The Montreal YMCA has more or less said so itself. Its *News Bulletin* of May 1944 told members that "the first organized camp in Canada was conducted in 1889 at Chance Harbour, Nova Scotia."[^9] In 1989 it joined in the hundredth birthday of YMCA camping in Canada, which was Big Cove's birthday. Kanawana burned a campfire for one hour of a 29-hour national relay, with ashes from a fire lit at Big Cove.[^10]
+By first season, then, Kanawana comes third. The Montreal YMCA has more or less said so itself. Its *News Bulletin* of May 1944 told members that "the first organized camp in Canada was conducted in 1889 at Chance Harbour, Nova Scotia."[^9] In 1989 it joined in the hundredth birthday of YMCA camping in Canada, which was Big Cove's birthday. Ashes from a fire at Big Cove went to 29 YMCA camps, Kanawana included, and each was to burn a campfire of its own for 29 hours, one for every camp.[^10]
 
 ## The camp that kept going
 
@@ -84,7 +84,7 @@ Even the date of 1894 has not always been the camp's own answer. For much of its
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[meta/attendance-series|Attendance, 1894-2023]]
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
-- [[connections/related-camps/quebec-camp-landscape|The Quebec Camp Landscape]]
+- [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
 - [[site/kanawana-post-office|The Kanawana Post Office]]
 
 ## Sources

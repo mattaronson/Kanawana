@@ -80,7 +80,7 @@ And it set out the routing, which matters for anyone looking for Quebec material
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]] — the parent article
 - [[connections/institutional-lineage/cca-national-office|The National Office and the Federal Money, 1969-1988]] — why the record ends in 1988
 - [[connections/institutional-lineage/association-founding-dates|When the Camping Associations Were Founded]] — what the movement did not know about itself
-- [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association / Association des Camps du Québec]]
+- [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
 - [[history/kanawana-in-the-1980s|Kanawana in the 1980s]] — the Kanawana years this would fill
 
 ## Sources

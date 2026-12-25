@@ -70,6 +70,7 @@ Each entry is given as the board paints it. The right-hand column records where 
 
 ## Related Articles
 
+- [[traditions/chopsy|The Legend of Chopsy]]
 - [[traditions/traditions-and-culture|Traditions and Culture]] — the charter, the oath, and the six challenges
 - [[traditions/order-of-owens|The Order of Owens]]
 - [[people/multi-year-index|Named People Across Multiple Years]]

@@ -96,7 +96,7 @@ A postcard has survived from 3 August 1944. "Betty" wrote it, and the picture on
 - [[people/w-j-holliday|Captain William J. Holliday]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[traditions/camp-songs-cheers|Camp Songs and Cheers]]
-- [[connections/institutional-lineage/sgw-concordia-connection|The SGW-Concordia Connection]]
+- [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]
 
 ## Sources
 

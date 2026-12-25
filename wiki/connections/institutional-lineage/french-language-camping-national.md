@@ -113,7 +113,7 @@ appears to have said so.
 ## Related Articles
 
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]] — the parent article
-- [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association / Association des Camps du Québec]]
+- [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
 - [[traditions/french-language-camping|French-Language Camping at Kanawana]] — the same question at the camp's own end
 - [[connections/institutional-lineage/cca-national-office|The National Office and the Federal Money, 1969-1988]]
 - [[connections/institutional-lineage/association-founding-dates|When the Camping Associations Were Founded]]

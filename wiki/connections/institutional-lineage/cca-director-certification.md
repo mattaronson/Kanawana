@@ -78,9 +78,10 @@ One caution about the edition, which matters to anyone trying to obtain it. The 
 
 ## Related Articles
 
+- [[connections/institutional-lineage/quebec-camp-accreditation|Inspecting a Quebec Camp]]
 - [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]]
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]] — the parent article
-- [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association / Association des Camps du Québec]] — the body that actually accredited Kanawana
+- [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]] — the body that actually accredited Kanawana
 - [[connections/institutional-lineage/cca-national-office|The National Office and the Federal Money, 1969-1988]]
 - [[connections/institutional-lineage/cca-statistics|The Association's Own Statistics, and the One Camp in Ten]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]] — the people whose credentials this debate is about

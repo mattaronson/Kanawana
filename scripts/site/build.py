@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Build the reader-facing website from wiki/.
 
-Usage: python3 scripts/site/build.py <output dir> [--root <repo root>]
+Usage: python3 scripts/site/build.py <output dir> [--root <repo root>] [--drawings <folder>]
+
+--drawings: folder of torch, axe, paddle and canoe .webp files for the section pages, and arms.webp for the home page. They are kept
+out of this public repository; without the folder the site is built without them.
 
 Embargoed blocks, internal sections (Open Questions, Research Notes, Revision History), status lines
 and HTML comments never reach the output. Needs: pip install markdown pillow
@@ -131,6 +134,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("out", type=Path)
     ap.add_argument("--root", type=Path, default=HERE.parents[1])
+    ap.add_argument("--drawings", type=Path)
     a = ap.parse_args()
     (a.out / "img").mkdir(parents=True, exist_ok=True)
     s = Site(a.root.resolve(), a.out)
@@ -139,7 +143,10 @@ def main():
     for v in lead_photos.values():
         v["src"], v["w"], v["h"] = s.image("assets/" + v.pop("file"), a.root, v.pop("crop"))
     (a.out / "articles.json").write_text("[\n" + ",\n".join(json.dumps(x, ensure_ascii=False) for x in arts) + "\n]\n")
-    (a.out / "site.json").write_text("[" + json.dumps(dict(cats=CATS, photos=lead_photos), ensure_ascii=False) + "]\n")
+    drawings = sorted(a.drawings.glob("*.webp")) if a.drawings else []
+    for f in [*sorted((HERE / "art").glob("*.webp")), *drawings]:
+        shutil.copy(f, a.out / "img" / f.name)
+    (a.out / "site.json").write_text("[" + json.dumps(dict(cats=CATS, photos=lead_photos, drawings=[f.stem for f in drawings]), ensure_ascii=False) + "]\n")
     shutil.copy(HERE / "index.html", a.out / "index.html")
     leaks = [x["id"] for x in arts if re.search(rf"<!--|\b{IDS}\b", x["html"] + x["sources"])]
     print(f"{len(arts)} articles, {len(s.images)} pictures, {len(s.missing)} missing pictures {s.missing[:5]}")

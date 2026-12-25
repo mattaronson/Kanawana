@@ -58,7 +58,7 @@ The booklet also says a little about the winners' studies and their lives away f
 
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[history/camperships|Camperships: Helping Families Pay for Camp]]
-- [[connections/institutional-lineage/sgw-concordia-connection|The SGW-Concordia Connection]]
+- [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]
 - [[traditions/pip-alumni-award|The PIP Alumni Award]]
 
 ## Sources

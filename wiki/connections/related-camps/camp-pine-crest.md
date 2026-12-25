@@ -58,7 +58,7 @@ Yard is also described as "**by far the most prolific writer for the CANADIAN CA
 ## Related Articles
 
 - [[traditions/lv-games|The L&V Games]]
-- [[connections/related-camps/quebec-camp-landscape|The Quebec Camping Landscape]]
+- [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 

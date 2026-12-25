@@ -79,7 +79,7 @@ The Games now last three days instead of a week.[^16] The axe and the paddle are
 - [[site/council-ring|The Council Ring]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[connections/related-camps/camp-pine-crest|Camp Pine Crest]]
-- [[connections/related-camps/points-of-contact|Points of Contact with Other Camps]]
+- [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and Other Camps]]
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
 
 ## Sources

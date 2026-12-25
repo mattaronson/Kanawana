@@ -70,7 +70,7 @@ In 1909, Camp Jubilee (the YMCA's original camp at Lake Saint-Joseph) was rename
 
 ## "Oolahwan"
 
-The name of Camp Oolahwan (the YWCA camp at Lac des Seize Iles) may derive from the Lakota word *olówaŋ* meaning "song" or "to sing," though Lakota is not an indigenous language of the Laurentian region.^6
+The name of Camp Oolahwan (the YWCA camp on Lake Walfred, near Sainte-Marguerite) may derive from the Lakota word *olówaŋ* meaning "song" or "to sing," though Lakota is not an indigenous language of the Laurentian region.^6
 
 ## The Renaming Question, and What Other Camps Have Done
 
@@ -149,7 +149,7 @@ destination named once, with the identification flagged as probable. [f_5806]
 
 ## Related Articles
 
-- [[traditions/myths-and-legends|Myths and Legends of Camp Kanawana]]
+- [[traditions/myths-and-legends|Kanawana Myths and Legends]]
 - [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" in Canadian Camping, and Where Kanawana's Came From]] — the programming, its origins and the movement's argument with itself
 - [[site/council-ring|The Council Ring]]
 - [[site/camp-otoreke|Camp Otoreke]]

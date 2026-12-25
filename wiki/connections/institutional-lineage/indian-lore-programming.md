@@ -11,7 +11,7 @@ about itself** — because Kanawana itself said almost nothing. A systematic swe
 document in this project returns no statement by anyone at the camp about its Indigenous-themed
 programming, in any decade.
 
-So the material here is largely *not* about Kanawana. It is about Mary S. Edgar learning the practice
+So the material here is largely *not* about Kanawana. It is about [[connections/institutional-lineage/mary-edgar|Mary S. Edgar]] learning the practice
 at an American training school and carrying it into a Montreal camp; about Ernest Thompson Seton
 assembling a rite out of Lakota address, an Omaha song and a Longfellow poem and publishing it; about
 a Montreal YMCA evening class in 1932 in which "Indian Lore" sat between leathercraft and whittling;
@@ -214,7 +214,8 @@ That is where the movement's internal argument stood in 1987. Kanawana's own scr
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
 - [[connections/institutional-lineage/taylor-statten|Taylor Statten]]
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]] — Mary S. Edgar's camp, and the route the practice travelled
-- [[traditions/myths-and-legends|Myths and Legends]]
+- [[connections/institutional-lineage/camp-storytelling|How Camps Make Their Legends]]
+- [[traditions/myths-and-legends|Kanawana Myths and Legends]]
 
 ## Sources
 

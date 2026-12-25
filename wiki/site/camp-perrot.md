@@ -90,7 +90,7 @@ By the next summer the day campers had moved in. [[site/camp-perrot-later-years|
 - [[people/rh-hanagan|R. H. Hanagan]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
-- [[connections/related-camps/quebec-camp-landscape|The Quebec Camp Landscape]]
+- [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
 - [[connections/institutional-lineage/ymca-quebec-history|The YMCA of Montreal]]
 
 ## Sources

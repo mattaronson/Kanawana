@@ -100,6 +100,8 @@ It is worth recording here for two reasons. It is a dated fact about Camp Ouarea
 
 ## Related Articles
 
+- [[connections/institutional-lineage/mary-edgar|Mary S. Edgar]]
+- [[connections/institutional-lineage/quebec-camp-accreditation|Inspecting a Quebec Camp]]
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
 - [[connections/related-camps/camp-weredale|Camp Weredale]]
