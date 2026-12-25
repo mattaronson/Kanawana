@@ -28,6 +28,9 @@ import io
 import os
 import re
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from article_text import classic  # noqa: E402
 import glob
 import collections
 
@@ -42,7 +45,7 @@ COMMENT = re.compile(r'(?s)<!--.*?-->')
 
 def check(rel):
     out = []
-    text = io.open(os.path.join(ROOT, rel), encoding='utf-8').read()
+    text = classic(io.open(os.path.join(ROOT, rel), encoding='utf-8').read())
     m = HEAD.search(text)
     if not m:
         return out

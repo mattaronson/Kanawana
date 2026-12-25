@@ -100,6 +100,8 @@ import os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 WIKI = os.path.join(ROOT, 'wiki')
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from article_text import classic  # noqa: E402
 arts = json.load(open(os.path.join(ROOT, 'wiki/articles.json')))['articles']
 sources = json.load(open(os.path.join(ROOT, 'sources/sources.json')))['sources']
 SRC_IDS = set(s['source_id'] for s in sources)
@@ -134,7 +136,7 @@ for a in sorted(DRAFTS, key=lambda x: x['article_id']):
     if not os.path.exists(path):
         report[a['article_id']] = ['MISSING FILE: ' + path]
         continue
-    text = open(path, encoding='utf-8').read()
+    text = classic(open(path, encoding='utf-8').read())
 
     parts = re.split(r'^## Sources\s*$', text, flags=re.M)
     body = parts[0]
@@ -230,7 +232,7 @@ for a in arts:
     p = article_path(a)
     if not os.path.exists(p):
         continue
-    tx = open(p, encoding='utf-8').read()
+    tx = classic(open(p, encoding='utf-8').read())
     pp = re.split(r'^## Sources\s*$', tx, flags=re.M)
     if len(pp) < 2:
         continue
@@ -402,7 +404,7 @@ for f in facts:
 
 all_wiki_text = ''
 for p in files.values():
-    all_wiki_text += open(p, encoding='utf-8').read()
+    all_wiki_text += classic(open(p, encoding='utf-8').read())
 named_in_wiki = set(s['source_id'] for s in sources if s['source_id'] in all_wiki_text)
 
 # --- H: read receipts -------------------------------------------------------

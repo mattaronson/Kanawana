@@ -38,6 +38,9 @@ import json, re, io, os, sys, unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 def path(*p): return os.path.join(ROOT, *p)
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from article_text import classic  # noqa: E402
+
 FACTS = {f['fact_id']: f for f in
          json.load(io.open(path('kb', 'facts.json'), encoding='utf-8'))['facts']}
 
@@ -133,7 +136,7 @@ def sentence_around(text, pos):
     return block[a:b]
 
 def check(rel):
-    text = io.open(path(rel), encoding='utf-8').read()
+    text = classic(io.open(path(rel), encoding='utf-8').read(), inline_facts=True)
     lines = text.split('\n')
     out = []
     for m in CITE.finditer(text):

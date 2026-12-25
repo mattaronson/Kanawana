@@ -5,6 +5,23 @@
 An article is for a reader who knows nothing about how it was researched. Working notes go to
 `project-docs/article-notes/<article_id>.md`. Nothing is thrown away.
 
+**Style set by the operator, 2026-12-24 and 25** (this overrides anything below that disagrees):
+
+- **200 to 2,500 words.** When an article covers several subjects, split it, and leave a short summary
+  with a link where the subject was. Follow `project-docs/spinout-rule.md`.
+- **Tell the story**, warmly and plainly, for former campers. Keep the telling details and good quotations.
+  Move meeting counts, committee rosters and minor figures to the notes file. Invent nothing for colour.
+- **Numbered footnotes.** Write `[^label]` in the text and `[^label]: Citation. <!-- f_1234 src_name -->`
+  under Sources, then run `python3 scripts/wiki/number_footnotes.py <path>`. Readers see a plain
+  citation; the ids in the comment are what the checks read. A footnote with a fact id still has to
+  follow a sentence that shares a name, year or number with the fact.
+- **Doubt goes in a footnote** unless it matters to the story.
+- **Pictures.** When the text mentions something we hold a picture of (people, ribbons, plaques, maps),
+  put it beside the text. Now and then show a page of a report or letter. Look at each picture first,
+  check its date and rights in `assets/images/credits.json`, and check any names against embargoed facts.
+- **Keep the longer text.** Copy the article as it stood into its notes file as "Longer version", minus
+  embargoed blocks, and check with `scripts/wiki/cleanup_compare.py <path> <ref> <split-off articles>`.
+
 ## Stays in the article
 - Every supported statement about the subject, with its quotations, figures, dates and citations
   (`[f_NNNN]`, `^label`, `[src_...]` in Sources), and images.

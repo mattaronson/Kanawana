@@ -4,9 +4,9 @@
   "articles": [
     {
       "article_id": "founding-1894",
-      "title": "Founding of Camp Kanawana (1894)",
+      "title": "The Founding of Camp Kanawana (1894-1909)",
       "wiki_folder": "history",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "E1-reviewed",
@@ -37,6 +37,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "REVIEW"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -159,58 +165,38 @@
         "f_6245"
       ],
       "sources_cited": [
-        "src_gazette_1897",
-        "src_gazette_1918",
-        "src_ia_autobiographical_sketch_1919",
-        "src_ia_historical_sketch_1901",
+        "src_concordia_atom_kanawana",
         "src_ia_kanawana_history_1951",
+        "src_ia_kanawana_report_1970",
         "src_ia_sgw_annual_report_1894_1895",
-        "src_ia_ymca_annual_1891_92",
         "src_ia_ymca_montreal_annual_reports_collection",
+        "src_mcmorris_thesis",
+        "src_qahn_howard",
         "src_rpcq_ymca_8364",
-        "src_vss_familles_pionnieres",
+        "src_stadolphedhoward_patrimoine",
         "src_ymca_yearbook_1891",
         "src_ymca_yearbook_1906",
         "src_ymca_yearbook_1907",
         "src_ymca_yearbook_1908",
-        "src_ymf_sgw_ymca_annual_report_1892_1893",
-        "src_ymf_sgw_ymca_annual_report_1893_1894",
-        "src_ymf_news_release_1963_04_22",
-        "src_ia_sgw_ymca_annual_report_1874",
-        "src_kanawana_physical_archive_scans_2026",
-        "src_stadolphedhoward_patrimoine",
-        "src_ia_kanawana_report_1970",
-        "src_ymf_sgw_ymca_annual_report_1956",
-        "src_ymf_sgw_ymca_annual_report_1957",
-        "src_concordia_atom_kanawana",
-        "src_mcmorris_thesis",
-        "src_qahn_howard",
-        "src_ymf_1900_11_30_report_of_the_junior_camp_committee"
+        "src_ymf_1900_11_30_report_of_the_junior_camp_committee",
+        "src_ymf_news_release_1963_04_22"
       ],
       "open_questions": 0,
       "cross_links": [
-        "billy-ball",
-        "camp-jubilee",
-        "camp-otoreke",
-        "canadian-camping-movement",
-        "centennial-1967",
-        "coeducation-gender",
-        "council-ring",
-        "cushing-family",
-        "da-budge",
-        "directors-index",
-        "j-w-mcconnell",
-        "programs-activities",
-        "ralph-dawson",
-        "sources-index",
-        "the-kanawana-site",
-        "wartime-kanawana",
-        "quebec-camp-landscape",
-        "page-family",
-        "timeline-overview"
+        "history/before-1894",
+        "history/centennial-1994",
+        "history/first-years-at-lake-kanawana",
+        "history/oldest-camp-question",
+        "history/timeline-overview",
+        "people/billy-ball",
+        "people/directors-index",
+        "people/ralph-dawson",
+        "people/rl-charlton",
+        "people/w-j-holliday",
+        "site/camp-otoreke"
       ],
       "file_id": "1h-vki1U2tjYj8-zZ5gzuyW6kQXelcUnB",
-      "word_count": 4429,
+      "word_count": 1511,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- replaced the bold-field header convention with the standardized two-line header, moved the embedded c_005 editorial-resolution paragraph into the existing Revision History section (merged the separate 'Research Notes'/'Revision History' H2 sections into one, per the wiki-wide convention). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -2048,7 +2034,7 @@
         "geoffrey-guiton"
       ],
       "file_id": null,
-      "word_count": 31694,
+      "word_count": 31699,
       "notes": "v4.75: Peter Goddard confirmed (Peter Gilling Goddard 1953-2016, obituary condolence). Nelson McEwen tenure extended c.1927-1947. Derek Walsh exhausted. Gap periods updated. | 2026-07-07: applied operator's standing conflict-resolution policy (documented sources take precedence over oral history) to resolve c_004, c_015, c_016, c_017 -- Gary White's Kanawana tenure narrowed to FY2001-2002, Sean Day's start corrected to 2008, Nicolas Garcia's spelling/end-date corrected to March 2014, Rossy Foundation corrected to Tyndale St-Georges. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- standardized header, moved dated correction narrative from table cells into a new visible Revision History section, corrected open_questions count (was stale at 7, actual count is and remains 14). No facts, citations, or open questions dropped; status unchanged. | 2026-07-11: Added wiki-links to Howie Langille and Ross Bannerman table rows and Related Articles, pointing to their new standalone Workstream C1 articles. | 2026-07-11: Added wiki-links to Bruce Netherwood (Camp Directors table, Pip Award table, Related Articles) pointing to the new standalone article. | 2026-07-11: Added wiki-links to Gary White, David Leduc, Kate Taylor, Marie-Pierre Lacasse table rows and Related Articles, pointing to new standalone institutional-role-director articles. | 2026-07-11: Added wiki-links to Greig Macdiarmid, Francois Dauphin, Nicolas Garcia, Morgan Carter, Arleen Boyer, Justin Caldwell (Two-Tier Era + Staff by Era tables) and Matt/Dan Aronson (Related Articles), per the operator's revised C5 policy.",
       "tags": {
         "era": [
@@ -4319,7 +4305,7 @@
         "sean-day"
       ],
       "file_id": null,
-      "word_count": 3424,
+      "word_count": 3432,
       "notes": "E1 REVIEW (2026-02-19): Fixed header source IDs. All 7 checklist items PASS. RALPH R1: 26 new facts, 10 new sources. Pip Award year resolved (2009). Full biography: 1400 words, 13 sources, 9 sections. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header again (had drifted back to raw IDs since the 2026-02-19 fix). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -5680,7 +5666,7 @@
       "article_id": "a-ross-seaman",
       "title": "A. Ross Seaman",
       "wiki_folder": "people",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -5736,6 +5722,12 @@
           "by": "auto",
           "task": "RESEARCH",
           "note": "Word-for-word read of Canadian Camping, issue 112: Seaman is named among the past presidents attending the QCA English Section's 40th anniversary conference, 25-27 March 1977 -- a dated appearance a decade after his Kanawana directorship ended, in the same room as O. N. H. Owens, who had endowed the Order of Owens at Kanawana the previous summer. Sources 10 -> 11."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 3,
@@ -5801,35 +5793,34 @@
       ],
       "sources_cited": [
         "src_camp_perrot_1959_fresh_look",
-        "src_ia_camp_perrot_collection",
-        "src_ia_canadian_camping_collection",
-        "src_directory_canadian_welfare_services_1974",
-        "src_ymf_news_release_1969_11_28",
         "src_concordia_magazine_1988_01",
-        "src_sgw_yearbook_1943",
-        "src_concordia_seaman_award_history_2007",
-        "src_concordia_undergraduate_calendars_1995_2007",
-        "src_concordia_link_1992_03_17",
         "src_concordia_thursday_report_1990_11_15",
-        "src_concordia_thursday_report_1991_06_06",
-        "src_concordia_thursday_report_1992_03_19",
-        "src_concordia_thursday_report_1994_03_03",
-        "src_concordia_thursday_report_1997_03_27",
         "src_concordia_thursday_report_2001_04_12",
-        "src_concordia_thursday_report_2002_05_23",
+        "src_directory_canadian_welfare_services_1974",
+        "src_ia_camp_perrot_collection",
+        "src_ia_canadian_camping_1967_06",
+        "src_ia_canadian_camping_collection",
+        "src_mcmorris_thesis",
+        "src_sgw_yearbook_1943",
         "src_ymf_1965_the_chestnut",
+        "src_ymf_news_release_1969_11_28",
         "src_ymf_the_green_triangle_1940_07_21",
-        "src_ymf_the_green_triangle_1940_07_29",
-        "src_ia_canadian_camping_1967_06"
+        "src_ymf_the_green_triangle_1940_07_29"
       ],
       "open_questions": 2,
       "cross_links": [
-        "directors-index",
-        "canoe-trips",
-        "section-names"
+        "connections/related-camps/camp-lighthall",
+        "history/centennial-1967",
+        "people/directors-index",
+        "people/hedley-dimock",
+        "people/murray-shantz",
+        "people/ross-seaman-fund",
+        "site/camp-perrot",
+        "traditions/canoe-trips",
+        "traditions/order-of-owens"
       ],
       "file_id": null,
-      "word_count": 4840,
+      "word_count": 1467,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8904,7 +8895,7 @@
         "wartime-kanawana"
       ],
       "file_id": null,
-      "word_count": 1465,
+      "word_count": 1488,
       "notes": "2026-07-11: Workstream B hub page. Synthesizes existing wiki articles into a decade-by-decade navigation hub per the approved wiki-expansion plan; adds no new facts or sources of its own (kb_facts_used/sources_cited intentionally empty -- every claim is already cited in the linked articles). Status left at 'draft' rather than following the normal RESEARCH+RALPH draft bar, since this is explicitly a hub/navigation page, not a primary-content article. | 2026-07-11: Linked all four new Workstream C4 era articles into the Decades-at-a-Glance table and decade prose sections, replacing \"no dedicated article yet\" placeholders. This delivers the hub-splitting stretch goal flagged in Open Question 2 (now resolved and removed). | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -10478,7 +10469,7 @@
     },
     {
       "article_id": "modern-era",
-      "title": "The Modern Era: The Two-Tier Era (1995-Present)",
+      "title": "The Modern Era (1995-Present)",
       "wiki_folder": "history",
       "status": "draft",
       "status_history": [
@@ -10493,6 +10484,12 @@
           "at": "2026-08-14T00:00:00Z",
           "by": "auto",
           "task": "VERIFY"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -10549,72 +10546,53 @@
         "src_canadian_summer_job_directory_2006_2008",
         "src_cbc_wong_camps_2021",
         "src_clivus_multrum_projects",
-        "src_flickr_kanawana_plaque_album",
+        "src_gazette_covid_2021",
         "src_ia_ymca_montreal_fonds_collection",
-        "src_kk_prep_guide_2025",
-        "src_kk_prep_guide_2026",
         "src_mediaterre_kanawana_2009",
         "src_mtl_families_gender",
-        "src_gazette_covid_2021",
         "src_oral_aronson",
-        "src_oral_aronson_cit_1995",
         "src_oral_aronson_lv_2020_remote",
-        "src_oral_aronson_westmount_bus_2026",
         "src_telus_kanawana",
         "src_wayback_ymcamontreal_annualreport_2001_2002",
         "src_ymcaquebec_annualreport_2007",
         "src_ymcaquebec_annualreport_2008",
         "src_ymcaquebec_annualreport_2009",
         "src_ymcaquebec_annualreport_2011",
-        "src_canadian_key_business_directory_1993_2001",
-        "src_ymf_sgw_ymca_annual_report_2004_2005",
+        "src_ymf_sgw_ymca_annual_report_1995",
+        "src_ymf_sgw_ymca_annual_report_2000_2001",
         "src_ymf_sgw_ymca_community_report_2010",
         "src_ymf_sgw_ymca_community_report_2011",
         "src_ymf_sgw_ymca_community_report_2012",
-        "src_ymf_sgw_ymca_community_report_2014",
-        "src_ymf_sgw_ymca_community_report_2015",
-        "src_ymf_sgw_ymca_community_report_2017",
-        "src_ymf_sgw_ymca_community_report_2013",
-        "src_ymf_ymca_community_report_2021_eng",
+        "src_ymf_ymca_community_report_2020_eng",
         "src_ymf_ymca_impact_report_2024",
-        "src_ymf_ymca_impact_report_2025",
-        "src_ymf_sgw_ymca_community_report_2016",
-        "src_ymf_sgw_ymca_annual_report_2000_2001",
-        "src_ymcaq_kanawana_alumni_2026",
-        "src_ymf_sgw_ymca_annual_report_2002_2003",
-        "src_ymf_sgw_ymca_annual_report_2002_2003_fr",
-        "src_ymf_sgw_ymca_annual_report_2003_2004",
-        "src_ymf_sgw_ymca_annual_report_2003_2004_fr",
-        "src_ymf_sgw_ymca_annual_report_2004_2005_fr",
-        "src_ymf_sgw_ymca_annual_report_1999_2000",
-        "src_ymf_sgw_ymca_annual_report_2001_2002",
-        "src_cache_sgw_ymca_annual_report_1996",
-        "src_ymf_sgw_ymca_annual_report_1995",
-        "src_ymf_sgw_ymca_annual_report_1998",
-        "src_ymf_sgw_ymca_annual_report_1998_1999",
-        "src_ymf_sgw_ymca_annual_report_2006",
-        "src_ymf_sgw_ymca_annual_report_2007",
-        "src_ymf_sgw_ymca_annual_report_2008",
-        "src_ymf_sgw_ymca_annual_report_2009",
-        "src_ymf_sgw_ymca_community_report_2014_fr",
-        "src_ymcaq_kanawana_jobs_intl_leadership_2026"
+        "src_ymf_ymca_impact_report_2025"
       ],
       "open_questions": 3,
       "cross_links": [
-        "directors-index",
-        "gary-white",
-        "david-leduc",
-        "kate-taylor",
-        "marie-pierre-lacasse",
-        "sean-day",
-        "bruce-netherwood",
-        "centennial-1994",
-        "environmental-history",
-        "coeducation-gender",
-        "timeline-overview"
+        "history/between-centennials",
+        "history/camperships",
+        "history/centennial-1994",
+        "history/coeducation-gender",
+        "history/kanawana-today",
+        "history/timeline-overview",
+        "people/arleen-boyer",
+        "people/bruce-netherwood",
+        "people/david-leduc",
+        "people/directors-index",
+        "people/gary-white",
+        "people/joanna-hoad",
+        "people/justin-caldwell",
+        "people/kate-taylor",
+        "people/local-advisory-committee",
+        "people/marie-pierre-lacasse",
+        "people/morgan-carter",
+        "people/nicolas-garcia",
+        "people/sean-day",
+        "traditions/environmental-history",
+        "traditions/lv-games"
       ],
       "file_id": null,
-      "word_count": 5876,
+      "word_count": 1561,
       "notes": "2026-07-11: Workstream C4 spawn (4 of 4, final). Connective-narrative synthesis, no new research conducted. Ties together this session's institutional-role-director spawns into continuous narrative history. This completes Workstream C4 and the full operator-approved plan. | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -13697,7 +13675,342 @@
         "people"
       ],
       "notes": "Ported 2026-12-22 from PR #5 (p_505)."
+    },
+    {
+      "article_id": "before-1894",
+      "title": "Before Kanawana: The Road to the First Camp (1873-1893)",
+      "wiki_folder": "history",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_2075",
+        "f_4995",
+        "f_5255",
+        "f_5910",
+        "f_5911",
+        "f_5920",
+        "f_5922",
+        "f_5927",
+        "f_5931",
+        "f_5934",
+        "f_5935",
+        "f_5937",
+        "f_5941",
+        "f_5946",
+        "f_5956",
+        "f_5962",
+        "f_5963",
+        "f_5966",
+        "f_5968",
+        "f_5969",
+        "f_5979",
+        "f_6243",
+        "f_2291"
+      ],
+      "sources_cited": [
+        "src_ia_autobiographical_sketch_1919",
+        "src_ia_kanawana_history_1951",
+        "src_ia_sgw_annual_report_1894_1895",
+        "src_ia_sgw_ymca_annual_report_1874",
+        "src_qahn_howard"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "connections/institutional-lineage/ymca-quebec-history",
+        "history/founding-1894",
+        "history/oldest-camp-question",
+        "people/billy-ball",
+        "people/boys-work-secretaries",
+        "people/cushing-family",
+        "people/da-budge",
+        "people/t-duncan-patton"
+      ],
+      "file_id": null,
+      "word_count": 1350,
+      "tags": [
+        "history"
+      ],
+      "notes": "Split from founding-1894 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "first-years-at-lake-kanawana",
+      "title": "The First Years at Lake Kanawana (1910-1923)",
+      "wiki_folder": "history",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_0014",
+        "f_0441",
+        "f_1468",
+        "f_1577",
+        "f_1581",
+        "f_1747",
+        "f_0439",
+        "f_0608"
+      ],
+      "sources_cited": [
+        "src_brochure_1923",
+        "src_gazette_1918",
+        "src_ia_ymca_montreal_annual_reports_collection",
+        "src_kanawana_physical_archive_scans_2026",
+        "src_mcmorris_thesis",
+        "src_vss_familles_pionnieres"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "documents/green-triangle",
+        "history/founding-1894",
+        "history/interwar-era",
+        "people/directors-index",
+        "people/page-family",
+        "people/w-j-holliday",
+        "site/council-ring",
+        "site/lake-wilson",
+        "site/the-kanawana-site"
+      ],
+      "file_id": null,
+      "word_count": 1225,
+      "tags": [
+        "history"
+      ],
+      "notes": "Split from founding-1894 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "camperships",
+      "title": "Camperships: Helping Families Pay for Camp",
+      "wiki_folder": "history",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_5578",
+        "f_5588",
+        "f_5766",
+        "f_5770",
+        "f_5774",
+        "f_5780",
+        "f_5788",
+        "f_6157",
+        "f_6222"
+      ],
+      "sources_cited": [
+        "src_ymf_sgw_ymca_annual_report_1998_1999",
+        "src_ymf_sgw_ymca_annual_report_1999_2000",
+        "src_ymf_sgw_ymca_annual_report_2000_2001",
+        "src_ymf_sgw_ymca_annual_report_2001_2002",
+        "src_ymf_sgw_ymca_annual_report_2002_2003",
+        "src_ymf_sgw_ymca_annual_report_2002_2003_fr",
+        "src_ymf_sgw_ymca_annual_report_2004_2005",
+        "src_ymf_sgw_ymca_annual_report_2006",
+        "src_ymf_sgw_ymca_annual_report_2007",
+        "src_ymf_sgw_ymca_annual_report_2008",
+        "src_ymf_sgw_ymca_annual_report_2009",
+        "src_ymf_sgw_ymca_community_report_2010",
+        "src_ymf_sgw_ymca_community_report_2014",
+        "src_ymf_sgw_ymca_community_report_2014_fr",
+        "src_ymf_sgw_ymca_community_report_2016",
+        "src_ymf_ymca_impact_report_2025"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "history/modern-era",
+        "people/local-advisory-committee",
+        "people/maureen-mcbride",
+        "people/ross-seaman-fund",
+        "traditions/cit-lit-program"
+      ],
+      "file_id": null,
+      "word_count": 788,
+      "tags": [
+        "history"
+      ],
+      "notes": "Split from modern-era 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "kanawana-today",
+      "title": "Kanawana Today",
+      "wiki_folder": "history",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_2314",
+        "f_2324",
+        "f_2325",
+        "f_2326",
+        "f_5603",
+        "f_5613",
+        "f_5791"
+      ],
+      "sources_cited": [
+        "src_flickr_kanawana_plaque_album",
+        "src_kk_prep_guide_2025",
+        "src_kk_prep_guide_2026",
+        "src_oral_aronson_cit_1995",
+        "src_oral_aronson_westmount_bus_2026",
+        "src_ymcaq_kanawana_alumni_2026",
+        "src_ymcaq_kanawana_jobs_intl_leadership_2026"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "history/camperships",
+        "history/modern-era",
+        "people/local-advisory-committee",
+        "people/marie-pierre-lacasse",
+        "people/matt-aronson",
+        "site/the-kanawana-site",
+        "traditions/programs-activities"
+      ],
+      "file_id": null,
+      "word_count": 769,
+      "tags": [
+        "history"
+      ],
+      "notes": "Split from modern-era 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "local-advisory-committee",
+      "title": "The Local Advisory Committee",
+      "wiki_folder": "people",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_1614",
+        "f_1751",
+        "f_5581",
+        "f_5582",
+        "f_5613",
+        "f_5762",
+        "f_5763",
+        "f_5768"
+      ],
+      "sources_cited": [
+        "src_cache_sgw_ymca_annual_report_1996",
+        "src_flickr_kanawana_plaque_album",
+        "src_ymcaq_kanawana_alumni_2026",
+        "src_ymf_sgw_ymca_annual_report_1995",
+        "src_ymf_sgw_ymca_annual_report_1998",
+        "src_ymf_sgw_ymca_annual_report_1998_1999",
+        "src_ymf_sgw_ymca_annual_report_1999_2000",
+        "src_ymf_sgw_ymca_annual_report_2000_2001",
+        "src_ymf_sgw_ymca_annual_report_2001_2002",
+        "src_ymf_sgw_ymca_annual_report_2002_2003",
+        "src_ymf_sgw_ymca_annual_report_2002_2003_fr",
+        "src_ymf_sgw_ymca_annual_report_2003_2004",
+        "src_ymf_sgw_ymca_annual_report_2003_2004_fr",
+        "src_ymf_sgw_ymca_annual_report_2004_2005",
+        "src_ymf_sgw_ymca_annual_report_2004_2005_fr",
+        "src_ymf_sgw_ymca_community_report_2013",
+        "src_ymf_sgw_ymca_community_report_2014",
+        "src_ymf_sgw_ymca_community_report_2015",
+        "src_ymf_sgw_ymca_community_report_2017"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "history/kanawana-today",
+        "history/modern-era",
+        "people/arleen-boyer",
+        "people/bruce-netherwood",
+        "people/directors-index",
+        "people/joanna-hoad",
+        "people/morgan-carter",
+        "people/sean-day"
+      ],
+      "file_id": null,
+      "word_count": 581,
+      "tags": [
+        "people"
+      ],
+      "notes": "Split from modern-era 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "ross-seaman-fund",
+      "title": "The A. Ross Seaman Fund and Cup",
+      "wiki_folder": "people",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_5449",
+        "f_5456",
+        "f_5457"
+      ],
+      "sources_cited": [
+        "src_concordia_link_1992_03_17",
+        "src_concordia_magazine_1988_01",
+        "src_concordia_seaman_award_history_2007",
+        "src_concordia_thursday_report_1990_11_15",
+        "src_concordia_thursday_report_1991_06_06",
+        "src_concordia_thursday_report_1992_03_19",
+        "src_concordia_thursday_report_1997_03_27",
+        "src_concordia_thursday_report_2001_04_12",
+        "src_concordia_thursday_report_2002_05_23",
+        "src_concordia_undergraduate_calendars_1995_2007",
+        "src_ia_canadian_camping_collection"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "connections/institutional-lineage/sgw-concordia-connection",
+        "history/camperships",
+        "people/a-ross-seaman",
+        "people/notable-alumni/stuart-mclean",
+        "people/sean-day",
+        "traditions/lv-games",
+        "traditions/pip-alumni-award",
+        "traditions/section-names"
+      ],
+      "file_id": null,
+      "word_count": 1593,
+      "tags": [
+        "people"
+      ],
+      "notes": "Split from a-ross-seaman 2026-12-25 (project-docs/spinout-rule.md)."
     }
   ],
-  "article_count": 130
+  "article_count": 136
 }

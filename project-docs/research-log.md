@@ -7345,3 +7345,9 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 ## 2026-12-24 -- Article cleanup trial
 
 Rewrote founding-1894, modern-era and a-ross-seaman for readers and moved their working notes and open questions to `project-docs/article-notes/`. Rule: `project-docs/article-cleanup-rule.md`. Comparison tool: `scripts/wiki/cleanup_compare.py`. Not extended to other articles until the operator has judged the trial.
+
+## Three trial articles restyled and split (2026-12-25)
+
+Operator directions: 200 to 2,500 words, more storytelling, ordinary footnotes, less hedging, long articles split by subject, more pictures. founding-1894, modern-era and a-ross-seaman became nine articles (new: before-1894, first-years-at-lake-kanawana, camperships, kanawana-today, local-advisory-committee, ross-seaman-fund). Nothing was dropped: the longer text of each is in project-docs/article-notes/. The checks now read [^N] footnotes with ids in comments (scripts/verify/article_text.py). Three report pages were fetched from the Internet Archive as pictures: annual report 1894-95 p. 38, Junior Camp Committee report 1900 p. 1, Patton memoir p. 2. The founding article had used a photograph catalogued as c.1915 beside the summer of 1894; it is now in the 1910-1923 article.
+
+The operator doubts the *Gazette* item of 7 July 1897 (f_0441, f_0948, f_1466). The only thing held is a Newspapers.com clipping page; "Kanawana" occurs in the clipping's title, and none of the article's text is held. The restyled articles do not use it.

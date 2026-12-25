@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Compare a cleaned article with an earlier git version of itself.
 
-Usage: cleanup_compare.py <wiki path> [git ref, default HEAD]
+Usage: cleanup_compare.py <wiki path> [git ref, default HEAD] [other article split from it ...]
 Lists what has left the article: ids and links that are in neither the article nor its notes file
 (must be empty), and quotations, years and figures that left the article (each to be read by a person).
 Also lists working-note phrases still in the article.
@@ -28,7 +28,7 @@ def main():
     path = sys.argv[1]
     ref = sys.argv[2] if len(sys.argv) > 2 else 'HEAD'
     old = subprocess.run(['git', 'show', '%s:%s' % (ref, path)], capture_output=True, text=True, check=True).stdout
-    new = open(path, encoding='utf-8').read()
+    new = '\n'.join(open(p, encoding='utf-8').read() for p in [path] + sys.argv[3:])
     notes_path = 'project-docs/article-notes/' + os.path.basename(path)
     notes = open(notes_path, encoding='utf-8').read() if os.path.exists(notes_path) else ''
     lost = sorted(ids(old) - ids(new) - ids(notes))
