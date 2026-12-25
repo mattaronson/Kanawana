@@ -1491,7 +1491,10 @@
         "f_5676",
         "f_5683",
         "f_5767",
-        "f_5814"
+        "f_5814",
+        "f_5018",
+        "f_5603",
+        "f_5798"
       ],
       "sources_cited": [
         "src_brochure_1922",
@@ -1503,6 +1506,7 @@
         "src_ia_kanawana_report_1978",
         "src_ia_ymca_montreal_news_bulletin_12_03",
         "src_indeed_companion_job",
+        "src_kk_prep_guide_2026",
         "src_kutz_if_by_miracle",
         "src_leigh_evans_blog",
         "src_mcmorris_thesis",
@@ -1510,6 +1514,7 @@
         "src_njskylands_ymca_camps",
         "src_petit_fute_montreal_2011_2012",
         "src_postmedia_nature_deficit_2026",
+        "src_ymf_1959_report_of_older_boys_camps_summer",
         "src_ymf_news_release_1969_05_13_202501",
         "src_ymf_sgw_ymca_annual_report_1921_1922",
         "src_ymf_sgw_ymca_annual_report_1927",
@@ -1549,7 +1554,7 @@
         "traditions/winter-programming"
       ],
       "file_id": "1oqLoU6_bzWD_9jXwXQgYNm_EqLCEfNjR",
-      "word_count": 2344,
+      "word_count": 2369,
       "notes": "v4.75: Noosphere section expanded — Zinner thesis (McGill 1973), Third World Village model, Montreal-matin article. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, renamed the orphaned 'R3 Verification Notes' H2 to the standard 'Research Notes' heading and condensed its bullet list into a single HTML-comment process-log entry. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -3887,7 +3892,8 @@
         "f_5405",
         "f_5406",
         "f_5710",
-        "f_5711"
+        "f_5711",
+        "f_4855"
       ],
       "sources_cited": [
         "src_camper_oath_2010_2013",
@@ -3899,11 +3905,13 @@
         "src_mcgill_daily_1938_03_02",
         "src_mcmorris_thesis",
         "src_oral_aronson",
+        "src_seton_book_of_woodcraft_1912",
         "src_ymf_ka_news_1981_04_21",
         "src_ymf_sgw_ymca_annual_report_1897_1898",
         "src_ymf_sgw_ymca_annual_report_1899",
         "src_ymf_sgw_ymca_annual_report_1943",
         "src_ymf_sgw_ymca_annual_report_1957",
+        "src_ymf_sgw_ymca_annual_report_1961",
         "src_ymf_sgw_ymca_annual_report_2001_2002",
         "src_ymf_sgw_ymca_annual_report_2004_2005",
         "src_ymf_the_green_triangle_1932_08_13",
@@ -3920,6 +3928,7 @@
         "site/kanawana-post-office",
         "traditions/badges-and-honours",
         "traditions/camp-songs-cheers",
+        "traditions/cheers-and-yells",
         "traditions/circus-and-cuckoo-day",
         "traditions/fires-of-friendship",
         "traditions/lv-games",
@@ -3932,7 +3941,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 2055,
+      "word_count": 2071,
       "notes": "E1 REVIEW (2026-02-19): Fixed non-existent src_concordia_12B04 in header (removed; src_concordia_atom_12B04 already present). Fixed '131-year history' ambiguity to 'more than 130 years'. All claims cited, dates consistent, names cross-checked, tone encyclopedic. | 2026-08-14: cross-linked to the new traditions/order-of-owens.md. | 2026-08-14: NEW prose section on the Order of the Knights of Kanawana, giving the proclamation text and the six challenges for knighthood (previously the KB held the oath and the 1980-2009 roll but not the criteria). NOTE: this article is E1-reviewed and has received substantive new content; warrants a re-REVIEW pass. | 2026-08-14 (2nd pass): charter mined further -- A/B/C skill-grading system across named activities (f_2004), 'Kamp' spelling in challenge 5 corroborating the pre-2005 usage (f_2005), and the birchbark medium/composition (f_2006).",
       "tags": {
         "era": [
@@ -4820,7 +4829,7 @@
         "traditions/order-of-owens"
       ],
       "file_id": null,
-      "word_count": 1245,
+      "word_count": 1263,
       "notes": "v4.75: Pip Caddell full genealogy (The Peerage). James Caddell biography expanded (CMAT memorial). Andrew Caddell career timeline. Tara Newell post-2005 career. Pip Award 2019-2023 exhausted. OQ3 resolved. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header (was listing raw source IDs). Body prose was already clean. No facts, citations, or open questions dropped; status unchanged. | 2026-08-14: cross-linked to the new traditions/order-of-owens.md.",
       "tags": {
         "era": [
@@ -5244,7 +5253,8 @@
         "f_1974",
         "f_1975",
         "f_4621",
-        "f_4665"
+        "f_4665",
+        "f_1985"
       ],
       "sources_cited": [
         "src_brochure_1922",
@@ -5280,7 +5290,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1972,
+      "word_count": 1985,
       "notes": "R1-R2 RALPH completed 2026-02-27. Four myths documented (oldest camp, name meaning, Indian heritage, founding narrative). Legends: haunted house (1935), Cropsey archetype, Anson Minor (Canadian parallel), Chopsy (Kanawana-local). Quebec folklore context. Fireside Canada podcast as source. 17 KB facts cited. 19 sources. Chopsy needs oral history. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- trimmed the header's dated parenthetical, moved the embedded 'Update (2026-07-10)' and 'Correction (2026-07-10)' paragraphs into a new Research Notes > Revision History section (article had none before). No facts, citations, or open questions dropped; status unchanged. | 2026-07-11: Fixed link-text bug (\"R.L. Charlton\" text was linked to people/ralph-dawson); now correctly points to the new people/rl-charlton.md. | 2026-07-11: p_214 VERIFY -- searched Furness Withy/Bermuda Line fleet records for a ship named Kanawana (5 surfaces, zero matches); updated Myth 2 prose and Sources with the null result.",
       "tags": {
         "era": [
@@ -9304,7 +9314,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 2093,
+      "word_count": 2092,
       "tags": {
         "era": [
           "1970s",
@@ -12435,9 +12445,13 @@
         "f_2009",
         "f_5204",
         "f_2036",
-        "f_2037"
+        "f_2037",
+        "f_1565",
+        "f_1689",
+        "f_1715"
       ],
       "sources_cited": [
+        "src_flickr_kanawana_plaque_album",
         "src_ia_canadian_camping_collection",
         "src_ia_kanawana_directors_report_1976",
         "src_ia_kanawana_place_to_grow_1988",
@@ -12457,7 +12471,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 1220,
+      "word_count": 1235,
       "tags": [
         "awards",
         "canoe-tripping",
@@ -13572,6 +13586,7 @@
       ],
       "open_questions": 3,
       "cross_links": [
+        "connections/institutional-lineage/indian-lore-programming",
         "meta/plaque-audit",
         "people/joanna-hoad",
         "site/council-ring",
@@ -13584,7 +13599,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1551
+      "word_count": 1540
     },
     {
       "article_id": "julien-tasse",
@@ -16953,7 +16968,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 908,
+      "word_count": 919,
       "tags": [
         "traditions"
       ],
@@ -17021,9 +17036,11 @@
       "ralph_loops_completed": 1,
       "kb_facts_used": [
         "f_5478",
-        "f_5479"
+        "f_5479",
+        "f_1366"
       ],
       "sources_cited": [
+        "src_concordia_mirror_12j",
         "src_ymf_1973_wilderness_camp_directors_report"
       ],
       "open_questions": 0,
@@ -17034,7 +17051,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 903,
+      "word_count": 911,
       "tags": [
         "traditions"
       ],
@@ -17111,22 +17128,28 @@
         "f_1581",
         "f_1751",
         "f_1767",
-        "f_1768"
+        "f_1768",
+        "f_1236"
       ],
       "sources_cited": [
         "src_becket_mottos",
         "src_brochure_1922",
         "src_hayowentha",
         "src_ia_green_triangle_collection",
+        "src_ia_kanawana_report_1978",
+        "src_ia_kanawana_report_1979",
         "src_kanawana_physical_archive_scans_2026",
         "src_lcc_lion_2024",
         "src_lcc_lion_magazine_2024",
         "src_mcmorris_thesis",
+        "src_montrealer_mclean",
         "src_newspapers_gazette_1913",
+        "src_ourkids_mclean",
         "src_wayback_ymcakanawana_homepage_2005_2015",
         "src_wayback_ymcamontreal_annualreport_2003_2004",
         "src_wikipedia_non_nobis_solum",
         "src_ymca_quebec_pip_skinner",
+        "src_ymcaq_kanawana_alumni_2026",
         "src_ymf_sgw_ymca_annual_report_2001_2002",
         "src_ymf_sgw_ymca_annual_report_2002_2003",
         "src_ymf_sgw_ymca_annual_report_2004_2005",
@@ -17135,6 +17158,8 @@
       "open_questions": 0,
       "cross_links": [
         "documents/green-triangle",
+        "documents/kanawana-t-shirts-and-camp-art",
+        "people/derek-walsh",
         "people/notable-alumni/carol-skinner",
         "people/notable-alumni/stuart-mclean",
         "site/indigenous-names-and-land",
@@ -17144,7 +17169,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1220,
+      "word_count": 1282,
       "tags": [
         "traditions"
       ],

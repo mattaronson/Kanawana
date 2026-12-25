@@ -21,7 +21,7 @@ The wording has hardly changed since. In 1988 the camp said that it went to "the
 
 ## One trip, four names
 
-In the summer of 1982 a party of senior boys went on a canoe trip by way of Lac des Sept Frères, Lac Montjoie and Lac Saint-Denis. They painted a map of the route for the dining hall and called it "The #1 Trip of '82." Nine names are on the board. Four of them are also on the list of the Order of Owens.
+In the summer of 1982 a party of senior boys went on a canoe trip by way of Lac des Sept Frères, Lac Montjoie, Lac Saint-Denis and other lakes. They painted a map of the route for the dining hall and called it "The #1 Trip of '82." Nine names are on the board. Four of them are also on the list of the Order of Owens.
 
 Graham Scammells, on staff for the trip, had won it in 1978. Jean Perron, the trip's [[traditions/cit-lit-program|Counsellor in Training]], won it that same summer. Two of the campers, Eyal Artzy and Mike Zeltzer, grew up to win it in 1986 and 1987.[^5]
 
@@ -34,7 +34,7 @@ The next two names came up together as well. Aaron Chase, who won in 1988, and S
 
 The names are lettered on wooden paddles that are kept at camp. One is in Gothic letters and runs from 2005 to 2012. A later one, in flowing script, starts again at 2005 and goes on to 2022.[^7]
 
-On the second paddle the year 2019 is followed directly by 2022. The overnight camp was closed for the two summers in between. [[traditions/lv-games|The L&V Games]] managed to go ahead in 2020 with everyone playing from home, but you cannot win a canoe-tripping award from your living room.[^8] [[traditions/pip-alumni-award|The Pip Award]], which is for former campers and staff, missed the same two years.
+On the second paddle the year 2019 is followed directly by 2022. The overnight camp was closed for the two summers in between. [[traditions/lv-games|The L&V Games]] managed to go ahead in 2020, with volunteers taking up challenges at home and online, but a canoe-tripping award needs canoe trips.[^8] [[traditions/pip-alumni-award|The Pip Award]], which is for former campers and staff, missed the same two years.
 
 ## Should camps give prizes?
 
@@ -115,10 +115,10 @@ In five summers the award was shared by two people.[^10] Six of the winners are 
 [^2]: List of recipients, 1976 to 2026, supplied by Matt Aronson. <!-- f_1987 f_1991 src_oral_aronson_order_of_owens -->
 [^3]: *Kamp Kanawana Director's Report 1976*. <!-- f_2036 src_ia_kanawana_directors_report_1976 -->
 [^4]: *Kanawana... A Place to Grow*, 1988. <!-- f_2037 src_ia_kanawana_place_to_grow_1988 -->
-[^5]: Plaque in the Kanawana dining hall, "The #1 Trip of '82," compared with the list of recipients.
-[^6]: Plaque in the Kanawana dining hall, "Voyageurs 1988," compared with the list of recipients. <!-- f_1989 src_oral_aronson_order_of_owens -->
+[^5]: Plaque in the Kanawana dining hall, "The #1 Trip of '82," compared with the list of recipients. <!-- f_1689 f_1989 src_flickr_kanawana_plaque_album src_oral_aronson_order_of_owens -->
+[^6]: Plaque in the Kanawana dining hall, "Voyageurs 1988," compared with the list of recipients. <!-- f_1715 f_1989 src_flickr_kanawana_plaque_album src_oral_aronson_order_of_owens -->
 [^7]: Award paddles at Camp Kanawana, photographed in August 2026. Both begin with 2005, so the earlier names must have been kept somewhere else. <!-- f_1993 src_photo_order_of_owens_paddles -->
 [^8]: Award paddle at Camp Kanawana, photographed in August 2026, and oral history, Matt Aronson. <!-- f_1994 f_2009 src_photo_order_of_owens_paddles src_oral_aronson_lv_2020_remote -->
 [^9]: "Competition in Camps: Values in Turmoil!" and "Interview: June Labbett," *Canadian Camping*, Spring 1982, pp. 3-5. <!-- src_ia_canadian_camping_collection -->
 [^10]: List of recipients supplied by Matt Aronson. The paddles spell two of the names in other ways: Oscar Newsam for 2008, and Russell Donahue, on one paddle, for 2009. <!-- f_1989 f_1990 f_1991 f_1995 src_oral_aronson_order_of_owens src_photo_order_of_owens_paddles -->
-[^11]: Roll of the Knights of Kanawana, Kanawana dining hall, compared with the list of recipients. Zeltzer is "Micheal" on the roll.
+[^11]: Roll of the Knights of Kanawana, Kanawana dining hall, compared with the list of recipients. Zeltzer is "Micheal" on the roll. <!-- f_1565 f_1989 f_1990 -->

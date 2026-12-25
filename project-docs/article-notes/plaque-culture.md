@@ -166,3 +166,11 @@ The boards draw on two visual vocabularies that do not mix:^1
 #### Research Notes
 
 <!-- p_295. Nothing here required research: every item is on a photograph this project has held for years, and was missed because the extraction pass that produced the plaque facts was looking for names and recorded only names. That is the point of the article and it is stated in the Overview rather than buried here. Where a reading is uncertain -- the Kanawoodstock guitar's year, the Wizard of Oz board -- it is flagged in place. -->
+
+## Review, 2026-12-25
+
+- The sailing staff board of 1985 is a rudder and tiller, not a boat.
+- The Raku board: comma restored, and "in full" dropped, because the board also carries the session and year.
+- 1978: Kanawana Day at the Olympic Stadium and the Expos game are separate items in the report.
+- Zodiac 2000: eight people, not eight girls or campers. One of the names, Lorna McNeish, was a Voyageurs Capitaine that year.
+- Dropped "the only camp animal with a plaque", which has no source.

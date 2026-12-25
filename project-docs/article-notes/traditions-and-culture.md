@@ -888,3 +888,10 @@ Kanawana."^40 Whether either was ever held again is not known here.
 60. *The Green Triangle* for **13 July**, **20 July** and **27 July 1935** [src_ymf_the_green_triangle_1935_07_13, src_ymf_the_green_triangle_1935_07_20, src_ymf_the_green_triangle_1935_07_27], and *A History of Kamp Kanawana*, the 1935 season chronicle [src_history_1935], cached at `sources/cache/green-triangle/1935-history.txt`. Read side by side 2026-09-07 under `p_495`; the government question and the null searches are at [f_5709], and the identification they qualify at [f_5628].
 
 61. YMCA of Montreal annual reports for **1940**, **1943**–**1947**, **1949**–**1958** and **1961**–**1963** [src_ymf_sgw_ymca_annual_report_1940, src_ymf_sgw_ymca_annual_report_1943, src_ymf_sgw_ymca_annual_report_1944, src_ymf_sgw_ymca_annual_report_1945, src_ymf_sgw_ymca_annual_report_1946, src_ymf_sgw_ymca_annual_report_1947, src_ymf_sgw_ymca_annual_report_1949, src_ymf_sgw_ymca_annual_report_1950, src_ymf_sgw_ymca_annual_report_1951, src_ymf_sgw_ymca_annual_report_1955, src_ymf_sgw_ymca_annual_report_1957], their World Service tables. Swept 2026-09-07 under `p_259`. **Only the 1947 and 1957 tables have been reconciled against their own printed totals**; the 1949 and 1955 columns each overshoot theirs, so their Kanawana lines are legible but not column-verified. The series is at [f_5710] and the 1947 correction at [f_5711].
+
+## Review, 2026-12-25
+
+- "Shoot Straight" is known from one issue in 1932, not "for a while".
+- The Gas Bag has "Grand Leaders' Feed of the year"; the quotation was wrong.
+- Elvin: from the late 1920s, since the book does not say when the summers ended.
+- Note added for the Omaha prayer (f_4855), and the 1961 report added for the $400.

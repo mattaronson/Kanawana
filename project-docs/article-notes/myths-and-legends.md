@@ -316,3 +316,9 @@ These Quebec folk traditions are strong candidates for Kanawana campfire storyte
 
 - **2026-09-05** — Citation aim corrected in the Cropsey section (p_401). This article had stated "Both films derive from the same campfire tradition [f_0536]," which f_0536 does not say: the fact records the name variants and that *Madman* renamed its killer once *The Burning* was found to be using the Cropsey concept. The sentence now says only that, which is the evidence the fact actually carries. Dropped with it was an uncited backstory for Madman Marz (a farmer who massacred his family and was lynched) that appears in no KB fact and had no source here.
 - **2026-09-04** — The word-for-word read of the cached *Canadian Camping* run reached Spring 1972 and produced three contemporaneous trade-press accounts of the camp hoax as a deliberate, taught practice (Hartry 1971; Attfield and Greenway 1972). Added as "The camp hoax as a documented practice." This does not touch the Chopsy narrative itself, which remains undocumented outside oral tradition; it documents the mechanism the telling claims for itself. Note that Attfield's article title is itself a hoax on the reader — there was no lawsuit and no damages award, and the title should not be cited as a legal fact.
+
+## Review, 2026-12-25
+
+- "Mock knocking" was a misreading of the scan ("mee Imocking"); it is "knee knocking".
+- Ending rewritten. It said the 1933 report was "all that survives", which was not so, and that the reporter noted the wind that night; the paper only gives the rule about the wind.
+- Ids added to the note on the Furness ship.

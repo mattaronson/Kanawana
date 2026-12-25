@@ -10,7 +10,7 @@ The walls and rafters of the Kanawana dining hall are covered in painted boards.
 But there is a good deal more on those boards than names. There are jokes, song titles, a line of poetry, a dog, and the slang of a summer long gone. This article is about the rest of what they say.
 
 ![Sailing staff, 1985](../../assets/images/plaques/sailing-staff-1985.jpg)
-*The sailing staff of 1985, on a board shaped like a boat. Copyright All rights reserved by Kanawana.*
+*The sailing staff of 1985, on a board shaped like a rudder and tiller. Copyright All rights reserved by Kanawana.*
 
 ## Poets
 
@@ -53,7 +53,7 @@ Some boards are trophies. A red-bordered shield went to the Cowboys, winners of 
 ![Western Day trophy, 1968](../../assets/images/plaques/western-day-1968.jpg)
 *The Western Day trophy of 1968. Copyright All rights reserved by Kanawana.*
 
-They are what is left of a very crowded calendar. When Derek Walsh, the director, listed the special programs of 1978, there were some forty of them. Among them were a Canada Day Pageant, Klondyke Day with a Chuck Wagon Rally, a Viking Day and Funeral, a Santa Claus Parade, Star Wars Day, Greaser Day, World Record Day, Canoe Hockey, a Monks Meal, a Utensil Meal, and Shave, Shower and Shampoo Day. There was a Kanawana Day at the Olympic Stadium, with an Expos game.[^11]
+They are what is left of a very crowded calendar. When Derek Walsh, the director, listed the special programs of 1978, there were some forty of them. Among them were a Canada Day Pageant, Klondyke Day with a Chuck Wagon Rally, a Viking Day and Funeral, a Santa Claus Parade, Star Wars Day, Greaser Day, World Record Day, Canoe Hockey, a Monks Meal, a Utensil Meal, and Shave, Shower and Shampoo Day. There was a Kanawana Day at the Olympic Stadium, and an outing to an Expos game.[^11]
 
 Several came back year after year. The list for 1977 has Klondyke Day and the Santa Claus Parade too, as well as a cross-country car rally called the Kanawana 500, a swimming meet against the cottagers of Lac Marois, and the Derek Walsh Invitational Golf Tournament.[^12] The Lumbermen beat the Voyageurs both summers. The director's list for 1978 puts it this way: "Lumbermen won ... again."
 
@@ -61,16 +61,16 @@ Not every big day worked. In 1987 the whole camp played "Sir Kay, or Arthur's Lo
 
 ## "We saved Raku"
 
-One board from the third session of 1995 reads, in full, "We saved Raku and the red-day tuck!" It would make very little sense if it were not cut in the shape of a bone, with a paw print painted at one end.[^14]
+One board, from the third session of 1995, says "We saved Raku, and the red-day tuck!" It would make very little sense if it were not cut in the shape of a bone, with a paw print painted at one end.[^14]
 
 ![All-Kamp board, 1995](../../assets/images/plaques/all-kamp-1995.jpg)
 *The board from the all-camp game, third session of 1995. Copyright All rights reserved by Kanawana.*
 
-Raku was a dog, and belonged to [[people/joanna-hoad|Joanna Hoad]].[^15] Hoad had been appointed director that March, the first woman to hold the post in the camp's history.[^16] So in her first summer the whole camp played a game about rescuing the new director's dog. He is the only camp animal with a plaque. The next summer the all-camp game was Treasure Island, and its board is a ship.[^17]
+Raku was a dog, and belonged to [[people/joanna-hoad|Joanna Hoad]].[^15] Hoad had been appointed director that March, the first woman to hold the post in the camp's history.[^16] So in her first summer the whole camp played a game about rescuing the new director's dog. The next summer the all-camp game was Treasure Island, and its board is a ship.[^17]
 
 ## Naming a cabin
 
-A bright blue board from 2000 is headed "Zodiac," with a sun, a moon and stars. "This cabin was named 1st Session 2000 by," it says, and eight girls signed underneath. How most of Kanawana's buildings got their names is forgotten. These campers made sure that theirs would not be.[^18]
+A bright blue board from 2000 is headed "Zodiac," with a sun, a moon and stars. "This cabin was named 1st Session 2000 by," it says, and eight people signed underneath. How most of Kanawana's buildings got their names is forgotten, but not this one.[^18]
 
 ## Whose pictures
 
@@ -107,7 +107,7 @@ Others took their patterns from elsewhere. One old shield has nothing on it but 
 [^8]: Dining-hall plaque. The last figure of the year is worn and could be a 5. <!-- src_flickr_kanawana_plaque_album -->
 [^9]: Dining-hall plaques, Kanawoodstock, 2000 and 2009. <!-- src_flickr_kanawana_plaque_album -->
 [^10]: Dining-hall plaques. On the Wizard of Oz board the year and the name are the likeliest reading, and not certain. <!-- f_5897 src_flickr_kanawana_plaque_album -->
-[^11]: *Kamp Kanawana Director's Annual Report 1978*. The outing to the stadium was on 10 September. <!-- f_5798 src_ia_kanawana_report_1978 -->
+[^11]: *Kamp Kanawana Director's Annual Report 1978*. Kanawana Day at the stadium was on 10 September. <!-- f_5798 src_ia_kanawana_report_1978 -->
 [^12]: *Kamp Kanawana Director's Report 1977*. <!-- f_5805 src_ia_kanawana_report_1977 -->
 [^13]: *Kamp Kanawana Director's Report 1987*. <!-- src_ia_kanawana_report_1987 -->
 [^14]: Dining-hall plaque, All-Kamp, 1995. <!-- src_flickr_kanawana_plaque_album -->

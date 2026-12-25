@@ -15,7 +15,7 @@ One Thursday evening at the start of the summer of 1933, as the camp newspaper t
 
 *The Green Triangle* covered the event in its social column. Many of the new campers "had never seen a ghost," it reported, and they "began early in the day to make preparations for the event of their lives." At seven o'clock the whole camp set out, "steadily and quietly," past a deserted village and through the bush. They reached the clearing long before sunset. An advance party had a campfire ready, and the Chief led a program of legends, songs and stunts.[^1]
 
-Then came taps, and the fire was put out. Everybody "gave a hasty glance toward the dreaded building nearby." There was a regular thunder of mock knocking. When it had died down to a rumble, the older campers explained that there was nothing to be afraid of:
+Then came taps, and the fire was put out. Everybody "gave a hasty glance toward the dreaded building nearby." There was "a regular thunder" of knocking knees. When it had died down to a rumble, the older campers explained that there was nothing to be afraid of:
 
 > "...the spirits never appeared except when the wind blew from the east and when the moon and the stars were invisible to the eye."
 
@@ -80,7 +80,7 @@ A camp full of canoes ought to have loved the first of these, but no one recorde
 
 Camp legends do not simply grow on their own. Camp directors have written cheerfully about inventing them, right down to a sea monster made of garbage bags, and others have written to ask them to stop. [[connections/institutional-lineage/camp-storytelling|How Camps Make Their Legends]] tells that story.
 
-Kanawana's own directors left no such confessions. All that survives is the word of one reporter in July 1933, who had walked out to the Haunted House with everybody else and was careful to note which way the wind was blowing.
+Kanawana's own directors left no such confessions. But it is hard to read the report of July 1933, with its advance party, its campfire ready and waiting and its older campers who knew all the rules about the wind, without suspecting that somebody had planned the evening with care.
 
 ## Related Articles
 
@@ -105,7 +105,7 @@ Kanawana's own directors left no such confessions. All that survives is the word
 [^5]: *The Green Triangle*, 22 July 1939 and 27 June 1940. <!-- src_ia_green_triangle_collection -->
 [^6]: Oral history, Matt Aronson. <!-- src_oral_aronson -->
 [^7]: "Kamp Kanawana History," presented at a training course, 6 June 1951. <!-- f_0248 src_ia_kanawana_history_1951 -->
-[^8]: Published fleet lists of the Furness lines and Lloyd's Register do not show the name. The 1951 history says only that Kanawana was "like" the name of the ship. The Kanawha, a river in West Virginia, has a very similar name.
+[^8]: Published fleet lists of the Furness lines and Lloyd's Register do not show the name. The 1951 history says only that Kanawana was "like" the name of the ship. The Kanawha, a river in West Virginia, has a very similar name. <!-- f_1985 f_1970 src_ia_kanawana_history_1951 -->
 [^9]: Ralph Dawson's history of the camp, 1933, as cited by McMorris. <!-- f_0249 src_mcmorris_thesis -->
 [^10]: McMorris, *An Experience That Lasts a Lifetime*, 2023, pp. 76-77. <!-- src_mcmorris_thesis -->
 [^11]: Kamp Kanawana brochure, 1922. <!-- f_0304 src_brochure_1922 -->

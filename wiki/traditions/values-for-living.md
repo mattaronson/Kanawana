@@ -42,7 +42,7 @@ For the next two summers the campers' own days ran on the same lines. The idea w
 
 ## Did it work?
 
-Somebody thought to check. In the summer of 1960 [[people/hedley-dimock|Hedley G. Dimock]], who trained staff for the Montreal Y, began a study of Kanawana's counsellors. It was paid for with a $1,200 grant from the Zeller Family Foundation.[^9] The next year's report said that "the change of attitudes and temperament in selected camp counsellors has been successfully measured." It did not say what the change was.
+Somebody thought to check. In the summer of 1960 [[people/hedley-dimock|Hedley G. Dimock]], who trained staff for the Montreal Y, began a study of Kanawana's counsellors. It was paid for with a $1,200 grant from the Zeller Family Foundation.[^9] The YMCA's report for that year said that "the change of attitudes and temperament in selected camp counsellors has been successfully measured." It did not say what the change was, and the next year's report only repeated the sentence.
 
 ## Still seven
 

@@ -1,6 +1,6 @@
 # Traditions and Culture at Kanawana
 
-*Status: draft | Sources: 22*
+*Status: draft | Sources: 23*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -16,7 +16,7 @@ This article is a way into all of them. The ones with a longer story have articl
 
 ## Words to live by
 
-The camp's motto is Non Nobis Solum, "Not for ourselves alone." It comes from Cicero. An older one, "Each for all and all for each," was printed in the brochure of 1922, and for a while in 1932 the campers seem to have had another, "Shoot straight and hit the mark." How one gave way to the other, and what became of the K in Kamp Kanawana, is told in [[traditions/motto-and-spelling|Non Nobis Solum and the K in Kamp]].
+The camp's motto is Non Nobis Solum, "Not for ourselves alone." It comes from Cicero. An older one, "Each for all and all for each," was printed in the brochure of 1922, and once, in 1932, the camp paper gave another, "Shoot Straight and hit the mark." How one gave way to the other, and what became of the K in Kamp Kanawana, is told in [[traditions/motto-and-spelling|Non Nobis Solum and the K in Kamp]].
 
 The motto is also something that campers sign. The Camper's Oath, or Serment du campeur, has to be read and signed by every camper and a parent. The versions of 2010 and 2013 are almost the same, word for word. Campers promise to respect "the natural environment that makes camp so beautiful," to treat everyone with courtesy, to look after other people's belongings, to follow the safety rules at camp and on canoe trips, and to stay away from alcohol, drugs and tobacco. The last promise is the cheerful one: to contribute to the camp community "through happiness, enthusiasm and humour."[^2]
 
@@ -48,17 +48,17 @@ The camp gave as well as prayed. Its name appears year after year in the Montrea
 
 The great evenings of the summer have always been held around a fire. The [[site/council-ring|Council Ring]] was their home from the 1920s, and its ceremonies are described in that article.
 
-Many of them were built on what the camp called "Indian lore." There was a totem pole from 1927, a chief in costume, and from the 1920s a council of the "Tribes of Kanawana".[^11] In July 1940 a figure dressed as an "Indian brave" prayed to Wakonda to light the fire, and "suddenly with a bright blue flash and a great hissing sound, the fire flared up."[^12] It was good theatre, and those who saw it remembered it. It was also a pageant about Indigenous peoples put on without them. Wakonda is a sacred name, and the prayer that closed the council came from the Omaha nation. Camps across North America did the same in those years.
+Many of them were built on what the camp called "Indian lore." There was a totem pole from 1927, a chief in costume, and from the 1920s a council of the "Tribes of Kanawana".[^11] In July 1940 a figure dressed as an "Indian brave" prayed to Wakonda to light the fire, and "suddenly with a bright blue flash and a great hissing sound, the fire flared up."[^12] It was good theatre. It was also a pageant about Indigenous peoples put on without them. Wakonda is a sacred name, and the prayer that closed the council came from the Omaha nation.[^13] Camps across North America did the same in those years.
 
 Another kind of fire reached for the whole world. On an August night in 1932 the boys carved torches, had their friends sign them, and joined a chain of [[traditions/fires-of-friendship|Fires of Friendship]] that had begun in Switzerland.
 
 ## The end of the summer
 
-The buried record is one of the oldest customs that can still be traced. In 1923 a record of the season's activities was buried at the closing Council Ring, and the leaders then went off to a "Leaders Grand Feed."[^13] In later years a time capsule of the summer's people, events and moments was burned at the Closing Fire, then dug up and read aloud at the Opening Fire the next year.[^14]
+The buried record is one of the oldest customs that can still be traced. In 1923 a record of the season's activities was buried at the closing Council Ring, and the leaders then went off to the "Grand Leaders' Feed of the year," with pie, cream puffs and ice cream.[^14] In later years a time capsule of the summer's people, events and moments was burned at the Closing Fire, then dug up and read aloud at the Opening Fire the next year.[^15]
 
-Another ending has gone. In the final week of the 1935 season the dam that held up the two lakes was opened "before the eyes of the assembled campers," and the water let out for the winter.[^15] By the middle of the 1980s it was no longer done.[^16]
+Another ending has gone. In the final week of the 1935 season the dam that held up the two lakes was opened "before the eyes of the assembled campers," and the water let out for the winter.[^16] By the middle of the 1980s it was no longer done.[^17]
 
-And one was never put in a brochure. William Elvin and his brother went to Kanawana every summer in the late 1920s. Many years later his daughter, Jan Elvin, wrote down what he had told her about the last day: "early in the morning, all the campers observed the camp ritual of jumping into the cool lake bare naked."[^17]
+And one was never put in a brochure. From the late 1920s William Elvin and his brother went to Kanawana every summer. Many years later his daughter, Jan Elvin, wrote down what he had told her about the last day: "early in the morning, all the campers observed the camp ritual of jumping into the cool lake bare naked."[^18]
 
 The biggest event of the final week now is [[traditions/lv-games|the L&V Games]]. The whole camp, staff included, divides into Lumbermen and Voyageurs. They have been fighting it out since 1947.
 
@@ -74,15 +74,15 @@ There has nearly always been something to win. In the 1920s it was ribbons and f
 
 ## Songs and newspapers
 
-"On My Way to Kanawana" was written and sung by Richard "Itche" Kerr, and it can be heard in the camp's film of 1993.[^18] [[traditions/camp-songs-cheers|Camp Songs and Cheers]] has that one and the others, and [[traditions/cheers-and-yells|Cheers and Yells]] has "Yo Triumphy!", the cheer of 1922.
+"On My Way to Kanawana" was written and sung by Richard "Itche" Kerr, and it can be heard in the camp's film of 1993.[^19] [[traditions/camp-songs-cheers|Camp Songs and Cheers]] has that one and the others, and [[traditions/cheers-and-yells|Cheers and Yells]] has "Yo Triumphy!", the cheer of 1922.
 
 The camp has also liked to read about itself. *The Gas Bag* was its paper in 1923, and *The Green Triangle* ran from 1932 to 1940. For its first years it was read aloud on Saturday nights. *The Chestnut* followed in 1965 and *Ka-News* in the 1970s. Their story is in [[documents/green-triangle|The Green Triangle]].
 
 ## Meeting again
 
-Reunions are older than Kanawana itself. On 10 January 1898 the boys who had camped the previous summer at Lac Saint-Joseph met for a meal and a camp-fire, held indoors in the game-room.[^19] The next January 18 of them came.[^20]
+Reunions are older than Kanawana itself. On 10 January 1898 the boys who had camped the previous summer at Lac Saint-Joseph met for a meal and a camp-fire, held indoors in the game-room.[^20] The next January 18 of them came.[^21]
 
-The habit continued. In the spring of 1981 the campers' reunion was set for 2 May at the Westmount Y, with a separate one for staff planned at Saint-Sauveur at the end of the month.[^21] In November 2001 summer campers met at the Westmount Y for Kamp Kabaret, "an evening of songs, skits and laughs." In the same year counsellors past and present put on Kanapalooza, a benefit concert at Club Soda, and raised $2,000 for the camp.[^22]
+The habit continued. In the spring of 1981 the campers' reunion was set for 2 May at the Westmount Y, with a separate one for staff planned at Saint-Sauveur at the end of the month.[^22] In November 2001 summer campers met at the Westmount Y for Kamp Kabaret, "an evening of songs, skits and laughs." In the same year counsellors past and present put on Kanapalooza, a benefit concert at Club Soda, and raised $2,000 for the camp.[^23]
 
 ![Kanawana, some time between 1940 and 1960](../../assets/images/historical/concordia-1940-1960-fullcampphoto.jpg)
 *The whole camp, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
@@ -115,16 +115,17 @@ The habit continued. In the spring of 1981 the campers' reunion was set for 2 Ma
 [^7]: YMCA of Greater Montreal, annual report, 2004-2005. <!-- src_ymf_sgw_ymca_annual_report_2004_2005 -->
 [^8]: Grace McMorris, *An Experience That Lasts a Lifetime*, MA thesis, Concordia University, 2023. <!-- src_mcmorris_thesis -->
 [^9]: *The Green Triangle*, August 1932. <!-- src_ymf_the_green_triangle_1932_08_20 src_ymf_the_green_triangle_1932_08_27 -->
-[^10]: YMCA of Montreal, annual reports, 1943 to 1961. They do not say how the camp raised the money. Camp Otoreke, the association's camp for adults, usually gave several times as much. <!-- f_5710 f_5711 f_5244 src_ymf_sgw_ymca_annual_report_1943 src_ymf_sgw_ymca_annual_report_1957 -->
+[^10]: YMCA of Montreal, annual reports, 1943 to 1961. They do not say how the camp raised the money. Camp Otoreke, the association's camp for adults, usually gave several times as much. <!-- f_5710 f_5711 f_5244 src_ymf_sgw_ymca_annual_report_1943 src_ymf_sgw_ymca_annual_report_1957 src_ymf_sgw_ymca_annual_report_1961 -->
 [^11]: "A History of Kamp Kanawana," 1935; McMorris, 2023, for the totem pole. <!-- src_history_1935 src_mcmorris_thesis -->
 [^12]: *The Green Triangle*, 21 July 1940. <!-- f_2281 src_ymf_the_green_triangle_1940_07_21 -->
-[^13]: *The Gas Bag*, Re-union Number, 1923. <!-- src_gas_bag_1923 -->
-[^14]: Recollection of Matt Aronson, 2026. <!-- src_oral_aronson -->
-[^15]: "A History of Kamp Kanawana," 1935. <!-- src_history_1935 -->
-[^16]: Recollection of Matt Aronson, 2026. <!-- src_oral_aronson -->
-[^17]: Jan Elvin, *The Box from Braunau: In Search of My Father's War* (New York: AMACOM, 2009). <!-- f_4952 src_elvin_box_from_braunau_2009 -->
-[^18]: Concordia University Archives, YMCA of Montreal fonds, P145, Communications. <!-- src_concordia_atom_12B04 -->
-[^19]: YMCA of Montreal, annual report, 1897-98. <!-- f_5995 src_ymf_sgw_ymca_annual_report_1897_1898 -->
-[^20]: YMCA of Montreal, annual report for the year ending in 1899. <!-- f_5996 src_ymf_sgw_ymca_annual_report_1899 -->
-[^21]: *Ka-News*, 21 April 1981. The staff gathering was "tentatively planned" for 30 and 31 May. <!-- src_ymf_ka_news_1981_04_21 -->
-[^22]: Montreal YMCA, annual report, 2001-2002. <!-- src_ymf_sgw_ymca_annual_report_2001_2002 -->
+[^13]: Ernest Thompson Seton, *The Book of Woodcraft and Indian Lore*, 1912. <!-- f_4855 src_seton_book_of_woodcraft_1912 -->
+[^14]: *The Gas Bag*, Re-union Number, 1923. <!-- src_gas_bag_1923 -->
+[^15]: Recollection of Matt Aronson, 2026. <!-- src_oral_aronson -->
+[^16]: "A History of Kamp Kanawana," 1935. <!-- src_history_1935 -->
+[^17]: Recollection of Matt Aronson, 2026. <!-- src_oral_aronson -->
+[^18]: Jan Elvin, *The Box from Braunau: In Search of My Father's War* (New York: AMACOM, 2009). <!-- f_4952 src_elvin_box_from_braunau_2009 -->
+[^19]: Concordia University Archives, YMCA of Montreal fonds, P145, Communications. <!-- src_concordia_atom_12B04 -->
+[^20]: YMCA of Montreal, annual report, 1897-98. <!-- f_5995 src_ymf_sgw_ymca_annual_report_1897_1898 -->
+[^21]: YMCA of Montreal, annual report for the year ending in 1899. <!-- f_5996 src_ymf_sgw_ymca_annual_report_1899 -->
+[^22]: *Ka-News*, 21 April 1981. The staff gathering was "tentatively planned" for 30 and 31 May. <!-- src_ymf_ka_news_1981_04_21 -->
+[^23]: Montreal YMCA, annual report, 2001-2002. <!-- src_ymf_sgw_ymca_annual_report_2001_2002 -->
