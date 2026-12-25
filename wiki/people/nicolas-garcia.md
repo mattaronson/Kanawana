@@ -5,19 +5,19 @@
 
 ## Overview
 
-Nicolas Garcia served as Kanawana's on-site Director under Executive Director Sean Day, documented continuously from June 2009 through March 2014. His name was long recorded in this KB as "Nicholas Garcia" from oral history before a direct archival read confirmed the "Nicolas" spelling.
+Nicolas Garcia served as Kanawana's on-site Director under Executive Director Sean Day, from 2005, as Matt Aronson recalls, and documented continuously from June 2009 through March 2014. His name was long recorded in this KB as "Nicholas Garcia" from oral history before a direct archival read confirmed the "Nicolas" spelling.
 
-## Directorship (2009–2014)
+## Directorship (2005–2014)
 
 A Camp YMCA Kanawana 2009 French-language Parent Guide closes with a welcome-letter signature block reading "Sean Day / Nicolas Garcia / Roxanne Martel — Directeur du Camp / Chef de Camp / Coordonnateur administratif," the first primary-source confirmation of Garcia holding the on-site "Chef de Camp" role, and of the correct spelling of his name (without an "h").^1 The camp's official "Contact Us" page, archived at multiple Wayback Machine snapshots between June 2010 and March 2014, consistently lists Garcia under Sean Day: titled "Chef de Camp" in the 2010–2011 snapshots, then "Coordonnateur du camp de vacances" from 2012 through March 2014 — the same person and role under a changed title.^2 By the next available snapshot, in April 2015, Garcia had been replaced in the role by Kristen Whitelaw.^2
 
 Garcia's documented span through March 2014 overlaps [[people/kate-taylor|Kate Taylor]]'s recorded start as on-site Director in 2013 — roughly a year in which two people are credited with the same single role, logged as conflict **c_022**. The 2012 title change noted above may be the explanation: if it marks Garcia moving out of the directorship into a coordinator post while remaining on staff, both records can stand. That reading is testable against the 2013–2014 archived contact pages and has not yet been checked.
 
-Oral history originally recorded Garcia's tenure as spanning 2005 to 2012. Per the operator's standing policy that documented sources take precedence over oral history where the two directly conflict, this article follows the narrower, independently corroborated June 2009 – March 2014 window; the earlier 2005 start date is not directly contradicted by any document and remains an open, unconfirmed possibility rather than a resolved fact.^3 See [[people/directors-index|Directors and Staff of Camp Kanawana]]'s Revision History for the full resolution record (conflict c_016).
+Matt Aronson, who recalls Garcia directing at camp from 2005, confirmed the summers of 2005 to 2008 in 2026; no document covers them. The same recollection had the tenure ending in 2012, but the camp's own contact pages carry Garcia's name through March 2014, and this article follows those.^3 See [[people/directors-index|Directors and Staff of Camp Kanawana]]'s Revision History for the full resolution record (conflict c_016).
 
 ## Open Questions
 
-1. [Important] Did Garcia's tenure begin before June 2009, as oral history recalls (as early as 2005)? No document confirms or contradicts an earlier start.
+1. [Important] Is there any document that names Garcia at camp before June 2009? The operator confirmed on 2026-12-25 that Garcia directed on site in 2005 to 2008.
 2. [Nice-to-have] No independent biographical detail beyond his documented Kanawana tenure has been found.
 
 ## Related Articles

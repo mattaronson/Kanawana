@@ -51,8 +51,8 @@ This is a guide to those people. The table gives the names and the years, and th
 | 1995–2000 | [[people/joanna-hoad\|Joanna Hoad]] | Executive Director: [[people/arleen-boyer\|Arleen Boyer]][^36] |
 | 2001–2003 | [[people/morgan-carter\|Morgan Carter]] | Executive Director: [[people/gary-white\|Gary White]], 2000–2002[^37] |
 | 2004 | [[people/david-leduc\|David Leduc]] | [^38] |
-| 2005–2008 | Not certain | Executive Director: [[people/sean-day\|Sean Day]], from 2005[^39] |
-| 2009–2014 | [[people/nicolas-garcia\|Nicolas Garcia]] | Executive Director: Sean Day[^40] |
+| 2005–2008 | [[people/nicolas-garcia\|Nicolas Garcia]] | Executive Director: [[people/sean-day\|Sean Day]], from 2005[^39] |
+| 2009–2014 | Nicolas Garcia | Executive Director: Sean Day[^40] |
 | 2013–2023 | [[people/kate-taylor\|Kate Taylor]] | Executive Director: Sean Day, to spring 2023[^41] |
 | 2023–2024 | Kevin Slezak | Executive Director: [[people/marie-pierre-lacasse\|Marie-Pierre Lacasse]][^42] |
 | 2025– | [[people/justin-caldwell\|Justin Caldwell]] | Executive Director: Marie-Pierre Lacasse[^43] |
@@ -152,7 +152,7 @@ Justin Caldwell, the present camp director, has been part of Kanawana since 2004
 [^36]: YMCA of Montreal, annual reports, 1995 to 2000; recollections of Matt Aronson. <!-- src_ymf_sgw_ymca_annual_report_1995 src_oral_aronson -->
 [^37]: YMCA of Montreal, annual reports, 2000–2001 to 2002–2003; recollections of Matt Aronson. The last of these calls Carter Interim Director. <!-- f_5719 src_ymf_sgw_ymca_annual_report_2000_2001 src_ymf_sgw_ymca_annual_report_2001_2002 src_ymf_sgw_ymca_annual_report_2002_2003 src_oral_aronson -->
 [^38]: Recollections of Matt Aronson. No Executive Director is recorded between 2002 and 2005. <!-- src_oral_aronson -->
-[^39]: Camp YMCA Kanawana website, December 2005 onward. The YMCA's 2007 report lists [[people/francois-dauphin|François Dauphin]] as "Directeur YMCA Kanawana." Matt Aronson recalls Nicolas Garcia at camp from 2005. <!-- src_oral_aronson -->
+[^39]: Camp YMCA Kanawana website, December 2005 onward. The YMCA's 2007 report lists [[people/francois-dauphin|François Dauphin]] as "Directeur YMCA Kanawana." That Nicolas Garcia was the director at camp from 2005 is the recollection of Matt Aronson; the first document to name Garcia is from June 2009. <!-- src_oral_aronson -->
 [^40]: Camp YMCA Kanawana parent guide, 2009, and contact pages, June 2010 to March 2014. <!-- f_1753 src_wayback_ymcakanawana_contactpage_2010_2014 -->
 [^41]: Recollections of Matt Aronson. These dates overlap with Garcia's, and by April 2015 the camp's contact page named Kristen Whitelaw. Taylor directed through the third session of 2023. <!-- src_oral_aronson -->
 [^42]: Recollections of Matt Aronson. Slezak, who had been assistant director, took over for the fourth session of 2023. <!-- src_oral_aronson -->

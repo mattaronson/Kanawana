@@ -36,11 +36,20 @@ There was art for grown-up campers as well. A silkscreen for the reunion of 7 Ap
 
 In the camp's 125th year a new design went onto mugs and t-shirts. It is drawn in a single white line. A tent stands between two evergreens with a figure on either side, one holding an axe and one a pair of poles. The sun above it is the YMCA's Y, a fish swims in the water underneath, and KANAWANA curves along the bottom.[^7] Who drew it is not known.[^8]
 
+![A black mug with a white line drawing of a tent, two trees, two figures, a sun and a fish](../../assets/images/artifacts/mug-kanawana-2019.jpg)
+*The mug of 2019. Design copyright Camp YMCA Kanawana / YMCAs of Québec. Photograph supplied by Matt Aronson.*
+
 ## The Wawa shirts, 2022 and 2023
 
 The staff shirts of 2022 and 2023 were designed by the camp director, [[people/kate-taylor|Kate "Wawa" Taylor]].[^9]
 
 The first is white, with a badge on the chest like a piece of a trail map. The contour lines run behind the word "Kanawana," a red sun goes down behind the trees, and under them it says "est. 1894."[^10] The second is purple and has no words on the front at all. A big K, with an evergreen in its upright, is cut out of a striped yellow, orange and red sunset.[^11]
+
+![White t-shirt with a six-sided badge reading Kanawana, est. 1894](../../assets/images/art/tshirt-staff-2022.jpg)
+*The staff shirt of 2022. Design copyright Camp YMCA Kanawana / YMCAs of Québec. Photograph supplied by Matt Aronson.*
+
+![Dark t-shirt with a K cut out of a striped sunset](../../assets/images/art/tshirt-staff-2023.jpg)
+*The staff shirt of 2023, which is purple, though the camera makes it look blue. Design copyright Camp YMCA Kanawana / YMCAs of Québec. Photograph supplied by Matt Aronson.*
 
 Both say PERSONNEL and then STAFF on the back, the French above the English and the same size.[^12] The campers had the same designs those summers, on shirts of another colour.[^13] The camp's first years of French are told in [[traditions/french-language-camping|French-Language Camping and Kanawana]].
 
