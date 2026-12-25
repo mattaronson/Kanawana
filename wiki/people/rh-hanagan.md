@@ -15,7 +15,7 @@ The next move was to Montreal, as Boys' Work Secretary of the Central Branch.[^4
 
 ## The summer of 1942
 
-[[people/edgar-smee|Edgar Smee]] was Resident Director that year, and Hanagan was Camp Director. In August a reporter from *The Gazette* came up for the [[traditions/circus-and-cuckoo-day|circus]] and wrote it up under the headline "Y.M.C.A. Boys Stage Parade and Circus." Hanagan was in the parade, on horseback, in what the paper called "Indian garb."[^5] Camps of that time dressed up like this often, and it would not be done now.
+[[people/edgar-smee|Edgar Smee]] was Resident Director that year, and Hanagan was Camp Director. In August *The Gazette* wrote up the camp's [[traditions/circus-and-cuckoo-day|circus]] under the headline "Y.M.C.A. Boys Stage Parade and Circus." Hanagan was in the parade, on horseback, in what the paper called "Indian garb."[^5] Camps of that time dressed up like this often, and it would not be done now.
 
 Hanagan's own report on that season has a story in it about some boys of the Intermediate Section. They were out on a hike and could not agree on a game to play, and they were "hollering" about it, until one of them suggested that they take a vote. "They got that device from camp training and practice," the report says.[^6]
 

@@ -129,3 +129,8 @@ Doug McEwen served as director of Camp Stephens from 1966 to 1970 and as Preside
 
 <!-- RALPH process log (informal, not reader-facing). -->
 <!-- This article synthesizes an existing, already-completed formal RALPH research campaign (documented in people/directors-index.md's Research Notes as R8 and R9, 2026-06-22): 20+ web searches across 8+ surfaces (Camp Stephens Alumni blog, Concordia Archives finding aids, CCA official history, Trent University CCA fonds) established McEwen's biography, career timeline, and the CCA co-founding discrepancy. That research is written up here for the first time as a standalone article; no new research was conducted to create this article. The single-source reliance on the Camp Stephens Alumni blog for most biographical detail (McMorris's thesis corroborates only the 1930-1931 directorship) is preserved as an explicit limitation, not smoothed over. -->
+
+## Review, 2026-12-25
+
+Checked against McMorris and the annual reports of 1927, 1933, 1937 and 1938. No factual errors found and nothing changed.
+- Not cached, checked against KB facts only: the Camp Stephens blog, the 1921 Year Book, Greig's book.

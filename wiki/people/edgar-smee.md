@@ -5,7 +5,7 @@
 
 ## Overview
 
-On a Thursday night in July 1940 the whole of Kanawana sat down to be entertained. "The Kanawana Pump-House Boys," with Ed Smee among them, played three selections on the mouth organ. Next came "Ed Smee's story which built up to a terrific let-down," and after that Smee was back again with a guitar.[^1] By day he taught boys to make cushion covers. Two years later he was the camp's Resident Director, and nearly thirty years after that he went home to Hamilton, Ontario, and helped to start its movement for clean water and clean air.
+On a Thursday night in July 1940 the whole of Kanawana sat down to be entertained. "The Kanawana Pump-House Boys," with Ed Smee among them, played three selections on the mouth organ. Later came "Ed Smee's story which built up to a terrific let-down." That Sunday Smee was on the bill again, with a guitar.[^1] He also had the boys making cushion covers. Two years later he was the camp's Resident Director, and nearly thirty years after that he went home to Hamilton, Ontario, and helped to start its movement for clean water and clean air.
 
 ## A boy from Red Hill Creek
 

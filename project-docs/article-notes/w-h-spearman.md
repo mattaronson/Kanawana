@@ -105,3 +105,9 @@ An unrelated near-miss also appears: the 1935 report's donor list includes an "F
      Provenance of the correction: this wiki previously recorded Spearman exactly once, in site/camp-becsies.md, as "that season's Kanawana Camp Director" for 1933 alone, on the strength of the 1934 report. He was never in directors-index.md at all. Reading the report's own word "again" pointed backwards; the 1932 Green Triangle then confirmed 1932 directly, and the 1935 report extended the tenure forward to the 1934 season. One season became three, and a named director was added to the index.
      On the 1935 Green Triangle: this was the one passage that could have gone wrong. Taken at face value ("Chief Spearman", "Mr. Spearman ... coming up here this weekend") it reads as a fourth season and would have contradicted Macdiarmid's documented 1935 Chieftaincy, most likely producing a spurious conflict record. Reading the whole passage -- a comic monologue by a camp flea about wintering in the city -- shows a former Chief visiting for a weekend and keeping the honorific. Recorded here explicitly so a future pass does not "rediscover" the conflict.
      On the two Spearmans: the disambiguation rests on a single year doing double duty. The 1949 report lists a William H. Spearman as a training fellow and, in the same document, promotes W. H. Spearman to Executive Secretary of Central Branch. That internal impossibility is stronger evidence than any amount of external searching would have been, and it is why the article refuses the expansion to "William H." rather than adopting a plausible-looking full name. -->
+
+## Review, 2026-12-25
+
+Checked against the annual reports of 1930 to 1954 and the Green Triangle of 1932, 1933 and 1935. All quotations hold.
+- Heading "The flea in the suitcase" changed. There is no suitcase in the story.
+- 360 boys in 1932 (1933 report); the 1934 report's "decrease of 98" from that summer implies 385. Noted.

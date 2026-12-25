@@ -166,3 +166,11 @@ directorships and this is not one; what changes is the length of his association
      Deliberately NOT asserted: that "W. J." can be reconciled with "J. Greig". Both forms are documented, they do not obviously fit together, and inventing an expansion would be exactly the failure the W. H. Spearman article warns about. -->
 
 10. "In Memoriam: J. G. 'Greig' Macdiarmid, May 21st, 1962," *Canadian Camping* Vol. 15 No. 1, December 1962, p. 17 [src_ia_canadian_camping_1962_12].
+
+## Review, 2026-12-25
+
+Checked against the annual reports, the Green Triangle, McMorris, the 1939 script and Canadian Camping of December 1962. All quotations hold.
+- Joined the staff: "1925 or early 1926" is now "by September 1925" (1926 report).
+- Radio: the November 1938 program was on CBM, not CFCF. Both stations now named.
+- The "book" the comic letter mentions may be only the yearly brochure. Said so.
+- Green Triangle notes pointed at the issues instead of the annual reports.

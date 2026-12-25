@@ -17,7 +17,7 @@ In Spearman's first summer at camp, [[documents/green-triangle|*The Green Triang
 
 It was signed "Yours Perplexedly, Chief. Spearman." Miss Dix replied: "Ask Mike McNaughton, Doug Clarke, Ralph Allen, or Tommy Cornell." The joke has not survived.
 
-That summer 360 boys came, the third-largest number the camp had ever had. It was also dry. Both wells gave out.[^3]
+That summer 360 boys came, the third-largest number the camp had ever had. It ended with a warning, because both wells had gone dry.[^3]
 
 ## The chapel
 
@@ -34,7 +34,7 @@ At the end of July two of the staff, Dr. McKelvey and Mr. Buckley, were leaving.
 
 The 1934 season was smaller, 232 boys, but the kitchen had "a first-class, modern refrigerator."[^6]
 
-## The flea in the suitcase
+## The flea's memoirs
 
 [[people/greig-macdiarmid|Greig Macdiarmid]] took over in 1935, and that July Spearman came back for a weekend and spoke in the chapel. The paper called it "a very beautiful chapel service in the even more beautiful Chapel."
 
@@ -59,7 +59,7 @@ In 1949 Spearman became executive secretary of the Central Branch,[^11] and reti
 
 [^1]: YMCA of Montreal, annual report, 1930. <!-- src_cache_sgw_ymca_annual_report_1930 -->
 [^2]: *The Green Triangle*, 30 July 1932. <!-- src_ymf_the_green_triangle_1932_07_30 -->
-[^3]: YMCA of Montreal, annual report, 1933. <!-- src_ymf_sgw_ymca_annual_report_1933 -->
+[^3]: YMCA of Montreal, annual report, 1933. The next year's report implies a higher figure, 385. <!-- src_ymf_sgw_ymca_annual_report_1933 -->
 [^4]: YMCA of Montreal, annual report, 1934. <!-- src_ia_ymca_montreal_annual_reports_collection -->
 [^5]: *The Green Triangle*, 29 July 1933. <!-- src_ymf_the_green_triangle_1933_07_29 -->
 [^6]: YMCA of Montreal, annual report for the year ending 31 March 1935. <!-- src_cache_sgw_ymca_annual_report_1935 -->

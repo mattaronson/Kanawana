@@ -88,3 +88,9 @@ Smee died peacefully on February 7, 2002, at the Glebe Centre in Ottawa, at age 
 7. McMorris (2023); EOY 1983 profile. Chronological inference from Hamilton departure c. 1938 and Kanawana service 1939–1942.
 8. *A lead, not a source, and deliberately uncited.* Concordia University Archives, YMCA of Montreal fonds P0145 — potential staff records for the 1942-1968 years this article cannot document. Not consulted; nothing here rests on it.
 9. YMCA Camp Manitou-Lin (Grand Rapids, MI area) history page [src_grymca_manitoulin_history]. Comparative Resident Director/Camp Director title data point.
+
+## Review, 2026-12-25
+
+Checked against the Green Triangle of 21 July 1940, McMorris and the annual reports of 1939 and 1942.
+- The guitar was on the bill for the Sunday musicale, not the Thursday program. The order of the Thursday acts is corrected too.
+- Not cached, checked against KB facts only: the Hamilton sources, the death notice and the Gazette of 1942.

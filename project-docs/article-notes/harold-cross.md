@@ -200,3 +200,12 @@ This is the camp's own contemporary description of him as Chief, printed for cam
 <!-- R2 RALPH loop completed 2026-02-14. Exhaustive web research (27 searches across WorldCat, LAC, BAnQ, genealogy databases, obituary archives, Montreal city directories). CONCLUSION: Harold C. Cross has virtually no biographical footprint despite significant institutional work. No birth/death dates, no obituary, no biographical dictionary entries, no library catalog entries for his book. Pattern suggests he was a behind-the-scenes YMCA staff member. Research is SATURATED for online sources — advancement beyond draft will require physical archival visit to Concordia (1971 photograph caption, correspondence files, manuscript). -->
 
 <!-- R3 Phase 2 research 2026-06-24. 40+ additional searches across WebSearch, FamilySearch, Find a Grave, genealogy databases. KEY NEW FINDING: Cross was at Victoria BC YMCA 1919-1925 before Montreal — documented by "Personal Reminiscences" in Concordia sub-series 14H. FamilySearch profile Harold Cross (1913-1989) ruled out as too young. No birth/death dates, middle name, or personal details found. Research EXHAUSTED per Phase 2 standard. -->
+
+## Review, 2026-12-25
+
+Checked against the annual reports of 1914 to 1953, the 1928 brochure, McMorris and the Green Triangle of 4 August 1935.
+- Beaton: "died in office in the early 1950s" is now "died suddenly in December 1951" (6 December, 1951 report).
+- "August 1934" is now "1934": the report's date of 1 August is attached to another transfer in the same sentence.
+- Camp councils: the belief is McMorris's reading of a report on 1925, which was Paterson's summer. Now attributed.
+- The Green Triangle quotation is marked as cut short.
+- Not cached: the Year Books, the ICRE yearbooks and the archive listings.

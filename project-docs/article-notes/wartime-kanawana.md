@@ -189,3 +189,12 @@ its [[traditions/lv-games|Lumbermen and Voyageurs Games]] were modelled on.
 ##### R3 Verification Notes
 
 Primary source (CFCF broadcast) confirmed on Internet Archive, dated June 26, 1941. All broadcast-derived claims (staff count, evacuee numbers, lifesaving awards, multi-generational attendance) are from this single primary document. CORB historical context independently verified via National Archives UK and multiple secondary sources. Green Triangle 1938 confirmed on Internet Archive. McMorris thesis confirmed on Concordia Spectrum. Disease outbreak details (scarlet fever 1941, mumps 1944, polio 1946) sourced from McMorris citing P145 season reports (single scholarly pathway to archival primary sources). Hanagan as director 1942/1946 confirmed in McMorris and Concordia archives fonds description. Camp operational continuity through all war years confirmed by existence of brochures for 1939-1943, 1945-1946 in P145/12B04.
+
+## Review, 2026-12-25
+
+Checked against the Green Triangle of July 1940, the 1939 and 1941 broadcast scripts, the annual reports of 1941 to 1947 and McMorris.
+- Dr. Cushing: was said to have advised cancelling the trips. McMorris says the camp cancelled them and that Cushing approved of staying open.
+- Otoreke: was "the men's camp"; it had taken women since 1935.
+- Source ids added to seven notes. Quotation from the 1943 report tidied: "in their seasons."
+- McMorris dates the scarlet fever to 1941; the article keeps 1940, since the report covers the year to 31 March 1941.
+- Not cached: the figures for evacuee children.

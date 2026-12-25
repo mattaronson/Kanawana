@@ -27,7 +27,7 @@ In 1926 more boys came than in either of the two years before, and the camp's de
 
 The next summer brought 329 boys and a new idea. Campers were encouraged to take on projects of their own, alone or in groups. There was "less attempt to encourage the 'city' type of games, and more to encourage the building of new interests, associated with out-door life." The projects turned out to be the most popular part of the program.[^10] One of them was a totem pole for the Council Ring, which Cross reported proudly. It belonged to the "Indian" lore that camps everywhere were borrowing in those years, though totem poles come from the Pacific coast and had nothing to do with the Laurentians. [[site/council-ring|The Council Ring]] has that story.[^11]
 
-Cross also believed in letting the boys help run the place. The camp councils they elected planned whole evenings of the program, and Cross felt that the system gave them a voice.[^12]
+The boys helped to run the place. They elected camp councils, which planned whole evenings of the program. According to the historian Grace McMorris, Cross believed that the system gave them a voice.[^12]
 
 The brochure for 1928 told parents that the camp would "again be under the personal direction of Harold C. Cross, Executive Secretary of Westmount Y.M.C.A., a camper of many years experience."[^13] The staff that Cross gathered that year is introduced in [[people/staff-1920s|On Staff in the 1920s]].
 
@@ -40,15 +40,15 @@ On 1 September 1928 Cross became Executive Secretary of the Central Branch, and 
 
 He came back at least once. In the summer of 1935 Cross was staying at Marois, and one Sunday morning spoke to the camp in chapel. *The Green Triangle*, the camp newspaper, was delighted to see "a former Kanawana Chief":[^16]
 
-> "It seemed just like old times to have Mr. Cross back with us; perhaps we shall see him again."
+> "It seemed just like old times to have Mr. Cross back with us; perhaps we shall see him again ..."
 
 ## Running the association
 
-In August 1934 Cross was made Metropolitan Programme Secretary, looking after programs for all the Montreal branches.[^17] In 1935 and 1936 he was also president of the Religious Education Council of the Province of Quebec, and in the 1940s its corresponding secretary.[^18]
+In 1934 Cross was made Metropolitan Programme Secretary, looking after programs for all the Montreal branches.[^17] In 1935 and 1936 he was also president of the Religious Education Council of the Province of Quebec, and in the 1940s its corresponding secretary.[^18]
 
 When the Quebec government set up a plan to train unemployed young people, it asked the YMCA for the loan of a senior secretary to direct part of the English-speaking section. Cross did it for six months, and the association made no charge.[^19]
 
-Twice the top job came to him. John W. Beaton, the General Secretary, was lent to the YMCA's national War Services during the Second World War, and Cross ran the Montreal association as Acting General Secretary from at least 1941 to 1945.[^20] Beaton came back, and died in office in the early 1950s. Again it was Cross who stepped in, until F. G. Hubbard arrived from Vancouver to take over. Cross stayed on as an Assistant General Secretary.[^21]
+Twice the top job came to him. John W. Beaton, the General Secretary, was lent to the YMCA's national War Services during the Second World War, and Cross ran the Montreal association as Acting General Secretary from at least 1941 to 1945.[^20] Beaton came back, and died suddenly in December 1951. Again it was Cross who stepped in, until F. G. Hubbard arrived from Vancouver to take over. Cross stayed on as an Assistant General Secretary.[^21]
 
 ## The historian
 
@@ -85,12 +85,12 @@ Cross retired at the end of February 1953, "after 41 years of loyal and devoted 
 [^9]: YMCA of Montreal, annual report for the year ending 31 March 1927. <!-- src_ymf_sgw_ymca_annual_report_1927 -->
 [^10]: YMCA of Montreal, annual report for the year ending 31 March 1928. <!-- src_ymf_sgw_ymca_annual_report_1928 -->
 [^11]: Grace McMorris, *An Experience That Lasts a Lifetime: Building Modernity, Man, and Nation at the YMCA of Montreal's Kamp Kanawana, 1894-1967*, MA thesis, Concordia University, 2023, citing Cross's director's report for 1927. <!-- src_mcmorris_thesis -->
-[^12]: McMorris, *An Experience That Lasts a Lifetime*. The councils were already there in 1925, the summer before Cross took over, when they were called the "Kickers and Knockers." McMorris names Cross as the director of that year. <!-- src_mcmorris_thesis -->
+[^12]: McMorris, *An Experience That Lasts a Lifetime*. The councils were already there in 1925, when they were called the "Kickers and Knockers." McMorris names Cross as the director of that year, but it was Philip Paterson's summer. <!-- src_mcmorris_thesis -->
 [^13]: "Come to Kanawana," brochure, 1928. <!-- src_ymf_1928_come_to_kanawana_brochure -->
 [^14]: YMCA of Montreal, annual report for the year ending 31 March 1929. <!-- src_ymf_sgw_ymca_annual_report_1929 -->
 [^15]: YMCA of Montreal, annual report for the year ending 31 March 1929; "Come to Kanawana," 1929. <!-- src_ymf_sgw_ymca_annual_report_1929 src_ymf_1929_come_to_kanawana_brochure -->
 [^16]: *The Green Triangle*, vol. 4, no. 7, 4 August 1935. <!-- src_ymf_the_green_triangle_1935_08_04 -->
-[^17]: YMCA of Montreal, annual report for the year ending 31 March 1935. <!-- src_cache_sgw_ymca_annual_report_1935 -->
+[^17]: YMCA of Montreal, annual report for the year ending 31 March 1935. The change is listed after another dated 1 August. <!-- src_cache_sgw_ymca_annual_report_1935 -->
 [^18]: International Council of Religious Education, *Yearbook*, 1935 to 1945. Cross was corresponding secretary from 1942 to at least 1945. <!-- src_icre_yearbook_1933 src_icre_yearbook_1936 src_icre_yearbook_1942 src_icre_yearbook_1943 src_icre_yearbook_1945 src_icre_yearbook_undated -->
 [^19]: YMCA of Montreal, annual report for the year ending 31 March 1938. <!-- src_ymf_sgw_ymca_annual_report_1938 -->
 [^20]: *YMCA Year Book*, 1941, 1944 and 1945; YMCA of Montreal, annual report, 1942. <!-- src_umedia_ymca_yearbook_series src_ymf_sgw_ymca_annual_report_1942 -->

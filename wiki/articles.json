@@ -869,17 +869,23 @@
         "f_5644"
       ],
       "sources_cited": [
+        "src_cfcf_1941",
+        "src_concordia_fonds",
+        "src_history_1935",
         "src_ia_cfcf_1939",
         "src_ia_kanawana_broadcast_cfcf_1939",
         "src_ia_ymca_montreal_annual_reports_collection",
+        "src_mcmorris_thesis",
         "src_trent_oca_finding_aid_pdf",
         "src_ymf_sgw_ymca_annual_report_1943",
+        "src_ymf_sgw_ymca_annual_report_1947",
         "src_ymf_the_green_triangle_1940_07_21",
         "src_ymf_the_green_triangle_1940_07_29"
       ],
       "open_questions": 8,
       "cross_links": [
         "documents/kanawana-in-media",
+        "documents/kanawana-on-the-radio",
         "history/interwar-era",
         "history/postwar-gap",
         "history/timeline-overview",
@@ -893,7 +899,7 @@
         "site/les-voyageurs-de-la-verendrye"
       ],
       "file_id": "1FzPFWuQ3jBYZdPOSVC_xjANKsWr7RjSK",
-      "word_count": 1442,
+      "word_count": 1471,
       "tags": {
         "era": [
           "1910s",
@@ -2627,7 +2633,7 @@
         "site/otoreke-ski-lodge"
       ],
       "file_id": null,
-      "word_count": 1853,
+      "word_count": 1861,
       "notes": "E1 REVIEW (2026-02-19): Added inline ^1-^5 citations throughout body text. Standardized all name mentions to 'Harold C. Cross'. Added Related Articles section. Added priority tags to Open Questions. Advanced R3-verified → E1-reviewed. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged. | 2026-09-06: two lending-restricted items read through Open Library search-inside -- Henry F. Hall's The Georgian Spirit (1966 preface) names Cross 'historian of the Montreal YMCA'; the American Rose Annual 1970 lead is recorded and deliberately NOT identified.",
       "tags": {
         "era": [
@@ -6421,7 +6427,7 @@
         "traditions/circus-and-cuckoo-day"
       ],
       "file_id": null,
-      "word_count": 796,
+      "word_count": 789,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -11258,23 +11264,31 @@
         "f_6300",
         "f_2245",
         "f_2246",
-        "f_5631"
+        "f_5631",
+        "f_1043",
+        "f_1563",
+        "f_1792"
       ],
       "sources_cited": [
         "src_brochure_1921",
         "src_brochure_1922",
         "src_brochure_1923",
+        "src_concordia_fonds",
+        "src_concordia_p0145_12a_finding_aid",
         "src_gas_bag_1923",
         "src_green_triangle_1938",
         "src_histclo_woodcraft",
         "src_history_1935",
+        "src_jrasc_1940_12",
         "src_mcmorris_thesis",
         "src_newspapers_gazette_1918",
         "src_newspapers_gazette_1918b",
+        "src_phase2_research",
         "src_wikipedia_woodcraft_league",
         "src_woodcraft_birch_bark",
         "src_ymf_sgw_ymca_annual_report_1919_montreal_men",
-        "src_ymf_sgw_ymca_annual_report_1924"
+        "src_ymf_sgw_ymca_annual_report_1924",
+        "src_ymf_the_green_triangle_1937_03_30"
       ],
       "open_questions": 3,
       "cross_links": [
@@ -11295,7 +11309,7 @@
         "traditions/music-between-the-wars"
       ],
       "file_id": null,
-      "word_count": 1552,
+      "word_count": 1642,
       "notes": "2026-07-11: Workstream C4 spawn (1 of 4). Connective-narrative synthesis, no new research conducted. | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -11346,15 +11360,29 @@
         "f_5232",
         "f_5254",
         "f_4937",
-        "f_5265"
+        "f_5265",
+        "f_0040",
+        "f_0598",
+        "f_0633",
+        "f_0658",
+        "f_1362",
+        "f_1384",
+        "f_1775",
+        "f_2023",
+        "f_5357",
+        "f_5751"
       ],
       "sources_cited": [
         "src_abrams_retenue_par_un_fil",
         "src_azrieli_w_hour_page_2026",
+        "src_camp_pascobac_history",
         "src_camp_perrot_1959_fresh_look",
         "src_camp_stephens_alumni_blog",
+        "src_concordia_atom_12B05",
         "src_concordia_chrcs_fonds",
         "src_concordia_fonds",
+        "src_concordia_seaman_fund",
+        "src_dbs_biennial_survey_education",
         "src_ia_camp_perrot_collection",
         "src_ia_kanawana_history_1951",
         "src_ia_kanawana_report_1969",
@@ -11362,7 +11390,8 @@
         "src_ia_ymca_montreal_annual_reports_collection",
         "src_ia_ymca_montreal_news_bulletin_21_04",
         "src_mcmorris_thesis",
-        "src_ney_w_hour_2014"
+        "src_ney_w_hour_2014",
+        "src_ymf_sgw_ymca_annual_report_1938"
       ],
       "open_questions": 4,
       "cross_links": [
@@ -11371,6 +11400,7 @@
         "history/centennial-1967",
         "history/timeline-overview",
         "history/wartime-kanawana",
+        "history/who-came-to-camp",
         "people/a-ross-seaman",
         "people/directors-index",
         "people/hedley-dimock",
@@ -11384,7 +11414,7 @@
         "traditions/cit-lit-program"
       ],
       "file_id": null,
-      "word_count": 1417,
+      "word_count": 1518,
       "notes": "2026-07-11: Workstream C4 spawn (2 of 4). Connective-narrative synthesis, no new research conducted. Directly addresses CLAUDE.md-named \"1947-2003 director gap\" for its earliest, thinnest span. | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -11858,8 +11888,12 @@
         "src_ia_ymca_montreal_fonds_collection",
         "src_mcmorris_thesis",
         "src_ymf_sgw_ymca_annual_report_1940",
+        "src_ymf_the_green_triangle_1932_08_06",
         "src_ymf_the_green_triangle_1933_07_29",
         "src_ymf_the_green_triangle_1933_08_05",
+        "src_ymf_the_green_triangle_1935_06_30",
+        "src_ymf_the_green_triangle_1935_07_06",
+        "src_ymf_the_green_triangle_1936_10_17",
         "src_ymf_the_green_triangle_1937_03_30"
       ],
       "open_questions": 3,
@@ -11878,7 +11912,7 @@
         "traditions/lv-games"
       ],
       "file_id": null,
-      "word_count": 1761,
+      "word_count": 1763,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy -- mis-categorized originally, since he's a substantially-documented 1935-1938 Camp Chief, not a plaque-only name. No new research conducted.",
       "tags": {
         "era": [
@@ -12354,7 +12388,7 @@
         "people/nelson-mcewen"
       ],
       "file_id": null,
-      "word_count": 730,
+      "word_count": 740,
       "notes": "Created 2026-08-14 from the digitized Montreal YMCA annual reports (complete 1929-1955) and Green Triangle run. Fills the previously-blank 1932-1934 directorship slot; carries a standing caution against merging two different W.H. Spearmans."
     },
     {
@@ -15725,7 +15759,8 @@
         "f_5079",
         "f_5196",
         "f_5497",
-        "f_5527"
+        "f_5527",
+        "f_2278"
       ],
       "sources_cited": [
         "src_cache_sgw_ymca_annual_report_1936",
@@ -15741,7 +15776,8 @@
         "src_ymf_the_green_triangle_1932_08_13",
         "src_ymf_the_green_triangle_1932_08_20",
         "src_ymf_the_green_triangle_1932_08_27",
-        "src_ymf_the_green_triangle_1936_08_13"
+        "src_ymf_the_green_triangle_1936_08_13",
+        "src_ymf_the_green_triangle_1939_07_01"
       ],
       "open_questions": 0,
       "cross_links": [
@@ -15752,11 +15788,13 @@
         "history/coeducation-gender",
         "history/interwar-era",
         "history/wartime-kanawana",
+        "people/nelson-mcewen",
         "site/camp-otoreke",
-        "site/camp-perrot"
+        "site/camp-perrot",
+        "site/camp-perrot-girls-camp"
       ],
       "file_id": null,
-      "word_count": 1281,
+      "word_count": 1303,
       "tags": [
         "history"
       ],
@@ -17348,13 +17386,16 @@
         "f_4972",
         "f_4973",
         "f_5028",
-        "f_5029"
+        "f_5029",
+        "f_2641",
+        "f_3039"
       ],
       "sources_cited": [
         "src_brochure_1921",
         "src_brochure_1922",
         "src_brochure_1923",
         "src_gas_bag_1923",
+        "src_ia_canadian_camping_collection",
         "src_newspapers_gazette_1918b",
         "src_the_school_magazine_vol1_1912_13",
         "src_the_school_magazine_vol2_1913_14",
@@ -17374,7 +17415,7 @@
         "traditions/badges-and-honours"
       ],
       "file_id": null,
-      "word_count": 977,
+      "word_count": 1039,
       "tags": [
         "people"
       ],

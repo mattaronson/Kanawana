@@ -5,7 +5,7 @@
 
 ## Overview
 
-One day in the summer of 1933 the Kanawana staff took on the rest of the camp at baseball, and lost, 14 to 11. The game was remembered for one play. "The highlight of the game," the camp newspaper reported, "came from Mr Howard Langille who stopped a fast one with his left headlight."[^1] Langille was a student then, working his way through McGill. Eight summers later he was Chief of the camp, and in the second year of the war he went on the radio to tell Montreal what Kanawana was for.
+One day in the summer of 1933 the Kanawana staff took on the rest of the camp at baseball, and lost, 14 to 11. The camp newspaper picked out one play. "The highlight of the game," it reported, "came from Mr Howard Langille who stopped a fast one with his left headlight."[^1] Langille was a student then, working his way through McGill. Eight summers later he was Chief of the camp, and in the second year of the war he went on the radio to tell Montreal what Kanawana was for.
 
 ![The dining hall at Kanawana, some time between 1914 and 1940](../../assets/images/historical/concordia-1914-1940.jpg)
 *The dining hall, some time between 1914 and 1940. Concordia University Archives.*
@@ -20,7 +20,7 @@ He turned up in the news again in August. At the camp circus of 1933 he did very
 
 ## The year of the 110 oranges
 
-In 1935 Langille had the Seniors, the boys of 14 to 17.[^4] [[people/greig-macdiarmid|Greig Macdiarmid]] was in his first summer as Chief, with Ernie Taylor leading the Juniors and Lorne Hamilton the Juveniles.[^5]
+In 1935 Langille had the Seniors, the oldest boys.[^4] [[people/greig-macdiarmid|Greig Macdiarmid]] was in his first summer as Chief, with Ernie Taylor leading the Juniors and Lorne Hamilton the Juveniles.[^5]
 
 That year's circus gave out oranges as prizes, some 250 of them, and Langille set a camp record. About 110 of the oranges, wrote *The Green Triangle*, "went to Howie Langille either by hook or by crook."[^6] [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]] has the rest of that afternoon.
 
@@ -30,7 +30,7 @@ He finished his training in 1936-37 and went to work for the YMCA in Halifax.[^7
 
 When Macdiarmid went overseas at the end of 1939, Kanawana needed a new Chief. At the circus of July 1940 there were 330 oranges to be won, "but Chief failed to reach the all camp record for winning them. He set this record in 1935, when he won 110 oranges, either by hook or by crook."[^9] The paper did not trouble to say who the Chief was. Every boy knew, and so can we, because the record was Langille's.
 
-The Chief of 1940 seems to have enjoyed himself. On a staff day off he shot a thirty-five at golf, and he slept out under the sky with two of the others.[^10]
+The Chief of 1940 seems to have enjoyed himself. On a staff day off the paper had "'Chief' shooting a thirty-five - then going to the third hole after dinner," and that week he slept out at Farewell Rock with two of the others.[^10]
 
 ## Ten minutes to nine
 
@@ -50,8 +50,6 @@ Kanawana expected thirty or more boys that summer who had been sent to Canada fr
 ## On to London
 
 It was Langille's last summer as Chief. Before the end of March 1942 he had left Montreal to work for the London YMCA.[^12] [[people/rh-hanagan|R. H. Hanagan]] was Camp Director that summer. What became of Howie Langille after that is not known.
-
-His record in oranges may still stand.
 
 ## Related Articles
 

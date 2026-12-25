@@ -118,3 +118,10 @@ nothing read here writes it out in full.
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article synthesizes existing, already-researched facts (f_0047, f_0048, f_0078, f_0092, f_0941) drawn from directors-index.md and wartime-kanawana.md's prior RESEARCH passes on the 1935 chronicle, the 1941 CFCF broadcast, and the McMorris thesis. No new web research was conducted for this spawn; Langille remains one of the thinnest-documented directors in the KB (5 facts, 3 sources, all pre-existing) despite being the best-documented single wartime season. -->
+
+## Review, 2026-12-25
+
+Checked against the Green Triangle, the 1935 history, the 1941 script and the annual reports. All quotations hold.
+- The golf score: "shot a thirty-five" missed the joke, which is that he then went on to the third hole. Now quoted.
+- Seniors "of 14 to 17": the ages are not in the source. Now "the oldest boys."
+- Last line about oranges cut.

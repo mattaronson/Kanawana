@@ -103,3 +103,14 @@ By 1935, staffing had further stabilized under Camp Chief Greig Macdiarmid, with
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article synthesizes already-researched facts (f_0262, f_0293, f_0304, f_0440, f_1404, f_1405, f_1407, f_1408, f_1846, f_1847, plus the 1921-1923 staffing facts already narrated in directors-index.md's "Staff by Era" section and the Council Ring's own construction facts), the product of prior RESEARCH passes on the 1921-1923 brochures, the Gas Bag, McMorris's thesis, and Woodcraft League history. No new web research was conducted for this spawn -- this is a Workstream C4 connective-narrative WRITE task, strictly synthesizing already-cited material per the operator-approved plan. The Depression-era financial/attendance gap (Open Question 1) is flagged honestly rather than papered over, consistent with the plan's instruction that thin material should say so rather than invent continuity. -->
+
+## Review, 2026-12-25
+
+Checked against the 1921-1923 brochures, the 1919, 1924, 1925 and 1929 annual reports, the 1923 Gas Bag, the 1935 history, McMorris and the Green Triangle.
+- Astronomical visitor of 1922: was guessed to be Motherwell; the brochure names W. T. B. Crombie.
+- Large K: was "the highest honour the staff could earn"; the 1922 brochure calls it the camp's highest award, open to boys.
+- Abraham: "business manager since about 1914" cut to a ninth year at camp in 1922, which is all the brochure says.
+- The brochure filed under 1923 names Paterson as director and L. P. Little as captain of the 1924 McGill rugby team, so it was probably printed for 1924. Dates resting on it are softened.
+- Council Ring: "in tiers" and "Silver Bay in 1910" removed. McMorris has neither. Jensen and Seton rest on f_1563 (inferred), now cited apart. The canvas teepee of 1927 was not said to be in the ring.
+- "The first anyone had tried" is now "the earliest we know of."
+- Not cached, checked against KB facts only: the Gazette of 1918, HistClo, Wikipedia, the Birch Bark Roll, the Motherwell obituary.

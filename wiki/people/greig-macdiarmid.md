@@ -12,7 +12,7 @@ Greig Macdiarmid was the Chief at Kanawana for the last five summers before the 
 
 ## "Little speed boys, little speed"
 
-He belonged to the Montreal Y before he worked for it, as a member of the Central Branch Boys' Division. In 1925 or early 1926 he was taken on staff, as assistant to J. G. MacKinnon in the Y's work at Verdun and St. Paul, and in September 1927 he was put in charge there for a time in MacKinnon's place.[^2]
+He belonged to the Montreal Y before he worked for it, as a member of the Central Branch Boys' Division. By September 1925 he was on the staff, as assistant to J. G. MacKinnon in the Y's work at Verdun and St. Paul, and in September 1927 he was put in charge there for a time in MacKinnon's place.[^2]
 
 By 1933 he was at Kanawana, and not for the first time. That July the camp newspaper, the *Green Triangle*, had news from Junior camp:[^3]
 
@@ -39,7 +39,7 @@ Chiefs in those days were also expected to show results, and one way was to put 
 
 ## Mon cher M. McDiarmid
 
-He also put out a book about the camp. No copy of it is known, and what we have is a review, of a kind. In March 1937 the *Green Triangle* printed a comic letter to the Chief, written in stage French and signed with the name of a Mr. Pagé who worked at Kanawana. The writer has received the Chief's book and is looking at his picture on the first page:[^15]
+He also put out a book about the camp, unless it was only the yearly brochure. No copy has been found, and what we have is a review, of a kind. In March 1937 the *Green Triangle* printed a comic letter to the Chief, written in stage French and signed with the name of a Mr. Pagé who worked at Kanawana. The writer has received the Chief's book and is looking at his picture on the first page:[^15]
 
 > "De firs page she is amuse me. Tonnere, monsieur, your picture she's got hair on top."
 
@@ -47,7 +47,7 @@ The second page tells him that "Camping is fun," and he begs to differ. A camper
 
 ## On the air
 
-In the fall of 1938 and the spring of 1939 Kanawana went on the radio, with campers and staff performing for the city on station CFCF. [[documents/kanawana-on-the-radio|Kanawana on the Radio]] tells that story. At the end of the broadcast of 10 June 1939 the Chief was handed the microphone, and he said what he thought a camp was for:[^16]
+In the fall of 1938 and the spring of 1939 Kanawana went on the radio, with campers and staff performing for the city on stations CBM and CFCF. [[documents/kanawana-on-the-radio|Kanawana on the Radio]] tells that story. At the end of the broadcast of 10 June 1939 the Chief was handed the microphone, and he said what he thought a camp was for:[^16]
 
 > "The camp exists as a unit of the YMCA to serve the boyhood of Montreal. That is our job. We are trying to do it to the best of our ability."
 
@@ -86,16 +86,16 @@ Greig Macdiarmid died suddenly on 21 May 1962. *Canadian Camping* closed its not
 ## Sources
 
 [^1]: "In Memoriam: J. G. 'Greig' Macdiarmid, May 21st, 1962," *Canadian Camping*, December 1962, pp. 17-18. <!-- src_ia_canadian_camping_1962_12 -->
-[^2]: YMCA of Montreal, annual reports for 1925-26 and 1927-28. The first covers the eleven months to 31 March 1926, so Macdiarmid joined the staff some time between May 1925 and March 1926. <!-- src_ia_ymca_montreal_annual_reports_collection -->
+[^2]: YMCA of Montreal, annual reports for 1925-26 and 1927-28. The first says that MacKinnon, "with" Macdiarmid, took charge at Verdun in September 1925. <!-- src_ia_ymca_montreal_annual_reports_collection -->
 [^3]: *The Green Triangle*, 29 July 1933. <!-- src_ymf_the_green_triangle_1933_07_29 -->
-[^4]: *The Green Triangle*, August 1932. The spelling makes this very likely, but not certain, to be the same man.
+[^4]: *The Green Triangle*, 6 August 1932. The spelling makes this very likely, but not certain, to be the same man. <!-- src_ymf_the_green_triangle_1932_08_06 -->
 [^5]: The Y's annual report for 1925-26 prints both "W. J. G. Macdiarmid" and "J. Greig Macdiarmid." No source says what the W and the J stood for. "Greg" is in *The Green Triangle*, 5 August 1933. <!-- src_ia_ymca_montreal_annual_reports_collection src_ymf_the_green_triangle_1933_08_05 -->
 [^6]: YMCA of Montreal, annual report for the year ending 31 March 1935. <!-- f_5748 src_cache_sgw_ymca_annual_report_1935 -->
 [^7]: "A History of Kamp Kanawana," 1935 season. <!-- src_history_1935 -->
 [^8]: "A History of Kamp Kanawana," 1935 season. <!-- src_history_1935 -->
-[^9]: *The Green Triangle*, 6 July 1935. <!-- src_ia_ymca_montreal_annual_reports_collection -->
-[^10]: *The Green Triangle*, 30 June 1935. The barn was the paper's joke. It ran the story again on 17 October 1936. <!-- src_ia_ymca_montreal_annual_reports_collection -->
-[^11]: *The Green Triangle*, 6 July 1935. <!-- src_ia_ymca_montreal_annual_reports_collection -->
+[^9]: *The Green Triangle*, 6 July 1935. <!-- src_ymf_the_green_triangle_1935_07_06 -->
+[^10]: *The Green Triangle*, 30 June 1935. The barn was the paper's joke. It ran the story again on 17 October 1936. <!-- src_ymf_the_green_triangle_1935_06_30 src_ymf_the_green_triangle_1936_10_17 -->
+[^11]: *The Green Triangle*, 6 July 1935. <!-- src_ymf_the_green_triangle_1935_07_06 -->
 [^12]: *The Green Triangle*, 29 July 1938. <!-- src_green_triangle_1938 -->
 [^13]: *Report of Kamp Kanawana 1936*, quoted in Grace McMorris, "An Experience That Lasts a Lifetime," MA thesis, Concordia University, 2023. <!-- src_mcmorris_thesis -->
 [^14]: *Report of the Camp Director 1937*, quoted in McMorris, "An Experience That Lasts a Lifetime," 2023. <!-- src_mcmorris_thesis -->

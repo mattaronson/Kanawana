@@ -133,3 +133,9 @@ Eastern Communities executive secretaryship six years before the 1954 move this 
 
 11. YMCA of Montreal annual report for the year ending **31 March 1943** [src_ymf_sgw_ymca_annual_report_1943], the staff paragraph: Hanagan's arrival as Boys' Work Secretary of Central Branch "transferred from Toronto", and Harold Potter's resignation from that post. Read 2026-09-08 under p_490. See [f_5745], [f_5746].
 12. YMCA of Montreal annual report for the year ending **31 March 1948** [src_ymf_sgw_ymca_annual_report_1948], the secretarial-staff paragraph: Hanagan's resignation from the Eastern Communities executive secretaryship and Roy D. Locke's succession. Read 2026-09-08 under p_490. See [f_5745].
+
+## Review, 2026-12-25
+
+Checked against McMorris, the 1946 canoe brochure and the annual reports of 1943 and 1948.
+- "A reporter came up for the circus" removed. The Gazette ran a story; nothing says how it was got.
+- Not cached, checked against KB facts only: the Gazette of 1942, the Year Books.
