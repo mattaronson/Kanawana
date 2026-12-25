@@ -1,4 +1,4 @@
-# The First Years at Lake Kanawana (1910-1923)
+# The First Years at Lake Kanawana (1910-1924)
 
 *Status: draft | Sources: 18*
 *Last Updated: 2026-12-25*
@@ -45,11 +45,11 @@ The camp grew through the First World War. In July 1918 the Montreal *Gazette* r
 
 That month the camp had visitors with a movie camera. Mr. and Mrs. Frank Lawes of London, England, were touring the world filming the work of the YMCA, and they shot a reel at Kanawana.[^13] If it turns up, it may be the oldest film of the camp.
 
-## The camp of 1923
+## The camp of the early 1920s
 
 In 1921, 391 boys came in a season, a record. Sixteen of them were "unattached," meaning that they came from no branch of the YMCA.[^14]
 
-The brochure for 1923 shows what the camp had become. There were two large pavilions, one for meals and one with a fireplace for rainy days. The waterfront had boats, canoes, four diving boards and a zinc slide into the lake. There were an open-air chapel, a [[site/council-ring|Council Ring]] for woodcraft meetings, an icehouse and a hospital, and the water came from two mountain springs. The boys slept eight to ten to a tent, on wooden floors, with a counsellor.[^15]
+A brochure printed about 1924 shows what the camp had become. There were two large pavilions, one for meals and one with a fireplace for rainy days. The waterfront had boats, canoes, four diving boards and a zinc slide into the lake. There were an open-air chapel, a [[site/council-ring|Council Ring]] for woodcraft meetings, an icehouse and a hospital, and the water came from two mountain springs. The boys slept eight to ten to a tent, on wooden floors, with a counsellor.[^15]
 
 ![Kamp Kanawana Pictorial Review, 1923](../../assets/images/historical/1923-kamp-kanawana-pictorial-review.jpg)
 *"Kamp Kanawana Pictorial Review," from* The Gas-Bag Extra*, 1923: stories around the fire, the dining pavilion, the senior tents, basketry, wrestling, and what looks like a haircut, captioned "Next?" YMCA of Montreal fonds, Concordia University.*
@@ -80,7 +80,7 @@ The story goes on in [[history/interwar-era|Kanawana Between the Wars]].
 
 [^1]: YMCA of Montreal, 59th annual report, for the year ending 30 April 1910, Internet Archive. <!-- src_ia_ymca_montreal_annual_reports_collection -->
 [^2]: YMCA of Quebec, history of the camp, ymcaquebec.org. <!-- f_0014 -->
-[^3]: Kamp Kanawana brochure, 1923. The brochure of 1921 makes it five miles. <!-- src_brochure_1923 src_brochure_1921 -->
+[^3]: Kamp Kanawana brochure, about 1924. The brochure of 1921 makes it five miles. <!-- src_brochure_1923 src_brochure_1921 -->
 [^4]: William Fong, *J. W. McConnell: Financier, Philanthropist, Patriot*, 2008; "Kamp Kanawana History," 6 June 1951. <!-- f_4934 src_fong_mcconnell_2008 src_ia_kanawana_history_1951 -->
 [^5]: YMCA of Quebec, history of the camp, ymcaquebec.org. The association's reports give no count for 1910. The figure of 66 sometimes given for that summer belongs to 1909, the last season at Lake Saint-Joseph. <!-- f_1747 src_ymca_kanawana_history src_ia_sgw_annual_report_1910 -->
 [^6]: YMCA of Montreal, annual report, 1913. <!-- f_5193 src_ymf_sgw_ymca_annual_report_1913 -->
@@ -89,10 +89,10 @@ The story goes on in [[history/interwar-era|Kanawana Between the Wars]].
 [^9]: Kamp Kanawana brochures, 1921 and 1922, which count his ninth and tenth years. <!-- f_0054 f_0059 src_brochure_1921 src_brochure_1922 -->
 [^10]: *The Green Triangle*, Re-union Number, 17 October 1936. <!-- f_5513 src_ymf_the_green_triangle_1936_10_17 -->
 [^11]: "At Camp Kanawana," Montreal *Gazette*, July 11, 1918. <!-- f_1468 src_gazette_1918 -->
-[^12]: McMorris, *An Experience That Lasts a Lifetime*. By 1923 it was $8.50, including the return trip from Montreal. <!-- f_0708 src_mcmorris_thesis src_brochure_1923 -->
+[^12]: McMorris, *An Experience That Lasts a Lifetime*. By about 1924 it was $8.50, including the return trip from Montreal. <!-- f_0708 src_mcmorris_thesis src_brochure_1923 -->
 [^13]: "At Camp Kanawana," Montreal *Gazette*, July 11, 1918. <!-- f_0439 f_0608 -->
 [^14]: YMCA of Montreal, annual report for 1921-22. <!-- f_5166 src_ymf_sgw_ymca_annual_report_1921_1922 -->
-[^15]: Kamp Kanawana brochure, 1923. <!-- src_brochure_1923 -->
-[^16]: YMCA of Montreal, annual report for the year ending in the spring of 1924; *The Gas Bag*, 1923. The brochure printed before the season had named Philip G. Paterson, Boys' Work Secretary at the Westmount YMCA. <!-- src_ymf_sgw_ymca_annual_report_1924 src_gas_bag_1923 src_brochure_1923 -->
-[^17]: Honour Award ribbons, camp archive, some dated 1920; Kamp Kanawana brochure, 1923. <!-- f_1581 src_brochure_1923 -->
-[^18]: Kamp Kanawana brochure, 1923. <!-- src_brochure_1923 -->
+[^15]: Kamp Kanawana brochure. It is filed under 1923, but it names the camp director of 1924 and the captain of McGill's 1924 rugby team, so it was almost certainly printed for that year. <!-- src_brochure_1923 -->
+[^16]: YMCA of Montreal, annual report for the year ending in the spring of 1924; *The Gas Bag*, 1923. Philip G. Paterson, Boys' Work Secretary at the Westmount YMCA, had it the next year. <!-- src_ymf_sgw_ymca_annual_report_1924 src_gas_bag_1923 src_brochure_1923 -->
+[^17]: Honour Award ribbons, camp archive, some dated 1920; Kamp Kanawana brochure, about 1924. <!-- f_1581 src_brochure_1923 -->
+[^18]: Kamp Kanawana brochure, about 1924. <!-- src_brochure_1923 -->

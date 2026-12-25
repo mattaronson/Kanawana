@@ -26,7 +26,7 @@ A photograph of 1904 shows it in use: two storeys, a brick chimney, a wide cover
 
 Eighty-five men came that season, most of them between the 9th of July and the 4th of September. Few stayed long. Twenty-eight had between one and two weeks, and another twenty-eight came for what the committee called "odd days."[^8]
 
-Four men shared the charge of the camp: Archibald McKellar, an assistant secretary of the association; C. B. Powter, its assistant physical director; A. R. Ross; and [[people/billy-ball|Billy Ball]], who had brought the first party to the lake in 1894.[^9] In June 1902 Powter came back to the same lake with about 50 boys and opened a camp of his own, "Sans Egal," which people knew as Powter's Camp.[^10]
+Four men shared the charge of the camp: Archie Mackellar, an assistant secretary of the association; C. B. Powter, its assistant physical director; A. R. Ross; and [[people/billy-ball|Billy Ball]], who had brought the first party to the lake in 1894.[^9] In June 1902 Powter came back to the same lake with about 50 boys and opened a camp of his own, "Sans Egal," which people knew as Powter's Camp.[^10]
 
 The boys had visitors that summer. Among them were Dr. Harry Shaw and Dr. Charles Ogilvy, "old members of the Junior Department," who came up for a short time. They are the earliest old boys known to have gone back.[^11]
 

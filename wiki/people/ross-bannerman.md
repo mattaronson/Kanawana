@@ -9,7 +9,7 @@ D. Ross Bannerman was the head of the YMCA in Montreal from 1970 to 1978. He had
 
 ## A camp man from Saint John
 
-Bannerman came into YMCA work through [[people/nelson-mcewen|Nelson McEwen]], who had directed Kanawana at the start of the 1930s and left Montreal in 1947 to run the YMCA in Saint John, New Brunswick. Bannerman, Doug Allen, and Lloyd and Niles Ring all went into YMCA careers from Saint John in McEwen's time.[^1] Bannerman's name is on the Montreal YMCA's lists as well, as a Fellowship student at the Westmount branch in 1947 and in Notre-Dame-de-Grâce in 1949.[^2]
+Bannerman came into YMCA work through [[people/nelson-mcewen|Nelson McEwen]], who had directed Kanawana at the start of the 1930s and went on to run the YMCA in Saint John, New Brunswick, from 1947. Bannerman, Doug Allen, and Lloyd and Niles Ring all went into YMCA careers from Saint John in McEwen's time.[^1] Bannerman's name is on the Montreal YMCA's lists as well, as a Fellowship student at the Westmount branch in 1947 and in Notre-Dame-de-Grâce in 1949.[^2]
 
 In the summer of 1951 he directed Camp Pascobac, at Kars, on Belleisle Bay in New Brunswick. The Y's Men's Club of Saint John had bought the land in 1928, and ran the camp there with the YMCA for fifty years.[^3]
 

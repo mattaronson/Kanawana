@@ -22,7 +22,7 @@ Teenagers could still go off into the wilderness with [[site/les-voyageurs-de-la
 
 Peter Goddard was the next director. In a letter to campers in November 1982 he looked back on the season just over. "Like a lot of you, it was my first summer at Kanawana," he wrote, "and, as I have told many people already, I have never seen such a group of people who wanted so much to have a good time." The YMCA still listed him as director in its report for 1986.[^5]
 
-Goddard and his staff also took on a job for the whole country. The first National Camping Day was coming, on 14 April 1983, and somebody had to get 6,500 posters out to the camps of Canada. The Canadian Camping Association thanked "Peter Goddard and the staff of Kamp Kanawana in Montreal for accepting the tremendous task of mailing to every camp."[^6] Goddard went on to help with the association's plans for International Youth Year in 1985.[^7]
+Goddard and his staff also took on a job for the whole country. A new yearly National Camping Day was to begin on 14 April 1983, and somebody had to get 6,500 posters out to the camps of Canada. The Canadian Camping Association thanked "Peter Goddard and the staff of Kamp Kanawana in Montreal for accepting the tremendous task of mailing to every camp."[^6] Goddard went on to help with the association's plans for International Youth Year in 1985.[^7]
 
 ## What the ads said
 
@@ -42,7 +42,7 @@ In the winter of 1988 Jay wrote an article for *Canadian Camping Magazine* calle
 
 > "Our responsibility must expand beyond ensuring that our campers have a safe and rewarding summer experience, it must also include that we are guardians of our fragile environment."
 
-It appeared in the last issue the magazine ever published. [[traditions/acid-rain|Acid Rain and the Camps]] tells more.
+No later issue of the magazine is known. [[traditions/acid-rain|The Stranger with the Chainsaw]] tells more.
 
 ![Voyageurs plaque, 1988](../../assets/images/plaques/voyageurs-1988.jpg)
 *The Voyageurs of 1988. Copyright All rights reserved by Kanawana.*

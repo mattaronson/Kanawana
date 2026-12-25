@@ -46,7 +46,7 @@ No source says outright that the priest and the YMCA's Guiton were the same man.
 - [[people/staff-1920s|On Staff in the 1920s]]
 - [[people/w-j-holliday|W. J. Holliday]]
 - [[documents/green-triangle|The Green Triangle]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1923)]]
+- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1924)]]
 
 ## Sources
 

@@ -7,7 +7,7 @@
 
 Les Voyageurs de la Vérendrye was Kanawana's camp for teenagers who had outgrown camp. It had almost none of the usual things: no bugle, no dining hall, no program. Five boys and a leader took two canoes into the bush of northern Quebec, some 300 miles above Montreal, and came out again two, three or four weeks later.
 
-It began in 1959 with thirty boys. For most of the 1960s it had its own base in the woods at Lac Landron. By 1970 more than 500 teenagers had been through it, and in the 1980s it was still sending young people out on fourteen-day trips. [[people/a-ross-seaman|A. Ross Seaman]], the director of Kanawana in its early years, is remembered as its founder.[^1]
+It began in 1959 with thirty boys. For most of the 1960s it had its own base in the woods at Lac Landron. By 1970 more than 500 teenagers had been through it, and in the 1980s it was still sending young people out on trips of twelve days. [[people/a-ross-seaman|A. Ross Seaman]], the director of Kanawana in its early years, is remembered as its founder.[^1]
 
 ![Advertisement for Les Voyageurs de la Vérendrye, about 1981](../../assets/images/art/voyageurs-ad-1981.jpg)
 *Layout for a bilingual advertisement, about 1981. Copyright All rights reserved by Kanawana.*

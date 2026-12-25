@@ -66,7 +66,7 @@ This is the short version of the story. Each entry leads to an article that tell
 | 1968 | Girls come to Kanawana as campers for the first time, 66 of them. See [[history/coeducation-gender\|Coeducation and Gender at Kanawana]].[^30] |
 | 1969 | [[people/geoff-anderson\|Geoff Anderson]] is director.[^31] |
 | 1970 | [[people/james-h-turner\|James H. Turner]] begins two summers as director.[^32] |
-| 1971 | Some forty-five teenagers act out the world's quarrels over money, with paint in their water pistols, in [[history/project-noosphere\|Project Noosphere]].[^33] |
+| 1971 | Some forty-five young people act out the world's quarrels over money, with paint in their water pistols, in [[history/project-noosphere\|Project Noosphere]].[^33] |
 | 1972 | The first all-female canoe trip. Its plaque says "Power to the Women!"[^34] Who directed the camp that summer is not certain.[^35] |
 | 1973 | [[people/leo-robitaille\|Leo Robitaille]] is director.[^36] |
 | 1974 | [[people/derek-walsh\|Derek Walsh]] becomes director, with a young [[people/notable-alumni/stuart-mclean\|Stuart McLean]] as his assistant for two summers.[^37] |
@@ -81,7 +81,7 @@ This is the short version of the story. Each entry leads to an article that tell
 | Year | What happened |
 |---|---|
 | 1982 | Peter Goddard becomes director.[^41] |
-| 1983 | Goddard and his staff mail out 6,500 posters for Canada's first [[connections/institutional-lineage/national-camping-day\|National Camping Day]], on 14 April.[^42] |
+| 1983 | Goddard and his staff mail out 6,500 posters for a revived [[connections/institutional-lineage/national-camping-day\|National Camping Day]], on 14 April.[^42] |
 | 1986 | [[people/bruce-netherwood\|Jay Netherwood]] follows Goddard.[^43] |
 | 1988 | Netherwood warns Quebec's camps about [[traditions/acid-rain\|acid rain]], in French and in English. See [[history/kanawana-in-the-1980s\|Kanawana in the 1980s]].[^44] |
 | 1989 | [[people/bruce-netherwood\|Bruce Netherwood]] takes over from his brother.[^45] |

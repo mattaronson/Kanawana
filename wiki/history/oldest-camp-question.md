@@ -103,7 +103,7 @@ Even the date of 1894 has not always been the camp's own answer. For much of its
 [^12]: "At Camp Kanawana," *The Gazette* (Montreal), 11 July 1918. <!-- f_0949 f_0437 src_newspapers_gazette_1918 -->
 [^13]: RKY Camp, history page. Kanawana's own figures for 1943 and 1944 are 1,343 and 1,450 boy-weeks. <!-- f_4776 src_rky_camp -->
 [^14]: Connaught Laboratories, history of polio in Canada. <!-- f_1170 -->
-[^15]: YMCA of Montreal, annual report for the 1946 season. Grace McMorris's thesis of 2023 says there were six cases at the camp and that Dr. Cushing advised cancelling trips and staying open. The annual report mentions only the epidemic's effect on attendance. <!-- f_2148 f_0224 src_mcmorris_thesis src_ia_ymca_montreal_fonds_collection -->
+[^15]: YMCA of Montreal, annual report for the 1946 season. Grace McMorris's thesis of 2023 says there were six cases at the camp, that canoe trips, hikes and visits were cancelled, and that Dr. Cushing, a pediatrician who visited, approved of staying open. The annual report mentions only the epidemic's effect on attendance. <!-- f_2148 f_0224 src_mcmorris_thesis src_ia_ymca_montreal_fonds_collection -->
 [^16]: Kelley Byrne, *Canadian Camping Magazine*, Winter 1987. <!-- f_4742 src_ia_canadian_camping_collection -->
 [^17]: *165 Years of Community Building*, p. 28. <!-- f_4741 src_ymca_halifax_165th_yearbook -->
 [^18]: Quebec Anglophone Heritage Network, on the YMCA camp at Saint-Adolphe-d'Howard. <!-- f_1104 -->

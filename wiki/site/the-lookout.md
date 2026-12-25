@@ -71,7 +71,7 @@ There is one way for both to be right. The YMCA bought its land from [[people/pa
 - [[site/places-and-locations|Places and Names at Kanawana]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[people/page-family|The Pagé Family of Saint-Sauveur]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1923)]]
+- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1924)]]
 - [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
 - [[traditions/section-names|Section Names at Kanawana]]
 - [[traditions/myths-and-legends|Kanawana Myths and Legends]]

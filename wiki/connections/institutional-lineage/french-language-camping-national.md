@@ -41,7 +41,7 @@ There were French-speaking children, and French camps, well beyond Quebec. In 19
 
 In 1987 the presidents of the provincial associations approved the committee's recommendations for a language policy.[^11] The committee also found people to translate for the magazine. What it could not find was writers. "It is up to us," Pouliot-Marier told her French-speaking readers in the winter of 1988. "How about doing something about it? Send articles!!"[^12]
 
-That very issue had one from Kanawana. Jay Netherwood's article on acid rain appeared in both languages, as "L'Étranger" and "The Stranger." It turned out to be the magazine's last issue.[^13]
+That very issue had one from Kanawana. Jay Netherwood's article on acid rain appeared in both languages, as "L'Étranger" and "The Stranger." No later issue of the magazine is known.[^13]
 
 ## The YMCA's turn
 

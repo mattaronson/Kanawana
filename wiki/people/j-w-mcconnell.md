@@ -47,7 +47,7 @@ He died in 1963, but the foundation still gives. It describes its relationship w
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[people/page-family|The Pagé Family of Saint-Sauveur]]
 - [[people/rl-charlton|R. L. Charlton]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1923)]]
+- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1924)]]
 - [[site/kanawana-buildings|The Buildings of Kanawana]]
 
 ## Sources

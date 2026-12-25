@@ -77,7 +77,7 @@ People have also misremembered. Over the years the association's own reports hav
 ## Related Articles
 
 - [[history/before-1894|Before Kanawana: The Road to the First Camp (1873-1893)]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1923)]]
+- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1924)]]
 - [[people/billy-ball|Billy Ball]]
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]

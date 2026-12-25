@@ -9,7 +9,7 @@ Summer camp fills Kanawana for eight weeks or so. For the rest of the year, and 
 
 ## The world in a fortnight
 
-In the summer of 1971 a group of young people borrowed the camp for two weeks. They divided 46 teenagers into three villages, rich, middling and poor, gave them money and coloured water pistols, and left them to it. There were coups and trade treaties. [[history/project-noosphere|Project Noosphere]] tells how it turned out.[^1]
+In the summer of 1971 a group of young people borrowed the camp for two weeks. They divided 46 people, most of them between 15 and 20, into three villages, rich, middling and poor, gave them money and coloured water pistols, and left them to it. There were coups and trade treaties. [[history/project-noosphere|Project Noosphere]] tells how it turned out.[^1]
 
 ## Cubs, scouts and canoeists
 

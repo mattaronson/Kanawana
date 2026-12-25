@@ -2229,7 +2229,7 @@
         "site/les-voyageurs-de-la-verendrye"
       ],
       "file_id": null,
-      "word_count": 2618,
+      "word_count": 2637,
       "notes": "v4.75: Peter Goddard confirmed (Peter Gilling Goddard 1953-2016, obituary condolence). Nelson McEwen tenure extended c.1927-1947. Derek Walsh exhausted. Gap periods updated. | 2026-07-07: applied operator's standing conflict-resolution policy (documented sources take precedence over oral history) to resolve c_004, c_015, c_016, c_017 -- Gary White's Kanawana tenure narrowed to FY2001-2002, Sean Day's start corrected to 2008, Nicolas Garcia's spelling/end-date corrected to March 2014, Rossy Foundation corrected to Tyndale St-Georges. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- standardized header, moved dated correction narrative from table cells into a new visible Revision History section, corrected open_questions count (was stale at 7, actual count is and remains 14). No facts, citations, or open questions dropped; status unchanged. | 2026-07-11: Added wiki-links to Howie Langille and Ross Bannerman table rows and Related Articles, pointing to their new standalone Workstream C1 articles. | 2026-07-11: Added wiki-links to Bruce Netherwood (Camp Directors table, Pip Award table, Related Articles) pointing to the new standalone article. | 2026-07-11: Added wiki-links to Gary White, David Leduc, Kate Taylor, Marie-Pierre Lacasse table rows and Related Articles, pointing to new standalone institutional-role-director articles. | 2026-07-11: Added wiki-links to Greig Macdiarmid, Francois Dauphin, Nicolas Garcia, Morgan Carter, Arleen Boyer, Justin Caldwell (Two-Tier Era + Staff by Era tables) and Matt/Dan Aronson (Related Articles), per the operator's revised C5 policy.",
       "tags": {
         "era": [
@@ -2503,7 +2503,7 @@
         "site/les-voyageurs-de-la-verendrye"
       ],
       "file_id": null,
-      "word_count": 1409,
+      "word_count": 1414,
       "notes": "E1 REVIEW (2026-02-19): Fixed source counts (85 total, 74 extracted, 11 IA documents). Restructured with newspaper sources, Pip Award pages, biographical sources. 2026-06-21: Added 1966-67 annual report (f_1335), expanded 12B01/14D holdings detail (f_1337), expanded Kautz YMCA Archives entry (f_1339). Updated statistics to 138 sources, 1355 facts, KB v4.74. 2026-07-09: Resolved/clarified 3 of 7 open questions (McMorris thesis now read in full; Trent OCA/CCA fonds largely resolved via Derek Walsh; BAnQ Advitam notice clarified as a separate deposit from the Concordia fonds). Refreshed Source/KB Statistics tables to current totals (580 sources, 1790 facts, KB v5.02) -- the detailed primary/secondary/tertiary category breakdown remains a March-2026 tally, flagged stale, not recomputed this pass. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed the old-style HTML-comment header, replaced with the standardized header (Sources field uses the project's current total-sources count, since this meta article is itself a sources catalog rather than a cited-source article). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -3254,7 +3254,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 1944,
+      "word_count": 1947,
       "notes": "v4.75: McEwen as CCA co-founder with Taylor Statten added. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- added the standardized two-line header (previously had only the old-style HTML-comment header), moved the c_020 (OCA founding-date reconciliation) editorial-resolution narrative into a new visible Revision History section. Corrected open_questions count (was stale at 5, actual is 6). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6253,7 +6253,7 @@
         "traditions/order-of-owens"
       ],
       "file_id": null,
-      "word_count": 1484,
+      "word_count": 1486,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -9862,7 +9862,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 2189,
+      "word_count": 2190,
       "notes": "2026-07-11: Workstream B hub page. Synthesizes existing wiki articles into a decade-by-decade navigation hub per the approved wiki-expansion plan; adds no new facts or sources of its own (kb_facts_used/sources_cited intentionally empty -- every claim is already cited in the linked articles). Status left at 'draft' rather than following the normal RESEARCH+RALPH draft bar, since this is explicitly a hub/navigation page, not a primary-content article. | 2026-07-11: Linked all four new Workstream C4 era articles into the Decades-at-a-Glance table and decade prose sections, replacing \"no dedicated article yet\" placeholders. This delivers the hub-splitting stretch goal flagged in Open Question 2 (now resolved and removed). | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -14045,7 +14045,7 @@
         "site/kanawana-post-office"
       ],
       "file_id": null,
-      "word_count": 1942
+      "word_count": 1952
     },
     {
       "article_id": "points-of-contact",
@@ -14605,7 +14605,7 @@
         "traditions/french-language-camping"
       ],
       "file_id": null,
-      "word_count": 1185,
+      "word_count": 1184,
       "open_questions": 4
     },
     {
@@ -15045,7 +15045,7 @@
         "traditions/wilderness-camp-1973"
       ],
       "file_id": null,
-      "word_count": 1456,
+      "word_count": 1458,
       "tags": [
         "spinout"
       ],
@@ -15559,7 +15559,7 @@
     },
     {
       "article_id": "first-years-at-lake-kanawana",
-      "title": "The First Years at Lake Kanawana (1910-1923)",
+      "title": "The First Years at Lake Kanawana (1910-1924)",
       "wiki_folder": "history",
       "status": "draft",
       "status_history": [
@@ -15622,7 +15622,7 @@
         "site/the-kanawana-site"
       ],
       "file_id": null,
-      "word_count": 1322,
+      "word_count": 1355,
       "tags": [
         "history"
       ],
@@ -16262,7 +16262,8 @@
         "f_5639",
         "f_5643",
         "f_6199",
-        "f_6200"
+        "f_6200",
+        "f_6311"
       ],
       "sources_cited": [
         "src_cache_sgw_ymca_annual_report_1967",
@@ -16294,7 +16295,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 1427,
+      "word_count": 1428,
       "tags": [
         "site"
       ],
@@ -16785,7 +16786,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 2054,
+      "word_count": 2064,
       "tags": [
         "site"
       ],
@@ -17195,7 +17196,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 916,
+      "word_count": 923,
       "tags": [
         "traditions"
       ],

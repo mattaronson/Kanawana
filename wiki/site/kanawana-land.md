@@ -77,7 +77,7 @@ It never happened. The land on Lac Becsies had been sold in 1986 and [[site/camp
 - [[site/lake-wilson|Lake Wilson]]
 - [[site/camp-becsies|Camp Becsies]]
 - [[connections/related-camps/camp-weredale|Camp Weredale]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1923)]]
+- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1924)]]
 
 ## Sources
 

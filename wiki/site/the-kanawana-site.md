@@ -83,7 +83,7 @@ People knew these hills long before 1910. The Laurentians are in the traditional
 - [[site/council-ring|The Council Ring]]
 - [[site/the-lookout|The Lookout]]
 - [[site/camp-otoreke|Camp Otoreke]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1923)]]
+- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1924)]]
 - [[people/j-w-mcconnell|J. W. McConnell]]
 
 ## Sources

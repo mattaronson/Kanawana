@@ -76,7 +76,7 @@ In the winter of 1968-69 the YMCA had a place called the Red Gate Ski Lodge, bet
 [^15]: "The Otoreke YMCA Ski Lodge: A Review," 1961-62, which adds that the snow was poor that winter. The association's own annual reports are rosier: the one for 1960 speaks of more than 100 members and the one for 1961 of 100. The review counts 143 in 1954-55. <!-- src_ymf_1961_the_otoreke_ymca_ski_lodge_a_review src_ymf_sgw_ymca_annual_report_1960 src_ymf_sgw_ymca_annual_report_1961 -->
 [^16]: "The Otoreke YMCA Ski Lodge: A Review," 1961-62. <!-- f_5042 src_ymf_1961_the_otoreke_ymca_ski_lodge_a_review -->
 [^17]: "The Otoreke YMCA Ski Lodge: A Review," 1961-62. <!-- src_ymf_1961_the_otoreke_ymca_ski_lodge_a_review -->
-[^18]: YMCA of Montreal, annual report, 1963. The report for 1962 still lists the ski lodge at Christieville. <!-- src_ymf_sgw_ymca_annual_report_1963 src_ymf_sgw_ymca_annual_report_1962 -->
+[^18]: YMCA of Montreal, annual report, 1963. The report for 1962 still lists the ski lodge at Christieville. <!-- f_6311 src_ymf_sgw_ymca_annual_report_1963 src_ymf_sgw_ymca_annual_report_1962 -->
 [^19]: YMCA of Montreal, 114th annual report, 1965-66. <!-- src_ymf_sgw_ymca_annual_report_1965 -->
 [^20]: YMCA of Montreal, annual report, 1967. <!-- src_cache_sgw_ymca_annual_report_1967 -->
 [^21]: Montreal YMCA newsletter, 3 January 1969. It does not connect Red Gate with Otoreke or with the Christieville lodge. <!-- f_6199 f_6200 src_ymf_newsletter_1969_01_03 -->

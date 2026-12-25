@@ -11,7 +11,7 @@ This is a guide to where it all is, for anyone who would like to look for themse
 
 ## What the camp wrote about itself
 
-A camp has to be advertised, and so the camp's brochures survive when much else does not. Those of 1921, 1922 and 1923 give the names of the directors and staff, the price of a week, the rules for badges and what to pack.[^1] [[documents/selling-kanawana|How Kanawana Found Its Campers]] looks at them as a set.
+A camp has to be advertised, and so the camp's brochures survive when much else does not. Those of 1921, 1922 and about 1924 give the names of the directors and staff, the price of a week, the rules for badges and what to pack.[^1] [[documents/selling-kanawana|How Kanawana Found Its Campers]] looks at them as a set.
 
 The campers wrote their own news. *The Gas Bag* came out in 1923, and [[documents/green-triangle|*The Green Triangle*]] began in 1932 and kept going until 1940.[^2] In the 1970s and 1980s the staff had *Ka-News*.[^3]
 
@@ -84,7 +84,7 @@ Hardly anything is known about who was in charge in many of the early summers, o
 
 ## Sources
 
-[^1]: Kamp Kanawana brochures, 1921, 1922 and 1923, Internet Archive. <!-- src_brochure_1921 src_brochure_1922 src_brochure_1923 -->
+[^1]: Kamp Kanawana brochures, 1921, 1922 and about 1924 (filed under 1923), Internet Archive. <!-- src_brochure_1921 src_brochure_1922 src_brochure_1923 -->
 [^2]: *The Gas Bag*, 1923; *The Green Triangle*, 1932 to 1940. The name came back for a newsletter in 1982. <!-- src_gas_bag_1923 src_ia_green_triangle_collection -->
 [^3]: *Ka-News*, 1977 to 1981. <!-- src_ka_news_1980 -->
 [^4]: Kamp Kanawana annual and directors' reports, 1964 to 1987, Internet Archive. <!-- src_ia_kanawana_report_1964 src_ia_kanawana_report_1979 src_ia_kanawana_report_1987 -->

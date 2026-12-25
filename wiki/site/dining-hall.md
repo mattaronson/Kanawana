@@ -67,7 +67,7 @@ He is there anyway. The [[traditions/plaque-culture|plaques]] that campers and s
 - [[people/julien-tasse|Julien Tassé]]
 - [[traditions/plaque-culture|What the Plaques Say]]
 - [[meta/plaque-audit|Reading the Plaques]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1923)]]
+- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1924)]]
 
 ## Sources
 

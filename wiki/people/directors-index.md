@@ -61,7 +61,7 @@ No name has come down for the summers of 1895, 1896, 1899, 1902, 1906, 1907, 190
 
 ## A fortnight at the lake
 
-The early camps were short, and the men in charge of them had other jobs. In 1898 there were two camps at Lake Saint-Joseph. Chapman and Paterson had twenty boys for two weeks. Then the men's camp opened with four people in charge, Archibald McKellar, C. B. Powter, A. R. Ross and W. H. Ball.[^46]
+The early camps were short, and the men in charge of them had other jobs. In 1898 there were two camps at Lake Saint-Joseph. Chapman and Paterson had twenty boys for two weeks. Then the men's camp opened with four people in charge, Archie Mackellar, C. B. Powter, A. R. Ross and W. H. Ball.[^46]
 
 Finding somebody was not always easy. In 1903, "on account of the difficulty in securing proper supervision, it was found necessary to take both Business and School Boys in one camp." Harry Ballantyne took charge of all 49.[^47]
 
@@ -128,7 +128,7 @@ Justin Caldwell, the present camp director, has been part of Kanawana since 2004
 [^12]: YMCA of Montreal, annual report for the year ending 30 April 1920. <!-- f_5883 src_ymf_sgw_ymca_annual_report_1920 -->
 [^13]: Kamp Kanawana brochure, 1921. <!-- src_brochure_1921 -->
 [^14]: Kamp Kanawana brochure, 1922. <!-- src_brochure_1922 -->
-[^15]: YMCA of Montreal, annual report for the year ending in the spring of 1924: the camp "was open under the direction of Mr. R. E. G. Davis." *The Gas Bag* of 1923 calls him "Chief Davis" too. The brochure printed before that season had named Philip G. Paterson. <!-- src_ymf_sgw_ymca_annual_report_1924 src_gas_bag_1923 src_brochure_1923 -->
+[^15]: YMCA of Montreal, annual report for the year ending in the spring of 1924: the camp "was open under the direction of Mr. R. E. G. Davis." *The Gas Bag* of 1923 calls him "Chief Davis" too. A brochure filed under 1923 names Philip G. Paterson, but it was almost certainly printed for 1924, the year Paterson directed: it mentions the captain of McGill's 1924 rugby team. <!-- src_ymf_sgw_ymca_annual_report_1924 src_gas_bag_1923 src_brochure_1923 -->
 [^16]: YMCA of Montreal, annual reports for the years ending 31 March 1925 and 1926. <!-- src_ymf_sgw_ymca_annual_report_1925 src_ymf_sgw_ymca_annual_report_1926 -->
 [^17]: YMCA of Montreal, annual report for the year ending 31 March 1927, and "Come to Kanawana," 1928. <!-- src_ymf_sgw_ymca_annual_report_1927 src_ymf_1928_come_to_kanawana_brochure -->
 [^18]: "Come to Kanawana," 1929. George Porteous was Boys' Work Secretary of the North Branch YMCA. <!-- f_5029 src_ymf_1929_come_to_kanawana_brochure -->

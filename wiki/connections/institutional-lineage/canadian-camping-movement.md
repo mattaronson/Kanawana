@@ -57,7 +57,7 @@ The directors taught each other by writing. [[connections/institutional-lineage/
 
 ## Posters, and a question
 
-In the spring of 1983 the association held its first [[connections/institutional-lineage/national-camping-day|National Camping Day]], and it was Kanawana's staff in Montreal who got 6,500 posters into the mail.
+In the spring of 1983 the association brought back [[connections/institutional-lineage/national-camping-day|National Camping Day]], first tried in 1967, and it was Kanawana's staff in Montreal who got 6,500 posters into the mail.
 
 By then the movement had begun to wonder about its own beginnings. "We need to know who opened the first camp in Canada," it told its members in the autumn of 1982, and asked for help with a list of all those opened before 1900, 1910 and 1920. "This kind of information has never been researched in detail."[^22] Kanawana belonged on that list. [[connections/institutional-lineage/movement-archive-turn|When the Camps Looked Back]] tells what the association did next.
 

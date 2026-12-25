@@ -48,7 +48,7 @@ He had been teaching part-time at Sir George Williams since 1963, in the new App
 
 When he retired from Dawson he went straight back to work at Concordia, in Leisure Studies. He and his wife, Margaret Bradley, also helped to build up Elderhostel, a learning program for older people, and were its hosts on the Loyola campus for three summers.[^19]
 
-Margaret Seaman was a camp director herself. She ran the girls' camp at Perrot in 1952, Camp Chapleau for the Old Brewery Mission, and the Junior League's camp, which later became [[connections/related-camps/camp-lighthall|Camp Lighthall]]. The Seamans' home community was Vankleek Hill, Ontario.[^20]
+Margaret Seaman was a camp director herself. She ran the girls' camp at Perrot in 1950 and 1952, Camp Chapleau for the Old Brewery Mission, and the Junior League's camp, which later became [[connections/related-camps/camp-lighthall|Camp Lighthall]]. The Seamans' home community was Vankleek Hill, Ontario.[^20]
 
 ## "Pass it on"
 
