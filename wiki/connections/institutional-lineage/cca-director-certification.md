@@ -7,7 +7,7 @@
 
 What did you need to become a camp director in Canada in 1982? As far as the country as a whole was concerned, nothing. That winter the magazine of the Canadian Camping Association called this a scandal, and started an argument.
 
-Two directors wrote back to say why it would not work, and it never did come to licences. The association wrote a course for directors instead. Meanwhile a professor in Montreal had just brought out the most thorough Canadian textbook on camps in half a century.
+Two directors wrote back to say why it would not work, and it never did come to licences. The association wrote a course for directors instead. Meanwhile a professor in Montreal had just brought out a textbook on running a camp, and one reviewer thought there had been nothing like it in Canada for fifty years.
 
 ## "This is not right!"
 
@@ -17,7 +17,7 @@ The editorial ran under the headline "The Time Is Now!"[^1]
 
 The editors wanted every director to complete a course of study and then serve an internship at a camp. If the directors did not look after this themselves, they warned, the government might do it for them.
 
-Some provinces had rules of their own. In Quebec the camps were inspected and accredited by the [[connections/institutional-lineage/quebec-camping-association|Quebec Camping Association]], and by 1980 directors had to meet the association's requirements for age and experience. That was the test that mattered to Kanawana. [[connections/institutional-lineage/quebec-camp-accreditation|Inspecting a Quebec Camp]] describes it.
+Some provinces had rules of their own. In Quebec the camps were inspected and accredited by the [[connections/institutional-lineage/quebec-camping-association|Quebec Camping Association]], and by 1980 their directors had to meet the association's requirements for age and experience. That was the test that mattered to Kanawana. [[connections/institutional-lineage/quebec-camp-accreditation|Inspecting a Quebec Camp]] describes it.
 
 ## "One year ten times"
 
@@ -43,7 +43,7 @@ The reviewer, Eanswythe Flynn, had directed a camp herself and had clearly been 
 
 There were 291 pages, with specimens of every form a camp office could need, and fifty-two sketches and charts drawn by Mrs. Wilkinson, "to whom the author pays high and affectionate tribute."
 
-Few of the books the association sold were Canadian. On its list for 1981 there were more than a hundred titles, most of them American, and only about fifteen from Canada. One of those was by [[people/derek-walsh|Derek Walsh]], who had been Kanawana's director until 1979. It was called *How to Promote Your Camp*, and came in English and French.[^6]
+Few of the books the association sold were Canadian. On its list for 1981 there were more than a hundred titles, most of them American, and only about three dozen from Canada. One of those was by [[people/derek-walsh|Derek Walsh]], who had been Kanawana's director until 1979. It was called *How to Promote Your Camp*, and came in English and French.[^6]
 
 ## The binder on the shelf
 

@@ -31,7 +31,7 @@ Dimock became dean of the YMCA's college in Chicago, which was later called Geor
 
 When Canadian camp people started a magazine of their own in February 1949, they gave him the opening article. He called it "The Magic of Camping." City life, he wrote, "is only half of life and education at their best," and camp was "the other half."[^4]
 
-Kanawana's people had their chance to hear him in April 1952, when some three hundred camp directors and counsellors met in the gymnasium at McGill for the spring conference of the Quebec Camping Association. The committee was led by [[people/roy-locke|Roy Locke]], Kanawana's director. Dimock was the chief speaker, and his subject at the banquet was "A Critical Look at Modern Camping."[^10]
+Kanawana's people had their chance to hear him in April 1952, when Dimock was the chief speaker at the spring conference of the Quebec Camping Association, in the gymnasium at McGill. The association's president that year was [[people/roy-locke|Roy Locke]], Kanawana's director. Some three hundred directors and counsellors were expected, and the subject of the banquet speech was "A Critical Look at Modern Camping."[^10]
 
 ## A pavilion in India
 
@@ -51,16 +51,16 @@ Since 1965 the American Camp Association has given a Hedley S. Dimock Award to p
 
 ## Sources
 
-[^1]: American Camp Association, "Hedley S. Dimock Biography"; and FamilySearch. The first issue of *Canadian Camping*, in 1949, said that Dimock was born in Saskatchewan.
-[^2]: "Hedley Dimock," Canada's Great War Album; and American Camp Association, "Hedley S. Dimock Biography."
+[^1]: American Camp Association, "Hedley S. Dimock Biography"; and FamilySearch. The first issue of *Canadian Camping*, in 1949, said that Dimock was born in Saskatchewan. <!-- f_0593 f_1548 f_2477 -->
+[^2]: "Hedley Dimock," Canada's Great War Album; and American Camp Association, "Hedley S. Dimock Biography." <!-- f_0594 f_0649 -->
 [^3]: Adele Statten Ebbs, writing about Wallace Forgie in *Canadian Camping*, April 1958. <!-- src_ia_canadian_camping_collection -->
 [^4]: Hedley S. Dimock, "The Magic of Camping," *Canadian Camping*, February 1949, pp. 7-8. <!-- src_ia_canadian_camping_collection -->
-[^5]: American Camp Association, "A Burgeoning World of Camp Research"; and the library record of the 1931 printing, 364 pages.
+[^5]: American Camp Association, "A Burgeoning World of Camp Research"; and the library record of the 1931 printing, 364 pages. <!-- f_0651 src_aca_dimock_bio src_hathitrust_camping_character -->
 [^6]: Interview with Adele Ebbs, *Canadian Camping*, Summer 1986. <!-- src_ia_canadian_camping_collection -->
-[^7]: "Two Approaches to Camp Staff Manuals," *Canadian Camping*, Winter 1973, pp. 12-13.
-[^8]: American Camp Association, "Hedley S. Dimock Biography."
+[^7]: "Two Approaches to Camp Staff Manuals," *Canadian Camping*, Winter 1973, pp. 12-13. <!-- src_ia_canadian_camping_collection -->
+[^8]: American Camp Association, "Hedley S. Dimock Biography." <!-- f_0596 f_0642 f_1455 -->
 [^9]: *Canadian Camping*, April 1952. <!-- src_ia_canadian_camping_collection -->
-[^10]: *Canadian Camping*, April and June 1952. <!-- src_ia_canadian_camping_collection -->
-[^11]: Family records give 4 October, at Burlingame, and the *Oakland Tribune* carried an obituary the next day. The Camp Tonakela report of June 1959 says 10 October, at San Francisco.
+[^10]: *Canadian Camping*, April 1952, which announced the conference. <!-- src_ia_canadian_camping_collection -->
+[^11]: Family records give 4 October, at Burlingame, and the *Oakland Tribune* carried an obituary the next day. The Camp Tonakela report of June 1959 says 10 October, at San Francisco. <!-- f_0648 f_1548 f_2876 -->
 [^12]: *Canadian Camping*, April 1959. <!-- src_ia_canadian_camping_collection -->
 [^13]: American Camp Association, "Hedley S. Dimock Biography" and award announcements, 2022 to 2026. <!-- src_aca_dimock_award_recipients_2022_2026 -->

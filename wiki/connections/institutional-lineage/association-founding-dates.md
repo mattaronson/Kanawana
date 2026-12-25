@@ -50,9 +50,9 @@ The presidents did not agree either. The annual meeting on 1 March 1967 was said
 
 The [[connections/institutional-lineage/quebec-camping-association|Quebec Camping Association]] could choose from even more. The English-speaking directors organized on 11 February 1937.[^10] The French-speaking directors started their own association in 1958, with [[people/tony-shorgan|Tony Shorgan]] as one of the leaders, and the two joined under one charter in January 1961.[^11]
 
-In August 1986 the members met at Camp Trois-Saumons and celebrated a twenty-fifth anniversary, counting from 1961.[^12] A few months later Ken Willis, Quebec's vice-president on the national board, wrote that "the organized camping movement in Quebec was born in 1938." Shorgan was already planning a fiftieth anniversary for 1988.[^13] Two years after turning twenty-five, the movement was getting ready to turn fifty.
+In August 1986 the members were to meet at Camp Trois-Saumons and celebrate a twenty-fifth anniversary, counting from 1961.[^12] A few months later Ken Willis, Quebec's vice-president on the national board, wrote that "the organized camping movement in Quebec was born in 1938." Shorgan was already planning a fiftieth anniversary for 1988.[^13] Two years after turning twenty-five, the movement was getting ready to turn fifty.
 
-Kanawana knows the problem. It has counted its own birthdays from 1894 and from 1909, sometimes in the same year. [[history/kanawana-birthdays|Kanawana's Birthdays]] has that story, and [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]] takes up the bigger one.
+Kanawana knows the problem. It has counted its own birthdays from 1894 and from 1909, sometimes in the same year. [[history/kanawana-birthdays|Kanawana's Two Birthdays]] has that story, and [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]] takes up the bigger one.
 
 ## Related Articles
 

@@ -123,3 +123,9 @@ One caution about the edition, which matters to anyone trying to obtain it. The 
 5. Publisher's announcement and **Eanswythe Flynn's review** of Robert E. Wilkinson, *Camps, Their Planning and Management* (C.V. Mosby, Toronto, 1981, 291 pp.), and the "Memo" on accreditation wording, *Canadian Camping* Vol. 33 No. 3 (May 1981), pp. 6-7, 11 [src_ia_canadian_camping_collection]. Found by the same read (issue 137). Note 8ao in the parent, where it is now uncited.
 6. "C.C.A. President" (the installation of **Jocelyn Palm**, with her biography and the 1981-1983 Executive), *Canadian Camping* Vol. 33 No. 4 (June 1981), p. 2, and "Publications," p. 5; with Professor F. M. Chapman's reference list in "Security and Disaster at Camp," Vol. 33 No. 2 (April 1981), p. 14 [src_ia_canadian_camping_collection]. Found by the same read (issues 136 and 138). Note 8ap in the parent, where it is now uncited.
 7. Rosaire Corbin, "Rapport spécial / Special Report" and the accompanying "Statistiques — Statistics 1980-1981" table, and **the C.C.A. publications catalogue** (HOW TO SERIES / LA SERIE COMMENT FAIRE pages and the Camp Administration list), *Canadian Camping* Vol. 33 No. 5 (October 1981), pp. 22-23 and catalogue pp. 2, 4, 7 [src_ia_canadian_camping_collection]. Found by the same read (issue 139). Note 8aq in the parent, where it is now uncited.
+
+## Review, 2026-12-25
+
+- "The most thorough Canadian textbook in half a century" is now given as the reviewer's opinion.
+- Canadian books on the 1981 list: "about fifteen" is now "about three dozen". 36 titles are starred as Canadian in the October 1981 catalogue.
+- Not confirmed in the cached issues: Johnstone's title at Camp Tawingo, and the 1980 Quebec rule on directors' age and experience.

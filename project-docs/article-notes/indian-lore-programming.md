@@ -267,3 +267,9 @@ That is where the movement's internal argument stood in 1987. Kanawana's own scr
 17. Ian Fowler, "New Brunswick holds Annual Counsellor Workshop," *Canadian Camping* Vol. 34 No. 3 (Autumn 1982), p. 13 [src_ia_canadian_camping_collection]. Found by the same read (issue 143).
 18. Editorial, "How Can You Buy or Sell the Sky? / Comment pouvez-vous acheter ou vendre le ciel?", and "A Prayer" attributed to Tom Whitecloud, *Canadian Camping* Vol. 35 No. 2 (Summer 1983) [src_ia_canadian_camping_collection]. Found by the word-for-word re-read of the digitized run (issue 147). The attribution of the editorial text to Ted Perry's 1972 screenplay for *Home*, rather than to Chief Seattle, is the settled scholarly position and is not stated by the magazine.
 19. Wendell White (Director, Camp Quin-Mo-Lac), "A Psalm of Praise," *Canadian Camping Magazine* Vol. 39 No. 1 (Summer 1987), p. 24, printed with "Sweet Grass and Candle" (words by Rev. John W. Oldham, music by R. Henry Kilborn and Oldham, written 26 March 1987) and Rev. David Spivey's psalm [src_ia_canadian_camping_collection]. Found by the word-for-word re-read of the digitized run (issue 162).
+
+## Review, 2026-12-25
+
+- No factual errors found. The New Brunswick conference of May 1982 confirmed (82 counsellors, 18 camps, Autumn 1982), and the issue added to its footnote.
+- Heading "A fine idea to me" changed. The 1932 *News Bulletin* is not cached and rests on f_5251.
+- Silver Bay, 1910 (f_1563) is an inferred fact.

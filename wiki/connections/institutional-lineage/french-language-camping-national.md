@@ -1,6 +1,6 @@
 # French Joins the Canadian Camping Association
 
-*Status: draft | Sources: 14*
+*Status: draft | Sources: 15*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -37,9 +37,9 @@ It was not all singing. John Latimer, the national president from 1971 to 1975, 
 
 ## Finding the others
 
-There were French-speaking children, and French camps, well beyond Quebec. In 1985 the committee published a directory of 24 of them.[^9] The work was led by two Quebecers, Gérard Bachand of Rawdon and Colette Pouliot-Marier, and by 1986 the committee had a member from outside Quebec, Michel Gratton of Hearst, in northern Ontario.[^10]
+There were French-speaking children, and French camps, well beyond Quebec. In 1985 the committee published a directory of 24 of them.[^9] The work was led by two Quebecers, Gérard Bachand of Rawdon and Colette Pouliot-Marier, and in 1986 the committee welcomed its second member from outside Quebec, Michel Gratton of Hearst, in northern Ontario.[^10]
 
-In 1987 the association's Council of Presidents accepted a language policy.[^11] The committee also found people to translate for the magazine. What it could not find was writers. "It is up to us," Pouliot-Marier told her French-speaking readers in the winter of 1988. "How about doing something about it? Send articles!!"[^12]
+In 1987 the presidents of the provincial associations approved the committee's recommendations for a language policy.[^11] The committee also found people to translate for the magazine. What it could not find was writers. "It is up to us," Pouliot-Marier told her French-speaking readers in the winter of 1988. "How about doing something about it? Send articles!!"[^12]
 
 That very issue had one from Kanawana. Jay Netherwood's article on acid rain appeared in both languages, as "L'Étranger" and "The Stranger." It turned out to be the magazine's last issue.[^13]
 
@@ -48,9 +48,9 @@ That very issue had one from Kanawana. Jay Netherwood's article on acid rain app
 ![Boys in a cabin at Kanawana](../../../assets/images/historical/concordia-1940-1960-cabingroup.jpg)
 *Boys in a cabin at Kanawana, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
 
-Kanawana's own French section was announced in April 1969, two months after the meeting in Winnipeg. By 1972 more than a third of its campers had French as their first language. [[traditions/french-language-camping|French at Kanawana]] tells that story.
+Kanawana's own French section was announced in April 1969, two months after the meeting in Winnipeg. By 1972 more than a third of its campers had French as their first language.[^14] [[traditions/french-language-camping|French at Kanawana]] tells that story.
 
-The Montreal YMCA had been working in both languages since 1975, and other YMCAs took notice. In February 1979 the national YMCA adopted a language policy, and that December it opened a National Linguistic Centre, run by the Montreal association under contract. Sixteen associations across Canada had French-speaking communities to serve. There were dates by which everything was to be done, and a note with them that "all the target dates have been postponed for a year."[^14]
+The Montreal YMCA had been working in both languages since 1975, and other YMCAs took notice. In February 1979 the national YMCA adopted a language policy, and that December it opened a National Linguistic Centre, run by the Montreal association under contract. Sixteen associations across Canada had French-speaking communities to serve. There were dates by which everything was to be done, and a note with them that "all the target dates have been postponed for a year."[^15]
 
 ## Related Articles
 
@@ -73,7 +73,8 @@ The Montreal YMCA had been working in both languages since 1975, and other YMCAs
 [^8]: Madelene Allen, "The Kid Who Doesn't Speak English... How Do We Help?", *Canadian Camping*, vol. 37, no. 2, Summer 1985. <!-- src_ia_canadian_camping_collection -->
 [^9]: *Canadian Camping Magazine*, vol. 38, no. 1, Summer 1986. <!-- src_ia_canadian_camping_collection -->
 [^10]: *Canadian Camping Magazine*, vol. 38, no. 2, Fall 1986. <!-- src_ia_canadian_camping_collection -->
-[^11]: Colette Pouliot-Marier, report of the committee, *Canadian Camping Magazine*, 1987. <!-- src_ia_canadian_camping_collection -->
+[^11]: Colette Pouliot-Marier, report of the French Language Committee, *Canadian Camping Magazine*, vol. 39, no. 2, Fall 1987. <!-- src_ia_canadian_camping_collection -->
 [^12]: Colette Pouliot-Marier, "Committee for Camps of French Expression," *Canadian Camping Magazine*, vol. 39, no. 3, Winter 1988. <!-- src_ia_canadian_camping_collection -->
 [^13]: Jay Netherwood, "L'Étranger" and "The Stranger," *Canadian Camping Magazine*, vol. 39, no. 3, Winter 1988. No later issue is known. <!-- src_ia_canadian_camping_collection -->
-[^14]: National Council of YMCAs of Canada, "National Linguistic Centre," January 1980. <!-- f_5543 src_ymf_1980_01_national_linguistic_centre -->
+[^14]: Montreal YMCA news release, 24 April 1969, and annual reports for the years ended 31 May 1972 and 31 May 1973. <!-- f_5103 src_ymf_news_release_1969_04_24 src_cache_sgw_ymca_annual_report_1971_1972 src_cache_sgw_ymca_annual_report_1972_1973 -->
+[^15]: National Council of YMCAs of Canada, "National Linguistic Centre," January 1980. <!-- f_5543 src_ymf_1980_01_national_linguistic_centre -->

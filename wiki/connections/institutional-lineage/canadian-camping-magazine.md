@@ -1,6 +1,6 @@
 # *Canadian Camping* Magazine
 
-*Status: draft | Sources: 16*
+*Status: draft | Sources: 18*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -9,7 +9,7 @@ For almost forty years the people who ran Canada's summer camps had a magazine o
 
 ## "We needed a magazine"
 
-The idea goes back to Charles Plewman, who became president of the Ontario Camping Association in the autumn of 1944. It "was an Ontario Camping Association but in name only," he wrote later. Nine camps out of ten were run from Toronto, and every officer of the association came from there. He thought that "we needed a magazine or bulletin of some kind to draw us closer together."[^1]
+The idea goes back to Charles Plewman, who became president of the Ontario Camping Association in the autumn of 1944. It was "an Ontario Camping Association but in name only," he wrote later. Nine camps out of ten were run from Toronto, and every officer of the association came from there. He thought that "we needed a magazine or bulletin of some kind to draw us closer together."[^1]
 
 The T. Eaton Company paid for the first number. "As an association we were poor and just didn't have the money," Plewman said. "Next I asked the one and only Mary Edgar to act as Editor and she agreed."[^2] [[connections/institutional-lineage/mary-edgar|Mary Edgar]] ran a girls' camp and had once directed Camp Oolahwan in the Laurentians.
 
@@ -33,16 +33,18 @@ Then, in June 1976, readers opened their copy to find that "this issue of *Canad
 
 It grew back into a magazine. Jay Haddad edited it without pay for four and a half years in the 1980s, and then a group from Camp Tawingo in Ontario took over.[^12]
 
-The association's office was paid for by the federal government, through Fitness Canada. In the autumn of 1984 it learned that the support would be cut year by year until it stopped in 1988.[^13] [[connections/institutional-lineage/cca-national-office|The National Camping Office]] tells what that meant. When the winter issue of 1988 was ready there was no money to print it, and Camp Tawingo paid the whole cost.[^14] No later issue is known.
+The association's office was paid for by the federal government, through Fitness Canada. In the autumn of 1984 it learned that the support would be cut year by year until it stopped in 1988.[^13] [[connections/institutional-lineage/cca-national-office|"Will We Survive?" The National Camping Office]] tells what that meant. When the winter issue of 1988 was ready there was no money to print it, and Camp Tawingo paid the whole cost.[^14] No later issue is known.
 
 ## Kanawana in its pages
 
-In all those years Kanawana's name was printed perhaps two dozen times, mostly in lists. Only once is one of its own people known to have written for it, and that was in the final issue. Jay Netherwood's warning about acid rain, "L'Étranger," or "The Stranger," was printed in both languages, with the French first.[^15] [[traditions/acid-rain|Acid Rain at Kanawana]] has more of it.
+In all those years Kanawana's name was not printed very often, and mostly in passing. But a few of its people wrote for the magazine. In June 1950 [[people/notable-alumni/kidd-brothers|John Kidd]], a leader at camp in 1934, told how a wounded soldier in an army hospital in Italy had recognized him from Kanawana.[^15] Three years later the director, [[people/roy-locke|Roy Locke]], explained the camp's manual, a story told in [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]].[^16]
+
+The last was Jay Netherwood, in the final issue. His warning about acid rain, "L'Étranger," or "The Stranger," was printed in both languages, with the French first.[^17] [[traditions/acid-rain|The Stranger with the Chainsaw]] has more of it.
 
 ![A canoe at Sunset Rock](../../../assets/images/historical/concordia-1940-1960-sunsetrock.jpg)
 *Sunset Rock at Kanawana, some time between 1940 and 1960, when the magazine was young. Copyright All rights reserved by Kanawana.*
 
-The association's own set, 164 issues in all, went to Trent University in Peterborough. Some copies still have the mailing labels of the camp directors who sent them in. They can be read on the Internet Archive.[^16]
+The association's own set, 164 issues in all, went to Trent University in Peterborough. Some copies still have the mailing labels of the camp directors who sent them in. They can be read on the Internet Archive.[^18]
 
 ## Related Articles
 
@@ -69,5 +71,7 @@ The association's own set, 164 issues in all, went to Trent University in Peterb
 [^12]: *Canadian Camping*, vol. 37, no. 4, Winter 1986. <!-- f_4558 f_4559 src_ia_canadian_camping_collection -->
 [^13]: *Canadian Camping*, 1985. A member of the board wrote that Fitness Canada did not think camping was within its jurisdiction. <!-- f_4487 f_4525 src_ia_canadian_camping_collection -->
 [^14]: *Canadian Camping*, vol. 39, no. 3, Winter 1988. <!-- f_4722 src_ia_canadian_camping_collection -->
-[^15]: Jay Netherwood, "L'Étranger" / "The Stranger," *Canadian Camping*, Winter 1988, pp. 18-19. <!-- f_4708 f_4713 src_ia_canadian_camping_collection -->
-[^16]: *Canadian Camping*, February 1949 to Winter 1988, Trent University, on the Internet Archive. The mimeographed numbers of 1947 and 1948 are not among them. <!-- src_ia_canadian_camping_collection -->
+[^15]: John P. Kidd, "Campers Are Citizens," *Canadian Camping*, vol. 2, no. 3, June 1950, pp. 8-9. <!-- f_2523 f_2288 src_ia_canadian_camping_collection -->
+[^16]: Roy D. Locke, "A Manual of Operations," *Canadian Camping*, vol. 5, no. 3, June 1953. <!-- src_ia_canadian_camping_collection -->
+[^17]: Jay Netherwood, "L'Étranger" / "The Stranger," *Canadian Camping*, Winter 1988, pp. 18-19. <!-- f_4713 src_ia_canadian_camping_collection -->
+[^18]: *Canadian Camping*, February 1949 to Winter 1988, Trent University, on the Internet Archive. The mimeographed numbers of 1947 and 1948 are not among them. <!-- src_ia_canadian_camping_collection -->

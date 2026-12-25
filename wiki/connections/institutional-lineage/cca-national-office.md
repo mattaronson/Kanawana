@@ -7,7 +7,7 @@
 
 For its first thirty years the Canadian Camping Association lived in its president's house. When a new president was elected, the office moved. Then the federal government began to help. There was money for an office and later for a full-time director, and the provincial presidents were flown to meetings.
 
-In 1984 the government said it would stop. This is the story of how the camp directors of Canada tried to manage without it. It closes with an article by the director of Kanawana, in the last issue of the association's magazine.
+In 1984 the government said it would stop. This is the story of how the camp directors of Canada tried to manage without it. It ends with the last issue of the association's magazine, and Kanawana is in it.
 
 ## An office on wheels
 
@@ -27,7 +27,7 @@ Marjorie Booth ran the office in Toronto as executive director. It was Booth who
 
 In October 1984 the association began looking for someone to replace Booth. Because the government paid the salary, it needed the government's permission. At the end of November the answer came. There would be no more money for the job, and the rest of the support would be cut by a third each year until, in 1988, it was gone.[^5]
 
-Jocelyn Palm, who directed Glen Bernard Camp in Ontario, gave the news to the members and asked whether they should go back to the ways of the pioneers. "I don't believe for an instant that we should fold our tents!" Palm wrote.[^5]
+The president, Jocelyn Palm, who directed Glen Bernard Camp in Ontario, gave the news to the members and asked whether they should go back to the ways of the pioneers. "I don't believe for an instant that we should fold our tents!" Palm wrote.[^5]
 
 Why had it happened? Palm put it down to cutbacks. Ken Willis of Magog, Quebec, who had been on the board at the time, blamed "Fitness Canada's thinking that camping is not within their jurisdiction."[^7] That was hard to accept for people who had spent their lives getting children to swim, hike and paddle.
 
@@ -52,11 +52,7 @@ No later issue is known.
 ![A canoe at Sunset Rock](../../../assets/images/historical/concordia-1940-1960-sunsetrock.jpg)
 *Sunset Rock at Kanawana, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
 
-In that last issue there was an article in French and in English by Jay Netherwood, the director of Kanawana. It was called "L'Étranger," or "The Stranger," and it began with a question to the other camp directors of Quebec:[^13]
-
-> "Would you let a stranger walk around your camp with a chain saw, cutting down all the mature trees? Of course not. Well in fact we camp directors in Quebec are doing exactly that."
-
-The stranger was acid rain. "Our lakes look healthy," Netherwood warned, but the damage was already being done, most of all in the Laurentians. Today's campers would be tomorrow's industrialists and politicians, so camps ought to teach them. "Let's take the chain saw out of its hands." [[traditions/acid-rain|Acid Rain at Kanawana]] tells what was happening to the camp's own maples.
+That last issue had an article in French and in English by Jay Netherwood, the director of Kanawana. It was called "L'Étranger," or "The Stranger," and it asked the camp directors of Quebec what they would do about a stranger who walked around their camps with a chain saw. The stranger was acid rain.[^13] [[traditions/acid-rain|The Stranger with the Chainsaw]] tells what was happening to Kanawana's own maples.
 
 The same issue announced a memorial fund for Ross Seaman, who had once done the national secretary's work from Lachine.[^14]
 

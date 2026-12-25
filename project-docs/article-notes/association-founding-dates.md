@@ -116,3 +116,9 @@ This article already carries three datings for Kanawana's own provincial associa
 2. "Personality Profile: Taylor Statten — Interview with Adele Ebbs," pp. 10-16, and "Camping From Coast To Coast," the Quebec column, p. 4, *Canadian Camping Magazine* Vol. 38 (1986) [src_ia_canadian_camping_collection]. The association's own fiftieth anniversary issue.
 3. Ken Willis, "Quebec Regional News," p. 5, and "Personality Profile — Mary S. Edgar," the interview with Barbara and John Gilchrist, pp. 9-15, *Canadian Camping Magazine* (Winter 1987) [src_ia_canadian_camping_collection].
 4. "Institute for Camp Leaders," *The News Bulletin* Vol. 12 No. 3 (May 1936), YMCA of Montreal [src_ia_ymca_montreal_news_bulletin_12_03]. Internet Archive item `the-news-bulletin-vol-12-no-03`, in the `ymca-montreal-fonds` collection. **The only contemporaneous source in this article**; everything else here is 1980s recollection. Found 2026-09-07 by the enumeration at [f_5243]. See [f_5247].
+
+## Review, 2026-12-25
+
+- The August 1986 meeting at Camp Trois-Saumons was only announced (Summer 1986), so "met ... and celebrated" is now "were to meet".
+- Plewman also gave 1946, at the Chateau Laurier in Ottawa, in Fall 1971. Not added.
+- The association's own website history is not cached (f_1276, f_0818). The 4 November variant traces only to earlier text of this wiki (f_4056).

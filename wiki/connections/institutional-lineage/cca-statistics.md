@@ -66,8 +66,8 @@ As for how many campers Kanawana itself has had, summer by summer, [[meta/attend
 [^3]: Table accompanying Rosaire Corbin's article, *Canadian Camping*, vol. 33, no. 5, October 1981. <!-- f_4194 src_ia_canadian_camping_collection -->
 [^4]: "CCA/ACC National Statistics," March 1982, printed in *Canadian Camping*, vol. 34, no. 2, Summer 1982. The two tables do not always agree. For 1980 this one has 18,405 volunteers, and Corbin's had only 228. <!-- f_4271 src_ia_canadian_camping_collection -->
 [^5]: "Our Mistake!", *Canadian Camping*, vol. 34, no. 3, Autumn 1982. <!-- src_ia_canadian_camping_collection -->
-[^6]: Jay Haddad, interview with Marjorie Booth, 20 November 1982, *Canadian Camping*, vol. 34, no. 4, Winter 1983. Booth was estimating. <!-- src_ia_canadian_camping_collection -->
+[^6]: Jay Haddad, interview with Marjorie Booth, 20 November 1982, *Canadian Camping*, vol. 34, no. 4, Winter 1983. Booth was estimating. <!-- f_4319 f_4321 src_ia_canadian_camping_collection -->
 [^7]: Reports of the provincial associations for 1982, *Canadian Camping*, vol. 35, no. 2, Summer 1983. <!-- src_ia_canadian_camping_collection -->
 [^8]: *Canadian Camping*, vol. 27, no. 2, January 1975. <!-- src_ia_canadian_camping_collection -->
 [^9]: *National Council Bulletin*, National Council of YMCAs of Canada, June 1965 and 1966. The 1966 issue, from which the quotation comes, repeats the camp figures of the year before. <!-- f_5252 src_ia_ymca_national_council_bulletin_38_04 src_ia_ymca_national_council_bulletin_39_03 -->
-[^10]: YMCA of Montreal, annual report, 1989, written before the fires were lit.
+[^10]: YMCA of Montreal, annual report, 1989, written before the fires were lit. <!-- f_1864 f_4762 -->

@@ -3207,7 +3207,9 @@
         "f_4991",
         "f_5015",
         "f_5028",
-        "f_6226"
+        "f_6226",
+        "f_0943",
+        "f_2468"
       ],
       "sources_cited": [
         "src_cache_canadiancampingmagazine_vol17no3_1965april",
@@ -3223,13 +3225,16 @@
       "cross_links": [
         "connections/institutional-lineage/association-founding-dates",
         "connections/institutional-lineage/camp-directors-in-print",
+        "connections/institutional-lineage/camp-storytelling",
         "connections/institutional-lineage/cca-director-certification",
         "connections/institutional-lineage/cca-national-office",
         "connections/institutional-lineage/cca-statistics",
         "connections/institutional-lineage/french-language-camping-national",
         "connections/institutional-lineage/indian-lore-programming",
+        "connections/institutional-lineage/mary-edgar",
         "connections/institutional-lineage/movement-archive-turn",
         "connections/institutional-lineage/national-camping-day",
+        "connections/institutional-lineage/quebec-camp-accreditation",
         "connections/institutional-lineage/quebec-camping-association",
         "connections/institutional-lineage/taylor-statten",
         "connections/institutional-lineage/wallace-forgie",
@@ -3249,7 +3254,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 1874,
+      "word_count": 1944,
       "notes": "v4.75: McEwen as CCA co-founder with Taylor Statten added. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- added the standardized two-line header (previously had only the old-style HTML-comment header), moved the c_020 (OCA founding-date reconciliation) editorial-resolution narrative into a new visible Revision History section. Corrected open_questions count (was stale at 5, actual is 6). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -3320,7 +3325,7 @@
         "traditions/acid-rain"
       ],
       "file_id": null,
-      "word_count": 1306,
+      "word_count": 1237,
       "open_questions": 4
     },
     {
@@ -3347,7 +3352,11 @@
       "kb_facts_used": [
         "f_5252",
         "f_4194",
-        "f_4271"
+        "f_4271",
+        "f_1864",
+        "f_4319",
+        "f_4321",
+        "f_4762"
       ],
       "sources_cited": [
         "src_ia_canadian_camping_collection",
@@ -3363,7 +3372,7 @@
         "meta/attendance-series"
       ],
       "file_id": null,
-      "word_count": 1058,
+      "word_count": 1064,
       "open_questions": 3
     },
     {
@@ -14433,7 +14442,7 @@
         "people/tony-shorgan"
       ],
       "file_id": null,
-      "word_count": 1243,
+      "word_count": 1246,
       "open_questions": 3
     },
     {
@@ -14526,7 +14535,7 @@
         "traditions/cit-lit-program"
       ],
       "file_id": null,
-      "word_count": 1181,
+      "word_count": 1193,
       "open_questions": 4
     },
     {
@@ -14551,11 +14560,15 @@
       ],
       "ralph_loops_completed": 0,
       "kb_facts_used": [
-        "f_5543"
+        "f_5543",
+        "f_5103"
       ],
       "sources_cited": [
+        "src_cache_sgw_ymca_annual_report_1971_1972",
+        "src_cache_sgw_ymca_annual_report_1972_1973",
         "src_ia_canadian_camping_collection",
-        "src_ymf_1980_01_national_linguistic_centre"
+        "src_ymf_1980_01_national_linguistic_centre",
+        "src_ymf_news_release_1969_04_24"
       ],
       "cross_links": [
         "connections/institutional-lineage/canadian-camping-movement",
@@ -14566,7 +14579,7 @@
         "traditions/french-language-camping"
       ],
       "file_id": null,
-      "word_count": 1144,
+      "word_count": 1185,
       "open_questions": 4
     },
     {
@@ -14881,7 +14894,7 @@
         "traditions/myths-and-legends"
       ],
       "file_id": null,
-      "word_count": 1968
+      "word_count": 1977
     },
     {
       "article_id": "acid-rain",
@@ -17575,10 +17588,14 @@
         "f_4061",
         "f_4091",
         "f_5021",
-        "f_5057"
+        "f_5057",
+        "f_2440"
       ],
       "sources_cited": [
         "src_ia_canadian_camping_collection",
+        "src_ia_kanawana_directors_report_1976",
+        "src_kk_prep_guide_2025",
+        "src_kk_prep_guide_2026",
         "src_ymf_1967_les_voyageurs_de_la_verendrye_camp_directors_report",
         "src_ymf_1979_les_voyageurs_de_la_verendrye_report",
         "src_ymf_1982_les_voyageurs_de_la_verendrye_review"
@@ -17586,6 +17603,7 @@
       "open_questions": 0,
       "cross_links": [
         "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/no-trace-camping",
         "connections/institutional-lineage/quebec-camping-association",
         "history/kanawana-today",
         "site/les-voyageurs-de-la-verendrye",
@@ -17594,7 +17612,7 @@
         "traditions/environmental-history"
       ],
       "file_id": null,
-      "word_count": 1575,
+      "word_count": 1663,
       "tags": [
         "connections"
       ],
@@ -18077,7 +18095,7 @@
         "traditions/environmental-history"
       ],
       "file_id": null,
-      "word_count": 940,
+      "word_count": 946,
       "tags": [
         "connections"
       ],
@@ -18531,10 +18549,18 @@
         }
       ],
       "ralph_loops_completed": 1,
-      "kb_facts_used": [],
+      "kb_facts_used": [
+        "f_1854",
+        "f_2618",
+        "f_2625",
+        "f_2704",
+        "f_3566"
+      ],
       "sources_cited": [
         "src_ia_canadian_camping_collection",
-        "src_trent_mary_edgar_finding_aid"
+        "src_trent_mary_edgar_finding_aid",
+        "src_wikipedia_edgar",
+        "src_ymca_canada_history"
       ],
       "open_questions": 1,
       "cross_links": [
@@ -18550,7 +18576,7 @@
         "site/council-ring"
       ],
       "file_id": null,
-      "word_count": 1270,
+      "word_count": 1317,
       "tags": [
         "connections"
       ],
@@ -18675,13 +18701,15 @@
         "f_0542",
         "f_2724",
         "f_2801",
-        "f_2802"
+        "f_2802",
+        "f_1194"
       ],
       "sources_cited": [
         "src_fireside_canada_anson_minor",
         "src_fowke_anson_minor_1981",
         "src_haring_breslerman_1977",
         "src_ia_canadian_camping_collection",
+        "src_oral_aronson",
         "src_puzzlebox_cropsey_origins",
         "src_usc_folklore_cropsey",
         "src_web_cropsey_2026"
@@ -18691,12 +18719,13 @@
         "connections/institutional-lineage/canadian-camping-movement",
         "connections/institutional-lineage/indian-lore-programming",
         "connections/institutional-lineage/mary-edgar",
+        "people/matt-aronson",
         "traditions/camp-songs-cheers",
         "traditions/chopsy",
         "traditions/myths-and-legends"
       ],
       "file_id": null,
-      "word_count": 2038,
+      "word_count": 2049,
       "tags": [
         "connections"
       ],
@@ -18878,9 +18907,23 @@
         }
       ],
       "ralph_loops_completed": 1,
-      "kb_facts_used": [],
+      "kb_facts_used": [
+        "f_0593",
+        "f_0594",
+        "f_0596",
+        "f_0642",
+        "f_0648",
+        "f_0649",
+        "f_0651",
+        "f_1455",
+        "f_1548",
+        "f_2477",
+        "f_2876"
+      ],
       "sources_cited": [
         "src_aca_dimock_award_recipients_2022_2026",
+        "src_aca_dimock_bio",
+        "src_hathitrust_camping_character",
         "src_ia_canadian_camping_collection"
       ],
       "open_questions": 0,
@@ -18894,7 +18937,7 @@
         "people/roy-locke"
       ],
       "file_id": null,
-      "word_count": 1000,
+      "word_count": 1031,
       "tags": [
         "connections"
       ],
@@ -18933,7 +18976,9 @@
         "f_4708",
         "f_4713",
         "f_4722",
-        "f_4930"
+        "f_4930",
+        "f_2288",
+        "f_2523"
       ],
       "sources_cited": [
         "src_ia_canadian_camping_collection"
@@ -18946,10 +18991,12 @@
         "connections/institutional-lineage/mary-edgar",
         "history/between-centennials",
         "meta/sources-index",
+        "people/notable-alumni/kidd-brothers",
+        "people/roy-locke",
         "traditions/acid-rain"
       ],
       "file_id": null,
-      "word_count": 1065,
+      "word_count": 1154,
       "tags": [
         "connections"
       ],

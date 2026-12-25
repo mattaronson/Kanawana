@@ -27,7 +27,7 @@ In the 1920s Statten taught the ceremony to other camp leaders.[^6] Soon it was 
 
 > "Indian Lore - Simple Indian ceremonies, making head bands, Indian dances, etc."
 
-## A fine idea to me
+## "Being an Indian"
 
 Girls' camps had tribes as well. At Glen Bernard, which [[connections/institutional-lineage/mary-edgar|Mary Edgar]] opened in Ontario in 1922, there were three: the Micmacs, the Tuscarora and the Kashigabagamogs. The first two are real nations. The third seems to have been invented.[^8]
 
@@ -70,7 +70,7 @@ In one article Claude Cousineau described watching William Commanda build a birc
 
 In the same issue was "An Indian Version of the Twenty-Third Psalm." A white missionary, the note explained, had put it into "literal English - Indian style."[^22]
 
-It went on like that for years. In 1983 the magazine gave its editorial to a famous speech by Chief Seattle, most of which had been written by a screenwriter for a film in 1972.[^23] In May 1982 a director from Ontario drove costumes and props to New Brunswick to teach the council ring to 82 counsellors from 18 camps.[^24] Another manual came out in 1985.[^25]
+It went on like that for years. In 1983 the magazine gave its editorial to a famous speech by Chief Seattle, most of which had been written by a screenwriter for a film in 1972.[^23] In May 1982 a director from Ontario drove costumes and props to New Brunswick, and held a council ring there for 82 counsellors from 18 camps.[^24] Another manual came out in 1985.[^25]
 
 ## "Contemporary people"
 
@@ -118,7 +118,7 @@ Some camps have since changed or dropped these programs. The historian Grace McM
 [^21]: Claude Cousineau, "Have a 'Wigwas Teiman' in Your Camp," *Canadian Camping*, Fall 1972. <!-- f_3666 src_ia_canadian_camping_collection -->
 [^22]: *Canadian Camping*, Fall 1972, p. 14. <!-- f_3667 src_ia_canadian_camping_collection -->
 [^23]: *Canadian Camping*, Summer 1983. The film was *Home*, and the writer was Ted Perry. <!-- f_4363 src_ia_canadian_camping_collection -->
-[^24]: John Jorgenson of Camp Tawingo, at a conference held on 28 to 30 May 1982. <!-- f_4306 src_ia_canadian_camping_collection -->
+[^24]: John Jorgenson of Camp Tawingo, at a conference held on 28 to 30 May 1982, reported in *Canadian Camping*, vol. 34, no. 3, Autumn 1982. <!-- f_4306 src_ia_canadian_camping_collection -->
 [^25]: Jack Pearse and Bruce Taylor, *High Above the Thundercloud*, Camp Tawingo Publications, 1985. <!-- f_4550 src_ia_canadian_camping_collection -->
 [^26]: Wendell White, "A Psalm of Praise," *Canadian Camping*, Summer 1987. <!-- src_ia_canadian_camping_collection -->
 [^27]: McMorris, 2023. <!-- src_mcmorris_thesis -->
