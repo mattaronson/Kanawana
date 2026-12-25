@@ -63,3 +63,7 @@ Both Manitt and Bollhorn appear again two years later on the "Kanawana Staff 97"
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article was spawned per the operator's 2026-07-11 revision to the C5 privacy policy (see plan file Status Update). Only two facts exist for this individual (f_1614, f_1707), both bare plaque-roster transcriptions -- per the operator's explicit choice ("just use what's already there"), this stub does not invent tenure years, roles, or biography beyond what the plaques show. No new research was conducted. -->
+
+## Review, 2026-12-25
+
+- No factual errors found. Both boards checked. Opening smoothed.

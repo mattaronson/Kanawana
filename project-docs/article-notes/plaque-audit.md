@@ -131,3 +131,9 @@ Two tools came out of the verify pass on the articles above, and both exist beca
 #### Research Notes
 
 <!-- p_291 (audit) and p_292 (fold-in). No new research: every finding here comes from photographs this project has held since long before the audit, which is the uncomfortable part and is stated in the article body rather than buried here. -->
+
+## Review, 2026-12-25
+
+- "Two of the missing three" -> all three: Erin McKenzie was on the board too, remembered as MacIntyre (f_2326, f_1614).
+- "On no map" was wrong for the Sanctum, which is on the maps of 1962, 1994 and 2025. It was the senior boys' cabin, demolished in 2007.
+- Counts checked against kb/plaque-audit/audit.jsonl: 151 boards, 83 partial, 1,844 names.

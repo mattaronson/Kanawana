@@ -131,3 +131,7 @@ Nothing yet proves it is the same person.
 #### Research Notes
 
 <!-- R1 RALPH loop 2026-09-06. Article spawned under p_441 when The Lookout Vol. 1 No. 3 was read cover to cover for the first time; the newsletter had been in this repo since 2026-09-02 under two source records and had been extracted for exactly two things. RETRIEVE: the newsletter itself, then a name sweep across every cached YMCA of Montreal annual report from 1980 to 2000, then four web searches. ANALYZE: the annual reports independently corroborate the committee service and add the association board, and they narrow the obituary's one claim this project cannot confirm (Dawson College). CONCLUDE: online research is saturated for a 1993 death; the remaining leads are all institutional records. -->
+
+## Review, 2026-12-25
+
+- All quotations checked against The Lookout, Vol. 1 No. 3 (cached as src_cache_the_lookout_vol_1_no_3). No factual errors. Two cute lines and a "not recorded" line removed.

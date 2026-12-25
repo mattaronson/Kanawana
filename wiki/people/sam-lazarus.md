@@ -19,19 +19,19 @@ He came back as a counsellor.[^4] The YMCA wrote afterwards that he was "much ap
 
 ## Ghana
 
-Sam then went to Ghana as a volunteer, to work at an orphanage in the city of Kumasi. He fell ill there with malaria and died on 14 January 2004.[^6]
+Sam later went to Ghana as a volunteer, to work at an orphanage in the city of Kumasi. He fell ill there with malaria and died on 14 January 2004.[^6]
 
 Camp came to say goodbye. "Counselors and kids from Kamp Kanawana are everywhere," his mother wrote of the funeral, "many at their first funeral."[^7] Her letters to him became a book, *Dear Sam: Grieving the Death of My Son*, which came out in 2007.[^8]
 
 ## Not for ourselves alone
 
-The people who had worked with him called him a "tireless ambassador of Kanawana," and made an award in his name. It was to go every year to a staff member "who best exemplifies the Kamp Kanawana motto: Non Nobis Solum (Not for Ourselves Alone)."[^9]
+The YMCA called him a "tireless ambassador of Kanawana." The people who had worked with him there made an award in his name. It was to go every year to a staff member "who best exemplifies the Kamp Kanawana motto: Non Nobis Solum (Not for Ourselves Alone)."[^9]
 
 His family started a fund to send children to camp whose own families could not afford it. Money came from a benefit hockey tournament, from Allison Leduc's first marathon, and from weddings and retirement parties. By the time of the YMCA's report for 2003-2004 the fund was worth $22,000, and two children had gone to camp with its help. The family hoped it would remind everyone that "out of tragedy can come hope and inspiration."[^10]
 
 ## Sam Jam
 
-Sam had been a legendary street hockey goalie, known for the shots he let through between his legs, the gap that hockey players call the five-hole. So the yearly fundraiser is the Five-Hole Sam Street Hockey Jamboree, or Sam Jam for short, organized by his brother, Riel Lazarus. By 2015 it had raised more than $260,000 and sent more than seventy children to camp.[^11]
+Sam had been known as a legendary street hockey goalie, famous for the shots he let through between his legs, the gap that hockey players call the five-hole. So the yearly fundraiser is the Five-Hole Sam Street Hockey Jamboree, or Sam Jam for short, organized by his brother, Riel Lazarus. By 2015 it had raised more than $260,000 and sent more than seventy children to camp.[^11]
 
 In 2022 the YMCAs of Québec reported that Sam's family and friends had come together "for yet another year," so that more children could "experience the magic of Camp YMCA Kanawana." Since 2004, over $455,000 had been raised for the fund.[^12] In 2024 it was still taking donations, through the YMCA's foundation.[^13]
 

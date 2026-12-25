@@ -9,11 +9,11 @@ Kanawana's largest book of memories is nailed to its walls. For generations camp
 
 This is how that was done, and what it turned up. For what the boards say apart from names, see [[traditions/plaque-culture|What the Plaques Say]]. For the people who come back on board after board, see [[people/multi-year-index|The Names That Come Back]].
 
-## Six friends from 1995
+## Six names from 1995
 
 It began with a question about one former staff member. Asked who had been a counsellor-in-training in 1995, Matt Aronson named six people from memory. Three of them were on the list that had been copied from that summer's board, and three were not.
 
-So the photograph was opened again. Two of the missing three had been there all along, in a part of it that nobody had copied out. The list had eleven names. The board has twenty-nine.[^2]
+So the photograph was opened again. All three had been there all along, one of them under a surname that Aronson had not remembered quite right. The list had eleven names. The board has twenty-nine.[^2]
 
 That raised an awkward question about the other 150. The answer was that more than half of the lists were too short. The one for the staff of 1990 had five names, and the board has 102.
 
@@ -47,13 +47,13 @@ Some of the boards answered old questions. The Rangers' board of 1956 has the na
 ![The Rangers' board of 1956](../../assets/images/plaques/rangers-1956.jpg)
 *The Rangers of 1956. John Cleghorn is fifth on the list, and Ben Hannan is last. Copyright All rights reserved by Kanawana.*
 
-Others had places on them that are on no map. There is a "Suez Bridge," which crosses the channel between Lake Kanawana and Lake Wilson, and there is an epitaph, "May the Sanctum R.I.P.," for a building that was gone by 2007. [[site/named-places-and-camp-vocabulary|Kanawana Words]] explains these and others.
+Others have places on them that need explaining. There is a "Suez Bridge," which crosses the channel between Lake Kanawana and Lake Wilson, and there is an epitaph, "May the Sanctum R.I.P.," for the senior boys' cabin that was torn down in 2007. [[site/named-places-and-camp-vocabulary|Kanawana Words]] explains these and others.
 
 A Pathfinder paddle lists where its people came from: Australia, England, Holland, Cape Breton, France and Virginia. One tent of 2009 called itself the "International Tent."
 
 The boards also tell the story of [[history/coeducation-gender|girls at Kanawana]] without meaning to. In 1972 the first all-female canoe trip painted a flower and the words "Power to the Women!" In 2007 there were "The 1st Ladies of the Barracks." In 2010 an all-female Voyageur crew painted its board and did not mention the fact at all.
 
-The names alone do not say much about anybody. The last man on the Rangers' board, Ben Hannan, is on just one other. For more, one has to go to the camp's report for 1964, which says that he was then in his fifteenth year on the staff and calls him "a school teacher by vocation, a Kanawanian by avocation."[^10]
+A name on a board does not say much about anybody. The last man on the Rangers' board, Ben Hannan, is on just one other. It takes the camp's report for 1964 to tell us that he spent fifteen years on the staff and was "a school teacher by vocation, a Kanawanian by avocation."[^10]
 
 ## Still in the dark
 
@@ -77,7 +77,7 @@ Somebody who was on that trip may well remember what it says.
 ## Sources
 
 [^1]: Camp Kanawana, Flickr album "Plaque," photographed about 2010. The boards quoted here without a note of their own are in the same album. <!-- src_flickr_kanawana_plaque_album -->
-[^2]: "CITS 95," dining-hall board. <!-- src_flickr_kanawana_plaque_album -->
+[^2]: "CITS 95," dining-hall board; recollection of Matt Aronson. <!-- f_1614 f_2326 src_flickr_kanawana_plaque_album -->
 [^3]: Sixty-two of the boards were read again on 22 December 2026, and the other 89 the next day. <!-- src_flickr_kanawana_plaque_album -->
 [^4]: "The Staff of 1990," dining-hall board. <!-- src_flickr_kanawana_plaque_album -->
 [^5]: "Kanawana Staff 97," dining-hall board. <!-- f_5889 src_flickr_kanawana_plaque_album -->

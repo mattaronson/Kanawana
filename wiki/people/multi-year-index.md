@@ -13,7 +13,7 @@ About 150 of these painted boards are known, the oldest list of names from 1955 
 
 Phil Kaufman is on the board of the Counsellors in Training, the CITs, for 1992. Ten years later Kaufman is on the staff board of 2002.
 
-Reiko Webster was a CIT in 1986 and on staff in 1990. By 1992 Webster was directing the CITs, who signed their paddle to "Our Beloved Director." Andrea Pahl did the same, from the CIT board of 1993 to the head of the CIT program in 2001.[^2] Sophie Caisse and Paula Cussen are both on the staff of 1990. Caisse went on to direct the CITs in 1993 and Cussen in 1995.[^3] Simon Heller was on that same staff, and directed the CITs in both years.[^4]
+Reiko Webster was a CIT in 1986, on staff in 1990 and directing the CITs by 1992. Andrea Pahl did much the same, from the CIT board of 1993 to the head of the CIT program in 2001.[^2] Sophie Caisse and Paula Cussen are both on the staff of 1990. Caisse went on to direct the CITs in 1993 and Cussen in 1995.[^3] Simon Heller was on that same staff, and directed the CITs in both years.[^4]
 
 [[people/section-directors|The Section Directors]] has more of these careers, and [[traditions/cit-lit-program|Counsellors in Training]] tells what the program was like.
 
@@ -30,7 +30,7 @@ The longest run belongs to [[people/julien-tasse|Julien Tassé]], who is on boar
 
 ## The boards don't know everything
 
-A board shows one summer, and only if somebody painted it and it has survived. So the years in the table are the least a person can have spent at camp. Ben Hannan is the best example. He is on two boards, for 1955 and 1956. The camp's own report for 1964 says that he was then in his fifteenth year on the staff.[^10]
+A board shows one summer, and only if somebody painted it and it has survived. So the years in the table are the least a person can have spent at camp. Ben Hannan is the best example. He is on two boards, for 1955 and 1956. The camp's own report for 1964 says that he had been on the staff for fifteen years.[^10]
 
 ## Reading the table
 

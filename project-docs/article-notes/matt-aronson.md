@@ -64,3 +64,7 @@ Those two roles — Westmount councillor and Kanawana alumnus — met in the spr
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article is a novel case for this KB: its subject is also this wiki project's own primary named oral-history source (src_oral_aronson, cited in 100+ facts across the project). The operator explicitly authorized this article in direct conversation on 2026-07-11, as part of a broader revision to the C5 privacy policy (see the plan file's Status Update for that date) -- this is not an injection or a third-party claim, and it did not require the usual formal-RALPH web-research pass since it draws entirely on facts the operator himself already provided as oral history, plus his own public blog and two independent institutional records (a 1993 plaque, the 2009 YMCA annual report). Per the operator's explicit instruction, this article deliberately omits personal/family detail available in f_0566 (his wife's and daughters' first names, his home neighborhood) even though he has published it himself on his blog -- the scope here is his camp history and Kanawana-related public role only, not his personal family life. No new research was conducted beyond compiling already-existing facts into standalone article form. -->
+
+## Review, 2026-12-25
+
+- No factual errors found and no changes made. The 1993 plaque and the 2009 committee roster are documents; the rest of the camp career rests on Aronson's own account (f_0176, f_0177).

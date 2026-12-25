@@ -10454,7 +10454,7 @@
         "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 834,
+      "word_count": 838,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. No new research conducted. Noted but did not fix a pre-existing fact-to-source mis-citation (f_0611 cites src_newspapers_gazette_1913, an unrelated 1913 article) -- flagged as a KB cleanup item rather than guessed at.",
       "tags": {
         "era": [
@@ -13122,7 +13122,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 3912
+      "word_count": 3902
     },
     {
       "article_id": "plaque-audit",
@@ -13161,7 +13161,9 @@
         "f_2450",
         "f_5889",
         "f_5894",
-        "f_5895"
+        "f_5895",
+        "f_1614",
+        "f_2326"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
@@ -13180,7 +13182,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 1104
+      "word_count": 1105
     },
     {
       "article_id": "knights-of-kanawana",
@@ -14043,7 +14045,7 @@
         "traditions/camp-songs-cheers"
       ],
       "file_id": null,
-      "word_count": 543,
+      "word_count": 515,
       "notes": "Spawned 2026-09-06 under p_441 from the first cover-to-cover read of The Lookout Vol. 1 No. 3.",
       "tags": {
         "era": [
@@ -15134,11 +15136,12 @@
         "connections/institutional-lineage/taylor-statten",
         "people/directors-index",
         "people/jared-macsween",
+        "people/matt-aronson",
         "people/notable-alumni/notable-alumni",
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 410,
+      "word_count": 405,
       "tags": [
         "people"
       ],
@@ -15460,6 +15463,10 @@
         "src_ymf_sgw_ymca_annual_report_2003_2004_fr",
         "src_ymf_sgw_ymca_annual_report_2004_2005",
         "src_ymf_sgw_ymca_annual_report_2004_2005_fr",
+        "src_ymf_sgw_ymca_annual_report_2009",
+        "src_ymf_sgw_ymca_community_report_2010",
+        "src_ymf_sgw_ymca_community_report_2011",
+        "src_ymf_sgw_ymca_community_report_2012",
         "src_ymf_sgw_ymca_community_report_2013",
         "src_ymf_sgw_ymca_community_report_2014",
         "src_ymf_sgw_ymca_community_report_2015",
@@ -15473,11 +15480,12 @@
         "people/bruce-netherwood",
         "people/directors-index",
         "people/joanna-hoad",
+        "people/kanawana-committee",
         "people/morgan-carter",
         "people/sean-day"
       ],
       "file_id": null,
-      "word_count": 575,
+      "word_count": 606,
       "tags": [
         "people"
       ],
@@ -15528,7 +15536,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1223,
+      "word_count": 1316,
       "tags": [
         "people"
       ],
@@ -16102,9 +16110,15 @@
         "f_5771",
         "f_5777",
         "f_5779",
-        "f_5794"
+        "f_5794",
+        "f_2055",
+        "f_2065"
       ],
       "sources_cited": [
+        "src_cache_sgw_ymca_annual_report_1967",
+        "src_cache_sgw_ymca_annual_report_1972_1973",
+        "src_cache_sgw_ymca_annual_report_1977_1978",
+        "src_cache_sgw_ymca_annual_report_1978_1979",
         "src_cache_sgw_ymca_annual_report_1990",
         "src_cache_sgw_ymca_annual_report_1991",
         "src_cache_sgw_ymca_annual_report_1994",
@@ -16114,6 +16128,12 @@
         "src_ia_kanawana_report_1978",
         "src_ia_ymca_annual_1993",
         "src_ymf_annual_report_1989_202301",
+        "src_ymf_sgw_ymca_annual_report_1924",
+        "src_ymf_sgw_ymca_annual_report_1932",
+        "src_ymf_sgw_ymca_annual_report_1968",
+        "src_ymf_sgw_ymca_annual_report_1969",
+        "src_ymf_sgw_ymca_annual_report_1970_1971",
+        "src_ymf_sgw_ymca_annual_report_1974_1975",
         "src_ymf_sgw_ymca_annual_report_1985",
         "src_ymf_sgw_ymca_annual_report_1986",
         "src_ymf_sgw_ymca_annual_report_1987",
@@ -16131,10 +16151,13 @@
         "people/derek-walsh",
         "people/directors-index",
         "people/local-advisory-committee",
-        "people/maureen-mcbride"
+        "people/maureen-mcbride",
+        "people/norrey-owens",
+        "people/notable-alumni/pip-and-james-caddell",
+        "people/ralph-dawson"
       ],
       "file_id": null,
-      "word_count": 542,
+      "word_count": 638,
       "tags": [
         "people"
       ],
@@ -17264,12 +17287,15 @@
         "f_1680",
         "f_1692",
         "f_1719",
-        "f_5896"
+        "f_5896",
+        "f_2401",
+        "f_5821"
       ],
       "sources_cited": [
         "src_cfcf_1941",
         "src_flickr_kanawana_plaque_album",
-        "src_history_1935"
+        "src_history_1935",
+        "src_ia_kanawana_report_1977"
       ],
       "open_questions": 0,
       "cross_links": [
@@ -17284,7 +17310,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 825,
+      "word_count": 849,
       "tags": [
         "people"
       ],

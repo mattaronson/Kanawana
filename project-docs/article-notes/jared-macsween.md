@@ -113,3 +113,7 @@ NOT DONE, deliberately: no attempt was made to find personal information about a
 individual. Everything here is a professional role or a camp role stated in a public news release. -->
 
 <!-- CORRECTED 2026-12-22: this article said he did not appear in the plaque person index and cited the boards for a negative. The 1990 staff board had been transcribed as "Jared MacTavish", flagged low confidence. An enlargement reads MacSween (f_5881). The negative was a transcription error. -->
+
+## Review, 2026-12-25
+
+- No factual errors found and no changes made. The news release and the 1990 board were checked.

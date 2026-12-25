@@ -9,7 +9,7 @@ Robert Evis, known as Robb, worked at Kanawana in the early 1990s and went on to
 
 ## At Kanawana
 
-Evis grew up in Montreal.[^1] By 1990 Evis was on the camp's staff. "Robert Evis" is the fifth name in the second column of the board that lists the staff of that summer.[^2] Matt Aronson worked alongside Evis at camp in 1993 and 1994.[^3] The board gives only names, so Evis's job at Kanawana is not known.
+Evis grew up in Montreal.[^1] By 1990 Evis was on the camp's staff. "Robert Evis" is the fifth name in the second column of the board that lists the staff of that summer.[^2] [[people/matt-aronson|Matt Aronson]], a trainee and then a junior counsellor in 1993 and 1994, remembers working alongside Evis in those summers.[^3] The board gives only names, so Evis's job at Kanawana is not known.
 
 ![The Staff of 1990 board](../../assets/images/plaques/staff-1990.jpg)
 *The staff of 1990. Robert Evis is the fifth name in the second column. Copyright All rights reserved by Kanawana.*
@@ -20,7 +20,7 @@ Evis has a degree from the University of Western Ontario, and founded Paddlefoot
 
 Paddlefoot was "originally a summer camp for youth."[^5] In 1997 it began to teach as well, with courses in paddling, first aid and whitewater rescue, and in May of that year it became a company.[^6] Its website offers canoe trips and training for young people, adults, families and groups. Evis is its director and head instructor, and does the same job at its sister company, Wilderness Safety Systems.[^7]
 
-The two founders came to canoes by different roads. Evis had worked at Kanawana. Sue O'Rorke Evis "began her canoe tripping life as a camper at Taylor Statten Camps," in Algonquin Park.[^8] The founder of those camps is the subject of [[connections/institutional-lineage/taylor-statten|Taylor Statten, the Chief]].
+Sue O'Rorke Evis "began her canoe tripping life as a camper at Taylor Statten Camps," in Algonquin Park.[^8] The founder of those camps is the subject of [[connections/institutional-lineage/taylor-statten|Taylor Statten, the Chief]].
 
 ## Related Articles
 

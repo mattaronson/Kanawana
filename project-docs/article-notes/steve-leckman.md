@@ -54,3 +54,7 @@ A profile from about 2020 describes the Coyote Club as a monthly program through
 #### Research Notes
 
 <!-- Researched 2026-07-13 on an unmerged branch (PR #5, 19 queries across 6 surfaces) and ported 2026-12-22 (p_505). Two changes from that draft: it read "next summer" as 2011 without qualification, and it called the 2017 Coyote Camp "unrelated", which is stronger than its evidence (no source found either way). Web pages were read in July 2026 and not re-fetched. -->
+
+## Review, 2026-12-25
+
+- No factual errors found and no changes made. None of the web sources is cached, so claims were checked against KB facts only (f_5871, f_5873, f_5880, f_0617).

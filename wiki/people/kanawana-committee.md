@@ -1,21 +1,21 @@
 # The Kanawana Committee
 
-*Status: draft | Sources: 7*
+*Status: draft | Sources: 10*
 *Last Updated: 2026-12-25*
 
 ## Overview
 
-Kanawana has long had a board or committee behind it, made up mostly of volunteers. This article follows them from the 1960s to [[history/centennial-1994|the centennial of 1994]]. The later story is in [[people/local-advisory-committee|The Local Advisory Committee]].
+Kanawana has had a committee of volunteers behind it since its earliest years. [[people/ralph-dawson|Ralph Dawson]] gave nineteen years to it, and was its chairman in the 1920s.[^1] [[people/norrey-owens|Norrey Owens]] was chairman in the 1930s.[^2] This article takes up the story in the 1960s and follows it to [[history/centennial-1994|the centennial of 1994]]. The later story is in [[people/local-advisory-committee|The Local Advisory Committee]].
 
 ## A branch of the YMCA
 
-By 1964 the YMCA of Montreal's letterhead listed Kanawana among its branches, beside the ones in the city. From 1966 to 1979 the camp appeared with its own chairman in the association's annual reports.[^1]
+By 1964 the YMCA of Montreal's letterhead listed Kanawana among its branches, beside the ones in the city. The annual reports for 1967 and 1968 give it a chairman of its own, J. Breckenridge.[^3]
 
-In the 1970s it answered to a Camping Branch board. The camp directors thanked its members at the end of their reports. In 1977 and 1978 they named the chairman, Phil Davey.[^2]
+Then the YMCA put its camping into a branch by itself. F. J. Nobbs was the first chairman of the Camping Branch, from 1969, and J. P. Davey followed him in the middle 1970s.[^4] The camp's directors thanked the board at the end of their reports, and in 1977 and 1978 they thanked "Chairman Phil Davey" by name.[^5]
 
 ## The board of 1989
 
-The camp then dropped out of the association's lists of branch boards. It was missing from 1985 to 1988. In 1989 it came back with a board of ten: André Hérard, Chris Adam, Keith Farquharson, Paul Cappelli, [[people/derek-walsh|Derek Walsh]], Tom Snabl, [[people/maureen-mcbride|Maureen McBride]], and three of the YMCA's own people, Bruce Netherwood, Jay Netherwood and Bill Pigott.[^3]
+From 1985 to 1988 the camp was missing from the association's lists of branch boards. In 1989 it came back with a board of ten: André Hérard, Chris Adam, Keith Farquharson, Paul Cappelli, [[people/derek-walsh|Derek Walsh]], Tom Snabl, [[people/maureen-mcbride|Maureen McBride]], and three of the YMCA's own people, Bruce Netherwood, Jay Netherwood and Bill Pigott.[^6]
 
 Walsh had run the camp until 1979 and was back ten years later as a volunteer. Jay Netherwood had just handed the job to his brother, [[people/bruce-netherwood|Bruce]].
 
@@ -24,11 +24,11 @@ Walsh had run the camp until 1979 and was back ten years later as a volunteer. J
 
 ## The people behind the centennial
 
-In 1990 the group was down to four: Andrew Caddell (whose father and son are remembered by [[people/notable-alumni/pip-and-james-caddell|the Pip Award]]), Danielle Delhaes, Tom Snabl and Maureen McBride.[^4] The next year it was ten again, as Harvey Eldinger, Sue Khan, Gordon Wallace and Maureen Wallace joined and Adam and Bruce Netherwood returned.[^5]
+In 1990 the group was down to four: Andrew Caddell (whose father and son are remembered by [[people/notable-alumni/pip-and-james-caddell|the Pip Award]]), Danielle Delhaes, Tom Snabl and Maureen McBride.[^7] The next year it was ten again, as Harvey Eldinger, Sue Khan, Gordon Wallace and Maureen Wallace joined and Adam and Bruce Netherwood returned.[^8]
 
-Caddell and Snabl were there every year from 1990 to 1994, so they had four years behind them when the big birthday came. Caddell was in the chair in 1993, with Tim Clark, Barbara Drury, Khan, Bob Lewandowski, Netherwood and Snabl.[^6] Khan chaired the group in 1994, the centennial year itself. By then Tom Castle, Cheryl Gamberg and Wendy Watt had joined.[^7]
+Caddell and Snabl were there every year from 1990 to 1994, so they had four years behind them when the big birthday came. Caddell was in the chair in 1993, with Tim Clark, Barbara Drury, Khan, Bob Lewandowski, Netherwood and Snabl.[^9] Khan chaired the group in 1994, the centennial year itself. By then Tom Castle, Cheryl Gamberg and Wendy Watt had joined.[^10]
 
-It was called the Kamp Kanawana Committee until 1993, the Advisory Board in 1994 and the Local Board in 1995. Khan stayed on as chair, and Drury followed in 1996.
+The group's name kept changing. It was the Kamp Kanawana Committee until 1993, the Advisory Board in 1994 and the Local Board in 1995.
 
 ## Related Articles
 
@@ -42,10 +42,13 @@ It was called the Kamp Kanawana Committee until 1993, the Advisory Board in 1994
 
 ## Sources
 
-[^1]: YMCA of Montreal, letterhead of 1964 and annual reports, 1966-67 to 1979. <!-- f_5794 -->
-[^2]: *Kamp Kanawana Director's Annual Report*, 1976, 1977 and 1978. <!-- f_5794 src_ia_kanawana_directors_report_1976 src_ia_kanawana_report_1977 src_ia_kanawana_report_1978 -->
-[^3]: YMCA of Montreal, annual reports, 1985 to 1989. <!-- f_5777 src_ymf_sgw_ymca_annual_report_1985 src_ymf_sgw_ymca_annual_report_1986 src_ymf_sgw_ymca_annual_report_1987 src_ymf_sgw_ymca_annual_report_1988 src_ymf_annual_report_1989_202301 -->
-[^4]: YMCA of Montreal, annual report, 1990, English and French editions. <!-- f_5779 src_cache_sgw_ymca_annual_report_1990 src_ymf_sgw_ymca_annual_report_1990_fr -->
-[^5]: YMCA of Montreal, annual report, 1991, English and French editions. <!-- f_5771 src_cache_sgw_ymca_annual_report_1991 src_ymf_sgw_ymca_annual_report_1991_fr -->
-[^6]: YMCA of Montreal, annual report, 1993. <!-- src_ia_ymca_annual_1993 -->
-[^7]: YMCA of Montreal, annual reports, 1992 and 1994 to 1996. <!-- f_5771 src_ymf_sgw_ymca_annual_report_1992 src_cache_sgw_ymca_annual_report_1994 src_ymf_sgw_ymca_annual_report_1995 src_cache_sgw_ymca_annual_report_1996 -->
+[^1]: YMCA of Montreal, annual reports for the years ending in 1924 and 1932. <!-- src_ymf_sgw_ymca_annual_report_1924 src_ymf_sgw_ymca_annual_report_1932 -->
+[^2]: Kanawana letterhead, November 1938. <!-- f_2065 -->
+[^3]: YMCA of Montreal, letterhead of 1964 and annual reports, 1967 and 1968. <!-- f_5794 f_2055 src_cache_sgw_ymca_annual_report_1967 src_ymf_sgw_ymca_annual_report_1968 -->
+[^4]: YMCA of Montreal, annual reports, 1969 to 1978-79. From 1972-73 the branch was called Camping and Outdoor Education. <!-- src_ymf_sgw_ymca_annual_report_1969 src_ymf_sgw_ymca_annual_report_1970_1971 src_cache_sgw_ymca_annual_report_1972_1973 src_ymf_sgw_ymca_annual_report_1974_1975 src_cache_sgw_ymca_annual_report_1977_1978 src_cache_sgw_ymca_annual_report_1978_1979 -->
+[^5]: *Kamp Kanawana Director's Annual Report*, 1976, 1977 and 1978. <!-- f_5794 src_ia_kanawana_directors_report_1976 src_ia_kanawana_report_1977 src_ia_kanawana_report_1978 -->
+[^6]: YMCA of Montreal, annual reports, 1985 to 1989. <!-- f_5777 src_ymf_sgw_ymca_annual_report_1985 src_ymf_sgw_ymca_annual_report_1986 src_ymf_sgw_ymca_annual_report_1987 src_ymf_sgw_ymca_annual_report_1988 src_ymf_annual_report_1989_202301 -->
+[^7]: YMCA of Montreal, annual report, 1990, English and French editions. <!-- f_5779 src_cache_sgw_ymca_annual_report_1990 src_ymf_sgw_ymca_annual_report_1990_fr -->
+[^8]: YMCA of Montreal, annual report, 1991, English and French editions. <!-- f_5771 src_cache_sgw_ymca_annual_report_1991 src_ymf_sgw_ymca_annual_report_1991_fr -->
+[^9]: YMCA of Montreal, annual report, 1993. <!-- src_ia_ymca_annual_1993 -->
+[^10]: YMCA of Montreal, annual reports, 1992 and 1994 to 1996. <!-- f_5771 src_ymf_sgw_ymca_annual_report_1992 src_cache_sgw_ymca_annual_report_1994 src_ymf_sgw_ymca_annual_report_1995 src_cache_sgw_ymca_annual_report_1996 -->

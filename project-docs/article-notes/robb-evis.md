@@ -55,3 +55,8 @@ The co-founder, Susan "Sue" O'Rorke Evis, "began her canoe tripping life as a ca
 #### Research Notes
 
 <!-- Researched 2026-07-13 on an unmerged branch (PR #5) and ported 2026-12-22 (p_505). That research ran 31 web queries, found no Kanawana link, and rested the camp years on oral history alone. The link was on the 1990 staff board, which had been transcribed in August 2026 on another branch at reduced confidence ("Evis/Evix"); the two were never set side by side until the port. The web pages were read in July 2026 and not re-fetched. Core people/ rather than notable-alumni/, on the same folder test as jared-macsween. -->
+
+## Review, 2026-12-25
+
+- No factual errors found. The Paddlefoot and Wilderness Safety Systems pages are not cached, so those claims were checked against KB facts only.
+- The work alongside Matt Aronson in 1993-94 is now given as Aronson's recollection.

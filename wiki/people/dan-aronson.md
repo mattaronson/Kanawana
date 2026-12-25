@@ -5,7 +5,7 @@
 
 ## Overview
 
-Dan Aronson trained as a counsellor at Kanawana in the summer of 1995, and was back on the staff in 2002. Two painted boards in the dining hall say so. Aronson's name is on both.
+Dan Aronson trained as a counsellor at Kanawana in the summer of 1995, and was back on the staff in 2002. Aronson's name is on the painted boards of both summers in the dining hall.
 
 ## The CITs of '95
 

@@ -127,3 +127,8 @@ not. The French edition is the clean print.
 <!-- FOLDER PLACEMENT, 2026-08-14 (p_230, operator concurrence): MOVED from people/notable-alumni/ to core people/.
      The CLAUDE.md test for notable-alumni is whether the person would warrant an article if Kanawana had never existed. Lazarus would not, and that is not a diminishment -- it is the whole point. His enduring public presence IS a Kanawana institution: the Sam Lazarus Fund, administered through the Fondation des YMCA du Quebec, and the Sam Jam that funds it. He was a camper and staff member for much of his childhood and youth, and the memorial his family built sends other children to the same camp. That is a person whose significance runs through Kanawana, not past it.
      He remains listed on people/notable-alumni/notable-alumni.md as a Pip Alumni Award recipient (2013, posthumous); that index deliberately spans both folders. -->
+
+## Review, 2026-12-25
+
+- "Tireless ambassador of Kanawana" is the YMCA report's phrase, not that of the people who worked with Sam. Reattributed.
+- Not cached, so checked against KB facts only: CBC 2015, Zeffy, the Legacy obituary, My Jewish Learning.

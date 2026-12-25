@@ -21,7 +21,7 @@ The newsletter remembered her too for "her gracious dignity, her sense of fun, a
 
 ## Two Ys
 
-McBride had what *The Lookout* called "a long career in Outdoor Education." She taught at Dawson College, and she was a camp director at [[connections/related-camps/camp-oolahwan|Camp Oolahwan]], the Montreal YWCA's camp for girls in the Laurentians. Her "long associations with both the YWCA and YMCA" gave her a foot in each camp.[^2]
+McBride had what *The Lookout* called "a long career in Outdoor Education." She taught at Dawson College, and she was a camp director at [[connections/related-camps/camp-oolahwan|Camp Oolahwan]], the Montreal YWCA's camp for girls in the Laurentians. She had "long associations with both the YWCA and YMCA."[^2]
 
 Her work for the YMCA may have begun long before. In 1952 the Montreal YMCA reported that a Miss Maureen McBride had been made Women's and Girls' Work Secretary for its Rosemount and Montreal East branches.[^3]
 
@@ -31,9 +31,7 @@ By 1989 she was on the committee that advised Kanawana, and she was still there 
 
 ## The fund
 
-The Maureen McBride Endowment Fund was "to provide camperships for children whose parents could not otherwise afford to send them to camp." Anyone who wanted to give was asked to get in touch with the camp office or with Richard Kerr.[^5] That was "Itche" Kerr, who had [[traditions/camp-songs-cheers|written a song about the camp]] in 1977, so the collection for a singer was in a songwriter's hands.
-
-What became of the fund later is not recorded. [[history/camperships|Camperships: Helping Families Pay for Camp]] tells of others like it.
+The Maureen McBride Endowment Fund was "to provide camperships for children whose parents could not otherwise afford to send them to camp." Anyone who wanted to give was asked to get in touch with the camp office or with Richard Kerr.[^5] That was "Itche" Kerr, who had written [[traditions/camp-songs-cheers|the camp song]] in 1977. [[history/camperships|Camperships: Helping Families Pay for Camp]] tells of others like it.
 
 ## Related Articles
 
