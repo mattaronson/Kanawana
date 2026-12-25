@@ -384,3 +384,7 @@ mother, and the unit she measures the trip in is a school year. See
 34. Camp YMCA Kanawana, the registration package published at ymcaquebec.org [src_ymcaq_kanawana_jobs_intl_leadership_2026], its emergency and inherent-risk clauses. Read 2026-09-08 under p_441. See [f_5791].
 35. *Camp Kanawana Parent Guide 2026*, English and French editions [src_kk_prep_guide_2026, src_kk_prep_guide_2026_fr], the Hike and Trip programme page. Read 2026-09-08 under p_441. The English guide is cited elsewhere in this wiki as ^pg26 and this list was not taken from it. See [f_5792].
 36. *Kamp Kanawana Director's Report* for **1975**, **1976** and **1977** [src_ia_kanawana_report_1975, src_ia_kanawana_directors_report_1976, src_ia_kanawana_report_1977], their Hike & Trip sections and the 1977 special-programme list. Read 2026-09-08 under p_441. See [f_5804], [f_5805], [f_5806] and [f_5813].
+
+## Review, 2026-12-25
+
+Checked against McMorris, the annual and director's reports, *Canadian Camping* and the plaque pictures. Corrected the 1945 trips: Intermediates (12-13) up to three days, as far as Lachute; Seniors a week or so to Île Perrot and Grenville, or ten days on the Ottawa. The Brotman trips are documented for 1946-1950 only, and the link with the paddle is now stated as a possibility. Herbert Bell was not a Kanawana leader. Explorers go for four days, not three or four. Added a source for the Chochocouane (1970 Les Voyageurs report). The "Pop Cameron" picture is public domain in credits.json, so its caption was corrected.

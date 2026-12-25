@@ -5,7 +5,7 @@
 
 ## Overview
 
-Every camper at Kanawana goes in the lake, and for much of the camp's history there was something to be won there: a yellow ribbon, a medal from the Royal Life Saving Society, or a coloured cord. The awards changed over the years. So did the distances. In 1998 a few swimmers went from one lake to the other.
+Every camper at Kanawana goes in the lake, and for much of the camp's history there was something to be won there: a yellow ribbon, a medal from the Royal Life Saving Society, or a coloured cord. The awards changed over the years. So did the distances. In 1998 five swimmers went from one lake to the other.
 
 ## Yellow ribbons
 
@@ -31,7 +31,7 @@ By 1936 each of the camp's three sections had a swimming wharf. Beginners were t
 
 The best teaching aid was at the edge of the water. Kanawana had two diving boards and a long chute that ran down the hill into the lake, and only the good swimmers tried them. So "all non-swimmers are keen to pass out of the beginners' class and take their turn."
 
-It worked. In the summer of 1955, 72 boys learned to swim, and 323 passed their Intermediate tests.[^8]
+The lessons went on. In the summer of 1955, 72 boys learned to swim, and 323 passed their Intermediate tests.[^8]
 
 ![The senior waterfront](../../assets/images/historical/concordia-1940-1960-srwaterfront.jpg)
 *The senior waterfront, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
@@ -40,7 +40,7 @@ It worked. In the summer of 1955, 72 boys learned to swim, and 323 passed their 
 
 By 1970 the camp marked its swimmers with cords. White was at the beginners' end. The double black took some earning: that summer a ten-year-old swam two miles for one.[^9]
 
-In 1978 the director, [[people/derek-walsh|Derek Walsh]], thought that standards had slipped. Lessons for campers with white cords "have not been compulsory for 8 or 9 years," Walsh wrote, and too many of them had stopped there. But there was good news as well:[^10]
+In 1978 the director, [[people/derek-walsh|Derek Walsh]], thought that the standards needed attention. Lessons for campers with white cords "have not been compulsory for 8 or 9 years," Walsh wrote, and too many of them had stopped there. But there was good news as well:[^10]
 
 > "230 miles was swum during the Mile Swim at kamp."
 
@@ -70,7 +70,7 @@ In 2026 most campers go in the water twice a day, at General Swim. The guards on
 
 ## Sources
 
-[^1]: Honour-award ribbons, about 1920, Camp Kanawana archives.
+[^1]: Honour-award ribbons, about 1920, Camp Kanawana archives. <!-- f_1581 src_kanawana_physical_archive_scans_2026 -->
 [^2]: YMCA of Montreal, annual report for the year ending 30 April 1922. <!-- f_5167 src_ymf_sgw_ymca_annual_report_1921_1922 -->
 [^3]: *The Gas Bag*, Re-union Number, 1923. <!-- f_0314 src_gas_bag_1923 -->
 [^4]: YMCA of Montreal, annual report for the year ending 30 April 1922. The report calls the last two "honor instruction badges." <!-- f_5168 src_ymf_sgw_ymca_annual_report_1921_1922 -->
@@ -81,6 +81,6 @@ In 2026 most campers go in the water twice a day, at General Swim. The guards on
 [^9]: *Kamp Kanawana Annual Report 1970*. <!-- f_5676 src_ia_kanawana_report_1970 -->
 [^10]: *Kamp Kanawana Director's Annual Report 1978*. <!-- f_5797 src_ia_kanawana_report_1978 -->
 [^11]: Doug Dent, "Aquatics, Water Safety & Watercraft," *Canadian Camping* Vol. 28 No. 2, January 1976, p. 9. <!-- f_4929 src_ia_canadian_camping_collection -->
-[^12]: Dining-hall plaque, "5 Km Swim," summer 1998. <!-- src_flickr_kanawana_plaque_album -->
-[^13]: Dining-hall plaque, "3 KM Swim of 2000." <!-- src_flickr_kanawana_plaque_album -->
+[^12]: Dining-hall plaque, "5 Km Swim," summer 1998. <!-- f_1586 src_flickr_kanawana_plaque_album -->
+[^13]: Dining-hall plaque, "3 KM Swim of 2000." <!-- f_1585 src_flickr_kanawana_plaque_album -->
 [^14]: *Camp Kanawana Preparation Guide, Summer 2026*, ymcaquebec.org. <!-- f_5603 src_kk_prep_guide_2026 -->

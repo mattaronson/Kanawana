@@ -9,7 +9,7 @@ In 1936 the Montreal radio station CFCF broadcast a talk about Kamp Kanawana tha
 
 ## Before breakfast
 
-The radio script was frankly an advertisement, written to persuade parents. It was also written by someone who knew the place. When the rising bell rang, all the boys went "down to the lake for their wash and dip." Then came the daily soap bath, "an important feature of the day's programme," and an inspection "for cuts, bruises, or sores of any kind."[^1]
+The radio script was frankly an advertisement, written to persuade parents. It is also full of detail. When the rising bell rang, all the boys went "down to the lake for their wash and dip." Then came the daily soap bath, "an important feature of the day's programme," and an inspection "for cuts, bruises, or sores of any kind."[^1]
 
 At breakfast "it is very seldom that a second call is needed." The chef had been at Kanawana for ten years. After that came ten minutes of chapel, taken by one of the staff, and three-quarters of an hour to put the dining hall, the tents and the campus "shipshape."
 
@@ -35,7 +35,7 @@ Dinner was at midday, with singing after it, and then an hour of rest. "Boys are
 
 The afternoon was mostly their own. They could take out a boat, go for a short hike or work in the craft shop. There were games and regattas for those who wanted them, "but no coercion is used to make boys participate if they do not want to." Before supper they swam again.
 
-The week had a rhythm too. In 1938 Mondays and Thursdays were for projects, Tuesdays and Fridays for the waterfront, and Wednesdays for hikes.[^2]
+The week could have a rhythm too. Late in July 1938 the camp tried out a new one, with Mondays and Thursdays for projects and Tuesdays and Fridays for the waterfront. Wednesday was already the day for hikes.[^2]
 
 ## When darkness falls
 
@@ -67,7 +67,7 @@ This is the timetable in the parents' guide for the summer of 2026.[^6]
 | 9:00 | Campfire for the senior campers |
 | 10:00 | Lights out |
 
-The dip still comes before breakfast, though now it is optional. The soap bath and the chapel are gone. General Swim and the interest groups have kept their names, rest hour has become a siesta, and the older campers still finish the day around a fire. [[traditions/cheers-and-yells|The cheers at lunch]] go back to the 1920s.
+The dip still comes before breakfast, though now it is optional. There is no soap bath or chapel on the list. General Swim and the interest groups have kept their names, rest hour has become a siesta, and the older campers still finish the day around a fire. The cheers at lunch have a long history, told in [[traditions/cheers-and-yells|Cheers and Yells]].
 
 ![Junior boys in their cabin](../../assets/images/historical/concordia-1960-1980-jrboyscabin.jpg)
 *Junior boys and a counsellor in their cabin, some time between 1960 and 1980. Copyright All rights reserved by Kanawana.*
@@ -75,8 +75,6 @@ The dip still comes before breakfast, though now it is optional. The soap bath a
 ## A night out
 
 Every camper who comes for two weeks also spends one night in a tent on [[site/lake-wilson|Lake Wilson]]. They help to build the fire and cook on it. Two staff go with each group, and a walkie-talkie keeps them in touch with camp. The youngest, who are seven to nine, may go for the day instead. They paddle or hike to a site, swim, have lunch, and are back by late afternoon.[^7]
-
-The boys of 1936 had their lean-to across the lake. It is the same idea: sooner or later, somebody has to sleep over there.
 
 ## Related Articles
 

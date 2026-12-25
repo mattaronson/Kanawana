@@ -541,3 +541,7 @@ The Canadian Summer Camp Research Project (CSCRP, 2006–2011), conducted by the
 ##### Revision History
 
 - **2026-07-11** — Fixed a citation-numbering bug: the Sources list had two entries each numbered "17." and "22.", leaving inline ^17/^22 markers ambiguous. Disambiguated by renaming the second entry in each pair to "17b."/"22b." and updating the three inline markers that referred to the CRE Laurentides technical data (not the YMCA promotional-materials or Médiaterre entries) to point at the correct one. No source content changed, only the numbering.
+
+## Review, 2026-12-25
+
+Checked against the reports of 1970, 1975, 1976, 1987 and 1988, the 1980 *Ka-News*, the *Gazette* of 11 July 1918 and the Postmedia article. Corrected: the 1918 program comes from the *Gazette*, not McMorris; Smee was founding chair of the Conserver Society, not first secretary (f_0866). C-Vert is documented at Kanawana for the summer of 2006 (17 teenagers), not for regular weekends. The strangers at campsites were not said to come in the evening. Replaced the Twynam footnote, which cited a 2006 paper not in the KB. Added ids to the bare notes. Relied on KB facts, sources not cached: EMSB, C-Vert, McConnell, lake monitoring, wildlife sightings, Dawson, CBC and Smee. The lake sources disagree on whether monitoring went on after 2011 (f_1543 against f_1401). The identity of "Chris Adams" (1980) with Chris Adam is inferred (f_1266).

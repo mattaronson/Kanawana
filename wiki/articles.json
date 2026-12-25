@@ -469,7 +469,8 @@
         "f_5792",
         "f_5804",
         "f_5806",
-        "f_5813"
+        "f_5813",
+        "f_5060"
       ],
       "sources_cited": [
         "src_flickr_kanawana_concordia_historical_album",
@@ -487,8 +488,10 @@
         "src_mcmorris_thesis",
         "src_porter_sargent_guides_1983_1987",
         "src_ymcaq_kanawana_expedition_leadership_pages_2026",
+        "src_ymcaq_kanawana_session_pages_2026",
         "src_ymf_1948_camp_perrot_season_report",
         "src_ymf_1951_camp_perrot_annual_report",
+        "src_ymf_1970_les_voyageurs_de_la_verendrye_directors_report",
         "src_ymf_sgw_ymca_annual_report_1946",
         "src_ymf_sgw_ymca_annual_report_1948",
         "src_ymf_sgw_ymca_annual_report_1949",
@@ -512,7 +515,7 @@
         "traditions/programs-activities"
       ],
       "file_id": "13MmwA1lO_3J3rJ7yEZjwsvT--vWooITy",
-      "word_count": 2107,
+      "word_count": 2162,
       "tags": {
         "era": [
           "1920s",
@@ -5453,7 +5456,7 @@
         "src_ia_the_lookout_1993",
         "src_mcmorris_thesis",
         "src_oral_aronson",
-        "src_ymca_website",
+        "src_postmedia_nature_deficit_2026",
         "src_ymf_the_green_triangle_1932_07_30",
         "src_ymf_the_green_triangle_1932_08_06",
         "src_ymf_the_green_triangle_1933_07_29",
@@ -5476,7 +5479,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1603,
+      "word_count": 1611,
       "notes": "R1 RALPH completed 2026-02-27. 14 new KB facts. 23 KB facts total. 15 sources. Key findings: Marching Song traced to Alabama Jubilee (1915), lost verses found at Concordia 2006; full 1922 Yo Triumphy cheer; 1923 Gas Bag original songs; 1935 musicale; 1938 choir by Leshley; Kerr song on CD P145/SR0001 (4:30). Blocked on: oral history for section cheers/Grace/campfire repertoire; Concordia archives for song books 1925-1945. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, moved the 'Correction (2026-07-09)' paragraph into a new Research Notes > Revision History section. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8063,14 +8066,51 @@
         "f_6277",
         "f_5044",
         "f_5808",
-        "f_5816"
+        "f_5816",
+        "f_0109",
+        "f_0304",
+        "f_0438",
+        "f_0575",
+        "f_0865",
+        "f_0866",
+        "f_0867",
+        "f_0870",
+        "f_0916",
+        "f_0926",
+        "f_0968",
+        "f_1129",
+        "f_1246",
+        "f_1266",
+        "f_1401",
+        "f_1494",
+        "f_5143"
       ],
       "sources_cited": [
+        "src_brochure_1922",
         "src_cache_1988_kanawana_a_place_to_grow_report",
+        "src_cbc_dawson_green_gown",
+        "src_conserver_society_smee_fund",
+        "src_crel_lac_kanawana",
+        "src_crel_lac_kanawana_2",
+        "src_dawson_chris_adam",
+        "src_dawson_seaman_scholarship",
+        "src_emsb_kanawana_experience",
+        "src_eoy_smee_1983",
         "src_ia_kanawana_report_1970",
         "src_ia_kanawana_report_1975",
         "src_ia_kanawana_report_1987",
-        "src_ymf_annual_report_1976_125_colourful_years"
+        "src_ka_news_1980",
+        "src_lapresse_ymca_2018",
+        "src_mason_johnston_twynam_2000_jst",
+        "src_mcconnell_foundation_ymca",
+        "src_newspapers_gazette_1918",
+        "src_port_montreal_cvert",
+        "src_postmedia_nature_deficit_2026",
+        "src_researchgate_twynam",
+        "src_rsvl_melccfp",
+        "src_ymca_cvert_program",
+        "src_ymf_annual_report_1976_125_colourful_years",
+        "src_ymf_sgw_ymca_annual_report_2006"
       ],
       "open_questions": 2,
       "cross_links": [
@@ -8093,7 +8133,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 1720,
+      "word_count": 1844,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- trimmed the header's dated parenthetical; fixed a genuine citation-numbering bug where the Sources list had two entries each numbered '17.' and '22.' (disambiguated as 17b./22b., three inline markers corrected to point at the right one). No facts, source content, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -14837,7 +14877,7 @@
         "traditions/environmental-history"
       ],
       "file_id": null,
-      "word_count": 1438
+      "word_count": 1426
     },
     {
       "article_id": "les-voyageurs-de-la-verendrye",
@@ -16801,11 +16841,12 @@
         "site/council-ring",
         "site/lake-wilson",
         "traditions/camp-songs-cheers",
+        "traditions/cheers-and-yells",
         "traditions/programs-activities",
         "traditions/swimming-at-kanawana"
       ],
       "file_id": null,
-      "word_count": 1189,
+      "word_count": 1181,
       "tags": [
         "traditions"
       ],
@@ -16836,7 +16877,10 @@
         "f_5240",
         "f_5603",
         "f_5676",
-        "f_5797"
+        "f_5797",
+        "f_1581",
+        "f_1585",
+        "f_1586"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
@@ -16845,6 +16889,7 @@
         "src_ia_kanawana_report_1970",
         "src_ia_kanawana_report_1978",
         "src_ia_margaret_eaton_album_168_1928",
+        "src_kanawana_physical_archive_scans_2026",
         "src_kk_prep_guide_2026",
         "src_ymf_1936_kamp_kanawana_broadcast_station_cfcf",
         "src_ymf_sgw_ymca_annual_report_1921_1922",
@@ -16862,7 +16907,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1012,
+      "word_count": 1020,
       "tags": [
         "traditions"
       ],
@@ -16948,12 +16993,13 @@
       "cross_links": [
         "history/coeducation-gender",
         "history/kanawana-in-the-1980s",
+        "people/bruce-netherwood",
         "people/julien-tasse",
         "traditions/environmental-history",
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 789,
+      "word_count": 804,
       "tags": [
         "traditions"
       ],
@@ -17267,7 +17313,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1664,
+      "word_count": 1673,
       "tags": [
         "traditions"
       ],
@@ -17738,7 +17784,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1316,
+      "word_count": 1333,
       "tags": [
         "traditions"
       ],
@@ -18485,14 +18531,21 @@
         "f_1191",
         "f_1192",
         "f_1194",
-        "f_1209"
+        "f_1209",
+        "f_1605",
+        "f_1606",
+        "f_1649",
+        "f_1802"
       ],
       "sources_cited": [
+        "src_flickr_kanawana_plaque_album",
         "src_fowke_anson_minor_1981",
         "src_haring_breslerman_1977",
         "src_ia_kanawana_report_1987",
         "src_ia_ymca_montreal_fonds_collection",
-        "src_oral_aronson"
+        "src_kk_prep_guide_2025",
+        "src_oral_aronson",
+        "src_puzzlebox_cropsey_origins"
       ],
       "open_questions": 0,
       "cross_links": [
@@ -18505,7 +18558,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1494,
+      "word_count": 1505,
       "tags": [
         "traditions"
       ],

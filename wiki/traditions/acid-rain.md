@@ -5,9 +5,9 @@
 
 ## Overview
 
-In 1987 the director of Kanawana reported that the camp's big maples were dying. "At this rate," the report said, "in 5-7 years there will be no large trees left."[^1]
+In 1987 the director of Kanawana, Jay Netherwood, reported that the camp's big maples were dying, and that in a few years there might be none left.[^1]
 
-The cause was in the rain. Smoke from smelters and factories, some of it hundreds of miles away, was coming down on the Laurentians as acid. For nearly ten years the people who ran Canada's summer camps had been reading about it, worrying about it and wondering what to do. Then Jay Netherwood of Kanawana sat down and wrote to all of them.
+The cause was in the rain. Smoke from smelters and factories, some of it hundreds of miles away, was coming down on the Laurentians as acid. For nearly ten years the people who ran Canada's summer camps had been reading about it, worrying about it and wondering what to do. Then Netherwood wrote an article for all of them.
 
 ## Dead lakes
 
@@ -25,9 +25,9 @@ Two winters on, a whole issue of *Canadian Camping* was about acid rain. Jeff Re
 
 > "Most lakes north of the St. Lawrence River have already been acidified. Further, eighty percent of the lakes and streams in the Laurentian Shield have acid levels high enough to kill plankton and interfere with fish reproduction."
 
-That is Kanawana's part of the world. Nobody is known to have tested [[site/lake-wilson|Lake Wilson]] or the camp's other lakes in those years, so how they were faring is not recorded.
+That is Kanawana's part of the world. No test of [[site/lake-wilson|Lake Wilson]] or the camp's other lakes is known from those years.
 
-What made it hard to see, Reading wrote, was that the acid killed the young fish first. A lake could be dying while people were still swimming and fishing in it. Reading set out five experiments that campers could do, with four jars and some vinegar, or a chart of the wind. The best was for camps that went on canoe trips. They could test every lake they paddled through, all summer, and see how it changed.[^5]
+What made it hard to see, Reading wrote, was that the acid killed the young fish first. A lake could be dying while people were still swimming and fishing in it. Reading set out five experiments that campers could do, with four jars and some vinegar, or a chart of the wind. One was for camps that went on canoe trips. They could test every lake they paddled through, all summer, and see how it changed.[^5]
 
 ## "Not even a member!!"
 
@@ -54,21 +54,21 @@ The big trees were another matter. The Tassé family looked after the camp's lan
 
 ## The stranger
 
-[[people/bruce-netherwood|Jay Netherwood]] was Kanawana's director. In the winter of 1988 *Canadian Camping* printed an article of his, in French and then in English, called "L'Étranger," or "The Stranger." It begins like a campfire story:[^9]
+Jay Netherwood was Kanawana's director from 1986 to 1989, and [[people/bruce-netherwood|Bruce Netherwood]], a brother, came next. In the winter of 1988 *Canadian Camping* printed an article by Netherwood, in French and then in English, called "L'Étranger," or "The Stranger." It begins like a campfire story:[^9]
 
 > "Would you let a stranger walk around your camp with a chain saw, cutting down all the mature trees? Of course not. Well in fact we camp directors in Quebec are doing exactly that. The stranger's name is acid rain."
 
-The trouble, he wrote, was that everything still looked all right. The lakes looked healthy, and the outer branches of the evergreens were green. So he told his readers to step back from their birches and maples and look at the very top, for bare branches. They should look on the inside of the spruce boughs, for brown needles. And they should go down to the lake.[^9]
+The trouble was that everything still looked all right. The lakes looked healthy, and the outer branches of the evergreens were green. So Netherwood told the readers to step back from their birches and maples and look at the very top, for bare branches. They should look on the inside of the spruce boughs, for brown needles. And they should go down to the lake.[^9]
 
 > "Have you seen more dead tadpoles floating near the edge of your lake? Have you noticed how much quieter your site is on a warm July night when you used to be able to drift off to sleep, serenaded by a frog chorus?"
 
-"Our lakes are becoming vinegar," he went on. "Our amphibious life is dying. And what are we doing? Nothing." The maple syrup producers had banded together to fight back in 1978. What had the camp directors done? In five or ten years, he warned, "you may well be camping in a field and tripping down rivers flanked by shrubs and devoid of life." They were more than people who gave children a safe and happy summer, he told them. They were "guardians of our fragile environment."[^9]
+"Our lakes are becoming vinegar," the article went on. "Our amphibious life is dying. And what are we doing? Nothing." The maple syrup producers had banded together to fight back in 1978. What had the camp directors done? In five or ten years, it warned, "you may well be camping in a field and tripping down rivers flanked by shrubs and devoid of life." They were more than people who gave children a safe and happy summer. They were "guardians of our fragile environment."[^9]
 
-He put his hope in the campers, who would grow up to be the politicians and the owners of the factories.
+Netherwood's hope was in the campers, who would grow up to be the politicians and the owners of the factories.
 
 > "Let's become acquainted with this stranger. Let's take the chain saw out of its hands."[^9]
 
-It was the last issue the magazine ever published.
+No later issue of the magazine is known.
 
 ## Related Articles
 
