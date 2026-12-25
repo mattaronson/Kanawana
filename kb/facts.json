@@ -1,8 +1,8 @@
 {
-  "version": "12.14",
-  "kb_version": "12.14",
+  "version": "12.15",
+  "kb_version": "12.15",
   "migrated_from": "3.3",
-  "fact_count": 6269,
+  "fact_count": 6271,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -3732,7 +3732,7 @@
     },
     {
       "fact_id": "f_0222",
-      "claim": "A scarlet fever outbreak in 1941 caused a 1-month quarantine at Kanawana",
+      "claim": "A scarlet fever outbreak in 1941 caused a 1-month quarantine at Kanawana || CORRECTED 2026-12-25: the summer was 1940. The date came from the 1941 annual report, which covers the year before. See f_2147.",
       "sources": [
         "src_mcmorris_thesis"
       ],
@@ -11562,7 +11562,7 @@
     },
     {
       "fact_id": "f_0682",
-      "claim": "The 1941 scarlet fever outbreak at Kanawana required a full month of quarantine.",
+      "claim": "The 1941 scarlet fever outbreak at Kanawana required a full month of quarantine. || CORRECTED 2026-12-25: the summer was 1940. The date came from the 1941 annual report, which covers the year before. See f_2147.",
       "sources": [
         "src_mcmorris_thesis"
       ],
@@ -36565,7 +36565,7 @@
     },
     {
       "fact_id": "f_2147",
-      "claim": "The scarlet fever outbreak that quarantined Kamp Kanawana for about four weeks is recorded in the YMCA of Montreal Annual Report for 1941: \"a mild case of scarlet fever developed, followed by two others, so that the camp had to be quarantined for about four weeks.\" DATE UNRESOLVED BY ONE YEAR: the wiki dated it 1941 from McMorris, but the association's fiscal year then ended 31 March, so the 1941 REPORT describes the summer of 1940. Three cases and four weeks match McMorris's \"full month\" closely enough to be the same event, but a different source-dating on her side, or two outbreaks in consecutive years, cannot be excluded without reading her citation. Same one-year offset class as the Council Ring rebuild (recorded 1929, actually 1928).",
+      "claim": "The scarlet fever outbreak that quarantined Kamp Kanawana for about four weeks is recorded in the YMCA of Montreal Annual Report for 1941: \"a mild case of scarlet fever developed, followed by two others, so that the camp had to be quarantined for about four weeks.\" DATE UNRESOLVED BY ONE YEAR: the wiki dated it 1941 from McMorris, but the association's fiscal year then ended 31 March, so the 1941 REPORT describes the summer of 1940. Three cases and four weeks match McMorris's \"full month\" closely enough to be the same event, but a different source-dating on her side, or two outbreaks in consecutive years, cannot be excluded without reading her citation. Same one-year offset class as the Council Ring rebuild (recorded 1929, actually 1928). || 2026-12-25: McMorris cites this same annual report for her 1941 date, so there was one outbreak, in the summer of 1940.",
       "sources": [
         "src_ia_ymca_montreal_annual_reports_collection"
       ],
@@ -96968,7 +96968,7 @@
         "A. Ross Seaman",
         "Concordia University"
       ],
-      "claim": "A THIRD WITNESS TO SEAMAN'S MEMORIAL TEXT, WITH THREE VARIANTS RECORDED RATHER THAN SMOOTHED. The booklet reprints the statement the wiki holds from Canadian Camping Magazine's fund notice of Winter 1988 and from Concordia's Applied Human Sciences department. Where they differ: (1) 'One colleague referred to him as A CHEERLEADER FOR THE HUMAN RACE' here, against the wiki's 'a cheerleader OF the human race'; (2) 'community leader; educational innovator; consummate teacher AND MENTOR' here, against 'consummate teacher' alone in the January 1988 obituary; (3) the fund is 'the A. Ross Seaman Leadership Development Fund' here and in the magazine, while the wiki's article and Concordia's own scholarship listing call it the A. Ross Seaman MEMORIAL Leadership Development Fund -- so both names are in use by the university itself and neither is an error to correct. THIS FACT ALSO CARRIES THE LABELLING NOTE FOR r_0006. The booklet names every winner 1989-2006 and describes each in a paragraph; those people are living private individuals. SUPERSEDED 2026-09-07, AND THE SUPERSEDED WORDING IS KEPT HERE: this originally read that the roster was 'deliberately not reproduced in the wiki, with the decision registered so that a later pass can tell a silent source from a silent editor'. Summarising it away was the weaker treatment under kb/restricted/README.md's own reasoning, and it was corrected once the operator settled p_483 on the repository's visibility: the fourteen Kanawana-connected citations are now transcribed in wiki/people/a-ross-seaman.md inside <!-- embargo:r_0006 --> markers, review 2036-09-07. Several surnames are set in a script face over a wordmark and did not survive the OCR; recovering those needs the page images.",
+      "claim": "A THIRD WITNESS TO SEAMAN'S MEMORIAL TEXT, WITH THREE VARIANTS RECORDED RATHER THAN SMOOTHED. The booklet reprints the statement the wiki holds from Canadian Camping Magazine's fund notice of Winter 1988 and from Concordia's Applied Human Sciences department. Where they differ: (1) 'One colleague referred to him as A CHEERLEADER FOR THE HUMAN RACE' here, against the wiki's 'a cheerleader OF the human race'; (2) 'community leader; educational innovator; consummate teacher AND MENTOR' here, against 'consummate teacher' alone in the January 1988 obituary; (3) the fund is 'the A. Ross Seaman Leadership Development Fund' here and in the magazine, while the wiki's article and Concordia's own scholarship listing call it the A. Ross Seaman MEMORIAL Leadership Development Fund -- so both names are in use by the university itself and neither is an error to correct. THIS FACT ALSO CARRIES THE LABELLING NOTE FOR r_0006. The booklet names every winner 1989-2006 and describes each in a paragraph; those people are living private individuals. SUPERSEDED 2026-09-07, AND THE SUPERSEDED WORDING IS KEPT HERE: this originally read that the roster was 'deliberately not reproduced in the wiki, with the decision registered so that a later pass can tell a silent source from a silent editor'. Summarising it away was the weaker treatment under kb/restricted/README.md's own reasoning, and it was corrected once the operator settled p_483 on the repository's visibility: the fourteen Kanawana-connected citations are now transcribed in wiki/people/a-ross-seaman.md inside <!-- embargo:r_0006 --> markers, review 2036-09-07. Several surnames are set in a script face over a wordmark and did not survive the OCR; recovering those needs the page images. || NARROWED 2026-12-25 by operator decision: winners' names and camp service are released (f_6308); studies, jobs and other personal details stay embargoed under r_0006.",
       "sources": [
         "src_concordia_seaman_award_history_2007"
       ],
@@ -98255,7 +98255,7 @@
       "entities": [
         "Les Voyageurs de la Vérendrye"
       ],
-      "claim": "THE CHARTER ROLL OF THE GRAND COMPANY OF THE VOYAGEURS OF VERENDRYE, 1959. Thirty named boys in six outfits of five, with three leaders each listed against two outfits. Reproduced in wiki/site/les-voyageurs-de-la-verendrye.md inside embargo markers and registered as r_0008. THE AGGREGATE IS UNEMBARGOED AND CARRIED IN f_5482: thirty boys aged fourteen to seventeen, six outfits, five boys and a senior leader each. THE THREE LEADERS ARE DELIBERATELY NOT SUBJECTS OF THIS FACT and are named openly in the article and in f_5481, being staff rather than campers; one of them recurs on the 1960 masthead as a Voyageurs Leader. Their names are kept out of this record so that the embargo guard, which tests whether a name occurring only in an embargoed fact appears outside a block, is not made to report a deliberate editorial decision as a labelling failure. THE THIRTY EMBARGOED SUBJECTS ARE THE CAMPERS. WHY IT IS LABELLED: the standing instruction is not to publish personal information about living private individuals, and thirty names with an age band is that; the men would be in their eighties. WHY IT IS WRITTEN DOWN RATHER THAN SUMMARISED: a roster that is merely omitted becomes indistinguishable to any later reader from a roster the source never carried, which is the failure kb/restricted/README.md exists to prevent. THIS DIFFERS FROM THE HANDLING OF r_0006, where a comparable roster was summarised and not reproduced; on the README's own reasoning that earlier decision is the weaker one and is worth revisiting.",
+      "claim": "THE CHARTER ROLL OF THE GRAND COMPANY OF THE VOYAGEURS OF VERENDRYE, 1959. Thirty named boys in six outfits of five, with three leaders each listed against two outfits. Reproduced in wiki/site/les-voyageurs-de-la-verendrye.md inside embargo markers and registered as r_0008. THE AGGREGATE IS UNEMBARGOED AND CARRIED IN f_5482: thirty boys aged fourteen to seventeen, six outfits, five boys and a senior leader each. THE THREE LEADERS ARE DELIBERATELY NOT SUBJECTS OF THIS FACT and are named openly in the article and in f_5481, being staff rather than campers; one of them recurs on the 1960 masthead as a Voyageurs Leader. Their names are kept out of this record so that the embargo guard, which tests whether a name occurring only in an embargoed fact appears outside a block, is not made to report a deliberate editorial decision as a labelling failure. THE THIRTY EMBARGOED SUBJECTS ARE THE CAMPERS. WHY IT IS LABELLED: the standing instruction is not to publish personal information about living private individuals, and thirty names with an age band is that; the men would be in their eighties. WHY IT IS WRITTEN DOWN RATHER THAN SUMMARISED: a roster that is merely omitted becomes indistinguishable to any later reader from a roster the source never carried, which is the failure kb/restricted/README.md exists to prevent. THIS DIFFERS FROM THE HANDLING OF r_0006, where a comparable roster was summarised and not reproduced; on the README's own reasoning that earlier decision is the weaker one and is worth revisiting. || RELEASED 2026-12-25 by operator decision, as an honour roll from a public brochure. The names are in f_6309 and no longer inside embargo markers.",
       "sources": [
         "src_ymf_1960_the_adventures_of_the_voyageurs_of_verendrye_brochure"
       ],
@@ -98266,11 +98266,12 @@
       "added_version": "9.83",
       "added_by": "ralph_loop",
       "publication": {
-        "status": "embargoed",
+        "status": "released",
         "register_id": "r_0008",
         "review_on": "2060-01-01",
         "basis": "living private individuals under CLAUDE.md Phase 2 section 7; a roster and not a personal assessment, so the 75/100-year default is not strictly engaged -- the date is set at estimated birth (c. 1943, boys of fourteen to seventeen in 1959) + 100 and rounded, as the nearest defensible analogue",
-        "why": "thirty named boys with an age band, from a founding roll; honorific in character and from a public document, but still personal information about probably-living private individuals"
+        "why": "thirty named boys with an age band, from a founding roll; honorific in character and from a public document, but still personal information about probably-living private individuals",
+        "released_on": "2026-12-25"
       }
     },
     {
@@ -104290,7 +104291,7 @@
     },
     {
       "fact_id": "f_5811",
-      "claim": "A FIFTEENTH KANAWANA CITATION IN THE SEAMAN BOOKLET, MISSED BY TWO PASSES AND BY THE REGISTER'S OWN LOCATOR. r_0006 embargoes 'the fourteen Kanawana-connected award citations, 1989-2006' in the 2007 A. Ross Seaman award booklet, and its locator lists the OCR line ranges: 69-72, 175, 415, 545, 664, 949-955, 1037, 1067-1072, 1107-1111, 1122-1125, 1191-1199, 1375-1393, 1527-1533 and 1652-1660. The register's own note records that the first eleven ranges were the whole of the ORIGINAL locator and that a re-read added the rest (f_5548). A THIRD PASS FINDS ONE MORE: LINE 216, 'Patric Levesque *KANANVANA', whose citation reads 'Senior boys section director. Support and involvement in the CRLT community, co-chairperson of the Activities Committee, volunteer work for the Golden Age Association, Arts Westmount, Fetes et Festival du Quebec, and A. Ross Seaman Cup. Community involvement with Missing Children's Network, church youth groups and camps.' It is not in the locator and it is not among the article's fourteen bullets. WHY THIS MATTERS MORE THAN ONE NAME. The 2026-09-03 amendment's whole argument for registering embargoed material is that a hole in the record looks exactly like an absence of evidence, and the register is what lets a later reader tell them apart. A LOCATOR THAT MISSES A CITATION MANUFACTURES THE VERY HOLE THE REGISTER EXISTS TO PREVENT -- it says, in effect, that the document's Kanawana content is fully accounted for when it is not. Found by scripts/reread/skimmed_triage.py, whose absent-token list flagged 'KANANVANA Doug' and the surrounding fragments; the instrument does not know what an embargo is and found the gap anyway.",
+      "claim": "A FIFTEENTH KANAWANA CITATION IN THE SEAMAN BOOKLET, MISSED BY TWO PASSES AND BY THE REGISTER'S OWN LOCATOR. r_0006 embargoes 'the fourteen Kanawana-connected award citations, 1989-2006' in the 2007 A. Ross Seaman award booklet, and its locator lists the OCR line ranges: 69-72, 175, 415, 545, 664, 949-955, 1037, 1067-1072, 1107-1111, 1122-1125, 1191-1199, 1375-1393, 1527-1533 and 1652-1660. The register's own note records that the first eleven ranges were the whole of the ORIGINAL locator and that a re-read added the rest (f_5548). A THIRD PASS FINDS ONE MORE: LINE 216, 'Patric Levesque *KANANVANA', whose citation reads 'Senior boys section director. Support and involvement in the CRLT community, co-chairperson of the Activities Committee, volunteer work for the Golden Age Association, Arts Westmount, Fetes et Festival du Quebec, and A. Ross Seaman Cup. Community involvement with Missing Children's Network, church youth groups and camps.' It is not in the locator and it is not among the article's fourteen bullets. WHY THIS MATTERS MORE THAN ONE NAME. The 2026-09-03 amendment's whole argument for registering embargoed material is that a hole in the record looks exactly like an absence of evidence, and the register is what lets a later reader tell them apart. A LOCATOR THAT MISSES A CITATION MANUFACTURES THE VERY HOLE THE REGISTER EXISTS TO PREVENT -- it says, in effect, that the document's Kanawana content is fully accounted for when it is not. Found by scripts/reread/skimmed_triage.py, whose absent-token list flagged 'KANANVANA Doug' and the surrounding fragments; the instrument does not know what an embargo is and found the gap anyway. || NARROWED 2026-12-25 by operator decision: winners' names and camp service are released (f_6308); studies, jobs and other personal details stay embargoed under r_0006.",
       "sources": [
         "src_concordia_seaman_award_history_2007"
       ],
@@ -112923,6 +112924,39 @@
         "f_1942"
       ],
       "added_version": "12.14",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6308",
+      "claim": "Concordia's booklet of A. Ross Seaman award winners, 1989-2006, credits these people with service to Kanawana: Doug Loerick (camper and staff, \"one of the few who have contributed to all aspects of Kamp experience\"); Patric Levesque (senior boys section director); Justin \"Guzzo\" Desforges (from 1992, camper to senior counsellor, Capitaine of the Voyageurs); Marc Raymond (camper, Leader in Training, staff, graphic designer, \"embodies the camp motto Non Nobis Solum\"); Katrine Sauré (counsellor); Héléna Longpré (Rangers); Barbara, probably Jack (camp nurse); and Heidi (since 1990), Eric (since 1997), Matthew (8 summers), Avra (12 years, 3 on staff) and Philippe, whose surnames are not legible in the scan.",
+      "sources": [
+        "src_concordia_seaman_award_history_2007"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "A. Ross Seaman Leadership Development Fund",
+        "Kamp Kanawana"
+      ],
+      "date_ref": "1989-2006",
+      "conflicts_with": [],
+      "added_version": "12.15",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6309",
+      "claim": "The charter roll of the Grand Company of the Voyageurs of Verendrye, 1959, as printed by the Montreal YMCA in 1960: Outfit 1: Pete Marosi, Bob Pepper, Colin Lewis, Jacques Couture, Alex Henderson (leader Jack Organ). Outfit 2: Ross Mountain, Bob Clibbon, Ross Probert, \"Chuck\" Prosser, David Reed (leader Peter Whitenect). Outfit 3: François de Martigny, Dick Spencer, Ron Foreman, Stanley Gray, Leonard Thyer (leader Dave Carson). Outfit 4: Michel Gaucher, Tim Weisbord, Bruce Fogle, \"Bernie\" Achtman, \"Cal\" Creslin (leader Jack Organ). Outfit 5: Terry Alcorn, Bill Palmer, Andy Aschner, Paul Tutsch, Steve Gruber (leader Peter Whitenect). Outfit 6: Ronnie Brown, Ron Blofield, John Rothschild, Dick Evans, Jim Campbell (leader Dave Carson).",
+      "sources": [
+        "src_ymf_1960_the_adventures_of_the_voyageurs_of_verendrye_brochure"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Les Voyageurs de la Vérendrye"
+      ],
+      "date_ref": "1959",
+      "conflicts_with": [],
+      "added_version": "12.15",
       "added_by": "ralph_loop"
     }
   ]

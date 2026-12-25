@@ -653,7 +653,7 @@ would appear to describe 1950 — and would seem to record the replacement a yea
 it.
 
 **Otoreke and the ski lodge are in the same schedules**, and they extend the Christieville material at
-[[site/camp-otoreke|Camp Otoreke]]: five new cabins and oil-burning equipment at the Ski Lodge in the
+[[site/otoreke-ski-lodge|The Otoreke Ski Lodge]]: five new cabins and oil-burning equipment at the Ski Lodge in the
 1953 volume, and in 1954 water-system improvements, a new range, and an "extension to main building" at
 the lodge. Christieville was being enlarged in exactly the years its ski club was at its peak.
 

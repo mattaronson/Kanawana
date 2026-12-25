@@ -21,6 +21,19 @@ material whose publication needs a decision, so that the decision can be made
 once, later, at the layer that actually publishes — and so that it can be made
 by someone looking at a list rather than by someone remembering.
 
+## What belongs under embargo, and what does not
+
+Operator decision, 2026-12-25. The purpose is to keep private information about people who attended
+camp from being spread across the internet. It is not a ban on naming people. People who contributed
+to the camp or are notable may be named, living or not, for what they did there. Private information
+is embargoed: job evaluations and criticism, health, family and money matters, discipline, personal
+news, assessments of campers, and lists of children by name. When one source has both, publish the
+contribution and embargo only the private part. The full wording is in `CLAUDE.md`, Phase 2 section 7.
+
+Two entries were changed the same day, each on its own decision. `r_0006`: the award winners' names
+and camp service were released, and their studies, jobs and other personal details stay embargoed.
+`r_0008`: the 1959 charter roll was released in full, as an honour roll the YMCA itself printed.
+
 ## Why not just leave it out
 
 Because omission is invisible and permanent. A later researcher reading a

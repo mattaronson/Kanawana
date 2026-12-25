@@ -160,7 +160,7 @@ up in larger numbers, and the response was to **change the composition of the co
 before programme, and the earliest instance in this project of the Montreal YMCA altering who decides rather
 than what is offered.
 
-**And it is Otoreke, not Kanawana**, which is why this article's date range still stands. [[site/camp-otoreke|Camp Otoreke]] in 1962
+**And it is Otoreke, not Kanawana**, which is why this article's date range still stands. [[site/otoreke-later-years|Camp Otoreke]] in 1962
 was a coeducational adult and family camp serving 695 women and 812 men across a May-to-September season —
 a very different constituency from a boys' camp, and the one a francophone Montrealer would reach first.
 Whether anything of this reached Kanawana before 1967 is not documented; the 1962 report says nothing about
@@ -218,7 +218,7 @@ work the policy documents of 1975 onward describe was being done, in 1971, in co
 - [[connections/institutional-lineage/french-language-camping-national|French-Language Camping in the National Association]] — the same question from the national association's end, 1967 to 1987
 - [[traditions/programs-activities|Programs and Activities]] — the parent article
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]] — the same seasons, the other change
-- [[site/camp-otoreke|Camp Otoreke]] — Projet Otoreke, the French-speaking family programme of 1969-1973
+- [[site/otoreke-later-years|Otoreke's Later Years]] — Projet Otoreke, the French-speaking family programme of 1969-1973
 - [[history/modern-era|The Modern Era]]
 - [[people/geoff-anderson|Geoff Anderson]] — the director quoted in both 1969 releases
 

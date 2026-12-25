@@ -218,7 +218,7 @@ to Parc Joliette**."^36
 
 *Powter's Camp is not a stranger to this project.* **C. B. Powter** was running the YMCA's own camp at Lac
 Saint-Joseph in 1898, beside the association's Physical Director W. H. Ball, and founded Powter's Camp —
-"Sans Egal" — on the same lake in 1902 ([[site/camp-otoreke|Camp Otoreke]] has the whole of it). Here it is
+"Sans Egal" — on the same lake in 1902 ([[site/otoreke-early-years|the island camp's early history]] has the whole of it). Here it is
 1975, the camp is still a going concern, and its route knowledge crosses to Kanawana **in one man's head when
 he changes jobs**. This wiki has documented staff moving between camps many times; programme content moving
 with them is new. **Parc Joliette** is a destination new here too, on terms the report calls exclusive.

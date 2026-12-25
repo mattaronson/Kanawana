@@ -5,7 +5,7 @@
 
 ## Overview
 
-Behind the staff, for much of the modern era, there has been a table of volunteers who advise the camp. The YMCA has called the group a Local Board, a Local Advisory Council and a Local Advisory Committee. This article follows it from 1995. For the earlier Kanawana Committee, see [[people/directors-index|Directors and Staff of Camp Kanawana]].
+Behind the staff, for much of the modern era, there has been a table of volunteers who advise the camp. The YMCA has called the group a Local Board, a Local Advisory Council and a Local Advisory Committee. This article follows it from 1995. For the years before, see [[people/kanawana-committee|The Kanawana Committee]].
 
 ## The board of 1995
 

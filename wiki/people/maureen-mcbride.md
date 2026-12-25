@@ -94,6 +94,7 @@ Nothing yet proves it is the same person.
 - [[people/bruce-netherwood|Bruce Netherwood]]
 - [[traditions/camp-songs-cheers|Camp Songs and Cheers]]
 - [[history/centennial-1994|The 1994 Centennial]]
+- [[people/kanawana-committee|The Kanawana Committee]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 
 ## Sources

@@ -154,7 +154,7 @@ The name "Oolahwan" may derive from the Lakota word *olówaŋ* meaning "song" or
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
 - [[connections/institutional-lineage/taylor-statten|Taylor Statten and the Canadian Camping Movement]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
-- [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
+- [[history/girls-at-a-boys-camp|Girls at a Boys' Camp]]
 
 ## Sources
 

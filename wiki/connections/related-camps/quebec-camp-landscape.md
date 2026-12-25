@@ -71,7 +71,7 @@ directory itself prints:
 **What that is and is not.** It is the association's own compilation of what its Quebec member camps
 told it in 1974–75 — not an independent test of anyone's founding date, and not a survey of the
 province, since a camp outside the association is not in it. It says nothing about the national question
-argued in [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]. What it does show is
+argued in [[connections/related-camps/early-ymca-camps|Canada's Early YMCA Camps]]. What it does show is
 that within Quebec, in the association's own book, the date was not contested: it sits in the listing as
 a plain fact, twelve years ahead of the next camp [f_4867].
 

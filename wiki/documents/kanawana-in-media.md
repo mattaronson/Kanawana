@@ -350,7 +350,7 @@ lakes and the woods near St. Sauveur, **54 miles north of Montreal**." He names 
 MacDiarmid** on air, and lists "the shores of **four lakes**, **three swimming wharves**, a fleet of
 **forty boats**, a **craft shop**, a **library** and an **outdoor chapel**." Introducing the segment,
 Moorhouse calls Kanawana "**one of the oldest and largest camps in the Laurentians**" — a claim of age
-made on commercial radio, which [[history/oldest-camp-question|The Oldest Camp Question]] takes up.
+made on commercial radio, which [[history/kanawana-birthdays|Kanawana's Two Birthdays]] takes up.
 
 The centrepiece was not music but a comedy sketch. **Morry Cross** — "Kanawana's expert skit producer" — supplied "**Hot News**", set in a newspaper office, with himself as editor and **Allan Steeves**, **Keith Farquarson** and **Bob Lemoine** as reporters. Each brings in a catastrophe and each is thrown out for staleness: a railway accident at Westmount, fifty dead, half an hour old; an aeroplane collision at Cartierville, eighty dead, ten minutes old; and at last the Ville Emard gasworks —
 

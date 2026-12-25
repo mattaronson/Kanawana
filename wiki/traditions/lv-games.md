@@ -182,9 +182,8 @@ games**."^21
 Two things follow. The role is attested by a document produced outside the camp, in a university's
 own publication, which is better evidence that the honour was understood as one beyond Kanawana's
 walls. And the citation states the *grounds* — dedication and commitment over years, not seniority or
-a rota — which matches this article's account of the Capitaine as an honour rather than a job. He is
-not named here: he is a living private individual, and the booklet's roster is deliberately not
-reproduced in this wiki. See register entry `r_0006`.
+a rota — which matches this article's account of the Capitaine as an honour rather than a job. He was
+Justin "Guzzo" Desforges, who first came to camp in the summer of 1992 [f_6308].
 
 ## What the national association thought of games like these
 

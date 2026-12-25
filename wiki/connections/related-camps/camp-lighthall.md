@@ -197,7 +197,7 @@ neither Lighthall nor Kanawana as institutions.
 
 - [[connections/related-camps/quebec-camp-landscape|The Quebec Camping Landscape]]
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]
-- [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
+- [[history/girls-at-a-boys-camp|Girls at a Boys' Camp]]
 - [[documents/green-triangle|The Green Triangle]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[site/camp-perrot|Camp Perrot]]

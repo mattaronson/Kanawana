@@ -449,10 +449,20 @@ Search public content only:
 - **Instagram/TikTok:** hashtags #campkanawana, #kanawana
 - **LinkedIn:** "Camp Kanawana" in experience field — may surface staff names from undocumented periods
 
-Do not extract personal information about living private individuals. Extract only institutional
-facts, historical information, and information about public figures.
+**Who can be named (operator decision, 2026-12-25; replaces the earlier rule against extracting
+information about living private individuals).** The purpose of the embargo is to keep private
+information about people who attended camp from being spread across the internet. It is not a ban
+on naming people.
 
-**Amendment, 2026-09-03 — record everything; embargo is metadata.** The rule above was being
+- **Name freely, living or not:** people who contributed to the camp or are notable, for what they
+  did there. That covers directors, staff in named roles, committee members, donors, founders of
+  traditions, award and plaque honourees, authors, and well-known alumni.
+- **Embargo:** private information about anyone who attended or worked there. That covers job
+  evaluations and criticism, health, family and money matters, discipline, personal news, and
+  assessments of campers or lists of children by name.
+- **When one source has both,** publish the contribution and embargo only the private part.
+
+**Amendment, 2026-09-03 — record everything; embargo is metadata.** The earlier rule was being
 followed by not writing the material down, which loses it: a later pass cannot tell the
 difference between "the source says nothing" and "someone decided not to write it down," and
 reads the same document to the same dead end. A hole in the record looks exactly like an absence
