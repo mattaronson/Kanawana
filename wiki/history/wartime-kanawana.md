@@ -78,6 +78,7 @@ The next year brought a new chief. That story is in [[history/postwar-gap|The Po
 
 ## Related Articles
 
+- [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
 - [[history/interwar-era|Kanawana Between the Wars]]
 - [[history/postwar-gap|The Postwar Years]]
 - [[people/howie-langille|Howie Langille]]

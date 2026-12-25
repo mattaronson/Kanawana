@@ -131,6 +131,9 @@ The camp's pre-season staff bulletin of **28 April 1978** is the only document i
 
 ## Related Articles
 
+- [[people/staff-of-1977|The Staff of 1977]]
+- [[documents/selling-kanawana|How Kanawana Found Its Campers]]
+- [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[people/leo-robitaille|Leo J. Robitaille]]
 - [[people/a-ross-seaman|A. Ross Seaman]]

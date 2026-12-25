@@ -67,6 +67,7 @@ The C has been official ever since. Not everyone has gone along with it. Skinner
 
 ## Related Articles
 
+- [[documents/kanawana-t-shirts-and-camp-art|T-Shirts and Camp Art]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[traditions/badges-and-honours|Badges, Cups and the Large K]]
 - [[traditions/knights-of-kanawana|The Order of the Knights of Kanawana]]

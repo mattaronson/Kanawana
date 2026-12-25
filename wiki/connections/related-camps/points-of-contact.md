@@ -374,6 +374,7 @@ decline should be tested against the YMCA's own records before it is asserted.
 - [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]
 - [[connections/related-camps/early-ymca-camps|Canada's Early YMCA Camps]]
 - [[traditions/lv-games|The L&V Games]]
+- [[traditions/lv-games-trophy|The L&V Trophy]]
 - [[connections/related-camps/camp-pine-crest|Camp Pine Crest]]
 - [[people/t-duncan-patton|Thomas Duncan Patton]]
 - [[people/a-ross-seaman|A. Ross Seaman]]

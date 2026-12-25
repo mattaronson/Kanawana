@@ -26,7 +26,7 @@ Harry had been there since about 1913. The camp's brochures counted 1921 as his 
 
 He was not the only one who kept coming back. Johnston W. Abraham had been business manager since about 1914. Allan B. Cornell, on the staff since about 1918, was still educational director in 1923 and wore the Large K, the highest honour the staff could earn.[^4]
 
-The men in charge changed more often. G. D. Brandon ran the camp in 1921, Lemuel P. Ereaux in 1922 and Philip G. Paterson in 1923.[^6]
+The men in charge changed more often. G. D. Brandon ran the camp in 1921, Lemuel P. Ereaux in 1922 and R. E. G. Davis in 1923.[^6]
 
 ![The dining hall](../../assets/images/historical/concordia-1914-1940-dining-hall.jpg)
 *The log dining hall, some time between 1914 and 1940. Concordia University Archives.*
@@ -76,6 +76,8 @@ The next chapter is [[history/wartime-kanawana|Kanawana in Wartime]].
 
 ## Related Articles
 
+- [[people/staff-1920s|On Staff in the 1920s]]
+- [[traditions/music-between-the-wars|Music at Camp Between the Wars]]
 - [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1923)]]
 - [[history/wartime-kanawana|Kanawana in Wartime]]
 - [[site/council-ring|The Council Ring]]
@@ -93,7 +95,7 @@ The next chapter is [[history/wartime-kanawana|Kanawana in Wartime]].
 [^3]: *The Gazette*, 27 July 1918. <!-- f_2246 src_newspapers_gazette_1918b -->
 [^4]: Kamp Kanawana brochures, 1921, 1922 and 1923. The starting years are counted back from the years of service the brochures give. <!-- src_brochure_1921 src_brochure_1922 src_brochure_1923 -->
 [^5]: *Montreal Men*, annual report of the YMCA of Montreal for the year ending 30 April 1919. <!-- f_5178 src_ymf_sgw_ymca_annual_report_1919_montreal_men -->
-[^6]: Kamp Kanawana brochures, 1921 to 1923. The camp's newsletter for 1923 also speaks of "Chief Davis," R. E. G. Davis, so it is not certain who had overall command that summer: *The Gas Bag*, Re-union Number, 1923. <!-- src_brochure_1921 src_gas_bag_1923 -->
+[^6]: Kamp Kanawana brochures, 1921 to 1923. The 1923 brochure, printed before the season, had named Philip G. Paterson; the annual report afterwards says the camp was "under the direction of Mr. R. E. G. Davis," and the camp newsletter calls him "Chief Davis." <!-- src_ymf_sgw_ymca_annual_report_1924 src_brochure_1921 src_gas_bag_1923 -->
 [^7]: Montreal *Gazette*, summer 1918, which misprints the visitor's name; HistClo, history of the Woodcraft League. <!-- f_0440 f_1404 src_newspapers_gazette_1918 src_histclo_woodcraft -->
 [^8]: Kamp Kanawana brochure, 1922. The 1923 brochure mentions "a large Council Ring where woodcraft meetings are held" but not the League. <!-- f_0304 f_1407 src_brochure_1922 -->
 [^9]: *The Birch Bark Roll of Woodcraft*, organization section, 1932 edition. <!-- f_1405 src_woodcraft_birch_bark -->

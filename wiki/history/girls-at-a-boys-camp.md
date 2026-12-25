@@ -62,7 +62,7 @@ Otoreke turns up in a surprising place, too. In 1945 a national inquiry into the
 
 ## Girls at Camp Perrot
 
-[[site/camp-perrot|Camp Perrot]] had girls as well. The YMCA camp there, on a site bought by Kanawana's own committee, ran six weeks for boys and then two or three for girls. In 1945 it had 180 boys and 62 girls, and by 1948 the girls numbered 89.[^12]
+[[site/camp-perrot|Camp Perrot]] had girls as well. The YMCA camp there, on a site bought by Kanawana's own committee, ran six weeks for boys and then [[site/camp-perrot-girls-camp|two or three for girls]]. In 1945 it had 180 boys and 62 girls, and by 1948 the girls numbered 89.[^12]
 
 So by the time anyone proposed bringing girls to Kanawana, its parent association had been camping with young women for thirty years. When the proposal came, in 1965, it came from the camp's own staff, just as it had at Otoreke. [[history/coeducation-gender|Coeducation and Gender at Kanawana]] takes up the story.
 

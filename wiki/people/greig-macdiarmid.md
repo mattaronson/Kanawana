@@ -109,6 +109,7 @@ directorships and this is not one; what changes is the length of his association
 
 ## Related Articles
 
+- [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[people/howie-langille|Howie Langille]]
 - [[people/w-h-spearman|W. H. Spearman]]

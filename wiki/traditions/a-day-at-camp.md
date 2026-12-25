@@ -67,7 +67,7 @@ This is the timetable in the parents' guide for the summer of 2026.[^6]
 | 9:00 | Campfire for the senior campers |
 | 10:00 | Lights out |
 
-The dip still comes before breakfast, though now it is optional. The soap bath and the chapel are gone. General Swim and the interest groups have kept their names, rest hour has become a siesta, and the older campers still finish the day around a fire. [[traditions/camp-songs-cheers|The cheers at lunch]] go back to the 1920s.
+The dip still comes before breakfast, though now it is optional. The soap bath and the chapel are gone. General Swim and the interest groups have kept their names, rest hour has become a siesta, and the older campers still finish the day around a fire. [[traditions/cheers-and-yells|The cheers at lunch]] go back to the 1920s.
 
 ![Junior boys in their cabin](../../assets/images/historical/concordia-1960-1980-jrboyscabin.jpg)
 *Junior boys and a counsellor in their cabin, some time between 1960 and 1980. Copyright All rights reserved by Kanawana.*

@@ -76,6 +76,7 @@ And it set out the routing, which matters for anyone looking for Quebec material
 
 ## Related Articles
 
+- [[connections/institutional-lineage/national-camping-day|National Camping Day]]
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]] — the parent article
 - [[connections/institutional-lineage/cca-national-office|The National Office and the Federal Money, 1969-1988]] — why the record ends in 1988
 - [[connections/institutional-lineage/association-founding-dates|When the Camping Associations Were Founded]] — what the movement did not know about itself

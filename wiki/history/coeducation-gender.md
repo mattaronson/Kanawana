@@ -103,6 +103,7 @@ In 1968 the camp's cautious first step was to let in some ten-year-old girls. Ne
 
 ## Related Articles
 
+- [[history/who-came-to-camp|Who Came to Camp, 1955–1979]]
 - [[history/girls-at-a-boys-camp|Girls at a Boys' Camp (1923-1967)]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[traditions/section-names|Section Names at Kanawana]]

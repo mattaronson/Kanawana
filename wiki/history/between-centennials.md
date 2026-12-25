@@ -87,6 +87,7 @@ In December came news for the staff of 1979. Counsellors' pay would go up by a q
 
 ## Related Articles
 
+- [[people/staff-of-1977|The Staff of 1977]]
 - [[history/centennial-1967|Paddling to Ottawa: Kanawana in Canada's Centennial Year]]
 - [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
 - [[history/project-noosphere|Project Noosphere]]

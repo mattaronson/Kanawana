@@ -47,7 +47,7 @@ There was a new hymn for the night, "Canada's Our Country," by Mary S. Edgar, wh
 
 > From the western Mountains / To the eastern seas / O'er the boundless prairies / Lakes and land of trees: / From our Arctic tundras / To the southernland, / Canada's our Country. / Pledge we heart and hand.
 
-Edgar went on to write two more hymns in the same spirit. The last, in 1970, was about [[traditions/environmental-history|keeping the country's waters and forests clean]].
+Edgar went on to write two more hymns in the same spirit. The last, in 1970, was about [[connections/institutional-lineage/no-trace-camping|keeping the country's waters and forests clean]].
 
 The middle of the evening was left to each camp. The suggested songs give a good idea of what Canadian campers could be counted on to know in 1967: "My Paddles Keen and Bright," "Alouette," "Squid Jigging Ground," "Land of the Silver Birch," "À la Claire Fontaine," "Vive L'Amour." Bobby Gimby's "Canada" was on the list to close with. The night ended with a torchlight procession and "Taps," and there was a recipe idea as well, a birthday cake "fun to bake on a canoe trip or with reflector ovens."
 

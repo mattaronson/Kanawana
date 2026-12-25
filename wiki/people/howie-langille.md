@@ -76,6 +76,7 @@ nothing read here writes it out in full.
 
 ## Related Articles
 
+- [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[history/wartime-kanawana|Wartime Kanawana]]
 - [[people/rh-hanagan|R.H. Hanagan]]
