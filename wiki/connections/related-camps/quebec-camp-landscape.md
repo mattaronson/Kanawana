@@ -7,7 +7,7 @@
 
 Kanawana is the oldest residential summer camp in Quebec, but it did not have the Laurentians to itself for long. Within a lifetime there were Scouts over the hill, girls' camps at Sainte-Marguerite and Lac Ouareau, Jewish camps and Catholic colonies, and camps for city children who could not otherwise have had a holiday.
 
-Some were close enough to walk to. Some shared a doctor or a director with it. Here are the camps that Kanawana people were likely to meet, with links to the ones that have a story of their own.
+Some were close enough to walk to. Some had people in common with it. Here are the camps that Kanawana people were likely to meet, with links to the ones that have a story of their own.
 
 ## The oldest on the list
 
