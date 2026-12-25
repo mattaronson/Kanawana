@@ -196,6 +196,7 @@ residential offering beside it, or a single season's experiment is not stated.
 
 ## Related Articles
 
+- [[history/green-camp|Quebec's First Green Camp]]
 - [[traditions/environmental-history|Environmental Education and Stewardship]]
 - [[traditions/programs-activities|Programs and Activities]]
 - [[site/the-kanawana-site|The Kanawana Site]]

@@ -62,6 +62,7 @@ By then the camp was getting ready for a party. That story is in [[history/cente
 
 ## Related Articles
 
+- [[connections/institutional-lineage/national-camping-day|National Camping Day]]
 - [[history/between-centennials|Between Centennials: Kanawana from 1968 to 1979]]
 - [[history/centennial-1994|The 1994 Centennial]]
 - [[people/bruce-netherwood|Bruce Netherwood]]

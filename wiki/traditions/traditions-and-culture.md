@@ -74,7 +74,7 @@ There has nearly always been something to win. In the 1920s it was ribbons and f
 
 ## Songs and newspapers
 
-"On My Way to Kanawana" was written and sung by Richard "Itche" Kerr, and it can be heard in the camp's film of 1993.[^18] [[traditions/camp-songs-cheers|Camp Songs and Cheers]] has that one and the others, along with "Yo Triumphy!", the cheer of 1922.
+"On My Way to Kanawana" was written and sung by Richard "Itche" Kerr, and it can be heard in the camp's film of 1993.[^18] [[traditions/camp-songs-cheers|Camp Songs and Cheers]] has that one and the others, and [[traditions/cheers-and-yells|Cheers and Yells]] has "Yo Triumphy!", the cheer of 1922.
 
 The camp has also liked to read about itself. *The Gas Bag* was its paper in 1923, and *The Green Triangle* ran from 1932 to 1940. For its first years it was read aloud on Saturday nights. *The Chestnut* followed in 1965 and *Ka-News* in the 1970s. Their story is in [[documents/green-triangle|The Green Triangle]].
 

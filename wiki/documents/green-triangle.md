@@ -334,6 +334,7 @@ directing the Senior Section from an armchair on the Lookout veranda in the issu
 
 ## Related Articles
 
+- [[documents/selling-kanawana|How Kanawana Found Its Campers]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[traditions/myths-and-legends|Myths and Legends of Camp Kanawana]]
 - [[traditions/camp-songs-cheers|Camp Songs and Cheers]]

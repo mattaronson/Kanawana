@@ -276,6 +276,7 @@ experience, which is the clearest statement this article has of what the program
 
 ## Related Articles
 
+- [[people/section-directors|The Section Directors]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[traditions/lv-games|The L&V Games]]

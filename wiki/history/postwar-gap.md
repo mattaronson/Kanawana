@@ -64,6 +64,7 @@ The report does not give the camper's name, or say when or where it happened. No
 
 ## Related Articles
 
+- [[history/who-came-to-camp|Who Came to Camp, 1955–1979]]
 - [[history/wartime-kanawana|Kanawana in Wartime]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[people/roy-locke|Roy D. Locke]]

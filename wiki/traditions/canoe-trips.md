@@ -72,10 +72,7 @@ In 1993, the camp's 99th summer, there were four Voyageur trips and 38 others. M
 
 ## The boards they brought home
 
-![Voyageurs plaque, 2000](../../assets/images/plaques/voyageurs-2000.jpg)
-*The Voyageurs of 2000: "You can take our lives but you'll never take our paddles!" Copyright All rights reserved by Kanawana.*
-
-A crew that comes home makes [[traditions/plaque-culture|a plaque]], and the plaques are the best record there is of the trips after 2000. The board of that year names Lorna McNeish as "Capitaine." One from 2001 is about a single portage, 6.4 kilometres long, and has a border of river stones. One from 2008 is for the Missinaibi River in Ontario, and "Voyageurs 21 Days Ultimate."
+A crew that comes home makes [[traditions/plaque-culture|a plaque]], and the plaques are the best record there is of the trips after 2000. One from 2001 is about a single portage, 6.4 kilometres long, and has a border of river stones. One from 2008 is for the Missinaibi River in Ontario, and "Voyageurs 21 Days Ultimate."
 
 Rob Shackell's name turns up again and again, on boards from 2001, 2005, 2008 and 2010. Shackell and Steve Wesley were the trippers on the "Ashuapmushuan Explosion" of 2010. Its board is scorched, and has a fire extinguisher attached.[^21]
 

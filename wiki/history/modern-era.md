@@ -27,9 +27,9 @@ Then came the long stretch under [[people/sean-day|Sean Day]], who was Executive
 
 ## The green shift
 
-In 2006 Kanawana began what it called its *virage vert*, a green shift that would rebuild much of the camp and turn it from a summer camp into an outdoor education centre open three seasons a year. The YMCA put the cost at $5 million and called it Quebec's first "green camp."[^5]
+In 2006 Kanawana began what it called its *virage vert*, a green shift that would rebuild much of the camp and turn it from a summer camp into an outdoor education centre open three seasons a year. The YMCA put the cost at $5 million and called it Quebec's first [[history/green-camp|"green camp."]][^5]
 
-The old Grand Portage cabin came down around 2006 to make room for new washrooms, with composting units and 32 dry toilets meant to protect Lake Kanawana from septic pollution.[^6] By the end of 2008 the YMCA had raised $1.48 million of its $5 million.[^7] Twelve new three-season cabins were ready for opening day on 28 June 2010.[^8] Saint-Sauveur gave the project an honourable mention for environmental achievement that year, and an eco-educational pavilion opened in 2012.[^9] The YMCA said the camp could now serve four times as many young people as before.
+The old Grand Portage cabin came down around 2006 to make room for new washrooms, with composting units and 32 dry toilets meant to protect Lake Kanawana from septic pollution.[^6] By the end of 2008 the YMCA had raised $1.48 million of its $5 million.[^7] Twelve new three-season cabins were ready for opening day on 28 June 2010.[^8] Saint-Sauveur gave the camp an honourable mention for the environment in December 2011, and an eco-educational pavilion opened in 2012.[^9] The YMCA said the camp could now serve four times as many young people as before.
 
 There is much more in [[traditions/environmental-history|Environmental Education and Stewardship at Kanawana]].
 

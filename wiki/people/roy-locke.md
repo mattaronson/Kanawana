@@ -77,6 +77,7 @@ In 1978 the camp thanked "the Town of Montreal West and Mayor Roy Locke" for the
 
 ## Related Articles
 
+- [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[people/james-h-turner|James H. Turner]]
 - [[people/a-ross-seaman|A. Ross Seaman]]

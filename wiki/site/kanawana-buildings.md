@@ -99,6 +99,7 @@ There was one loss. Early in the morning of May 16, 2023, the superintendent's h
 
 ## Related Articles
 
+- [[history/green-camp|Quebec's First Green Camp]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[site/dining-hall|The Dining Hall]]
 - [[site/the-lookout|The Lookout]]

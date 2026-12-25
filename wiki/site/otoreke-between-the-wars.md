@@ -61,7 +61,7 @@ The college yearbook for 1942 carried the camp's advertisement:[^21]
 
 ## A song for the lake
 
-Otoreke had a songbook, which the archives date to 1941. The first song in it is the camp's own, to the tune of "Sierra Sue," an American song of 1916 that Bing Crosby had brought back in 1940:[^22]
+Otoreke had [[documents/otoreke-songbook|a songbook]], which the archives date to 1941. The first song in it is the camp's own, to the tune of "Sierra Sue," an American song of 1916 that Bing Crosby had brought back in 1940:[^22]
 
 > Oh! Lake so blue at Otoreke,
 > And Suez too, so clear and cool,

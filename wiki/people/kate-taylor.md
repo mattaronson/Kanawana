@@ -47,6 +47,7 @@ These are the last two staff shirts of her tenure. She left partway through the 
 
 ## Related Articles
 
+- [[documents/kanawana-t-shirts-and-camp-art|T-Shirts and Camp Art]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[people/sean-day|Sean Day]]
 - [[history/coeducation-gender|Coeducation and Gender at Camp Kanawana]]

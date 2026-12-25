@@ -32,7 +32,7 @@ He had ideas about how a camp should feel. He called Kanawana a "participatory d
 
 The camp nurse that summer was Barbara Jack, 21 years old and in her first camp job. Thirty-six years later a Concordia student of the same name, who had "worked with Ross Seaman as a Camp Nurse early on in her professional career," won one of the awards given in his memory.[^11]
 
-In November 1969 the YMCA put Kanawana, Les Voyageurs and Perrot together in a single camping branch and gave Seaman charge of it.[^12]
+In November 1969 the YMCA put Kanawana, Les Voyageurs and Perrot together in [[site/camp-perrot-later-years|a single camping branch]] and gave Seaman charge of it.[^12]
 
 ## The camping world
 

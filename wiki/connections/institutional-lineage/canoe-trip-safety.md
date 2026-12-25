@@ -45,7 +45,7 @@ And the life jackets? They were in the canoe, as the law required. In only about
 
 ## Trenches, bough beds and garbage pits
 
-A good tripper used to be somebody who could make a home in the woods, with a camp table, a bed of boughs and a trench. In 1979 the same magazine started telling campers to stop. "Beware of the traditions," wrote Kevin Redmond, "axes, saws, elaborate latrines, garbage pits and material shelters." The idea of leaving no trace had reached the camps. How it came to Kanawana is told in [[traditions/environmental-history|Environmental Education and Stewardship]].[^5]
+A good tripper used to be somebody who could make a home in the woods, with a camp table, a bed of boughs and a trench. In 1979 the same magazine started telling campers to stop. "Beware of the traditions," wrote Kevin Redmond, "axes, saws, elaborate latrines, garbage pits and material shelters." The idea of [[connections/institutional-lineage/no-trace-camping|leaving no trace]] had reached the camps. How it came to Kanawana is told in [[traditions/environmental-history|Environmental Education and Stewardship]].[^5]
 
 ## If the worst happens
 

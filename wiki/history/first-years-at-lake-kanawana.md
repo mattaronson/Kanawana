@@ -1,6 +1,6 @@
 # The First Years at Lake Kanawana (1910-1923)
 
-*Status: draft | Sources: 12*
+*Status: draft | Sources: 14*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -47,14 +47,14 @@ That month the camp had visitors with a movie camera. Mr. and Mrs. Frank Lawes o
 
 ## The camp of 1923
 
-By 1922, 391 boys came in a season. Sixteen of them did not belong to a YMCA at all, an early sign that the camp was opening its doors to everyone.[^5]
+In 1921, 391 boys came in a season.[^10] Sixteen of them did not belong to a YMCA at all, an early sign that the camp was opening its doors to everyone.[^5]
 
-They found a good deal waiting for them. There were two large pavilions, one for meals and one with a fireplace for rainy days. The waterfront had boats, canoes, four diving boards and a zinc slide into the lake. There were an open-air chapel, a [[site/council-ring|Council Ring]] for woodcraft meetings, an icehouse, a hospital and a golf course, and the water came from two mountain springs. The boys slept eight to ten to a tent, on wooden floors, with a counsellor.[^10]
+They found a good deal waiting for them. There were two large pavilions, one for meals and one with a fireplace for rainy days. The waterfront had boats, canoes, four diving boards and a zinc slide into the lake. There were an open-air chapel, a [[site/council-ring|Council Ring]] for woodcraft meetings, an icehouse, a hospital and a golf course, and the water came from two mountain springs. The boys slept eight to ten to a tent, on wooden floors, with a counsellor.[^11]
 
 ![Kamp Kanawana Pictorial Review, 1923](../../assets/images/historical/1923-kamp-kanawana-pictorial-review.jpg)
 *"Kamp Kanawana Pictorial Review," from* The Gas-Bag Extra*, 1923: stories around the fire, the dining pavilion, basketry, wrestling, and a spot captioned only "Next?" YMCA of Montreal fonds, Concordia University.*
 
-Philip G. Paterson, Boys' Work Secretary at the Westmount YMCA, ran the camp in 1923. The younger boys were 12 to 15 and the older ones 16 to 18, and they could earn Honour Awards in 32 subjects, from Bible Study to Canoeing. The awards were cloth ribbons, and a good many have survived.[^11]
+R. E. G. Davis, "Chief Davis" to the campers, ran the camp in 1923.[^12] The younger boys were 12 to 15 and the older ones 16 to 18, and they could earn Honour Awards in 32 subjects, from Bible Study to Canoeing. The awards were cloth ribbons, and a good many have survived.[^13]
 
 ![Honour Award ribbons, about 1920](../../assets/images/artifacts/award-ribbons-group.jpg)
 *Honour Award ribbons of about 1920. Yellow went to swimming, rowing, canoeing and life-saving, red to wrestling and hiking, blue to Bible study and trees, and white to public health. Copyright All rights reserved by Kanawana.*
@@ -62,12 +62,13 @@ Philip G. Paterson, Boys' Work Secretary at the Westmount YMCA, ran the camp in 
 ![Dated ribbons, 1920](../../assets/images/artifacts/award-badges-1920.jpg)
 *More ribbons, most of them dated 1920: knot tying, signalling, advanced basketry, Bible study, bandaging, camp improvement and rowing. Copyright All rights reserved by Kanawana.*
 
-Much of the staff came from McGill: a medical student was camp doctor, a theology student led the seniors, and the entertainment director edited the *McGill Daily*. Some already had years behind them. Reg Cowan, the business manager, had eight summers at Kanawana, and Allan B. Cornell, the educational director, was on his sixth.[^12]
+Much of the staff came from McGill: a medical student was camp doctor, a theology student led the seniors, and the entertainment director edited the *McGill Daily*. Some already had years behind them. Reg Cowan, the business manager, had eight summers at Kanawana, and Allan B. Cornell, the educational director, was on his sixth.[^14]
 
 People were coming back. The story goes on in [[history/interwar-era|The Interwar Era]].
 
 ## Related Articles
 
+- [[people/staff-1920s|On Staff in the 1920s]]
 - [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
 - [[history/interwar-era|The Interwar Era]]
 - [[people/w-j-holliday|Captain William J. Holliday]]
@@ -86,6 +87,8 @@ People were coming back. The story goes on in [[history/interwar-era|The Interwa
 [^7]: "At Camp Kanawana," Montreal *Gazette*, July 11, 1918. <!-- f_1468 src_gazette_1918 -->
 [^8]: McMorris, *An Experience That Lasts a Lifetime*. By 1923 it was $8.50, including the return trip from Montreal. <!-- src_mcmorris_thesis -->
 [^9]: "At Camp Kanawana," Montreal *Gazette*, July 11, 1918. <!-- f_0439 f_0608 -->
-[^10]: Kamp Kanawana brochure, 1923; *History of Kamp Kanawana*, 1935. <!-- src_brochure_1923 -->
-[^11]: Honour Award ribbons, camp archive. Some are dated 1920. <!-- f_1581 -->
-[^12]: Kamp Kanawana brochure, 1923. <!-- src_brochure_1923 -->
+[^10]: YMCA of Montreal, annual report for 1921-22. <!-- f_5166 src_ymf_sgw_ymca_annual_report_1921_1922 -->
+[^11]: Kamp Kanawana brochure, 1923; *History of Kamp Kanawana*, 1935. <!-- src_brochure_1923 -->
+[^12]: YMCA of Montreal, annual report for the year ending in the spring of 1924; *The Gas Bag*, 1923. The brochure printed before the season had named Philip G. Paterson, Boys' Work Secretary at the Westmount YMCA. <!-- src_ymf_sgw_ymca_annual_report_1924 src_gas_bag_1923 src_brochure_1923 -->
+[^13]: Honour Award ribbons, camp archive. Some are dated 1920. <!-- f_1581 -->
+[^14]: Kamp Kanawana brochure, 1923. <!-- src_brochure_1923 -->
