@@ -1,71 +1,76 @@
 # Geoff Anderson
 
-*Status: R3-verified | Sources: 12*
-*Last Updated: 2026-12-23*
+*Status: draft | Sources: 11*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-**Geoff Anderson** directed Kamp Kanawana for one season, 1969, starting in February and gone by November.^1 ^9 [[people/ross-bannerman|Ross Bannerman]] was once listed here as that year's director. Anderson's signed report settled it (conflict c_023, resolved).
+"There's nothing stodgy about the Montreal YMCA's Kamp Kanawana," the Y told the newspapers in May 1969.[^1] The headline said that the camp was "set for record summer," and the person who had to deliver it was a new director named Geoff Anderson. Anderson had been in the job for three and a half months, and later described what that was like. It was too late "to do much more than run like mad just to keep up."[^2]
 
-## Directorship (1969)
+Anderson directed Kanawana for that one summer, and it was a full one, with girls and boys, horses, a bus, a French section, and more than six hundred campers.
 
-> "**I was appointed Director on February 1st, 1969.** This was to be a half-time position until May 1st and then full-time, However, the amount of work clearly indicated that the job required someone full-time so I switched fully to Kanawana on April 1st, 1969."^1
+## Lebanon and Pierrefonds
 
-He signs the report "Geoff Anderson, Director," and a news release of May 1969 calls him "Geoff Anderson, Director of Kanawana."^7 Gavin Turley moved from the West Island branch with him, as Assistant Camp Director.^3
+In 1962 Anderson was a student at Sir George Williams University, and one of the YMCA's Fellowship students, who worked for the Y while they studied for a career in it. That year's annual report gave the news that "Geoff Anderson, a YMCA Fellowship student, spent his summer working with the International Committee at the refugee camp in Lebanon."[^3]
 
-The season drew 622 boys and girls for 1,613 camper weeks.^4 It included a new French-language section for English-speaking boys, for which Anderson was the contact.^8 See [[traditions/french-language-camping|French-Language Camping]].
+By 1968 Anderson was on the staff of the West Island Branch. That fall Anderson and Marion Hamill were helping a crowd of teenagers to fix up a rented house in Pierrefonds. It was going to be a lounge, a coffee house, and a place to go for advice.[^4]
 
-### His report
+## Running to keep up
 
-Anderson warns the reader at the start: "Any report which has as its major pre-occupation giving recommendations has, of necessity, to focus on items needing improvements. Thus a report may appear to be negative. This is not my objective, many positive things happened at camp and should not be forgotten."^1
+Anderson was named director of Kanawana on 1 February 1969. The plan was to work half-time until May, but the job would not wait, and Anderson went over to it entirely on 1 April.[^5] Gavin Turley came from the West Island too, as Assistant Camp Director.[^6] Almost all the senior staff had been found by April, many of them people who had been at the camp before.
 
-His main points were these. Starting in February had left time to do little "more than run like mad just to keep up", so the next director should be appointed by 15 November. The camp occupied 1,000 acres but used them a sixth of the year. Its capacity should be set at 210 campers, and the dining hall and kitchen replaced first. The boys' and girls' sections should be physically separate. That summer's counsellor-in-training program was the first to be coed, with 12 young men and 4 young women [f_6263].^1
+In May the Y sent out its news. "In 1968 it was girls and horses," it said, and now there would be room for twice as many in the coeducational sections. There was to be a special section where English-speaking boys would live in French, and Anderson was the person to call about it. [[traditions/french-language-camping|French at Kanawana]] tells that story. Anderson wanted parents to know that a child would have some peace as well:[^1]
 
-The report also records that **a camper drowned that summer**. It gives no name, date or place. This is the only camper death at Kanawana in the records held here. An earlier drowning, David Louden's in 1891, was at the Montreal YMCA's camp before Kanawana (see [[history/founding-1894|The Founding]]). See also [[history/postwar-gap|The Postwar Gap]].
+> "It's not all go, go, go. There are chances to read quietly, start hobby shop projects or observe the moon through a telescope. Whatever a child's interests, we'll have someone experienced to help him or her enjoy it."
 
-## Before Kanawana
+## The summer of 1969
 
-In 1962 he was a student at Sir George Williams University. That year's annual report says: "Geoff Anderson, a YMCA Fellowship student, spent his summer working with the International Committee at the refugee camp in Lebanon" [f_6249].^2 Fellowship students worked part-time for the association while preparing for a YMCA career.^2
+They came, 622 of them.[^7] For the first time there were women on the waterfront staff. The camp had a bus, and groups went off to hike, paddle and camp as far as 130 miles away. Riding was one of the most popular things to do, and some of the older campers spent as much time as they could helping at the stables. The arts and crafts shop took up painting, sculpture and mobiles, and went on making things from gimp and popsicle sticks. Whole-camp days brought out the [[traditions/lv-games|Lumbermen and Voyageurs]] and a Viking Funeral.[^2]
 
-A 1965 news release on the same refugee work names "J.G. Anderson (North Toronto, now Regina 'Y' Youth Work Secretary)" among the earlier volunteers [f_6250].^5 This is probably the same man. If so, he had a connection to North Toronto and was a youth work secretary in Regina by 1965. The release gives only initials, and its wording leaves unclear whether J.G. Anderson went in 1964 or earlier.
+The counsellors in training had the most new to do. There were twelve young men and four young women, the first group to be mixed, and nobody asked them to wait on tables. They went to [[site/lake-wilson|Lake Wilson]] and built a small camp from nothing, with an Adirondack shelter to sleep in, a shelter to eat in, and a fireplace. They "did a tremendous job," Anderson wrote.[^8] [[traditions/cit-lit-program|Counsellors in Training]] has more about them.
 
-The 1967 annual report, for the year ended 31 May 1968, appoints him Assistant Secretary of the West Island Branch.^6 In October 1968 he and Marion Hamill were guiding teenagers who were fitting out a rented house in Pierrefonds as a drop-in lounge, guidance centre and coffee house.^10 The next annual report transfers "G. Anderson" from Associate Executive, West Island Branch, to Director, Kamp Kanawana.^3
+It was also the summer in which a camper drowned. The report calls it "tragic" and says that it made the camp look again at its standards. [[history/postwar-gap|The Postwar Years]] tells what is known.
 
-## After Kanawana
+## A report the size of a book
 
-A French-language release of **28 November 1969** calls him "Geoff Anderson, ancien directeur de Kanawana". He was off to ski in western Canada before settling in Toronto.^9 [[people/james-h-turner|James H. Turner]] was named the next summer's on-site director in January 1970.^11
+When the camp closed, Anderson sat down to write about it, and the writing grew. What the YMCA received was "a distillation of a draft report that began to reach book proportions."[^2]
 
-The 1993 alumni newsletter spells his name "Jeff Anderson".^12 The report he signed, and the 1969 releases, have Geoff.
+![The kitchen crew, 1960s or 1970s](../../assets/images/historical/concordia-1960-1980-kitchen-crew.jpg)
+*The kitchen crew in their paper hats, some time between 1960 and 1980. Copyright All rights reserved by Kanawana.*
 
-## Open Questions
+Much of it was about what ought to change. The camp had a thousand acres and used them for a sixth of the year. The dining hall and kitchen were old and too small, and should be replaced first. No more than 210 campers should come at a time. The girls' camp should have a director of its own. And the next director should be appointed by the middle of November, and be spared the running.
 
-1. [Important] Why only one season? The work needed him full-time a month earlier than planned, and a camper died that summer. No document gives either as a reason for his leaving.
-2. [Important] What became of him in Toronto? YMCA staff lists for Toronto after 1969, and for Regina about 1965, are the places to look. The Regina list would also test the J.G. Anderson match.
-3. [Nice-to-have] What happened in the 1969 drowning? Possible sources are the *Gazette* and *Star* for that summer, coroner's records and Concordia's files. Whether to look for the camper's name is the operator's decision (`p_248`).
+Anderson knew how such a list would sound, and put a word at the front for anyone who took it the wrong way: "This is not my objective, many positive things happened at camp and should not be forgotten."[^2]
+
+## Off to the mountains
+
+On 28 November 1969 the Y sent out another release, in French. It spoke of "Geoff Anderson, ancien directeur de Kanawana," who was going out west to ski and would then settle in Toronto.[^9] In January the camp had a new director, [[people/james-h-turner|James H. Turner]].[^10]
+
+The alumni still had Anderson on their list in 1993, though they spelled the name "Jeff."[^11]
 
 ## Related Articles
 
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[people/ross-bannerman|Ross Bannerman]]
 - [[people/james-h-turner|James H. Turner]]
-- [[history/postwar-gap|The Postwar Gap (1947–1967)]]
+- [[people/ross-bannerman|Ross Bannerman]]
+- [[people/a-ross-seaman|A. Ross Seaman]]
+- [[history/postwar-gap|The Postwar Years]]
+- [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
+- [[history/founding-1894|The Founding]]
 - [[traditions/french-language-camping|French at Kanawana]]
+- [[traditions/cit-lit-program|Counsellors in Training]]
+- [[traditions/horses-and-farm-animals|Horses and Farm Animals]]
 
 ## Sources
 
-1. *Kamp Kanawana Annual Report 1969*, signed "Geoff Anderson, Director" [src_ia_kanawana_report_1969].
-2. YMCA of Montreal Annual Report 1962, "World Service", p. 19, and the Personnel section [src_ymf_sgw_ymca_annual_report_1962].
-3. YMCA of Montreal 117th Annual Report, year ended 31 May 1969, transfers [src_ymf_sgw_ymca_annual_report_1968].
-4. YMCA of Montreal annual report, year ended 31 May 1970, camp attendance [src_ymf_sgw_ymca_annual_report_1969].
-5. Montreal YMCA news release, 1965, refugee volunteers [src_cache_news_release_1965].
-6. YMCA of Montreal Annual Report 1967, appointments [src_cache_sgw_ymca_annual_report_1967].
-7. News release, 13 May 1969 [src_ymf_news_release_1969_05_13_202501].
-8. News release, 29 May 1969, French-language section [src_ymf_p0145_news_release_1969_05_29].
-9. News release, 28 November 1969 [src_ymf_news_release_1969_11_28].
-10. Staff newsletter, 31 October 1968 [src_ymf_newsletter_1968_10_31].
-11. News release, 29 January 1970 [src_ymf_p0145_news_release_1970_01_29].
-12. *The Lookout* Vol. 1 No. 3, autumn 1993 [src_ia_the_lookout_1993].
-
-## Research Notes
-
-<!-- VERIFY pass 2026-12-23 (p_287): 34 claims checked. The 1965 release was first cited under the id of a different release of 27 April 1965; corrected. -->
+[^1]: YMCA of Montreal, news release, "YMCA's Kamp Kanawana Set for Record Summer," 13 May 1969. <!-- src_ymf_news_release_1969_05_13_202501 -->
+[^2]: Geoff Anderson, *Kamp Kanawana Annual Report 1969*. <!-- src_ia_kanawana_report_1969 -->
+[^3]: YMCA of Montreal, annual report for 1962. In 1965 a news release about the same work named "J.G. Anderson (North Toronto, now Regina 'Y' Youth Work Secretary)," who was probably the same person. <!-- f_6249 f_6250 src_ymf_sgw_ymca_annual_report_1962 src_cache_news_release_1965 -->
+[^4]: YMCA of Montreal, staff newsletter, 31 October 1968, and annual report for 1967. <!-- src_ymf_newsletter_1968_10_31 src_cache_sgw_ymca_annual_report_1967 -->
+[^5]: Geoff Anderson, *Kamp Kanawana Annual Report 1969*, "Personnel." <!-- f_2086 src_ia_kanawana_report_1969 -->
+[^6]: YMCA of Montreal, annual report for the year ending 31 May 1969. <!-- src_ymf_sgw_ymca_annual_report_1968 -->
+[^7]: YMCA of Montreal, annual report for the year ending 31 May 1970. <!-- src_ymf_sgw_ymca_annual_report_1969 -->
+[^8]: *Kamp Kanawana Annual Report 1969*. <!-- f_6263 src_ia_kanawana_report_1969 -->
+[^9]: YMCA of Montreal, news release, 28 November 1969. <!-- src_ymf_news_release_1969_11_28 -->
+[^10]: YMCA of Montreal, news release, 29 January 1970. <!-- src_ymf_p0145_news_release_1970_01_29 -->
+[^11]: *The Lookout*, autumn 1993. <!-- src_ia_the_lookout_1993 -->

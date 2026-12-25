@@ -69,7 +69,7 @@ In 2005 the American writer Richard Louv gave a name to what happens to children
 
 Some of its people have spent their lives on the same idea. [[people/a-ross-seaman|A. Ross Seaman]], a former director, taught outdoor leadership at Dawson College from 1974 to 1984.[^20] Chris Adam went to Dawson as well, stayed for 25 years, and led the college to carbon neutrality and an international Green Gown Award.[^21] The camp's alumni honoured Adam with the [[traditions/pip-alumni-award|Pip Award]] in 2017.
 
-[[people/edgar-smee|Edgar Smee]], a counsellor in the 1930s, went home to Hamilton in 1968 and found that a creek remembered as clear was filthy. Smee helped to start the city's environmental movement, and was its Environmentalist of the Year in 1983.[^22] [[people/dave-twynam|Dave Twynam]], who directed Kanawana around 1979, became a professor who studied how tourism can do less harm, as far away as the Arctic.[^23]
+[[people/edgar-smee|Edgar Smee]], who ran the Juvenile section in 1939, went home to Hamilton in 1968 and found that a creek remembered as clear was filthy. Smee helped to start the city's environmental movement, and was its Environmentalist of the Year in 1983.[^22] [[people/dave-twynam|Dave Twynam]], who directed Kanawana around 1979, became a professor who studied how tourism can do less harm, as far away as the Arctic.[^23]
 
 The rest of the camping world was changing its habits too. [[connections/institutional-lineage/no-trace-camping|How the Camps Learned to Leave No Trace]] tells how campers were taught to put away their axes.
 

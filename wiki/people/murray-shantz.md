@@ -1,71 +1,66 @@
 # Murray B. Shantz
 
-*Status: R3-verified | Sources: 13*
-*Last Updated: 2026-12-23*
+*Status: draft | Sources: 13*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-**Murray B. Shantz** was Director of Kamp Kanawana in the mid-1950s, between [[people/roy-locke|Roy D. Locke]] and [[people/a-ross-seaman|A. Ross Seaman]]. Three documents name him in the post: a meeting agenda of April 1956 and the *YMCA Year Books* of 1957 and 1958.^3 ^10 He trained in Montreal on a YMCA fellowship, came back from the general secretaryship at Cornwall in 1954, and left for the YMCA's National Council in 1959.^2 ^7
+In the spring of 1943 the graduating students of Sir George Williams College were asked by their yearbook what they planned to do next. Murray Shantz had played basketball for the college and run its Student Christian Movement. He looked at the question, and at the war, and answered: "Rather inclined to think that the government will help me to decide this."[^1] He ended up working for the YMCA. By the middle of the 1950s he was director of Kanawana, and in the summer of 1957 he filled the place, with 558 boys.
 
-## Student Years at Sir George Williams
+## A Fellowship man
 
-The 1943 annual report says: "We have continued our policy with respect to providing Training Fellowships to young men looking to the Assn. secretaryship as a career. Murray Shantz, George Barker, Gordon Patrick and Lloyd Welton complete their **B.A. degree course at Sir George Williams College** at the end of the current academic year" [f_6257].^1
+Shantz came to Montreal from the collegiate in St. Catharines, Ontario.[^1] He was one of the students whom the Montreal YMCA helped through college because they meant to make the Y their career. They worked for the association while they studied. He finished his B.A. in 1943 along with George Barker, Gordon Patrick and Lloyd Welton.[^2] [[connections/institutional-lineage/sgw-concordia-connection|The Sir George Williams Connection]] tells about that lively group.
 
-His graduating entry in the college yearbook for 1943 comes with a portrait. It reads: "Activities: Georgian basketball team, S.C.M., Fellowship student. Office: President S.C.M. 1943, sec'y Fellowship 1942. Former Education: St. Catharines Collegiate Institute. Outside Interests: Looking after …. Future Plans: Rather inclined to think that the government will help me to decide this."^11 The last line is presumably about wartime service.
+He played for the Georgians, the college basketball team, and he is in the top row of their photograph of 1942, when they were intermediate champions of the province. The same yearbook has him with the executive of the Student Christian Movement, which was new at the college that year. By 1943 he was its president.[^3] Asked for his outside interests, he wrote only "Looking after ....", and left the reader to guess.
 
-The 1942 yearbook has two photographs of M. Shantz. In one he stands in the back row of the executive of the college's Student Christian Movement, a group organized that year, with G. Patrick beside him and G. Barker in front. In the other he is in the top row of the Georgians, the 1942 intermediate provincial basketball champions, next to L. Welton [f_6258].^12
+## From Cornwall to Kanawana
 
-See [[connections/institutional-lineage/sgw-concordia-connection|The SGW–Concordia Connection]] for the fellowship scheme.
+He went to work for the YMCA in 1946, and by 1954 he was General Secretary at Cornwall, Ontario.[^4] That September he came back to Montreal as Assistant Metropolitan Program Secretary.[^5] [[people/roy-locke|Roy Locke]], who had looked after Kanawana since 1947, had moved to another post two weeks before.
 
-## Directorship (1955–1958)
+The first paper to give Shantz his camp title is the printed agenda for the YMCA's annual meeting on 16 April 1956. The opening prayers were led by "Murray B. Shantz, Assistant Metropolitan Program Secretary and Director of Kamp Kanawana."[^6] He held the post through the summer of 1958. He may have had the summer of 1955 as well.[^7]
 
-The *Year Book* dates his entry into Association work to 1946.^10 By 1954 he was General Secretary of the Cornwall YMCA, and on **15 September 1954** he was appointed Assistant Metropolitan Program Secretary in Montreal.^2 Locke had left the Boys' Work and Camping post two weeks earlier.^2 Shantz appears to have taken over the camping work, though the report does not say he replaced Locke.
+![Boys and counsellors in one of the big canoes](../../assets/images/historical/concordia-1940-1960-warcanoegroup.jpg)
+*Boys in a war canoe, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
 
-The printed agenda of the association's annual meeting of **16 April 1956** has him leading the opening devotional exercises, as "MURRAY B. SHANTZ, Assistant Metropolitan Program Secretary **and Director of Kamp Kanawana**."^3 The *Year Books* for **1957 and 1958** list "Assistant Program, Kamp Kanawana, Murray B. Shantz" [f_5265].^10 These are staff lists. They show who held the post, not who was at camp each summer.
+## "Values for Living"
 
-The 1955 season is the inferred one. He was on the Montreal staff by then, and the change lists for 1956, 1957 and 1958 record no change at Kanawana.^4 ^5 ^6
+In 1955 the Montreal YMCA set out to decide what all its activity was for. It drew up a list of "[[traditions/values-for-living|Values for Living]]," from physical health to "Spiritual Vitality," and in 1956 Kanawana tried to build its summer around them. "All program was evaluated in terms of its effectiveness in assisting the camper grow toward these goals," said the annual report. The staff paid close attention to "the causes of each individual boy's behaviour."[^8]
 
-He left in 1959: "A. R. Seaman became Metropolitan Program Secretary, Secretary and Director of Boys' Camping, succeeding Murray G. Shantz, who joined the YMCA National Council staff."^7 The page does print "G.", which is evidently the report's own mistake. "Murray B. Shantz" is spelled out in the 1943 yearbook, the 1954 report, the 1956 agenda and the 1958 Camp Perrot report.
+It was a summer of canoes, too. The camp was full, with 523 boys who stayed on average a little more than three weeks. Older boys were going farther afield, with three canoe trips a week driven out to where the long chains of lakes began. The trippers were looking for "an older boy's rendezvous away from the regular Camp site."[^8] [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]], a camp for teenagers in the far bush, began three years later.
 
-## Beyond the Directorship
+In 1957 there were more boys still. "Kanawana was filled to capacity with 558 different boys staying an average of three weeks each."[^9]
 
-The 1958 Camp Perrot report lists him on its Camp Committee with Hedley Dimock, George Clouston, [[people/norrey-owens|O. N. H. Owens]] and Dr. Preston Robb.^9 One committee oversaw both camps.^6
+Shantz was also on the committee that watched over [[site/camp-perrot|Camp Perrot]], the Y's smaller camp on Île Perrot. He served there in 1958 with Hedley Dimock, George Clouston, Dr. Preston Robb and [[people/norrey-owens|O. N. H. Owens]].[^10]
 
-The 1959 *Year Book* puts him at Toronto with the National Council.^10 The 1962 annual report records "visits to Montreal by members of the Council staff, H. Labatte, J. W. McVicar and **M. B. Shantz**."^8 The camp's alumni list in *The Lookout*, in 1993, has a "Murry Shantz", very likely the same man.^13
+## The National Council
 
-## Open Questions
+In 1959 Shantz left Montreal to join the staff of the YMCA's National Council in Toronto, and [[people/a-ross-seaman|A. Ross Seaman]] followed him as director of Kanawana.[^11] He came back at least once on business, in 1962.[^12]
 
-1. [Important] Did he direct the 1955 season, his first summer on the Montreal staff? No Kanawana season report for 1948 to 1963 is in the digitized set, so this needs Concordia's boxes.
-2. [Nice-to-have] What did he do between 1946 and Cornwall, and how long did he stay with the National Council? The employed-officer lists in the *YMCA Year Books* before 1954 and after 1959 should show both.
+The camp did not forget him. When its alumni made a list of old friends for their newsletter in 1993, he was on it, as "Murry Shantz."[^13]
 
 ## Related Articles
 
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[people/roy-locke|Roy D. Locke]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
-- [[history/postwar-gap|The Postwar Gap (1947–1967)]]
+- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[history/postwar-gap|The Postwar Years]]
+- [[traditions/values-for-living|Values for Living]]
+- [[site/camp-perrot|Camp Perrot]]
+- [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
+- [[connections/institutional-lineage/sgw-concordia-connection|The Sir George Williams Connection]]
 
 ## Sources
 
-YMCA of Montreal annual reports:
-
-1. 1943, fellowships [src_ymf_sgw_ymca_annual_report_1943].
-2. 1954, staff changes [src_ymf_sgw_ymca_annual_report_1954].
-3. 1955, with the agenda of the 16 April 1956 annual meeting [src_ymf_sgw_ymca_annual_report_1955].
-4. 1956, staff changes [src_ymf_sgw_ymca_annual_report_1956].
-5. 1957, staff changes [src_ymf_sgw_ymca_annual_report_1957].
-6. 1958, staff changes and the Camping Committee [src_ymf_sgw_ymca_annual_report_1958].
-7. 1959, staff changes [src_ymf_sgw_ymca_annual_report_1959].
-8. 1962, National Council visits [src_ymf_sgw_ymca_annual_report_1962].
-
-Other sources:
-
-9. Camp Perrot Annual Report 1958 [src_ymf_1958_camp_perrot_annual_report].
-10. *YMCA Year Book*, 1957 to 1959, read in this project's transcription [src_umedia_ymca_yearbook_series].
-11. Sir George Williams College, *The Annual Yearbook 1943* [src_sgw_yearbook_1943]. See [f_5400], [f_5402].
-12. Sir George Williams College, *The Annual Yearbook 1942* [src_sgw_yearbook_1942].
-13. *The Lookout* Vol. 1 No. 3, autumn 1993, alumni list [src_ia_the_lookout_1993].
-
-## Research Notes
-
-<!-- VERIFY pass 2026-12-23 (p_287): 38 claims checked, every passage naming him read from the page image except the Year Book lines. Until that day this article quoted the 1943 report as saying the four men "complete their Training Fellowships". The report does not say that. -->
+[^1]: Sir George Williams College, *The Annual Yearbook 1943*. <!-- f_5400 f_5402 src_sgw_yearbook_1943 -->
+[^2]: YMCA of Montreal, annual report for the year ending 31 March 1943. <!-- f_6257 src_ymf_sgw_ymca_annual_report_1943 -->
+[^3]: Sir George Williams College, *The Annual Yearbook 1942* and *1943*. <!-- f_6258 src_sgw_yearbook_1942 src_sgw_yearbook_1943 -->
+[^4]: *YMCA Year Book*, 1957, and YMCA of Montreal, annual report for 1954. <!-- src_umedia_ymca_yearbook_series src_ymf_sgw_ymca_annual_report_1954 -->
+[^5]: YMCA of Montreal, annual report for 1954. The appointment was from 15 September. <!-- f_2080 src_ymf_sgw_ymca_annual_report_1954 -->
+[^6]: Agenda of the annual meeting of 16 April 1956, in YMCA of Montreal, annual report for 1955. <!-- f_2080 src_ymf_sgw_ymca_annual_report_1955 -->
+[^7]: *YMCA Year Book*, 1957 and 1958, which list him at Kanawana. No document says who directed the camp in 1955. Shantz was on the Montreal staff by then, and the annual reports for 1956 to 1958 record no change at the camp. <!-- f_5265 src_umedia_ymca_yearbook_series src_ymf_sgw_ymca_annual_report_1956 src_ymf_sgw_ymca_annual_report_1957 src_ymf_sgw_ymca_annual_report_1958 -->
+[^8]: YMCA of Montreal, annual report for 1956. <!-- src_ymf_sgw_ymca_annual_report_1956 -->
+[^9]: YMCA of Montreal, annual report for 1957. <!-- src_ymf_sgw_ymca_annual_report_1957 -->
+[^10]: *Camp Perrot Annual Report 1958*. <!-- src_ymf_1958_camp_perrot_annual_report -->
+[^11]: YMCA of Montreal, annual report for 1959, which prints his name as "Murray G. Shantz." The *YMCA Year Book* for 1959 has him in Toronto. <!-- src_ymf_sgw_ymca_annual_report_1959 src_umedia_ymca_yearbook_series -->
+[^12]: YMCA of Montreal, annual report for 1962. <!-- src_ymf_sgw_ymca_annual_report_1962 -->
+[^13]: *The Lookout*, autumn 1993. <!-- src_ia_the_lookout_1993 -->

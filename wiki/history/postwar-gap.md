@@ -20,7 +20,7 @@ What made it work, the writer thought, was "the companionship of an older counse
 
 ## Locke and Shantz
 
-[[people/nelson-mcewen|Nelson McEwen]], who had overseen Kanawana from the YMCA's office since about 1927, left Montreal in 1947 to run the YMCA in Saint John, New Brunswick.[^2]
+[[people/nelson-mcewen|Nelson McEwen]], who had directed Kanawana in 1930 and 1931 and was now the YMCA's National Boys' Work Secretary, left that post in 1947 to run the YMCA in Saint John, New Brunswick.[^2]
 
 "Mr. Roy Locke became Camp Chief during the summer of '47," says a history of the camp that was read aloud to staff in training in June 1951. It went on to list what had changed since. There was a new main wharf, a new cabin for the director of the senior section, and an automatic system for chlorinated water. The camp had been wired for electricity, and the food was kept in electric refrigerators.[^3] [[people/roy-locke|Roy D. Locke]] had charge of the Montreal YMCA's boys' work and camping until September 1, 1954.
 

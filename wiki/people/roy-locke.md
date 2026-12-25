@@ -1,119 +1,86 @@
 # Roy D. Locke
 
-*Status: R3-verified | Sources: 27*
-*Last Updated: 2026-12-23*
+*Status: draft | Sources: 19*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-**Roy Douglas Locke** (c. 1920 – 19 September 1991) became Camp Chief of Kamp Kanawana in the summer of 1947 and ran the Montreal YMCA's boys' work and camping until September 1954.^1 ^2 He left the association for business in 1955, came back in 1968-69, headed its Camping Branch in the early 1970s, and was still on staff in 1986, raising money.^3 ^4 ^5 ^6 He was also mayor of Montreal West.^7
+When Roy Locke set out to bring some order to Kanawana, he began by looking at it. There was a log cabin that somebody had painted with whitewash. There were cabins with clapboard and cabins with log siding, "some with brown stain, some with the bark still on." The camp's doors had thirty-two different locks. Locke gave every building a number, wrote down what it was made of and what was wrong with it, and changed the locks so that one master key would open them all.[^1] He was Camp Chief from the summer of 1947, and what came of all this was a manual that told the next director everything. Later in life he was a mayor.
 
-## Kanawana (1947–1954)
+## The summer of '47
 
-Locke joined the Montreal YMCA in 1944-45 as Boys' Work Secretary at the Notre Dame de Grace branch [f_6254].^8 In the year ended 31 March 1948 he succeeded [[people/rh-hanagan|R. H. Hanagan]] as Executive Secretary of the Eastern Communities Branch.^9 In the year ended 31 March 1949 he was appointed Metropolitan Boys' Work Secretary [f_6254].^10
+Roy Douglas Locke was born in Toronto about 1920 and went to the University of Toronto.[^2] He joined the Montreal YMCA in 1944-45 to run the boys' work in Notre Dame de Grâce.[^3] Three years later he followed [[people/rh-hanagan|R. H. Hanagan]] as head of the Y's Eastern Communities Branch, and the next year he was put in charge of boys' work for the whole city.[^4]
 
-The camp's own history, read at a staff training course on 6 June 1951, says: "**Mr. Roy Locke became Camp Chief during the summer of '47.** Since that time several new inovations have developed such as a completely new main wharf, new cabin for the Senior Section Director, electrification of the camp with a new automatic water system with controlled chlorination, and electric refrigeration."^1
+By then he had Kanawana as well. "Mr. Roy Locke became Camp Chief during the summer of '47," says a history of the camp that was read to the staff in training in June 1951.[^5] It went on to tell what had been done since. There was a new main wharf, a cabin for the director of the Senior Section, electric light and refrigeration, and clean water from an automatic system. The history closed with a word to the young staff who were listening:[^6]
 
-He advertised for staff in *The McGill Daily*. On 20 May 1948 the notice read: "**FIVE VACANCIES** on our Counsellor Staff. Phone: **R. D. Locke, Director**, Y.M.C.A. Kamp Kanawana. MA. 8331, for an interesting, healthful and profitable summer." On 25 May 1949 there were four vacancies. Both ran in the paper's convocation issues.^11 ^12
+> "All of us in this room have an opportunity of writing another page in the history book of Kanawana. Let us try to make this page the brightest in the book."
 
-Documents name him as running the camp in 1947, 1948, 1949, 1950 and 1952.^1 ^11 ^12 ^13 ^14 The 1950 item is his own annual report on Kanawana, cited in a university thesis and held at Concordia [f_6255].^13 In December 1953 a visitor wrote that, "in addition to the Metropolitan Boys Work job," Locke "takes over Camp Kanawana and the planning for Camp Perrot".^15 No source read so far says who directed on site in 1953 or 1954.
+Finding that staff was one of the Chief's jobs. In May 1948, when McGill was about to hold its convocation, students reading their newspaper came across a notice from "R. D. Locke, Director." There were "FIVE VACANCIES on our Counsellor Staff," it said, "for an interesting, healthful and profitable summer."[^7] He was back in the same paper a year later, with four.[^8]
 
-### The Manual of Operations
+![A postcard of boys diving at the waterfront](../../assets/images/historical/concordia-1940-1960-srwaterfront2.jpg)
+*The senior waterfront, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
 
-In June 1953 *Canadian Camping* printed "A Manual of Operations" by "Roy D. Locke, Executive Secretary: Boys' Camping, Montreal Y.M.C.A."^16 It argues that "a change in the camp director may lead to inefficiency and needless friction," and that each camp should "develop a 'Manual of Operations' such as we have done at Kamp Kanawana of the Montreal Y.M.C.A."
+## Everything written down
 
-Kanawana's manual had four sections: programme, administration, buildings and equipment, and general. It held a statement of objectives, menus for hikes and canoe trips, the duties of each staff position, the canoeing, rowing, sailing and swimming tests, and a seven-page outline, "Things a new staff member needs to know about Kanawana". Of the outline he wrote: "This is very valuable. It eases the orientation period."^16
+Nobody taught people to run camps. Locke said so in the magazine *Canadian Camping* in June 1953, in an article called "A Manual of Operations." Directors learned "by making mistakes and profiting from them," and in a YMCA camp the director changed every few years, so that the mistakes were made all over again.[^1] His answer was to write it all down.
 
-The December 1953 visitor found him working on "a book he is developing on the total camp operation" of both Kanawana and Perrot, with the same sections.^15 It may have been the Kanawana manual widened to two camps. The magazine's subject index still listed the article in December 1963.^17 Kanawana's 1965 report describes a similar manual, with photographs, building dimensions and maintenance charts.^18
+Kanawana's had menus for hikes and canoe trips, and the tests a camper had to pass in canoeing, rowing, sailing and swimming. It had the duties of everybody on the staff, the arrangements for the train, and what to do in an emergency. An expert forester had been brought in to report on 360 acres of woods. For newcomers there were seven pages headed "Things a new staff member needs to know about Kanawana." Locke thought well of those. "This is very valuable," he wrote. "It eases the orientation period." He ended with a cheerful order to his readers: "Try it for your camp!"
 
-No copy of Locke's manual has turned up in this project's sources (`p_285`).
+A visitor who called on him in Montreal that year found him still at it, with a book that would cover [[site/camp-perrot|Camp Perrot]] too, and told the magazine's readers that it was "of interest to all camp people in Canada."[^9] No copy is known to survive. [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]] has more of the advice that directors traded in those years.
 
-## The Quebec Camping Association
+## Among the camp directors
 
-| Date | Standing |
-|---|---|
-| June 1949 | "Kanawana, at present directed by Roy Locke, **Vice-President of the Quebec Section**"^19 |
-| December 1950 | Attended the Canadian Camping Association's board meeting in Montreal on 10 December, with president Anne Vail, [[connections/institutional-lineage/mary-edgar|Mary Edgar]] and Agnes Mutchler of the [[connections/related-camps/camp-lighthall|Junior League Camp]]^20 |
-| February 1951 | "Roy D. Locke, **president of the Quebec Association**", chairing a conference's programme committee^20 |
-| April 1952 | "Roy D. Locke director of Y.M.C. Kamp Kanawana is **president of the Quebec Camping Association**"^14 |
-| June 1953 | "Mr. Roy Locke, **Past President of the Q.C.A.**, gave an impressive speech entitled 'Dividends of Camping'"^16 |
-| April 1954 | "Quebec Past President — Mr. Roy Locke, Boys' Work Secretary, Metropolitan YMCA Montreal"^21 |
+Other camps knew him well. He was vice-president of the Quebec Camping Association in 1949, and by early 1951 he was its president, still in the chair in the spring of 1952.[^10] In 1953, as past president, he "gave an impressive speech entitled 'Dividends of Camping.'"[^11] [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]] tells what that group was trying to do.
 
-## Westmount, Business and the Return
+He is named as the person running Kanawana in 1947, 1948, 1949, 1950 and 1952, and the camp was his responsibility until the end of the summer of 1954.[^12] On 1 September he moved to the Y's Westmount Branch. A few weeks later [[people/murray-shantz|Murray Shantz]] arrived in Montreal, and before long Shantz was the director.
 
-On 1 September 1954 Locke succeeded N. A. (Norman) Millington as Executive Secretary of the Westmount Branch.^2 He stayed about a year. The 1955 annual report says: "**Roy D. Locke resigned as Executive Secretary of Westmount Branch in order to enter business**," and Millington took the post back [f_6253].^3 His obituary dates the business years from 1954, about a year early.^7
+## Away, and back again
 
-He kept a hand in as a volunteer. A 1960 brochure lists him on the camp committee, and in 1964 he visited Kanawana for two days with Don Dewar, another member.^22 ^23
+Locke stayed at Westmount for about a year and then left the YMCA "in order to enter business."[^13] He did not leave Kanawana altogether. In 1960 he was on the camp committee, and in the summer of 1964 he came up to visit for two days with Don Dewar.[^14]
 
-The report for the year ended 31 May 1969 lists "R. Locke - Assistant to the General Secretary" among new appointments [f_6251].^4 The reports for the years ended May 1971 and May 1972 list him as head of the Camping Branch, with F. J. Nobbs as chairman.^5 ^24 He followed [[people/a-ross-seaman|A. Ross Seaman]], whose departure was announced in September 1970, so he was over [[people/james-h-turner|James H. Turner]] for the 1971 season. No source gives the date he took over.
+In 1968-69 Locke went back to work for the Y, as Assistant to its General Secretary.[^15] For the summer of 1971 he was head of the Camping Branch, which had charge of all the association's camps, and [[people/james-h-turner|James H. Turner]] was director at Kanawana.[^16] So the Chief of 1947 had the camp in his care again, twenty-four years on. After that he raised money for the YMCA, and he was still doing it in 1986.[^17]
 
-From the 1974-75 report he is Director of Financial Development, and in 1986 Director, Funding Development.^25 ^6
+## The mayor's water meters
 
-In April 1992 the YMCA's foundation gave him its Gabrielle and Maurice A. Massé Award posthumously. "**His wife, Patricia Locke, accepted the award.** Roy D. Locke devoted 54 years of his life to the YMCA." It calls him a founding member of the foundation's Endowment and Planned Giving Program [f_6260].^26
+Locke lived in Montreal West, a small town at the edge of the city. He joined its town commission in 1973, looked after recreation, and was then mayor for twelve years, until 1989. He was "particularly proud of his work in developing parks and protecting green spaces."[^2]
 
-## Mayor of Montreal West
+In 1978 Kanawana needed to borrow some water meters. The director's report for that year thanks the people who lent them: "the Town of Montreal West and Mayor Roy Locke."[^18]
 
-His entry in *The Canadian Obituary Record* runs:^7
-
-> "**LOCKE, ROY** municipal politician [b. Toronto, Ont., c. 1920; d. Montreal West, Que., 19 September
-> 1991, age 71]. Roy Douglas Locke was a former mayor of the suburban Montreal community of Montreal
-> West. Locke graduated from the University of Toronto and worked initially with the Young Men's
-> Christian Association (YMCA) in Toronto[…] business from 1954 to 1969, then returned to the YMCA as
-> director of financial development until 1986. He served on the town commission of Montreal West
-> from 1973 to 1989, first as commissioner of recreation, then for 12 years as mayor. Locke was
-> particularly proud of his work in developing parks and protecting green spaces in the community. Locke
-> headed the financial campaign for the Fraser Hickson Library in Notre Dame de Grace, Quebec, **and
-> was a director of Camp Kanawana**, a children's camp in the Laurentians. He is survived by his wife,
-> Patricia, née Binns, daughter Vicky Chantler and three grandchildren. (MG 20 and 21 Sep [1991])"
-
-The book cannot be opened from here. The entry was pieced together from about a dozen overlapping search results, with one gap, marked "[…]" [f_4933]. His full middle name, dates and family details rest on it alone. The YMCA's 1992 report separately confirms his wife's name.^26
-
-In 1978 the camp thanked "the Town of Montreal West and Mayor Roy Locke" for the loan of water meters.^27 The town was lending them to its mayor's old camp.
-
-## Open Questions
-
-1. [Important] Did he direct on site in 1953 and 1954? His 1950 report is in Concordia's file P145/12B01, "Annual Reports 1950". The neighbouring years are the ones to ask for.
-2. [Important] Does a copy of the Manual of Operations survive? Concordia's camp files are the likeliest place, then the Canadian Camping Association papers at Trent University.
-3. [Nice-to-have] What was the business he entered in 1955? The Montreal *Gazette* obituary of 20 and 21 September 1991 has not been read and may say.
+He died on 19 September 1991, aged 71.[^2] The next spring the YMCA's foundation gave him its Gabrielle and Maurice A. Massé Award, for a man who had "devoted 54 years of his life to the YMCA."[^19]
 
 ## Related Articles
 
-- [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/murray-shantz|Murray B. Shantz]]
+- [[people/rh-hanagan|R. H. Hanagan]]
 - [[people/james-h-turner|James H. Turner]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
-- [[history/postwar-gap|The Postwar Gap (1947–1967)]]
+- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[history/postwar-gap|The Postwar Years]]
+- [[site/kanawana-buildings|The Buildings of Kanawana]]
 - [[site/camp-perrot|Camp Perrot]]
+- [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]]
+- [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
+- [[connections/institutional-lineage/mary-edgar|Mary Edgar]]
+- [[connections/related-camps/camp-lighthall|Camp Lighthall]]
 
 ## Sources
 
-1. "Kamp Kanawana History," training course, 6 June 1951 [src_ia_kanawana_history_1951].
-2. YMCA of Montreal Annual Report 1954 [src_ymf_sgw_ymca_annual_report_1954].
-3. YMCA of Montreal Annual Report 1955 [src_ymf_sgw_ymca_annual_report_1955].
-4. YMCA of Montreal 117th Annual Report, year ended 31 May 1969 [src_ymf_sgw_ymca_annual_report_1968].
-5. Same, year ended 31 May 1971 [src_ymf_sgw_ymca_annual_report_1970_1971].
-6. Same, 1986 [src_ymf_sgw_ymca_annual_report_1986].
-7. Robert M. Stamp (ed.), *The Canadian Obituary Record* (Toronto: Dundurn Press), "LOCKE, ROY", scan leaf 266 [src_stamp_canadian_obituary_record]. Cached with its queries at `sources/cache/openlibrary-search-inside/2026-09-06-stamp-obituary-roy-locke.txt`. See [f_4935].
-8. YMCA of Montreal annual report, year ended 31 March 1945 [src_ymf_sgw_ymca_annual_report_1945].
-9. Same, year ended 31 March 1948 [src_ymf_sgw_ymca_annual_report_1948]. See [f_5745].
-10. Same, year ended 31 March 1949 [src_ymf_sgw_ymca_annual_report_1949].
-11. *The McGill Daily*, Vol. 37 No. 100, 20 May 1948, p. 8 [src_mcgill_daily_1948_05_20]. See [f_5413].
-12. *The McGill Daily*, Vol. 38 No. 100, 25 May 1949, p. 8 [src_mcgill_daily_1949_05_25]. See [f_5414].
-13. McMorris thesis, bibliography [src_mcmorris_thesis].
-14. *Canadian Camping* Vol. 4 No. 2, April 1952, p. 21 [src_ia_canadian_camping_1952_04].
-15. *Canadian Camping* Vol. 5 No. 4, December 1953 [src_ia_canadian_camping_1953_12].
-16. *Canadian Camping* Vol. 5 No. 3, June 1953 [src_ia_canadian_camping_1953_06]. The article is on p. 15.
-17. *Canadian Camping* Vol. 16 No. 1, December 1963 [src_cache_canadiancampingmagazine_vol16_no1_1963dec].
-18. *Kamp Kanawana Annual Report 1965* [src_ia_kanawana_report_1965].
-19. *Canadian Camping* Vol. 1 No. 3, June 1949 [src_ia_canadian_camping_1949_06].
-20. *Canadian Camping* Vol. 3 No. 1, February 1951 [src_cache_canadiancampingmagazine_vol3no1_1951feb].
-21. *Canadian Camping* Vol. 6 No. 2, April 1954 [src_cache_canadiancampingmagazine_vol6_no2_1954april].
-22. "The Adventures of the Voyageurs of Verendrye", brochure, 1960 [src_ymf_1960_the_adventures_of_the_voyageurs_of_verendrye_brochure].
-23. *Kamp Kanawana Report 1964* [src_ia_kanawana_report_1964].
-24. YMCA of Montreal annual report, year ended 31 May 1972 [src_cache_sgw_ymca_annual_report_1971_1972].
-25. Same, year ended 31 May 1975 [src_ymf_sgw_ymca_annual_report_1974_1975].
-26. Same, 1992 [src_ymf_sgw_ymca_annual_report_1992].
-27. *Kamp Kanawana Director's Report 1978* [src_ia_kanawana_report_1978].
-
-## Research Notes
-
-<!-- VERIFY pass 2026-12-23 (p_287): about 70 claims checked. "Roy N. Locke" in the 1950 Camp Perrot report was a text-scan error; the page reads "Roy D." -->
+[^1]: Roy D. Locke, "A Manual of Operations," *Canadian Camping*, June 1953, p. 15. <!-- src_ia_canadian_camping_1953_06 -->
+[^2]: Robert M. Stamp, ed., *The Canadian Obituary Record* (Toronto: Dundurn Press), entry for Roy Locke, from the Montreal *Gazette* of 20 and 21 September 1991. <!-- f_4933 f_4935 src_stamp_canadian_obituary_record -->
+[^3]: YMCA of Montreal, annual report for the year ending 31 March 1945. <!-- f_6254 src_ymf_sgw_ymca_annual_report_1945 -->
+[^4]: YMCA of Montreal, annual reports for the years ending 31 March 1948 and 1949. <!-- f_5745 f_6254 src_ymf_sgw_ymca_annual_report_1948 src_ymf_sgw_ymca_annual_report_1949 -->
+[^5]: "Kamp Kanawana History," read at a staff training course, 6 June 1951. <!-- f_2079 src_ia_kanawana_history_1951 -->
+[^6]: "Kamp Kanawana History," read at a staff training course, 6 June 1951. <!-- src_ia_kanawana_history_1951 -->
+[^7]: *The McGill Daily*, 20 May 1948, p. 8. <!-- f_5413 src_mcgill_daily_1948_05_20 -->
+[^8]: *The McGill Daily*, 25 May 1949, p. 8. <!-- f_5414 src_mcgill_daily_1949_05_25 -->
+[^9]: *Canadian Camping*, December 1953. The article itself was still listed in the magazine's index ten years later, and Kanawana's report for 1965 describes a manual much like it. <!-- src_ia_canadian_camping_1953_12 src_cache_canadiancampingmagazine_vol16_no1_1963dec src_ia_kanawana_report_1965 -->
+[^10]: *Canadian Camping*, June 1949, February 1951 and April 1952. <!-- src_ia_canadian_camping_1949_06 src_cache_canadiancampingmagazine_vol3no1_1951feb src_ia_canadian_camping_1952_04 -->
+[^11]: *Canadian Camping*, June 1953. <!-- src_ia_canadian_camping_1953_06 -->
+[^12]: YMCA of Montreal, annual report for 1954, and the sources above. The 1950 season rests on Locke's own report, cited in Grace McMorris, "An Experience That Lasts a Lifetime," MA thesis, Concordia University, 2023. Whether he ran the camp in person in 1953 and 1954 is not certain. In April 1954 *Canadian Camping* still called him Boys' Work Secretary for the whole city. <!-- f_6255 src_ymf_sgw_ymca_annual_report_1954 src_mcmorris_thesis src_cache_canadiancampingmagazine_vol6_no2_1954april -->
+[^13]: YMCA of Montreal, annual report for 1955. <!-- f_6253 src_ymf_sgw_ymca_annual_report_1955 -->
+[^14]: "The Adventures of the Voyageurs of Verendrye," brochure, 1960, and *Kamp Kanawana Report 1964*. <!-- src_ymf_1960_the_adventures_of_the_voyageurs_of_verendrye_brochure src_ia_kanawana_report_1964 -->
+[^15]: YMCA of Montreal, annual report for the year ending 31 May 1969. <!-- f_6251 src_ymf_sgw_ymca_annual_report_1968 -->
+[^16]: YMCA of Montreal, annual reports for the years ending 31 May 1971 and 31 May 1972. <!-- src_ymf_sgw_ymca_annual_report_1970_1971 src_cache_sgw_ymca_annual_report_1971_1972 -->
+[^17]: YMCA of Montreal, annual reports for 1974-75 and 1986. <!-- src_ymf_sgw_ymca_annual_report_1974_1975 src_ymf_sgw_ymca_annual_report_1986 -->
+[^18]: *Kamp Kanawana Director's Report 1978*. <!-- src_ia_kanawana_report_1978 -->
+[^19]: YMCA of Montreal, annual report for 1992. The award was made in April 1992. <!-- f_6260 src_ymf_sgw_ymca_annual_report_1992 -->

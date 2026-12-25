@@ -1,74 +1,81 @@
 # Edgar E. Smee
 
-*Status: E1-reviewed | Sources: 9*
-*Last Updated: 2026-12-24*
+*Status: draft | Sources: 15*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-Edgar E. "Ed" Smee (c. 1912–2002) served at Camp Kanawana as Juvenile section director in 1939 and as Resident Director in 1942, the latter a distinct role from Camp Director R.H. Hanagan that documents a wartime two-tier directorship structure.^1 ^2 After a 30-year career away from Hamilton, Ontario — a period that likely encompassed his Kanawana years — Smee returned to his hometown in 1968 and became one of Hamilton's most prominent environmental activists, founding Clear Hamilton of Pollution (CHOP) in 1969 and serving as Founding Chair of the Conserver Society of Hamilton & District.^3 ^4
+On a Thursday night in July 1940 the whole of Kanawana sat down to be entertained. "The Kanawana Pump-House Boys," with Ed Smee among them, played three selections on the mouth organ. Next came "Ed Smee's story which built up to a terrific let-down," and after that Smee was back again with a guitar.[^1] By day he taught boys to make cushion covers. Two years later he was the camp's Resident Director, and nearly thirty years after that he went home to Hamilton, Ontario, and helped to start its movement for clean water and clean air.
 
-## Early Life
+## A boy from Red Hill Creek
 
-Smee was born circa 1912–1913 in Hamilton, Ontario, where he grew up swimming in Red Hill Creek.^5 He left Hamilton around 1938 at approximately age 25.^3 ^5 By then he had spent three years as Assistant Boys' Work Secretary at the Hamilton YMCA. The Montreal YMCA took him on in 1938-39 to work in Cote St. Paul [f_6282]. He earned his B.A. at Sir George Williams College, and a diploma in Association Science, by 1942 [f_6283].
+Edgar Smee was born in Hamilton about 1912, and as a boy he swam in Red Hill Creek.[^2] He went to work for the Hamilton YMCA and was its Assistant Boys' Work Secretary for three years. In 1938-39 the Montreal YMCA took him on for its work in Côte St. Paul.[^3] He studied while he worked. By 1942 he had a B.A. from Sir George Williams College and a diploma in Association Science, the YMCA's own field of training.[^4]
 
-## Kanawana Service (1939–1942)
+## The youngest boys, 1939
 
-Smee first appears in camp records as Juvenile section director in 1939, as documented in the McMorris thesis.^1 By 1942, he held the title "Resident Director" alongside R.H. Hanagan, who served as "Camp Director." A *Montreal Gazette* article from August 5, 1942, titled "Y.M.C.A. Boys Stage Parade and Circus," names both Hanagan and Smee in connection with a camp event featuring sections organized as Bantam, Junior, Intermediate, and Senior.^2
+In his first Kanawana summer Smee was put in charge of the Juveniles, the youngest section.[^5] That year the section got a teepee, a totem pole and a council circle of its own, and his report at the end of the season said how much they had done for the program. He wrote of an "enchanting atmosphere," and tried to say what the boys took from it:[^6]
 
-This two-tier directorship — Camp Director and Resident Director — is one of the few documented instances of a divided leadership structure at Kanawana and may reflect wartime staffing constraints. It is unclear which man bore day-to-day operational responsibility.^2 A comparative data point from another YMCA camp offers a possible (unconfirmed) model: at YMCA Camp Manitou-Lin (Grand Rapids, Michigan area), "Uncle Bob" Augustine held the title Resident Director in 1931, then was promoted to Camp Director from 1932–1948 — suggesting "Resident Director" functioned there as a subordinate, on-site precursor rank to "Camp Director," not a co-equal administratively separate role.^9 Applied as a hypothesis to Kanawana, this would be consistent with Hanagan's "Camp Director" portfolio spanning multiple camps (Kanawana and Camp Perrot), while Smee as "Resident Director" may have been the hands-on, live-in head specifically at Kanawana under Hanagan's broader multi-camp authority — circumstantial only, with no YMCA of Montreal-specific policy document found defining the two titles.
+> "To do the dances of the Indians around the fire, to listen to the wind in the trees, and to see stars peeping down upon them is a real experience for the boy."
 
-## The 30-Year Absence (c. 1938–1968)
+Camps all over North America borrowed Indigenous dress and dances in those years, with little thought for the people they were borrowed from. [[site/council-ring|The Council Ring]] tells how that was done at Kanawana and what became of it.
 
-The Environmentalist of the Year biography states that Smee returned to Hamilton "after a 30-year absence" in 1968.^3 His departure from Hamilton around 1938 aligns precisely with his earliest documented Kanawana service in 1939, and the Montreal YMCA's 1939 report confirms that he moved there for YMCA work [f_6282].^7 His activities during the years between 1942 and 1968 are entirely undocumented in publicly available sources. Given his YMCA camp experience, he may have continued in YMCA or youth-service work, but this remains speculative pending archival research.
+The camp tried something else new that summer. It hired a nurse, Miss M. Rayner, in the face of what Smee called a "tradition that opposed the presence of a woman." He was glad of it. She "filled the place of nurse and camp mother combined."[^6]
 
-## Environmental Career (1968–2002)
+![The swimming and diving team on the tower, about 1940](../../assets/images/historical/concordia-kanawana-4.jpg)
+*The swimming and diving team on the tower, about 1940. Concordia University Archives.*
 
-### Red Hill Creek and CHOP
+## Cushion covers and tennis
 
-Upon returning to Hamilton in 1968, Smee visited Red Hill Creek — the stream where he had swum as a boy — and found it polluted by a storm sewer outlet. He discovered that lake beaches were also unsafe for swimming. This "sparked a deep anger" in a man who had been "raised to treasure, not squander, the earth's resources."^3
+Smee was back the next year, and the camp newspaper, *The Green Triangle*, kept running into him. On the tennis court he was one of a group "wielding mean rackets." In the craft shop he had started a fashion:[^1]
 
-In 1969, Smee co-founded **Clear Hamilton of Pollution (CHOP)**, a grassroots environmental advocacy group.^3 ^4
+> "The making of cushion-covers is an art which was brought by Ed Smee from Erie Heights camp and is proving very popular."
 
-### Conserver Society
+## Resident Director, 1942
 
-CHOP was incorporated in 1984 as the **Conserver Society of Hamilton & District Inc.**, with Smee as Founding Chair.^4 Under his leadership, the organization's activities expanded to include composting programs, bicycle paths advocacy, pesticide reduction campaigns, urban sprawl limitation, waste management, air quality monitoring, and transportation initiatives.^4
+By the summer of 1942 the country had been at war for three years, and Kanawana had two people at the top. [[people/rh-hanagan|R. H. Hanagan]] was Camp Director and Smee was Resident Director. The *Montreal Gazette* named them both on August 5, under the headline "Y.M.C.A. Boys Stage Parade and Circus."[^7] The camp by then had four sections, Bantam, Junior, Intermediate and Senior. [[history/wartime-kanawana|Kanawana in Wartime]] has more about those summers, and [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]] has more about the circus.
 
-Smee is credited with helping create the first action plan for Hamilton Harbour/Burlington Bay.^4 In 1986, he initiated the Conserver Society's first Environmental Trust Fund to support local environmental projects.^4
+That is the last we hear of Smee at Kanawana. Where he worked for the next twenty-six years is not known.
 
-### Environmentalist of the Year (1983)
+## "A deep anger"
 
-In 1983, Smee received the **Dr. Victor Cecilioni Environmentalist of the Year Award**, Hamilton's highest environmental honour, given annually since 1979.^3 The award is co-sponsored by the Conserver Society, Hamilton Naturalists' Club, Hamilton Conservation Authority, Environment Hamilton, and the Bay Area Restoration Council.^3
+In 1968, after thirty years away, Smee moved back to Hamilton. He went to look at Red Hill Creek. A storm sewer was emptying into it, and the creek he had swum in was polluted. He found that the beaches on the lake were not safe for swimming either.[^8]
 
-### Legacy: The Ed Smee Fund
+It "sparked a deep anger," says a profile written when the city honoured him, in a man who had been "raised to treasure, not squander, the earth's resources."[^8]
 
-In 1999, the Environmental Trust Fund was renamed the **Ed Smee Conserver Society Environmental Fund** in his honour and transferred to the Hamilton Community Foundation, which continues to manage it.^4 ^6 The fund provides grants for environmental education, research, and advocacy in Hamilton and Burlington.
+So he did something about it. In 1969 he helped to found a group called Clear Hamilton of Pollution, or CHOP for short.[^9] It took up compost and bicycle paths, pesticides and garbage, the quality of the air and the spread of the suburbs. In time it became the Conserver Society of Hamilton and District, with Smee as founding chair.[^10] He is credited with helping to write the first plan for cleaning up Hamilton Harbour, and in 1986 he started a fund to pay for other people's environmental projects.[^11]
 
-## Death
+In 1983 he was Hamilton's Environmentalist of the Year. The award is named for Dr. Victor Cecilioni and has been given every year since 1979.[^12]
 
-Smee died peacefully on February 7, 2002, at the Glebe Centre in Ottawa, at age 89. He was survived by his wife Frieda, daughters Linda, Susan, Sydney, and Sonia, and brothers Norman and Leonard.^5 A memorial gathering was held February 16, 2002, at the Workers Arts and Heritage Centre, 51 Stuart Street, Hamilton.^5 His obituary directed donations to the Conserver Society.^5
+## The Ed Smee Fund
 
-## Open Questions
+In 1999 the fund he had started was given his name. The Ed Smee Conserver Society Environmental Fund moved to the Hamilton Community Foundation, which has gone on giving its grants for environmental teaching, research and advocacy in Hamilton and Burlington.[^13]
 
-1. [Important, re-confirmed dead end 2026-07-09] What was Smee's role between 1942 and 1968? Did he remain in YMCA or youth-service work? An 8-query sweep across web search, a direct Concordia finding-aid fetch (no "Smee" mention anywhere in its indexed text), and genealogy/obituary sites found nothing. This is a genuine finding-aid-level dead end — likely resolvable only by an in-person or mail request to Concordia Archives.
-2. [Important, partially advanced 2026-07-09] What was the operational distinction between "Resident Director" and "Camp Director" in the 1942 two-tier structure? A comparative case at YMCA Camp Manitou-Lin (Michigan) suggests "Resident Director" may have been a subordinate/precursor rank to "Camp Director" elsewhere in YMCA camping — see above. Circumstantial only; no Montreal-YMCA-specific definition found.
-3. ~~[Nice-to-have] What was Smee's educational background?~~ **[Resolved 2026-12-24]** A B.A. from Sir George Williams College and a diploma in Association Science, reported in 1942 [f_6283].
-4. [Nice-to-have] Did any of Smee's four daughters attend Camp Kanawana or other YMCA programs? No source found either way. One geographic/name coincidence (a family-law practitioner in Ottawa, the city where Smee died, sharing a first name with daughter Sonia) surfaced but is unconfirmed and not pursued further, consistent with the project's living-private-person research constraint. A separate, partially-verified lead: a 2020 obituary for "Elizabeth 'Betty' Smee," devoted wife of Norman Smee (Edgar's brother, per the 2002 obituary) for 65 years, corroborates the family's continued Hamilton-area base — full text blocked (HTTP 403), confirmed only via search snippet.
+Edgar Smee died in Ottawa on 7 February 2002, aged 89.[^14] His friends met to remember him nine days later at the Workers Arts and Heritage Centre in Hamilton.[^15] Anyone who wished to make a gift was asked to send it to the Conserver Society.
 
 ## Related Articles
 
-- [[people/rh-hanagan|R.H. Hanagan]]
+- [[people/rh-hanagan|R. H. Hanagan]]
+- [[people/section-directors|Section Directors]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[history/wartime-kanawana|Wartime Kanawana]]
+- [[site/council-ring|The Council Ring]]
+- [[history/wartime-kanawana|Kanawana in Wartime]]
 - [[traditions/section-names|Section Names at Kanawana]]
+- [[traditions/environmental-history|Environmental Education and Stewardship]]
 
 ## Sources
 
-1. McMorris, Grace (2023). "An Experience That Lasts a Lifetime." MA thesis, Concordia University. Smee as Juvenile section director (1939).
-2. *Montreal Gazette*, August 5, 1942: "Y.M.C.A. Boys Stage Parade and Circus." Hanagan and Smee titles, camp sections.
-3. Environmentalist of the Year Awards (1983): Edgar Smee profile. Hamilton return, CHOP founding, environmental career. Also: Dr. Victor Cecilioni Award program history.
-4. Conserver Society of Hamilton & District: organizational history, Ed Smee Environmental Fund.
-5. *Globe and Mail* obituary, February 11, 2002: Edgar E. Smee death notice. Family, memorial details.
-6. Hamilton Community Foundation: Ed Smee Conserver Society Environmental Fund (est. 1999).
-7. McMorris (2023); EOY 1983 profile. Chronological inference from Hamilton departure c. 1938 and Kanawana service 1939–1942.
-8. *A lead, not a source, and deliberately uncited.* Concordia University Archives, YMCA of Montreal fonds P0145 — potential staff records for the 1942-1968 years this article cannot document. Not consulted; nothing here rests on it.
-9. YMCA Camp Manitou-Lin (Grand Rapids, MI area) history page [src_grymca_manitoulin_history]. Comparative Resident Director/Camp Director title data point.
+[^1]: *The Green Triangle*, 21 July 1940. The other Pump-House Boys were Bruce Johnson, George Blackburn and Fred Weiner. Gordon Mackie shared the guitar numbers. <!-- src_ymf_the_green_triangle_1940_07_21 -->
+[^2]: Death notice, *Globe and Mail*, 11 February 2002, and Environmentalist of the Year profile, 1983. The notice gives his age in 2002 as 89, so he was born in 1912 or early 1913. <!-- f_0864 src_globe_smee_obit_2002 src_eoy_smee_1983 -->
+[^3]: YMCA of Montreal, annual report for the year ending 31 March 1939. <!-- f_6282 src_ymf_sgw_ymca_annual_report_1939 -->
+[^4]: YMCA of Montreal, annual report for the year ending 31 March 1942. <!-- f_6283 src_ymf_sgw_ymca_annual_report_1942 -->
+[^5]: Grace McMorris, "An Experience That Lasts a Lifetime," MA thesis, Concordia University, 2023. <!-- f_0091 src_mcmorris_thesis -->
+[^6]: Edgar Smee, juvenile section report, 1939, quoted in McMorris, "An Experience That Lasts a Lifetime," 2023. <!-- src_mcmorris_thesis -->
+[^7]: "Y.M.C.A. Boys Stage Parade and Circus," *Montreal Gazette*, 5 August 1942. How the work was divided between a Camp Director and a Resident Director is not explained. <!-- f_0851 f_0855 src_gazette_1942_parade -->
+[^8]: Environmentalist of the Year Awards, Hamilton, profile of Edgar Smee, 1983. <!-- f_0865 src_eoy_smee_1983 -->
+[^9]: Environmentalist of the Year profile, 1983, and the Conserver Society of Hamilton and District. <!-- f_0866 src_eoy_smee_1983 src_conserver_society_smee_fund -->
+[^10]: Conserver Society of Hamilton and District. The society gives 1984 as the year it was incorporated. The Hamilton Community Foundation says it was established in 1983. <!-- f_0994 src_conserver_society_smee_fund src_hamilton_community_foundation -->
+[^11]: Conserver Society of Hamilton and District. The harbour is also called Burlington Bay. <!-- src_conserver_society_smee_fund -->
+[^12]: Environmentalist of the Year Awards, Hamilton. <!-- f_0867 f_0995 src_eoy_smee_1983 -->
+[^13]: Hamilton Community Foundation. <!-- f_2221 src_hamilton_community_foundation -->
+[^14]: Death notice, *Globe and Mail*, 11 February 2002. <!-- f_0863 src_globe_smee_obit_2002 -->
+[^15]: Death notice, *Globe and Mail*, 11 February 2002. <!-- f_0996 src_globe_smee_obit_2002 -->

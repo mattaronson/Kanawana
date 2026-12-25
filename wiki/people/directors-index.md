@@ -57,7 +57,7 @@ This is a guide to those people. The table gives the names and the years, and th
 | 2023–2024 | Kevin Slezak | Executive Director: [[people/marie-pierre-lacasse\|Marie-Pierre Lacasse]][^42] |
 | 2025– | [[people/justin-caldwell\|Justin Caldwell]] | Executive Director: Marie-Pierre Lacasse[^43] |
 
-No name has come down for the summers of 1895, 1896, 1899, 1902, 1906, 1907, 1909, 1911, 1912, 1914, 1919, 1940, and 1943 to 1945. For 1901 there is only John Roy, an assistant secretary at the YMCA, who wrote letters from camp.[^44]
+No name has come down for the summers of 1895, 1896, 1899, 1902, 1906, 1907, 1909, 1911, 1912, 1914, 1919, 1940, and 1943 to 1945. For 1901 there is only John Roy, an assistant secretary at the YMCA, who wrote letters from camp.[^44] The Chief of 1940 was very likely [[people/howie-langille|Howie Langille]], because the camp paper gave that year's Chief the record for oranges that Langille had set in 1935.
 
 ## A fortnight at the lake
 
