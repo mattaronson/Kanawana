@@ -95,3 +95,10 @@ Budge also authored a "Memorandum of the Early Beginnings of the YMCA Work Canad
 
 - v2 (2026-02-05): R3 verified. Naismith chronology corrected (McGill 1883-87, Presby College 1887-90). Source URLs added.
 - v1 (2026-02-05): Initial draft from R1 web research (McGill archives, YMCA World, Concordia finding aids)
+
+## Review, 2026-12-25
+
+- The quoted inscription is from the stone tablet in the Hall of Remembrance, not the bronze one for the renamed hall. Both were unveiled on 11 December 1938.
+- "Old Testament Prophet" was said by Rev. Theodore Cuyler about 1899 and repeated by the report on the 1924 anniversary. It was not a tribute of the 1920s.
+- 48 years and 10 months is the YMCA's own count; from March 1874 it comes to about 48 years and 5 months.
+- The McGill catalogue and Naismith pages are not cached and were taken from the KB.

@@ -1,11 +1,11 @@
 # R. L. Charlton
 
-*Status: draft | Sources: 11*
+*Status: draft | Sources: 12*
 *Last Updated: 2026-12-25*
 
 ## Overview
 
-R. L. Charlton is the man who thought of the name Kanawana. He was a marine surveyor in Montreal and a YMCA volunteer for most of his life. He sat on the camp's first committee, led the party that found the lake where the camp still stands, and at the end wrote down what he remembered. A log clubhouse for the senior boys was named Charlton Lodge after him.
+R. L. Charlton is the man who thought of the name Kanawana. He was a marine surveyor in Montreal and a YMCA volunteer for more than thirty years. He sat on the camp's first committee, led the party that found the lake where the camp still stands, and at the end wrote down what he remembered. A log clubhouse for the senior boys was named Charlton Lodge after him.
 
 ## The boys' department
 
@@ -34,18 +34,18 @@ Ships were Charlton's business, so a steamer was a natural thing for him to thin
 
 ## Ships and soldiers
 
-Charlton had his own office as a marine surveyor. When the Canadian Board of Marine Underwriters was founded, on March 12, 1917, he was elected its treasurer. The board's history calls him "an ardent YMCA worker," and says that he left soon afterwards for France, to serve the Canadian troops there with the YMCA.[^9]
+Charlton had his own office as a marine surveyor. When the Canadian Board of Marine Underwriters was founded, on March 12, 1917, he was elected its treasurer. The board's history calls him "an ardent YMCA worker," and says that he left soon afterwards for France, to serve the Canadian troops there with the YMCA.[^9] The YMCA's own report for that year, which lists him as one of its directors, has him "serving with the French forces in France."[^10]
 
 ## Charlton Lodge
 
-After the war he was busy with Kanawana again. In 1923 the camp's newspaper reported that he "hopes to complete arrangements for a Senior Log Cabin," with a roaring fire for rainy nights.[^10] The cabin was there that summer. How it seems to have become Charlton Lodge, and then the Lookout, is told in [[site/the-lookout|The Lookout]].
+After the war he was busy with Kanawana again. In 1923 the camp's newspaper reported that he "hopes to complete arrangements for a Senior Log Cabin," with a roaring fire for rainy nights.[^11] The cabin was there that summer. How it seems to have become Charlton Lodge, and then the Lookout, is told in [[site/the-lookout|The Lookout]].
 
 ![Young men in front of Charlton Lodge, a log building at Kanawana](../../assets/images/historical/charlton-lodge-seniors-log-club-house.jpg)
 *"Charlton Lodge, Kamp Kanawana. Seniors' Log Club-House." A print from the 1920s. Private collection.*
 
 ## What he remembered
 
-In 1943, about fifty years after he first took charge of the YMCA's boys, Charlton wrote "Notes re Early Days of YMCA Camps at Lake St. Joseph and Kanawana." Beside it is a sketch of Lake St. Joseph under the name of W. E. Cushing, and [[people/ralph-dawson|Ralph Dawson]] had written a history of the camp ten years before that. All three are kept at Concordia University. Charlton's has never been published.[^11]
+In 1943, about fifty years after he first took charge of the YMCA's boys, Charlton wrote "Notes re Early Days of YMCA Camps at Lake St. Joseph and Kanawana." Beside it is a sketch of Lake St. Joseph under the name of W. E. Cushing, and [[people/ralph-dawson|Ralph Dawson]] had written a history of the camp ten years before that. All three are kept at Concordia University.[^12]
 
 ## Related Articles
 
@@ -67,5 +67,6 @@ In 1943, about fifty years after he first took charge of the YMCA's boys, Charlt
 [^7]: YMCA of Montreal, North Branch, programme for the opening week, April 1912. <!-- f_6140 src_ymf_1912_north_branch_programme_for_opening_week_brochure -->
 [^8]: "Kamp Kanawana History," read at a staff training course, 6 June 1951. <!-- src_ia_kanawana_history_1951 -->
 [^9]: Canadian Board of Marine Underwriters, history of the board. <!-- src_cbmu_history -->
-[^10]: *The Gas-Bag Extra*, vol. 13, no. 1, 1923. <!-- src_ymf_the_gas_bag_extra_vol_13_no_1 -->
-[^11]: YMCA of Montreal fonds, Concordia University Archives, sub-series 12A. His dates of birth and death are not known. <!-- src_concordia_p0145_12a_finding_aid src_concordia_fonds -->
+[^10]: YMCA of Montreal, annual report for the year ending 30 April 1918. <!-- src_ymf_sgw_ymca_annual_report_1918 -->
+[^11]: *The Gas-Bag Extra*, vol. 13, no. 1, 1923. <!-- src_ymf_the_gas_bag_extra_vol_13_no_1 -->
+[^12]: YMCA of Montreal fonds, Concordia University Archives, sub-series 12A. His dates of birth and death are not known. <!-- src_concordia_p0145_12a_finding_aid src_concordia_fonds -->

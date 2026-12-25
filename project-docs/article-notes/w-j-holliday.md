@@ -128,3 +128,9 @@ work. The dagger on the 1941 roster line is the tail of that, six years later.
 ##### Revision History
 
 **2026-09-07 — created.** Separated from `people/directors-index.md` under `p_452`, where 1,143 words about Holliday had accumulated inside a section headed "The volumes were asked, and they answered" — a heading naming the research episode rather than its subject, which is the failure mode `project-docs/spinout-rule.md` warns about. The index keeps his row, the Boys' Work table and the paragraphs about the other men who appear beside him, and links here. Nothing was rewritten in the move except two back-references to "this page," which no longer meant anything once the paragraphs left it. Entered as **draft** rather than inheriting the index's status, per the spinout rule: the prose was reviewed there, but this article's structure, overview and open questions are new.
+
+## Review, 2026-12-25
+
+- 1908 junior camp: "87 boys" is now 73 boys and 14 leaders (f_6069).
+- The health reason given for the 1926-27 leave (f_5635) is deliberately left out as private.
+- The year book rosters for 1918-1922 rest on f_5296.

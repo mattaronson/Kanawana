@@ -397,3 +397,9 @@ and the acreage figures: material overlooked inside a source recorded as read. T
 been read end to end and is the spine of this article.
 The Jones' Island passage and the Camp Stephens material were both new to this wiki. Nothing here is
 asserted about the "T." or about birth/death dates, which the memoir does not give. -->
+
+## Review, 2026-12-25
+
+Memoir read in full against the article. No quotation errors.
+- "Seven years later" (June 1894 to January 1901) cut, and Patton is no longer implied to be a founder of Camp Stephens.
+- Birth, last years and Ile Jones rest on sources not cached, taken from the KB.

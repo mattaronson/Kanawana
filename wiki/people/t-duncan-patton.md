@@ -48,13 +48,13 @@ Patton did not stay to see it. That spring he had accepted the post of General S
 
 ## Winnipeg and Lake of the Woods
 
-He found the Winnipeg YMCA in a few rooms on one floor, so short of money that the *Free Press* "even refused to put through an order for printing until the money was in their hands." Seven years later, on the first day of 1901, it opened a building of its own that had cost $100,000.[^2]
+He found the Winnipeg YMCA in a few rooms on one floor, so short of money that the *Free Press* "even refused to put through an order for printing until the money was in their hands." On the first day of 1901 it opened a building of its own that had cost $100,000.[^2]
 
 It had a camp as well. The Winnipeg people had found five islands in Lake of the Woods, near Kenora, and Patton first went there in July 1894, the very summer that Kanawana's first campers went to Lake Saint-Joseph. From then on there was a camp every year. It became Camp Stephens.[^11]
 
 One of the five is Patton Island. The others were named for C. M. Copeland, Sir George Williams, a Mr. Fleming and a Mr. Ball. The last, Patton wrote, was "scarcely more than a good rock," and its namesake was a secretary from Calgary, not Billy Ball of Montreal.[^12]
 
-Later the two camps would share more than a founder. [[people/nelson-mcewen|Nelson McEwen]] and [[people/ross-bannerman|Ross Bannerman]] both knew Camp Stephens and Kanawana.
+Later on the two camps would share other people too. [[people/nelson-mcewen|Nelson McEwen]] and [[people/ross-bannerman|Ross Bannerman]] both knew Camp Stephens and Kanawana.
 
 ## Calcutta, Ottawa and the prairies
 

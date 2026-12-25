@@ -19,20 +19,20 @@ It was enough to put the camp on the map. A pocket guide to Quebec published in 
 
 Somebody had to carry the mail over the hills to Saint-Sauveur. In the summer of 1911 it was H. Filion, who made the four-mile trip six times a week from June 15 to September 15 for $57.00.[^5] Filion still had the job in 1914.[^6]
 
-In July and August of 1912 there was a second route as well, four miles the other way to Tamaracouta, the Boy Scouts' camp. That one paid $48.39.[^7]
+In July and August of 1912 there was a second route as well, four miles to Tamaracouta, the Boy Scouts' camp. That one paid $48.39.[^7]
 
 Two of the postmasters are known by name. Francis DeKroninck took over in 1927, and J. E. Pagé in 1939.[^8] By then Kanawana was post office number 72194.[^9]
 
 ## Oranges and pyjamas
 
-The post office was a good place to walk to. One evening in the summer of 1935 the whole camp marched there in its pyjamas, by the light of "numerous flash lights." *The Green Triangle* reported that "all the belles of Mile Hill were present."[^10] Mile Hill must have been somewhere along the way. The parade came back year after year, and [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]] has more about it.
+The post office was a good place to walk to. One evening in the summer of 1935 the whole camp marched there in its pyjamas, by the light of "numerous flash lights." *The Green Triangle* reported that "all the belles of Mile Hill were present."[^10] The parade was an annual event, and [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]] has the rest of it, including the oranges.
 
 ![Kamp Kanawana map, 1941](../../assets/images/maps/concordia-1941-map-v3.jpg)
 *The camp map of 1941, when the mail still came to Kanawana. The road at the far right goes to Saint-Sauveur. Public domain in Canada.*
 
 ## The last mail
 
-The office was still on the list in August 1954.[^11] The *Canadian Almanac* counted Kanawana among the country's working post offices in its edition for 1956. In the edition for 1957 the name has a little dagger beside it. The dagger meant that a place was not a post office.[^12]
+The office was still on the list in August 1954.[^11] The *Canadian Almanac* counted Kanawana among the country's working post offices in its edition for 1956. In the edition for 1957 the name has a little dagger beside it, which meant that a place was not a post office.[^12]
 
 After that, a letter to Kanawana went by way of Saint-Sauveur-des-Monts.[^13] The name lasted longer than the office did. The almanac was still printing it in 1968, with Saint-Sauveur and Piedmont given as the nearest railway stations.
 

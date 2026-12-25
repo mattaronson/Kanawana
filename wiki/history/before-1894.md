@@ -1,6 +1,6 @@
 # Before Kanawana: The Road to the First Camp (1873-1893)
 
-*Status: draft | Sources: 18*
+*Status: draft | Sources: 19*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -36,17 +36,17 @@ The first Montreal YMCA boys' camp lasted one day. [[people/t-duncan-patton|T. D
 ![Page 2 of T. Duncan Patton's memoir](../../assets/images/documents/1919-patton-memoir-jones-island.jpg)
 *Page 2 of Patton's typed memoir of August 1919. Someone has bracketed the Jones' Island paragraph in the margin. YMCA of Montreal fonds, Concordia University.*
 
-Patton did not give up on the idea. The next year he was one of five men appointed to plan a permanent camp, so Kanawana was planned in part by someone who knew what the water could do.
+Patton did not give up on the idea. The next year he was one of five men appointed to plan a permanent camp.
 
 ## Looking for a lake
 
-In the summer of 1892 Budge went fishing. He and one of the association's directors were bound for Lac Des Isles, and the train took them only as far as Ste-Jérôme. The rest of the way was by horse and cart. According to the camp's own history, that trip was where the idea of a Laurentian camp began.[^14]
+In the summer of 1892 Budge went fishing. He and a Mr. Ross, one of the association's directors, were bound for Lac Des Isles, and the train took them only as far as Ste-Jérôme. The rest of the way was by horse and cart. According to the camp's own history, that trip was where the idea of a Laurentian camp began.[^14]
 
-That fall the association appointed a committee: J. W. Ross, [[people/cushing-family|W. E. Cushing]], W. W. Wilson, Patton, and [[people/billy-ball|W. H. "Billy" Ball]], the physical director.[^14] Four of the party went up to the Sainte-Agathe district and spent two or three days exploring. They chose a lake, Lac la Croix, and the first group of 1894 set out for it. Then, Patton wrote, "it was then discovered that just a little further on there was a better location."[^15] The better location was Lake Saint-Joseph, where the association leased land and the fishing rights from the government.[^16]
+That fall the association appointed a committee: J. W. Ross, [[people/cushing-family|W. E. Cushing]], W. W. Wilson, Patton, and [[people/billy-ball|W. H. "Billy" Ball]], the physical director.[^14] The next spring four of the party went up to the Sainte-Agathe district and spent two or three days exploring. They chose a lake, Lac la Croix, and the first group of 1894 set out for it. "It was then discovered," Patton wrote, "that just a little further on there was a better location."[^15] The better location was Lake Saint-Joseph, where the association leased land and the fishing rights from the government.[^16]
 
 Someone may have camped on that lake first. A local history says that Lemuel Cushing took a group of boys there in 1892, two years before the camp opened.[^17]
 
-As late as May 1894, only weeks before the season, the association's Physical Department could not yet say what its summer plans were.[^18] That summer, 23 boys and leaders went to camp.
+As late as May 1894, only weeks before the season, the association's Physical Department could not yet say what its summer plans were.[^18] That summer, 23 boys and leaders went to camp.[^19]
 
 ## Related Articles
 
@@ -72,8 +72,9 @@ As late as May 1894, only weeks before the season, the association's Physical De
 [^11]: YMCA of Montreal, annual report, 1888-89. <!-- f_5963 -->
 [^12]: YMCA of Montreal, annual reports, 1889 and 1891. <!-- f_5962 f_5956 -->
 [^13]: T. Duncan Patton, "Brief Autobiographical Sketch of Association Career," August 1919, p. 2, Internet Archive. No other source mentions Jones' Island. <!-- f_2291 src_ia_autobiographical_sketch_1919 -->
-[^14]: "Kamp Kanawana History," presented at a training course, 6 June 1951, Internet Archive. Patton's memoir names the same group. <!-- src_ia_kanawana_history_1951 -->
+[^14]: "Kamp Kanawana History," presented at a training course, 6 June 1951, Internet Archive. Patton's memoir names the same group. The history dates the exploring trip to the spring of 1893. <!-- src_ia_kanawana_history_1951 -->
 [^15]: T. Duncan Patton, "Brief Autobiographical Sketch of Association Career," August 1919, Internet Archive. Patton is the only source for Lac la Croix. <!-- f_2075 src_ia_autobiographical_sketch_1919 -->
 [^16]: YMCA of Montreal, annual report, 1894-95, Internet Archive. <!-- src_ia_sgw_annual_report_1894_1895 -->
 [^17]: Quebec Anglophone Heritage Network, "The YMCA Camp of Saint-Adolphe d'Howard," qahn.org. The association's report for that year does not mention the trip, so it may have been a private one. <!-- f_4995 src_qahn_howard -->
 [^18]: YMCA of Montreal, annual report, May 1894. <!-- f_5946 -->
+[^19]: YMCA of Montreal, annual report, 1894-95. <!-- src_ia_sgw_annual_report_1894_1895 -->

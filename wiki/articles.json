@@ -165,10 +165,15 @@
         "f_6245",
         "f_6305",
         "f_6306",
-        "f_6028"
+        "f_6028",
+        "f_2237",
+        "f_6069"
       ],
       "sources_cited": [
+        "src_cache_sgw_ymca_annual_report_1902",
+        "src_concordia_12L",
         "src_concordia_atom_kanawana",
+        "src_concordia_fonds",
         "src_gazette_1897",
         "src_ia_kanawana_history_1951",
         "src_ia_kanawana_report_1970",
@@ -184,7 +189,11 @@
         "src_ymca_yearbook_1908",
         "src_ymf_1900_11_30_report_of_the_junior_camp_committee",
         "src_ymf_news_release_1963_04_22",
-        "src_ymf_sgw_ymca_annual_report_1903"
+        "src_ymf_sgw_ymca_annual_report_1897_1898",
+        "src_ymf_sgw_ymca_annual_report_1899",
+        "src_ymf_sgw_ymca_annual_report_1903",
+        "src_ymf_sgw_ymca_annual_report_1904_men_of_montreal",
+        "src_ymf_sgw_ymca_annual_report_1909"
       ],
       "open_questions": 0,
       "cross_links": [
@@ -202,7 +211,7 @@
         "site/camp-otoreke"
       ],
       "file_id": "1h-vki1U2tjYj8-zZ5gzuyW6kQXelcUnB",
-      "word_count": 1680,
+      "word_count": 1761,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- replaced the bold-field header convention with the standardized two-line header, moved the embedded c_005 editorial-resolution paragraph into the existing Revision History section (merged the separate 'Research Notes'/'Revision History' H2 sections into one, per the wiki-wide convention). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -311,7 +320,7 @@
         "people/w-j-holliday"
       ],
       "file_id": "1iOHcDJeDgo5VFTfb46EQ6JrFYuZaZie5",
-      "word_count": 1047,
+      "word_count": 1076,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, nested the standalone 'Revision History' heading under a new parent 'Research Notes' heading per the wiki-wide convention. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -3417,7 +3426,8 @@
         "f_6014",
         "f_5749",
         "f_6049",
-        "f_6075"
+        "f_6075",
+        "f_4969"
       ],
       "sources_cited": [
         "src_cache_sgw_ymca_annual_report_1902",
@@ -3450,7 +3460,7 @@
         "site/otoreke-early-years"
       ],
       "file_id": null,
-      "word_count": 1287,
+      "word_count": 1283,
       "notes": "E1 REVIEW (2026-02-19): PASS — all 7 checklist items satisfied. No fixes needed. Advanced R3-verified → E1-reviewed. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed the old-style HTML-comment header (article had no standardized header at all), softened a dated bold-label marker in prose. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8169,14 +8179,21 @@
         "f_1809",
         "f_1941",
         "f_1942",
-        "f_5592"
+        "f_5592",
+        "f_1815",
+        "f_6267"
       ],
       "sources_cited": [
         "src_concordia_12B03",
+        "src_gas_bag_1923",
+        "src_histoiresdecheznous_mont_habitant",
         "src_ia_kanawana_report_1969",
         "src_mcmorris_thesis",
+        "src_patrimoine_culturel_boulangerie_gauvreau",
         "src_postal_guide_1939",
+        "src_shgph_edouard_page",
         "src_shgph_saint_sauveur",
+        "src_toponymie_gouv_domaine_page",
         "src_vss_familles_pionnieres",
         "src_ymf_the_green_triangle_1937_03_30"
       ],
@@ -8190,7 +8207,7 @@
         "site/the-kanawana-site"
       ],
       "file_id": null,
-      "word_count": 1288,
+      "word_count": 1298,
       "notes": "2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- removed duplicate old-style HTML-comment header (already had the new standardized header alongside it), moved the embedded 'Correction (2026-07-09)' paragraph into a new visible Revision History section, rewrote surrounding prose to state current understanding only. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -10582,6 +10599,7 @@
         "src_ymf_sgw_ymca_annual_report_1888_1889",
         "src_ymf_sgw_ymca_annual_report_1892_1893",
         "src_ymf_sgw_ymca_annual_report_1893_1894",
+        "src_ymf_sgw_ymca_annual_report_1918",
         "src_ymf_the_gas_bag_extra_vol_13_no_1"
       ],
       "open_questions": 5,
@@ -10594,7 +10612,7 @@
         "traditions/myths-and-legends"
       ],
       "file_id": null,
-      "word_count": 943,
+      "word_count": 978,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md \"Other Notable Alumni\" section. Synthesizes existing research including myths-and-legends.md Batch 7 finding (1951 primary source naming Charlton as the person who proposed the camp name). Fixed a pre-existing link-text bug in myths-and-legends.md (text \"R.L. Charlton\" was linked to people/ralph-dawson instead of a Charlton article). Corrected a dangling source_id reference (src_concordia_fonds_12A -> src_concordia_p0145_12a_finding_aid, affecting f_1151) in kb/facts.json while preparing this article. | 2026-07-11: p_214 VERIFY -- Open Question 3 marked exhausted (5-surface Furness fleet search, zero matches).",
       "tags": {
         "era": [
@@ -13143,7 +13161,7 @@
         "people/ross-bannerman"
       ],
       "file_id": null,
-      "word_count": 1603
+      "word_count": 1600
     },
     {
       "article_id": "multi-year-index",
@@ -13854,10 +13872,11 @@
         "history/wartime-kanawana",
         "meta/attendance-series",
         "people/t-duncan-patton",
-        "site/camp-otoreke"
+        "site/camp-otoreke",
+        "site/kanawana-post-office"
       ],
       "file_id": null,
-      "word_count": 1930
+      "word_count": 1942
     },
     {
       "article_id": "points-of-contact",
@@ -14927,7 +14946,8 @@
         "f_5297",
         "f_5298",
         "f_5635",
-        "f_5752"
+        "f_5752",
+        "f_6069"
       ],
       "sources_cited": [
         "src_cache_sgw_ymca_annual_report_1935",
@@ -14956,7 +14976,7 @@
         "site/otoreke-between-the-wars"
       ],
       "file_id": null,
-      "word_count": 775,
+      "word_count": 807,
       "notes": "Created 2026-09-07 by a p_452 spinout from people/directors-index.md, where 1,143 words about Holliday had accumulated under a heading naming the research episode rather than the man. Entered as draft per project-docs/spinout-rule.md: the prose was reviewed in the index, the structure was not."
     },
     {
@@ -15353,7 +15373,7 @@
         "people/t-duncan-patton"
       ],
       "file_id": null,
-      "word_count": 1352,
+      "word_count": 1363,
       "tags": [
         "history"
       ],
@@ -15382,18 +15402,31 @@
         "f_1747",
         "f_0439",
         "f_0608",
-        "f_5166"
+        "f_5166",
+        "f_0054",
+        "f_0059",
+        "f_0708",
+        "f_4934",
+        "f_5193",
+        "f_5513"
       ],
       "sources_cited": [
+        "src_brochure_1921",
+        "src_brochure_1922",
         "src_brochure_1923",
+        "src_fong_mcconnell_2008",
         "src_gas_bag_1923",
         "src_gazette_1918",
+        "src_ia_kanawana_history_1951",
+        "src_ia_sgw_annual_report_1910",
         "src_ia_ymca_montreal_annual_reports_collection",
         "src_kanawana_physical_archive_scans_2026",
         "src_mcmorris_thesis",
-        "src_vss_familles_pionnieres",
+        "src_ymca_kanawana_history",
+        "src_ymf_sgw_ymca_annual_report_1913",
         "src_ymf_sgw_ymca_annual_report_1921_1922",
-        "src_ymf_sgw_ymca_annual_report_1924"
+        "src_ymf_sgw_ymca_annual_report_1924",
+        "src_ymf_the_green_triangle_1936_10_17"
       ],
       "open_questions": 0,
       "cross_links": [
@@ -15401,15 +15434,17 @@
         "history/founding-1894",
         "history/interwar-era",
         "people/directors-index",
+        "people/j-w-mcconnell",
         "people/page-family",
         "people/staff-1920s",
         "people/w-j-holliday",
         "site/council-ring",
+        "site/kanawana-land",
         "site/lake-wilson",
         "site/the-kanawana-site"
       ],
       "file_id": null,
-      "word_count": 1282,
+      "word_count": 1322,
       "tags": [
         "history"
       ],
@@ -15672,6 +15707,9 @@
         "src_concordia_atom_12B04",
         "src_concordia_fonds",
         "src_concordia_link_1988_03_22",
+        "src_history_1935",
+        "src_ia_kanawana_broadcast_cfcf_1941",
+        "src_ia_the_lookout_1993",
         "src_kanawana_physical_archive_scans_2026",
         "src_ymf_1928_come_to_kanawana_brochure",
         "src_ymf_1929_come_to_kanawana_brochure",
@@ -15688,6 +15726,7 @@
       "open_questions": 0,
       "cross_links": [
         "documents/green-triangle",
+        "documents/kanawana-on-the-radio",
         "history/centennial-1994",
         "history/first-years-at-lake-kanawana",
         "history/founding-1894",
@@ -15696,7 +15735,7 @@
         "site/camp-otoreke"
       ],
       "file_id": null,
-      "word_count": 1073,
+      "word_count": 1100,
       "tags": [
         "history"
       ],
@@ -16643,10 +16682,11 @@
         "history/postwar-gap",
         "site/places-and-locations",
         "site/the-kanawana-site",
+        "traditions/circus-and-cuckoo-day",
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 799,
+      "word_count": 789,
       "tags": [
         "site"
       ],

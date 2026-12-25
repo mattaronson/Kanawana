@@ -339,3 +339,15 @@ Two looser figures fit neither count. A news release of 1963 says "In the 68 yea
 - CFCF radio broadcast script, Howie Langille, 1941
 - *Montreal Gazette*, July 7, 1913
 - *Montreal Gazette*, July 11, 1918, "At Camp Kanawana" [src_gazette_1918]
+
+## Review, 2026-12-25
+
+- "Rules for its Labour Day fishing competition" in 1895 removed. The only evidence is the 1905 season (f_6050).
+- Slept in tents: the 1900 report says six tents, with some of the boys in the house, not "most" and "the rest".
+- Sunday services in 1900: the page image reads "three services, Church, afternoon Bible class and evening song service". f_2323 is garbled on this.
+- 1898 land: McMorris gives 33 acres; the 1897-98 report says two leased islands were bought. The auction of 26 Nov 1901 bought one small extra island for $50 (1902 report), and was not a stage of the 1898 purchase.
+- Log clubhouse finished September 1898 and free of debt: 1899 report.
+- "A boys' camp ever since" now "a camp": girls came in 1968. "Most of a day" to reach camp had no source.
+- Men of Montreal, June 1904, is captioned as the magazine (Vol. I No. 6). credits.json calls it the 53rd annual report.
+- f_2322 dropped from the 1900 footnote (superseded).
+- Not opened, taken from the KB: Concordia finding aid items (f_0021, f_0814, f_2237).

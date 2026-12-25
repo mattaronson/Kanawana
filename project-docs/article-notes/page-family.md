@@ -140,3 +140,10 @@ In 1957, Mickey Stein was staying in the old Pagé family farmhouse when he obse
 <!-- RALPH process log (informal, not reader-facing). -->
 <!-- RALPH R1 (p_136) completed 2026-06-13. Agent-based research: 10 queries across web search, genealogy databases, local history societies. Key findings: four-generation Pagé genealogy confirmed from municipal and SHGPH sources. Critical discovery: Magloire Pagé fils married Olivine Desjardins (1875) — potential origin of "Lac Desjardins" name. Bakery founding date corrected (1897 Gauvreau, not 1903). Mont Habitant connection documented. Gap: no documentation of the specific YMCA land transactions (1910, 1960). Land registry requires paid access. -->
 <!-- R2 (Batch 6, 2026-07-09): direct raw-HTML re-fetch of the vss.ca pioneer-families page corrected the Télesphore Pagé/Télesphore Léonard conflation (see Revision History above) and located Télesphore Pagé's own dates via the SHGPH bulletin citation. McMorris's full thesis PDF (read for the first time this pass) added detail on the 1960 Pagé farm purchase's purpose and narrowed its date to 1960-1961 via a Concordia finding-aid cross-check. -->
+
+## Review, 2026-12-25
+
+- The 1960 quotation now covers only the words quoted from the camp report. "The building just outside the camp gate" is McMorris's wording.
+- The Gas Bag prints "Page's". That the 1937 letter was made up by the staff is an inference, and now reads as one.
+- Ids added to five bare notes. The Saint-Sauveur local history sources are not cached and were taken from the KB.
+- Open conflict: f_1285 makes Magloire Page the first baker in 1897; f_1228 and f_1233 say Camille Gauvreau. The article keeps Gauvreau.

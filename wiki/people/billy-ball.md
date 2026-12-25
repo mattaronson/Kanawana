@@ -31,14 +31,14 @@ In the fall of 1892 the association appointed five men to plan a camp: J. W. Ros
 
 The first boys went up in 1894. The report written afterwards called their camp "in every way a decided success," and did not say who had led it.[^10] It was later that people put Ball's name to it. By 1906 the association was calling him "one of the founders of our Camp,"[^11] and today he is remembered as its first leader. [[history/founding-1894|The Founding of Camp Kanawana]] has the story of that first summer.
 
-In 1898 Ball was one of four who shared charge of the men's camp on the same lake, with Archibald McKellar, C. B. Powter and A. R. Ross. It ran from 9 July to 4 September, and many of its campers stayed for a week or two.[^12]
+In 1898 Ball was one of four who shared charge of the men's camp on the same lake, with Archie Mackellar, C. B. Powter and A. R. Ross. It ran from 9 July to 4 September, and many of its campers stayed for a week or two.[^12]
 
 ![The Association Summer Camp, Lake St. Joseph](../../assets/images/documents/1899-association-summer-camp-lake-st-joseph.jpg)
 *The camp at Lake Saint-Joseph in 1898 or 1899. YMCA of Montreal fonds, Concordia University.*
 
 ## After Montreal
 
-In 1901 or early 1902 Ball left for the Prospect Park Branch of the YMCA in Brooklyn. The Montreal association thanked its "first Physical Director, who rendered such helpful service during the past ten years." The two cities made an even trade of it: J. E. Merritt, who took Ball's place in Montreal, came from the same Brooklyn branch.[^13] Merritt ran the junior camp in the summer of 1905.[^14]
+In 1901 or early 1902 Ball left for the Prospect Park Branch of the YMCA in Brooklyn. The Montreal association thanked its "first Physical Director, who rendered such helpful service during the past ten years." J. E. Merritt, who took Ball's place in Montreal, came from the same Brooklyn branch.[^13] Merritt ran the junior camp in the summer of 1905.[^14]
 
 Ball had not finished with Lake Saint-Joseph. He was working in Detroit by then, and he came for a visit in that same summer of 1905.[^15] In 1908 he was back for two weeks, and the committee was "indebted to him for the helpful service rendered."[^16]
 
@@ -63,7 +63,7 @@ William Henry Ball died on 17 December 1955.[^19] It was more than sixty years s
 ## Sources
 
 [^1]: YMCAs of Québec, "The Kanawana Story"; "YMCA Kamp Kanawana Facts," undated. The association's report for 1894-95 counted 23 boys and leaders. <!-- src_ymca_kanawana_history src_kanawana_facts src_ia_sgw_annual_report_1894_1895 -->
-[^2]: The papers of Ball's own time call him W. H. Ball, or W. H. Ball, Jr. "Billy" is found only in modern accounts. That the Montreal director and the William Henry Ball of Springfield were one person is not stated by any single source, but the school, the posts in Brooklyn and Detroit, the return to Springfield and the year of death all agree.
+[^2]: The papers of Ball's own time call him W. H. Ball, or W. H. Ball, Jr. "Billy" is found only in modern accounts. That the Montreal director and the William Henry Ball of Springfield were one person is not stated by any single source, but the school, the posts in Brooklyn and Detroit, the return to Springfield and the year of death all agree. <!-- f_4969 f_5749 f_1244 -->
 [^3]: Springfield College Library, MS 527, William H. Ball Alumni Class Representative Papers. <!-- src_springfield_ball_papers -->
 [^4]: YMCA of Montreal, annual report, 1890-91, presented 28 May 1891. Ball was to begin work on 1 September. The staff list prints the *Jr.* for years afterwards. <!-- src_ia_ymca_annual_1890_91 src_ymca_yearbook_1893 -->
 [^5]: YMCA of Montreal, annual report, 1891-92. <!-- src_ia_ymca_annual_1891_92 -->

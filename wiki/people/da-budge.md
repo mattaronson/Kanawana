@@ -22,7 +22,7 @@ In the summer of 1892 Budge went fishing at Lac Des Isles, in the Laurentians, w
 Budge had already hired [[people/t-duncan-patton|T. Duncan Patton]], who helped to plan the camp, and who never forgot how the interview went. Once the camp was running, Budge heard how it was getting on by mail. In 1901 John Roy, an assistant secretary, wrote from the lake, and the letters to "Mr. Budge" are still in the archives.[^5]
 
 ![Men of Montreal, 1904](../../assets/images/documents/1904-men-of-montreal-summer-camp-number-cover.jpg)
-*The camp on the cover of* Men of Montreal*, the association's report for 1904, when Budge was general secretary. YMCA of Montreal fonds, Concordia University.*
+*The camp on the cover of* Men of Montreal*, the association's magazine, in June 1904, when Budge was general secretary. YMCA of Montreal fonds, Concordia University.*
 
 ## Mr. Naismith asks a question
 
@@ -42,13 +42,13 @@ In 1910-11, the year the camp opened at Lake Kanawana, Budge was short of an ass
 
 > "I need not say that I have loved this work for men with an ever increasing passion"
 
-The board made up a new office for him, Consulting Secretary, and kept him on.[^10] C. K. Calhoun, who had once been the boys' secretary, took over on 1 June.[^11] During the First World War Budge went to London to work with the Canadian soldiers there. He finally left the payroll on 1 August 1922, after 48 years and 10 months,[^12] and then sat on the board until 1926, when he was made an honorary member.[^13]
+The board made up a new office for him, Consulting Secretary, and kept him on.[^10] C. K. Calhoun, who had once been the boys' secretary, took over on 1 June.[^11] During the First World War Budge went to London to work with the Canadian soldiers there. He finally left the payroll on 1 August 1922, after what the YMCA counted as 48 years and 10 months,[^12] and then sat on the board until 1926, when he was made an honorary member.[^13]
 
 ## Fifty candles
 
-On 10 March 1924, fifty years to the day after he started, the YMCA gave him a party, with roses and "a huge birthday cake with fifty candles, all lighted."[^2] That April [[people/w-j-holliday|W. J. Holliday]], Kanawana's first director, typed out four pages in his praise.[^14] One of the tributes of those years called him "An Old Testament Prophet linked to a New Testament Saint."[^2]
+On 10 March 1924, fifty years to the day after he started, the YMCA gave him a party, with roses and "a huge birthday cake with fifty candles, all lighted."[^2] That April [[people/w-j-holliday|W. J. Holliday]], Kanawana's first director, typed out four pages in his praise.[^14] The annual report brought out a line that Rev. Theodore Cuyler had used of him twenty-five years before: "An Old Testament Prophet linked to a New Testament Saint."[^2]
 
-Budge died in Montreal on 13 February 1933.[^1] The YMCA named its hall for him, and on 11 December 1938 it unveiled a bronze tablet there.[^15] The tablet honours the man "Whose vision and zeal laid broad foundations for the Young Men's Christian Association in Montreal."[^2]
+Budge died in Montreal on 13 February 1933.[^1] The YMCA named its hall for him, and on 11 December 1938 it unveiled two tablets: a bronze one for the hall, and a stone one in its Hall of Remembrance.[^15] The stone one honours the man "Whose vision and zeal laid broad foundations for the Young Men's Christian Association in Montreal."[^2]
 
 ## Related Articles
 

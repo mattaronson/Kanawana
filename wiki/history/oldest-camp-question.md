@@ -5,7 +5,7 @@
 
 ## Overview
 
-Probably not. Kanawana held its first season in 1894, and at least two other YMCA camps, Big Cove in Nova Scotia and Camp Stephens on the Lake of the Woods, say they began a few years earlier. No one disputes that it is the oldest summer camp in Quebec.
+Probably not. Kanawana held its first season in 1894, and at least two other YMCA camps, Big Cove in Nova Scotia and Camp Stephens on the Lake of the Woods, say they began a few years earlier. In Quebec, no older summer camp has come to light.
 
 It does have a record of its own. Between 1894 and 2019 there is no sign that Kanawana ever missed a summer. That is 126 seasons in a row, through two world wars and a polio epidemic, and about 25 more than either of the others managed.
 
@@ -38,7 +38,7 @@ By first season, then, Kanawana comes third. The Montreal YMCA has more or less 
 
 Being first is one thing. Lasting is another, and here Kanawana stands out.
 
-**The First World War.** In 1918 Camp Stephens had to close. "There were not enough men to act as counselors," its alumni recalled at the 125th anniversary.[^11] That same July Kanawana had 110 campers at once, the most it had ever seen, learning first aid, basket-making, wrestling, tumbling and nature study.[^12]
+**The First World War.** In 1918 Camp Stephens had to close. Its alumni recalled at the 125th anniversary that "there were not enough men to act as counselors."[^11] That same July Kanawana had 110 campers at once, the most it had ever seen, learning first aid, basket-making, wrestling, tumbling and nature study.[^12]
 
 **The Second World War.** RKY Camp, near Kingston, "was forced to close down due to a lack of staff" in 1943 and did not open again until 1945.[^13] Kanawana ran both summers. In 1944 it counted 1,450 boy-weeks, its best figure of the war. [[history/wartime-kanawana|Wartime Kanawana]] has more on those years.
 
@@ -55,7 +55,7 @@ For 1911 there is the Post Office, which paid H. Filion $57 to carry the mail be
 ![Kanawana honour awards, 1920](../../assets/images/artifacts/award-badges-1920.jpg)
 *Honour awards from the summer of 1920, for knot tying, signalling, advanced basketry, Bible study, bandaging and rowing. The one for camp improvement is undated. Copyright All rights reserved by Kanawana.*
 
-The camp gave out cloth honour awards that summer for everything from signalling to Bible study, with the year printed on them.[^22] The M. E. Williams cups were contested too.[^23] And one old camper wrote to the camp paper in 1938 of having camped there "every year from 1914 till 1930."[^24]
+The camp gave out cloth honour awards that summer for everything from signalling to Bible study, with the year printed on them.[^22] The city branches of the YMCA competed that summer for the M. E. Williams cups.[^23] And one old camper wrote to the camp paper in 1938 of having camped there "every year from 1914 till 1930."[^24]
 
 ## The run ends
 
@@ -65,7 +65,7 @@ So no camp of the three can say today that it has never closed. Kanawana can say
 
 ## What Kanawana can claim
 
-It is Quebec's first residential summer camp. In its anniversary book of 2001 the Montreal YMCA put it simply: "Opened in 1894, Kanawana is the oldest summer camp in Quebec."[^28]
+It is, as far as anyone has found, Quebec's first residential summer camp. In its anniversary book of 2001 the Montreal YMCA put it simply: "Opened in 1894, Kanawana is the oldest summer camp in Quebec."[^28]
 
 It is among the oldest in Canada. For years it was called the second oldest, and a film about the camp in 1993 said so, but Camp Stephens has as good a claim to that place.[^29] An American textbook on camp management goes the other way and names Kanawana as Canada's first "organizational" camp, meaning one run by an organization and not by a private owner.[^30]
 

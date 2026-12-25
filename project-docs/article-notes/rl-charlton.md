@@ -140,3 +140,9 @@ The Concordia Archives also hold undated photographs of "R. H. Dawson" (likely R
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article synthesizes already-researched facts (f_0184, f_0349, f_0601, f_0927, f_1044, f_1057, f_1060, f_1061, f_1151, f_1969), drawn from prior RESEARCH passes on directors-index.md, ralph-dawson.md, and myths-and-legends.md's Batch 7 naming-origin research (which surfaced the 1951 primary source). No new web research was conducted for this spawn. While preparing this article, one fact (f_1151) was found citing the non-existent source_id "src_concordia_fonds_12A" -- a typo'd variant of the already-cached, already-verified "src_concordia_p0145_12a_finding_aid" record -- and has been remapped to it in kb/facts.json. No claim content was altered, only the broken source pointer. A pre-existing link-text bug was also found and fixed: myths-and-legends.md's Myth 2 section had linked the text "R.L. Charlton" to [[people/ralph-dawson]] instead of this new article -- corrected to point here. -->
+
+## Review, 2026-12-25
+
+- "Has never been published" and "most of his life" were more than the evidence shows; cut and softened.
+- Added the 1918 annual report, which has him "serving with the French forces in France". The Board of Marine Underwriters says he served Canadian troops. Both are given.
+- The Underwriters' history is not cached and was taken from the KB.
