@@ -56,7 +56,7 @@ The tent leaders were Henri Denis, Douglas Scott, John Large, Jim Brophy, Bob Br
 - [[history/interwar-era|Kanawana Between the Wars]]
 - [[people/hay-finlay|Hay Finlay]]
 - [[people/harold-cross|Harold C. Cross]]
-- [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900–1939]]
+- [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]
 - [[traditions/badges-and-honours|Badges, Cups and the Large K]]
 
 ## Sources

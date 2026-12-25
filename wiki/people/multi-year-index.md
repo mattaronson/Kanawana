@@ -257,7 +257,7 @@ Two of these six — the staff-column bug and the honorific bug — were classif
 
 - [[meta/plaque-audit|The Plaque Audit]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[traditions/cit-lit-program|The CIT and LIT Programs]]
+- [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 
 ## Sources
 

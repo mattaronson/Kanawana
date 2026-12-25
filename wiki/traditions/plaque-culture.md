@@ -79,7 +79,7 @@ Some of the boards borrow from Indigenous art. In 1982 the Senior Girls staff pu
 ![Senior Girls staff, 1982](../../assets/images/plaques/senior-girls-staff-1982.jpg)
 *The Senior Girls staff board of 1982. Copyright All rights reserved by Kanawana.*
 
-They were painted with care, by people who admired what they were copying. But the thunderbird is a sacred figure to the nations it comes from, and nothing on the boards says whose it is. They belong to a long habit of borrowing at summer camps, which [[site/council-ring|The Council Ring]] and [[site/indigenous-names-and-land|Indigenous Place Names and Land History]] look at more closely.
+They were painted with care, by people who admired what they were copying. But the thunderbird is a sacred figure to the nations it comes from, and nothing on the boards says whose it is. They belong to a long habit of borrowing at summer camps, which [[site/council-ring|The Council Ring]] and [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" at Canadian Camps]] look at more closely.
 
 Others took their patterns from elsewhere. One old shield has nothing on it but carved rosettes and scrolls, like European folk art. The Senior Girls staff of 1983 filled a triangle with smaller triangles, and those with smaller ones still, in pink and blue.[^20]
 
@@ -89,9 +89,9 @@ Others took their patterns from elsewhere. One old shield has nothing on it but 
 - [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]
 - [[traditions/camp-songs-cheers|Camp Songs and Cheers]]
 - [[traditions/lv-games|The L&V Games]]
-- [[traditions/cit-lit-program|The CIT and LIT Programs]]
+- [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 - [[people/joanna-hoad|Joanna Hoad]]
-- [[site/indigenous-names-and-land|Indigenous Place Names and Land History]]
+- [[site/indigenous-names-and-land|Indigenous Names and the Land]]
 - [[meta/plaque-audit|The Plaque Audit]]
 - [[site/dining-hall|The Dining Hall]]
 

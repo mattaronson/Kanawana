@@ -370,7 +370,7 @@ count roughly doubled between v5.07 and v6.06.
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
 - [[documents/kanawana-in-media|Kanawana in Media]]
 - [[people/harold-cross|Harold C. Cross]]
-- [[traditions/pip-alumni-award|The Pip Alumni Award]]
+- [[traditions/pip-alumni-award|The Pip Award]]
 - [[people/notable-alumni/stuart-mclean|Stuart McLean]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 

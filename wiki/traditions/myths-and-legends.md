@@ -89,7 +89,7 @@ Kanawana's own directors left no such confessions. All that survives is the word
 - [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]
 - [[history/founding-1894|The Founding of Camp Kanawana]]
 - [[site/places-and-locations|Places and Names at Kanawana]]
-- [[site/indigenous-names-and-land|Indigenous Place Names and Land History]]
+- [[site/indigenous-names-and-land|Indigenous Names and the Land]]
 - [[site/council-ring|The Council Ring]]
 - [[documents/green-triangle|The Green Triangle]]
 - [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]

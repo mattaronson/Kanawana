@@ -23,7 +23,7 @@ Adam has spent 25 years in Dawson College's Community Recreation and Leadership 
 ## Related Articles
 
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
-- [[traditions/pip-alumni-award|The Pip Alumni Award]]
+- [[traditions/pip-alumni-award|The Pip Award]]
 - [[traditions/environmental-history|Environmental and Ecological History]]
 
 ## Sources

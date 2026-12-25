@@ -29,7 +29,7 @@ This is a guide to those people. The table gives the names and the years, and th
 | 1922 | Lemuel P. Ereaux | Also the camp doctor[^14] |
 | 1923 | R. E. G. Davis | [^15] |
 | 1924–1925 | Philip G. Paterson | [^16] |
-| c. 1926–1928 | [[people/harold-cross\|Harold C. Cross]] | [^17] |
+| 1926–1928 | [[people/harold-cross\|Harold C. Cross]] | [^17] |
 | 1929 | George Porteous | "Chief Director"[^18] |
 | 1930–1931 | [[people/nelson-mcewen\|Nelson McEwen]] | [^19] |
 | 1932–1934 | [[people/w-h-spearman\|W. H. Spearman]] | [^20] |
@@ -104,7 +104,7 @@ Justin Caldwell, the present camp director, has been part of Kanawana since 2004
 - [[people/staff-1920s|On Staff in the 1920s]]
 - [[people/staff-of-1977|The Staff of 1977]]
 - [[people/section-directors|The Section Directors]]
-- [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900–1939]]
+- [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]
 - [[people/kanawana-committee|The Kanawana Committee]]
 - [[people/local-advisory-committee|The Local Advisory Committee]]
 - [[people/multi-year-index|Named People Across Multiple Years]]

@@ -90,7 +90,7 @@ work. The dagger on the 1941 roster line is the tail of that, six years later.
 
 ## Related Articles
 
-- [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900–1939]]
+- [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]] — the index this article was separated from
 - [[history/founding-1894|Founding of Camp Kanawana (1894)]]
 - [[site/the-kanawana-site|The Kanawana Site]] — the Lac Wilson site he opened in 1910

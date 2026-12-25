@@ -114,7 +114,8 @@ appears to have said so.
 
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]] — the parent article
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
-- [[traditions/french-language-camping|French-Language Camping at Kanawana]] — the same question at the camp's own end
+- [[connections/institutional-lineage/montreal-french-day-camps|The French Day Camps of Montreal]]
+- [[traditions/french-language-camping|French at Kanawana]] — the same question at the camp's own end
 - [[connections/institutional-lineage/cca-national-office|The National Office and the Federal Money, 1969-1988]]
 - [[connections/institutional-lineage/association-founding-dates|When the Camping Associations Were Founded]]
 

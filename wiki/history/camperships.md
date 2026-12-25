@@ -49,7 +49,7 @@ One of the fund's prizes, the Gabrielle et Maurice Massé Award, went in March 2
 - [[people/maureen-mcbride|Maureen McBride]]
 - [[people/ross-seaman-fund|The A. Ross Seaman Fund and Cup]]
 - [[people/local-advisory-committee|The Local Advisory Committee]]
-- [[traditions/cit-lit-program|The CIT and LIT Program]]
+- [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 
 ## Sources
 

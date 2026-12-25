@@ -53,7 +53,7 @@ droits et sa dignité en tant qu'être humain**."
 ## Related Articles
 
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
-- [[traditions/pip-alumni-award|The Pip Alumni Award]]
+- [[traditions/pip-alumni-award|The Pip Award]]
 - [[people/notable-alumni/john-cleghorn|John Cleghorn]]
 
 ## Sources

@@ -37,7 +37,7 @@ And it records an award this project did not have. At the **Heritage Club's 13th
 ## Related Articles
 
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
-- [[traditions/pip-alumni-award|The Pip Alumni Award]]
+- [[traditions/pip-alumni-award|The Pip Award]]
 - [[people/notable-alumni/james-orbinski|James Orbinski]]
 
 ## Sources

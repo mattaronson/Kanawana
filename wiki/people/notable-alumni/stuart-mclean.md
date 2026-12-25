@@ -143,7 +143,7 @@ McLean recorded "A Letter from Camp" for the *Vinyl Cafe* album *Up & Away* (201
 - [[people/ross-seaman-fund|The A. Ross Seaman Fund and Cup]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
-- [[traditions/pip-alumni-award|The Pip Alumni Award]]
+- [[traditions/pip-alumni-award|The Pip Award]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 
 ## Sources

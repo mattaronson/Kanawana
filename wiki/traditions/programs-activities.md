@@ -106,7 +106,7 @@ And some of the best things are on no list. "Creatives" are activities that coun
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[traditions/lv-games|The L&V Games]]
 - [[traditions/winter-programming|Winter at Kanawana]]
-- [[traditions/french-language-camping|French-Language Camping and Kanawana]]
+- [[traditions/french-language-camping|French at Kanawana]]
 - [[traditions/environmental-history|Environmental Education and Stewardship]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[site/council-ring|The Council Ring]]

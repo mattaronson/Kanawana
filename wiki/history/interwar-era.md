@@ -43,7 +43,7 @@ There were stars as well as woodcraft. The 1922 brochure mentions a visit from t
 
 In 1922 the senior campers built a [[site/council-ring|Council Ring]] between the cabins and the chapel. It was an outdoor theatre in tiers, for campfires, evening programs and ceremonies.[^14] Rings like it were going up at camps all over North America. The idea came from the landscape architect Jens Jensen and from Seton, who had used it at Silver Bay in 1910.[^14]
 
-In 1927, when [[people/harold-cross|Harold Cross]] was director, the ring gained a totem pole and a teepee made of old canvas. They were part of what the historian Grace McMorris calls the camp's "Indian programming": games, symbols and ceremonies borrowed from Indigenous cultures, as many YMCA camps did in those years.[^15] In the 2020s, in an era of reconciliation, the ring was given a new name.
+In 1927, when [[people/harold-cross|Harold Cross]] was director, the ring gained a totem pole and a teepee made of old canvas. They were part of what the historian Grace McMorris calls the camp's "Indian programming": games, symbols and ceremonies borrowed from Indigenous cultures, as many YMCA camps did in those years.[^15]
 
 In 1928 the ring was rebuilt to seat 325.[^16]
 

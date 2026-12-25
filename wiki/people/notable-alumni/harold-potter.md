@@ -124,7 +124,7 @@ Potter married Theresia (Theresa) Hebein, an Austrian emigre, in 1970. Their son
 ## Related Articles
 
 - [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]
-- [[people/hedley-dimock|Hedley Dimock and the Science of Camping]]
+- [[people/hedley-dimock|Hedley Dimock and the Kanawana Counsellors]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[connections/institutional-lineage/ymca-quebec-history|The YMCA of Montreal / YMCAs of Quebec]]

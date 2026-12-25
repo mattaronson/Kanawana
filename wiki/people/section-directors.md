@@ -44,7 +44,7 @@ The directors of the canoe-tripping camp at Lac Landron are listed in [[site/les
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/staff-of-1977|The Staff of 1977]]
 - [[people/multi-year-index|Named People Across Multiple Years]]
-- [[traditions/cit-lit-program|The CIT/LIT Program]]
+- [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 - [[traditions/section-names|Section Names at Kanawana]]
 - [[traditions/plaque-culture|What the Plaques Say]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]

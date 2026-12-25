@@ -79,7 +79,7 @@ The last is worth setting down, because it is the same formula the magazine had 
 
 > "May the Silence of the hills, / The Joy of the wind, / The Music of the birds, / The Fire of the sun, / The strength of the trees, / And the Faith of youth, / In all of which is God, / Be in our hearts / Now and evermore."
 
-Two things follow. Allen is the only Quebec camp director this read has found supplying content to the national magazine's devotional pages, which is a small measure of the province's presence in the movement's shared material at a period when its presence in the movement's business was thinning. And the pairing of the two versions is evidence about how camp liturgy travelled — orally, in variants, without authors — which is set out at [[site/council-ring|The Council Ring]].
+Two things follow. Allen is the only Quebec camp director this read has found supplying content to the national magazine's devotional pages, which is a small measure of the province's presence in the movement's shared material at a period when its presence in the movement's business was thinning. And the pairing of the two versions is evidence about how camp liturgy travelled — orally, in variants, without authors.
 
 ## Edgar Blais, the camp's chef
 

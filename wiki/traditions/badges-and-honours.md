@@ -88,7 +88,7 @@ Those who managed it were knighted in a secret ceremony and kept their titles fo
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[traditions/knights-of-kanawana|The Order of the Knights of Kanawana]]
 - [[traditions/order-of-owens|The Order of Owens]]
-- [[traditions/pip-alumni-award|The Pip Alumni Award]]
+- [[traditions/pip-alumni-award|The Pip Award]]
 - [[traditions/lv-games|The L&V Games]]
 - [[traditions/programs-activities|Programs and Activities]]
 - [[documents/green-triangle|The Green Triangle]]

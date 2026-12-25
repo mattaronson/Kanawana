@@ -65,10 +65,10 @@ for the count and what remains unaccounted for.
 
 ## Related Articles
 
-- [[traditions/pip-alumni-award|The "Pip" Alumni Award]]
+- [[traditions/pip-alumni-award|The Pip Award]]
 - [[people/bruce-netherwood|Bruce Netherwood]]
 - [[people/notable-alumni/carol-skinner|Carol Skinner]]
-- [[people/hedley-dimock|Hedley Dimock and the Science of Camping]]
+- [[people/hedley-dimock|Hedley Dimock and the Kanawana Counsellors]]
 - [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and Other Camps]]
 
 ## Sources

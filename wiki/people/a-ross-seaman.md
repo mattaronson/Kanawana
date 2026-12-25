@@ -40,7 +40,7 @@ Seaman spent his spare time on other people's camps too. He was secretary of the
 
 Canada's centennial year must have been a tiring one. In 1967 he was running Kanawana, presiding over the Quebec association and sitting as Quebec's vice-president on the national board, all at once. That August he also wrote to parents about [[history/centennial-1967|the Centenary Journey]], and in November he went to Moncton to teach the Atlantic provinces' first seminar for camp directors.[^14]
 
-He was still at it ten years later, among the past presidents at the Quebec association's fortieth anniversary conference in March 1977. With him was Norrey Owens, who had endowed [[traditions/order-of-owens|the Order of Owens]] at Kanawana the summer before.[^15]
+He was still at it ten years later, among the past presidents at the Quebec association's fortieth anniversary conference in March 1977. With him was [[people/norrey-owens|Norrey Owens]], who had presented the first [[traditions/order-of-owens|Order of Owens]] at Kanawana the summer before.[^15]
 
 ## The teacher
 
@@ -59,7 +59,7 @@ Ross Seaman died on 23 October 1987, at 66. Concordia's magazine called him a "c
 - [[people/ross-seaman-fund|The A. Ross Seaman Fund and Cup]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
-- [[people/hedley-dimock|Hedley Dimock and the Science of Camping]]
+- [[people/hedley-dimock|Hedley Dimock and the Kanawana Counsellors]]
 - [[people/murray-shantz|Murray Shantz]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 

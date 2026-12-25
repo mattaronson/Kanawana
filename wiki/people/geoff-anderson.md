@@ -49,7 +49,7 @@ The 1993 alumni newsletter spells his name "Jeff Anderson".^12 The report he sig
 - [[people/ross-bannerman|Ross Bannerman]]
 - [[people/james-h-turner|James H. Turner]]
 - [[history/postwar-gap|The Postwar Gap (1947–1967)]]
-- [[traditions/french-language-camping|French-Language Camping]]
+- [[traditions/french-language-camping|French at Kanawana]]
 
 ## Sources
 

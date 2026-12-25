@@ -52,7 +52,7 @@ The magazine stopped in 1988. That story belongs to [[connections/institutional-
 - [[people/derek-walsh|Derek Walsh]]
 - [[connections/institutional-lineage/cca-director-certification|Certifying the Camp Director]]
 - [[connections/institutional-lineage/canoe-trip-safety|How Canoe Trips Got Safer (1975-1982)]]
-- [[traditions/cit-lit-program|The CIT/LIT Program]]
+- [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 
 ## Sources
 

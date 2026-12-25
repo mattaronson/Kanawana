@@ -71,7 +71,7 @@ No YMCA record of the event is known, so nobody can say what the camp made of it
 - [[history/between-centennials|Between Centennials: Kanawana from 1968 to 1979]]
 - [[traditions/programs-activities|Programs and Activities]]
 - [[site/the-kanawana-site|The Kanawana Site]]
-- [[traditions/french-language-camping|French-Language Camping]]
+- [[traditions/french-language-camping|French at Kanawana]]
 - [[traditions/groups-at-kanawana|Visiting Groups at Kanawana]]
 
 ## Sources

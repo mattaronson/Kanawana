@@ -52,7 +52,7 @@ Fetched on 5 September 2026, `livelovelaughwithcarol.com` returns an Indonesian 
 ## Related Articles
 
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
-- [[traditions/pip-alumni-award|The Pip Alumni Award]]
+- [[traditions/pip-alumni-award|The Pip Award]]
 - [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and Other Camps]]
 
 ## Sources

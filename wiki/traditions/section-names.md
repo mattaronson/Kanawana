@@ -78,7 +78,7 @@ The people who have led the sections are listed in [[people/directors-index|Dire
 
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[traditions/programs-activities|Programs and Activities]]
-- [[traditions/cit-lit-program|The CIT and LIT Program]]
+- [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[people/a-ross-seaman|A. Ross Seaman]]

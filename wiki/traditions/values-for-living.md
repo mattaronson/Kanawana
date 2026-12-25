@@ -51,8 +51,8 @@ The language of the 1950s faded. The number did not. When the YMCA announced Kan
 ## Related Articles
 
 - [[traditions/programs-activities|Programs and Activities]]
-- [[people/hedley-dimock|Hedley Dimock]]
-- [[traditions/cit-lit-program|The CIT and LIT Program]]
+- [[people/hedley-dimock|Hedley Dimock and the Kanawana Counsellors]]
+- [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[history/postwar-gap|Kanawana After the War]]
 

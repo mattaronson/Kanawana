@@ -74,7 +74,7 @@ The C has been official ever since. Not everyone has gone along with it. Skinner
 - [[documents/green-triangle|The Green Triangle]]
 - [[people/notable-alumni/stuart-mclean|Stuart McLean]]
 - [[people/notable-alumni/carol-skinner|Carol Skinner]]
-- [[site/indigenous-names-and-land|Indigenous Place Names and Land History]]
+- [[site/indigenous-names-and-land|Indigenous Names and the Land]]
 
 ## Sources
 

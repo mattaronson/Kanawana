@@ -24,7 +24,7 @@ Walsh had run the camp until 1979 and was back ten years later as a volunteer. J
 
 ## The people behind the centennial
 
-In 1990 the group was down to four: Andrew Caddell, Danielle Delhaes, Tom Snabl and Maureen McBride.[^4] The next year it was ten again, as Harvey Eldinger, Sue Khan, Gordon Wallace and Maureen Wallace joined and Adam and Bruce Netherwood returned.[^5]
+In 1990 the group was down to four: Andrew Caddell (whose father and son are remembered by [[people/notable-alumni/pip-and-james-caddell|the Pip Award]]), Danielle Delhaes, Tom Snabl and Maureen McBride.[^4] The next year it was ten again, as Harvey Eldinger, Sue Khan, Gordon Wallace and Maureen Wallace joined and Adam and Bruce Netherwood returned.[^5]
 
 Caddell and Snabl were there every year from 1990 to 1994, so they had four years behind them when the big birthday came. Caddell was in the chair in 1993, with Tim Clark, Barbara Drury, Khan, Bob Lewandowski, Netherwood and Snabl.[^6] Khan chaired the group in 1994, the centennial year itself. By then Tom Castle, Cheryl Gamberg and Wendy Watt had joined.[^7]
 

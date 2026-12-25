@@ -170,7 +170,7 @@ sources.
 
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
 - [[connections/institutional-lineage/taylor-statten|Taylor Statten]]
-- [[people/hedley-dimock|Hedley S. Dimock]]
+- [[connections/institutional-lineage/hedley-s-dimock|Hedley S. Dimock, Who Studied Summer Camp]]
 
 ## Sources
 

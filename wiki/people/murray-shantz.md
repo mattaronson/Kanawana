@@ -29,7 +29,7 @@ He left in 1959: "A. R. Seaman became Metropolitan Program Secretary, Secretary 
 
 ## Beyond the Directorship
 
-The 1958 Camp Perrot report lists him on its Camp Committee with Hedley Dimock, George Clouston, O. N. H. Owens and Dr. Preston Robb.^9 One committee oversaw both camps.^6
+The 1958 Camp Perrot report lists him on its Camp Committee with Hedley Dimock, George Clouston, [[people/norrey-owens|O. N. H. Owens]] and Dr. Preston Robb.^9 One committee oversaw both camps.^6
 
 The 1959 *Year Book* puts him at Toronto with the National Council.^10 The 1962 annual report records "visits to Montreal by members of the Council staff, H. Labatte, J. W. McVicar and **M. B. Shantz**."^8 The camp's alumni list in *The Lookout*, in 1993, has a "Murry Shantz", very likely the same man.^13
 

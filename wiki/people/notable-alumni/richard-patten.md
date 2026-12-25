@@ -48,7 +48,7 @@ as a camper.
 ## Related Articles
 
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
-- [[traditions/pip-alumni-award|The Pip Alumni Award]]
+- [[traditions/pip-alumni-award|The Pip Award]]
 - [[people/dave-twynam|G. David Twynam]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 

@@ -123,7 +123,7 @@ The report ends simply: "It was a good summer." What happened next is told in [[
 - [[site/voyageurs-later-years|The Later Voyageurs (1970-1988)]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
-- [[people/hedley-dimock|Hedley Dimock and the Science of Camping]]
+- [[people/hedley-dimock|Hedley Dimock and the Kanawana Counsellors]]
 
 ## Sources
 

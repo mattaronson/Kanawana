@@ -49,7 +49,7 @@ description of where the camping ran. [f_5769]
 - [[documents/kanawana-t-shirts-and-camp-art|T-Shirts and Camp Art]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
-- [[traditions/pip-alumni-award|The Pip Alumni Award]]
+- [[traditions/pip-alumni-award|The Pip Award]]
 - [[history/centennial-1994|The 1994 Centennial]]
 - [[people/maureen-mcbride|Maureen McBride]]
 

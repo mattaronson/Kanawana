@@ -87,7 +87,7 @@ And then: "Our present campfire is always aglow with all the campfires we have k
 
 - [[traditions/chopsy|The Legend of Chopsy]]
 - [[traditions/myths-and-legends|Kanawana Myths and Legends]]
-- [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" in Canadian Camping]]
+- [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" at Canadian Camps]]
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
 - [[traditions/camp-songs-cheers|Camp Songs and Cheers]]
 

@@ -79,7 +79,7 @@ In 1993, MP Robert Layton denounced an Aislin cartoon depicting outgoing Prime M
 
 ## Related Articles
 
-- [[traditions/pip-alumni-award|The Pip Alumni Award]]
+- [[traditions/pip-alumni-award|The Pip Award]]
 - [[people/notable-alumni/stuart-mclean|Stuart McLean]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 

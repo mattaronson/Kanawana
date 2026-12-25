@@ -96,7 +96,7 @@ Some paper has survived. Concordia's archives have Kanawana song sheets from 192
 - [[documents/otoreke-songbook|The Otoreke Songbook]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[traditions/myths-and-legends|Kanawana Myths and Legends]]
-- [[traditions/pip-alumni-award|The Pip Alumni Award]]
+- [[traditions/pip-alumni-award|The Pip Award]]
 - [[traditions/lv-games|The L&V Games]]
 - [[people/maureen-mcbride|Maureen McBride]]
 - [[site/council-ring|The Council Ring]]

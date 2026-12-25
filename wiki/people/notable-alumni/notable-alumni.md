@@ -55,11 +55,11 @@ Counsellor at Kanawana, on staff by about 1978.^15 Co-founder of MSF Canada and 
 
 ### Philip "Pip" Caddell (1913–2004)
 
-Camper in 1928. Second World War officer, Montreal executive, and community volunteer. Born July 7, 1913 in Brantford, Ontario; died July 24, 2004 in Ottawa. The Pip Award is named in his memory. See [[traditions/pip-alumni-award|The Pip Alumni Award]].
+Camper in 1928. Second World War officer, Montreal executive, and community volunteer. Born July 7, 1913 in Brantford, Ontario; died July 24, 2004 in Ottawa. The Pip Award is named in his memory. See [[people/notable-alumni/pip-and-james-caddell|Pip and James Caddell]].
 
 ### James Caddell (1973–2005)
 
-Grandson of Pip. Camper and counsellor 1983–1991. McGill BA 1997, RMC War Studies MA. UN Peacekeeper (Bosnia). Died October 16, 2005 in Tupiza, Bolivia, of pulmonary edema caused by altitude sickness. The Pip Award co-honours his memory. See [[traditions/pip-alumni-award|The Pip Alumni Award]].
+Grandson of Pip. Camper and counsellor 1983–1991. McGill BA 1997, RMC War Studies MA. UN Peacekeeper (Bosnia). Died October 16, 2005 in Tupiza, Bolivia, of pulmonary edema caused by altitude sickness. The Pip Award co-honours his memory. See [[people/notable-alumni/pip-and-james-caddell|Pip and James Caddell]].
 
 ### R. L. Charlton (fl. 1917–1943)
 
@@ -124,7 +124,7 @@ Attended Camp Kanawana for six summers before becoming a camp counsellor and can
 
 ## Related Articles
 
-- [[traditions/pip-alumni-award|The Pip Alumni Award]]
+- [[traditions/pip-alumni-award|The Pip Award]]
 - [[people/notable-alumni/stuart-mclean|Stuart McLean]]
 - [[people/notable-alumni/terry-mosher|Terry Mosher (Aislin)]]
 - [[people/dave-twynam|G. David Twynam]]
@@ -157,7 +157,6 @@ establishes: a former counsellor and section leader, and a camp parent.
 4. ~~[Nice-to-have] What is Jeniene Phillips Birks's broadcasting career? Which network/station?~~ [Resolved] CBC Montreal television journalist; fill-in anchor circa 2009.^19
 5. [Nice-to-have] Can any notable alumni from the 1894–1930 era be identified?
 6. ~~[Nice-to-have] Is "Chris Adams" (1980 nature program) the same person as Chris Adam (Pip Award 2017)?~~ [Resolved] Very likely the same person: shared Vanier/Dawson connection, wildlife/nature expertise, surname difference is a Ka-News transcription variant.
-7. [Nice-to-have, re-confirmed exhausted 2026-07-09] Who were the 2019 and 2020–2023 Pip Award recipients, if any? (2019 appears as "Dr." on Andrew Caddell's LinkedIn but name is truncated.) See [[traditions/pip-alumni-award|The Pip Alumni Award]] — two candidate names ("Dr. Amy Ornstein," "David Bryfman") were checked and explicitly debunked, not merely unconfirmed.
 
 ## Sources
 

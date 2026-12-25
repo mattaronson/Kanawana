@@ -86,13 +86,12 @@ Taylor Statten Camps first sent groups to Quetico in 1965 as part of the OCA Cen
 1. [Important, re-confirmed dead end 2026-07-09] Did Statten ever visit Camp Kanawana? A full-text grep of the complete 178-page Burry thesis — the most detailed available Statten biography, drawing on 1984 family interviews — found zero mentions of "Kanawana" anywhere. The 1915 weekly letters in Concordia Archives (P0145) remain the only untried lead for direct Montreal YMCA interaction.
 2. [Important] What CSET elements were specifically adopted at Kanawana? Camp program records should be checked for TUXIS/Trail Rangers terminology.
 3. ~~[Nice-to-have] The Burry thesis (*A History of the Taylor Statten Camps*, 1985, University of Saskatchewan) may contain additional details on Statten's Quebec connections and exact death date.~~ [Resolved 2026-07-09] Thesis located, downloaded, and read in full. Exact death date found (Nov 1, 1956); no Quebec/Kanawana connections found (see Q1). Also identifies the underlying full biography, C.A.M. Edwards's 1960 *Taylor Statten: A Biography* (Ryerson Press) — confirmed not digitized anywhere (checked HathiTrust, Internet Archive).
-4. [Nice-to-have] What was the relationship between Hedley S. Dimock (1891–1958, Camp Ahmek researcher) and Hedley G. Dimock (SGW/Concordia, 1963–)?
 5. ~~[New] What is the correct founding date of the Ontario Camping Association?~~ [Resolved editorially 2026-07-10] Read as three distinct, non-conflicting milestones rather than a single disputed date — see Camping Association Leadership, above. Editorial judgment, not new evidence; open to revision.
 
 ## Related Articles
 
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
-- [[people/hedley-dimock|Hedley Dimock and the Science of Camping]]
+- [[connections/institutional-lineage/hedley-s-dimock|Hedley S. Dimock, Who Studied Summer Camp]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]

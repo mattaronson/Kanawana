@@ -59,7 +59,7 @@ In 2019 the YMCA and Concordia went into the camp business together. Their first
 ## Related Articles
 
 - [[people/notable-alumni/harold-potter|Harold H. Potter]]
-- [[people/hedley-dimock|Hedley Dimock and the Science of Camping]]
+- [[people/hedley-dimock|Hedley Dimock and the Kanawana Counsellors]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[people/murray-shantz|Murray Shantz]]
 - [[people/ross-seaman-fund|The A. Ross Seaman Fund and Cup]]
