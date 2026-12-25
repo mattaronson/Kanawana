@@ -24,6 +24,11 @@
 6. **The 1939 and 1941 CFCF broadcasts.** The longer version calls them digitized audio. What survives in the cache is typed scripts, and the article says scripts.
 7. **Pictures of the 2019 mug and the 2022 and 2023 shirts.** `credits.json` marks them in copyright and not licensed for reuse, so they are left out of the shortened articles until the camp agrees.
 
+## Review, 2026-12-25
+
+- The 1918 paper says the reel "is to be added" to the collection. Ids added to eight footnotes that had none.
+- Not cached, resting on KB facts: the Gazette of 1913 and 1942, the CBC piece, the McMorris figure, the graphic novel and its prizes.
+
 ## Longer version
 
 The article as it stood before it was shortened, with every detail and citation.

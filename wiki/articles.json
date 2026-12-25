@@ -4394,9 +4394,13 @@
         "f_5637",
         "f_5638",
         "f_5986",
-        "f_6057"
+        "f_6057",
+        "f_0811",
+        "f_1293",
+        "f_2986"
       ],
       "sources_cited": [
+        "src_baladodecouverte_howard",
         "src_cache_sgw_ymca_annual_report_1936",
         "src_cache_sgw_ymca_annual_report_1972_1973",
         "src_donneesquebec_bnlq_2026",
@@ -4406,7 +4410,10 @@
         "src_ia_ymca_montreal_annual_reports_collection",
         "src_larue_belec_quebec_plein_air_2016",
         "src_qahn_howard",
+        "src_qahn_otoreke_photo_1944",
         "src_umedia_ymca_yearbook_series",
+        "src_wikipedia_pripstein",
+        "src_wikipedia_saint_adolphe",
         "src_ymf_1928_come_to_kanawana_brochure",
         "src_ymf_news_release_1966_09_12",
         "src_ymf_news_release_1969_11_28",
@@ -4418,6 +4425,7 @@
         "src_ymf_sgw_ymca_annual_report_1948",
         "src_ymf_sgw_ymca_annual_report_1950",
         "src_ymf_sgw_ymca_annual_report_1956",
+        "src_ymf_sgw_ymca_annual_report_1958",
         "src_ymf_sgw_ymca_annual_report_1959",
         "src_ymf_sgw_ymca_annual_report_1962",
         "src_ymf_sgw_ymca_annual_report_1964",
@@ -4437,7 +4445,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 1890,
+      "word_count": 1932,
       "notes": "E1 REVIEW (2026-02-19): Removed unverifiable 'Google Maps' source and '20 km' distance claim. Expanded 'Multiple sources' citation into discrete references (Facts sheet + McMorris). Removed src_oral_aronson (no inline citation). Removed unsourced bullet. Fixed postcard inference. Fixed closure section process language. Split 1967 conference/reports sentence. Renumbered sources 1-10. Added camp-otoreke cross-link to centennial-1967. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, moved the c_008 editorial-resolution narrative into a new Research Notes > Revision History section (article had none before). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8786,20 +8794,32 @@
         "f_1475",
         "f_1545",
         "f_5608",
-        "f_6305"
+        "f_6305",
+        "f_0607",
+        "f_0851",
+        "f_1472"
       ],
       "sources_cited": [
+        "src_booknode_jane_fox",
+        "src_cbc_pandemic_camps_2021",
         "src_concordia_p0145_full_findingaid_pdf",
+        "src_concordia_reeves_film",
         "src_dlb_362_canadian_literary_humorists_2011",
         "src_elvin_box_from_braunau_2009",
+        "src_flickr_kanawana",
         "src_gazette_1897",
+        "src_gazette_1942_parade",
+        "src_goodreads_jane_fox_me",
         "src_history_1935",
         "src_ia_cutv_ymca_youth_summit_2013",
         "src_ia_kanawana_directors_report_1976",
         "src_mcgill_daily_1989_02_20",
         "src_mclean_vinyl_cafe_notebooks_2010",
         "src_mcmann_aam_spring_exhibitions_1988",
+        "src_mcmorris_thesis",
+        "src_newspapers_gazette_1913",
         "src_newspapers_gazette_1918",
+        "src_postmedia_nature_deficit_2026",
         "src_torge_dear_sam_2007",
         "src_ymf_the_green_triangle_1935_07_20",
         "src_ymf_the_green_triangle_1935_07_27"
@@ -8823,7 +8843,7 @@
         "traditions/groups-at-kanawana"
       ],
       "file_id": null,
-      "word_count": 1876,
+      "word_count": 1913,
       "tags": {
         "era": [
           "1960s",
@@ -11178,14 +11198,17 @@
       ],
       "sources_cited": [
         "src_green_triangle_1938",
-        "src_ia_green_triangle_collection",
         "src_ia_kanawana_report_1975",
         "src_ia_kanawana_report_1977",
+        "src_ia_kanawana_report_1978",
         "src_ia_kanawana_report_1979",
         "src_oral_aronson_green_triangle_orientation",
         "src_readers_digest_camp_shapes_lives",
         "src_ymf_ka_news_1978_04_28",
         "src_ymf_the_green_triangle_1932_07_23",
+        "src_ymf_the_green_triangle_1932_07_30",
+        "src_ymf_the_green_triangle_1932_08_06",
+        "src_ymf_the_green_triangle_1935_07_27",
         "src_ymf_the_green_triangle_1935_08_17",
         "src_ymf_the_green_triangle_1936_08_13",
         "src_ymf_the_green_triangle_1936_10_17",
@@ -11215,7 +11238,7 @@
         "traditions/myths-and-legends"
       ],
       "file_id": null,
-      "word_count": 2122,
+      "word_count": 2128,
       "notes": "2026-07-11: Workstream C3 spawn -- newsletter/award/symbol synthesized into standalone article, cited as a source in 13+ articles but never its own subject. No new research conducted. Corrected two dangling source_id references (src_web_readers_digest_buckland -> src_readers_digest_camp_shapes_lives; src_ia_green_triangle_1938 -> src_green_triangle_1938) in kb/facts.json while preparing this article. | 2026-08-14 p_226: applied the programs/places BLOCKING fixes from the p_218 audit.",
       "tags": {
         "era": [
@@ -16059,9 +16082,12 @@
         "f_6050",
         "f_6052",
         "f_6056",
-        "f_6061"
+        "f_6061",
+        "f_1836",
+        "f_2986"
       ],
       "sources_cited": [
+        "src_baladodecouverte_howard",
         "src_ia_seventh_annual_report_current_camp_1900",
         "src_ia_ymca_montreal_annual_reports_collection",
         "src_ymca_yearbook_1898",
@@ -16080,7 +16106,7 @@
         "site/otoreke-between-the-wars"
       ],
       "file_id": null,
-      "word_count": 1793,
+      "word_count": 1801,
       "tags": [
         "site"
       ],
@@ -16140,6 +16166,7 @@
         "src_ymf_sgw_ymca_annual_report_1927",
         "src_ymf_sgw_ymca_annual_report_1928",
         "src_ymf_sgw_ymca_annual_report_1929",
+        "src_ymf_sgw_ymca_annual_report_1932",
         "src_ymf_sgw_ymca_annual_report_1938",
         "src_ymf_sgw_ymca_annual_report_1940",
         "src_ymf_sgw_ymca_annual_report_1941",
@@ -16150,6 +16177,7 @@
       "open_questions": 0,
       "cross_links": [
         "connections/institutional-lineage/sgw-concordia-connection",
+        "documents/otoreke-songbook",
         "history/coeducation-gender",
         "people/a-ross-seaman",
         "people/w-j-holliday",
@@ -16160,7 +16188,7 @@
         "traditions/camp-songs-cheers"
       ],
       "file_id": null,
-      "word_count": 1955,
+      "word_count": 1953,
       "tags": [
         "site"
       ],
@@ -16208,7 +16236,12 @@
         "src_ymf_sgw_ymca_annual_report_1952",
         "src_ymf_sgw_ymca_annual_report_1955",
         "src_ymf_sgw_ymca_annual_report_1958",
-        "src_ymf_sgw_ymca_annual_report_1959"
+        "src_ymf_sgw_ymca_annual_report_1959",
+        "src_ymf_sgw_ymca_annual_report_1960",
+        "src_ymf_sgw_ymca_annual_report_1961",
+        "src_ymf_sgw_ymca_annual_report_1962",
+        "src_ymf_sgw_ymca_annual_report_1963",
+        "src_ymf_sgw_ymca_annual_report_1965"
       ],
       "open_questions": 0,
       "cross_links": [
@@ -16219,7 +16252,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 1281,
+      "word_count": 1427,
       "tags": [
         "site"
       ],
@@ -16257,7 +16290,9 @@
         "f_5637",
         "f_5638",
         "f_6185",
-        "f_6186"
+        "f_6186",
+        "f_1243",
+        "f_2207"
       ],
       "sources_cited": [
         "src_cache_sgw_ymca_annual_report_1967",
@@ -16268,6 +16303,7 @@
         "src_ia_ymca_national_council_bulletin_40_03",
         "src_otoreke_blog_2005",
         "src_qahn_howard",
+        "src_qahn_otoreke_photo_1944",
         "src_sgw_postgrad_1966_summer",
         "src_ucc_evangelism_social_service_1967",
         "src_ymf_1979_the_montreal_fact_75_79",
@@ -16278,6 +16314,7 @@
         "src_ymf_sgw_ymca_annual_report_1949",
         "src_ymf_sgw_ymca_annual_report_1950",
         "src_ymf_sgw_ymca_annual_report_1956",
+        "src_ymf_sgw_ymca_annual_report_1958",
         "src_ymf_sgw_ymca_annual_report_1959",
         "src_ymf_sgw_ymca_annual_report_1962",
         "src_ymf_sgw_ymca_annual_report_1964",
@@ -16288,6 +16325,7 @@
       ],
       "open_questions": 0,
       "cross_links": [
+        "connections/institutional-lineage/montreal-french-day-camps",
         "connections/related-camps/camp-weredale",
         "history/centennial-1967",
         "site/camp-otoreke",
@@ -16297,7 +16335,7 @@
         "traditions/french-language-camping"
       ],
       "file_id": null,
-      "word_count": 1655,
+      "word_count": 1708,
       "tags": [
         "site"
       ],
@@ -17899,7 +17937,8 @@
         "f_6235"
       ],
       "sources_cited": [
-        "src_ia_ymca_montreal_fonds_collection",
+        "src_ymf_1938_11_10_the_voice_of_youth",
+        "src_ymf_1938_11_10_the_voice_of_youth_no_30",
         "src_ymf_1941_camp_otoreke_songs"
       ],
       "open_questions": 0,
@@ -17911,7 +17950,7 @@
         "traditions/music-between-the-wars"
       ],
       "file_id": null,
-      "word_count": 1142,
+      "word_count": 1158,
       "tags": [
         "documents"
       ],
@@ -18065,16 +18104,19 @@
         "f_5649",
         "f_5660",
         "f_5688",
-        "f_5810"
+        "f_5810",
+        "f_0628"
       ],
       "sources_cited": [
         "src_cfcf_1941",
         "src_dlb_362_canadian_literary_humorists_2011",
+        "src_ia_kanawana_broadcast_cfcf_1939",
         "src_ia_kanawana_directors_report_1976",
         "src_ia_kanawana_report_1969",
         "src_ia_kanawana_report_1977",
         "src_ia_kanawana_report_1978",
         "src_ia_kanawana_report_1987",
+        "src_ymf_1936_kamp_kanawana_broadcast_station_cfcf",
         "src_ymf_1938_11_07_kanawana_goes_on_the_air",
         "src_ymf_1938_11_10_the_voice_of_youth",
         "src_ymf_1938_11_10_the_voice_of_youth_no_30"
@@ -18092,7 +18134,7 @@
         "traditions/music-between-the-wars"
       ],
       "file_id": null,
-      "word_count": 1406,
+      "word_count": 1413,
       "tags": [
         "documents"
       ],
@@ -18126,7 +18168,10 @@
         "src_cache_canadiancampingmagazine_vol29_no1_1977february",
         "src_ia_kanawana_report_1969",
         "src_ia_kanawana_report_1970",
+        "src_ia_kanawana_report_1975",
         "src_ia_kanawana_report_1977",
+        "src_ia_kanawana_report_1978",
+        "src_ia_kanawana_report_1979",
         "src_ia_kanawana_report_1987",
         "src_mcgill_daily_1989_02_20"
       ],
@@ -18140,7 +18185,7 @@
         "people/derek-walsh"
       ],
       "file_id": null,
-      "word_count": 1055,
+      "word_count": 1097,
       "tags": [
         "documents"
       ],
@@ -18171,9 +18216,11 @@
         "f_5853",
         "f_5854",
         "f_5855",
-        "f_5856"
+        "f_5856",
+        "f_1578"
       ],
       "sources_cited": [
+        "src_ia_kanawana_report_1978",
         "src_kanawana_physical_archive_scans_2026",
         "src_oral_aronson_merch_design_2026",
         "src_photo_kanawana_mug_2019",
@@ -18191,7 +18238,7 @@
         "traditions/motto-and-spelling"
       ],
       "file_id": null,
-      "word_count": 966,
+      "word_count": 972,
       "tags": [
         "documents"
       ],

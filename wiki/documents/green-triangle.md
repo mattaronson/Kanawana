@@ -5,7 +5,7 @@
 
 ## Overview
 
-On Saturday nights in the summer of 1932, in among the songs and the skits, somebody read the week's news out loud to the whole camp. It told them who had won at ping-pong, who had missed the train back from Montreal, and what had happened to Kelly's pants.
+On Saturday nights in the summer of 1932, in among the songs and the skits, somebody read the week's news out loud to the whole camp. It told them who had won at ping-pong, and who had missed the train back from Montreal, and it asked what had happened to Kelly's pants.
 
 This was *The Green Triangle*, Kanawana's camp newspaper. Campers and young staff put it out from 1932 to 1940, and 36 issues from those years survive. In the 1970s the name came back, on a letter the director mailed to campers between summers.
 
@@ -82,7 +82,7 @@ The last issue that survives from those years is dated 22 August 1940. It report
 
 ## The director's letter
 
-In the 1970s *The Green Triangle* returned. The camp called it a "bi-monthly newspaper," and it had four issues in 1975. One came with Kanawana postcards.[^20] In 1977 six went out to everyone who had been a camper the summer before.[^21] In 1979 there were two.[^22]
+In the 1970s *The Green Triangle* returned. The camp called it a "bi-monthly newspaper," and it had four issues in 1975. One came with Kanawana postcards.[^20] In 1977 six went out to everyone who had been a camper the summer before,[^21] and in 1978 there were seven. In 1979 there were two.[^22]
 
 It was a different sort of paper. The director wrote it, and the campers and their parents read it at home. In September 1976 it greeted "all Kanawanians" and reported on the lost and found, in what had been "a record year for kampers (and staff) leaving things behind."[^23]
 
@@ -90,7 +90,7 @@ In November 1982 Peter Goddard, at the end of a first summer at Kanawana, used i
 
 > "How do you feel about skiing to your tent? What do you think it is like to skate where you would normally swim?"
 
-It is the last one known. Dorothy Dix was not in it.
+It is the last issue known.
 
 ## The triangle itself
 
@@ -123,11 +123,11 @@ And it is still in the marching cheer. "What's the matter with the Green Triangl
 
 [^1]: *The Green Triangle*, 2 July 1938. <!-- src_ymf_the_green_triangle_1938_06_02 -->
 [^2]: *The Green Triangle*, vol. 1 no. 1, 23 July 1932. Spelling has been tidied. <!-- src_ymf_the_green_triangle_1932_07_23 -->
-[^3]: *The Green Triangle*, 23 and 30 July 1932. The editor signed the first issue only as "H.M." <!-- src_ymf_the_green_triangle_1932_07_23 src_ia_green_triangle_collection -->
-[^4]: *The Green Triangle*, 30 July 1932. <!-- src_ia_green_triangle_collection -->
-[^5]: *The Green Triangle*, 6 August 1932; the joke returns on 17 August 1935. <!-- src_ia_green_triangle_collection src_ymf_the_green_triangle_1935_08_17 -->
+[^3]: *The Green Triangle*, 23 and 30 July 1932. The editor signed the first issue only as "H.M." <!-- src_ymf_the_green_triangle_1932_07_23 src_ymf_the_green_triangle_1932_07_30 -->
+[^4]: *The Green Triangle*, 30 July 1932. <!-- src_ymf_the_green_triangle_1932_07_30 -->
+[^5]: *The Green Triangle*, 6 August 1932; the joke returns on 17 August 1935. <!-- src_ymf_the_green_triangle_1932_08_06 src_ymf_the_green_triangle_1935_08_17 -->
 [^6]: *The Green Triangle*, 1 July 1939. <!-- src_ymf_the_green_triangle_1939_07_01 -->
-[^7]: *The Green Triangle*, 27 July and 17 August 1935. <!-- src_ia_green_triangle_collection src_ymf_the_green_triangle_1935_08_17 -->
+[^7]: *The Green Triangle*, 27 July and 17 August 1935. <!-- src_ymf_the_green_triangle_1935_07_27 src_ymf_the_green_triangle_1935_08_17 -->
 [^8]: *The Green Triangle*, "Marois Issue," 13 August 1936. <!-- src_ymf_the_green_triangle_1936_08_13 -->
 [^9]: *The Green Triangle*, 1 July 1939. <!-- src_ymf_the_green_triangle_1939_07_01 -->
 [^10]: "On the Air," *The Green Triangle*, 29 July 1938. <!-- src_green_triangle_1938 -->
@@ -142,7 +142,7 @@ And it is still in the marching cheer. "What's the matter with the Green Triangl
 [^19]: *The Green Triangle*, 22 August 1940. <!-- src_ymf_the_green_triangle_1940_08_22 -->
 [^20]: *Kamp Kanawana Director's Report 1975*. <!-- f_5815 src_ia_kanawana_report_1975 -->
 [^21]: *Kamp Kanawana Director's Report 1977*. <!-- f_5825 src_ia_kanawana_report_1977 -->
-[^22]: *Kamp Kanawana Director's Report 1979*. <!-- src_ia_kanawana_report_1979 -->
+[^22]: *Kamp Kanawana Director's Report*, 1978 and 1979. <!-- src_ia_kanawana_report_1978 src_ia_kanawana_report_1979 -->
 [^23]: *The Green Triangle*, September 1976. <!-- src_ymf_the_green_triangle_1976_09 -->
 [^24]: *The Green Triangle*, 15 November 1982. In the spring of 1978 an issue was promised to the staff as well. <!-- src_ymf_the_green_triangle_1982_11_15_eng src_ymf_ka_news_1978_04_28 -->
 [^25]: Matt Aronson, 24 September 2026: "The point of the triangle must always be down." The felt badge and the camp gate pictured here agree. A YMCA crest kept with the badge has Spirit, Mind and Body on its sides. <!-- src_oral_aronson_green_triangle_orientation -->

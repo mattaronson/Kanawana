@@ -14,6 +14,11 @@
 - **Volume numbers.** The paper numbers itself from 1932 up to 1936, and from 1894 in 1938 and after (volume 45 in 1938).
 - **When the revival began.** The older text said 1976. The director's reports count four issues in 1975, six in 1976, six in 1977, seven in 1978 and two in 1979.
 
+## Review, 2026-12-25
+
+- Quotations read against the cached issues; the scans are poor and spelling is tidied. Seven issues in 1978 added from the director's report. The joke ending of "The director's letter" was cut.
+- Buckland's award rests on f_0571 and f_1098; the magazine piece is not cached.
+
 ## Longer version
 
 The article as it stood before it was shortened, with every detail and citation.

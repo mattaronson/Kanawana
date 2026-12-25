@@ -9,7 +9,7 @@ After the Second World War [[site/camp-otoreke|Camp Otoreke]] was the biggest ca
 
 ## A thousand campers
 
-The first full count after the war comes from 1947: 475 young men, 482 young women and 49 married couples, or 1,055 people. The season ran from the first of June to the first of September, with about 160 in camp on an average day at the height of summer.[^1]
+In the summer of 1947 there were 475 young men, 482 young women and 49 married couples, 1,055 people in all. The season ran from the first of June to the first of September, with about 160 in camp on an average day at the height of summer.[^1]
 
 The camp knew how old it was. It called the summer of 1948 its 55th season and the summer of 1949 its 56th, which takes the count back to 1894. In 1949 it had 1,063 campers, three-quarters of them from Montreal and the rest from sixteen other places.[^2]
 
@@ -27,11 +27,11 @@ The farewell came in September 1961, on a Friday evening in Budge Hall at the Ce
 
 ## Weekends
 
-By then the camp was changing. The association had been watching its young people, and in 1959 it set down what it saw:[^8]
+By then the camp was changing. The association had been watching its young people, and in its reports for 1958 and 1959 it set down what it saw:[^8]
 
 > "There is a very real change in the holiday habits of our particular constituency of young people… they are travelling to far places for their vacations, but they are also supplementing their full summer vacation trips with regular weekend outings."
 
-"As the Laurentians become more and more a suburb of Montreal," it expected more guests for shorter stays. The camp became the "Otoreke Summer Lodge for Adults," partner to the [[site/otoreke-ski-lodge|ski lodge at Christieville]], and it hoped to fill the quiet middle of the week with conferences.
+"As the Laurentians become more and more a suburb of Montreal," it expected more guests for shorter stays. The camp became the "Otoreke Summer Lodge for Adults," partner to the [[site/otoreke-ski-lodge|ski lodge at Christieville]], and the association hoped to fill the quiet middle of the week with conferences.
 
 Colin McKay took over as director in May 1962. That summer 695 women and 812 men came, from May to September. The plan was to make the camp more comfortable "without decreasing its original rustic flavour."[^9]
 
@@ -41,13 +41,13 @@ The numbers did not hold. There were 1,052 campers in 1964.[^11] The report for 
 
 ## Conferences on the island
 
-Other people found the islands a good place to talk. The Canadian Council of Christians and Jews chose "YMCA Otoreke Lodge" for its second annual conference in June 1963.[^15] In September 1966 thirty-three university students bound for YMCA careers spent a week in training, and voted unanimously to add a tour of duty overseas.[^16]
+Other people found the islands a good place to talk. The Canadian Council of Christians and Jews held its second annual conference at "YMCA Otoreke Lodge" in 1963, and 130 English- and French-speaking Christians and Jews spent a weekend on "Cultural Pluralism in Canada."[^15] In September 1966 thirty-three university students bound for YMCA careers spent a week in training, and voted unanimously to add a tour of duty overseas.[^16]
 
 In Canada's centennial summer the national YMCA's calendar had a "So-Ed Youth Cultural Exchange" at Otoreke for the week of July 9 to 15.[^17] At the end of August a United Church board met at the camp, alongside the summer event of a group called Kairos, to talk about a "theology relevant to technology and automation."[^18]
 
 ## Two weeks in the country
 
-In July 1969, 170 French-speaking people from Petite-Bourgogne, or Little Burgundy, spent two weeks at Camp Otoreke.[^19] It is a working-class district southwest of downtown Montreal, and was then being torn up by urban renewal. The association's report said in English that most of the children "had never before had an out-of-town vacation." In French it said more: several of the parents and almost all of the children "n'avaient jamais vu la campagne," had never seen the countryside.[^20]
+In July 1969, 170 French-speaking people from Petite-Bourgogne, or Little Burgundy, spent two weeks at Camp Otoreke.[^19] It is a working-class district southwest of downtown Montreal, and was then being torn up by urban renewal. The association's report said in English that most of the children and many of the parents "had never before had an out-of-town vacation." In French it said more: several of the parents and almost all of the children "n'avaient jamais vu la campagne," had never seen the countryside.[^20]
 
 That year the YMCA also helped 25 inner-city families to organize out-of-town holidays "for themselves." In the Otoreke Project, as it came to be called, groups of citizens from the working-class districts planned and ran their own family programmes, at Otoreke and at Kanawana too.[^21] Within four years it involved over a thousand people, "practically all French-speaking," and it went on all year round.[^22]
 
@@ -79,14 +79,14 @@ What became of the islands is not certain either. On a blog that former campers 
 [^5]: YMCA of Montreal, annual report, 1956, p. 9. <!-- f_5188 src_ymf_sgw_ymca_annual_report_1956 -->
 [^6]: YMCA of Montreal, annual report, 1956, p. 9. Whether the land was ever used that way is not known. <!-- src_ymf_sgw_ymca_annual_report_1956 -->
 [^7]: "Mr. Mac," *The Georgian*, 3 October 1961. <!-- f_5374 src_ia_georgian_1961_10_03 -->
-[^8]: YMCA of Montreal, annual report, 1959. Conferences were an old habit at Otoreke: there had been seven in June and September 1949. <!-- f_5637 src_ymf_sgw_ymca_annual_report_1959 -->
+[^8]: YMCA of Montreal, annual reports, 1958 and 1959. The hope of midweek conferences is in the second. Conferences were an old habit at Otoreke: there had been seven in June and September 1949. <!-- f_5637 src_ymf_sgw_ymca_annual_report_1958 src_ymf_sgw_ymca_annual_report_1959 -->
 [^9]: YMCA of Montreal, annual report, 1962. <!-- f_5622 src_ymf_sgw_ymca_annual_report_1962 -->
 [^10]: YMCA of Montreal, annual report, 1962. <!-- src_ymf_sgw_ymca_annual_report_1962 -->
 [^11]: YMCA of Montreal, annual report for the 1964 season. <!-- src_ymf_sgw_ymca_annual_report_1964 -->
 [^12]: YMCA of Montreal, 114th annual report, 1965-66. <!-- f_5185 f_5186 src_ymf_sgw_ymca_annual_report_1965 -->
 [^13]: *The Postgrad*, Sir George Williams University, Summer 1966. <!-- f_5442 src_sgw_postgrad_1966_summer -->
 [^14]: YMCA of Montreal, annual report, 1967. <!-- src_cache_sgw_ymca_annual_report_1967 -->
-[^15]: Montreal YMCA news release, 14 June 1963, announcing the conference. <!-- src_ymf_news_release_1963_06_14_2 -->
+[^15]: Montreal YMCA news release, 14 June 1963, reporting on the conference. <!-- src_ymf_news_release_1963_06_14_2 -->
 [^16]: Montreal YMCA news release, 12 September 1966. <!-- f_6185 f_6186 src_ymf_news_release_1966_09_12 -->
 [^17]: "Note These Dates," *National Council Bulletin*, YMCA of Canada, 1967. So-Ed was the YMCA's Social-Educational programme. The calendar only announces the event. <!-- f_5246 src_ia_ymca_national_council_bulletin_40_02 src_ia_ymca_national_council_bulletin_40_03 -->
 [^18]: United Church of Canada, Board of Evangelism and Social Service, *Annual Report 1967*. The dates were August 29 to September 2. <!-- f_5199 src_ucc_evangelism_social_service_1967 -->
@@ -96,5 +96,5 @@ What became of the islands is not certain either. On a blog that former campers 
 [^22]: YMCA of Montreal, annual report for the year ended 31 May 1973. <!-- src_cache_sgw_ymca_annual_report_1972_1973 -->
 [^23]: YMCA of Montreal, annual report, 1976-1977. <!-- f_5187 src_ymf_sgw_ymca_annual_report_1976_1977 -->
 [^24]: YMCA of Montreal, "The Montreal Fact '75-'79." The review places the camp "in Ste-Agathe," the nearest town with a station. <!-- f_5436 src_ymf_1979_the_montreal_fact_75_79 -->
-[^25]: Quebec Anglophone Heritage Network, "The YMCA Camp of Saint-Adolphe d'Howard," qahn.org. <!-- src_qahn_howard -->
+[^25]: Quebec Anglophone Heritage Network, "The YMCA Camp of Saint-Adolphe d'Howard," qahn.org. The sale is mentioned with the network's photograph of the camp in 1944. <!-- f_1243 f_2207 src_qahn_howard src_qahn_otoreke_photo_1944 -->
 [^26]: "Camp Otoreke Blog," begun in 2005. The accounts are anonymous comments, and no other source confirms them. <!-- src_otoreke_blog_2005 -->
