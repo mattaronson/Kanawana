@@ -86,7 +86,7 @@ Some of these will be gone in a few summers. The Suez has lasted since at least 
 
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[site/kanawana-buildings|The Buildings of Kanawana]]
-- [[site/named-places-and-camp-vocabulary|Named Places and Camp Vocabulary]]
+- [[site/named-places-and-camp-vocabulary|Kanawana Words]]
 - [[site/council-ring|The Council Ring]]
 - [[site/the-lookout|The Lookout]]
 - [[site/lake-wilson|Lake Wilson]]

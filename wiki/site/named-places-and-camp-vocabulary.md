@@ -1,82 +1,89 @@
-# Named Places and Camp Vocabulary
+# Kanawana Words
 
-*Status: R3-verified | Sources: 9*
-*Last Updated: 2026-09-07 (the Panama, a second canal name, from the 1939 hike log)*
+*Status: draft | Sources: 13*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-A camp accumulates its own words. Buildings, tents, portages and programs acquire names that everyone on site understands and no outsider would recognise, and most of them are never written down anywhere but on the wall of a dining hall. The [[meta/plaque-audit|plaque audit]] of August 2026 read all 151 surviving boards and turned up a vocabulary this wiki did not hold — place-names with no entry in the site record, abbreviations used as though self-evident, and one word that took an operator's correction to read properly.^1
+After a week or two at Kanawana you can say something like "the C. de B.s did five days in PAP" and be understood. After a year away, you may have to explain it to your parents.
 
-This article collects them. Several are single attestations and are flagged as such.
+Every camp makes up its own words. Most of Kanawana's were never written down, except on the walls of the dining hall, where campers and staff have been hanging their painted plaques for generations. Here are some of the words, and what is known about where they came from. For a tour of the places on the camp map, see [[site/places-and-locations|Places and Names at Kanawana]]. The names of the sections, from Pioneers to Coureurs des Bois, are in [[traditions/section-names|Section Names at Kanawana]].
 
-## Places on the site, unrecorded
+## The Suez
 
-**The Sanctum** was the Senior Boys section cabin, in use from the mid-1990s until it was demolished in 2007.^5 A 2007 Senior Boys board is headed "Senior Boys SANCTUM 2KK7" with the roster lettered inside the strokes of the word, and beneath it, in yellow: **"May the Sanctum R.I.P."**^1 The boys were commemorating the demolition of their own cabin, in the season it came down, on the board that names them.
+The Suez is the narrow channel between Lake Kanawana and Lake Wilson, and the bridge across it is the Suez Bridge.[^1] The joke is an old one, and the camp may have brought it along when it moved. The YMCA's first camp, on Lake Saint-Joseph, had a Suez too. A picture of it was in the YMCA's magazine in June 1904, six years before anybody had heard of Lake Kanawana.[^2]
 
-It is also an architectural exception. This wiki records the Senior sections — Coureurs de Bois and Pathfinders — as housed in **prospector tents**, and the Junior sections in cabins; a Senior Boys *cabin* ran against that pattern for about a decade. The demolition falls inside the camp's documented [[history/modern-era|green shift]] of 2006–2012, though nothing states it was part of that program.
+There has been a good deal of bridge building. In 1923 a bridge over the Suez was "completed after much hard work."[^3] In 1987 the whole Senior Boys' section spent two sessions "razing and re-building the bridge across the Suez canal." The director's report reckoned that it took thousands of hours.[^4] There was some precedent for that. One of the tasks that [[traditions/knights-of-kanawana|the Knights of Kanawana]] set their candidates is to "contribute something of permanence to camp," such as a good part of a totem pole, "or a bridge."[^5]
 
-**The Suez Bridge** crosses the narrow channel joining Lake Kanawana and Lake Wilson.^5 A 1987 board reads "The Suez Bridge — Senior Boys '87" and carries nothing else, the paint worn to the grain.^1
+## The Panama
 
-The location matters, because that channel is already in this wiki from the other side: [[site/the-kanawana-site|the site article]] records the two lakes as "connected by a **dam** between Lake Kanawana and Lake Wilson that is ceremonially opened at the end of each season." The bridge, the dam and one of the camp's surviving seasonal rituals all sit at the same point on the property — and the 1998 five-kilometre swim, running Wilson Falls to Frogs Bog, passed through it. The name is a joke on the Suez Canal — **and not a one-off joke**. A camper's log of the Junior Camp hike of 18–19 July 1939, printed in the *Green Triangle*, brings the party home the back way: "As we took the trail **we had to cross the Panama**. This was accomplished by felling a tree crossing over it. Doug Stewart tested it, and fell in losing his compass."^9 A second crossing called **the Panama** makes this a naming habit rather than a single pun: the camp named its water passages after the world's two great canals. Where the Panama was is not established — the log places it between the falls near the haunted house and Farewell Rock, on the way back to camp, and it was narrow enough that a felled tree bridged it and shallow enough to leave a man wet to the knees. The Suez is also in the paper two years earlier, as one of the things the 1936 season was remembered for: "paddling through the Suez at sunset."^9
+If you have a Suez you need a Panama. Kanawana's is the little stream that runs from Round Lake down to Lake Wilson. In July 1939 a party of Juniors came to it at the end of a two-day hike, on their way home from the falls. One of the campers, Ernie Latter, wrote the log:[^6]
 
-The Knights of Kanawana charter's fifth challenge asks a candidate to "contribute something of permanence to camp — a substantial part of a totem pole, **or a bridge**," so camper-built bridges were an expected thing here.^2 **And the campers did build this one.** The 1987 Director's Report records that "the entire senior boys section spent the second and third session rotating their time in razing and re-building the bridge across the Suez canal. Thousands of man hours were used in re-constructing the bridge."^8 The 1987 board reading "The Suez Bridge — Senior Boys '87" is therefore the roster of the section that rebuilt it. See [[traditions/knights-of-kanawana|The Order of the Knights of Kanawana]].
+> "As we took the trail we had to cross the Panama. This was accomplished by felling a tree crossing over it. Doug Stewart tested it, and fell in losing his compass. Everybody was wet up to the knees, and it was very muddy."
 
-**Frogs Bog.** The 1998 five-kilometre swim board maps its route as "Wilson Falls to Frogs Bog," glossing the two ends as Lake Wilson and Lake Kanawana.^1 The swim ran between the camp's two lakes; Frogs Bog is the camp's name for a feature at the Lake Kanawana end.
+Doug Stewart was one of the two leaders.
 
-**Trip destinations named on the boards** — useful because they establish where Kanawana actually paddled in given years: Lac des Sept Frères, Lac Montjoie, Lac Bruchési and Lac Saint-Denis (the mapped 1982 route); Taureau Reservoir (1973); La Vérendrye, which the boards abbreviate to **LAV**; **Papineau-Labelle**, abbreviated **PAP** and appearing as "PAP-5" for a five-day trip; the Rivière Rouge (2007); the Missinaibi (2008); and the Ashuapmushuan, north-west of Lac Saint-Jean, the furthest destination named anywhere in the collection.^1
+## The Sanctum
 
-## Abbreviations the boards use without explaining
+![Senior Boys' Sanctum plaque, 2007](../../assets/images/plaques/senior-boys-staff-2007.jpg)
+*The Senior Boys' staff of 2007, inside the letters of their cabin's name. Copyright All rights reserved by Kanawana.*
 
-The 1998 swim board tags each swimmer with a section code — **SB, JG, B, SGC** — running down its right edge, and the codes recur elsewhere.^1 Read against boards that spell their sections out, they resolve as **Senior Boys**, **Junior Girls**, **Bella** (a Senior Girls tent) and **Senior Girls Cabin**, the last confirmed by a 2007 board that prints "SGC" beside a roster it also labels Senior Girls. **JBC** is Junior Boys' Camp. **C. de B.** is Coureurs de Bois. **S.D.** is Section Director. These matter because a board carrying only codes can now be read.
+A sanctum is a private place where nobody may bother you. From the mid-1990s Kanawana's was the cabin of the Senior Boys' section, and in 2007 it was torn down.[^7] The staff painted a plaque that summer with their names inside the big yellow letters, and a line in the corner: "May the Sanctum R.I.P."
 
-## "Wolf" — a correction
+The word is older than that. The camp map of 1962 has a cabin called the "Sanctam," in the artist's spelling. And it has not rested in peace for long, because there is a Sanctum on the map of 2025.[^8]
 
-Two 2009 trip boards credit a **"WOLF"** on its own line beneath Counsellor and Tripper: Phil Simon on the Yak Trip, Jeff Ware on Talahassee.^1 The plaque audit recorded this as a third staff role — a job title unknown to this project.
+## PAP and LAV
 
-**That reading was wrong, though not in the way first recorded here.** Wolf is a **rank** — of the same kind as CIT or LIT, and like those it names both a program and a person's standing within it.^3 ^4 The Rangers leadership program was revived in 2001, renamed Wolf later in the decade, and lapsed again; a Wolf credited on a trip board is someone holding that rank, attached to that trip, exactly as the same audit had already transcribed "L.I.T. Daphne Pungartnik" on a 2007 board and "Lit Amy D." on another.
+Trips have a shorthand of their own. **LAV** is La Vérendrye, the great wildlife reserve in the north. **PAP** is Papineau-Labelle, which is closer to home. "Seven Days in LAV," says one plaque. A tent called Pink Flamingo went on a "PAP-5" in 2007, which was five days in Papineau-Labelle.[^9] There does not seem to be a short form for the Ashuapmushuan, the river north-west of Lac Saint-Jean that is the farthest place named on any of the plaques. [[traditions/canoe-trips|Canoe Trips at Kanawana]] follows the trips themselves.
 
-So a Wolf credit *is* a designation attached to a person — an earlier version of this section said Wolf was "a program, not a post," which drew the distinction far too sharply, since CIT and LIT are plainly both. What the evidence does not support is the original audit reading: that Wolf was a **staff** post, a job alongside Counsellor and Tripper. It sits with the trainee ranks, not the paid ones.
+## Letters and numbers
 
-The pattern went unnoticed at first because the word was unfamiliar and "Counsellor / Tripper / Wolf" read as a list of jobs. The evidence for the better reading was sitting in the audit's own records.
+A plaque is small, and there are a lot of names to fit on it. When five swimmers crossed both lakes in August 1998, in [[traditions/swimming-at-kanawana|a five-kilometre swim]] from Wilson Falls to a place called Frogs Bog, their sections went on the board as **SB**, **JG** and **SGC**. Those are the Senior Boys, the Junior Girls and the Senior Girls.[^10] **C. de B.** is the Coureurs des Bois, and **S.D.** is the section director.
 
-The consequence is small but worth stating: one person, Jeff Ware, had been counted among the documented junior-to-staff progressions in [[people/multi-year-index|the multi-year index]] solely on the strength of this misreading. That removed one row from the progression count, which stood at 45 before the correction and 44 after; later fixes to the index itself have since taken it to 69. See [[traditions/section-names|Section Names]] for the full Rangers lineage.
+Even the year gets the treatment. The camp's two Ks go in the middle of it, so that 2007 comes out as 2KK7 and 2010 as 20KK10.
 
-## International campers and staff, documented
+## Wolf
 
-The camp describes itself today as actively recruiting international campers, with airport transfer services offered, but the historical evidence for this has been thin.^6 Three plaques supply some:
+Two trip plaques from 2009 have a line for the counsellor, a line for the tripper, and then a line for the "Wolf."
 
-- The **Pathfinder Section** paddle carries, beside its roster, a column of **origins**: Australia, England, Holland, Cape Breton, France, Virginia. The names themselves are abraded past reading; the origins are perfectly legible.^1 **It is almost certainly from 1964.** The camp's annual report for that year says that "in one section alone six different countries were represented on the staff, one from Holland, one from Poland, three from England, one from France, one from Australia and of course from Canada," and separately that staff came "from as far east in Canada as Cape Breton Island to Toronto in the west and as far south as Virginia in the United States." Five of the paddle's six origins are in the first sentence and the remaining two Canadian and American ones in the second. Stanley Wasilewski was Pathfinder section director in 1964, his fifth year in the post.^7
-- A 2009 Talahassee board calls itself, in so many words, the **"International Tent,"** and its roster — de Roquefeuil, Naudin, Gagné, Casado, Gloor, Fabre — is French, Spanish and German.^1
-- The Basin boards of 2007–08 carry a Spanish-speaking contingent (Lorena Sanchez, Yaisa Lopez, Maria and Sofia Pardo, the tent name "Burbujas"), and the 2008 Adventurer Boys board is signed with nationality nicknames — "Russia," "Viva Italia!", "Yankee."^1
+It sounds like a job, and it was closer to a rank, like CIT or LIT. The Rangers, Kanawana's old leadership program for teenagers, had been brought back in 2001, and later in the decade it was renamed Wolf. A Wolf was one of its members, out on a trip to learn how to lead one.[^11] The name lasted only a few summers. The CITs and LITs have a longer history, in [[traditions/cit-lit-program|Counsellors in Training]].
 
-None of this dates the practice, and the Pathfinder paddle carries no year at all despite its filename. But it establishes that international presence at Kanawana is older and better attested than the current program pages alone would suggest.
+## The International Tent
 
-## Open Questions
+One of those plaques, from a tent named Talahassee, has two small words painted down in the corner: "International Tent."[^12] Kanawana has campers from many countries today, and it has had visitors from far away for longer than most people know.
 
-1. [Nice-to-have, answered 2026-08-28] ~~What was the Sanctum?~~ The Senior Boys section cabin, mid-1990s to its demolition in 2007.^5 What remains open is *why* it was demolished, and whether the green shift was the reason.
-2. [Nice-to-have, answered 2026-08-28] ~~Where was the Suez Bridge?~~ Over the channel between the two lakes.^5 Campers built it — or at least rebuilt it — in 1987.^8 Whether it still stands is still open, as is what stood there before 1987.
-3. [Nice-to-have, largely answered 2026-09-03] ~~The Pathfinder paddle's six origins are undated.~~ 1964, on the match with that season's annual report.^7 The narrower question stands: was there a formal exchange arrangement? The report describes three English university students arriving "on a student chartered plane" for nine weeks, which sounds like an organised scheme rather than six unconnected hires, but does not name one.
-4. [Nice-to-have] Are there other section codes in use on the boards beyond SB, JG, B and SGC?
+![The Pathfinder Section paddle](../../assets/images/plaques/pathfinder-section1984.jpg)
+*The Pathfinder Section's paddle, below, hanging in the dining hall under one from 2008. Copyright All rights reserved by Kanawana.*
+
+An old paddle from the Pathfinder section has the names of the staff, worn almost away, and beside them a column of places: Australia, England, Holland, Cape Breton, France, Virginia. There is no date on it. But the camp's report for 1964 says that in one section alone the staff came from six countries, and it mentions every one of those places.[^13] Three were English students who flew over on a chartered plane, worked for nine weeks at camp, and then went off to see the rest of the continent.
+
+They would have had to learn what the Suez was, like everybody else.
 
 ## Related Articles
 
-- [[site/the-kanawana-site|The Kanawana Site]]
-- [[traditions/section-names|Section Names]]
+- [[site/places-and-locations|Places and Names at Kanawana]]
+- [[traditions/section-names|Section Names at Kanawana]]
+- [[traditions/plaque-culture|What the Plaques Say]]
+- [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[traditions/knights-of-kanawana|The Order of the Knights of Kanawana]]
-- [[meta/plaque-audit|The Plaque Audit]]
+- [[site/the-kanawana-site|The Kanawana Site]]
+- [[site/lake-wilson|Lake Wilson]]
+- [[site/kanawana-buildings|The Buildings of Kanawana]]
+- [[traditions/motto-and-spelling|Non Nobis Solum and the K in Kamp]]
 
 ## Sources
 
-1. Kanawana Flickr "Plaque" album, all 151 images transcribed in the p_291 audit [src_flickr_kanawana_plaque_album]. See [f_2345], and the per-image records in `kb/plaque-audit/audit.jsonl`.
-2. Photograph of the Knights of Kanawana charter [src_photo_knights_charter_challenges].
-3. Oral history, Matt Aronson, 28 August 2026: the program lineage [src_oral_aronson_rangers_wolf_lineage]. See [f_2343], [f_2344].
-4. Oral history, Matt Aronson, 28 August 2026: Wolf as a rank comparable to CIT or LIT [src_oral_aronson_wolf_rank]. Recorded at secondary reliability — the operator hedges it ("I think"). See [f_2345].
-5. Oral history, Matt Aronson, 28 August 2026: the Sanctum, the Suez Bridge and Raku [src_oral_aronson_sanctum_suez_raku]. See [f_2351], [f_2352], [f_2353].
-6. Leonowicz, Ursula. "Rewilding childhood: How one summer camp is tackling nature-deficit disorder among Montreal youth." Postmedia Content Works (on behalf of YMCAs of Québec), 4 March 2026 [src_postmedia_nature_deficit_2026], as summarised in [[traditions/programs-activities|Programs and Activities]].
-7. *Kamp Kanawana Annual Report 1964*, YMCA of Montreal [src_ia_kanawana_report_1964], "Staff" section. See [f_2388], [f_2385].
-8. *Kamp Kanawana Director's Report 1987*, Jay Netherwood [src_ia_kanawana_report_1987], "Special Projects — Suez Bridge". See [f_2454].
-9. *The Green Triangle*, **22 July 1939** [src_ymf_the_green_triangle_1939_07_22] — Ernie Latter's log of the Junior Camp hike of 18–19 July 1939, and **30 March 1937** [src_ymf_the_green_triangle_1937_03_30]. Cached under `sources/cache/ymca-montreal-fonds/`; read word for word 2026-09-07. See [f_5590], [f_5598].
-
-## Research Notes
-
-<!-- p_296. Every place-name and code here comes from a photograph this project has held for years; nothing was researched outward. The "Wolf" section is kept as a correction rather than quietly rewritten because the mistake is instructive: an unfamiliar word in a list of familiar job titles read as another job title, when two boards already transcribed in the same audit showed programme names being credited the same way. -->
+[^1]: Oral history, Matt Aronson, 28 August 2026. <!-- f_2352 src_oral_aronson_sanctum_suez_raku -->
+[^2]: *Men of Montreal*, June 1904. The camp on Lake Saint-Joseph went on using the name, and its song of 1941 has a line about "Suez too, so clear and cool." No record says that Kanawana took the name from there. <!-- src_ymf_sgw_ymca_annual_report_1904_men_of_montreal src_ymf_1941_camp_otoreke_songs -->
+[^3]: *The Gas Bag*, Re-union Number, 1923; YMCA of Montreal, annual report, 1924. <!-- src_gas_bag_1923 src_ymf_sgw_ymca_annual_report_1924 -->
+[^4]: *Kamp Kanawana Director's Report*, 1987. <!-- f_2454 src_ia_kanawana_report_1987 -->
+[^5]: Charter of the Knights of Kanawana. <!-- src_photo_knights_charter_challenges -->
+[^6]: *The Green Triangle*, 22 July 1939. The Panama is marked on the camp maps of 1928 and 1962. <!-- f_5598 src_ymf_the_green_triangle_1939_07_22 src_mcmorris_thesis -->
+[^7]: Oral history, Matt Aronson, 28 August 2026. <!-- f_2351 src_oral_aronson_sanctum_suez_raku -->
+[^8]: Map of Kamp Kanawana, 1962, reproduced in Grace McMorris, *An Experience That Lasts a Lifetime*, MA thesis, Concordia University, 2023; camp map in the *Camp YMCA Kanawana Preparation Guide*, Summer 2025. Whether the cabin of 1962 was the one torn down in 2007 is not known. <!-- f_1812 f_1801 src_mcmorris_thesis src_kk_prep_guide_2025 -->
+[^9]: Plaques in the Kanawana dining hall, "Seven Days in LAV" (undated) and "Pink Flam Trip '07." <!-- src_flickr_kanawana_plaque_album -->
+[^10]: "5 Km Swim" plaque, 1998, read beside others that spell the names out. The last C may stand for Cabin, or for Counsellor. <!-- src_flickr_kanawana_plaque_album -->
+[^11]: Oral history, Matt Aronson, 28 August 2026. <!-- f_2343 src_oral_aronson_rangers_wolf_lineage src_oral_aronson_wolf_rank -->
+[^12]: Talahassee plaque, second session of 2009. <!-- src_flickr_kanawana_plaque_album -->
+[^13]: *Kamp Kanawana Annual Report*, 1964. It adds Poland to the list for that section, and gives Cape Breton and Virginia as homes of the staff in general. The section's director, Stan Wasilewski, is one of the names still legible on the paddle. <!-- f_2388 f_2385 src_ia_kanawana_report_1964 -->
