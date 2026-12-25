@@ -103,3 +103,7 @@ He asked twice for the riding program to end. The 1970 report said to cancel it 
 #### Research Notes
 
 <!-- VERIFY pass 2026-12-23 (p_287): 56 claims checked; both organization charts and the 1971 recommendations read from page images. "James Turner" on the Westmount branch board, 1994 to 1996, is not tied to this man by any source and is left out. -->
+
+## Review, 2026-12-25
+
+- Both reports read against the article. No factual errors found. The ending now uses the 1993 *Lookout*, which was looking for him, in place of 'is not known'.

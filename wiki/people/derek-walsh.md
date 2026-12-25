@@ -94,7 +94,7 @@ He had one more turn at Kanawana. In 1989, ten years after he resigned, the YMCA
 [^10]: *Kamp Kanawana Director's Report 1977*. <!-- src_ia_kanawana_report_1977 -->
 [^11]: *Kamp Kanawana Director's Report 1977*. The food was rated 6% "Excellent" in 1976 and 32.66% in 1977. <!-- src_ia_kanawana_report_1977 -->
 [^12]: *Kamp Kanawana Director's Report 1977*. It gives 66%, and an average age of 20.7. <!-- f_5819 src_ia_kanawana_report_1977 -->
-[^13]: *Ka-News*, 1 December 1977.
+[^13]: *Ka-News*, 1 December 1977. <!-- src_ymf_ka_news_1977_12_01 -->
 [^14]: *Ka-News '78*, 28 April 1978. <!-- src_ymf_ka_news_1978_04_28 -->
 [^15]: *Kamp Kanawana Director's Report 1978*. <!-- src_ia_kanawana_report_1978 -->
 [^16]: "Special Ka-News," 5 February 1979. <!-- f_5219 src_ymf_ka_news_1979_02_05 -->
@@ -107,4 +107,4 @@ He had one more turn at Kanawana. In 1989, ten years after he resigned, the YMCA
 [^23]: Derek Walsh, "Magazine Task Force," *Canadian Camping*, Summer 1982, p. 11. <!-- src_ia_canadian_camping_collection -->
 [^24]: *Canadian Camping*, Spring 1983. <!-- src_ia_canadian_camping_collection -->
 [^25]: YMCA of Montreal, annual report for 1989. <!-- f_5777 src_ymf_annual_report_1989_202301 -->
-[^26]: Announcement of the 120th anniversary reunion of Camp YMCA Kanawana, 5 September 2014.
+[^26]: Announcement of the 120th anniversary reunion of Camp YMCA Kanawana, 5 September 2014. <!-- f_6246 src_ymca_120th -->

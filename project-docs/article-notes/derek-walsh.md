@@ -195,3 +195,7 @@ The camp's pre-season staff bulletin of **28 April 1978** is the only document i
      assessing whether it could publish a magazine -- and it shows none of it next to the
      camp's name, which is why a name-based search over the same 164 issues found the
      obituaries and biographies and missed this entirely. See f_2474. -->
+
+## Review, 2026-12-25
+
+- Checked against the reports of 1973, 1974, 1977 and 1978, *Ka-News*, *Canadian Camping* and the 1989 annual report. No factual errors found. Ids added to two notes.

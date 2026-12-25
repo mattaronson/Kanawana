@@ -1153,7 +1153,8 @@
         "f_5678",
         "f_5679",
         "f_5685",
-        "f_5761"
+        "f_5761",
+        "f_0830"
       ],
       "sources_cited": [
         "src_cache_sgw_ymca_annual_report_1967",
@@ -1165,6 +1166,7 @@
         "src_ia_kanawana_report_1970",
         "src_newspapers_gazette_1974",
         "src_ymcaq_kanawana_programs_2026",
+        "src_ymcaq_kanawana_session_pages_2026",
         "src_ymf_1965_the_chestnut",
         "src_ymf_ka_news_1978_04_28",
         "src_ymf_news_release_1969_05_13_202501",
@@ -1176,18 +1178,21 @@
         "history/centennial-1967",
         "history/girls-at-a-boys-camp",
         "history/timeline-overview",
+        "history/who-came-to-camp",
         "people/a-ross-seaman",
+        "people/james-h-turner",
         "people/julien-tasse",
         "people/kate-taylor",
         "people/notable-alumni/stuart-mclean",
         "site/les-voyageurs-de-la-verendrye",
         "traditions/canoe-trips",
+        "traditions/horses-and-farm-animals",
         "traditions/lv-games",
         "traditions/programs-activities",
         "traditions/section-names"
       ],
       "file_id": "1KW2yhoZ-wr_71sTPbLJ3v81KW4ZEJ_p-",
-      "word_count": 2091,
+      "word_count": 2099,
       "notes": "E1 REVIEW (2026-02-19): Fixed source header (src_ymca_facts→src_kanawana_facts), added Spectrum URL for McMorris thesis, added IA URLs for Facts sheet and Gas Bag. All claims cited, dates consistent, names cross-checked, tone encyclopedic. Advanced R3-verified → E1-reviewed. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, moved the c_001 editorial-resolution narrative into a new Research Notes > Revision History section, folded the orphaned 'R3 Verification Notes' H2 into Research Notes. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -2775,28 +2780,40 @@
         "f_1902",
         "f_1981",
         "f_1426",
-        "f_5102"
+        "f_5102",
+        "f_0693",
+        "f_0694",
+        "f_0695",
+        "f_1424",
+        "f_1425",
+        "f_3343",
+        "f_3454"
       ],
       "sources_cited": [
+        "src_cca_history",
+        "src_concordia_fonds",
         "src_ia_canadian_camping_collection",
         "src_ia_canadian_camping_magazine",
+        "src_mcmorris_thesis",
         "src_seaman_letter_parents_1967",
+        "src_trent_oca_fonds",
         "src_ymf_news_release_1967_07_28_202412"
       ],
       "open_questions": 5,
       "cross_links": [
         "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/mary-edgar",
+        "connections/institutional-lineage/no-trace-camping",
         "connections/institutional-lineage/voyageur-canoe-pageant",
         "history/between-centennials",
         "history/coeducation-gender",
         "history/timeline-overview",
         "people/a-ross-seaman",
         "people/notable-alumni/rob-braide",
-        "traditions/canoe-trips",
-        "traditions/environmental-history"
+        "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 1547,
+      "word_count": 1611,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed the old-style HTML-comment header, replaced with the standardized two-line header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6127,13 +6144,15 @@
         "f_5457",
         "f_5544",
         "f_5548",
-        "f_6257"
+        "f_6257",
+        "f_6256"
       ],
       "sources_cited": [
         "src_camp_perrot_1959_fresh_look",
         "src_concordia_magazine_1988_01",
         "src_concordia_thursday_report_1990_11_15",
         "src_concordia_thursday_report_2001_04_12",
+        "src_dawson_seaman_scholarship",
         "src_directory_canadian_welfare_services_1974",
         "src_ia_camp_perrot_collection",
         "src_ia_canadian_camping_1967_06",
@@ -6142,6 +6161,7 @@
         "src_sgw_yearbook_1943",
         "src_ymf_1965_the_chestnut",
         "src_ymf_news_release_1969_11_28",
+        "src_ymf_news_release_1970_09_25",
         "src_ymf_the_green_triangle_1940_07_21",
         "src_ymf_the_green_triangle_1940_07_29"
       ],
@@ -6152,13 +6172,16 @@
         "people/directors-index",
         "people/hedley-dimock",
         "people/murray-shantz",
+        "people/norrey-owens",
         "people/ross-seaman-fund",
         "site/camp-perrot",
+        "site/camp-perrot-later-years",
+        "site/les-voyageurs-de-la-verendrye",
         "traditions/canoe-trips",
         "traditions/order-of-owens"
       ],
       "file_id": null,
-      "word_count": 1471,
+      "word_count": 1484,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -11522,11 +11545,12 @@
         "people/derek-walsh",
         "people/directors-index",
         "people/notable-alumni/stuart-mclean",
+        "people/staff-of-1977",
         "site/camp-becsies",
         "site/les-voyageurs-de-la-verendrye"
       ],
       "file_id": null,
-      "word_count": 1526,
+      "word_count": 1527,
       "notes": "2026-07-11: Workstream C4 spawn (3 of 4). Connective-narrative synthesis, no new research conducted. | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit. | 2026-08-14 p_225 research: deep web research resolved three long-standing questions against PRIMARY sources (YMCA of Montreal news release 1970 + annual reports 1977-79 on Internet Archive; Camp Pascobac's own history page; broadcasting-history.ca).",
       "tags": {
         "era": [
@@ -12562,7 +12586,7 @@
         "traditions/values-for-living"
       ],
       "file_id": null,
-      "word_count": 953,
+      "word_count": 961,
       "notes": "Verified claim by claim 2026-12-23 (p_287)."
     },
     {
@@ -12635,7 +12659,7 @@
         "traditions/lv-games"
       ],
       "file_id": null,
-      "word_count": 1105,
+      "word_count": 1098,
       "notes": "Verified claim by claim 2026-12-23 (p_287)."
     },
     {
@@ -12689,6 +12713,7 @@
         "src_cache_sgw_ymca_annual_report_1972_1973",
         "src_ia_kanawana_report_1970",
         "src_ia_kanawana_report_1971",
+        "src_ia_the_lookout_1993",
         "src_ymf_news_release_1969_11_28",
         "src_ymf_news_release_1970_09_25",
         "src_ymf_newsletter_1968_11_28",
@@ -12714,7 +12739,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 1247,
+      "word_count": 1270,
       "notes": "Verified claim by claim 2026-12-23 (p_287)."
     },
     {
@@ -12805,7 +12830,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 1505,
+      "word_count": 1512,
       "notes": "Verified claim by claim 2026-12-23 (p_287)."
     },
     {
@@ -13609,7 +13634,8 @@
         "f_5220",
         "f_5777",
         "f_5819",
-        "f_5825"
+        "f_5825",
+        "f_6246"
       ],
       "sources_cited": [
         "src_ia_canadian_camping_collection",
@@ -13617,7 +13643,9 @@
         "src_ia_kanawana_report_1974",
         "src_ia_kanawana_report_1977",
         "src_ia_kanawana_report_1978",
+        "src_ymca_120th",
         "src_ymf_annual_report_1989_202301",
+        "src_ymf_ka_news_1977_12_01",
         "src_ymf_ka_news_1978_04_28",
         "src_ymf_ka_news_1979_02_05",
         "src_ymf_ka_news_1979_05"
@@ -13643,7 +13671,7 @@
         "traditions/wilderness-camp-1973"
       ],
       "file_id": null,
-      "word_count": 1775
+      "word_count": 1782
     },
     {
       "article_id": "oldest-camp-question",
@@ -14854,10 +14882,11 @@
         "history/between-centennials",
         "site/the-kanawana-site",
         "traditions/french-language-camping",
+        "traditions/groups-at-kanawana",
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 1238,
+      "word_count": 1229,
       "tags": [
         "spinout"
       ],
@@ -17471,7 +17500,7 @@
         "traditions/cit-lit-program"
       ],
       "file_id": null,
-      "word_count": 1123,
+      "word_count": 1125,
       "tags": [
         "people"
       ],

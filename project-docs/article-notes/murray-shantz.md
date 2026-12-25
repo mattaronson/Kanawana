@@ -83,3 +83,10 @@ Other sources:
 #### Research Notes
 
 <!-- VERIFY pass 2026-12-23 (p_287): 38 claims checked, every passage naming him read from the page image except the Year Book lines. Until that day this article quoted the 1943 report as saying the four men "complete their Training Fellowships". The report does not say that. -->
+
+## Review, 2026-12-25
+
+- Cut the claim that the Student Christian Movement was new in 1942: not in the captions held [f_6258].
+- 'In 1955 the YMCA set out to decide...' changed: traditions/values-for-living has the examination beginning in 1953 and taking five years.
+- The 1993 list in *The Lookout* is a list of thanks to alumni, not of 'old friends'. Reworded, and the note says that only the name is given.
+- Removed the invented colour about his looking at the question and the war.

@@ -5,13 +5,13 @@
 
 ## Overview
 
-In the spring of 1943 the graduating students of Sir George Williams College were asked by their yearbook what they planned to do next. Murray Shantz had played basketball for the college and run its Student Christian Movement. He looked at the question, and at the war, and answered: "Rather inclined to think that the government will help me to decide this."[^1] He ended up working for the YMCA. By the middle of the 1950s he was director of Kanawana, and in the summer of 1957 he filled the place, with 558 boys.
+In the spring of 1943 the graduating students of Sir George Williams College were asked by their yearbook what they planned to do next. Murray Shantz had played basketball for the college and run its Student Christian Movement. The war was on, and he answered: "Rather inclined to think that the government will help me to decide this."[^1] He ended up working for the YMCA. By the middle of the 1950s he was director of Kanawana, and in the summer of 1957 he filled the place, with 558 boys.
 
 ## A Fellowship man
 
 Shantz came to Montreal from the collegiate in St. Catharines, Ontario.[^1] He was one of the students whom the Montreal YMCA helped through college because they meant to make the Y their career. They worked for the association while they studied. He finished his B.A. in 1943 along with George Barker, Gordon Patrick and Lloyd Welton.[^2] [[connections/institutional-lineage/sgw-concordia-connection|The Sir George Williams Connection]] tells about that lively group.
 
-He played for the Georgians, the college basketball team, and he is in the top row of their photograph of 1942, when they were intermediate champions of the province. The same yearbook has him with the executive of the Student Christian Movement, which was new at the college that year. By 1943 he was its president.[^3] Asked for his outside interests, he wrote only "Looking after ....", and left the reader to guess.
+He played for the Georgians, the college basketball team, and he is in the top row of their photograph of 1942, when they were intermediate champions of the province. The same yearbook has him with the executive of the Student Christian Movement. By 1943 he was its president.[^3] Asked for his outside interests, he wrote only "Looking after ....", and left the reader to guess.
 
 ## From Cornwall to Kanawana
 
@@ -24,11 +24,11 @@ The first paper to give Shantz his camp title is the printed agenda for the YMCA
 
 ## "Values for Living"
 
-In 1955 the Montreal YMCA set out to decide what all its activity was for. It drew up a list of "[[traditions/values-for-living|Values for Living]]," from physical health to "Spiritual Vitality," and in 1956 Kanawana tried to build its summer around them. "All program was evaluated in terms of its effectiveness in assisting the camper grow toward these goals," said the annual report. The staff paid close attention to "the causes of each individual boy's behaviour."[^8]
+In the middle of the 1950s the Montreal YMCA was working out what all its activity was for. It drew up a list of "[[traditions/values-for-living|Values for Living]]," from physical health to "Spiritual Vitality," and in 1956 Kanawana tried to build its summer around them. "All program was evaluated in terms of its effectiveness in assisting the camper grow toward these goals," said the annual report. The staff paid close attention to "the causes of each individual boy's behaviour."[^8]
 
 It was a summer of canoes, too. The camp was full, with 523 boys who stayed on average a little more than three weeks. Older boys were going farther afield, with three canoe trips a week driven out to where the long chains of lakes began. The trippers were looking for "an older boy's rendezvous away from the regular Camp site."[^8] [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]], a camp for teenagers in the far bush, began three years later.
 
-In 1957 there were more boys still. "Kanawana was filled to capacity with 558 different boys staying an average of three weeks each."[^9]
+In 1957 there were more boys still: "Kanawana was filled to capacity with 558 different boys staying an average of three weeks each."[^9]
 
 Shantz was also on the committee that watched over [[site/camp-perrot|Camp Perrot]], the Y's smaller camp on Île Perrot. He served there in 1958 with Hedley Dimock, George Clouston, Dr. Preston Robb and [[people/norrey-owens|O. N. H. Owens]].[^10]
 
@@ -36,7 +36,7 @@ Shantz was also on the committee that watched over [[site/camp-perrot|Camp Perro
 
 In 1959 Shantz left Montreal to join the staff of the YMCA's National Council in Toronto, and [[people/a-ross-seaman|A. Ross Seaman]] followed him as director of Kanawana.[^11] He came back at least once on business, in 1962.[^12]
 
-The camp did not forget him. When its alumni made a list of old friends for their newsletter in 1993, he was on it, as "Murry Shantz."[^13]
+In 1993 the camp's new alumni newsletter printed its thanks to several dozen people who had joined or helped. Among them, thirty-five years after his last summer, was "Murry Shantz."[^13]
 
 ## Related Articles
 
@@ -63,4 +63,4 @@ The camp did not forget him. When its alumni made a list of old friends for thei
 [^10]: *Camp Perrot Annual Report 1958*. <!-- src_ymf_1958_camp_perrot_annual_report -->
 [^11]: YMCA of Montreal, annual report for 1959, which prints his name as "Murray G. Shantz." The *YMCA Year Book* for 1959 has him in Toronto. <!-- src_ymf_sgw_ymca_annual_report_1959 src_umedia_ymca_yearbook_series -->
 [^12]: YMCA of Montreal, annual report for 1962. <!-- src_ymf_sgw_ymca_annual_report_1962 -->
-[^13]: *The Lookout*, autumn 1993. <!-- src_ia_the_lookout_1993 -->
+[^13]: *The Lookout*, autumn 1993. The list gives only the name, and it is very likely the same man. <!-- src_ia_the_lookout_1993 -->

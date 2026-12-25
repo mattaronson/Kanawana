@@ -5,9 +5,9 @@
 
 ## Overview
 
-It takes a lot of people to run a summer camp. For most years only a few of their names survive. The summer of 1977 is an exception, because the director, [[people/derek-walsh|Derek Walsh]], ended the season by printing the name and job of every person on staff. There were 67 of them.
+It takes a lot of people to run a summer camp. For many years only a few of their names survive. The summer of 1977 is an exception, because the director, [[people/derek-walsh|Derek Walsh]], ended the season by printing the name and job of every person on staff. There were 67 of them.
 
-It was the last summer of the camp as everyone had known it. "The bulldozers have started work for the new year round site," Walsh wrote, and by the next year Kanawana would be running from two sites. The director admitted that the account "may seem overly optimistic," and called it "a report on a super summer."[^1]
+It was the last summer of the camp as everyone had known it. "The bulldozers have started work for the new year round site," Walsh wrote, and the plan was for Kanawana to run from two sites the next summer. The director admitted that the account "may seem overly optimistic," and called it "a report on a super summer."[^1]
 
 ## Campers grown up
 

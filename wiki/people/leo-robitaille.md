@@ -11,7 +11,7 @@ There were days in the summer of 1973 when almost all of Kanawana's sailboats we
 
 ## The way to camp
 
-Robitaille came to camping from the YMCA's city buildings. In 1967-68 the job was Manager of the Services Department, and in November 1968 the Y chose Robitaille to represent it in its work with the Montreal police.[^2] Next came the residence on Stanley Street, which sent Robitaille to other cities to see how their YMCA hotels were run, and in 1970-71 the Verdun-LaSalle Branch.[^3]
+Robitaille came to camping from the YMCA's city buildings. The first post on record is Manager of the Services Department, in 1967-68. In November 1968 Robitaille was one of two people named to speak for the Y with the Montreal police.[^2] After that came the downtown residence on Stanley Street, and a tour of other cities to see how their YMCA hotels were run. In 1970-71 it was the Verdun-LaSalle Branch.[^3]
 
 In June 1971 a Leo Robitaille, very likely the same one, was at the Canadian Camping Association's canoe school in Gracefield, Quebec, and passed as an instructor.[^4] By 1972-73 Robitaille was head of the Y's whole Camping and Outdoor Education Branch.[^5] Who directed Kanawana itself in the summer of 1972 is not certain.[^6]
 
@@ -38,9 +38,9 @@ Mrs. Olga Hall, in the city office, was thanked for "cheerful optimism and conti
 
 The warmest words were for [[people/derek-walsh|Derek Walsh]], who had been a camper long before, and who designed that summer's program. Robitaille had to go before the season was over, and Walsh took charge. "It was a comfort to me, leaving camp early as I did, knowing he was there to carry-on."[^9]
 
-## His Staff Recommendations
+## Advice for the next director
 
-A director's report in those years usually ended with advice for the next director. This one had practical advice about the kitchen, the canoe school, the CITs and the infirmary. It also said something about the staff themselves. The people it speaks of had summer jobs, and most of them were probably young. What follows is one supervisor's opinion, written on the way out of the job, and nothing shows whether the people named ever saw it. Later reports, from 1974, 1976 and 1977, kept such things in a confidential file.[^10] "Confidentiality is vital!" a writer in *Canadian Camping* told directors in 1977, on the subject of judging staff.[^11]
+A director's report in those years usually ended with advice for the next director. Robitaille's had practical suggestions about the kitchen, the canoe school, the CITs and the infirmary. It also said something about the staff themselves. The people it speaks of had summer jobs, and most of them were probably young. What follows is one supervisor's opinion, written on the way out of the job, and nothing shows whether the people named ever saw it. Later reports, from 1974, 1976 and 1977, kept such things in a confidential file.[^10] "Confidentiality is vital!" a writer in *Canadian Camping* told directors in 1977, on the subject of judging staff.[^11]
 
 <!-- embargo:r_0001 -->
 > *The passage below is embargoed for review in 2055 — see `kb/restricted/register.jsonl`, entry `r_0001`. It names private individuals who were seasonal staff in 1973, probably young adults; their ages are not recorded. It is recorded here because the record should be whole; how it is surfaced in any published edition is a decision for that edition, not for this file.*
@@ -54,7 +54,7 @@ Two others he assesses individually. Of **Al Mongraw**: "does not work well with
 
 Robitaille left the YMCA that year. The reasons, the report said, "are in no way connected with Kanawana, it will always be near and dear to my heart."[^12]
 
-There was one more thing to do for the camp. That October the Y announced Kanawana's coming winter season, with "a lift, three downhill slopes, 20 miles of trails," and said that "instructional courses will be directed by Leo Robitaille."[^13] [[traditions/winter-programming|Winter at Kanawana]] has more about those winters. In 1976 a Leo Robitaille was still getting Montrealers ready for the snow, with an evening class at the Y in fitness for skiers.[^14]
+There was one more thing to do for the camp. That October the Y announced Kanawana's coming winter season, with "a lift, three downhill slopes, 20 miles of trails," and said that "instructional courses will be directed by Leo Robitaille."[^13] [[traditions/winter-programming|Winter at Kanawana]] has more about those winters. In 1976 a Leo Robitaille was still getting Montrealers ready for the snow, with a class at the Y in fitness for skiers.[^14]
 
 ## Related Articles
 

@@ -83,3 +83,9 @@ The 1993 alumni newsletter spells his name "Jeff Anderson".^12 The report he sig
 #### Research Notes
 
 <!-- VERIFY pass 2026-12-23 (p_287): 34 claims checked. The 1965 release was first cited under the id of a different release of 27 April 1965; corrected. -->
+
+## Review, 2026-12-25
+
+- The 1993 *Lookout* does not have him on a list. It asks for his whereabouts, as 'Jeff Anderson (?)'. Ending rewritten.
+- 'He' is used now: the YMCA's release of 28 November 1969 does ('Il fait du SKI').
+- Cut 'the person to call about it': the release gives other names for inquiries.

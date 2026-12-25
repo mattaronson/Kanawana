@@ -131,3 +131,7 @@ In 1978 the camp thanked "the Town of Montreal West and Mayor Roy Locke" for the
 #### Research Notes
 
 <!-- VERIFY pass 2026-12-23 (p_287): about 70 claims checked. "Roy N. Locke" in the 1950 Camp Perrot report was a text-scan error; the page reads "Roy D." -->
+
+## Review, 2026-12-25
+
+- Checked against the June 1953 profile, the 1951 history, *Canadian Camping* 1949 to 1954, the annual reports and the obituary. No factual errors found. No change.

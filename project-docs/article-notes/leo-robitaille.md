@@ -105,3 +105,9 @@ Four years later Barry Lowes described a similar practice in *Canadian Camping*:
 #### Research Notes
 
 <!-- VERIFY pass 2026-12-23 (p_287): 60 claims checked. Until that day the article said he ran the whole season with no one named under him, and that 1973 was his only year. His own report says otherwise. A passage arguing that his staff list followed a national professional standard was cut: the articles it relied on were printed in 1977. -->
+
+## Review, 2026-12-25
+
+- The 1976 ski fitness class was called an evening class. The brochure gives no time of day, only two classes a week. Corrected.
+- Heading above the embargoed block changed to 'Advice for the next director'. Nothing inside the block was touched.
+- No source gives a pronoun, so the name is used.

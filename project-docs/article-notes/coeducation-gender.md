@@ -532,3 +532,9 @@ coming to Kamp Kanawana each summer."
 
 <!-- RALPH process log (informal, not reader-facing). -->
 <!-- R3 VERIFY pass (2026-02-18) corrected several factual errors in the R1 draft: (1) Camp Otoreke/Weredale -- R1 draft inferred these were girls' camps. KB evidence shows Otoreke served adults (men 18+, then mixed adults, married couples, low-income families) and Weredale served orphaned/at-risk boys. Corrected. (2) "Doers and Darers" -- R1 draft listed these as boys' section names. No KB support for these names. Current boys' sections are Woodsmen and Coureurs des Bois (1959 names). Corrected. (3) Pathfinder name origin -- R1 draft treated Pathfinder as inherently a girls' section name. KB shows it was introduced in 1959 for the boys-only camp (ages 14-15). The gender reassignment to senior girls occurred at an unknown date after coeducation. Corrected. New material added: 1923 Marois girls visit (f_0322), 1930 director's wife presence (f_0218), Miss Rayner as camp nurse/mother 1939 (f_0219), Oolahwan/Junior League visits (f_0220, f_0221), 1969 "senior boys section" reference (f_0367), current gendered section structure (f_0453). -->
+
+## Review, 2026-12-25
+
+- The last sentence said that only the youngest still have sections of their own. The 13-16s do too [f_5612]. Rewritten.
+- The Mountaineers note cited f_0453, which does not carry the quotation. Now f_0830. The director of 1970 is named.
+- Not checked: the Montreal Families article, which is not cached.

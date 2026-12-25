@@ -1,6 +1,6 @@
 # James H. Turner
 
-*Status: draft | Sources: 13*
+*Status: draft | Sources: 14*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -56,9 +56,9 @@ What he hoped campers would find on a trip was "an opportunity to get away from 
 
 ## What happened instead
 
-No answer to him has been found. The YMCA put its money into the site that he had wanted to leave. There was a [[traditions/winter-programming|ski tow]] by the spring of 1972, and a year later a plan for keeping Kanawana open in every season.[^12] Becsies was sold in the end, in 1986.[^13]
+The YMCA stayed where it was, and put its money into the site that he had wanted to leave. There was a [[traditions/winter-programming|ski tow]] by the spring of 1972, and a year later a plan for keeping Kanawana open in every season.[^12] Becsies was sold in the end, in 1986.[^13]
 
-The summer of 1971 was Turner's last as director. Why he left, and where he went, is not known.
+The summer of 1971 was Turner's last as director. More than twenty years later the camp's alumni had lost track of him. Their newsletter for the autumn of 1993 asked for news of "Jim Turner (?-71)."[^14]
 
 ## Related Articles
 
@@ -86,3 +86,4 @@ The summer of 1971 was Turner's last as director. Why he left, and where he went
 [^11]: *Kamp Kanawana Director's Report 1971*. <!-- src_ia_kanawana_report_1971 -->
 [^12]: YMCA of Montreal, annual reports for the years ended 31 May 1972 and 1973. <!-- src_cache_sgw_ymca_annual_report_1971_1972 src_cache_sgw_ymca_annual_report_1972_1973 -->
 [^13]: *Kanawana... A Place to Grow*, report of the Kanawana Camping Task Force, YMCA of Montreal, 1988. <!-- src_cache_1988_kanawana_a_place_to_grow_report -->
+[^14]: *The Lookout*, autumn 1993. <!-- src_ia_the_lookout_1993 -->
