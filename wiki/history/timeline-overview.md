@@ -22,7 +22,7 @@ This is a navigation hub, not a new research article: it draws together what the
 | 1950s | Thinly documented years; three directors now named | Roy D. Locke (1947–1954), Murray B. Shantz (1955–1958), A. Ross Seaman (from 1959) | [[history/postwar-gap\|The Postwar Gap]] | ~78 |
 | 1960s | Coeducation pilot begins (1967–1970), formalized 1968/1969; Canada's Centennial (1967 Centenary Journey) | A. Ross Seaman (1959–1968), Geoff Anderson (1969) | [[history/centennial-1967\|The 1967 Centennial]]; [[history/postwar-gap\|The Postwar Gap]] | ~168 |
 | 1970s | Coeducation consolidated; first all-female Voyageur trip (1972); section structure reorganized along gender lines by the early 1980s | Derek Walsh / Stuart McLean (asst., 1974–75), Dave Twynam (1979–1982) | [[history/between-centennials\|Between Centennials]] | ~124 |
-| 1980s | Section/program structure matures | Nancy Sawyer (asst., 1980), Peter Goddard (~1981–1985?), Jay Netherwood (1986–**1987, documented**), Bruce Netherwood (1988–) | [[history/between-centennials\|Between Centennials]] | ~105 |
+| 1980s | Section/program structure matures | Nancy Sawyer (asst., 1980), Peter Goddard (~1981–1985?), Jay Netherwood (1986–**1987, documented**), Bruce Netherwood (1988–) | [[history/kanawana-in-the-1980s\|Kanawana in the 1980s]] | ~105 |
 | 1990s | Bruce Netherwood directorship (to 1994); camp's Centennial (1994); Two-Tier Era begins (1995) | Bruce Netherwood (1989–1994); Arleen Boyer (Exec.) / Joanna Hoad (on-site) from 1995 | [[history/centennial-1994\|The 1994 Centennial]]; [[history/modern-era\|The Modern Era]] | ~93 |
 | 2000s | Two-Tier Era continues; green shift/environmental education programming (2006–2012) | Gary White, François Dauphin, Sean Day (Exec.); Morgan Carter, Dave Leduc, Nicolas Garcia (on-site) | [[history/modern-era\|The Modern Era]] | ~189 |
 | 2010s | Sean Day / Kate Taylor era; environmental-education branding solidifies | Sean Day (Exec.); Kate Taylor (on-site, 2013–2023) | [[history/modern-era\|The Modern Era]] | ~120 |
@@ -40,7 +40,7 @@ Now fully covered in [[history/interwar-era|The Interwar Era]]: the camp's growt
 
 ## The 1940s: Wartime
 
-Fully covered in [[history/wartime-kanawana|Wartime Kanawana]]: the 1941 season under Howie Langille (48th season, 68 staff), and the 30+ British and European evacuees who had attended the previous summer, R.H. Hanagan's 1942 and 1946 directorships, and the 1946 polio outbreak that the camp weathered on medical advice rather than closing.
+Fully covered in [[history/wartime-kanawana|Wartime Kanawana]]: the 1941 season under Howie Langille (48th season, 68 staff, and thirty or more evacuees from England, Scotland and Europe in camp), R.H. Hanagan's 1942 and 1946 directorships, and the 1946 polio outbreak that the camp weathered on medical advice rather than closing.
 
 ## The 1950s: The Post-War Gap
 
@@ -56,7 +56,7 @@ Now covered in [[history/between-centennials|Between Centennials]]: the first al
 
 ## The 1980s: Between Centennials
 
-Now covered in [[history/between-centennials|Between Centennials]] — one of the thinnest decades in the directorial record after the 1950s. Those documented are Nancy Sawyer (assistant, 1980), Peter Goddard (~1981–1985, dates uncertain), Jay Netherwood (1986–1989), and Bruce Netherwood, whose directorship began in 1988 and ran through the 1994 Centennial. No director is confirmed for 1976–1978 or for parts of the early 1980s.
+Now covered in [[history/kanawana-in-the-1980s|Kanawana in the 1980s]] — one of the thinnest decades in the directorial record after the 1950s. Those documented are Nancy Sawyer (assistant, 1980), Peter Goddard (~1981–1985, dates uncertain), Jay Netherwood (1986–1989), and Bruce Netherwood, whose directorship began in 1988 and ran through the 1994 Centennial. No director is confirmed for 1976–1978 or for parts of the early 1980s.
 
 ## The 1990s: A Second Centennial
 
@@ -80,6 +80,7 @@ Now narrated as continuous history in [[history/modern-era|The Modern Era]], bey
 - [[history/postwar-gap|The Postwar Gap]]
 - [[history/centennial-1967|The 1967 Centennial and Kanawana]]
 - [[history/between-centennials|Between Centennials]]
+- [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
 - [[history/centennial-1994|The 1994 Centennial]]
 - [[history/modern-era|The Modern Era]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]

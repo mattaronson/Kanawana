@@ -42,7 +42,7 @@ and 1 January 1927 back at the North Branch — a warm-climate convalescence tha
 resignation the board refused by paying him to stop for a year instead. The report does not name the
 illness and neither does this article.
 
-*It also firms up something recorded the same day.* [[site/camp-otoreke|Camp Otoreke]] has a "Mr.
+*It also firms up something recorded the same day.* [[site/otoreke-between-the-wars|Camp Otoreke]] has a "Mr.
 Holliday" in charge of the senior camp at Lac St. Joseph for the last two weeks of the **1916** season,
 listed there as a candidate for this man because the report gave no initials. Here is W. J. Holliday
 running that same camp ten years later. It is still not proof — no document carries both the initials

@@ -43,7 +43,7 @@ Day grew up at Camp Kanawana, as he stated in a 2017 CBC interview: "Having live
 **One title this article did not have: the ski school.** The association's 2013 community report lists him
 in Senior Management as "**Director, Camp YMCA Kanawana and YMCA Ski School**."^18 That pairing appears
 nowhere else here, and "Ski School" occurs nowhere in this wiki except at
-[[site/camp-otoreke|Camp Otoreke]], where it is McGill's. It matters beyond a job title: the camp's winter
+[[site/otoreke-ski-lodge|The Otoreke Ski Lodge]], where it is McGill's. It matters beyond a job title: the camp's winter
 operation runs as a documented thread from the ski tow of 1971–72 and the lift and three downhill slopes of
 1973 through the [[traditions/winter-programming|Kanawana Outing Club]], and a 2013 senior-management title
 putting a camp and a ski school under one man is the late end of it. *What the listing does not establish is

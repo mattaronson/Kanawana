@@ -68,7 +68,7 @@ sat on an "Executive Fellowship Secretaries Group" by 1943.^12
 **And it fed the camps directly.** Of the 1943 cohort, Shantz would direct Kamp Kanawana in the
 mid-1950s and Barker was already "Dir. Otoreke Ski Lodge '43" in his graduating year.^12 The camps
 were staffed out of a college housed on the second and third floors of the Drummond Street YMCA
-building, whose calendar reserved [[site/camp-otoreke|Camp Otoreke]] for a college week each
+building, whose calendar reserved [[site/otoreke-between-the-wars|Camp Otoreke]] for a college week each
 September.^12
 
 **And the alumni magazine keeps the roster going after the Fellowship years.** *The Postgrad*'s class notes record where graduates went, year by year, in their own words — which for a camp staffed out of this college is a roster nobody at the camp ever wrote. October 1957 has two men at the same camp in the same season: "**George E. Clifford**, B.A. — is a student at McGill U. — faculty of Divinity — this summer he will be at **Y.M.C.A. Kamp Kanawana** in St. Sauveur des Monts, Que."; and "**David J. Carson**, B.A. — presently at the **Y.M.C.A. Kamp Kanawana** in St. Sauveur, Que. He will be working at the Bell Telephone, Traffic Dept."^13

@@ -1,6 +1,7 @@
 # Article cleanup rule
 
-*Trial agreed with the operator, 2026-12-24: founding-1894, modern-era, a-ross-seaman.*
+*Trial agreed with the operator, 2026-12-24: founding-1894, modern-era, a-ross-seaman. Rollout to the whole wiki
+approved 2026-12-25. Those nine articles are the models.*
 
 An article is for a reader who knows nothing about how it was researched. Working notes go to
 `project-docs/article-notes/<article_id>.md`. Nothing is thrown away.
@@ -18,9 +19,9 @@ An article is for a reader who knows nothing about how it was researched. Workin
 - **Doubt goes in a footnote** unless it matters to the story.
 - **Pictures.** When the text mentions something we hold a picture of (people, ribbons, plaques, maps),
   put it beside the text. Now and then show a page of a report or letter. Look at each picture first,
-  check its date and rights in `assets/images/credits.json`, and check any names against embargoed facts.
-- **Keep the longer text.** Copy the article as it stood into its notes file as "Longer version", minus
-  embargoed blocks, and check with `scripts/wiki/cleanup_compare.py <path> <ref> <split-off articles>`.
+  check its date and rights in `assets/images/credits.json`, and check any names against embargoed facts. People may be named, living or not, for what they
+  contributed to camp; private information about them may not (CLAUDE.md, Phase 2 section 7).
+- **Keep the longer text.** Run `python3 scripts/wiki/keep_longer_text.py <path>` first. Check at the end with `scripts/wiki/cleanup_compare.py <path> <ref> <split-off articles>`.
 
 ## Stays in the article
 - Every supported statement about the subject, with its quotations, figures, dates and citations

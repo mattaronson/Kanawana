@@ -58,7 +58,7 @@ The camp calendar was punctuated by recurring competitive and social events:
 - **Shawbridge Meet**: An annual athletic competition involving a hike to Shawbridge, with the J. Earl Birks Trophy awarded. As of 1922, it had been running for ten years (since approximately 1912).^2 ^7 Still documented in 1935.^5
 - **Silver Trophies**: Annual inter-branch competition awards; in 1923, Westmount won Athletics and Aquatics for the third consecutive year.^7
 - **Boating Carnival** and **All-Camp Regatta**: Documented in 1935.^5
-- **Marois Day and Marois Regatta**: Events connected to the nearby Marois lake area — and mixed events; the 1932 programme, with its Ladies' and Mixed races, is set out in [[history/coeducation-gender|Coeducation and Gender]]. The paper devoted an entire issue to the occasion in 1936, headed "**Marois Issue**" and written throughout in verse addressed to the visiting girls^53.^5
+- **Marois Day and Marois Regatta**: Events connected to the nearby Marois lake area — and mixed events; the 1932 programme, with its Ladies' and Mixed races, is set out in [[history/girls-at-a-boys-camp|Girls at a Boys' Camp]]. The paper devoted an entire issue to the occasion in 1936, headed "**Marois Issue**" and written throughout in verse addressed to the visiting girls^53.^5
 - **Annual Circus**: Raised $5 in proceeds during the 1935 season.^5
 - **Fancy Dress Ball**: Documented in the 1938 *Green Triangle* — and three years earlier, as a "**fancy dress carnival**" on a Thursday evening in June 1935, with prizes to Jimmy Hamilton "as a savage tribesman", Burgess and Drossey "as a rickshaw team", Bruce Johnson "as a hula-hula dancer", Dickie Ott "as a bandit" and Junior Taylor "as a Chinaman"^47 — a costume list very much of its date, recorded as printed.^6
 - **Pyjama Parade**: An annual procession to the post office.^5
@@ -315,7 +315,7 @@ are not recoverable from the scan, and what they would show is set out at
 tents, there are **at least three languages**. I think this is good because it helps campers to get
 along with people from different countries… I find that an **international camp** is fun and
 adventurous and that is my main reason for coming to Kamp Kanawana each summer." Quoted more fully in
-[[history/coeducation-gender|Coeducation and Gender]], where it was first written up.
+[[history/girls-at-a-boys-camp|Girls at a Boys' Camp]], where it was first written up.
 
 **What holds these together** is that the camp kept doing this deliberately for at least three
 decades, and said so in its own publications rather than in fundraising copy. If this strand grows

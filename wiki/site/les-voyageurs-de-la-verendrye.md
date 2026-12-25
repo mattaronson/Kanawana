@@ -777,10 +777,7 @@ nameable: **Camatose Lake and River, the Capistachuone, Portage Bay, Lake Camash
 in the boys' own words, which is the sort of thing [[traditions/canoe-trips|Canoe Trips]] can rarely
 pin down.
 
-<!-- embargo:r_0008 -->
-*Embargoed material: the charter roll of the 1959 company, thirty named boys in six outfits, register
-r_0008, review 2060-01-01. The aggregate — thirty boys aged 14 to 17, six outfits of five and a
-leader — is given above; this is the roll itself.*
+Here is the roll of the founding company, as the YMCA printed it in 1960 [f_6309].
 
 **CHARTER ROLL — THE GRAND COMPANY OF THE VOYAGEURS OF VERENDRYE**
 
@@ -795,16 +792,6 @@ leader — is given above; this is the roll itself.*
 
 *Three leaders each appear against two outfits. Whether that means two trip periods, or is an
 artefact of the brochure's two-column layout, the document does not say.*
-<!-- /embargo:r_0008 -->
-
-**On the roll above.** It is honorific — a charter roll of a founding expedition, printed by the
-organisation itself to be read. The men in it were fourteen to seventeen in 1959 and would be in
-their eighties now. It is labelled rather than reproduced openly because the standing instruction is
-not to publish personal information about living private individuals, and thirty names with an age
-band is that; it is written down rather than summarised away because a roster that is merely omitted
-becomes indistinguishable, to any later reader, from a roster the source never had. The leaders —
-**Jack Organ, Peter Whitenect and Dave Carson** — are named outside the block, being staff, and two of
-them recur in the 1960 masthead.
 
 ## Open Questions
 

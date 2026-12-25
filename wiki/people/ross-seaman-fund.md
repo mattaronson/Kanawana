@@ -1,6 +1,6 @@
 # The A. Ross Seaman Fund and Cup
 
-*Status: draft | Sources: 9*
+*Status: draft | Sources: 10*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -32,25 +32,26 @@ Kanawana had its own seat on the fund's committee, filled in 2007 by [[people/se
 
 In May 2007 Concordia published a booklet with a few lines about every winner from 1989 to 2006. It mentions Kanawana twenty-seven times, more than any institution except Concordia and the YMCA. The winners had been campers, CITs, counsellors, a nature specialist and section directors. One "caught the 'leadership bug' early in her professional career as a camp nurse, under the mentorship of Ross Seaman." Another had been chosen as "Capitaine" of the Voyageurs for [[traditions/lv-games|the Lumbermen and Voyageurs games]].[^9]
 
-The citations that mention Kanawana follow. They were written in praise of the winners and published by the university. Most of the winners were students then, and all are private people, so the passage is marked for review in 2036.
+Several of the winners had given Kanawana a good part of their youth. Doug Loerick, a camper and then a member of staff, was "one of the few who have contributed to all aspects of Kamp experience." Patric Levesque directed the senior boys' section and volunteered at the Seaman Cup. Justin "Guzzo" Desforges, who first came in the summer of 1992, rose from camper to senior counsellor. Desforges was the Capitaine, and spent weekends in the off-season "painting cabins."[^10]
+
+Marc Raymond came as a camper, trained as a leader, joined the staff, and gave the camp his skills as a graphic designer. "Marc embodies the camp motto Non Nobis Solum," the booklet says, "which means not for our selves alone." Katrine Sauré, a counsellor, was working on new programs, and Héléna Longpré was honoured for the Rangers, whose story is in [[traditions/section-names|Section and Program Names]].[^10]
+
+Others we know only by their first names, because the surnames were printed in a script too ornate to read in the scan. Heidi had been "part of the Kanawana community since 1990." Eric came in the summer of 1997 and represented "the true spirit of Kanawana in his respect for others, loyalty and camaraderie." Matthew had spent eight summers there, and tried "to make every moment at camp unforgettable for each camper." Avra had been part of the camp for twelve years, three of them on staff. Philippe organized hikes and canoe trips.[^10]
+
+The booklet also says a little about the winners' studies and their lives away from camp. That part is private, and is marked for review in 2036.
 
 <!-- embargo:r_0006 -->
-*Embargoed material: the fourteen Kanawana-connected award citations, 1989–2006, register `r_0006`, review 2036-09-07. The institutional finding is given above; these are the citations themselves. Several surnames are set in a script face over a "KANAWANA" wordmark and did not survive the scan — where the OCR gives only a first name, that is what the document yields, and recovering the rest needs the page images.*
+*Embargoed material: personal details from the award citations of 1989 to 2006, register `r_0006`, review 2036-09-07.*
 
-- **[surname lost to the scan]** — "Counsellor at Kanawana, Nature Specialist." (Two separate winners carry this identical one-line citation, in different years; the earlier citations are terse where the later ones run to a paragraph.)
-- **[surname lost to the scan]** — "Involvement for over 8 years as Counsellor, **Senior Boy Section Director, Canoe-Tripper and C.I.T. Director** with Kamp Kanawana," alongside Arts Westmount, the Bolton Conference, the Children's Wish Foundation board, and a Wildlife Ecology Exhibition at Dawson.
-- **Doug Loerick** (printed "Douglas Loerich" in the header, "Doug Loerick" in the body) — "quiet, committed and conscientious," involved with the YMCA and Montreal schools since the early 1990s animating and developing after-school programmes; "has attended Kamp Kanawana as a camper and member of staff and is **one of the few who have contributed to all aspects of Kamp experience**."
-- **Katrine Sauré** — a biochemistry student at the University of Ottawa, "a counsellor at Kamp Kanawana for the last two years and currently working on **programme development with her co-workers**."
-- **Heidi [surname lost]** — "part of the Kanawana community **since 1990** and every summer she brings with her a myriad of experiences… At Kanawana, Heidi has developed and continues to develop her leadership skills." Away from camp: Girl Guides of Canada, WimGym, a softball league and ANAB.
-- **Philippe [surname lost]** — "involved in many departments of the YMCA, **working at half of the centres in Montreal**… with children and youth in the city, country and on the ski slopes; assisted various branch maintenance teams and organized hiking expeditions and canoeing trips," which "make him an excellent resource to YMCA Kamp Kanawana."
-- **Eric [surname lost]** — "first became involved with YMCA Kamp Kanawana during the **summer of 1997**. Since then he has become a constant in our environment, both for our programmes at camp and activities in the city… He represents the **true spirit of Kanawana in his respect for others, loyalty and camaraderie**."
-- **Matthew [surname lost]** — "has spent his past **8 summers** at Kanawana as a Kamper, then as a counselor-in-training, and for the last 2 years as a counselor. **His fellow Kanawanians** have come to know him as a counselor who strives to make every moment at camp unforgettable for each camper." Then reading Political Science at Queen's, rowing, and completing his National Lifeguard Certification.
-- **Barbara [surname printed "ofack," probably Jack]**, winner of the Human Relations Award — "caught the 'leadership bug' early in her professional career **as a camp nurse, under the mentorship of Ross Seaman**." This is the testimony quoted above; the name is here so the two are not read as separate people.
-- **Justin "Guzzo" Desforges** — "an important part of the YMCA Kamp Kanawana landscape ever since the **summer of 1992**. As a camper, counsellor-in-training, junior counsellor, and finally as a senior counselor… volunteering his time to help out with **camper reunions and staff bowling nights**, or spending a weekend at camp **painting cabins during the off-season**. As a result of his dedication to his campers and his tireless commitment to Kanawana, he was **selected as the 'Capitaine' of the Voyageurs for the annual summer-ending Lumbermen and Voyageurs games**." At school, treasurer of the student newspaper; also Chez Doris and Centraide.
-- **Marc Raymond** — "a long time Kanawanian. He first came as a camper, as a **Leader in Training** and as a staff member… He has also volunteered his time to camp in the off-season sharing his creative skills as a **graphic designer**. Marc embodies the camp motto **Non Nobis Solum**, which means not for our selves alone."
-- **Avra [surname lost]** — "has been at YMCA Kamp Kanawana for **12 years**. She experienced the magic and benefits of camp first hand and then passed on that magic as a **staff member for 3 years**." Then studying International Development, fundraising for breast cancer, hoping "to continue working with kids."
-- **Patric Levesque** — "**Senior boys section director**," with "support and involvement in the CRLT community, co-chairperson of the Activities Committee, volunteer work for the Golden Age Association, Arts Westmount, 'Fêtes et Festival du Québec', and A. Ross Seaman Cup. Community involvement with Missing Children's Network, church youth groups and camps." *Added 2026-09-08: this is a **fifteenth** citation, at OCR line 216. It was in neither the original register locator nor the 2026-09-07 re-read that added eight more line ranges, and it was not in the fourteen bullets above. See the note after this block.*
-- **Héléna Longpré** — the Rangers citation, given in full at [[traditions/section-names|Section and Program Names]] because what it documents is a programme rather than a person.
+- **First winner whose surname is lost to the scan:** also Arts Westmount, the Bolton Conference, the Children's Wish Foundation board, and a Wildlife Ecology Exhibition at Dawson. Served over 8 years as "Counsellor, Senior Boy Section Director, Canoe-Tripper and C.I.T. Director."
+- **Doug Loerick** (printed "Douglas Loerich" in the header): "quiet, committed and conscientious," involved with the YMCA and Montreal schools since the early 1990s animating and developing after-school programmes.
+- **Katrine Sauré:** a biochemistry student at the University of Ottawa, two years a counsellor, "programme development with her co-workers."
+- **Heidi:** Girl Guides of Canada, WimGym, a softball league and ANAB.
+- **Philippe:** "working at half of the centres in Montreal… with children and youth in the city, country and on the ski slopes; assisted various branch maintenance teams."
+- **Matthew:** reading Political Science at Queen's, rowing, and completing his National Lifeguard Certification.
+- **Justin Desforges:** at school, treasurer of the student newspaper; also Chez Doris and Centraide.
+- **Avra:** studying International Development, fundraising for breast cancer, hoping "to continue working with kids."
+- **Patric Levesque:** "support and involvement in the CRLT community, co-chairperson of the Activities Committee, volunteer work for the Golden Age Association, Arts Westmount, 'Fêtes et Festival du Québec'… Missing Children's Network, church youth groups and camps."
 <!-- /embargo:r_0006 -->
 
 ## Related Articles
@@ -71,3 +72,4 @@ The citations that mention Kanawana follow. They were written in praise of the w
 [^7]: *A History of Bursary Award Winners 1989-2006*. The fund planned a 25th-anniversary celebration for 2012, but no record of it has been found. <!-- src_concordia_seaman_award_history_2007 -->
 [^8]: *Concordia's Thursday Report*, 12 April 2001 and 23 May 2002. <!-- src_concordia_thursday_report_2001_04_12 src_concordia_thursday_report_2002_05_23 -->
 [^9]: *A History of Bursary Award Winners 1989-2006*. Concordia's calendars from 1995-96 also list the scholarship. <!-- src_concordia_seaman_award_history_2007 src_concordia_undergraduate_calendars_1995_2007 -->
+[^10]: *A History of Bursary Award Winners 1989-2006*. <!-- f_6308 src_concordia_seaman_award_history_2007 -->

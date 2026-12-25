@@ -70,7 +70,7 @@ By 1910 the boys' camp had outgrown the lake it shared. That spring the associat
 
 ## How old is Kanawana?
 
-It depends which beginning you count from, and the camp has used both. Counted from 1894, it had its 75th season in 1968. Counted from 1910, it celebrated its 75th again in 1984.[^11] The hundredth was claimed twice too, in 1993 and in [[history/centennial-1994|1994]].
+It depends which beginning you count from, and the camp has used both. Counted from 1894, it had its 75th season in 1968. Counted from the move to Lake Kanawana, it celebrated its 75th again in 1983.[^11] The hundredth was claimed twice too, in 1993 and in [[history/centennial-1994|1994]]. [[history/kanawana-birthdays|Kanawana's Two Birthdays]] tells that story.
 
 People have also misremembered. Over the years the association's own reports have put the first camp in 1891, 1892, 1893 and 1898.[^12] The report written the year after it happened says 1894, the *Gazette*'s count of 1897 agrees, and that is the date the camp uses now.
 

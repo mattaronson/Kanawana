@@ -98,7 +98,7 @@ The camps also shared overlapping communities of Montreal youth workers. Frank E
 
 ## Related Articles
 
-- [[site/camp-otoreke|Camp Otoreke]]
+- [[site/otoreke-later-years|Otoreke's Later Years]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[history/wartime-kanawana|Wartime Kanawana]]
 

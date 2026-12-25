@@ -516,7 +516,7 @@ first, and the programme ran anyway.** *The 1970 report's recommendations for Ca
 report describes trail rides, overnight trips, stalls at two locations and horsemanship awards, calls the
 season a good one, and then recommends discontinuing it again.* **A decision taken, ignored, and
 retaken.** *That is the same shape as a pattern this wiki already documents from forty-nine years
-earlier: the association's directors resolved not to open [[site/camp-otoreke|Camp Otoreke]] in 1922, and
+earlier: the association's directors resolved not to open [[site/otoreke-between-the-wars|Camp Otoreke]] in 1922, and
 it operated for three weeks with 36 campers, with neither report acknowledging the other. Writing up the
 1971 recommendation alone made it look like a fresh judgement.)*
 
