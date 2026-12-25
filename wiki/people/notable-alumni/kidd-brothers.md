@@ -188,7 +188,7 @@ Neither year is preferred here.
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[traditions/traditions-and-culture|Traditions and Culture]] — the 1940 circus, where both brothers surface
 - [[people/a-ross-seaman|A. Ross Seaman]] — clowning at the same 1940 circus
-- [[people/w-j-holliday|Captain William J. Holliday]] — ran the North Branch where Roby Kidd did boys' work
+- [[people/w-j-holliday|W. J. Holliday]] — ran the North Branch where Roby Kidd did boys' work
 - [[people/geoffrey-guiton|Geoffrey Guiton]] — North Branch Boys' Secretary, and the camp's contact for that branch
 - [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni]]

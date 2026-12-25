@@ -27,7 +27,7 @@ There was another scare the winter after next, when the Legislative Assembly pas
 
 It was a sociable place. The Lake St. Joseph regatta and concert was an annual event by 1926, and the cottagers around the lake came to the camp's Sunday services along with the campers.[^8] The association's own secretaries held their yearly conference there before the 1925 season, and "voted the facilities for fellowship and work to be excellent."[^9]
 
-It was also losing money, $589.03 in 1926. [[people/w-j-holliday|W. J. Holliday]], who had opened Kanawana in 1910, ran it for two months that summer. When he went back to his city job in January he found it "too heavy for his depleted strength" and offered his resignation.[^10] The camp's committee suggested handing it over to someone else, and the directors gave it to the Metropolitan Physical and Recreational Committee.
+It was also losing money, $589.03 in 1926. [[people/w-j-holliday|W. J. Holliday]], who had opened Kanawana in 1910, ran it for two months that summer. That winter he offered his resignation from his city job, and was given a year's leave instead.[^10] The camp's committee suggested handing it over to someone else, and the directors gave it to the Metropolitan Physical and Recreational Committee.
 
 That worked. In 1927 the numbers doubled to 160, with men staying anywhere from a few days to six weeks.[^11] In 1928 there were 211, only five short of the record. The Metropolitan Board lent the camp $2,000 to make more room and replace the equipment, "some of which has been in use since the camp was organized."[^12]
 
@@ -93,7 +93,7 @@ A postcard has survived from 3 August 1944. "Betty" wrote it, and the picture on
 - [[site/otoreke-early-years|The Island Camp on Lake Saint-Joseph (1894-1909)]]
 - [[site/otoreke-later-years|Otoreke's Later Years (1946-1982)]]
 - [[site/otoreke-ski-lodge|The Otoreke Ski Lodge]]
-- [[people/w-j-holliday|Captain William J. Holliday]]
+- [[people/w-j-holliday|W. J. Holliday]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[traditions/camp-songs-cheers|Camp Songs and Cheers]]
 - [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]

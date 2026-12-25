@@ -81,7 +81,7 @@ It had neighbours as well. C. B. Powter, who helped run the YMCA's camp in 1898,
 - [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[people/billy-ball|Billy Ball]]
-- [[people/cushing-family|The Cushing Family and YMCA Camping]]
+- [[people/cushing-family|The Cushing Family]]
 - [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
 
 ## Sources

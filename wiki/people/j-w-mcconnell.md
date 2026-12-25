@@ -120,7 +120,7 @@ Conflict c_006 is now substantially resolved: oral history explains the renaming
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[site/lake-wilson|Lake Wilson]]
 - [[history/founding-1894|Founding of Camp Kanawana (1894)]]
-- [[people/cushing-family|The Cushing Family and YMCA Camping]]
+- [[people/cushing-family|The Cushing Family]]
 - [[people/page-family|The Pagé Family of Saint-Sauveur]]
 - [[site/kanawana-land|How Kanawana Got Its Land]]
 

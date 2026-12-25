@@ -84,7 +84,7 @@ Langille had worked at Kanawana too, and by 1941 he was its Camp Chief. That was
 ## Related Articles
 
 - [[people/directors-index|Who Ran Kanawana]]
-- [[people/w-j-holliday|Captain William J. Holliday]]
+- [[people/w-j-holliday|W. J. Holliday]]
 - [[people/harold-cross|Harold C. Cross]]
 - [[people/geoffrey-guiton|Geoffrey Guiton]]
 - [[people/nelson-mcewen|Nelson McEwen]]

@@ -75,7 +75,7 @@ The money for the national office gave out soon afterwards, and the magazine sto
 - [[connections/institutional-lineage/taylor-statten|Taylor Statten and the Canadian Camping Movement]]
 - [[connections/institutional-lineage/wallace-forgie|A. Wallace Forgie]]
 - [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and Other Camps]]
-- [[people/cushing-family|The Cushing Family and YMCA Camping]]
+- [[people/cushing-family|The Cushing Family]]
 - [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
 
 ## Sources

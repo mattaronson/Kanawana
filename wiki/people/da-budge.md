@@ -1,80 +1,78 @@
-# Daniel Andrew Budge (1851-1933)
+# D. A. Budge
 
-*Status: E1-reviewed | Sources: 8*
-*Last Updated: 2026-12-24*
+*Status: draft | Sources: 15*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-Daniel Andrew Budge was born April 16, 1851, in Newmarket, Ontario, and served as General Secretary of the Montreal YMCA from 1874 until 1913, a tenure of 39 years. He died February 13, 1933, in Montreal (exact date confirmed 2026-07-09 via direct fetch of the McGill Archival Collections Catalogue).^1 He married Annie Margaret Watson (1852-1931) in 1876. In 1937, four years after his death, the Montreal Central YMCA on Drummond Street renamed its Association Hall the D. A. Budge Memorial Hall in his honour. The bronze tablet marking the renaming was unveiled at a service of dedication on 11 December 1938 [f_6141].
+Daniel Andrew Budge ran the YMCA of Montreal for 39 years. He took the job in 1874, when he was 22, and held it until 1913. The camp began in his time and moved to Lake Kanawana in his time, and if the camp's own history has it right, the idea started on one of his fishing trips. He also sent James Naismith to Springfield, where Naismith invented basketball.
 
-Budge's career at the Montreal YMCA encompassed virtually every significant development of the organization's first half-century: the construction of the Dominion Square building (1892), the founding of Camp Jubilee (1894), the establishment of evening educational courses that would eventually become Sir George Williams College (later Concordia University), and the expansion of the branch system across Montreal. His influence extended internationally through YMCA war work during World War I, where he played a significant role in organizing Red Triangle activities in England and France.
+## The secretary at 22
 
-**A probable sighting in January 1894, in Toronto.** R. J. Colville, then general secretary of Toronto's West End Association, described a Provincial Convention held in his building that month and named who came: "John H. Elliott who was the General Secretary of Minneapolis, R. O. Morse of New York, **4. A. Budee of Montreal**, and other prominent Association workers from the United States and Canada were present."^8 That is D. A. Budge within one OCR error per character, and no other Budge of Montreal is known to the Association record — but the reading is **not certain and is not treated as certain here**. If it holds, it is the only thing this article has placing Budge anywhere specific in the first weeks of the year Camp Jubilee was founded, and it places him among the movement's international leadership rather than at his Montreal desk.
+Budge was born in Newmarket, Ontario, on 16 April 1851.[^1] That was the year the first YMCA in North America opened, in Montreal, and a tribute to him later made a point of it. He was appointed on 10 March 1874, the first secretary to work in the association's new building.[^2]
 
-## Connection to Camp Kanawana
+In those days the secretary did a bit of everything. Budge taught a class in phonography, which is what shorthand was called. He laid on refreshments for the Standard Snowshoe Club when its members came in from a tramp, and he spoke at the boys' Friday meetings.[^2]
 
-Budge's 39-year tenure as General Secretary (1874-1913) perfectly brackets the entire Camp Jubilee era. Every major decision about the camp fell within his authority:
+In the summer of 1883 he went to camp, though it was a military one. The YMCA put up a tent for the militia who trained at Brockville, 1,500 men under canvas, and Budge took charge of it himself.[^3]
 
-- Lemuel Cushing's 1892 trip to Lake St. Joseph
-- Billy Ball's formal founding of Camp Jubilee in 1894
-- The growth of the camp through the late 1890s and 1900s
-- The acquisition of the Saint-Sauveur site from the Page family (c.1910)
+## A fishing trip
 
-John Roy, the earliest identified camp director (1901), addressed letters to "Mr. Budge" preserved in Concordia sub-series 12L, confirming a direct reporting relationship between the camp director and the General Secretary.^5
+In the summer of 1892 Budge went fishing at Lac Des Isles, in the Laurentians, with one of the YMCA's directors, a Mr. Ross. The camp's history of 1951 says that they were "greatly impressed by the Laurentian country" and got to talking about a camp there for boys and young men.[^4] Two years later there was one. The rest of that story is in [[history/before-1894|Before Kanawana]].
 
-## How the job ended
+Budge had already hired [[people/t-duncan-patton|T. Duncan Patton]], who helped to plan the camp, and who never forgot how the interview went. Once the camp was running, Budge heard how it was getting on by mail. In 1901 John Roy, an assistant secretary, wrote from the lake, and the letters to "Mr. Budge" are still in the archives.[^5]
 
-Budge resigned as General Secretary in a letter dated 21 February 1913 [f_6144]. The board wanted Budge to stay to the end of 1913 and then take a new post, Consulting Secretary [f_6145]. C. K. Calhoun took over on 1 June, according to the 1914-15 report [f_6146]. Budge's paid employment ended on 1 August 1922, after forty-eight years and ten months [f_6147], and the board accepted Budge's resignation as a director on 20 September 1926 [f_6148]. Budge was away for the summer of 1906, lent to the Australian associations [f_6149]. The annual report for 1910-1911 thanks Budge for carrying on "the work of two men" for nearly the whole year after C. K. Calhoun's resignation [f_6143]. On 25 November 1918 Sir John Kennedy, for the Board, presented a framed portrait of Budge to hang permanently in the YMCA building [f_6142].
+![Men of Montreal, 1904](../../assets/images/documents/1904-men-of-montreal-summer-camp-number-cover.jpg)
+*The camp on the cover of the association's magazine in 1904, when Budge was its general secretary. YMCA of Montreal fonds, Concordia University.*
 
-Budge also had experience of camps before 1894. In the summer of 1883 D. A. Budge took charge of the association's work at the Brockville militia camp [f_5934].
+## Mr. Naismith asks a question
 
-## Connection to James Naismith
+James Naismith was a student in Montreal, and he asked Budge how a person might become an instructor at the YMCA. Budge told him about the training school in Springfield, Massachusetts. Naismith went, and in 1891 he invented basketball there.[^6]
 
-Budge is noted in YMCA history for his influence on James Naismith. While studying at McGill University (BA 1883-1887) and the affiliated Presbyterian College (theology diploma, 1887-1890), Naismith visited the Montreal YMCA and became acquainted with Budge. Naismith explained his desire to combine spirituality with physical training for young athletes, and Budge directed him to the YMCA International Training School in Springfield, Massachusetts (now Springfield College), where Naismith enrolled and in 1891 invented basketball. Budge's role in directing Naismith toward the YMCA is acknowledged by the World YMCA.^2 ^3
+The road to Springfield was well worn after that. Patton was there for the first game, and [[people/cushing-family|Percy Cushing]] and [[people/billy-ball|Billy Ball]] were part of the same traffic between the two cities.
 
-## Historical Writings
+## Twenty-five years, and Australia
 
-Budge authored "The Early Beginning of the Young Men's Christian Association in Montreal, Canada," a document preserved in the Concordia archives (sub-series 1B) and dated to approximately the 1910s. A related letter from C. K. Calhoun to J. H. Crocker accompanies it.^4 This makes Budge himself one of the early historians of the Montreal YMCA, predating Harold Cross's centennial history by decades.
+For Budge's 25th anniversary, on 10 March 1899, the celebrations began with a prayer meeting at six in the morning. There was a silver tea service, and a banquet in May, and then the association sent him to Europe for four months.[^2]
 
-Budge also authored a "Memorandum of the Early Beginnings of the YMCA Work Canadian Pacific Railway" (written in or after 1920, since it mentions that year [f_6151]) and a "Study of Possible Extension of YMCAs of Grand Trunk Railway" (1896), both held in the Concordia Archives.^6 These documents reflect the Montreal YMCA's ambition to extend its influence along the railway corridors connecting Montreal to the rest of Canada during the period when the camping program was also taking shape.
+In 1906 the YMCAs of Australia and New Zealand asked to borrow him. He sailed in March and came back in September.[^7] The association in Adelaide was £6,000 in debt when he arrived, and the money was raised "before a month had passed." Sydney wrote: "We shall never forget Mr. Budge's visit."[^2]
 
-## Archival References
+## Love for the work
 
-- McGill University Archives: Budge, D. A. (Daniel Andrew), 1851-1933 biographical note
-- Concordia University Archives, P145/01B: "The Early Beginning of the Young Men's Christian Association in Montreal" by D. A. Budge
-- Concordia University Archives, P145/12L: John Roy letters to Mr. Budge (1901)
-- Concordia University Archives, P145/01B: Letter D. A. Budge to E. M. Taylor (May 12, 1875)
-- A typed appreciation of Budge by Holliday, Montreal, dated 8 April 1924, listed in a 1940 compilation about Budge [f_6150]
+In 1910-11, the year the camp opened at Lake Kanawana, Budge was short of an assistant, and the annual report thanked him for doing "the work of two men."[^8] On 21 February 1913 he wrote to the board to resign.[^9] He told them:[^2]
 
-## Open Questions
+> "I need not say that I have loved this work for men with an ever increasing passion"
 
-- Did Budge write specifically about the founding of Camp Jubilee or the camping program?
-- [Confirmed dead end for burial location, 2026-07-09] Where is Budge buried? Are there other biographical records beyond the McGill archives entry? No FindAGrave, Genealogy Quebec, or Mount Royal Cemetery record located — would require a Genealogy Quebec paid subscription or a direct Mount Royal Cemetery Commemorative Services records request. **New lead**: Concordia Archives sub-series 13D, Box HA2330, holds "research reports on D.A. Budge" as part of Joyce Oliver's 1939-40 "Book of Remembrance and History" project — not yet read, requires physical archive access.
-- What was Budge's role in the decision to acquire the Saint-Sauveur site?
-- Are there photographs of Budge? A framed portrait was given to the YMCA in 1918 [f_6142]. Where is it now?
+The board made up a new office for him, Consulting Secretary, and kept him on.[^10] C. K. Calhoun, who had once been the boys' secretary, took over on 1 June.[^11] During the First World War Budge went to London to work with the Canadian soldiers there. He finally left the payroll on 1 August 1922, after 48 years and 10 months,[^12] and then sat on the board until 1926, when he was made an honorary member.[^13]
+
+## Fifty candles
+
+On 10 March 1924, fifty years to the day after he started, the YMCA gave him a party, with roses and "a huge birthday cake with fifty candles, all lighted."[^2] That April [[people/w-j-holliday|W. J. Holliday]], Kanawana's first director, typed out four pages in his praise.[^14] One of the tributes of those years called him "An Old Testament Prophet linked to a New Testament Saint."[^2]
+
+Budge died in Montreal on 13 February 1933.[^1] The YMCA named its hall for him, and on 11 December 1938 it unveiled a bronze tablet there.[^15] The tablet honours the man "Whose vision and zeal laid broad foundations for the Young Men's Christian Association in Montreal."[^2]
 
 ## Related Articles
 
-- [[history/founding-1894|Founding of Camp Kanawana (1894)]]
-- [[people/harold-cross|Harold C. Cross]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[people/cushing-family|The Cushing Family]]
+- [[history/before-1894|Before Kanawana: The Road to the First Camp]]
+- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[people/t-duncan-patton|T. Duncan Patton]]
 - [[people/billy-ball|Billy Ball]]
+- [[people/w-j-holliday|W. J. Holliday]]
+- [[connections/institutional-lineage/ymca-quebec-history|The YMCA of Montreal]]
 
 ## Sources
 
-1. McGill University Archival Collections Catalogue, Budge biographical entry (https://archivalcollections.library.mcgill.ca/index.php/budge-d-a)
-2. World YMCA, "Basketball: A YMCA Invention" (https://www.ymca.int/who-we-are/the-worldwide-ymca-movement/the-ymca-history/basketball-a-ymca-invention/)
-3. Naismith Basketball Foundation, "Dr. James Naismith's Life" (https://naismithbasketballfoundation.com/james-naismith-life/)
-4. Concordia University Archives, YMCA of Montreal fonds P145, sub-series 1B (https://www.concordia.ca/offices/archives/ymca-fonds-sub-series-1B.html)
-5. Concordia University Archives, YMCA of Montreal fonds P145, sub-series 12L
-6. Concordia University Archives, YMCA of Montreal fonds P0145 finding aid — railway memoranda.
-7. *A lead, not a source, and deliberately uncited.* Concordia University Archives, YMCA of Montreal fonds P0145, sub-series 13D — the Joyce Oliver "Book of Remembrance and History" project of 1939-40 [src_concordia_13D_joyce_oliver], compiled six years after Budge's death by an association assembling its own memorial record. Not consulted; it is the most likely surviving place for the photograph and the burial location Open Questions above ask for.
-8. R. J. Colville, first-person career sketch (typescript, c. 1920), YMCA of Montreal fonds [src_ymf_1920_biography_of_r_j_colville]. Cached at `sources/cache/ymca-montreal-fonds/1920-biography-of-r-j-colville.txt`. See [f_5014]. The scan reads "4. A. Budee", so a grep for the surname does not find it — worth knowing before searching this corpus for anyone else.
-
-## Research Notes
-
-### Revision History
-
-- v2 (2026-02-05): R3 verified. Naismith chronology corrected (McGill 1883-87, Presby College 1887-90). Source URLs added.
-- v1 (2026-02-05): Initial draft from R1 web research (McGill archives, YMCA World, Concordia finding aids)
+[^1]: McGill University Archival Collections Catalogue, "Budge, D. A." <!-- src_mcgill_budge -->
+[^2]: "Mr. D. A. Budge," a collection of extracts from minutes, reports and letters made by the YMCA of Montreal, 23 August 1940. <!-- src_ymf_1940_08_23_mr_d_a_budge -->
+[^3]: YMCA of Montreal, annual report, 1883. <!-- f_5934 src_ymf_sgw_ymca_annual_report_1883 -->
+[^4]: "Kamp Kanawana History," presented at a training course, 6 June 1951. <!-- src_ia_kanawana_history_1951 -->
+[^5]: YMCA of Montreal fonds, Concordia University Archives. <!-- src_concordia_12L -->
+[^6]: Naismith Basketball Foundation, "Dr. James Naismith's Life"; World YMCA, "Basketball: A YMCA Invention." <!-- src_naismith_foundation src_ymca_int_basketball -->
+[^7]: "Mr. D. A. Budge," 1940. <!-- f_6149 src_ymf_1940_08_23_mr_d_a_budge -->
+[^8]: YMCA of Montreal, annual report for 1910-11, quoted in "Mr. D. A. Budge," 1940. <!-- f_6143 src_ymf_1940_08_23_mr_d_a_budge -->
+[^9]: "Mr. D. A. Budge," 1940. <!-- f_6144 src_ymf_1940_08_23_mr_d_a_budge -->
+[^10]: "Mr. D. A. Budge," 1940. <!-- f_6145 src_ymf_1940_08_23_mr_d_a_budge -->
+[^11]: YMCA of Montreal, annual report, 1914. <!-- f_6146 src_ymf_sgw_ymca_annual_report_1914 src_ymf_1940_08_23_mr_d_a_budge -->
+[^12]: "Mr. D. A. Budge," 1940. <!-- f_6147 src_ymf_1940_08_23_mr_d_a_budge -->
+[^13]: "Mr. D. A. Budge," 1940. <!-- f_6148 src_ymf_1940_08_23_mr_d_a_budge -->
+[^14]: "Mr. D. A. Budge," 1940. <!-- f_6150 src_ymf_1940_08_23_mr_d_a_budge -->
+[^15]: "Mr. D. A. Budge," 1940. <!-- f_6141 src_ymf_1940_08_23_mr_d_a_budge -->

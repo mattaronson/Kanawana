@@ -233,9 +233,9 @@
     },
     {
       "article_id": "da-budge",
-      "title": "D.A. Budge",
+      "title": "D. A. Budge",
       "wiki_folder": "people",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "E1-reviewed",
@@ -254,6 +254,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "REVIEW"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -275,22 +281,37 @@
         "f_6143",
         "f_6150",
         "f_6142",
-        "f_6141"
+        "f_6141",
+        "f_5934",
+        "f_6144",
+        "f_6145",
+        "f_6146",
+        "f_6147",
+        "f_6148",
+        "f_6149"
       ],
       "sources_cited": [
-        "src_concordia_13D_joyce_oliver",
-        "src_ymf_1920_biography_of_r_j_colville"
+        "src_concordia_12L",
+        "src_ia_kanawana_history_1951",
+        "src_mcgill_budge",
+        "src_naismith_foundation",
+        "src_ymca_int_basketball",
+        "src_ymf_1940_08_23_mr_d_a_budge",
+        "src_ymf_sgw_ymca_annual_report_1883",
+        "src_ymf_sgw_ymca_annual_report_1914"
       ],
       "open_questions": 0,
       "cross_links": [
-        "billy-ball",
-        "cushing-family",
-        "directors-index",
-        "founding-1894",
-        "harold-cross"
+        "connections/institutional-lineage/ymca-quebec-history",
+        "history/before-1894",
+        "history/founding-1894",
+        "people/billy-ball",
+        "people/cushing-family",
+        "people/t-duncan-patton",
+        "people/w-j-holliday"
       ],
       "file_id": "1iOHcDJeDgo5VFTfb46EQ6JrFYuZaZie5",
-      "word_count": 1323,
+      "word_count": 1043,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, nested the standalone 'Revision History' heading under a new parent 'Research Notes' heading per the wiki-wide convention. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -1611,7 +1632,7 @@
       "article_id": "ralph-dawson",
       "title": "Ralph Dawson",
       "wiki_folder": "people",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -1660,6 +1681,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "REVIEW"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 3,
@@ -1682,20 +1709,29 @@
         "f_6016"
       ],
       "sources_cited": [
-        "src_concordia_13D_joyce_oliver",
-        "src_concordia_atom_12A",
-        "src_ia_ymca_montreal_annual_reports_collection"
+        "src_concordia_12L",
+        "src_concordia_p0145_12a_finding_aid",
+        "src_ia_seventh_annual_report_current_camp_1900",
+        "src_mcmorris_thesis",
+        "src_ymf_sgw_ymca_annual_report_1900",
+        "src_ymf_sgw_ymca_annual_report_1903",
+        "src_ymf_sgw_ymca_annual_report_1924",
+        "src_ymf_sgw_ymca_annual_report_1927",
+        "src_ymf_sgw_ymca_annual_report_1932"
       ],
       "open_questions": 5,
       "cross_links": [
-        "camp-jubilee",
-        "directors-index",
-        "founding-1894",
-        "sources-index",
-        "myths-and-legends"
+        "history/interwar-era",
+        "people/cushing-family",
+        "people/directors-index",
+        "people/harold-cross",
+        "people/nelson-mcewen",
+        "people/rl-charlton",
+        "site/indigenous-names-and-land",
+        "site/otoreke-early-years"
       ],
       "file_id": "1sAGFRKb22uggFeMgrSJLllgpSZoAGxa4",
-      "word_count": 1628,
+      "word_count": 628,
       "notes": "v47 protocol test subject. Formal RALPH caught factual conflation. v4.24 RALPH loop (2026-03-15): 8-query web search saturation. No biographical details found online. New facts f_0927-f_0931. Resolution requires Concordia Archives physical/remote access. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -3123,7 +3159,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 1879,
+      "word_count": 1876,
       "notes": "v4.75: McEwen as CCA co-founder with Taylor Statten added. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- added the standardized two-line header (previously had only the old-style HTML-comment header), moved the c_020 (OCA founding-date reconciliation) editorial-resolution narrative into a new visible Revision History section. Corrected open_questions count (was stale at 5, actual is 6). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -3347,9 +3383,9 @@
     },
     {
       "article_id": "cushing-family",
-      "title": "The Cushing Family and YMCA Camping",
+      "title": "The Cushing Family",
       "wiki_folder": "people",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -3410,6 +3446,12 @@
           "at": "2026-09-05T00:00:00Z",
           "by": "auto",
           "task": "RESEARCH"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 4,
@@ -3468,35 +3510,60 @@
         "f_5964",
         "f_5905",
         "f_5907",
-        "f_5903"
+        "f_5903",
+        "f_4987",
+        "f_4988",
+        "f_4992",
+        "f_4993",
+        "f_5902",
+        "f_5904",
+        "f_5972",
+        "f_5984",
+        "f_6067",
+        "f_6155"
       ],
       "sources_cited": [
+        "src_concordia_fonds",
+        "src_cushing_genealogy",
+        "src_dcb_cushing",
         "src_familysearch_cushing_supp",
+        "src_ia_historical_sketch_1901",
+        "src_ia_kanawana_history_1951",
+        "src_ia_sgw_annual_report_1894_1895",
+        "src_ia_ymca_montreal_annual_reports_collection",
+        "src_mcgill_cushing",
         "src_mcmorris_thesis",
+        "src_qahn_howard",
         "src_ymca_yearbook_1893",
         "src_ymca_yearbook_1894",
         "src_ymca_yearbook_1895",
-        "src_ymca_yearbook_1897",
         "src_ymca_yearbook_ia_inventory_2026",
-        "src_ymca_yearbook_1896",
-        "src_ymf_sgw_ymca_annual_report_1990_1991",
-        "src_cache_sgw_ymca_annual_report_1991_1992",
+        "src_ymf_sgw_building_better_citizenship_prospectus_1928",
+        "src_ymf_sgw_ymca_annual_report_1864",
+        "src_ymf_sgw_ymca_annual_report_1867",
+        "src_ymf_sgw_ymca_annual_report_1887_1888",
+        "src_ymf_sgw_ymca_annual_report_1888_1889",
         "src_ymf_sgw_ymca_annual_report_1892_1893",
         "src_ymf_sgw_ymca_annual_report_1893_1894",
-        "src_cache_sgw_ymca_annual_report_1894_1895",
-        "src_ymf_sgw_ymca_annual_report_1895_1896"
+        "src_ymf_sgw_ymca_annual_report_1895_1896",
+        "src_ymf_sgw_ymca_annual_report_1896_1897",
+        "src_ymf_sgw_ymca_annual_report_1900",
+        "src_ymf_sgw_ymca_annual_report_1908",
+        "src_ymf_sgw_ymca_annual_report_1990_1991"
       ],
       "open_questions": 4,
       "cross_links": [
-        "billy-ball",
-        "camp-otoreke",
-        "canadian-camping-movement",
-        "da-budge",
-        "directors-index",
-        "founding-1894"
+        "history/before-1894",
+        "history/founding-1894",
+        "history/wartime-kanawana",
+        "people/billy-ball",
+        "people/boys-work-secretaries",
+        "people/rl-charlton",
+        "people/t-duncan-patton",
+        "site/kanawana-land"
       ],
       "file_id": null,
-      "word_count": 5143,
+      "word_count": 1501,
       "notes": "E1 REVIEW (2026-02-19): Fixed Frederick row in Eight Sons table (birthplace clarified in Occupation column). All 7 checklist items satisfied. Advanced R3-verified → E1-reviewed. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed the old-style HTML-comment header, moved the c_019 contradiction/editorial-resolution narrative into a new Research Notes > Revision History section. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -4256,7 +4323,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 1893,
+      "word_count": 1890,
       "notes": "E1 REVIEW (2026-02-19): Removed unverifiable 'Google Maps' source and '20 km' distance claim. Expanded 'Multiple sources' citation into discrete references (Facts sheet + McMorris). Removed src_oral_aronson (no inline citation). Removed unsourced bullet. Fixed postcard inference. Fixed closure section process language. Split 1967 conference/reports sentence. Renumbered sources 1-10. Added camp-otoreke cross-link to centennial-1967. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, moved the c_008 editorial-resolution narrative into a new Research Notes > Revision History section (article had none before). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -4742,7 +4809,7 @@
         "cushing-family"
       ],
       "file_id": null,
-      "word_count": 2662,
+      "word_count": 2659,
       "notes": "RALPH R1 (2026-02-26): Lake Wilson naming claim CANNOT BE VERIFIED — plausible but no documentary evidence. McConnell family tree confirmed. YMCA connection 1901-1963 documented. 10 new KB facts (f_0516-f_0525). 1 new source (Fong biography). Research SATURATED for online sources. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header (was listing raw source IDs). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6145,9 +6212,9 @@
     },
     {
       "article_id": "rh-hanagan",
-      "title": "R.H. Hanagan",
+      "title": "R. H. Hanagan",
       "wiki_folder": "people",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -6185,6 +6252,12 @@
           "by": "auto",
           "task": "RESEARCH",
           "note": "The whole career, from the Year Book run: Galt 1929-31, a controlled four-year absence, Toronto Central 1936-40, Montreal Central 1941-44, Eastern Community Branch 1945-46, and nothing after. Resolves this article's own flagged non-identification of the 1936 'Ron Hanagan, Toronto Central' -- the superseded paragraph is kept in place. Adds National Council membership, a 1942 conference paper, and a 1951 Toronto social-work lead offered as a lead."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -6203,22 +6276,33 @@
         "f_5341",
         "f_5342",
         "f_5343",
-        "f_5344"
+        "f_5344",
+        "f_5745"
       ],
       "sources_cited": [
+        "src_concordia_fonds",
+        "src_gazette_1942_parade",
+        "src_ia_kanawana_history_1951",
         "src_ia_ymca_montreal_news_bulletin_12_03",
+        "src_mcmorris_thesis",
         "src_umedia_ymca_yearbook_series",
-        "src_canadian_almanac_1917_1918",
+        "src_ymf_1946_ottawa_canoe_trips_brochure",
         "src_ymf_sgw_ymca_annual_report_1943",
         "src_ymf_sgw_ymca_annual_report_1948"
       ],
       "open_questions": 4,
       "cross_links": [
-        "directors-index",
-        "wartime-kanawana"
+        "connections/institutional-lineage/canadian-camping-movement",
+        "history/wartime-kanawana",
+        "people/cushing-family",
+        "people/directors-index",
+        "people/edgar-smee",
+        "people/howie-langille",
+        "people/roy-locke",
+        "traditions/circus-and-cuckoo-day"
       ],
       "file_id": null,
-      "word_count": 2831,
+      "word_count": 795,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -11556,6 +11640,12 @@
           "at": "2026-08-14T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -11569,18 +11659,30 @@
         "f_2046"
       ],
       "sources_cited": [
-        "src_ia_ymca_montreal_annual_reports_collection"
+        "src_cache_sgw_ymca_annual_report_1930",
+        "src_cache_sgw_ymca_annual_report_1935",
+        "src_ia_ymca_montreal_annual_reports_collection",
+        "src_ymf_sgw_ymca_annual_report_1933",
+        "src_ymf_sgw_ymca_annual_report_1940",
+        "src_ymf_sgw_ymca_annual_report_1942",
+        "src_ymf_sgw_ymca_annual_report_1945",
+        "src_ymf_sgw_ymca_annual_report_1949",
+        "src_ymf_sgw_ymca_annual_report_1954",
+        "src_ymf_the_green_triangle_1932_07_30",
+        "src_ymf_the_green_triangle_1933_07_29",
+        "src_ymf_the_green_triangle_1935_07_27"
       ],
       "open_questions": 5,
       "cross_links": [
+        "documents/green-triangle",
+        "history/interwar-era",
         "people/directors-index",
         "people/greig-macdiarmid",
-        "people/nelson-mcewen",
-        "history/interwar-era",
-        "site/camp-becsies"
+        "people/harold-cross",
+        "people/nelson-mcewen"
       ],
       "file_id": null,
-      "word_count": 1657,
+      "word_count": 728,
       "notes": "Created 2026-08-14 from the digitized Montreal YMCA annual reports (complete 1929-1955) and Green Triangle run. Fills the previously-blank 1932-1934 directorship slot; carries a standing caution against merging two different W.H. Spearmans."
     },
     {
@@ -13434,6 +13536,12 @@
           "by": "auto",
           "task": "WRITE",
           "note": "Spun out of a paragraph in directors-index.md on the first criterion of the spinout rule -- his arc runs before and after the camp, and after it by a great deal. The Year Book gave the given name, the entry year of 1920 and an unbroken eight-volume run at North Branch; a QUOTED sweep of the book corpus gave a Rev. Geoffrey Guiton (1892-1947) of Montreal who founded the Fellowship of the West in 1929 and ended as a missionary schoolmaster in India. The article is deliberately written in two halves because the join between them is not established, and a fourth section plus f_5338 exist to stop a later pass promoting it quietly."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -13443,31 +13551,30 @@
         "f_5336",
         "f_5337",
         "f_5338",
-        "f_5339"
+        "f_5339",
+        "f_5742"
       ],
       "sources_cited": [
         "src_brochure_1922",
-        "src_ymf_1922_1923_ymca_north_branch_brochure",
-        "src_gas_bag_1923",
-        "src_umedia_ymca_yearbook_series",
         "src_carrington_anglican_church_in_canada",
-        "src_cooper_blessed_communion",
-        "src_reisner_measure_of_faith",
+        "src_gas_bag_1923",
         "src_storrs_companions_of_the_peace",
         "src_storrs_gods_galloping_girl",
-        "src_thomas_journey_to_india",
-        "src_cache_sgw_ymca_annual_report_1937",
+        "src_umedia_ymca_yearbook_series",
         "src_ymf_sgw_ymca_annual_report_1927",
-        "src_ymf_sgw_ymca_annual_report_1928"
+        "src_ymf_sgw_ymca_annual_report_1928",
+        "src_ymf_the_gas_bag_extra_vol_13_no_1"
       ],
       "open_questions": 4,
       "cross_links": [
-        "directors-index",
-        "founding-1894",
-        "canadian-camping-movement"
+        "documents/green-triangle",
+        "history/first-years-at-lake-kanawana",
+        "people/boys-work-secretaries",
+        "people/staff-1920s",
+        "people/w-j-holliday"
       ],
       "file_id": null,
-      "word_count": 2287
+      "word_count": 744
     },
     {
       "article_id": "boys-work-secretaries",
@@ -13556,7 +13663,7 @@
         "people/w-j-holliday"
       ],
       "file_id": null,
-      "word_count": 1935
+      "word_count": 1934
     },
     {
       "article_id": "wallace-forgie",
@@ -13846,7 +13953,7 @@
     },
     {
       "article_id": "w-j-holliday",
-      "title": "Captain William J. Holliday",
+      "title": "W. J. Holliday",
       "wiki_folder": "people",
       "status": "draft",
       "status_history": [
@@ -13855,37 +13962,49 @@
           "at": "2026-09-07T13:30:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
       "kb_facts_used": [
         "f_5297",
-        "f_5298"
+        "f_5298",
+        "f_5635",
+        "f_5752"
       ],
       "sources_cited": [
-        "src_the_school_magazine_vol2_1913_14",
-        "src_the_school_magazine_vol4_1915_16",
-        "src_the_school_magazine_vol5_1916_17",
+        "src_cache_sgw_ymca_annual_report_1935",
+        "src_ia_sgw_annual_report_1910",
+        "src_umedia_ymca_yearbook_series",
+        "src_ymf_sgw_ymca_annual_report_1906",
+        "src_ymf_sgw_ymca_annual_report_1909",
         "src_ymf_sgw_ymca_annual_report_1917",
         "src_ymf_sgw_ymca_annual_report_1918",
-        "src_umedia_ymca_yearbook_series",
-        "src_ymf_sgw_ymca_annual_report_1942",
-        "src_ymf_sgw_ymca_annual_report_1946",
-        "src_ymf_sgw_ymca_annual_report_1948",
         "src_ymf_sgw_ymca_annual_report_1927",
-        "src_cache_sgw_ymca_annual_report_1935"
+        "src_ymf_sgw_ymca_annual_report_1931",
+        "src_ymf_sgw_ymca_annual_report_1944",
+        "src_ymf_sgw_ymca_annual_report_1946",
+        "src_ymf_sgw_ymca_annual_report_1948"
       ],
       "open_questions": 5,
       "cross_links": [
-        "directors-index",
-        "founding-1894",
-        "the-kanawana-site",
-        "geoffrey-guiton",
-        "harold-cross",
-        "wartime-kanawana"
+        "history/first-years-at-lake-kanawana",
+        "people/boys-work-secretaries",
+        "people/da-budge",
+        "people/directors-index",
+        "people/geoffrey-guiton",
+        "people/greig-macdiarmid",
+        "people/w-h-spearman",
+        "site/camp-otoreke",
+        "site/otoreke-between-the-wars"
       ],
       "file_id": null,
-      "word_count": 2719,
+      "word_count": 773,
       "notes": "Created 2026-09-07 by a p_452 spinout from people/directors-index.md, where 1,143 words about Holliday had accumulated under a heading naming the research episode rather than the man. Entered as draft per project-docs/spinout-rule.md: the prose was reviewed in the index, the structure was not."
     },
     {
@@ -13938,7 +14057,7 @@
         "notable-alumni"
       ],
       "file_id": null,
-      "word_count": 2844,
+      "word_count": 2843,
       "notes": "Created 2026-09-07. The two Kidds were on Kanawana's staff six years apart and were brothers; the material had accumulated inside traditions-and-culture.md's 1940 circus passage, which does not fit two biographies. Filed under notable-alumni on the hub-and-spoke test: J. Roby Kidd would warrant an article if Kanawana had never existed. One article rather than two, on the cushing-family and page-family precedent, because the Kanawana story is one story.",
       "tags": {
         "era": [
@@ -14307,7 +14426,7 @@
         "site/the-kanawana-site"
       ],
       "file_id": null,
-      "word_count": 1284,
+      "word_count": 1283,
       "tags": [
         "history"
       ],
@@ -14882,7 +15001,7 @@
         "traditions/camp-songs-cheers"
       ],
       "file_id": null,
-      "word_count": 1964,
+      "word_count": 1957,
       "tags": [
         "site"
       ],

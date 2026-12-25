@@ -71,7 +71,7 @@ People were coming back. The story goes on in [[history/interwar-era|The Interwa
 - [[people/staff-1920s|On Staff in the 1920s]]
 - [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
 - [[history/interwar-era|The Interwar Era]]
-- [[people/w-j-holliday|Captain William J. Holliday]]
+- [[people/w-j-holliday|W. J. Holliday]]
 - [[people/page-family|The Pagé Family of Saint-Sauveur]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
