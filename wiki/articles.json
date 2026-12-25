@@ -4738,9 +4738,9 @@
     },
     {
       "article_id": "j-w-mcconnell",
-      "title": "J.W. McConnell",
+      "title": "J. W. McConnell",
       "wiki_folder": "people",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -4777,6 +4777,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "REVIEW"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -4809,24 +4815,28 @@
         "f_1874",
         "f_1875",
         "f_1876",
-        "f_1877"
+        "f_1877",
+        "f_2371",
+        "f_4934"
       ],
       "sources_cited": [
-        "src_concordia_12L",
-        "src_concordia_wilson_mcconnell_collection",
         "src_fong_mcconnell_2008",
         "src_ia_kanawana_history_1951",
-        "src_toponymie_lac_wilson_additional"
+        "src_mcconnell_foundation",
+        "src_wikipedia_mcconnell"
       ],
       "open_questions": 3,
       "cross_links": [
-        "the-kanawana-site",
-        "lake-wilson",
-        "founding-1894",
-        "cushing-family"
+        "history/first-years-at-lake-kanawana",
+        "people/page-family",
+        "people/rl-charlton",
+        "site/kanawana-buildings",
+        "site/kanawana-land",
+        "site/lake-wilson",
+        "site/the-kanawana-site"
       ],
       "file_id": null,
-      "word_count": 2659,
+      "word_count": 795,
       "notes": "RALPH R1 (2026-02-26): Lake Wilson naming claim CANNOT BE VERIFIED — plausible but no documentary evidence. McConnell family tree confirmed. YMCA connection 1901-1963 documented. 10 new KB facts (f_0516-f_0525). 1 new source (Fong biography). Research SATURATED for online sources. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header (was listing raw source IDs). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -9029,7 +9039,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 2087,
+      "word_count": 2089,
       "tags": {
         "era": [
           "1970s",
@@ -10181,6 +10191,12 @@
           "at": "2026-08-14T00:00:00Z",
           "by": "auto",
           "task": "VERIFY"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -10200,15 +10216,20 @@
       "sources_cited": [
         "src_devp_leduc_2015",
         "src_flickr_kanawana_plaque_album",
-        "src_linkedin_leduc"
+        "src_linkedin_leduc",
+        "src_oral_aronson"
       ],
       "open_questions": 2,
       "cross_links": [
-        "directors-index",
-        "sean-day"
+        "history/modern-era",
+        "people/directors-index",
+        "people/morgan-carter",
+        "people/sean-day",
+        "people/section-directors",
+        "traditions/cit-lit-program"
       ],
       "file_id": null,
-      "word_count": 485,
+      "word_count": 384,
       "notes": "2026-07-11: Workstream C (institutional-role director) spawn, split from directors-index.md Two-Tier Era On-Site Directors table. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -11255,6 +11276,12 @@
           "at": "2026-08-14T00:00:00Z",
           "by": "auto",
           "task": "VERIFY"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -11280,24 +11307,24 @@
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
-        "src_oral_aronson",
-        "src_spirit_kanawana_blog",
-        "src_ymcaquebec_annualreport_2009",
-        "src_oral_aronson_westmount_bus_2026",
         "src_kk_prep_guide_2026",
-        "src_oral_aronson_alex_ballhorn",
-        "src_oral_aronson_bollhorn_siblings"
+        "src_oral_aronson",
+        "src_oral_aronson_westmount_bus_2026",
+        "src_spirit_kanawana_blog",
+        "src_ymcaquebec_annualreport_2009"
       ],
       "open_questions": 3,
       "cross_links": [
-        "sean-day",
-        "myths-and-legends",
-        "green-triangle",
-        "camp-songs-cheers",
-        "directors-index"
+        "history/kanawana-today",
+        "people/local-advisory-committee",
+        "people/notable-alumni/chris-adam",
+        "people/sean-day",
+        "traditions/cheers-and-yells",
+        "traditions/chopsy",
+        "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 1124,
+      "word_count": 473,
       "notes": "2026-07-11: Spawned per operator's direct authorization revising the C5 privacy policy (see plan file Status Update). Subject is also this KB's own primary oral-history source -- a novel situation flagged transparently in Research Notes. Per operator's explicit instruction, personal/family detail from f_0566 (wife, daughters, neighborhood) deliberately excluded even though he published it himself; article covers camp history and public/professional role only. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -11335,6 +11362,12 @@
           "at": "2026-08-28T00:00:00Z",
           "by": "auto",
           "task": "RESEARCH"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -11349,19 +11382,18 @@
         "f_2329"
       ],
       "sources_cited": [
-        "src_flickr_kanawana_plaque_album",
-        "src_oral_aronson_cit_1995",
-        "src_oral_aronson_erin_correction",
-        "src_oral_aronson_alex_ballhorn",
-        "src_oral_aronson_bollhorn_siblings"
+        "src_flickr_kanawana_plaque_album"
       ],
       "open_questions": 3,
       "cross_links": [
-        "matt-aronson",
-        "directors-index"
+        "people/local-advisory-committee",
+        "people/matt-aronson",
+        "people/multi-year-index",
+        "traditions/cit-lit-program",
+        "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 1120,
+      "word_count": 312,
       "notes": "2026-07-11: Spawned per operator's direct authorization revising the C5 privacy policy. Only 2 bare plaque-transcription facts exist; per operator's explicit choice, no invented tenure/roles/biography beyond what the plaques show. No new research conducted.",
       "tags": {
         "era": [
@@ -11468,11 +11500,17 @@
       "article_id": "francois-dauphin",
       "title": "François Dauphin",
       "wiki_folder": "people",
-      "status": "stub",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
           "at": "2026-07-11T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
         }
@@ -11488,12 +11526,14 @@
       ],
       "open_questions": 2,
       "cross_links": [
-        "directors-index",
-        "sean-day",
-        "modern-era"
+        "history/green-camp",
+        "history/modern-era",
+        "people/directors-index",
+        "people/nicolas-garcia",
+        "people/sean-day"
       ],
       "file_id": null,
-      "word_count": 327,
+      "word_count": 287,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy. Genuinely thin -- single-year annual-report title only. No new research conducted.",
       "tags": {
         "era": [
@@ -11594,6 +11634,12 @@
           "at": "2026-08-14T00:00:00Z",
           "by": "auto",
           "task": "VERIFY"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -11603,7 +11649,10 @@
         "f_1733",
         "f_1750",
         "f_1764",
-        "f_1765"
+        "f_1765",
+        "f_5581",
+        "f_5763",
+        "f_5768"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
@@ -11616,13 +11665,15 @@
       ],
       "open_questions": 2,
       "cross_links": [
-        "directors-index",
-        "david-leduc",
-        "gary-white",
-        "modern-era"
+        "history/modern-era",
+        "people/david-leduc",
+        "people/directors-index",
+        "people/gary-white",
+        "people/joanna-hoad",
+        "people/local-advisory-committee"
       ],
       "file_id": null,
-      "word_count": 992,
+      "word_count": 492,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -12121,7 +12172,7 @@
       "article_id": "james-h-turner",
       "title": "James H. Turner",
       "wiki_folder": "people",
-      "status": "R3-verified",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -12140,6 +12191,12 @@
           "at": "2026-12-23T00:00:00Z",
           "by": "auto",
           "task": "VERIFY"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -12160,10 +12217,8 @@
         "src_cache_sgw_ymca_annual_report_1967",
         "src_cache_sgw_ymca_annual_report_1971_1972",
         "src_cache_sgw_ymca_annual_report_1972_1973",
-        "src_ia_kanawana_directors_report_1976",
         "src_ia_kanawana_report_1970",
         "src_ia_kanawana_report_1971",
-        "src_ia_kanawana_report_1977",
         "src_ymf_news_release_1969_11_28",
         "src_ymf_news_release_1970_09_25",
         "src_ymf_newsletter_1968_11_28",
@@ -12175,15 +12230,21 @@
       ],
       "open_questions": 3,
       "cross_links": [
+        "history/coeducation-gender",
         "people/a-ross-seaman",
-        "people/roy-locke",
         "people/directors-index",
-        "traditions/environmental-history",
         "people/geoff-anderson",
-        "people/leo-robitaille"
+        "people/leo-robitaille",
+        "people/roy-locke",
+        "site/camp-becsies",
+        "site/kanawana-land",
+        "traditions/canoe-trips",
+        "traditions/horses-and-farm-animals",
+        "traditions/programs-activities",
+        "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 1376,
+      "word_count": 1250,
       "notes": "Verified claim by claim 2026-12-23 (p_287)."
     },
     {
@@ -12872,7 +12933,7 @@
       "article_id": "julien-tasse",
       "title": "Julien Tassé",
       "wiki_folder": "people",
-      "status": "R3-verified",
+      "status": "draft",
       "status_history": [
         {
           "status": "draft",
@@ -12885,6 +12946,12 @@
           "at": "2026-09-02T11:46:42Z",
           "by": "auto",
           "task": "VERIFY"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -12896,33 +12963,42 @@
         "f_1589",
         "f_1590",
         "f_1703",
-        "f_1704"
+        "f_1704",
+        "f_2387",
+        "f_2439",
+        "f_5824"
       ],
       "sources_cited": [
-        "src_oral_aronson_julien_tasse_caretaker",
         "src_flickr_kanawana_plaque_album",
-        "src_oral_aronson_tasse_family",
-        "src_ia_kanawana_report_1964",
         "src_ia_kanawana_directors_report_1976",
+        "src_ia_kanawana_report_1964",
         "src_ia_kanawana_report_1965",
         "src_ia_kanawana_report_1970",
-        "src_ia_kanawana_report_1971",
         "src_ia_kanawana_report_1973",
         "src_ia_kanawana_report_1974",
         "src_ia_kanawana_report_1975",
-        "src_ymf_1965_the_chestnut",
-        "src_ia_kanawana_report_1977"
+        "src_ia_kanawana_report_1977",
+        "src_oral_aronson_julien_tasse_caretaker",
+        "src_oral_aronson_tasse_family",
+        "src_ymf_1965_the_chestnut"
       ],
       "open_questions": 5,
       "cross_links": [
-        "site/the-kanawana-site",
+        "history/coeducation-gender",
+        "people/derek-walsh",
+        "people/james-h-turner",
         "people/multi-year-index",
-        "meta/plaque-audit",
-        "people/directors-index"
+        "people/staff-of-1977",
+        "site/dining-hall",
+        "site/kanawana-buildings",
+        "site/kanawana-land",
+        "site/the-kanawana-site",
+        "traditions/acid-rain",
+        "traditions/horses-and-farm-animals",
+        "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 2051,
-      "reader_facing": true
+      "word_count": 1108
     },
     {
       "article_id": "derek-walsh",
@@ -13461,6 +13537,12 @@
           "at": "2026-09-06T00:00:00Z",
           "by": "auto",
           "task": "RESEARCH"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -13470,25 +13552,23 @@
         "f_6294"
       ],
       "sources_cited": [
-        "src_ia_the_lookout_1993",
-        "src_ymf_annual_report_1989_202301",
         "src_cache_sgw_ymca_annual_report_1990",
         "src_cache_sgw_ymca_annual_report_1991",
-        "src_ymf_sgw_ymca_annual_report_1992",
-        "src_cache_sgw_ymca_annual_report_1993",
-        "src_cache_sgw_ymca_annual_report_1994",
-        "src_ymf_sgw_ymca_annual_report_1995"
+        "src_ia_the_lookout_1993",
+        "src_ymf_annual_report_1989_202301",
+        "src_ymf_sgw_ymca_annual_report_1952",
+        "src_ymf_sgw_ymca_annual_report_1992"
       ],
       "open_questions": 5,
       "cross_links": [
-        "camp-oolahwan",
-        "bruce-netherwood",
-        "camp-songs-cheers",
-        "centennial-1994",
-        "directors-index"
+        "connections/related-camps/camp-oolahwan",
+        "history/camperships",
+        "history/centennial-1994",
+        "people/kanawana-committee",
+        "traditions/camp-songs-cheers"
       ],
       "file_id": null,
-      "word_count": 1292,
+      "word_count": 539,
       "notes": "Spawned 2026-09-06 under p_441 from the first cover-to-cover read of The Lookout Vol. 1 No. 3.",
       "tags": {
         "era": [

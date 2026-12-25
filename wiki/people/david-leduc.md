@@ -1,36 +1,42 @@
 # David Leduc
 
-*Status: draft | Sources: 3*
-*Last Updated: 2026-07-11*
+*Status: draft | Sources: 5*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-David "Dave" Leduc served as on-site Director of Camp Kanawana for a single summer, 2004, succeeding Morgan Carter. **No Executive Director is documented for 2004** — Gary White's confirmed Kanawana tenure ended in FY2001–2002 (conflict c_015, resolved), and Sean Day's documented Executive Directorship begins in 2005. He went on to a long career in international development and philanthropic administration.
+David Leduc, called Dave at camp, directed Kanawana in the summer of 2004. Two years earlier Leduc had been training its young leaders. Work of a wider kind came afterwards, with community groups in the Middle East and then at the head of a Canadian aid organization.
 
-## Directorship (2004)
+## The leaders of 2002
 
-Leduc managed all of Kanawana's summer and winter programs — recruitment, training, and supervision of 75 employees, all operational budgets, and the safety and security of 800 participants — and developed an intensive youth leadership program, reporting to the camp's Board of Directors.^1 That self-described remit — year-round programming and all operational budgets — reads broader than the three-season on-site Director role the two-tier structure defines, a tension the sources do not resolve. A 2002 dining-hall plaque names him as one of two Directors of that year's LIT program, alongside Avigail Aronoff, placing him at the camp in a staff capacity at least two years before his 2004 directorship.^2
+In 2002 Leduc and Avigail Aronoff were the directors of the Leaders in Training, a group of nineteen. Their names are in the corner of the board that the group painted that summer, across from those of the two trippers, Helena Longpré and Jon Mee.[^1]
 
-## Career Beyond Kanawana
+![The LIT plaque of 2002](../../assets/images/plaques/lit-2002.jpg)
+*The Leaders in Training of 2002. The directors are at the lower right. Copyright All rights reserved by Kanawana.*
 
-Leduc holds an undergraduate degree in International Development from Dalhousie University and an MBA in Management from McGill University (2006–2011).^1 **Before** his Kanawana directorship he served as Oxfam-Québec's Lebanon Coordinator for the "Across Borders Project" (March 2000 – June 2002), managing programs in Palestinian refugee camps and securing $340,000 in funding — a role that ended two years before the 2004 summer, and which sits alongside his documented 2002 presence at the camp as an LIT program director.^1 ^2 He was Director of Operations at McGill University's International Community Action Network (ICAN) for approximately 11 years, and was appointed Executive Director of Development and Peace (the Canadian Catholic Organization for Development and Peace) on July 28, 2015, replacing Michael Casey, heading a team of 80 employees.^1 ^3 He later held a role as Director of Philanthropy (Quebec) at Pathways to Education Canada.^1
+One of those nineteen was Matt Hamerman, who went on to direct a section, as [[people/section-directors|The Section Directors]] tells. "Dave Leduc" is on the big staff board of 2002 as well.[^2]
 
-## Open Questions
+## The summer of 2004
 
-1. [Nice-to-have] Why did Leduc's directorship last only a single summer (2004)? No source explains the short tenure.
-2. [Nice-to-have] What years exactly did Leduc's earlier 2002 LIT-program directorship role span, and how does it relate to his later camp directorship?
+Leduc took over from [[people/morgan-carter|Morgan Carter]] as director at camp, and stayed for one summer.[^3] By Leduc's own account the job came with a staff of 75 and the safety of 800 campers, and with the camp's winter programs as well as its summer ones.[^4] It also included developing an intensive leadership program for young people. The next year [[people/sean-day|Sean Day]] began a much longer run in charge.
+
+## After camp
+
+For eleven years Leduc was director of operations of a McGill University program that worked with community organizations in the Middle East. In July 2015 Development and Peace, the Canadian Catholic aid organization, named Leduc its executive director.[^5]
 
 ## Related Articles
 
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[people/morgan-carter|Morgan Carter]]
 - [[people/sean-day|Sean Day]]
+- [[people/section-directors|The Section Directors]]
+- [[traditions/cit-lit-program|The CIT and LIT Program]]
+- [[history/modern-era|The Modern Era]]
 
 ## Sources
 
-1. LinkedIn profile (davidgleduc); oral history, Matt Aronson [src_linkedin_leduc].
-2. Kanawana Flickr "Plaque" album, "LIT 2002" plaque [src_flickr_kanawana_plaque_album].
-3. Development and Peace press release (2015) [src_devp_leduc_2015].
-
-## Research Notes
-
-<!-- RALPH process log (informal, not reader-facing). This article synthesizes an already-documented table row in directors-index.md's "Two-Tier Era" On-Site Directors table (facts f_0755, f_0853, f_1478-f_1483, f_1650, f_1707, f_1733), itself the product of R4's 2026-03-15 LinkedIn deep search plus later oral-history refinement (f_1733 corrected the tenure to the single summer of 2004, superseding an earlier "late 1990s" estimate). No new web research was conducted for this spawn. -->
+[^1]: "LITs 2002" plaque, Kanawana dining hall. <!-- f_1650 src_flickr_kanawana_plaque_album -->
+[^2]: "Staff 02" plaque, Kanawana dining hall. <!-- f_1707 src_flickr_kanawana_plaque_album -->
+[^3]: Oral history, Matt Aronson, the only source for the year. <!-- src_oral_aronson -->
+[^4]: David Leduc, professional profile, which does not date the job. <!-- f_1478 src_linkedin_leduc -->
+[^5]: Development and Peace, news release, 28 July 2015. The McGill program was the International Community Action Network. <!-- f_1483 src_devp_leduc_2015 -->

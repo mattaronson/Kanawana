@@ -1,32 +1,30 @@
 # François Dauphin
 
-*Status: stub | Sources: 2*
-*Last Updated: 2026-07-11*
+*Status: draft | Sources: 3*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-François Dauphin held a head-office administrative title, "Directeur YMCA Kanawana," in the Montreal YMCA's 2007 Senior Management roster — a previously undocumented director, discovered only in a direct 2026-07 read of the archived annual report. His documented tenure is brief and administratively ambiguous.
+For one year, 2007, the Montreal YMCA's list of senior managers had François Dauphin down as director of Kanawana. It was a busy year for the camp, which was in the middle of rebuilding itself as [[history/green-camp|Quebec's first green camp]]. What part Dauphin had in that is not recorded.
 
-## Documented Role (2007)
+## One line in a report
 
-The Montreal YMCA's 2007 Annual Report lists, in its Senior Management ("Cadres supérieurs") roster: "Dauphin, François — Directeur YMCA Kanawana."^1 By the 2008 report, he had moved to "Directeur, Centre Y Guy-Favreau," a different YMCA branch.^2 This single-year appearance is read as a head-office administrative designation held concurrently with Sean Day's on-site directorship that year, rather than a separate on-site directorship — see [[people/directors-index|Directors and Staff of Camp Kanawana]]'s Two-Tier Era discussion for the fuller reasoning and the open structural question this raises about how the annual reports' single "Director" listings map onto the Executive/on-site split.
+The YMCA's annual report for 2007 gives the title in French, "Directeur YMCA Kanawana."[^1] In the report for 2008 Dauphin has moved to the city, as director of the Centre Y Guy-Favreau, and the name beside Kanawana is [[people/sean-day|Sean Day]].[^2]
 
-## Open Questions
+Day was already there. The camp's own website had been calling Day the director of the summer camp and its programs since the end of 2005, and [[people/nicolas-garcia|Nicolas Garcia]] is remembered as the director at the lake in those years.[^3] So Dauphin's place was most likely at the YMCA's offices, with the camp as one of the things to look after, though no document spells out how the work was shared.
 
-1. [Important] What was Dauphin's actual scope of responsibility for Kanawana in 2007 — did his title reflect genuine authority over the camp, or an administrative designation that did not involve day-to-day operational control (which appears to have remained with Sean Day that year)?
-2. [Nice-to-have] No biographical detail beyond his 2007–2008 YMCA branch-director career has been found — no obituary, LinkedIn profile, or other independent record.
+Kanawana had split the job before. From 1995 it often had one director in the city and another at camp, and [[people/directors-index|Directors and Staff of Camp Kanawana]] sets out who was where.
 
 ## Related Articles
 
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[people/sean-day|Sean Day]]
+- [[people/nicolas-garcia|Nicolas Garcia]]
+- [[history/green-camp|Quebec's First Green Camp]]
 - [[history/modern-era|The Modern Era]]
 
 ## Sources
 
-1. Les YMCA du Québec, Rapport Annuel 2007 [src_ymcaquebec_annualreport_2007].
-2. Les YMCA du Québec, Rapport Annuel 2008 [src_ymcaquebec_annualreport_2008].
-
-## Research Notes
-
-<!-- RALPH process log (informal, not reader-facing). This article was spawned per the operator's 2026-07-11 revision to the C5 privacy policy. Synthesizes already-researched facts (f_1759, f_1762) from directors-index.md's Two-Tier Era table. No new web research was conducted for this spawn. Kept at stub status given genuine thinness -- only a single-year annual-report title, no independent corroboration of any Kanawana-specific role. -->
+[^1]: Les YMCA du Québec, *Rapport annuel 2007*, list of senior managers. <!-- f_1759 src_ymcaquebec_annualreport_2007 -->
+[^2]: Les YMCA du Québec, *Rapport annuel 2008*. <!-- f_1762 src_ymcaquebec_annualreport_2008 -->
+[^3]: Contact page of the Camp YMCA Kanawana website, December 2005 to December 2007; for Garcia, the recollection of Matt Aronson.

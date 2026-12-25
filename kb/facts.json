@@ -573,7 +573,7 @@
     },
     {
       "fact_id": "f_0034",
-      "claim": "J.W. McConnell led a YMCA fundraising campaign in 1909 raising $300,000",
+      "claim": "J.W. McConnell led a YMCA fundraising campaign in 1909 raising $300,000 || CORRECTION 2026-12-25: the Montreal YMCA's annual report for the year ending 30 April 1910 names John W. Ross as chairman of the campaign, with J. W. McConnell chairman of ten teams; it raised $321,749.39 in thirteen days. The report is preferred (src_ymf_sgw_ymca_annual_report_1910).",
       "sources": [
         "src_wikipedia_mcconnell"
       ],
@@ -8818,7 +8818,7 @@
     },
     {
       "fact_id": "f_0521",
-      "claim": "J.W. McConnell led a YMCA fundraising campaign in 1909 that raised over $300,000.",
+      "claim": "J.W. McConnell led a YMCA fundraising campaign in 1909 that raised over $300,000. || CORRECTION 2026-12-25: the Montreal YMCA's annual report for the year ending 30 April 1910 names John W. Ross as chairman of the campaign, with J. W. McConnell chairman of ten teams; it raised $321,749.39 in thirteen days. The report is preferred (src_ymf_sgw_ymca_annual_report_1910).",
       "sources": [
         "src_mcconnell_foundation"
       ],
