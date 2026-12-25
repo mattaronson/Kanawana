@@ -23,7 +23,7 @@ Percy H. Cushing grew up in the Junior Department. He was on its committee in 18
 
 By 1893 he was on the staff,[^11] and that June he took over the boys' work. The report for his first year said: "It has been by his effort, plan and organization, with God's blessing, that the work has been so faithfully carried out."[^12]
 
-So he was the boys' secretary when the first summer camp was held in 1894. No paper of the time says who led the boys on that trip. [[history/founding-1894|The story of that summer]] is told on its own page.
+So he was the boys' secretary when the first summer camp was held in 1894. No paper of the time says who led the boys on that trip. The camp has long given the credit to [[people/billy-ball|Billy Ball]]. [[history/founding-1894|The story of that summer]] is told on its own page.
 
 ![Page 38 of the 1894-95 annual report](../../assets/images/documents/1895-annual-report-first-summer-camp.jpg)
 *The page that reports the first summer camp also says goodbye to Percy Cushing, near the bottom. YMCA of Montreal fonds, Concordia University.*

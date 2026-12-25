@@ -82,7 +82,7 @@ Some 240 houses stand around Lac des Becs-Scie today, some of them lived in all 
 - [[people/greig-macdiarmid|Greig Macdiarmid]]
 - [[documents/green-triangle|The Green Triangle]]
 - [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
-- [[connections/institutional-lineage/ymca-quebec-history|The YMCA of Montreal]]
+- [[connections/institutional-lineage/ymca-quebec-history|The Montreal YMCA, Kanawana's Parent]]
 
 ## Sources
 

@@ -311,7 +311,7 @@
         "people/w-j-holliday"
       ],
       "file_id": "1iOHcDJeDgo5VFTfb46EQ6JrFYuZaZie5",
-      "word_count": 1043,
+      "word_count": 1046,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, nested the standalone 'Revision History' heading under a new parent 'Research Notes' heading per the wiki-wide convention. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -2584,7 +2584,7 @@
         "site/otoreke-ski-lodge"
       ],
       "file_id": null,
-      "word_count": 1852,
+      "word_count": 1853,
       "notes": "E1 REVIEW (2026-02-19): Added inline ^1-^5 citations throughout body text. Standardized all name mentions to 'Harold C. Cross'. Added Related Articles section. Added priority tags to Open Questions. Advanced R3-verified → E1-reviewed. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged. | 2026-09-06: two lending-restricted items read through Open Library search-inside -- Henry F. Hall's The Georgian Spirit (1966 preface) names Cross 'historian of the Montreal YMCA'; the American Rose Annual 1970 lead is recorded and deliberately NOT identified.",
       "tags": {
         "era": [
@@ -2747,7 +2747,7 @@
         "traditions/environmental-history"
       ],
       "file_id": null,
-      "word_count": 1538,
+      "word_count": 1542,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed the old-style HTML-comment header, replaced with the standardized two-line header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -3159,7 +3159,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 1876,
+      "word_count": 1874,
       "notes": "v4.75: McEwen as CCA co-founder with Taylor Statten added. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- added the standardized two-line header (previously had only the old-style HTML-comment header), moved the c_020 (OCA founding-date reconciliation) editorial-resolution narrative into a new visible Revision History section. Corrected open_questions count (was stale at 5, actual is 6). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -3563,7 +3563,7 @@
         "site/kanawana-land"
       ],
       "file_id": null,
-      "word_count": 1501,
+      "word_count": 1511,
       "notes": "E1 REVIEW (2026-02-19): Fixed Frederick row in Eight Sons table (birthplace clarified in Occupation column). All 7 checklist items satisfied. Advanced R3-verified → E1-reviewed. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed the old-style HTML-comment header, moved the c_019 contradiction/editorial-resolution narrative into a new Research Notes > Revision History section. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -4689,7 +4689,7 @@
         "traditions/order-of-owens"
       ],
       "file_id": null,
-      "word_count": 1240,
+      "word_count": 1243,
       "notes": "v4.75: Pip Caddell full genealogy (The Peerage). James Caddell biography expanded (CMAT memorial). Andrew Caddell career timeline. Tara Newell post-2005 career. Pip Award 2019-2023 exhausted. OQ3 resolved. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header (was listing raw source IDs). Body prose was already clean. No facts, citations, or open questions dropped; status unchanged. | 2026-08-14: cross-linked to the new traditions/order-of-owens.md.",
       "tags": {
         "era": [
@@ -6065,9 +6065,9 @@
     },
     {
       "article_id": "taylor-statten",
-      "title": "Taylor Statten and the Canadian Camping Movement",
+      "title": "Taylor Statten, the Chief",
       "wiki_folder": "connections/institutional-lineage",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -6137,6 +6137,12 @@
           "by": "auto",
           "task": "VERIFY",
           "note": "The 1914 CSET date traced to its source and it is Wikipedia, the only thing this wiki cites for it. Recorded beside the date in the prose; the date is left standing and c_069 carries the recommendation, because changing a central claim of an E1-reviewed article is an editorial call."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 3,
@@ -6169,21 +6175,27 @@
         "f_5358"
       ],
       "sources_cited": [
-        "src_burry_thesis_1985",
-        "src_ia_canadian_camping_collection",
         "src_boys_own_book_1929",
-        "src_cset_manual_tuxis_1918"
+        "src_burry_thesis_1985",
+        "src_cset_manual_tuxis_1918",
+        "src_ia_canadian_camping_collection",
+        "src_mcgill_daily_1918_02_26"
       ],
       "open_questions": 2,
       "cross_links": [
-        "canadian-camping-movement",
-        "hedley-dimock",
-        "canoe-trips",
-        "traditions-and-culture",
-        "wallace-forgie"
+        "connections/institutional-lineage/association-founding-dates",
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/hedley-s-dimock",
+        "connections/institutional-lineage/indian-lore-programming",
+        "connections/institutional-lineage/mary-edgar",
+        "connections/institutional-lineage/wallace-forgie",
+        "people/a-ross-seaman",
+        "people/hedley-dimock",
+        "traditions/canoe-trips",
+        "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 2400,
+      "word_count": 1670,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, moved the c_020 editorial-resolution narrative into a new Research Notes > Revision History section. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6586,7 +6598,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 1847,
+      "word_count": 1848,
       "notes": "RALPH R1 complete (2026-06-21): 30+ web searches returned zero new facts. Article meets draft criteria (Overview summary, 3 content sections, 3 sources). All remaining open questions require physical Concordia Archives access (P0145/12G). BAnQ newspaper facts (f_1326-f_1339) checked — none mention Camp Perrot. Advanced stub→draft. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- removed duplicate old-style HTML-comment header, moved the '12G sub-series' correction and the Batch 7 research-pass summary into a new Research Notes > Revision History section (this article previously had no Research Notes section). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6929,9 +6941,9 @@
     },
     {
       "article_id": "voyageur-canoe-pageant",
-      "title": "The Centennial Voyageur Canoe Pageant (1967)",
+      "title": "Across Canada by Canoe: The Voyageur Pageant of 1967",
       "wiki_folder": "connections/institutional-lineage",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -6962,6 +6974,12 @@
           "at": "2026-07-09T18:00:00Z",
           "by": "auto",
           "task": "RESEARCH"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 3,
@@ -6994,16 +7012,24 @@
         "f_2224",
         "f_2225"
       ],
-      "sources_cited": [],
+      "sources_cited": [
+        "src_canada_ehx_pageant",
+        "src_cbc_archives_pageant",
+        "src_guysborough_journal",
+        "src_paddling_mag_pageant",
+        "src_wikipedia_morse",
+        "src_wikipedia_starkell",
+        "src_wikipedia_voyageur_pageant"
+      ],
       "open_questions": 4,
       "cross_links": [
-        "centennial-1967",
-        "canoe-trips",
-        "canadian-camping-movement",
-        "taylor-statten"
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/taylor-statten",
+        "history/centennial-1967",
+        "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 1620,
+      "word_count": 1332,
       "tags": {
         "era": [
           "1960s"
@@ -7353,9 +7379,9 @@
     },
     {
       "article_id": "ymca-quebec-history",
-      "title": "The YMCA of Montreal / YMCAs of Quebec",
+      "title": "The Montreal YMCA, Kanawana's Parent",
       "wiki_folder": "connections/institutional-lineage",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -7392,6 +7418,12 @@
           "at": "2026-07-10T06:00:00Z",
           "by": "auto",
           "task": "RESEARCH"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 3,
@@ -7419,25 +7451,58 @@
         "f_5905",
         "f_5909",
         "f_6154",
-        "f_1452"
+        "f_1452",
+        "f_5764",
+        "f_5765",
+        "f_5775"
       ],
       "sources_cited": [
+        "src_cache_sgw_ymca_annual_report_1994",
         "src_concordia_drummond_ymca_building",
-        "src_ymca_canada_history",
+        "src_ia_historical_sketch_1901",
+        "src_newswire_ymca_2019",
+        "src_observatoire_ymca",
+        "src_ymca_audette_2024",
+        "src_ymca_quebec_history",
         "src_ymcaquebec_downtown_sale_2023",
-        "src_ymf_sgw_ymca_annual_report_1988"
+        "src_ymcaquebec_kanawana_adventure_2024",
+        "src_ymf_annual_report_1976_125_colourful_years",
+        "src_ymf_sgw_building_better_citizenship_prospectus_1928",
+        "src_ymf_sgw_ymca_annual_report_1863",
+        "src_ymf_sgw_ymca_annual_report_1980_1981",
+        "src_ymf_sgw_ymca_annual_report_1981_1982",
+        "src_ymf_sgw_ymca_annual_report_1985",
+        "src_ymf_sgw_ymca_annual_report_1997",
+        "src_ymf_sgw_ymca_annual_report_2002_2003",
+        "src_ymf_sgw_ymca_annual_report_2004_2005",
+        "src_ymf_sgw_ymca_annual_report_2009",
+        "src_ymf_sgw_ymca_community_report_2010",
+        "src_ymf_sgw_ymca_community_report_2011",
+        "src_ymf_sgw_ymca_community_report_2012",
+        "src_ymf_sgw_ymca_community_report_2013",
+        "src_ymf_the_montreal_ymca_1851_2001_anniversary_publication",
+        "src_ymf_ymca_impact_report_2025",
+        "src_ymf_ymca_rapport_impact_2024"
       ],
       "open_questions": 3,
       "cross_links": [
-        "founding-1894",
-        "directors-index",
-        "stuart-mclean",
-        "camp-weredale",
-        "canadian-camping-movement",
-        "association-founding-dates"
+        "connections/institutional-lineage/association-founding-dates",
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/sgw-concordia-connection",
+        "connections/related-camps/camp-weredale",
+        "history/founding-1894",
+        "history/oldest-camp-question",
+        "people/billy-ball",
+        "people/da-budge",
+        "people/directors-index",
+        "people/harold-cross",
+        "people/kanawana-committee",
+        "people/local-advisory-committee",
+        "people/notable-alumni/john-cleghorn",
+        "people/notable-alumni/stuart-mclean"
       ],
       "file_id": null,
-      "word_count": 2585,
+      "word_count": 1828,
       "tags": {
         "era": [
           "1850s",
@@ -7782,7 +7847,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 1713,
+      "word_count": 1716,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- trimmed the header's dated parenthetical; fixed a genuine citation-numbering bug where the Sources list had two entries each numbered '17.' and '22.' (disambiguated as 17b./22b., three inline markers corrected to point at the right one). No facts, source content, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8433,7 +8498,7 @@
         "traditions/groups-at-kanawana"
       ],
       "file_id": null,
-      "word_count": 1871,
+      "word_count": 1876,
       "tags": {
         "era": [
           "1960s",
@@ -8556,7 +8621,7 @@
         "site/the-kanawana-site"
       ],
       "file_id": null,
-      "word_count": 1651,
+      "word_count": 1652,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header, softened a dated bold-label marker in prose. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8646,7 +8711,7 @@
         "ymca-quebec-history"
       ],
       "file_id": null,
-      "word_count": 2489,
+      "word_count": 2486,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass (FINAL article of Wave 2) -- removed a duplicate old-style HTML-comment header, softened a dated bold-label marker in prose. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8764,7 +8829,7 @@
         "site/otoreke-ski-lodge"
       ],
       "file_id": null,
-      "word_count": 1571,
+      "word_count": 1572,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header, corrected the Sources count in the header (was 8, actual is 9). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -12442,7 +12507,7 @@
       "article_id": "knights-of-kanawana",
       "title": "The Order of the Knights of Kanawana",
       "wiki_folder": "traditions",
-      "status": "R3-verified",
+      "status": "draft",
       "status_history": [
         {
           "status": "draft",
@@ -12455,6 +12520,12 @@
           "at": "2026-09-02T11:46:42Z",
           "by": "auto",
           "task": "VERIFY"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -12463,7 +12534,13 @@
         "f_2110",
         "f_2335",
         "f_2336",
-        "f_2342"
+        "f_2342",
+        "f_4808",
+        "f_4815",
+        "f_4816",
+        "f_4818",
+        "f_4820",
+        "f_5890"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
@@ -12474,14 +12551,16 @@
       ],
       "open_questions": 5,
       "cross_links": [
-        "traditions/traditions-and-culture",
-        "traditions/order-of-owens",
+        "history/coeducation-gender",
         "people/multi-year-index",
-        "meta/plaque-audit",
-        "history/coeducation-gender"
+        "traditions/badges-and-honours",
+        "traditions/chopsy",
+        "traditions/order-of-owens",
+        "traditions/pip-alumni-award",
+        "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1823
+      "word_count": 1166
     },
     {
       "article_id": "named-places-and-camp-vocabulary",
@@ -13429,7 +13508,7 @@
         "traditions/order-of-owens"
       ],
       "file_id": null,
-      "word_count": 1851,
+      "word_count": 1852,
       "open_questions": 8
     },
     {
@@ -13667,7 +13746,7 @@
     },
     {
       "article_id": "wallace-forgie",
-      "title": "A. Wallace Forgie",
+      "title": "Wallace Forgie, the Commodore",
       "wiki_folder": "connections/institutional-lineage",
       "status": "draft",
       "status_history": [
@@ -13677,6 +13756,12 @@
           "by": "auto",
           "task": "WRITE",
           "note": "Closes p_345, which had asked for a Forgie stub since an earlier session and had been held back because he has no Kanawana role and was written adequately into canadian-camping-movement.md. What tipped it was a quoted book-corpus sweep: the 1918 C.S.E.T. manual names him Secretary of the C.S.E.T. Committee and the 1929 Boy's Own Book credits him with the Luke 2:52 fourfold idea in 1907. That is an arc of his own and a subject three other articles want to link to. Raises conflict c_069 on CSET's founding date and authorship; nothing overwritten."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -13685,23 +13770,33 @@
         "f_5349",
         "f_5350",
         "f_5351",
-        "f_5352"
+        "f_5352",
+        "f_5391",
+        "f_5392",
+        "f_5393",
+        "f_5394"
       ],
       "sources_cited": [
-        "src_cset_manual_tuxis_1918",
         "src_boys_own_book_1929",
-        "src_umedia_ymca_yearbook_series",
+        "src_cache_canadiancampingmagazine_vol10_no3_1958april",
+        "src_cache_canadiancampingmagazine_vol20_no2_1968winter",
+        "src_cache_canadiancampingmagazine_vol38_no1_1986summer",
+        "src_cset_manual_tuxis_1918",
+        "src_ia_canadian_camping_collection",
         "src_icre_yearbook_1924",
-        "src_mcgill_daily_1918_02_26"
+        "src_mcgill_daily_1918_02_26",
+        "src_umedia_ymca_yearbook_series"
       ],
       "open_questions": 7,
       "cross_links": [
-        "canadian-camping-movement",
-        "taylor-statten",
-        "hedley-dimock"
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/hedley-s-dimock",
+        "connections/institutional-lineage/taylor-statten",
+        "connections/institutional-lineage/ymca-quebec-history",
+        "people/directors-index"
       ],
       "file_id": null,
-      "word_count": 2233
+      "word_count": 1459
     },
     {
       "article_id": "indian-lore-programming",
@@ -13781,11 +13876,11 @@
         "traditions/myths-and-legends"
       ],
       "file_id": null,
-      "word_count": 1964
+      "word_count": 1966
     },
     {
       "article_id": "acid-rain",
-      "title": "Acid Rain and the Camps, 1979-1988",
+      "title": "The Stranger with the Chainsaw: Acid Rain and Kanawana",
       "wiki_folder": "traditions",
       "status": "draft",
       "status_history": [
@@ -13795,6 +13890,12 @@
           "by": "auto",
           "task": "WRITE",
           "note": "Spun out of traditions/environmental-history.md. It was 3,420 words inside a section headed 'Historical Antecedents' whose antecedents amounted to about 140 of its 5,435 words -- the clearest heading/contents mismatch the spinout audit has surfaced. All three criteria held: an arc from October 1979 to Winter 1988, several articles wanting to link it, and length. Nine notes moved exclusively and ONE (33) is shared and was DUPLICATED into both articles rather than moved. The 1987 subsection went whole rather than being split, because the report that records the camper-led restoration projects is the report that records the dying maples. Entered as draft although the parent is E1-reviewed, per the spinout rule."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 0,
@@ -13803,24 +13904,21 @@
       ],
       "sources_cited": [
         "src_ia_canadian_camping_collection",
-        "src_ia_kanawana_place_to_grow_1988",
-        "src_ia_kanawana_report_1964",
-        "src_ia_kanawana_report_1969",
-        "src_ia_kanawana_report_1970",
-        "src_ia_kanawana_report_1987",
-        "src_ia_ymca_montreal_annual_reports_collection",
-        "src_ia_ymca_montreal_fonds_collection"
+        "src_ia_kanawana_report_1987"
       ],
       "open_questions": 5,
       "cross_links": [
-        "environmental-history",
-        "the-kanawana-site",
-        "bruce-netherwood",
-        "canadian-camping-movement",
-        "between-centennials"
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/no-trace-camping",
+        "history/kanawana-in-the-1980s",
+        "people/bruce-netherwood",
+        "people/julien-tasse",
+        "site/lake-wilson",
+        "site/the-kanawana-site",
+        "traditions/environmental-history"
       ],
       "file_id": null,
-      "word_count": 4460
+      "word_count": 1434
     },
     {
       "article_id": "les-voyageurs-de-la-verendrye",
@@ -13899,7 +13997,7 @@
         "traditions/wilderness-camp-1973"
       ],
       "file_id": null,
-      "word_count": 1399,
+      "word_count": 1403,
       "tags": [
         "spinout"
       ],
@@ -14265,7 +14363,7 @@
         "people/notable-alumni/notable-alumni"
       ],
       "file_id": null,
-      "word_count": 573,
+      "word_count": 570,
       "tags": [
         "people"
       ],
@@ -14370,7 +14468,7 @@
         "people/t-duncan-patton"
       ],
       "file_id": null,
-      "word_count": 1351,
+      "word_count": 1352,
       "tags": [
         "history"
       ],
@@ -15196,7 +15294,7 @@
         "traditions/acid-rain"
       ],
       "file_id": null,
-      "word_count": 1079,
+      "word_count": 1083,
       "tags": [
         "history"
       ],
@@ -17220,7 +17318,7 @@
         "traditions/environmental-history"
       ],
       "file_id": null,
-      "word_count": 1085,
+      "word_count": 1088,
       "tags": [
         "connections"
       ],
@@ -17259,7 +17357,7 @@
         "site/council-ring"
       ],
       "file_id": null,
-      "word_count": 1254,
+      "word_count": 1256,
       "tags": [
         "connections"
       ],
@@ -17591,7 +17689,7 @@
         "people/roy-locke"
       ],
       "file_id": null,
-      "word_count": 999,
+      "word_count": 997,
       "tags": [
         "connections"
       ],

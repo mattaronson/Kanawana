@@ -82,7 +82,7 @@ Two other things have similar names. The [[connections/institutional-lineage/voy
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[history/centennial-1967|Kanawana in Canada's Centennial Year (1967)]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
-- [[connections/institutional-lineage/voyageur-canoe-pageant|The Centennial Voyageur Canoe Pageant]]
+- [[connections/institutional-lineage/voyageur-canoe-pageant|Across Canada by Canoe: The Voyageur Pageant of 1967]]
 - [[traditions/lv-games|The L&V Games]]
 - [[traditions/wilderness-camp-1973|Wilderness Camp, 1973]]
 

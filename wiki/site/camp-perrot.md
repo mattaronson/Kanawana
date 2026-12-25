@@ -91,7 +91,7 @@ By the next summer the day campers had moved in. [[site/camp-perrot-later-years|
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
 - [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
-- [[connections/institutional-lineage/ymca-quebec-history|The YMCA of Montreal]]
+- [[connections/institutional-lineage/ymca-quebec-history|The Montreal YMCA, Kanawana's Parent]]
 
 ## Sources
 

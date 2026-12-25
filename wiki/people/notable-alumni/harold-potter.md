@@ -127,7 +127,7 @@ Potter married Theresia (Theresa) Hebein, an Austrian emigre, in 1970. Their son
 - [[people/hedley-dimock|Hedley Dimock and the Kanawana Counsellors]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[connections/institutional-lineage/ymca-quebec-history|The YMCA of Montreal / YMCAs of Quebec]]
+- [[connections/institutional-lineage/ymca-quebec-history|The Montreal YMCA, Kanawana's Parent]]
 
 ## Sources
 

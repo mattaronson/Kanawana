@@ -77,7 +77,7 @@ The rest of the camping world was changing its habits too. [[connections/institu
 
 - [[history/green-camp|Quebec's First Green Camp]]
 - [[connections/institutional-lineage/no-trace-camping|How the Camps Learned to Leave No Trace]]
-- [[traditions/acid-rain|Acid Rain and the Camps, 1979-1988]]
+- [[traditions/acid-rain|The Stranger with the Chainsaw: Acid Rain and Kanawana]]
 - [[site/kanawana-land|The Land at Kanawana]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[traditions/wilderness-camp-1973|The Wilderness Camp of 1973]]

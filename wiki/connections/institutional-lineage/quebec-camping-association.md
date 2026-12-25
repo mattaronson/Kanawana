@@ -78,7 +78,7 @@ Ten camps were trying to join for the first time. The following winter the assoc
 - [[connections/institutional-lineage/french-language-camping-national|French-Language Camping in the National Association]]
 - [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]]
 - [[connections/institutional-lineage/cca-national-office|The National Office and the Federal Money]]
-- [[connections/institutional-lineage/ymca-quebec-history|The YMCA of Montreal]]
+- [[connections/institutional-lineage/ymca-quebec-history|The Montreal YMCA, Kanawana's Parent]]
 - [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]

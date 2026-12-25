@@ -66,7 +66,7 @@ The next summer brought a bigger change than any canoe trip. In 1968 [[history/c
 
 ## Related Articles
 
-- [[connections/institutional-lineage/voyageur-canoe-pageant|The Centennial Voyageur Canoe Pageant]]
+- [[connections/institutional-lineage/voyageur-canoe-pageant|Across Canada by Canoe: The Voyageur Pageant of 1967]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[people/notable-alumni/rob-braide|Rob Braide]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]

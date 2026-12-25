@@ -81,7 +81,7 @@ The camp's photographs are easier to see than any of this. Its Flickr page has m
 - [[people/notable-alumni/stuart-mclean|Stuart McLean]]
 - [[people/notable-alumni/terry-mosher|Terry Mosher (Aislin)]]
 - [[history/centennial-1967|Paddling to Ottawa: Kanawana in Canada's Centennial Year (1967)]]
-- [[connections/institutional-lineage/voyageur-canoe-pageant|The Voyageur Canoe Pageant]]
+- [[connections/institutional-lineage/voyageur-canoe-pageant|Across Canada by Canoe: The Voyageur Pageant of 1967]]
 - [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
 
 ## Sources

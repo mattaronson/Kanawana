@@ -55,7 +55,7 @@ As late as May 1894, only weeks before the season, the association's Physical De
 - [[people/t-duncan-patton|T. Duncan Patton]]
 - [[people/da-budge|D. A. Budge]]
 - [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]
-- [[connections/institutional-lineage/ymca-quebec-history|The YMCA of Montreal]]
+- [[connections/institutional-lineage/ymca-quebec-history|The Montreal YMCA, Kanawana's Parent]]
 
 ## Sources
 

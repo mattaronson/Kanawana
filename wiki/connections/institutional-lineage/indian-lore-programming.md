@@ -86,7 +86,7 @@ Some camps have since changed or dropped these programs. The historian Grace McM
 
 - [[site/council-ring|The Council Ring]]
 - [[site/indigenous-names-and-land|Indigenous Names and the Land]]
-- [[connections/institutional-lineage/taylor-statten|Taylor Statten]]
+- [[connections/institutional-lineage/taylor-statten|Taylor Statten, the Chief]]
 - [[connections/institutional-lineage/mary-edgar|Mary S. Edgar]]
 - [[connections/institutional-lineage/camp-storytelling|How Camps Make Their Legends]]
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]

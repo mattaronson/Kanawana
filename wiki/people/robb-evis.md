@@ -29,7 +29,7 @@ The co-founder, Susan "Sue" O'Rorke Evis, "began her canoe tripping life as a ca
 
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[people/jared-macsween|Jared MacSween]], on the same 1990 board
-- [[connections/institutional-lineage/taylor-statten|Taylor Statten and the Canadian Camping Movement]]
+- [[connections/institutional-lineage/taylor-statten|Taylor Statten, the Chief]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
 
 ## Sources

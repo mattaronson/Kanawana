@@ -22,7 +22,7 @@ In the summer of 1892 Budge went fishing at Lac Des Isles, in the Laurentians, w
 Budge had already hired [[people/t-duncan-patton|T. Duncan Patton]], who helped to plan the camp, and who never forgot how the interview went. Once the camp was running, Budge heard how it was getting on by mail. In 1901 John Roy, an assistant secretary, wrote from the lake, and the letters to "Mr. Budge" are still in the archives.[^5]
 
 ![Men of Montreal, 1904](../../assets/images/documents/1904-men-of-montreal-summer-camp-number-cover.jpg)
-*The camp on the cover of the association's magazine in 1904, when Budge was its general secretary. YMCA of Montreal fonds, Concordia University.*
+*The camp on the cover of* Men of Montreal*, the association's report for 1904, when Budge was general secretary. YMCA of Montreal fonds, Concordia University.*
 
 ## Mr. Naismith asks a question
 
@@ -57,7 +57,7 @@ Budge died in Montreal on 13 February 1933.[^1] The YMCA named its hall for him,
 - [[people/t-duncan-patton|T. Duncan Patton]]
 - [[people/billy-ball|Billy Ball]]
 - [[people/w-j-holliday|W. J. Holliday]]
-- [[connections/institutional-lineage/ymca-quebec-history|The YMCA of Montreal]]
+- [[connections/institutional-lineage/ymca-quebec-history|The Montreal YMCA, Kanawana's Parent]]
 
 ## Sources
 

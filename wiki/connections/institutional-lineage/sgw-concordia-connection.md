@@ -64,7 +64,7 @@ In 2019 the YMCA and Concordia went into the camp business together. Their first
 - [[people/murray-shantz|Murray Shantz]]
 - [[people/ross-seaman-fund|The A. Ross Seaman Fund and Cup]]
 - [[site/camp-otoreke|Camp Otoreke]]
-- [[connections/institutional-lineage/ymca-quebec-history|The YMCA of Montreal]]
+- [[connections/institutional-lineage/ymca-quebec-history|The Montreal YMCA, Kanawana's Parent]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 
 ## Sources
