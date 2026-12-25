@@ -5,7 +5,7 @@
 
 ## Overview
 
-D. Ross Bannerman was the head of the YMCA in Montreal from 1970 to 1978. He had run summer camps himself, in New Brunswick and in Manitoba. No record has him directing Kanawana, but he wrote a report on it in 1969, and his talk to its staff in 1973 was remembered as the best moment of their training.
+D. Ross Bannerman was the head of the YMCA in Montreal from 1970 to 1978. He had run summer camps himself, in New Brunswick and in Manitoba. No record has him directing Kanawana, but he wrote a report on it in 1969, and his talk to its staff in 1973 was remembered as a high point of their training.
 
 ## A camp man from Saint John
 
@@ -15,7 +15,7 @@ In the summer of 1951 he directed Camp Pascobac, at Kars, on Belleisle Bay in Ne
 
 From there he went west. In Winnipeg he founded the St. James branch of the YMCA, and in 1956 he directed Camp Stephens.[^4]
 
-In 1957 *Canadian Camping* reported on a workshop with an ambitious aim, to train every level of staff, "from camp directors to the newest Junior Counsellor," in two days. Bannerman was among "the best in local resources" who were called in to lead it. The topics ran from "How to put God into your camp programme" to "How to throw a ring buoy."[^5]
+In 1957 *Canadian Camping* reported on a workshop with an ambitious aim, to train every level of staff, "from camp directors to the newest Junior Counsellor," in two days. Ted Yard of Camp Pinecrest in Ontario led it, and Bannerman was among "the best in local resources" who were called in to help. The topics ran from "How to put God into your camp programme" to "How to throw a ring buoy."[^5]
 
 ## Montreal
 
@@ -58,14 +58,14 @@ He held the post until 1978, when Kerry W. Johnston followed him.[^15]
 [^2]: YMCA of Montreal, annual reports. How this fits with the recruiting in Saint John is not explained. <!-- f_2094 src_ia_ymca_montreal_annual_reports_collection -->
 [^3]: Camp Pascobac, history, camppascobac.ca; Camp Stephens Alumni Blog, 2013. <!-- f_2023 src_camp_pascobac_history src_camp_stephens_alumni_blog -->
 [^4]: Camp Stephens Alumni Blog, 2013. The St. James branch was founded some time between 1951 and 1956. <!-- f_1378 f_1336 src_camp_stephens_alumni_blog -->
-[^5]: *Canadian Camping*, December 1957.
+[^5]: *Canadian Camping*, December 1957. <!-- src_ia_canadian_camping_collection -->
 [^6]: YMCA of Montreal, annual reports, 1963 to 1968. By 1966-67 his post was called Executive Secretary of the West Island Branch. <!-- f_2094 src_ia_ymca_montreal_annual_reports_collection -->
-[^7]: Montreal YMCA news release, 1965.
+[^7]: Montreal YMCA news release, 1965. <!-- src_ymf_news_release_1965_4 -->
 [^8]: YMCA of Montreal, Metropolitan Building Committee, minutes, 26 October 1966. <!-- f_6178 src_ymf_metropolitan_building_committee_1966_10_26 -->
-[^9]: Montreal YMCA news release, 8 July 1968. <!-- f_2094 -->
+[^9]: Montreal YMCA news release, 8 July 1968. <!-- f_2094 src_ymf_news_release_1968_07_08 -->
 [^10]: YMCA of Montreal fonds, Concordia University Archives, P145/12B01. <!-- f_0753 src_concordia_atom_12B01 src_concordia_fonds -->
 [^11]: YMCA of Montreal news release, 27 November 1970. The Camp Stephens Alumni Blog places the appointment in the late 1970s. <!-- f_2020 src_ia_ymca_news_release_1970_11_27 -->
-[^12]: Montreal YMCA news release, 26 November 1970.
-[^13]: Kamp Kanawana director's report, 1973.
-[^14]: Kamp Kanawana director's report, 1975.
+[^12]: Montreal YMCA news release, 26 November 1970. <!-- src_ymf_news_release_1970_11_26 -->
+[^13]: Kamp Kanawana director's report, 1973. <!-- src_ia_kanawana_report_1973 -->
+[^14]: Kamp Kanawana director's report, 1975. <!-- src_ia_kanawana_report_1975 -->
 [^15]: YMCA of Montreal, annual reports, 1977-78 and 1978-79. <!-- f_2020 src_ia_ymca_annual_report_1977_78 src_ia_ymca_annual_report_1978_79 -->

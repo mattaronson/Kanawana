@@ -5,7 +5,7 @@
 
 ## Overview
 
-In the 1920s, if you lived near Park Avenue in Montreal and wanted to go to Kanawana, you applied to Geoffrey Guiton. He was the boys' secretary at the YMCA's North Branch, and he went to camp with the boys. He also turns up, half asleep and furious, in a poem in the camp paper.
+In the 1920s, if you lived near Park Avenue in Montreal and wanted to go to Kanawana, you applied to Geoffrey Guiton. He was the boys' secretary at the YMCA's North Branch, and he went to camp with the boys. He also turns up, very angry, in a poem in the camp paper.
 
 ## The man to ask
 
@@ -36,9 +36,9 @@ It was signed by five of the raiders.
 
 In the winter of 1926-27 Guiton ran the North Branch while its secretary, [[people/w-j-holliday|W. J. Holliday]], was away.[^5] That September he resigned, in the words of the annual report, "in order to complete his theological course at the Diocesan College."[^6] George Porteous, who came from Saskatoon to replace him, was Kanawana's Chief Director two summers later.
 
-The Diocesan College trained Anglican clergy, and an Anglican priest named Geoffrey Guiton soon turns up in Montreal. In 1929 the Fellowship of the West was founded there, "largely through the enthusiasm of the Rev. Geoffrey Guiton," to send clergy to the settlers of the Canadian West.[^7] In 1930 he went out himself, to the Peace River country in the north. Monica Storrs, a missionary who kept a diary there, called him and Richard Haviland "the twin pillars of the Fellowship of the West."[^8] He later built up a school in India, and died in 1947.[^9]
+The Diocesan College trained Anglican clergy, and an Anglican priest named Geoffrey Guiton soon turns up in Montreal. In 1929 the Fellowship of the West was founded there, "largely through the enthusiasm of the Rev. Geoffrey Guiton," to send clergy to the settlers of the Canadian West.[^7] In 1930 he went out himself, to the Peace River country in the north. Monica Storrs, a missionary who kept a diary there, wrote that he and a friend were "the twin pillars of the Fellowship of the West."[^8] He later built up a school in India, and died in 1947.[^9]
 
-If he was the same man, he had been well prepared for sleeping in wet tents.
+No source says outright that the priest and the YMCA's Guiton were the same man. The unusual name, the city and the dates make it very likely.
 
 ## Related Articles
 
@@ -57,5 +57,5 @@ If he was the same man, he had been well prepared for sleeping in wet tents.
 [^5]: YMCA of Montreal, annual report for 1926-27. <!-- src_ymf_sgw_ymca_annual_report_1927 -->
 [^6]: YMCA of Montreal, annual report for the year ending 31 March 1928. <!-- f_5742 src_ymf_sgw_ymca_annual_report_1928 -->
 [^7]: Philip Carrington, *The Anglican Church in Canada: A History* (1963). <!-- f_5336 src_carrington_anglican_church_in_canada -->
-[^8]: *God's Galloping Girl: The Peace River Diaries of Monica Storrs* (1984) and *Companions of the Peace: Diaries and Letters of Monica Storrs, 1931-1939* (1999). <!-- src_storrs_gods_galloping_girl src_storrs_companions_of_the_peace -->
-[^9]: *Companions of the Peace* gives the priest's dates as 1892-1947. That the priest and the YMCA's Guiton were one man is very likely, from the unusual name, the city and the timing, but no source says so. <!-- f_5337 f_5338 src_storrs_companions_of_the_peace -->
+[^8]: *God's Galloping Girl: The Peace River Diaries of Monica Storrs*. For the journey of 1930, *The Measure of Faith: Annals of the Diocese of Montreal, 1760-2000*. <!-- f_5336 src_storrs_gods_galloping_girl src_reisner_measure_of_faith -->
+[^9]: *Journey to India*, for the school; *Companions of the Peace: Diaries and Letters of Monica Storrs, 1931-1939*, for the priest's dates, 1892-1947. <!-- f_5336 f_5337 f_5338 src_thomas_journey_to_india src_storrs_companions_of_the_peace -->

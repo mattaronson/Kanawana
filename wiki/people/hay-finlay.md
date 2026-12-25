@@ -11,7 +11,7 @@ In the fall of 1924 two McGill coaches decided that they wanted a camp of their 
 
 Finlay came to camping by way of the YMCA gymnasium. The Y's own lists date the start of that career to 1914.[^2] Then the war came. The Montreal association's report for the year to April 1916 has a line of news about its Central Branch: "Mr. Hay Finlay, Assistant Physical Director, enlisted with the 148th Battalion."[^3]
 
-After the war Finlay came back. In 1919-20 the Y's Boys' Department at Central took on two new staff, E. T. Armitage and Hay Finlay.[^4] That was the department Kanawana was run from. In the Y's *Year Book* for 1921 Finlay is still an assistant physical director at Central, and by the next year's volume the name is gone from the list.[^5] McGill had a new member of its Department of Physical Education.
+After the war Finlay came back. In 1919-20 the Y's Boys' Department at Central took on two new staff, E. T. Armitage and Hay Finlay.[^4] In the Y's *Year Book* for 1921 Finlay is still an assistant physical director at Central, and by the next year's volume the name is gone from the list.[^5] McGill had a new member of its Department of Physical Education.
 
 ## The Seniors of 1922
 
@@ -45,8 +45,6 @@ Camp Nominingue was still at work, and still being written about in the national
 Van Wagner became the public face of camping in Quebec. In 1937 he organized the Quebec Camping Association and was its first president, and from 1958 to 1961 he was president of the national one. Those stories are in [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]].
 
 Finlay took on the desk work. The first issues of *Canadian Camping*, in February, April and June 1949, all give the same name for the Secretary-Treasurer of the Canadian Camping Association: Hay Finlay, 475 Pine Avenue West, Montreal.[^11] The person who had once looked after the Seniors at Kanawana was now answering the mail for camps across the country.
-
-Nothing is known of Finlay after that, not even when the partnership at Camp Nominingue came to an end.
 
 ## Related Articles
 

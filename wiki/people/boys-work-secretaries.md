@@ -23,7 +23,7 @@ At least five of the secretaries who held the job at the Central Branch between 
 | 1909 to 1910 | Murray G. Brooks | |
 | 1910 to August 1913 | Kenneth J. Hollinshead | |
 | from August 1913 | D. J. Evans | Part of 1913 |
-| about 1915 to 1919 | John G. MacKinnon | 1916, 1917, 1918 and 1920 |
+| August 1915 to about 1919 | John G. MacKinnon | Part of 1915; 1916, 1917, 1918 and 1920 |
 | about 1920 | R. E. G. Davis | 1923 |
 | to September 1926 | H. F. Hall | |
 | 1926 to about 1937 | [[people/nelson-mcewen\|Nelson McEwen]] | 1930 and 1931 |
@@ -53,15 +53,15 @@ There was traffic the other way too. In 1925 Robin L. Rutnam, a young graduate f
 W. J. Holliday joined the Montreal staff in 1906 and was soon in charge of the boys' work. He ran the junior camp in 1908, and in 1910 he opened the new one on Lake Kanawana. That was nearly his last act at Central. In the fall he went "as Secretary to the Fairmount Branch, preparing the way for the larger work in the Annex," and the association let him go "with regret."[^10]
 
 ![Camp staff, 1915](../../assets/images/historical/concordia-1915-staff-group.jpg)
-*Camp staff in 1915, about the time that John G. MacKinnon took over the boys' work at Central. Concordia University Archives.*
+*Camp staff in 1915, the summer that John G. MacKinnon took over the boys' work at Central. Concordia University Archives.*
 
-With John G. MacKinnon the winter job and the summer one became the same. MacKinnon was at the boys' desk at Central through the second half of the First World War, and for the summers of 1916, 1917 and 1918 he led the camp as well.[^11] By 1920 R. E. G. Davis had the desk, but it was MacKinnon who was "appointed Director for this season," the first person the camp's records call by that title.[^12]
+With John G. MacKinnon the winter job and the summer one became the same. MacKinnon became Boys' Work Secretary at Central on 1 August 1915 and had charge of the camp for the rest of that month. In the summers of 1916, 1917 and 1918 he led it again.[^11] By 1920 R. E. G. Davis had the desk, but it was MacKinnon who was "appointed Director for this season," the first person the camp's records call by that title.[^12]
 
 MacKinnon spent fourteen years with the association and ran three of its branches.[^13]
 
 ## The branches
 
-Every branch had its own boys' secretary, and for a family in Westmount or the north end that was the person to see about camp. The brochure of 1922 tells parents where to apply: to Davis at Central, G. R. Ingleson at Westmount, [[people/geoffrey-guiton|G. Guiton]] at North, and MacKinnon at Côté St. Paul.[^14]
+Every branch had its own boys' secretary, and for a family in Westmount or the north end that was the person to see about camp. The brochure of 1922 tells parents where to apply: to Davis at Central, G. R. Ingleson at Westmount, [[people/geoffrey-guiton|G. Guiton]] at North, and MacKinnon at Côte St. Paul.[^14]
 
 The North Branch had more than its share of names that turn up at Kanawana. [[people/harold-cross|Harold Cross]] was its boys' worker when he took part of the 1913 season, and came back to direct the camp in 1926. George Porteous had the same job when he was camp director in 1929.[^15] In between there was a good deal of coming and going. A. L. Walsh left to go to college. J. G. Cruickshank, a returned soldier "who has been doing splendid work with Mr. MacKinnon in Central," took over in May 1918, and left for business exactly two years later.[^16]
 
@@ -71,13 +71,13 @@ In Westmount it was Philip Paterson, who directed Kanawana in 1924 and 1925 and 
 
 The job was a good place to start. Cecil Brown was Westmount's boys' secretary before he was put in charge of the branch in 1919.[^18] H. F. Hall, the first student to finish McGill's course for YMCA secretaries, spent two years on the boys' work at Central and in 1926 moved to Sir George Williams College.[^19]
 
-George S. Mooney began "after a brief term as Boys' Work Secretary in the North Branch," and stayed with the association for fourteen years, seven of them at the head of the new building in Verdun.[^20]
+George S. Mooney came to the association from business. Mooney had only "a brief term as Boys' Work Secretary in the North Branch" before moving up, and stayed for fourteen years, the last seven of them at the head of the new building in Verdun.[^20]
 
 Ernest I. Taylor went furthest. He worked with the boys at Central in the 1920s, and then ran the International Branch. In 1929 or 1930 he left for Amoy, in China, and spent five years there with boys and students. When he returned to Montreal the association gave him the boys' work in Westmount.[^21]
 
 ## The last changes before the war
 
-Nelson McEwen, "one of the most experienced Boys' Work men in the Dominion," came to Central in 1926 and stayed longer than any of the others. He directed Kanawana in 1930 and 1931.[^22] When McEwen was called away to be National Boys' Work Secretary, John P. Kidd filled in. Kidd knew the camp from four seasons there. Then Kidd left for Brantford, Ontario, and Howard Langille was appointed.[^23]
+Nelson McEwen, "one of the most experienced Boys' Work men in the Dominion," came to Central in 1926 and stayed longer than any of the others. He directed Kanawana in 1930 and 1931.[^22] When McEwen was called away to be National Boys' Work Secretary, John P. Kidd filled in. Kidd knew the camp well, having been on its staff in the middle of the 1930s. Then Kidd left for Brantford, Ontario, and Howard Langille was appointed.[^23]
 
 Langille had worked at Kanawana too, and by 1941 he was its Camp Chief. That was a wartime summer, and [[history/wartime-kanawana|Kanawana in Wartime]] takes up the story.
 
@@ -104,7 +104,7 @@ Langille had worked at Kanawana too, and by 1941 he was its Camp Chief. That was
 [^8]: *YMCA Year Book*, 1910-11 to 1945; YMCA of Montreal, annual report for the year ending 31 March 1928. <!-- src_umedia_ymca_yearbook_series src_ymf_sgw_ymca_annual_report_1928 -->
 [^9]: YMCA of Montreal, annual reports for the years ending 31 March 1926 and 1928. <!-- src_ymf_sgw_ymca_annual_report_1926 src_ymf_sgw_ymca_annual_report_1928 -->
 [^10]: YMCA of Montreal, annual report, 1910. <!-- f_5284 src_cache_sgw_ymca_annual_report_1910 -->
-[^11]: *YMCA Year Book*, 1915-16 to 1918-19; YMCA of Montreal, annual reports, 1917 to 1919. Nobody is named as director for 1919. <!-- src_umedia_ymca_yearbook_series src_ymf_sgw_ymca_annual_report_1917 src_ymf_sgw_ymca_annual_report_1918 src_ymf_sgw_ymca_annual_report_1919_montreal_men -->
+[^11]: *YMCA Year Book*, 1915-16 to 1918-19; YMCA of Montreal, annual reports, 1916 to 1919. Nobody is named as director for 1919. <!-- src_umedia_ymca_yearbook_series src_ymf_sgw_ymca_annual_report_1916 src_ymf_sgw_ymca_annual_report_1917 src_ymf_sgw_ymca_annual_report_1918 src_ymf_sgw_ymca_annual_report_1919_montreal_men -->
 [^12]: YMCA of Montreal, annual report for the year ending 30 April 1920. <!-- f_5883 src_ymf_sgw_ymca_annual_report_1920 -->
 [^13]: YMCA of Montreal, annual reports for the years ending 31 March 1926, 1928 and 1929. The branches were St. Paul, Verdun and North. <!-- src_ymf_sgw_ymca_annual_report_1926 src_ymf_sgw_ymca_annual_report_1928 src_ymf_sgw_ymca_annual_report_1929 -->
 [^14]: *Kamp Kanawana*, brochure, 1922. <!-- src_brochure_1922 -->

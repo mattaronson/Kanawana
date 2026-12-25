@@ -202,3 +202,11 @@ The 1888-89 report has Walter E. Cushing and Percy Cushing together on the Junio
 <!-- R1 RALPH loop completed 2026-02-14. Comprehensive genealogical research confirmed 8 named sons. Research SATURATED for online sources. -->
 
 <!-- R2 RALPH + VERIFY 2026-02-17. Mined the 1905 Cushing genealogy (46,000 lines). KEY FINDING: Lemuel Jr. had NO son named Lemuel — his four children were Walter Edgar (b. 1870), Harold Beveridge (b. 1873, physician), Florence Ethelwyn (b. 1874), James Stevenson (b. 1878, genealogy author). The only literal "Lemuel Cushing" in Montreal 1892 was 16-year-old son of James Brock (b. 1875). NEW HYPOTHESIS: W.E. Cushing (1943 historian) = Walter Edgar Cushing (b. 1870), Lemuel Jr.'s eldest son. Dr. Cushing (1946 polio advisor) = Harold Beveridge Cushing (b. 1873, physician at Royal Victoria Hospital). If correct, Lemuel Jr.'s sons maintained the family YMCA connection for 50+ years. All claims verified: DCB, Wikipedia, Beer Et Seq, genealogy all confirm. Genealogy has NO mention of 1892 camping trip — the attribution to "Lemuel Cushing" by QAHN may be an informal family-name reference. -->
+
+## Review, 2026-12-25
+
+- Lemuel Cushing Jr. was elected in November 1867, so "before Canada was a country two years old" became "within months of Confederation".
+- Percy Cushing: the report of spring 1895 announces that he would go to Springfield in September. It does not show that he went. Reworded.
+- "Early Days at Lake St. Joseph" and "Historical sketches" may be one manuscript catalogued twice [f_1838]. The article now says so.
+- Not checked, because the sources are not cached: Harold Cushing's hospital career and dates of death (KB facts f_1162, f_1511, f_1512, f_1911 relied on); the archives' description of the 1943 pieces.
+- The McMorris thesis, p. 38, reports the doctor's visit and says that the camp cancelled trips. It does not say the doctor advised it, as note 15 of `history/oldest-camp-question` does.

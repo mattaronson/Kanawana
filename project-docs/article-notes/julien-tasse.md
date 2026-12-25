@@ -133,3 +133,10 @@ Naming it after him was fitting and, apparently, futile. The failure of the name
 **Two earlier misreadings**, corrected in [f_2356]: that Julien might have been a boy on the 1963–64 plaques, and that he represented a camper-to-staff progression. He was staff throughout, which is why the progression count in the multi-year index fell from 71 to 70. That count later moved twice more, to 66 when the progression test was written as code rather than applied by eye, and to 69 when a bug in the alias lookup was fixed.
 
 <!-- Spawned 2026-08-28. Status before the reader-facing pass: R3-verified, 6 sources. The imbalance the old body made a point of -- detailed articles on directors who served four years, and almost nothing on a man who served thirty -- is now carried by the "What is not known" section without the self-reference. -->
+
+## Review, 2026-12-25
+
+- The $3,800 of 1964 covered a furnace as well as the kitchen and bedroom.
+- The new camp signs of 1977 were made by the arts and crafts director. The crew's job was replacing the old one.
+- Added from the 1979 staff list: Julien as Site Manager, with Yves and Mario Tassé on maintenance [f_2451]. How Mario was related is not stated.
+- "No one else is known to have worked at the camp for so long" rests on the oral history and on what this project holds [f_2357].

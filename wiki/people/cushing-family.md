@@ -5,7 +5,7 @@
 
 ## Overview
 
-From the 1860s to the 1920s, Cushings kept turning up among the people who ran the YMCA of Montreal. One was its president before Canada was a country two years old. Another was in charge of the boys' work in the summer of 1894, when the first camp was held. Others chaired the camp committees, and one of them got lost in the snow looking for the lake we now call Kanawana.
+From the 1860s to the 1920s, Cushings kept turning up among the people who ran the YMCA of Montreal. One was elected its president within months of Confederation. Another was in charge of the boys' work in the summer of 1894, when the first camp was held. Others chaired the camp committees, and one of them got lost in the snow looking for the lake we now call Kanawana.
 
 They came from Chatham, on the Ottawa River, where Lemuel Cushing (1806-1875) had made his living in timber and storekeeping and raised eight sons.[^1] The sons and grandsons reused the family names freely, so this page takes them one at a time.
 
@@ -21,14 +21,14 @@ His brother Charles, a notary born in 1848, stayed with the YMCA much longer. Ch
 
 Percy H. Cushing grew up in the Junior Department. He was on its committee in 1888-89, with Walter E. Cushing.[^9] He gave a paper on boys' work at a convention in Kingston, and the department reported that by it "a new interest was awakened for work among boys, which led to the revival of old meetings and the formation of new."[^10]
 
-By 1893 he was on the staff,[^11] and that June he took over the boys' work. The report for his first year said: "It has been by his effort, plan and organization, with God's blessing, that the work has been so faithfully carried out."[^12]
+By 1893 he was on the staff,[^11] and when the boys' secretary left in June he was chosen to take over. The report for his first year said: "It has been by his effort, plan and organization, with God's blessing, that the work has been so faithfully carried out."[^12]
 
 So he was the boys' secretary when the first summer camp was held in 1894. No paper of the time says who led the boys on that trip. The camp has long given the credit to [[people/billy-ball|Billy Ball]]. [[history/founding-1894|The story of that summer]] is told on its own page.
 
 ![Page 38 of the 1894-95 annual report](../../assets/images/documents/1895-annual-report-first-summer-camp.jpg)
 *The page that reports the first summer camp also says goodbye to Percy Cushing, near the bottom. YMCA of Montreal fonds, Concordia University.*
 
-In September 1895 he left to study at the YMCA training school in Springfield, Massachusetts. The department wrote:[^13]
+In the spring of 1895 the department announced that he would be going in September to the YMCA training school in Springfield, Massachusetts:[^13]
 
 > "In Mr. Cushing's removal we are losing one who has grown up among the boys, and has been a great blessing and help to many of them during his presence among them, both as one of their members and as the Secretary of the Department."
 
@@ -44,7 +44,7 @@ This cannot be the former president, who had died in 1881. It may be his nephew 
 
 W. E. Cushing was on the boys' work committee by 1887-88.[^19] In the fall of 1892 he was one of the five people appointed to look into a camp in the Laurentians, with J. W. Ross, W. W. Wilson, [[people/t-duncan-patton|T. Duncan Patton]] and [[people/billy-ball|Billy Ball]].[^20] He chaired the Junior Department's executive in 1896,[^21] was on the camp committees of 1899 and 1908, and was second vice-president of the association in 1928.[^22]
 
-He also wrote about it. The archives hold two short pieces under his name, "Historical sketches, Lake St. Joseph" and "Early Days at Lake St. Joseph."[^23] They would be among the few accounts of the first camp by someone who was in on the planning.
+He also wrote about it. The archives list "Historical sketches, Lake St. Joseph" and "Early Days at Lake St. Joseph" under his name, which may be two short pieces or one piece listed twice.[^23] If the author is the man of 1892, this is one of the few accounts of the first camp by someone who was in on the planning.
 
 ## Lost on the way to Kanawana
 
@@ -89,7 +89,7 @@ This was almost certainly Harold Beveridge Cushing, a son of the president of 18
 [^20]: "Kamp Kanawana History," presented at a training course, 6 June 1951. <!-- src_ia_kanawana_history_1951 -->
 [^21]: YMCA of Montreal, annual report, 1895-96. <!-- f_5984 src_ymf_sgw_ymca_annual_report_1895_1896 -->
 [^22]: YMCA of Montreal, "Building Better Citizenship," 1928. <!-- f_6155 src_ymf_sgw_building_better_citizenship_prospectus_1928 -->
-[^23]: YMCA of Montreal fonds, Concordia University Archives. The archives date both to 1943. Walter Edgar Cushing, an accountant who served as a director of the YMCA and seems to be the W. E. Cushing of the committees, died in January 1935. Either 1943 is when the pieces were typed or filed, or another W. E. Cushing wrote them. <!-- src_concordia_fonds src_familysearch_cushing_supp -->
+[^23]: YMCA of Montreal fonds, Concordia University Archives. The archives date both to 1943. Walter Edgar Cushing, an accountant who served as a director of the YMCA and seems to be the W. E. Cushing of the committees, died in January 1935. Either 1943 is when the pieces were typed or filed, or another W. E. Cushing wrote them. <!-- f_1838 src_concordia_12L src_concordia_fonds src_familysearch_cushing_supp -->
 [^24]: "Kamp Kanawana History," 1951. <!-- src_ia_kanawana_history_1951 -->
 [^25]: Grace McMorris, *An Experience That Lasts a Lifetime* (MA thesis, Concordia University, 2023), p. 38, quoting R. H. Hanagan's letter to parents of 19 August 1946. <!-- src_mcmorris_thesis -->
 [^26]: McGill University, Department of Pediatrics. The letter gives only "Dr. Cushing." Harold Cushing lived until October 1947. <!-- src_mcgill_cushing src_familysearch_cushing_supp -->

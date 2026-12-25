@@ -213,3 +213,10 @@ above is a search highlight.^7
 10. YMCA of Montreal annual report for the year ending **31 March 1927** [src_ymf_sgw_ymca_annual_report_1927], the *staff changes* section: Holliday's illness and Guiton's acting secretaryship of the North Branch to 1 February 1927. Read 2026-09-08 under p_490. See [f_5742].
 11. YMCA of Montreal annual report for the year ending **31 March 1928** [src_ymf_sgw_ymca_annual_report_1928], the *staff changes* section: Guiton's resignation in September for the Diocesan College, and Porteous's succession. The same volume was already cited at note 1's neighbours for Camp Otoreke's 1927 programme; this paragraph is several pages from the camps section and had not been read. See [f_5742].
 12. YMCA of Montreal annual report for the year ending **31 March 1937** [src_cache_sgw_ymca_annual_report_1937], the *staff changes* section: Porteous's ten years in Montreal, his departure on 1 September 1937 for the Brantford general secretaryship, and C. J. McGerrigle succeeding him at North Branch. Read 2026-09-08 under p_490. See [f_5743].
+
+## Review, 2026-12-25
+
+- "Half asleep" removed: in the poem that is Phil Godfrey. Guiton is "seething still with hate".
+- The search-inside text from Storrs's diary does not name the second of the "twin pillars". Richard Haviland was Guiton's partner on the 1930 journey, according to *The Measure of Faith*, and nothing joins the two. The name was taken out.
+- Note 9 now cites *Journey to India* for the school. Church sources are known only from search windows, not read whole.
+- An "R. Haviland" is on the North Branch staff in the annual report for 1928, which is a small further hint that the priest and the secretary were one man.

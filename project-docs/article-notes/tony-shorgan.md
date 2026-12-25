@@ -139,3 +139,9 @@ and because this wiki's account of that association's descent rests on his testi
 says plainly that no source puts him and Kanawana's people in a room together.
 The 1988 anniversary lead (Open Question 1) is the one worth someone's time: a participant's history of
 Quebec camping, assembled by a man who had been in it since about 1943. -->
+
+## Review, 2026-12-25
+
+No factual errors found against Shorgan's articles of 1959, 1960 and 1965. "Picked up the telephone and started something" was colour and was cut.
+- Shorgan remembered "some 18" directors at the first meeting. The association's report of June 1958 says "some fifteen persons" and gives the chair to René St-Onge [f_4865]. The article follows Shorgan and quotes him.
+- No record found so far shows that Shorgan ever visited Kanawana. It is not known whether the fiftieth anniversary was celebrated.

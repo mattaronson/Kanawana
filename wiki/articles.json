@@ -1763,7 +1763,7 @@
         "site/otoreke-early-years"
       ],
       "file_id": "1sAGFRKb22uggFeMgrSJLllgpSZoAGxa4",
-      "word_count": 629,
+      "word_count": 646,
       "notes": "v47 protocol test subject. Formal RALPH caught factual conflation. v4.24 RALPH loop (2026-03-15): 8-query web search saturation. No biographical details found online. New facts f_0927-f_0931. Resolution requires Concordia Archives physical/remote access. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -2315,7 +2315,7 @@
         "people/staff-1920s"
       ],
       "file_id": null,
-      "word_count": 1039,
+      "word_count": 1012,
       "open_questions": 4
     },
     {
@@ -3637,9 +3637,11 @@
         "f_5972",
         "f_5984",
         "f_6067",
-        "f_6155"
+        "f_6155",
+        "f_1838"
       ],
       "sources_cited": [
+        "src_concordia_12L",
         "src_concordia_fonds",
         "src_cushing_genealogy",
         "src_dcb_cushing",
@@ -3680,7 +3682,7 @@
         "site/kanawana-land"
       ],
       "file_id": null,
-      "word_count": 1513,
+      "word_count": 1538,
       "notes": "E1 REVIEW (2026-02-19): Fixed Frederick row in Eight Sons table (birthplace clarified in Occupation column). All 7 checklist items satisfied. Advanced R3-verified → E1-reviewed. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed the old-style HTML-comment header, moved the c_019 contradiction/editorial-resolution narrative into a new Research Notes > Revision History section. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -4959,13 +4961,19 @@
         "f_1876",
         "f_1877",
         "f_2371",
-        "f_4934"
+        "f_4934",
+        "f_0575"
       ],
       "sources_cited": [
+        "src_cache_sgw_ymca_annual_report_1910",
+        "src_fong_mcconnell",
         "src_fong_mcconnell_2008",
         "src_ia_kanawana_history_1951",
         "src_mcconnell_foundation",
-        "src_wikipedia_mcconnell"
+        "src_mcconnell_foundation_ymca",
+        "src_wikipedia_mcconnell",
+        "src_ymf_sgw_ymca_annual_report_1913",
+        "src_ymf_sgw_ymca_annual_report_1951"
       ],
       "open_questions": 3,
       "cross_links": [
@@ -4978,7 +4986,7 @@
         "site/the-kanawana-site"
       ],
       "file_id": null,
-      "word_count": 795,
+      "word_count": 834,
       "notes": "RALPH R1 (2026-02-26): Lake Wilson naming claim CANNOT BE VERIFIED — plausible but no documentary evidence. McConnell family tree confirmed. YMCA connection 1901-1963 documented. 10 new KB facts (f_0516-f_0525). 1 new source (Fong biography). Research SATURATED for online sources. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header (was listing raw source IDs). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -5889,11 +5897,20 @@
         "f_6304",
         "f_2233",
         "f_6303",
-        "f_5087"
+        "f_5087",
+        "f_1248"
       ],
       "sources_cited": [
+        "src_concordia_atom_12B05",
+        "src_concordia_chrcs_fonds",
         "src_concordia_p0145_12a_finding_aid",
+        "src_concordia_seaman_fund",
+        "src_familysearch_dimock",
         "src_ia_canadian_camping_collection",
+        "src_ia_kanawana_report_1964",
+        "src_openlibrary_dimock",
+        "src_snac_dimock",
+        "src_ymf_1963_les_voyageurs_de_la_verendrye_annual_report",
         "src_ymf_sgw_ymca_annual_report_1960"
       ],
       "open_questions": 5,
@@ -5909,7 +5926,7 @@
         "traditions/values-for-living"
       ],
       "file_id": null,
-      "word_count": 1473,
+      "word_count": 1504,
       "notes": "E1 REVIEW (2026-03-02): 10 fixes applied. Father-son inference reframed as neutral hypothesis. Earliest publication contradiction resolved. Kamp→Camp standardized. Hendry relocated. Unsourced synthesis removed. All 7 criteria PASS. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -10094,11 +10111,17 @@
         "src_camp_stephens_alumni_blog",
         "src_concordia_atom_12B01",
         "src_concordia_fonds",
+        "src_ia_canadian_camping_collection",
+        "src_ia_kanawana_report_1973",
+        "src_ia_kanawana_report_1975",
         "src_ia_ymca_annual_report_1977_78",
         "src_ia_ymca_annual_report_1978_79",
         "src_ia_ymca_montreal_annual_reports_collection",
         "src_ia_ymca_news_release_1970_11_27",
-        "src_ymf_metropolitan_building_committee_1966_10_26"
+        "src_ymf_metropolitan_building_committee_1966_10_26",
+        "src_ymf_news_release_1965_4",
+        "src_ymf_news_release_1968_07_08",
+        "src_ymf_news_release_1970_11_26"
       ],
       "open_questions": 2,
       "cross_links": [
@@ -10113,7 +10136,7 @@
         "site/camp-perrot-later-years"
       ],
       "file_id": null,
-      "word_count": 894,
+      "word_count": 919,
       "notes": "2026-07-11: Workstream C1 spawn. Synthesizes existing facts from directors-index.md and nelson-mcewen.md -- no new research conducted. Corrected dangling source_id references (src_concordia_12B01 / src_concordia_ymca_fonds_12B01 -> src_concordia_atom_12B01) in kb/facts.json while preparing this article. | 2026-08-14 p_225 research: deep web research resolved three long-standing questions against PRIMARY sources (YMCA of Montreal news release 1970 + annual reports 1977-79 on Internet Archive; Camp Pascobac's own history page; broadcasting-history.ca).",
       "tags": {
         "era": [
@@ -13678,7 +13701,9 @@
         "f_1704",
         "f_2387",
         "f_2439",
-        "f_5824"
+        "f_5824",
+        "f_2399",
+        "f_2451"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
@@ -13690,6 +13715,7 @@
         "src_ia_kanawana_report_1974",
         "src_ia_kanawana_report_1975",
         "src_ia_kanawana_report_1977",
+        "src_ia_kanawana_report_1979",
         "src_oral_aronson_julien_tasse_caretaker",
         "src_oral_aronson_tasse_family",
         "src_ymf_1965_the_chestnut"
@@ -13710,7 +13736,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 1108
+      "word_count": 1144
     },
     {
       "article_id": "derek-walsh",
@@ -14247,7 +14273,7 @@
         "people/directors-index"
       ],
       "file_id": null,
-      "word_count": 1212,
+      "word_count": 1187,
       "tags": [
         "people",
         "quebec-camping-association",
@@ -14655,8 +14681,10 @@
         "src_brochure_1922",
         "src_carrington_anglican_church_in_canada",
         "src_gas_bag_1923",
+        "src_reisner_measure_of_faith",
         "src_storrs_companions_of_the_peace",
         "src_storrs_gods_galloping_girl",
+        "src_thomas_journey_to_india",
         "src_umedia_ymca_yearbook_series",
         "src_ymf_sgw_ymca_annual_report_1927",
         "src_ymf_sgw_ymca_annual_report_1928",
@@ -14671,7 +14699,7 @@
         "people/w-j-holliday"
       ],
       "file_id": null,
-      "word_count": 745
+      "word_count": 746
     },
     {
       "article_id": "boys-work-secretaries",
@@ -14733,6 +14761,7 @@
         "src_ymf_sgw_ymca_annual_report_1913",
         "src_ymf_sgw_ymca_annual_report_1914",
         "src_ymf_sgw_ymca_annual_report_1915",
+        "src_ymf_sgw_ymca_annual_report_1916",
         "src_ymf_sgw_ymca_annual_report_1917",
         "src_ymf_sgw_ymca_annual_report_1918",
         "src_ymf_sgw_ymca_annual_report_1919_montreal_men",
@@ -14760,7 +14789,7 @@
         "people/w-j-holliday"
       ],
       "file_id": null,
-      "word_count": 1936
+      "word_count": 1960
     },
     {
       "article_id": "wallace-forgie",
@@ -18864,18 +18893,26 @@
         "f_2065",
         "f_2309",
         "f_4971",
-        "f_5204"
+        "f_5204",
+        "f_5032"
       ],
       "sources_cited": [
         "src_art_index_vol_1",
+        "src_cache_sgw_ymca_annual_report_1937",
         "src_financial_post_directory_of_directors_1947",
         "src_ia_canadian_camping_1954_06",
         "src_ia_canadian_camping_1976_01",
         "src_ia_canadian_camping_1977_03",
         "src_ia_kanawana_directors_report_1976",
-        "src_ia_ymca_montreal_fonds_collection",
         "src_oral_aronson_order_of_owens",
-        "src_whos_who_in_canada_owens"
+        "src_whos_who_in_canada_owens",
+        "src_ymf_1938_11_07_kanawana_goes_on_the_air",
+        "src_ymf_1947_report_of_the_montreal_ymca_camp_perrot_for_boys_and_girls",
+        "src_ymf_1953_camp_perrot_annual_report",
+        "src_ymf_1954_camp_perrot_annual_report",
+        "src_ymf_1958_camp_perrot_annual_report",
+        "src_ymf_news_release_1964_7",
+        "src_ymf_sgw_ymca_annual_report_1929"
       ],
       "open_questions": 0,
       "cross_links": [
@@ -18887,7 +18924,7 @@
         "traditions/order-of-owens"
       ],
       "file_id": null,
-      "word_count": 757,
+      "word_count": 786,
       "tags": [
         "people"
       ],

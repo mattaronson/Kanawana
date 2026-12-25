@@ -5,7 +5,7 @@
 
 ## Overview
 
-Tony Shorgan ran a summer camp for disabled children at Saint-Alphonse, near Joliette, and in 1957 he picked up the telephone and started something. He brought the French-speaking camp directors of Quebec together in an association of their own. The name they chose for it in 1960, the Association des camps du Québec, is the name of the body that accredits Kanawana today.
+Tony Shorgan ran a summer camp for disabled children at Saint-Alphonse, near Joliette, and in 1957 and 1958 he brought the French-speaking camp directors of Quebec together in an association of their own. The name they chose for it in 1960, the Association des camps du Québec, is the name of the body that accredits Kanawana today.
 
 ## Twenty-four hours' notice
 
@@ -61,7 +61,7 @@ He was still at it in 1987. Organized camping in Quebec was about to turn fifty,
 
 ## Sources
 
-[^1]: Tony Shorgan, "Birth of the French Camping Association," *Canadian Camping*, vol. 17, no. 3, April 1965, pp. 83-84. No record found so far shows that he ever visited Kanawana. <!-- f_4863 src_cache_canadiancampingmagazine_vol17no3_1965april -->
+[^1]: Tony Shorgan, "Birth of the French Camping Association," *Canadian Camping*, vol. 17, no. 3, April 1965, pp. 83-84. <!-- f_4863 src_cache_canadiancampingmagazine_vol17no3_1965april -->
 [^2]: Shorgan, "Birth of the French Camping Association." He wrote that he had been a member for fifteen years when the French group was forming. <!-- f_4863 src_cache_canadiancampingmagazine_vol17no3_1965april -->
 [^3]: Shorgan, "Birth of the French Camping Association." <!-- src_cache_canadiancampingmagazine_vol17no3_1965april -->
 [^4]: Shorgan, "Birth of the French Camping Association." <!-- f_3149 src_cache_canadiancampingmagazine_vol17no3_1965april -->
@@ -76,4 +76,4 @@ He was still at it in 1987. Organized camping in Quebec was about to turn fifty,
 [^13]: Shorgan, "The Value of Camping for the Crippled Child," December 1960. <!-- src_ia_canadian_camping_collection -->
 [^14]: *Canadian Camping*, June 1954 and June 1959. <!-- f_2870 src_ia_canadian_camping_collection -->
 [^15]: *Canadian Camping*, directory issue, January 1975. <!-- src_ia_canadian_camping_collection -->
-[^16]: Ken Willis, *Canadian Camping*, vol. 38, no. 3, Winter 1987, which prints the name as "Shorgun." Whether the anniversary was celebrated is not known. <!-- src_ia_canadian_camping_collection -->
+[^16]: Ken Willis, *Canadian Camping*, vol. 38, no. 3, Winter 1987, which prints the name as "Shorgun." <!-- src_ia_canadian_camping_collection -->

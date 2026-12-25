@@ -15,9 +15,9 @@ It was already an old friend. His biographer, William Fong, calls the YMCA "perh
 
 ## Thirteen days in June
 
-In 1909 the Montreal YMCA set out to raise money for new buildings, in one great rush. The campaign opened on June 9. McConnell, who was not yet thirty-two, sat on the committee that ran it and was chairman of ten teams of young businessmen. Two hundred volunteers helped. In thirteen days they collected $321,749.39 from 3,419 people.[^4]
+In 1909 the Montreal YMCA set out to raise money for new buildings, in one great rush. The campaign opened on June 9. McConnell, who was not yet thirty-two, sat on the committee that ran it and was chairman of ten teams of young businessmen. Two hundred volunteers helped. In thirteen days 3,419 people promised $321,749.39.[^4]
 
-He was good at it. In November 1912, when the YMCA needed money again for its everyday work, McConnell led seventy-five canvassers who raised $37,400 in three days.[^5] McGill University copied the YMCA's way of doing things for a campaign of its own.[^6]
+He was good at it. In November 1912, when the YMCA needed money to pay off a deficit and run its branches, McConnell led seventy-five canvassers who raised $37,400 between the 4th and the 7th of the month.[^5] The YMCA's way of doing things became the model for a campaign at McGill University.[^6]
 
 ## The lake
 
@@ -28,7 +28,7 @@ The YMCA had moved its camp to Saint-Sauveur only two years before. [[people/pag
 ![Map of Kamp Kanawana, 1941](../../assets/images/maps/concordia-1941-map.jpg)
 *McConnell's gift on the camp map of 1941: Lake Wilson, at the lower left. Public domain in Canada.*
 
-To Kanawana it was a very large present. In a life like McConnell's it was a small one. Fong gives it a single sentence, and sums up the long friendship this way:[^6]
+To Kanawana it was a very large present. In a life like McConnell's it was a small one. Fong sums up the long friendship this way:[^6]
 
 > "Although he never devoted himself full-time to the organization, McConnell's support for the 'Y' was to continue through his life."
 
@@ -52,14 +52,14 @@ He died in 1963, but the foundation still gives. It describes its relationship w
 
 ## Sources
 
-[^1]: Wikipedia, "John Wilson McConnell." https://en.wikipedia.org/wiki/John_Wilson_McConnell <!-- src_wikipedia_mcconnell -->
+[^1]: Wikipedia, "John Wilson McConnell." https://en.wikipedia.org/wiki/John_Wilson_McConnell The McConnell Foundation's history says instead that the whole family moved to Toronto when the farm failed. <!-- src_wikipedia_mcconnell -->
 [^2]: McConnell Foundation, "History." https://www.mcconnellfoundation.ca/about/history/ <!-- src_mcconnell_foundation -->
-[^3]: William Fong, *J. W. McConnell: Financier, Philanthropist, Patriot* (McGill-Queen's University Press, 2008).
-[^4]: YMCA of Montreal, annual report for the year ending 30 April 1910. John W. Ross, the association's president, was chairman of the whole campaign. Later accounts often say that McConnell led it, and give twelve days and $300,000 or $320,000.
-[^5]: YMCA of Montreal, annual report for the year ending 30 April 1913.
+[^3]: William Fong, *J. W. McConnell: Financier, Philanthropist, Patriot* (McGill-Queen's University Press, 2008). <!-- f_1504 src_fong_mcconnell -->
+[^4]: YMCA of Montreal, annual report for the year ending 30 April 1910. John W. Ross, the association's president, was chairman of the whole campaign. Later accounts often say that McConnell led it, and give twelve days and $300,000 or $320,000. <!-- f_0034 f_0521 src_cache_sgw_ymca_annual_report_1910 -->
+[^5]: YMCA of Montreal, annual report for the year ending 30 April 1913. <!-- src_ymf_sgw_ymca_annual_report_1913 -->
 [^6]: Fong, *J. W. McConnell*, 2008. <!-- src_fong_mcconnell_2008 -->
 [^7]: "Kamp Kanawana History," read at a staff training course, 6 June 1951, for the gift and the name; Fong, *J. W. McConnell*, 2008, for the year. <!-- f_2371 f_4934 src_ia_kanawana_history_1951 src_fong_mcconnell_2008 -->
 [^8]: Wikipedia, "John Wilson McConnell." The history of 1951 says only "Mr. McConnell's son," and Fong "his first son." <!-- src_wikipedia_mcconnell -->
-[^9]: YMCA of Montreal, annual report, 1951.
-[^10]: McConnell Foundation. <!-- src_mcconnell_foundation -->
-[^11]: McConnell Foundation, funding database, "The YMCAs of Quebec." https://www.mcconnellfoundation.ca/funding-database/the-ymcas-of-quebec/
+[^9]: YMCA of Montreal, annual report, 1951. <!-- src_ymf_sgw_ymca_annual_report_1951 -->
+[^10]: McConnell Foundation. <!-- f_0522 src_mcconnell_foundation -->
+[^11]: McConnell Foundation, funding database, "The YMCAs of Quebec." https://www.mcconnellfoundation.ca/funding-database/the-ymcas-of-quebec/ <!-- f_0575 src_mcconnell_foundation_ymca -->

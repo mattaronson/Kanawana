@@ -393,3 +393,11 @@ autumn.** Moving up and out, not down. See [[people/w-j-holliday|Captain William
 **What the parent kept.** A paragraph and a link, plus everything that is about the directors index itself rather than about the office: Harold Cross's Montreal years, W. H. Ball's departure between the 1901 and 1902 volumes, the pre-camp volumes and the 1889 corresponding-member list, the 1921 and 1922 rosters, the schoolmasters pattern, MacKinnon's 1921 militia camp, the committee chairmen, and the 1922 and 1923 season staffs.
 
 **The parent's second heading was a research-episode heading.** "And then the names unlocked the reports we already had" named what happened rather than what the material is, which is the fifth instance of that pattern found under this priority. The material under it split cleanly: the boys'-work half came here and the rest was re-headed in place.
+
+## Review, 2026-12-25
+
+Checked against the annual reports of 1900 to 1939 and the Year Book sweep. All of the changes below come from cached sources.
+- MacKinnon: "about 1915" corrected to 1 August 1915, and part of the 1915 season added (annual report for the year to April 1916).
+- Mooney: the North Branch job was a brief first post after a career in business, not the start of one (annual report for 1936).
+- Kidd: "four seasons there" had no source. The camp paper places Kidd at camp in 1934, 1935 and 1936. Softened.
+- "Côté St. Paul" corrected to "Côte St. Paul".

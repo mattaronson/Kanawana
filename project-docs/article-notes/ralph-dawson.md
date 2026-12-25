@@ -84,3 +84,8 @@ The report of May 1900 prints both forms of the name. R. H. Dawson was 2nd Lieut
 8. Concordia University Archives, finding-aid page for sub-series 13D ("Material for Book of Remembrance and History," Joyce Oliver, 1939-1940), Box HA2330 [src_concordia_13D_joyce_oliver]. Direct fetch 2026-07-09.
 9. Concordia University Archives, finding aid referencing the "Permanent Camp Committee" file series, 1895-1926 [src_concordia_atom_12A].
 10. YMCA of Montreal, annual report for the year ending 30 April 1899, the Permanent Camp Committee's own report and membership list [src_ia_ymca_montreal_annual_reports_collection]. Read from the page images 2026-09-05. See [f_4908], [f_4911], [f_4913].
+
+## Review, 2026-12-25
+
+- The camp report of December 1900: the surname Dawson is clear, but the initials cannot be read, and an A. B. Dawson was active at the YMCA too. The article now says only that it may have been Ralph.
+- Everything else matches the reports of 1900, 1903, 1924, 1927 and 1932. The photograph of 1898 and the 1933 typescript are known only from the archives' lists.

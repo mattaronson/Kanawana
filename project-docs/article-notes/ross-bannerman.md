@@ -59,3 +59,9 @@ The correction also dissolves an apparent contradiction with [[people/notable-al
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article synthesizes existing facts (f_0753, f_0852, f_0908, f_1336, f_1362, f_1378, f_1384) already researched and documented in directors-index.md (R8, 2026-06-22) and nelson-mcewen.md. No new web research was conducted for this spawn. Corrected two dangling source_id references while preparing this article: kb/facts.json facts f_0753, f_0852, f_1336-f_1338 previously cited the non-existent source_ids "src_concordia_12B01" / "src_concordia_ymca_fonds_12B01" -- both were typo'd variants of the already-cached, already-verified "src_concordia_atom_12B01" record and have been remapped to it. No claim content was altered, only the broken source pointer. -->
+
+## Review, 2026-12-25
+
+- The workshop of 1957 was led by Ted Yard. Bannerman was one of the local people who helped (*Canadian Camping*, December 1957).
+- "The best moment of their training" became "a high point", which is what the 1973 report says.
+- Source ids added to five notes. The Camp Stephens blog and Camp Pascobac page are not cached. KB facts relied on.

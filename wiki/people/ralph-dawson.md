@@ -14,7 +14,7 @@ The archives have a photograph from 1898 labelled "YMCA Camp - Lac St. Joseph." 
 ![The camp at Lake Saint-Joseph](../../assets/images/documents/1899-association-summer-camp-lake-st-joseph.jpg)
 *The camp Dawson knew, from the annual report of 1899. YMCA of Montreal fonds, Concordia University.*
 
-Dawson joined in a good deal at the YMCA. In 1900 he was on the association's Social Committee[^2] and was 2nd Lieutenant of its Bicycle Club,[^3] and by 1903 he was Captain of the Snow Shoe Club.[^4] Benedict was chairman of the camp committee in 1900, and the committee's report for that year is signed by him and by a secretary whose name looks very much like Dawson's.[^5] That report is full of rain and good humour, and [[site/otoreke-early-years|the early years at Lake Saint-Joseph]] draws on it.
+Dawson joined in a good deal at the YMCA. In 1900 he was on the association's Social Committee[^2] and was 2nd Lieutenant of its Bicycle Club,[^3] and by 1903 he was Captain of the Snow Shoe Club.[^4] Benedict was chairman of the camp committee in 1900, and the committee's report for that year is signed by him and by a secretary named Dawson.[^5] It may have been Ralph. That report is full of rain and good humour, and [[site/otoreke-early-years|the early years at Lake Saint-Joseph]] draws on it.
 
 ## Nineteen years on the committee
 
@@ -46,7 +46,7 @@ One small thing from it is known. Dawson said that the meaning of the word Kanaw
 [^2]: YMCA of Montreal, annual report, May 1900. <!-- f_6016 src_ymf_sgw_ymca_annual_report_1900 -->
 [^3]: YMCA of Montreal, annual report, May 1900. <!-- f_6015 src_ymf_sgw_ymca_annual_report_1900 -->
 [^4]: YMCA of Montreal, annual report, 1903. <!-- src_ymf_sgw_ymca_annual_report_1903 -->
-[^5]: Annual report of the Current Camp Committee, YMCA of Montreal, 10 December 1900. The signature is hard to read. <!-- src_ia_seventh_annual_report_current_camp_1900 -->
+[^5]: Annual report of the Current Camp Committee, YMCA of Montreal, 10 December 1900. The surname is clear but the initials are not, and an A. B. Dawson was active at the YMCA at the same time. <!-- src_ia_seventh_annual_report_current_camp_1900 -->
 [^6]: YMCA of Montreal, annual report, 1924. <!-- src_ymf_sgw_ymca_annual_report_1924 -->
 [^7]: YMCA of Montreal, annual report, 1927. <!-- src_ymf_sgw_ymca_annual_report_1927 -->
 [^8]: YMCA of Montreal, annual report, 1932. <!-- src_ymf_sgw_ymca_annual_report_1932 -->

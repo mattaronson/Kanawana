@@ -163,3 +163,11 @@ Conflict c_006 is now substantially resolved: oral history explains the renaming
 
 <!-- RALPH R1 completed 2026-02-26. 20+ web searches by two parallel research agents. Key findings: McConnell family tree confirmed (Wilson son 1908-1966, mother's maiden name Wilson). YMCA connection: room 1901, $300K fundraising 1909, McConnell Foundation long relationship. Lake Wilson naming claim: CANNOT BE VERIFIED — plausible but no documentary evidence. 1923 Gas Bag treats Lac Wilson as external hiking destination. Commission de toponymie has no entry for this specific Lac Wilson. Highest-priority unexamined sources: Fong biography (Ch. 5 pp. 123+), McMorris thesis full text, Dawson 1933 / Charlton 1943 camp histories. Research SATURATED for online sources. -->
 <!-- RALPH R3 (p_127) completed 2026-06-11. 8 new queries. Findings: (1) Fong YMCA chapter title confirmed, book borrowable on IA (operator action p_132); (2) Lake Desjardins does NOT exist in any documented inventory near camp — conflict c_006 created (f_0036 vs f_0023), possible conflation with 2018 Desjardins Group pavilion donation; (3) toponymie fiche 135620 documents landowner-naming pattern for another Lac Wilson (f_1166); (4) land registry path blocked (Registre foncier paid account, BAnQ proxy-blocked). Direct fetches to toponymie.gouv.qc.ca, crelaurentides.org, wikimapia, mcconnellfoundation.ca, archive.org, HathiTrust, Google Books all 403. Research SATURATED for agent-accessible online sources; remaining paths are operator actions. -->
+
+## Review, 2026-12-25
+
+- $321,749.39 was the total subscribed in 1909. Under half had been received by May 1910. "Collected" became "promised".
+- The canvass of 1912 ran from 4 to 7 November and was for a deficit of $11,000 as well as running costs (annual report for 1913).
+- "Fong gives it a single sentence" was cut. Only one passage of the book has been read.
+- Wikipedia says McConnell left the farm for Toronto alone at fourteen. The McConnell Foundation says the family moved. Both are now in the note.
+- Not checked: the grant of $700,000 (f_0575; page not cached) and the "since his youth in Toronto" quotation (f_1504; page not cached).
