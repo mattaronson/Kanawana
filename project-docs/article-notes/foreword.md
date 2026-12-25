@@ -6,7 +6,7 @@ For `wiki/history/foreword.md`, written 2026-12-25.
 
 The style model is Stuart McLean: the operator asked for a foreword in McLean's manner, as if it were the prologue to a mockumentary about the camp. The prose is original. It quotes and paraphrases none of McLean's published stories. McLean did not write or say it, apart from the one short quotation in the article, which is McLean's own and is cited.
 
-The article carries the byline "As told by Matt Aronson" at the operator's direction. It does not say on the page that the manner is McLean's.
+The article carries the byline "As told by Matt Aronson" at the operator's direction. A line above the sources tips its hat to McLean, also at the operator's direction.
 
 ## First-person lines for Matt to check
 

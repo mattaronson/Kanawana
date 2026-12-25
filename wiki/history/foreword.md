@@ -102,7 +102,7 @@ The counsellors-in-training of 1984 painted this one. It has their names, and a 
 
 ## Sources
 
-The scenes and people in the camera directions are imagined.
+Written with a tip of the hat to Stuart McLean. The scenes and people in the camera directions are imagined.
 
 [^1]: YMCA of Montreal, annual report, 1995. <!-- f_5717 src_ymf_sgw_ymca_annual_report_1995 --> The board reads "We saved Raku and the red-day tuck!" Raku was the dog: oral history, Matt Aronson. <!-- f_2353 src_oral_aronson_sanctum_suez_raku src_flickr_kanawana_plaque_album -->
 [^2]: See [[people/julien-tasse|Julien Tassé]]. <!-- src_flickr_kanawana_plaque_album -->
