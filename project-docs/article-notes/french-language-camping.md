@@ -264,3 +264,9 @@ work the policy documents of 1975 onward describe was being done, in 1971, in co
 - **mf79** — "The Montreal Fact '75-'79", the YMCA of Montreal's four-year review of the linguistic policy it adopted on **15 September 1975**; bilingual, and both texts were read [src_ymf_1979_the_montreal_fact_75_79]. Transcribed in the relevant part at `sources/cache/ymca-montreal-fonds/2026-09-07-the-montreal-fact-75-79-linguistic-policy.txt`. Read closely 2026-09-07 and upgraded from `read_state: skimmed`. See [f_5435]–[f_5437].
 - **pol75** — "The Y and the Montreal Fact", the YMCA of Montreal's linguistic policy, **approved 15 September 1975 by the Metropolitan Board of Directors** [src_ymf_1975_09_15_the_y_and_the_montreal_fact]. Two text files; the repo had cached only the English and the French was fetched 2026-09-07. Both read; cached at `sources/cache/ymca-montreal-fonds/1975-09-15-the-y-and-the-montreal-fact.txt` and `…-FR.txt`. See [f_5439].
 - **pol81** — "La politique linguistique — Deuxième étape", *Rapport du Comité d'orientation linguistique*, **9 June 1981** [src_ymf_1981_06_09_la_politique_linguistique]. Transcribed in the relevant part at `sources/cache/ymca-montreal-fonds/2026-09-07-linguistic-policy-trilogy-1975-1979-1981.txt`. See [f_5440], [f_5441].
+
+## Review, 2026-12-25
+
+Checked against the 1962 and 1971-73 annual reports and the 1969 releases (13 May read in full, others through f_5103 and f_5553).
+- The 1962 phrase "in the light of changing times in Quebec" was about the increase in campers, not about plans. Corrected, and the committee's new French-speaking members added (f_5622).
+- The language policy papers of 1975-1981 and the 2025 impact report were checked through the KB facts, which quote them, not reread.

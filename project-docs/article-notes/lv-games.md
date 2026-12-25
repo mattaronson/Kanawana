@@ -318,3 +318,10 @@ Three possibilities, in the order this article thinks likeliest:
 
 <!-- RALPH process log (informal, not reader-facing). -->
 <!-- R3 VERIFY: 1947 origin independently confirmed by YMCA Quebec official history (78th edition in 2025). Pine Crest inspiration independently confirmed by YMCA Quebec ("inspired by Pinecrest Camp") and corroborated by YMCA GTA blog documenting identical tradition since 1940. Team names, symbols (axe/paddle), and competition format match across both camps. Specific details (Friday team selection, model paddles/axes worn around necks, 1950 dining hall mural, war canoe races) are single-sourced from McMorris citing P145 season reports. -->
+
+## Review, 2026-12-25
+
+Checked against McMorris chapter 3, the 1949-50, 1960, 1966, 1976-78 and 1988 reports, the newsletters of 1982 and 1993 and the Concordia booklet.
+- "Came close to being dropped" (1976) was too strong: Walsh asked for the future of the Games to be discussed.
+- "Now last three days" rests on a blog from about 2012, and McMorris (2023) says week-long. Softened, with both in the footnote.
+- Not checked at source: Pine Crest's page, the Color War page and Evans's blog are not cached.

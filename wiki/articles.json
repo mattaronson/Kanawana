@@ -747,7 +747,8 @@
         "f_2018",
         "f_2019",
         "f_5411",
-        "f_6308"
+        "f_6308",
+        "f_0625"
       ],
       "sources_cited": [
         "src_concordia_seaman_award_history_2007",
@@ -756,6 +757,8 @@
         "src_ia_kanawana_place_to_grow_1988",
         "src_ia_the_lookout_1993",
         "src_ia_ymca_montreal_annual_reports_collection",
+        "src_leigh_evans_blog",
+        "src_mcmorris_thesis",
         "src_oral_aronson_lv_2020_remote",
         "src_oral_aronson_lv_trophy_gaps_2026",
         "src_photo_lv_annual_trophy",
@@ -779,7 +782,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": "1EmzjwZxmQKJhFrNsbFGn1HbdseFBM9E7",
-      "word_count": 1411,
+      "word_count": 1440,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed header (Status casing 'E1 Reviewed' -> 'E1-reviewed', Sources field was free-text descriptions instead of a count), moved the 'Correction, 2026-07-09' paragraph into a new Research Notes > Revision History section, folded the orphaned 'R3 Verification Notes' H3 (no parent heading) into Research Notes. No facts, citations, or open questions dropped; status unchanged. | 2026-07-11: Added wiki-link to Camp Pine Crest (now a standalone article) in prose and Related Articles. | 2026-08-14: NEW Annual Trophy section from operator photographs -- the L&V perpetual trophy (winners shields 1947-2025) documented for the first time; no winners table published as the shields are not reliably legible in the current images. NOTE: this article is E1-reviewed and has received substantive new content; warrants a re-REVIEW pass. | 2026-08-14 (2nd pass): winners roll TRANSCRIBED from the trophy photos -- 74 of 79 seasons legible; 1949/1958/1961 obscured, 1952 team illegible, no 2021 shield found. Surfaced conflict c_021 (trophy 2020 shield vs Owens skipping both 2020-21 vs Day's documented two-season closure vs YMCA's '78th edition'). New lead: 'Kanawana Stampede 1976 Champions' plaque, undocumented anywhere. | 2026-08-14 (3rd pass): c_021 RESOLVED -- the 2020 Games were played remotely, 2021 not held. Corrected the body's standing inference that the skipped season was 'most likely 2020' to the now-documented 2021. | 2026-08-14 (4th pass): winners roll now 78 of 79 contested seasons -- 1949/1952/1958 supplied, 2026 (Lumbermen) added. Only 1961 unknown. Standings L41 V37. | 2026-08-14 (5th pass): added a Balance of the Series analysis (running lead 1947-2026, Lumbermen peak +7 in 1978, Voyageur recovery 1979-95). 1961 kept UNKNOWN -- operator recalls Voyageurs but the reasoning is abductive and cannot confirm the run it would create. | 2026-08-14 (6th pass): CORRECTED the balance section -- running totals had omitted the unknown 1961 rather than treating it as displacing all later totals, making the published 'Voyageurs led only in the first two seasons' claim false under either reading. Now given both ways. Added a levelling analysis: earliest possible tie 2029 (if 1961=V) or 2031 (if 1961=L).",
       "tags": {
         "era": [
@@ -979,7 +982,8 @@
         "f_2359",
         "f_5545",
         "f_5689",
-        "f_5690"
+        "f_5690",
+        "f_2107"
       ],
       "sources_cited": [
         "src_concordia_seaman_award_history_2007",
@@ -1011,7 +1015,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": "1vObPDCKcgzCi8HVCEMuBzQCMPd0jk2ua",
-      "word_count": 1298,
+      "word_count": 1297,
       "tags": {
         "era": [
           "1920s",
@@ -1636,7 +1640,7 @@
         "traditions/horses-and-farm-animals"
       ],
       "file_id": null,
-      "word_count": 1029,
+      "word_count": 1028,
       "open_questions": 5
     },
     {
@@ -11194,6 +11198,8 @@
         "src_ia_kanawana_broadcast_cfcf_1941",
         "src_ia_kanawana_directors_report_1976",
         "src_ia_kanawana_report_1969",
+        "src_ia_kanawana_report_1971",
+        "src_ia_kanawana_report_1973",
         "src_ia_kanawana_report_1975",
         "src_ia_kanawana_report_1977",
         "src_ia_ymca_montreal_news_bulletin_07_01",
@@ -11229,7 +11235,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1731,
+      "word_count": 1745,
       "notes": "2026-07-11: Workstream C3 spawn -- structured, decades-spanning program synthesized from 5 scattered articles into a standalone article. No new research conducted. Individual plaque-roster names deliberately not reproduced here (privacy carve-out for C5-listed names already collectively catalogued in directors-index.md). | 2026-08-14 p_226: applied the programs/places BLOCKING fixes from the p_218 audit.",
       "tags": {
         "era": [
@@ -13301,11 +13307,16 @@
         "f_4816",
         "f_4818",
         "f_4820",
-        "f_5890"
+        "f_5890",
+        "f_1567",
+        "f_1998",
+        "f_1999",
+        "f_2006"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
         "src_ia_kanawana_place_to_grow_1988",
+        "src_kanawana_physical_archive_scans_2026",
         "src_oral_aronson",
         "src_photo_knights_charter_challenges",
         "src_ymca_quebec_pip_macsween_2026"
@@ -13321,7 +13332,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1165
+      "word_count": 1176
     },
     {
       "article_id": "named-places-and-camp-vocabulary",
@@ -16892,6 +16903,7 @@
       "sources_cited": [
         "src_awesome_foundation_familles",
         "src_cache_sgw_ymca_annual_report_1996",
+        "src_emsb_kanawana_experience",
         "src_ia_canadian_camping_collection",
         "src_ia_kanawana_report_1978",
         "src_ia_kanawana_report_1979",
@@ -16910,7 +16922,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 915,
+      "word_count": 916,
       "tags": [
         "traditions"
       ],
@@ -16992,7 +17004,8 @@
       "ralph_loops_completed": 1,
       "kb_facts_used": [
         "f_5805",
-        "f_6231"
+        "f_6231",
+        "f_5525"
       ],
       "sources_cited": [
         "src_gazette_1942_parade",
@@ -17010,6 +17023,7 @@
         "src_ymf_the_green_triangle_1935_07_06",
         "src_ymf_the_green_triangle_1935_07_13",
         "src_ymf_the_green_triangle_1935_07_27",
+        "src_ymf_the_green_triangle_1938_07_16",
         "src_ymf_the_green_triangle_1938_08_06",
         "src_ymf_the_green_triangle_1939_07_01",
         "src_ymf_the_green_triangle_1940_07_29",
@@ -17031,7 +17045,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1795,
+      "word_count": 1830,
       "tags": [
         "traditions"
       ],
@@ -17053,7 +17067,8 @@
       "ralph_loops_completed": 1,
       "kb_facts_used": [
         "f_2391",
-        "f_5629"
+        "f_5629",
+        "f_2061"
       ],
       "sources_cited": [
         "src_camp_fuller_depression",
@@ -17062,6 +17077,7 @@
         "src_mcmorris_thesis",
         "src_ymca_europe_friendship_torch",
         "src_ymf_1965_the_chestnut",
+        "src_ymf_sgw_ymca_annual_report_1946",
         "src_ymf_the_green_triangle_1932_07_30",
         "src_ymf_the_green_triangle_1932_08_06",
         "src_ymf_the_green_triangle_1935_07_06",
@@ -17080,7 +17096,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1521,
+      "word_count": 1533,
       "tags": [
         "traditions"
       ],
@@ -17626,7 +17642,10 @@
         }
       ],
       "ralph_loops_completed": 1,
-      "kb_facts_used": [],
+      "kb_facts_used": [
+        "f_2112",
+        "f_5594"
+      ],
       "sources_cited": [
         "src_brochure_1921",
         "src_brochure_1922",
@@ -17636,8 +17655,10 @@
         "src_green_triangle_1938",
         "src_history_1935",
         "src_ia_ymca_montreal_fonds_collection",
+        "src_ymf_1938_11_10_the_voice_of_youth",
         "src_ymf_the_green_triangle_1932_08_06",
         "src_ymf_the_green_triangle_1932_08_20",
+        "src_ymf_the_green_triangle_1935_08_17",
         "src_ymf_the_green_triangle_1939_07_01"
       ],
       "open_questions": 0,
@@ -17651,7 +17672,7 @@
         "traditions/cheers-and-yells"
       ],
       "file_id": null,
-      "word_count": 1080,
+      "word_count": 1074,
       "tags": [
         "traditions"
       ],

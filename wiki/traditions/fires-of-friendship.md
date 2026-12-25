@@ -1,6 +1,6 @@
 # Fires of Friendship
 
-*Status: draft | Sources: 16*
+*Status: draft | Sources: 17*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -31,7 +31,7 @@ They walked home, the writer said, "feeling that we had caught a wider vision of
 
 ## Nine countries and a paper carp
 
-In 1935 the ceremony opened the season. It was held in [[site/council-ring|the Council Ring]] on the last evening of June. Runners were sent off with flaming torches to light the other fires around the camp. While everyone waited for them, "natives of nine different countries then in camp told something of the youth of their own land."[^6]
+In 1935 the ceremony came a week into the season. It was held in [[site/council-ring|the Council Ring]] on the last evening of June. Runners were sent off with flaming torches to light the other fires around the camp. While everyone waited for them, "natives of nine different countries then in camp told something of the youth of their own land."[^6]
 
 That was a week for visitors. Ivan Wong, the secretary of the Montreal Chinese YMCA, "swam the length of the Lake in 33 minutes, and wrote all over our shirts in Chinese." A Mr. Summers and his son came from Montevideo and talked about South America.[^7]
 
@@ -41,7 +41,7 @@ Six years later Canada and Japan were at war.
 
 ## The truck
 
-In 1937 the newspaper remembered another picture of the world. It was the first truckload of staff sent up to open the camp, "a group forming almost a League of Nation nationalities." The writer named them: Jack Cameron, a Scot; Captain Kidd, from British Columbia; Neri Guadagni, an Italian; Wes Woo, who was Chinese; Bud Flaherty, an American; and the writer, an Englishman who signed himself Jo Peep.[^9]
+In 1937 the newspaper remembered another picture of the world. It was the first truckload of staff sent up to open the camp the year before, "a group forming almost a League of Nation nationalities." The writer named them: Jack Cameron, a Scot; Captain Kidd, from British Columbia; Neri Guadagni, an Italian; Wes Woo, who was Chinese; Bud Flaherty, an American; and the writer, an Englishman who signed himself Jo Peep.[^9]
 
 > "Camping is fun, but camping is also opportunity to meet, play with, work with, and understand those with whom we come in contact."
 
@@ -52,23 +52,23 @@ It was meant sincerely, and it was also of its time. In the same sentence the wr
 
 ## "A force for internationalism"
 
-By the opening campfire of July 1938 the count had risen to "some fifteen different nations." The camp paper explained why that mattered. By making friends with those boys, campers would come to respect their countries, and "because we form a part of public opinion, will be a force for internationalism."[^10]
+By the opening campfire of 1938, at the end of June, the count had risen to "some fifteen different nations." The camp paper explained why that mattered. By making friends with those boys, campers would come to respect their countries, and "because we form a part of public opinion, will be a force for internationalism."[^10]
 
 The fire that night was lit by campers representing the Spirits of Work, Play, Co-operation and "the True Spirit of Kanawana." They sang "Abide With Me," and "the campers slowly wended their ways through the trail to their respective tents."[^11]
 
-The next summer the world went to war. Greig Macdiarmid went overseas that December. The ceremony was still in use in 1942, when it served to welcome the Scouts of nearby Tamaracouta.[^12]
+The next summer the world went to war. Greig Macdiarmid went overseas that December.[^12] The ceremony was still in use in 1942, when it served to welcome the Scouts of nearby Tamaracouta.[^13]
 
 ## Three languages in a tent
 
-The habit of counting outlived the ceremony. In 1964 one section alone had staff from six countries: Holland, Poland, England, France, Australia and Canada. Three were English students who had come over on a chartered plane.[^13]
+The habit of counting outlived the ceremony. In 1964 one section alone had staff from six countries: Holland, Poland, England, France, Australia and Canada. Three were English students who had come over on a chartered plane.[^14]
 
-There were two boys from Japan that summer, whose fathers worked in Montreal for the International Civil Aviation Organization. They spoke little English. Their counsellor, from Malaysia, spoke four eastern languages, and "unfortunately Japanese was not among them." Even so, "their warm personalities and broad smiles made understanding them a simple matter."[^14]
+There were two boys from Japan that summer, whose fathers worked in Montreal for the International Civil Aviation Organization. They spoke little English. Their counsellor, from Malaysia, spoke four eastern languages, and "unfortunately Japanese was not among them." Even so, "their warm personalities and broad smiles made understanding them a simple matter."[^15]
 
 One camper came from Haiti and others from the Bahamas and the United States. There were "many 'new Canadian' boys" from Hungary, Holland, Germany, France and Italy. A growing number of French-speaking campers were sent to Kanawana to learn English.
 
-The report added that Kanawana expected to keep its Jewish campers even though the YMHA had just opened a camp of its own. Many of their parents, it said, felt that this was "a good opportunity for them to get outside of the Jewish community for a period of time." That was the camp's view of what the parents thought.[^15]
+The report added that Kanawana expected to keep its Jewish campers even though the YMHA had just opened a camp of its own. Many of their parents, it said, felt that this was "a good opportunity for them to get outside of the Jewish community for a period of time." That was the camp's view of what the parents thought.[^16]
 
-A camper had the last word, in *The Chestnut* of 1965:[^16]
+A camper had the last word, in *The Chestnut* of 1965:[^17]
 
 > "In most tents, there are at least three languages. I think this is good because it helps campers to get along with people from different countries… I find that an international camp is fun and adventurous and that is my main reason for coming to Kamp Kanawana each summer."
 
@@ -95,8 +95,9 @@ A camper had the last word, in *The Chestnut* of 1965:[^16]
 [^9]: *The Green Triangle*, 30 March 1937. <!-- f_5629 src_ymf_the_green_triangle_1937_03_30 -->
 [^10]: *The Green Triangle*, 2 July 1938. <!-- src_ymf_the_green_triangle_1938_06_02 -->
 [^11]: *The Green Triangle*, 2 July 1938. <!-- src_ymf_the_green_triangle_1938_06_02 -->
-[^12]: Grace McMorris, *An Experience That Lasts a Lifetime*, MA thesis, Concordia University, 2023. Macdiarmid's departure is from the camp's list of directors. <!-- src_mcmorris_thesis -->
-[^13]: Kamp Kanawana annual report, 1964. <!-- src_ia_kanawana_report_1964 -->
-[^14]: Kamp Kanawana annual report, 1964. <!-- f_2391 src_ia_kanawana_report_1964 -->
-[^15]: Kamp Kanawana annual report, 1964. <!-- src_ia_kanawana_report_1964 -->
-[^16]: *The Chestnut*, 1965. <!-- src_ymf_1965_the_chestnut -->
+[^12]: YMCA of Montreal, annual report, 1946. <!-- f_2061 src_ymf_sgw_ymca_annual_report_1946 -->
+[^13]: Grace McMorris, *An Experience That Lasts a Lifetime*, MA thesis, Concordia University, 2023. <!-- src_mcmorris_thesis -->
+[^14]: Kamp Kanawana annual report, 1964. <!-- src_ia_kanawana_report_1964 -->
+[^15]: Kamp Kanawana annual report, 1964. <!-- f_2391 src_ia_kanawana_report_1964 -->
+[^16]: Kamp Kanawana annual report, 1964. <!-- src_ia_kanawana_report_1964 -->
+[^17]: *The Chestnut*, 1965. <!-- src_ymf_1965_the_chestnut -->

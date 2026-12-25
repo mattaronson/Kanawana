@@ -108,3 +108,9 @@ Each entry is given as the board paints it. The right-hand column records where 
 #### Research Notes
 
 <!-- Split out of traditions-and-culture.md under p_293 once the roll's 29 names were recovered by the p_291 audit; that article keeps the charter treatment and this one carries the roll and the membership analysis, on the same hub-and-article pattern used for the Order of Owens. CORRECTION TO THE AUDIT RECORD: the p_291 note that prompted this task claimed the Knights appeared "nowhere except passing mentions" in the wiki. That was wrong -- traditions-and-culture.md already carried a substantial treatment including the charter text, the six challenges and the 1979-versus-1980 founding question. What was missing was only the roll itself. The claim was made from a grep rather than from reading the section, which is the same failure the audit exists to correct. -->
+
+## Review, 2026-12-25
+
+Roll, oath and Owens names checked against the photographs.
+- The gap from 1995 to 1997 was missing from "The empty years." Added.
+- Added fact ids for the charter and oath. The charter photograph is not cached; relied on f_1998, f_1999 and f_2006.

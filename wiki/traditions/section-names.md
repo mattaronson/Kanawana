@@ -9,7 +9,7 @@ Ask old Kanawanians who they were at camp and they may well say Pioneer, Pathfin
 
 ## Juniors and Seniors
 
-At first there were two sections, Juniors of 12 to 14 and Seniors of 14 to 17. By 1930 the camp was taking ten-year-olds and had a third section, the Juveniles.[^1] In 1935 each had a director of its own: Lorne Hamilton for the Juveniles, Ernie Taylor for the Juniors and [[people/howie-langille|Howie Langille]] for the Seniors.[^2] In the early 1940s eight-year-olds came too, and were called Bantams.[^3]
+At first there were two sections, Juniors of 12 to 14 and Seniors of 14 to 17. By 1930 the camp was taking ten-year-olds and had a third section, the Juveniles.[^1] In 1935 each had a director of its own: Lorne Hamilton for the Juveniles, Ernie Taylor for the Juniors and [[people/howie-langille|Howie Langille]] for the Seniors.[^2] In the early 1940s eight-year-olds came too, and were called Bantams. The others moved up a name: Juveniles became Juniors, and Juniors became Intermediates.[^3]
 
 The names told you how old a boy was, and that was all they told you.
 
@@ -20,9 +20,9 @@ In 1959 all four were replaced.[^4]
 | Before | From 1959 | Ages |
 |---|---|---|
 | Bantams | Pioneers | 8-9 |
-| Juveniles | Woodsmen | 10-11 |
-| Juniors | Coureurs de Bois | 12-13 |
-| Seniors | Pathfinders | 14-15 |
+| Juniors | Woodsmen | 10-11 |
+| Intermediates | Coureurs de Bois | 12-13 |
+| Seniors | Pathfinders | 13-16 |
 
 The new names came from the wilderness and the fur trade. The *coureurs de bois* were the fur traders of New France who went out into the woods on their own account. That same summer the camp sent its first canoe trips into La Vérendrye Park, where the [[site/les-voyageurs-de-la-verendrye|Voyageurs]] would make their base.
 
@@ -51,7 +51,7 @@ It woke up in 2001.[^11] Héléna Longpré and Louis Lessard designed a new outd
 ![Rangers plaque, 2002](../../assets/images/plaques/rangers-2002.jpg)
 *Rangers, 2002, with Louis Lessard and Héléna Longpré as co-ordinators. Copyright All rights reserved by Kanawana.*
 
-Later in that decade the program was renamed Wolf, and then it lapsed. Today the Rangers are back once more, as a month-long leadership program for campers of 15 and 16.[^13]
+Later in that decade the program was renamed Wolf, and then it lapsed. Today the Rangers are back once more, as a 24-day program for campers of 15 and 16.[^13]
 
 ## The names today
 
@@ -68,11 +68,11 @@ The younger two live in cabins and the older two in platform tents. Two more wor
 
 The Mountaineers were introduced in 2022, as a tent for campers of any gender.[^16]
 
-The oldest campers train and travel together. Voyageurs go on the long canoe trips. Trailblazers are the Counsellors-in-Training under a newer name, and theirs is a program that goes back to the 1960s. The Foresters, who train as canoe guides, are recent.[^17] [[traditions/cit-lit-program|The CIT and LIT Program]] tells how it grew.
+The oldest campers train and travel together. Voyageurs go on the long canoe trips. Trailblazers are the Counsellors-in-Training under a newer name, and theirs is a program that goes back to at least 1941. The Foresters, who train as canoe guides, are recent.[^17] [[traditions/cit-lit-program|Counsellors in Training]] tells how it grew.
 
-One name to be careful with is Rover. At some YMCA camps the Rovers are a section. At Kanawana in the 1970s a rover was a counsellor who filled in wherever one was needed.[^18]
+One name to be careful with is Rover. In the camp's reports of the 1970s a rover is a relief counsellor, not a section.[^18]
 
-The people who have led the sections are listed in [[people/directors-index|Directors and Staff of Camp Kanawana]].
+The people who have led the sections are listed in [[people/directors-index|Who Ran Kanawana]].
 
 ## Related Articles
 
@@ -89,7 +89,7 @@ The people who have led the sections are listed in [[people/directors-index|Dire
 [^1]: Grace McMorris, *An Experience That Lasts a Lifetime: Building Modernity, Man, and Nation at the YMCA of Montreal's Kamp Kanawana, 1894-1967*, MA thesis, Concordia University, 2023, chapter 1. <!-- src_mcmorris_thesis -->
 [^2]: "History of Kamp Kanawana, 1935." <!-- src_history_1935 -->
 [^3]: McMorris, *An Experience That Lasts a Lifetime*, chapter 1. <!-- src_mcmorris_thesis -->
-[^4]: McMorris, *An Experience That Lasts a Lifetime*, chapter 1. The camp's own surviving reports never mention the change, but they fit the date: "Bantam" is last used in 1958 and "Pathfinders" first appears in 1959. <!-- src_mcmorris_thesis src_ia_ymca_montreal_annual_reports_collection -->
+[^4]: McMorris, *An Experience That Lasts a Lifetime*, chapter 3. The camp's own surviving reports never mention the change, but they fit the date: "Bantam" is last used in 1958 and "Pathfinders" first appears in 1959. <!-- src_mcmorris_thesis src_ia_ymca_montreal_annual_reports_collection -->
 [^5]: "Kamp Kanawana Ten Year Summary," in the director's report for 1976. It gives the girls' weeks at camp in brackets: 172 with the Woodsmen in 1968, and in 1969 another 227 with the Woodsmen and 165 with the Coureurs de Bois. <!-- src_ia_kanawana_directors_report_1976 -->
 [^6]: *Kamp Kanawana Annual Report 1970*. The report for 1969 has a chart that divides the sections between boys and girls as well, but it was a suggestion for the following year. <!-- src_ia_kanawana_report_1970 src_ia_kanawana_report_1969 -->
 [^7]: "Kamp Kanawana Ten Year Summary," in the directors' reports for 1976 and 1978. They list only Woodsmen and Pathfinders from 1973 to 1978. <!-- f_5690 src_ia_kanawana_directors_report_1976 src_ia_kanawana_report_1978 -->
@@ -103,4 +103,4 @@ The people who have led the sections are listed in [[people/directors-index|Dire
 [^15]: Camp YMCA Kanawana, "Find a Summer Camp," September 2026. <!-- src_ymcaq_kanawana_programs_2026 -->
 [^16]: YMCAs of Quebec, summer camp pages. The Mountaineers are not on the list for 2026. <!-- src_ymca_website -->
 [^17]: Oral history, Matt Aronson, 28 August 2026. <!-- f_2344 src_oral_aronson_rangers_wolf_lineage -->
-[^18]: Kamp Kanawana directors' reports, 1977 and 1979. <!-- src_ia_kanawana_report_1977 src_ia_kanawana_report_1979 -->
+[^18]: Kamp Kanawana directors' reports, 1977 and 1979. <!-- f_2107 src_ia_kanawana_report_1977 src_ia_kanawana_report_1979 -->

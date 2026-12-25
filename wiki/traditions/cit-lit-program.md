@@ -15,7 +15,7 @@ On 26 June 1941 the camp went on the radio. Howie Langille, who had the title of
 
 > Our youngest group to receive leadership training are known as Counsellors in Training, and are selected from our most experienced campers. Of course it is the hope and ambition of each of these to become a counsellor after several years of experience and training.[^1]
 
-So the idea was already an old one when the boards in the dining hall take up the story. The earliest CIT board we have a picture of is from 1960. It has ten names on it, and Ron McCallum is painted at the bottom as director.[^2]
+So the idea was nearly twenty years old, at least, when the boards in the dining hall take up the story. The earliest CIT board we have a picture of is from 1960. It has ten names on it, and Ron McCallum is painted at the bottom as director.[^2]
 
 ![The CIT board of 1960](../../assets/images/plaques/cit-1960.jpg)
 *The CITs of 1960 and their director, Ron McCallum. Copyright All rights reserved by Kanawana.*
@@ -45,9 +45,9 @@ The full staff had homework as well. In April 1978 Walsh reminded them to read t
 
 ## What the camping world was saying
 
-Kanawana was working on a question that every camp shared. In January 1931 the YMCA's national Boys' Work Committee had already described its camps as "laboratories for the training of leaders."[^11] In 1977 Barry Lowes wrote in *Canadian Camping* that CITs had "a right to know how they are doing."[^12]
+Kanawana was working on a question that every camp shared. In January 1931 the YMCA's national Boys' Work Committee was already reporting the view that camps should become "laboratories for the training of leaders in boys' work."[^11] In 1977 Barry Lowes wrote in *Canadian Camping* that CITs had "a right to know how they are doing."[^12]
 
-The magazine printed a full training outline in 1980 that began with the history of camping, and the CIT manual that it reviewed in 1984 opened with a chapter called "Camp History & Philosophy."[^13] At Camp Ouareau, five CITs were once handed the inspector's own checklist and told to mark their camp. That story is in [[connections/institutional-lineage/quebec-camp-accreditation|Inspecting a Quebec Camp]].
+The magazine printed a full training outline in 1980 that began with the camp's own history, and the CIT manual that it reviewed in 1984 opened with a chapter called "Camp History & Philosophy."[^13] At Camp Ouareau, five CITs were once handed the inspector's own checklist and told to mark their camp. That story is in [[connections/institutional-lineage/quebec-camp-accreditation|Inspecting a Quebec Camp]].
 
 ## Miles to go
 
@@ -92,8 +92,8 @@ Once they arrive, LITs may not get to share a cabin with the friend they came wi
 [^2]: CIT plaque of 1960, Kanawana dining hall. It says only "Director." A. Ross Seaman ran the whole camp that year, so McCallum was most likely in charge of the CITs. A YMCA list of facts about the camp says that the program was introduced in the 1960s, but the broadcast of 1941 shows that it is older. <!-- f_1544 src_flickr_kanawana_plaque_album src_kanawana_facts -->
 [^3]: Kamp Kanawana, annual report, 1969. <!-- f_5694 src_ia_kanawana_report_1969 -->
 [^4]: Kamp Kanawana, annual report, 1969. <!-- src_ia_kanawana_report_1969 -->
-[^5]: Kamp Kanawana, annual report, 1971.
-[^6]: Kamp Kanawana, annual report, 1973.
+[^5]: *Kamp Kanawana Director's Report 1971*. <!-- src_ia_kanawana_report_1971 -->
+[^6]: *Kamp Kanawana Director's Report 1973*. <!-- src_ia_kanawana_report_1973 -->
 [^7]: Plaque of 1975, Kanawana dining hall, and *Kamp Kanawana Director's Annual Report*, 1975, 1976 and 1977. <!-- f_5694 src_ia_kanawana_report_1975 src_ia_kanawana_directors_report_1976 src_ia_kanawana_report_1977 -->
 [^8]: *Kamp Kanawana Director's Report 1977*. <!-- src_ia_kanawana_report_1977 -->
 [^9]: *Kamp Kanawana Director's Report 1977*. <!-- f_5821 src_ia_kanawana_report_1977 -->

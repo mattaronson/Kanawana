@@ -326,3 +326,11 @@ experience, which is the clearest statement this article has of what the program
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article synthesizes already-researched facts (f_0174, f_0325, f_0624, f_1100, f_1199, f_1462, f_1498, f_1501, f_1544, f_1568, f_1612, f_1614, f_1615, f_1654, f_1796), the product of prior RESEARCH passes on the plaque photo collection, YMCA Quebec's current program pages, and Leigh Evans's blog. No new web research was conducted for this spawn. Individual plaque-roster names (many CIT cohorts from the 1980s-1990s) were deliberately NOT reproduced in full here -- they remain catalogued in directors-index.md's Section and Program Directors table, and several names on those plaques (e.g. Avigail Aronoff, Matt Hamerman, Julien Tassé) are on the C5 privacy list, which permits their names in existing collective reference-table entries but not in a new standalone treatment; nothing here goes beyond what's already published elsewhere in the wiki. -->
+
+## Review, 2026-12-25
+
+Checked against the 1941 broadcast, camp reports 1969-1978, board photographs and the 2026 web pages.
+- The 1931 Boys' Work Committee did not describe its camps as "laboratories"; it reported that some believed they should become so. Corrected.
+- The 1980 outline begins with "Camp History," meaning the camp's own, not the history of camping. Corrected.
+- Added source ids for the 1971 and 1973 reports.
+- Not checked at source: Leigh Evans's blog is not cached (relied on f_0624). f_1544 (1960 board) is marked disputed; the footnote says why.

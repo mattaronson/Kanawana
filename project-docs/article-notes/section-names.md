@@ -161,3 +161,10 @@ Note: An earlier draft incorrectly stated Woodsmen covered ages 13-16. The YMCA 
 - [**New 2026-08-14**] Why did Pioneers and Coureurs de Bois disappear after 1972 and later return? The camper-weeks tables show both carrying no campers from 1973, leaving only Woodsmen and Pathfinders — yet both names are in use today. A revival, not a continuous tradition.^ia
 - [Partially resolved 2026-07-09] When were the additional section names (Rangers, Trailblazers, Foresters, etc.) introduced? Rangers is now confirmed to predate the 1959 core-section renaming — it is absent from the McMorris thesis's exhaustive 1894-1967 coverage, and the archive's earliest dated Rangers plaque is from 1955, four years before 1959. Trailblazers and Foresters remain entirely undated, confirmed dead ends for online research beyond current program pages.
 - ~~Did the Bantam name fall out of use at the 1959 renaming, or was it replaced later?~~ [Resolved] McMorris confirms the Bantam section was replaced at the 1959 renaming, when all four sections received new names (Pioneers replacing Bantams, Woodsmen replacing Juveniles, Coureurs de Bois replacing Juniors, Pathfinders replacing Seniors).^mc
+
+## Review, 2026-12-25
+
+Checked against McMorris, the 1970, 1976 and 1978 tables (f_5689, f_5690) and the 2026 programme list.
+- The sections renamed in 1959 were Bantam, Junior, Intermediate and Senior (McMorris, chapter 3), not Bantam, Juvenile, Junior and Senior. Pathfinders were 13 to 16, not 14 to 15. Both corrected. history/coeducation-gender gives 14 and 15 for 1965.
+- The CIT program goes back to at least 1941, not the 1960s.
+- "Rover" follows f_2107. The line about Rovers at other YMCA camps had no source and was cut.

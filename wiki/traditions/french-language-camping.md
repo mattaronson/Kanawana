@@ -11,7 +11,7 @@ The section is on record for only one summer. Its story is a small part of a lar
 
 ## Otoreke first
 
-The change reached the YMCA's other camp earlier. In 1962 the annual report noticed a "marked increase in French Canadian campers" at Camp Otoreke, which was mostly for young adults. It made plans "in the light of changing times in Quebec."[^1] What happened next is told in [[site/otoreke-later-years|Otoreke's Later Years]].
+The change reached the YMCA's other camp earlier. In 1962 the annual report noticed a "marked increase in French Canadian campers" at Camp Otoreke, which was mostly for young adults, and thought it worth remarking on "in the light of changing times in Quebec." The camp's committee took in several French-speaking members.[^1] What happened next is told in [[site/otoreke-later-years|Otoreke's Later Years]].
 
 In the city, the YMCA began running day camps in French in 1967. The first was for the children of immigrants in Mile End, and it grew from thirty children to about three hundred in three years. That story is in [[connections/institutional-lineage/montreal-french-day-camps|The French Day Camps of Montreal]].
 
@@ -37,7 +37,7 @@ French-speaking children, meanwhile, were coming to the camp anyway. The YMCA's 
 
 In September 1975 the YMCA of Montreal adopted a language policy called "The Y and the Montreal Fact." By 1979 or earlier, everything the association did was to reflect "the two major cultures of the Montreal milieu."[^9] In the whole association, French-speakers went from 28 per cent of participants in 1975 to 50 per cent in 1981.[^10]
 
-When the YMCA wanted to show what its camps were doing about it, it pointed to Otoreke, where low-income French-speaking families had their holidays, and to [[connections/related-camps/camp-weredale|Camp Weredale]], described as a French camp that could also take English-speaking campers. Kanawana was not mentioned.[^11] Montreal's example travelled, though. In 1980 the national YMCA's language centre was run under a contract with the Montreal association, and [[connections/institutional-lineage/french-language-camping-national|French-Language Camping in the National Association]] follows the subject across the country.[^12]
+When the YMCA wanted to show what its camps were doing about it, it pointed to Otoreke, where low-income French-speaking families had their holidays, and to [[connections/related-camps/camp-weredale|Camp Weredale]], described as a French camp that could also take English-speaking campers. Kanawana was not mentioned.[^11] Montreal's example travelled, though. In 1980 the national YMCA's language centre was run under a contract with the Montreal association, and [[connections/institutional-lineage/french-language-camping-national|French Joins the Canadian Camping Association]] follows the subject across the country.[^12]
 
 ## Today
 
@@ -57,7 +57,7 @@ French is never far away. The camp asks its summer staff to "speak English and h
 
 ## Sources
 
-[^1]: Montreal YMCA, annual report, 1962. The report's words are "In the light of changing times in Quebec." <!-- f_5622 src_ymf_sgw_ymca_annual_report_1962 -->
+[^1]: Montreal YMCA, annual report, 1962. <!-- f_5622 src_ymf_sgw_ymca_annual_report_1962 -->
 [^2]: Montreal YMCA news release, 24 April 1969. <!-- f_5103 src_ymf_news_release_1969_04_24 -->
 [^3]: Montreal YMCA news release, "YMCA's Kamp Kanawana Set for Record Summer," 13 May 1969. "It's" is the release's own spelling. <!-- src_ymf_news_release_1969_05_13_202501 -->
 [^4]: Montreal YMCA news release, 13 May 1969. <!-- src_ymf_news_release_1969_05_13_202501 -->

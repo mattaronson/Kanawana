@@ -67,7 +67,7 @@ And one knight has since won a different sort of honour. Ali Olshefsky was a Ran
 
 ## The empty years
 
-There are long gaps on the board. Nobody was knighted from 1983 to 1986, from 1989 to 1991, or from 2003 to 2007, and there is no name after 2009. The board does not say whether the order lapsed or whether nobody got through all six challenges. In 1988, just before one of the gaps, the camp said that it was still going.[^1]
+There are long gaps on the board. Nobody was knighted from 1983 to 1986, from 1989 to 1991, from 1995 to 1997, or from 2003 to 2007, and there is no name after 2009. The board does not say whether the order lapsed or whether nobody got through all six challenges. In 1988, just before one of the gaps, the camp said that it was still going.[^1]
 
 The last knights on the board are Sir Dylan Applebaum and Sir Dylan O'Brien, of 2009. By the terms of the charter, they and the other twenty-seven are Knights and Ladies of the Land still.
 
@@ -84,8 +84,8 @@ The last knights on the board are Sir Dylan Applebaum and Sir Dylan O'Brien, of 
 ## Sources
 
 [^1]: *Kanawana... A Place to Grow*, 1988, Programme Highlights. It lists the order as instituted in 1979, and as "still in effect." <!-- f_2110 src_ia_kanawana_place_to_grow_1988 -->
-[^2]: Charter of the Order of the Knights of Kanawana, birchbark, proclaimed 1980 and dated 1981. <!-- src_photo_knights_charter_challenges -->
-[^3]: Oath of the Knights of Kanawana, artwork and lettering by Greg Shevchenko, May 1981.
+[^2]: Charter of the Order of the Knights of Kanawana, birchbark, proclaimed 1980 and dated 1981. <!-- f_1998 f_1999 f_2006 src_photo_knights_charter_challenges -->
+[^3]: Oath of the Knights of Kanawana, artwork and lettering by Greg Shevchenko, May 1981. <!-- f_1567 src_kanawana_physical_archive_scans_2026 -->
 [^4]: Roll of the Knights of Kanawana, dining hall, Camp Kanawana. <!-- f_1565 src_flickr_kanawana_plaque_album -->
 [^5]: The name has faded on the board. It was confirmed in 2026 by Matt Aronson, who was on staff that summer. <!-- f_4820 src_oral_aronson -->
 [^6]: Dining-hall boards for the CITs of 1993 and the staff of 1997. <!-- f_5890 src_flickr_kanawana_plaque_album -->
