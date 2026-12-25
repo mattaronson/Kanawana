@@ -67,7 +67,7 @@ Three consultants visited 76 camps in the summer of 1986. The next summer five o
 
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
 - [[connections/institutional-lineage/cca-director-certification|Certifying the Camp Director]]
-- [[connections/institutional-lineage/cca-statistics|The Association's Own Figures]]
+- [[connections/institutional-lineage/cca-statistics|Counting the Camps of Canada]]
 - [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]]
 - [[connections/related-camps/camp-ouareau|Camp Ouareau]]
 - [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]

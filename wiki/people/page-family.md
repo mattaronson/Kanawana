@@ -1,123 +1,90 @@
 # The Pagé Family of Saint-Sauveur
 
-*Status: E1-reviewed | Sources: 14*
-*Last Updated: 2026-09-07 (a Pagé working at the camp, from the 1937 Green Triangle)*
+*Status: draft | Sources: 13*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-The Pagé family were pioneer settlers of Saint-Sauveur-des-Monts, Quebec, whose landholdings became the site of Camp Kanawana. The YMCA of Montreal acquired property from the Pagé family circa 1910 for its new camp, and purchased the "Pagé farm" in 1960 to expand the camp property.^1 The family's four-generation history in Saint-Sauveur — spanning from the 1850s to the present day — is documented through municipal records, the local historical society, and Quebec heritage registries. The Pagé family's settlement of côte Saint-Elmire was part of a broader wave: Jean-Baptiste Desjardins was among the first settlers alongside Magloire Pagé, arriving circa 1837 during the Lower Canada Rebellion period.^10
+When the YMCA went looking for a new home for its camp in 1910, much of the land it bought belonged to the Pagés, a farming family who had been in the hills around Saint-Sauveur since the first settlers came. They stayed on as the camp's next-door neighbours for another fifty years. In 1960 the YMCA bought the farm just outside the gate as well.[^1]
 
-The family's genealogy may also explain the origin of the name "Lac Desjardins," the original name of what is now Lake Wilson at Camp Kanawana: Magloire Pagé fils married **Olivine Desjardins** in 1875, and if the lake sat on Pagé-Desjardins family land, its name likely referred to Olivine's maiden family — a common Quebec toponymic pattern.^2 ^3
+Not all of their story is about land. A Pagé worked at the camp in the 1930s, others baked the village's bread, and an idea that came to a guest in an old Pagé farmhouse turned into a ski hill.
 
-## Genealogy
+## Into the mountains
 
-### First Generation: Magloire Pagé (1826–1901)
+The first settlers came to these hills around 1837, among them Magloire Pagé, who can only have been a boy, and Jean-Baptiste Desjardins. They were leaving the country to the south, where rebellion had broken out, "to seek calm and security in the mountains."[^2]
 
-Magloire Pagé was a 10th-generation descendant of the original Pagé family who came to New France.^4 He married Adéline Beauchamp (1830–1898) on July 28, 1851, in Saint-Jérôme.^4 By the 1885 census, the couple owned **lot 43 in the concession of côte Saint-Elmire**, Saint-Sauveur.^4
+Magloire Pagé (1826-1901) married Adéline Beauchamp in 1851. By 1885 they held lot 43 on the côte Saint-Elmire. Their son, also Magloire, took over the family's land in 1874, and in 1875 he married Olivine Desjardins.[^3]
 
-### Second Generation: Magloire Pagé fils (b. 1853)
+That marriage may be behind a name on Kanawana's map. [[site/lake-wilson|Lake Wilson]] was called Lac Desjardins before it was given to the camp. Lakes in Quebec are often named for the people who lived beside them, and the Pagés and the Desjardins were both here. Nobody wrote down which Desjardins it was named for.
 
-Born in Saint-Sauveur, Magloire fils acquired the paternal land in 1874 and married **Olivine Desjardins** on August 3, 1875.^2 Olivine died at age 54 on June 20, 1904, and was buried in the Saint-Sauveur cemetery.^2 Their known children include:
+The Pagés were not the only people with land by the water. In 1887 Olivier Charron became the owner of lot 280, at Lac Kanawana.[^4]
 
-- **Léonie Pagé** (1882–1941), married Joseph-Vital Léonard in 1902^2
-- **Édouard Pagé** (b. March 30, 1893)^5
-- **Télesphore Pagé** (youngest son, married May 27, 1925)^4
+## The camp moves in next door
 
-### Third Generation: Édouard Pagé (b. 1893)
+The YMCA bought its first land from the Pagés in about 1910. Which lots they were, and what the YMCA paid, is not known.[^1] For the campers the name came to mean a place to walk to: in 1923 the camp's paper, *The Gas Bag*, listed "Pages" among the hikes.[^5]
 
-Édouard began an apprenticeship in baking in 1910 under Ubald Gauthier on Drolet Street, Montreal.^5 In 1912, baker Camille Gauvreau ceded his Saint-Sauveur bakery to his son Ovila, who rented it to Édouard. Pagé acquired the business in 1914.^5 The bakery — Boulangerie Pagé at 7 avenue de l'Église — has operated continuously since then.^5 ^6
+A map of the camp drawn in 1941 shows a small house by the road to Saint-Sauveur, on the far side of the camp gate. It is labelled "Chez Monsieur Pagé."
 
-Édouard served as president of the Saint-Sauveur School Commission. His efforts led to the construction of a boys' school blessed on January 9, 1949, named **École Saint-Édouard** in his honor (the name was retained until 1995).^5 In 1963, he sold the bakery to his sons **Bernard and Philippe Pagé**.^5
+![Hand-drawn map of Kamp Kanawana, 1941](../../assets/images/maps/concordia-1941-map.jpg)
+*The camp in 1941. "Chez Monsieur Pagé" is at the right-hand edge, beyond the gate. Concordia University Archives, YMCA of Montreal fonds (P0145).*
 
-The original bakery building was established in 1897 by Camille Gauvreau (not 1903 as sometimes cited), who purchased the land from notary Malo. The building is listed in the Répertoire du patrimoine culturel du Québec as "Ancienne boulangerie Gauvreau" (ID 206587).^6
+## A letter from Mr. Pagé
 
-### Third Generation: Télesphore Pagé
+In the spring of 1937 *The Green Triangle* printed "a letter from Mr. Pagé" to the Camp Chief, [[people/greig-macdiarmid|Greig Macdiarmid]].[^6] The staff of the paper made it up, in the comic French accent that English Montreal found funny at the time, and the joke is at Mr. Pagé's expense. It is still the closest look we have at him.
 
-Télesphore, the youngest son of Magloire fils, inherited the family land and settled there with his wife Clarilda Dagenais (1901–1995; her name also appears as "Claire-Ida Dagenais" in one heading on the same source, evidently an alternate spelling of the same person — the dates match). The old Pagé farmhouse "faced the mountains" near Saint-Sauveur.^4 Télesphore's own dates are now documented: 1895–1961, per "Hommage à Télesphore Pagé," *La Mémoire de la Vallée de Saint-Sauveur*, bulletin de la SHGPH, no. 81, hiver 1999.^4 This confirms he was alive through the 1960 "Pagé farm" purchase and died the following year — consistent with, though not direct proof of, his being the seller (see Open Questions).
+Mr. Pagé thanks the Chief for the camp's new booklet, which says that camping is fun. He is not so sure. The summer before, he says, he woke up one night to find that a camper had put a dozen eggs in his bed, and that they had hatched:
 
-A grocery store on rue de la Gare in Saint-Sauveur was operated by **Télesphore Léonard** (1908–1997) — son of Joseph-Vital Léonard and **Léonie Pagé** (1882–1941, Magloire Pagé fils's daughter, see above), a Pagé descendant through the female line, not a second, directly-surnamed Télesphore Pagé (see Revision History). Léonard attended école du Grand-Ruisseau, worked in logging camps, was hired by Auguste Dionne, and married Marguerite Amyot in 1935 before opening the grocery.^13 *The marker on this paragraph read ^10 until 2026-09-08, which pointed the corrected sentence at the source of the error it corrects.* Note 10 is the local historical society's account, from which the grocer was first taken as a second Télesphore **Pagé**; the correction comes from note 13, the raw-HTML re-read of the municipality's own pioneer-families page, where the two men occupy adjacent sections.
+> "De chickens she's tink I am der mudder. She's follow me around for day's I'm not being able for work."
 
-## Connection to Camp Kanawana
+Then the Chief had asked him to cut down a tree in the Junior camp, and there were bees in it. "I run. De bee she fly, I fly, de bee she follow. I am not Jack Benny, no more I want to play wid bee." He bears no grudge, so long as camping is fun "pour les campeurs," and asks to be remembered to all Kanawanians.
 
-The YMCA of Montreal purchased the Saint-Sauveur property from the Page family circa 1910, establishing Camp Kanawana at its current location.^1 The 1923 *Gas Bag* lists "Pages" as a hike destination from camp, suggesting the family still had a visible presence in the area.^7
+Under the nonsense there seems to be a real man, who worked at the camp, felled its trees, and was well known to every boy who read the paper. The letter is signed "Alphonse Bertrand, St. Denis, Christophe Pagé," which may be part of the joke. Where he belongs in the family is not known.
 
-In 1960, the YMCA purchased additional land described as the "Pagé farm" to expand the camp property, though the acreage and terms of this purchase are not specified in available sources.^1 McMorris's thesis (read as a full PDF for the first time, 2026-07-09) gives a fuller account: the farm — "the building just outside the camp gate" — was bought "in order to assure Kanawana many years of camping on the site without cottage country encroaching," citing the YMCA's own 1960 Kamp Kanawana Annual Report.^12 Concordia's P145/12B03 finding aid independently corroborates a distinct archival file, "KK land purchase-Pagé farm. — 1960-1961," separate from the original 1910-1927 purchase records — narrowing the transaction to that specific two-year window, though exact acreage and terms remain undocumented. It's plausible, though not directly confirmed, that today's "Farmhouse" building at Camp Kanawana (see [[site/places-and-locations|Places and Locations at Camp Kanawana]]) is this former Pagé farmhouse.
+Another Pagé turns up two years later. When the camp had its own [[site/kanawana-post-office|summer post office]], J. E. Pagé became its postmaster in 1939.[^7]
 
-### A Pagé Working at the Camp, 1936–37
+## The farm by the gate
 
-Everything above connects the family to Kanawana through land. One document connects a Pagé to the camp
-through work. The *Green Triangle*'s Spring Issue of 30 March 1937 breaks off its reminiscences of the 1936
-season with "By the way, a letter has just been handed to me. The Chief is supposed to have received it just
-to-day. What? It's a letter from **Mr. Pagé**," and prints it: "Mon Cher M. McDiarmid," signed "Votre devoué
-/ Alphonse Bertrand, St. Denis / **Christophe Pagé**."^14
+By 1960 cottages were spreading through the Laurentians. The YMCA bought the Pagé farm, "the building just outside the camp gate," to keep them at a distance. The camp's annual report said that it was done "in order to assure Kanawana many years of camping on the site without cottage country encroaching."[^8]
 
-**The letter is a caricature, not a document of Pagé's own words.** It is written in stage-French dialect by
-the newsletter's staff, and its jokes are at his expense: a camper hatched a dozen eggs in his bed and the
-chicks followed him about — "De chickens she's tink I am der mudder. She's follow me around for day's I'm
-not being able for work" — and he was chased by bees after felling a tree in Junior camp. The doubled
-signature is probably part of the joke. Read as evidence of the camp's own attitudes it is period ethnic
-humour of a familiar kind, and it is quoted here as printed rather than cleaned up.
+The farmhouse became part of the camp. A report of 1969 talked about finishing the playing field "out by the Pagé farmhouse."[^9] [[site/kanawana-land|How Kanawana Got Its Land]] follows the rest of the camp's purchases.
 
-Read as evidence of who was at the camp, it still establishes something this article did not have: **a man
-named Pagé was working at Kanawana in the mid-1930s** — cutting trees in Junior camp, sleeping on site
-overnight, familiar enough to the whole readership to carry a running joke, and a correspondent of the Camp
-Chief. Which Pagé is not established. No Christophe appears in the genealogy above, and the letter offers no
-other identifying detail. But a family that sold the YMCA its land in about 1910, that the camp hiked to in
-1923, and that sold it the farm next door in 1960 was also, at least once and at least in this decade,
-*employed* by it — which changes the relationship the rest of this article describes from a property
-transaction into something closer to a neighbourhood.
+It is not recorded which of the Pagés sold the farm. Télesphore, the youngest son of the younger Magloire, had inherited the family land and was living on it in those years.[^3]
 
-## The Desjardins Connection
+## The baker
 
-The marriage of Magloire Pagé fils to Olivine Desjardins in 1875 provides a genealogical explanation for the name "Lac Desjardins" — the original name of what is now Lake Wilson at Camp Kanawana.^2 ^3 In Quebec, lakes are commonly named for the families on whose land they sit (see the Commission de toponymie's documentation of the Sainte-Lucie-des-Laurentides "Lac Wilson," named for the local Wilson landowner family). If the lake was on Pagé-Desjardins family land, "Lac Desjardins" would refer to the wife's maiden family — a plausible and common naming pattern. See [[people/j-w-mcconnell|J.W. McConnell]] for the lake's subsequent renaming history.
+Télesphore's brother Édouard, born in 1893, went into bread. He learned the trade in Montreal from 1910, came home to rent the village bakery in 1912, and bought it in 1914. The Boulangerie Pagé, at 7 avenue de l'Église, has been there ever since. Édouard sold it to his sons Bernard and Philippe in 1963.[^10]
 
-## Domaine-Pagé
+The building is older than the name over the door. Camille Gauvreau opened a bakery there in 1897, and it is on Quebec's list of heritage buildings.[^11]
 
-"Domaine-Pagé" is a named locality in Saint-Sauveur, with streets including "Chemin du Domaine-Pagé" and "1re rue du Domaine-Pagé." The Commission de toponymie du Québec states that the origin of this name has not been formally determined, though it almost certainly refers to the Pagé family's landholdings.^8
+Édouard was also president of the Saint-Sauveur school commission, and worked to have a proper boys' school built. It was blessed on January 9, 1949, and named École Saint-Édouard after him. It kept the name until 1995.[^10]
 
-## Mont Habitant
+## A mountain through the window
 
-In 1957, Mickey Stein was staying in the old Pagé family farmhouse when he observed the mountain opposite and conceived the idea for the Mont Habitant ski resort. Stein married Sheila Joan Vineberg in 1955 and, with her brothers Stephen and Stanley Vineberg, hired designer Sel Hannah; Mont Habitant opened for the 1958–59 winter season.^9 Mont-Habitant Development Ltd was incorporated on July 27, 1959.^11 Stein died on May 16, 1985.^11
+In 1957 a young man named Mickey Stein was staying in an old Pagé farmhouse that faced the mountains. He looked at the slope across the way and thought that it would make a ski hill. With members of the Vineberg family, and the ski-hill designer Sel Hannah, he built it. Mont Habitant opened in the winter of 1958-59.[^12] Whether his farmhouse was the one by the camp gate is not known.
 
-## Open Questions
-
-1. [Critical, re-confirmed dead end 2026-07-09] Which specific parcel(s) did the Pagé family sell or donate to the YMCA circa 1910? Was it lot 43 on côte Saint-Elmire, or a different holding? A direct raw-HTML fetch of the vss.ca page, the SHGPH site, the Répertoire du patrimoine culturel du Québec's Saint-Sauveur-des-Monts entry, and the city's general history page were all checked directly and none mention the Pagé-YMCA transaction or a specific parcel number.
-2. [Critical, narrowed 2026-07-09] What were the terms and acreage of the 1960 "Pagé farm" purchase? Now dated more precisely to 1960-1961 per a Concordia finding-aid file, and its purpose is documented (preventing "cottage country encroaching") — but exact acreage and price remain undocumented.
-3. [Important, advanced 2026-07-09] Was Télesphore Pagé the family member who sold the 1960 "Pagé farm" to the YMCA? He inherited the family land; his own dates are now confirmed as 1895–1961 (his wife Clarilda/Claire-Ida Dagenais lived until 1995) — meaning he was alive through the purchase year and died the following year, consistent with but not proof of the sale attribution. The underlying SHGPH bulletin article ("Hommage à Télesphore Pagé," no. 81, hiver 1999) that likely confirms this directly could not be retrieved online (docplayer.fr unreachable; a guessed direct-PDF URL on the RPFO/mes-racines.ca repository 404'd) — a direct request to SHGPH (info@shgph.org, 450-744-0182) for this specific named bulletin is now a much more targeted next step than before.
-4. [Important] Do Quebec land registry records (Registre foncier du Québec) document the Pagé-to-YMCA transactions? (Requires paid account — operator access needed.) Confirmed 2026-07-09 that the registry is searchable back to 1841 but requires a specific cadastral lot number plus a paid account; no free index surfaces the Pagé-YMCA lot number.
-5. [Nice-to-have, re-confirmed dead end 2026-07-09] Does the Société d'histoire et de généalogie des Pays-d'en-Haut hold additional records on the Pagé family's landholdings? A direct site-search of shgph.org for "Kanawana" returned zero results; the society's own contact channel (phone/in-person visit) remains the only unexhausted path.
+The name is still on the map of Saint-Sauveur. There is a neighbourhood called Domaine-Pagé, with a chemin du Domaine-Pagé running through it.[^13]
 
 ## Related Articles
 
-- [[site/the-kanawana-site|The Kanawana Site]]
-- [[people/j-w-mcconnell|J.W. McConnell]]
-- [[site/lake-wilson|Lake Wilson]]
-- [[history/founding-1894|Founding of Camp Kanawana (1894)]]
 - [[site/kanawana-land|How Kanawana Got Its Land]]
+- [[site/lake-wilson|Lake Wilson]]
+- [[site/kanawana-post-office|The Kanawana Post Office]]
+- [[site/the-kanawana-site|The Kanawana Site]]
+- [[people/j-w-mcconnell|J. W. McConnell]]
+- [[people/greig-macdiarmid|Greig Macdiarmid]]
 
 ## Sources
 
-1. McMorris, Grace (2023). "An Experience That Lasts a Lifetime." MA thesis, Concordia University.
-2. Ville de Saint-Sauveur, "Les familles pionnières de Saint-Sauveur." URL: https://www.vss.ca/loisirs-et-culture/culture-et-communaute/les-familles-pionnieres-de-saint-sauveur
-3. Oral history, Matt Aronson (2026) [src_oral_aronson].
-4. Ville de Saint-Sauveur, "Les familles pionnières de Saint-Sauveur."
-5. Société d'histoire et de généalogie des Pays-d'en-Haut, "Édouard Pagé, boulanger à Saint-Sauveur." URL: https://www.shgph.org/post/%C3%A9douard-pag%C3%A9-boulanger-%C3%A0-saint-sauveur
-6. Répertoire du patrimoine culturel du Québec, "Ancienne boulangerie Gauvreau" (ID 206587). URL: http://www.patrimoine-culturel.gouv.qc.ca/detail.do?id=206587
-7. The Gas Bag, 1923 Re-union Number, Internet Archive.
-8. Commission de toponymie du Québec, "1re rue du Domaine-Pagé." URL: https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=222702
-9. Histoires de chez nous / Community Stories, "Mont Habitant." URL: https://www.histoiresdecheznous.ca/v1/pm_v2.php?id=story_line_child&fl=0&lg=Francais&ex=00000718&sl=6641&pos=1
-10. Société d'histoire et de généalogie des Pays-d'en-Haut, Saint-Sauveur local history. Jean-Baptiste Desjardins as early settler. **The second half of this entry — "second Télesphore Pagé (b. April 1908, grocery on rue de la Gare)" — was superseded 2026-07-09 and is retained only to show what was withdrawn**; the grocer is Télesphore Léonard, per note 13 and the Revision History below. Still cited for the Desjardins settlement.
-11. Musée du Ski des Laurentides / Laurentian Ski Museum, Mickey Stein biographical data; Mont-Habitant Development Ltd incorporation (July 27, 1959).
-12. Grace McMorris, "An Experience That Lasts a Lifetime," MA thesis, Concordia University, 2023, p.63-64 and p.91 (read as a full PDF, 2026-07-09) [src_mcmorris_thesis]; Concordia University Archives, YMCA of Montreal fonds, sub-sub-series P145/12B03 [src_concordia_12B03].
-13. Ville de Saint-Sauveur, "Les familles pionnières de Saint-Sauveur" — direct raw-HTML fetch, 2026-07-09, bypassing an earlier AI-summarization layer that had garbled the Télesphore Pagé/Télesphore Léonard distinction [src_vss_familles_pionnieres].
-14. *The Green Triangle*, Spring Issue, **30 March 1937** [src_ymf_the_green_triangle_1937_03_30]. Concordia-digitized YMCA of Montreal fonds; cached at `sources/cache/ymca-montreal-fonds/the-green-triangle-1937-03-30.txt`. Read word for word 2026-09-07. See [f_5592].
-
-## Research Notes
-
-### Revision History
-
-- **2026-07-09** — Corrected a likely conflation: this article previously stated that "a second Télesphore Pagé (b. April 1908), likely a nephew or cousin, operated a grocery store on rue de la Gare in Saint-Sauveur." A direct re-read of the full raw vss.ca pioneer-families page text (bypassing an earlier AI-summarization layer that had garbled the distinction) showed this was a misattribution: the grocer is **Télesphore Léonard**, a Pagé descendant through the female line (Léonie Pagé's son), not a second Télesphore Pagé. Every biographical detail matched exactly between the two adjacent sections of the source page, indicating the earlier extraction had conflated two distinct people. The original, now-superseded claim is preserved in the KB per the no-silent-overwrite rule (f_1518, superseded by f_1942). Télesphore Pagé's own dates were also confirmed this same pass (1895-1961, per "Hommage à Télesphore Pagé," *La Mémoire de la Vallée de Saint-Sauveur*, SHGPH bulletin no. 81, hiver 1999).
-
-<!-- RALPH process log (informal, not reader-facing). -->
-<!-- RALPH R1 (p_136) completed 2026-06-13. Agent-based research: 10 queries across web search, genealogy databases, local history societies. Key findings: four-generation Pagé genealogy confirmed from municipal and SHGPH sources. Critical discovery: Magloire Pagé fils married Olivine Desjardins (1875) — potential origin of "Lac Desjardins" name. Bakery founding date corrected (1897 Gauvreau, not 1903). Mont Habitant connection documented. Gap: no documentation of the specific YMCA land transactions (1910, 1960). Land registry requires paid access. -->
-<!-- R2 (Batch 6, 2026-07-09): direct raw-HTML re-fetch of the vss.ca pioneer-families page corrected the Télesphore Pagé/Télesphore Léonard conflation (see Revision History above) and located Télesphore Pagé's own dates via the SHGPH bulletin citation. McMorris's full thesis PDF (read for the first time this pass) added detail on the 1960 Pagé farm purchase's purpose and narrowed its date to 1960-1961 via a Concordia finding-aid cross-check. -->
+[^1]: Grace McMorris, *An Experience That Lasts a Lifetime*, MA thesis, Concordia University, 2023. A radio script of 1936 puts the first purchase in 1909. <!-- src_mcmorris_thesis -->
+[^2]: Société d'histoire et de généalogie des Pays-d'en-Haut, history of Saint-Sauveur. <!-- src_shgph_saint_sauveur -->
+[^3]: Ville de Saint-Sauveur, "Les familles pionnières de Saint-Sauveur." <!-- src_vss_familles_pionnieres -->
+[^4]: Ville de Saint-Sauveur, "Les familles pionnières de Saint-Sauveur." <!-- src_vss_familles_pionnieres -->
+[^5]: *The Gas Bag*, Re-union Number, 1923.
+[^6]: *The Green Triangle*, 30 March 1937. <!-- f_5592 src_ymf_the_green_triangle_1937_03_30 -->
+[^7]: Canada, *Postal Guide*, 1939. <!-- src_postal_guide_1939 -->
+[^8]: *Kamp Kanawana Annual Report*, 1960, quoted in Grace McMorris, *An Experience That Lasts a Lifetime*, 2023; YMCA of Montreal fonds, Concordia University Archives, file "KK land purchase-Pagé farm," 1960-1961. A YMCA report of 1988, *Kanawana... A Place to Grow*, dates the purchase to 1964. The report of 1960 and the file were made at the time, so their date is used here. <!-- src_mcmorris_thesis src_concordia_12B03 -->
+[^9]: *Kamp Kanawana Annual Report*, 1969. <!-- src_ia_kanawana_report_1969 -->
+[^10]: Société d'histoire et de généalogie des Pays-d'en-Haut, "Édouard Pagé, boulanger à Saint-Sauveur."
+[^11]: Répertoire du patrimoine culturel du Québec, "Ancienne boulangerie Gauvreau." The date is sometimes given as 1903.
+[^12]: Histoires de chez nous, "Mont Habitant"; Laurentian Ski Museum.
+[^13]: Commission de toponymie du Québec, "1re rue du Domaine-Pagé." The commission has no record of how the name was chosen.

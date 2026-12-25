@@ -37,6 +37,8 @@ The same issue had an advice column, and a letter in it from "A Becsis Girl." Sh
 > "Dear Becsis Girl,
 > Probably he is sad because it is his face."
 
+It was a joke worth keeping. The paper had printed the same letter three years earlier, that time from [[connections/related-camps/camp-lighthall|a Junior League girl]].
+
 Two weeks later "the whole girls' section" of Becsies came to the all-camp regatta. This, the paper said, "made it rather pleasant for all concerned," and especially for the starters, "who seemed to camp down around Farewell Rock most of the afternoon."[^13] Kanawana was a camp for boys only, and would be for another thirty-three years.
 
 ## The way to everywhere

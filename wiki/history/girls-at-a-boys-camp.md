@@ -39,7 +39,7 @@ Four years later the paper gave the day a whole issue, written from start to fin
 
 The visitors, it added, had "such cheeks and hair and dancing feet and smiles like toothpaste ad."
 
-There were other callers. Campers from Oolahwan visited, and so did the Junior League's camp, later called [[connections/related-camps/camp-lighthall|Camp Lighthall]].[^5] The Junior League turns up in eleven issues of the camp paper between 1932 and 1940. The two camps shared a doctor in 1938, and in June 1939 three carloads of Kanawana staff drove over to help christen two new buildings.
+There were other callers. Campers from Oolahwan visited, and so did the Junior League's camp, later called [[connections/related-camps/camp-lighthall|Camp Lighthall]].[^5] The Junior League turns up in eleven issues of the camp paper between 1932 and 1940. In June 1939 three carloads of Kanawana staff drove over to help christen two new buildings.
 
 ## Women on the staff
 

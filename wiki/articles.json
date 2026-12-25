@@ -3193,7 +3193,7 @@
     },
     {
       "article_id": "cca-national-office",
-      "title": "The National Office and the Federal Money, 1969-1988",
+      "title": "\"Will We Survive?\" The National Camping Office",
       "wiki_folder": "connections/institutional-lineage",
       "status": "draft",
       "status_history": [
@@ -3203,31 +3203,39 @@
           "by": "auto",
           "task": "WRITE",
           "note": "Seventh cut under p_452. The funding arc was scattered through a 5,566-word chronological section named 'The money stops' that mostly was not about the money stopping. Pulled into one arc: the Ottawa office of 1969, its abandonment inside two years, the 1971 Toronto arrangement and the end of the travelling executive, Fitness Canada's withdrawal in November 1984, the 1986 appeal and Patrons' Fund, survival as a delivery agent, and 'Will we survive?'. Entered as draft: the material was E1-reviewed inside the parent but the arc, its overview and its open questions are new."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 0,
-      "kb_facts_used": [],
+      "kb_facts_used": [
+        "f_3334",
+        "f_3525",
+        "f_3542"
+      ],
       "sources_cited": [
         "src_ia_canadian_camping_collection"
       ],
       "cross_links": [
-        "canadian-camping-movement",
-        "quebec-camping-association",
-        "association-founding-dates",
-        "sources-index",
-        "a-ross-seaman",
-        "cca-statistics",
-        "cca-director-certification",
-        "french-language-camping-national",
-        "movement-archive-turn"
+        "connections/institutional-lineage/association-founding-dates",
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/cca-statistics",
+        "connections/institutional-lineage/movement-archive-turn",
+        "history/kanawana-in-the-1980s",
+        "people/a-ross-seaman",
+        "traditions/acid-rain"
       ],
       "file_id": null,
-      "word_count": 3656,
+      "word_count": 1301,
       "open_questions": 4
     },
     {
       "article_id": "cca-statistics",
-      "title": "The Association's Own Statistics, and the One Camp in Ten",
+      "title": "Counting the Camps of Canada",
       "wiki_folder": "connections/institutional-lineage",
       "status": "draft",
       "status_history": [
@@ -3237,26 +3245,35 @@
           "by": "auto",
           "task": "WRITE",
           "note": "Eighth cut under p_452. The statistics thread was the last coherent subject buried in the 6,840-word 'A textbook says Kanawana was first' subsection. It is the denominator article: every national figure this wiki quotes counts member camps only, and member camps were about a tenth of the field, so attendance-series and anything else comparing Kanawana to 'Canadian camps' needs it."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 0,
       "kb_facts_used": [
-        "f_5252"
+        "f_5252",
+        "f_4194",
+        "f_4271"
       ],
       "sources_cited": [
         "src_ia_canadian_camping_collection",
-        "src_ia_ymca_national_council_bulletin_39_03",
-        "src_ia_ymca_national_council_bulletin_38_04"
+        "src_ia_ymca_national_council_bulletin_38_04",
+        "src_ia_ymca_national_council_bulletin_39_03"
       ],
       "cross_links": [
-        "canadian-camping-movement",
-        "quebec-camping-association",
-        "cca-national-office",
-        "attendance-series",
-        "quebec-camp-landscape"
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/cca-national-office",
+        "connections/institutional-lineage/quebec-camp-accreditation",
+        "connections/institutional-lineage/quebec-camping-association",
+        "connections/related-camps/points-of-contact",
+        "meta/attendance-series"
       ],
       "file_id": null,
-      "word_count": 2913,
+      "word_count": 1050,
       "open_questions": 3
     },
     {
@@ -5767,9 +5784,9 @@
     },
     {
       "article_id": "camp-weredale",
-      "title": "Camp Weredale and Its Relationship to Kanawana",
+      "title": "Camp Weredale",
       "wiki_folder": "connections/related-camps",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -5806,6 +5823,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "REVIEW"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -5835,31 +5858,34 @@
         "f_1958",
         "f_5174",
         "f_5202",
-        "f_2217"
+        "f_2217",
+        "f_5436"
       ],
       "sources_cited": [
         "src_batshaw_timeline_page",
         "src_concordia_atom_12F",
-        "src_ymf_sgw_ymca_annual_report_1921_1922",
         "src_ia_canadian_camping_collection",
-        "src_ymf_news_release_1964_7",
+        "src_ia_kanawana_report_1975",
+        "src_ia_kanawana_report_1979",
         "src_loyola_happening_1974_03_11",
-        "src_concordia_fyi_1976_10_07",
-        "src_ymf_1979_the_montreal_fact_75_79",
         "src_sgw_georgian_1968_12_11",
         "src_sgw_the_paper_1969_01_13",
         "src_sgw_the_paper_1970_12_07",
-        "src_sgw_the_paper_1971_01_25",
-        "src_sgw_the_paper_1971_02_08"
+        "src_ymf_1979_the_montreal_fact_75_79",
+        "src_ymf_news_release_1964_7",
+        "src_ymf_sgw_ymca_annual_report_1921_1922"
       ],
       "open_questions": 6,
       "cross_links": [
-        "canadian-camping-movement",
-        "camp-otoreke",
-        "the-kanawana-site"
+        "connections/related-camps/camp-lighthall",
+        "connections/related-camps/quebec-camp-landscape",
+        "history/kanawana-in-the-1980s",
+        "site/camp-otoreke",
+        "site/kanawana-land",
+        "traditions/french-language-camping"
       ],
       "file_id": null,
-      "word_count": 3078,
+      "word_count": 1134,
       "notes": "2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass (final article of 8) -- fixed a malformed header (the 'Sources:' field was listing raw source IDs instead of a count), moved the embedded 'Correction (2026-07-10)' paragraph into a new Research Notes > Revision History section, and fixed a real inconsistency the sediment had introduced: the Overview still described the two-site plan as 'ultimately abandoned' even though the article's own later correction established a signed 1979 lease and joint files through 1981-82 -- rewritten to match. Corrected open_questions count (was stale at 5, actual is 6, counting sub-item 2a). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6195,7 +6221,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1670,
+      "word_count": 1671,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, moved the c_020 editorial-resolution narrative into a new Research Notes > Revision History section. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6335,9 +6361,9 @@
     },
     {
       "article_id": "camp-ouareau",
-      "title": "Camp Ouareau and Its Connections to Kanawana",
+      "title": "Camp Ouareau",
       "wiki_folder": "connections/related-camps",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -6394,6 +6420,12 @@
           "by": "auto",
           "task": "RESEARCH",
           "note": "Word-for-word read of Canadian Camping, issue 127 (Vol. 31 No. 5, October 1979): new section on Edgar Blais, Camp Ouareau's chef for seven years, from Madelene Allen's tribute -- the only piece about a camp cook in the whole run. Records his hiring through Canada Manpower, his years, and his accidental death in 1979, and notes that kitchen staff are absent from plaques, directories and accreditation reports at Kanawana as at Ouareau. Sources 9 -> 10; the Madelene/Madeleine spelling settled."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -6438,13 +6470,14 @@
       ],
       "open_questions": 4,
       "cross_links": [
-        "canadian-camping-movement",
-        "camp-weredale",
-        "taylor-statten",
-        "traditions-and-culture"
+        "connections/institutional-lineage/mary-edgar",
+        "connections/institutional-lineage/quebec-camp-accreditation",
+        "connections/related-camps/camp-oolahwan",
+        "connections/related-camps/quebec-camp-landscape",
+        "traditions/french-language-camping"
       ],
       "file_id": null,
-      "word_count": 3179,
+      "word_count": 1724,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed a malformed header (Sources field was listing raw source IDs, and a duplicate 'Last Updated' line existed), moved the c_002 editorial-resolution parenthetical into a new Research Notes > Revision History section. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -7502,7 +7535,7 @@
         "people/notable-alumni/stuart-mclean"
       ],
       "file_id": null,
-      "word_count": 1828,
+      "word_count": 1829,
       "tags": {
         "era": [
           "1850s",
@@ -7877,7 +7910,7 @@
       "article_id": "page-family",
       "title": "The Pagé Family of Saint-Sauveur",
       "wiki_folder": "people",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -7920,6 +7953,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "REVIEW"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -7948,24 +7987,29 @@
         "f_1808",
         "f_1809",
         "f_1941",
-        "f_1942"
+        "f_1942",
+        "f_5592"
       ],
       "sources_cited": [
         "src_concordia_12B03",
+        "src_ia_kanawana_report_1969",
         "src_mcmorris_thesis",
-        "src_oral_aronson",
+        "src_postal_guide_1939",
+        "src_shgph_saint_sauveur",
         "src_vss_familles_pionnieres",
         "src_ymf_the_green_triangle_1937_03_30"
       ],
       "open_questions": 5,
       "cross_links": [
-        "the-kanawana-site",
-        "j-w-mcconnell",
-        "lake-wilson",
-        "founding-1894"
+        "people/greig-macdiarmid",
+        "people/j-w-mcconnell",
+        "site/kanawana-land",
+        "site/kanawana-post-office",
+        "site/lake-wilson",
+        "site/the-kanawana-site"
       ],
       "file_id": null,
-      "word_count": 2433,
+      "word_count": 1288,
       "notes": "2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- removed duplicate old-style HTML-comment header (already had the new standardized header alongside it), moved the embedded 'Correction (2026-07-09)' paragraph into a new visible Revision History section, rewrote surrounding prose to state current understanding only. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8621,7 +8665,7 @@
         "site/the-kanawana-site"
       ],
       "file_id": null,
-      "word_count": 1652,
+      "word_count": 1675,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header, softened a dated bold-label marker in prose. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -9993,7 +10037,7 @@
     },
     {
       "article_id": "rl-charlton",
-      "title": "R.L. Charlton",
+      "title": "R. L. Charlton",
       "wiki_folder": "people",
       "status": "draft",
       "status_history": [
@@ -10009,6 +10053,12 @@
           "by": "auto",
           "task": "RESEARCH",
           "note": "An R. L. Charlton found in the 1888 Northfield delegate catalogue by a quoted book-corpus sweep. Written as an open question rather than a fact because the address column cannot be aligned to the names in either scan; the alignment was tested in both and failed in both."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -10030,29 +10080,35 @@
         "f_5206",
         "f_5359",
         "f_6140",
-        "f_5973"
+        "f_5973",
+        "f_4994",
+        "f_5975"
       ],
       "sources_cited": [
-        "src_ia_kanawana_history_1951",
+        "src_cache_sgw_ymca_annual_report_1991_1992",
         "src_cbmu_history",
         "src_concordia_fonds",
         "src_concordia_p0145_12a_finding_aid",
-        "src_cache_sgw_ymca_annual_report_1991_1992",
+        "src_ia_kanawana_history_1951",
         "src_ia_ymca_montreal_annual_reports_collection",
-        "src_ymf_sgw_ymca_annual_report_1893_1894",
-        "src_ymf_sgw_ymca_annual_report_1892_1893",
         "src_point_st_charles_institute_1895",
-        "src_shanks_college_students_at_northfield_1888"
+        "src_ymf_1912_north_branch_programme_for_opening_week_brochure",
+        "src_ymf_sgw_ymca_annual_report_1888_1889",
+        "src_ymf_sgw_ymca_annual_report_1892_1893",
+        "src_ymf_sgw_ymca_annual_report_1893_1894",
+        "src_ymf_the_gas_bag_extra_vol_13_no_1"
       ],
       "open_questions": 5,
       "cross_links": [
-        "ralph-dawson",
-        "directors-index",
-        "myths-and-legends",
-        "founding-1894"
+        "history/founding-1894",
+        "people/cushing-family",
+        "people/ralph-dawson",
+        "site/kanawana-land",
+        "site/the-lookout",
+        "traditions/myths-and-legends"
       ],
       "file_id": null,
-      "word_count": 2334,
+      "word_count": 944,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md \"Other Notable Alumni\" section. Synthesizes existing research including myths-and-legends.md Batch 7 finding (1951 primary source naming Charlton as the person who proposed the camp name). Fixed a pre-existing link-text bug in myths-and-legends.md (text \"R.L. Charlton\" was linked to people/ralph-dawson instead of a Charlton article). Corrected a dangling source_id reference (src_concordia_fonds_12A -> src_concordia_p0145_12a_finding_aid, affecting f_1151) in kb/facts.json while preparing this article. | 2026-07-11: p_214 VERIFY -- Open Question 3 marked exhausted (5-surface Furness fleet search, zero matches).",
       "tags": {
         "era": [
@@ -10366,6 +10422,12 @@
           "by": "auto",
           "task": "RESEARCH",
           "note": "Word-for-word read of Canadian Camping, issue 125 (Vol. 31 No. 3, May 1979): C. R. Blackstock's obituary dates his Pine Crest directorship -- 'In 1936 he directed Bolton Camp and for some years after that was the inspired and creative director of Camp Pinecrest', ending when he founded Camp Mazinaw in 1940. So roughly 1937-1940, the window in which the Pine Crest Games began. The article states plainly that this does not make him the Games' author, since no source says so. His national reach is set out from the same obituary. Sources 10 -> 11. This answers the dating question posed in this article at issue 119."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -10388,27 +10450,25 @@
         "f_1934"
       ],
       "sources_cited": [
-        "src_aca_hayowentha_programs",
-        "src_hayowentha_website",
-        "src_leigh_evans_blog",
+        "src_ia_canadian_camping_collection",
         "src_pine_crest_book",
         "src_pine_crest_encyclopedia",
-        "src_wikipedia_color_war",
         "src_ymca_canada_history",
         "src_ymca_gta_pine_crest",
         "src_ymca_kanawana_history",
-        "src_ymcagta_pinecrest_games",
-        "src_ia_canadian_camping_collection"
+        "src_ymcagta_pinecrest_games"
       ],
       "open_questions": 2,
       "cross_links": [
-        "lv-games",
-        "quebec-camp-landscape",
-        "canadian-camping-movement",
-        "traditions-and-culture"
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/indian-lore-programming",
+        "connections/institutional-lineage/taylor-statten",
+        "connections/related-camps/points-of-contact",
+        "people/greig-macdiarmid",
+        "traditions/lv-games"
       ],
       "file_id": null,
-      "word_count": 2951,
+      "word_count": 1443,
       "notes": "2026-07-11: Workstream C2 spawn -- the one genuine new-place candidate on the approved shortlist (Camp Stephens and Camp Dorval held/folded into the satellite hub per the plan). Synthesizes already-cited facts from lv-games.md and quebec-camp-landscape.md; no new research conducted. | 2026-08-14 p_226: L&V origin claim softened from 'direct origin/source' to the documented 'inspired by' (YMCA Quebec's own wording); duplicate Pine Crest blog source consolidated; quebec-camp-landscape's stale Hayo-Went-Ha reading, retracted in lv-games.md on 2026-07-09, corrected here too.",
       "tags": {
         "era": [
@@ -12260,14 +12320,14 @@
         "site/camp-otoreke"
       ],
       "file_id": null,
-      "word_count": 2415,
+      "word_count": 2410,
       "notes": "Created 2026-08-14 (p_256) from the 114-annual-report sweep. ~60 seasons of camper counts and camper-weeks, 1894-2023, with SIX internal inconsistencies carried as flags rather than resolved -- every one of them the association contradicting itself. Kept as a separate article so the contradictions travel with the numbers. No aggregate totals computed: too many missing years, the 1998-2001 rows count a different population, and the two documented lifetime totals (40,000 in 1964, 34,000 in 1984) contradict each other. Marked draft, not stub, because it is transcription of primary figures rather than synthesis; NOT yet VERIFY-passed -- figures should be spot-checked against the OCR before advancing."
     },
     {
       "article_id": "camp-lighthall",
       "title": "Camp Lighthall",
       "wiki_folder": "connections/related-camps",
-      "status": "R3-verified",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -12286,6 +12346,12 @@
           "at": "2026-09-06T06:50:00Z",
           "by": "auto",
           "task": "VERIFY"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -12305,25 +12371,23 @@
         "src_ia_canadian_camping_1967_06",
         "src_ia_canadian_camping_1975_01",
         "src_ia_canadian_camping_1976_01",
-        "src_mccord_junior_league_p685",
-        "src_mcgill_lighthall_papers",
-        "src_cgns_lighthall",
         "src_ia_green_triangle_collection",
-        "src_trent_cca_fonds_umbrella",
+        "src_mccord_junior_league_p685",
         "src_mcmorris_thesis",
-        "src_mcgill_daily_1946_02_22"
+        "src_trent_cca_fonds_umbrella"
       ],
       "open_questions": 6,
       "cross_links": [
-        "quebec-camp-landscape",
-        "camp-oolahwan",
-        "coeducation-gender",
-        "green-triangle",
-        "a-ross-seaman",
-        "camp-perrot"
+        "connections/related-camps/camp-oolahwan",
+        "connections/related-camps/camp-weredale",
+        "connections/related-camps/quebec-camp-landscape",
+        "history/girls-at-a-boys-camp",
+        "people/a-ross-seaman",
+        "site/camp-becsies",
+        "site/camp-perrot"
       ],
       "file_id": null,
-      "word_count": 2944
+      "word_count": 1473
     },
     {
       "article_id": "t-duncan-patton",
@@ -13425,7 +13489,7 @@
     },
     {
       "article_id": "association-founding-dates",
-      "title": "Founding Dates of the Camping Associations",
+      "title": "When Were the Camping Associations Founded?",
       "wiki_folder": "connections/institutional-lineage",
       "status": "draft",
       "status_history": [
@@ -13435,6 +13499,12 @@
           "by": "auto",
           "task": "WRITE",
           "note": "Spun out of canadian-camping-movement.md under p_452. Not a new research pass: the material was already E1-reviewed inside the parent, and it is entered as draft because the article's own structure, overview and open questions are new and have not been verified as a whole."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 0,
@@ -13442,20 +13512,25 @@
         "f_5247"
       ],
       "sources_cited": [
+        "src_cache_canadiancampingmagazine_vol17no3_1965april",
         "src_ia_canadian_camping_collection",
         "src_ia_ymca_montreal_news_bulletin_12_03"
       ],
       "cross_links": [
-        "canadian-camping-movement",
-        "oldest-camp-question",
-        "taylor-statten",
-        "founding-1894",
-        "quebec-camping-association",
-        "french-language-camping-national",
-        "movement-archive-turn"
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/mary-edgar",
+        "connections/institutional-lineage/movement-archive-turn",
+        "connections/institutional-lineage/quebec-camping-association",
+        "connections/institutional-lineage/taylor-statten",
+        "connections/related-camps/camp-oolahwan",
+        "history/founding-1894",
+        "history/kanawana-birthdays",
+        "history/oldest-camp-question",
+        "people/greig-macdiarmid",
+        "people/tony-shorgan"
       ],
       "file_id": null,
-      "word_count": 2418,
+      "word_count": 1244,
       "open_questions": 3
     },
     {
@@ -13523,6 +13598,12 @@
           "by": "auto",
           "task": "WRITE",
           "note": "Tenth cut under p_452, and the first since the rule was written down. 1,861 words moved out of 'What the association did, and what it chose not to regulate', which the eighth cut had already flagged as honestly named but still more than one subject. This is the coherent arc inside it: the association declined to certify camp directors in 1982 and produced a literature instead, including the staff-manual specification and the first Canadian textbook of camp administration, written by a McGill professor who held his membership through Kanawana's own provincial association."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 0,
@@ -13531,20 +13612,23 @@
         "src_ia_canadian_camping_collection"
       ],
       "cross_links": [
-        "canadian-camping-movement",
-        "quebec-camping-association",
-        "cca-national-office",
-        "cca-statistics",
-        "directors-index",
-        "derek-walsh"
+        "connections/institutional-lineage/camp-directors-in-print",
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/cca-national-office",
+        "connections/institutional-lineage/hedley-s-dimock",
+        "connections/institutional-lineage/quebec-camp-accreditation",
+        "connections/institutional-lineage/quebec-camping-association",
+        "people/derek-walsh",
+        "people/directors-index",
+        "traditions/cit-lit-program"
       ],
       "file_id": null,
-      "word_count": 2892,
+      "word_count": 1184,
       "open_questions": 4
     },
     {
       "article_id": "french-language-camping-national",
-      "title": "French-Language Camping in the National Association",
+      "title": "French Joins the Canadian Camping Association",
       "wiki_folder": "connections/institutional-lineage",
       "status": "draft",
       "status_history": [
@@ -13554,28 +13638,37 @@
           "by": "auto",
           "task": "WRITE",
           "note": "Eleventh cut under p_452. Fourteen non-contiguous paragraphs, 1,735 words, drawn from two sections of the parent -- 'What the association did, and what it chose not to regulate' and 'The magazine's last three years, 1985-1987'. The thread runs 1967 to 1987: the Regina 1971 constitutional change and Abbe Paul Belanger, John Latimer's dissent, the French section of the Quebec association still outside the national body in 1967, the Commission des Camps d'Expression francaise, the two INCEF directory editions, and the 1987 language policy adopted to comply rather than on the association's own initiative."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 0,
-      "kb_facts_used": [],
+      "kb_facts_used": [
+        "f_5543"
+      ],
       "sources_cited": [
         "src_ia_canadian_camping_collection",
         "src_ymf_1980_01_national_linguistic_centre"
       ],
       "cross_links": [
-        "canadian-camping-movement",
-        "quebec-camping-association",
-        "french-language-camping",
-        "cca-national-office",
-        "association-founding-dates"
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/montreal-french-day-camps",
+        "connections/institutional-lineage/quebec-camping-association",
+        "connections/related-camps/camp-ouareau",
+        "traditions/acid-rain",
+        "traditions/french-language-camping"
       ],
       "file_id": null,
-      "word_count": 3492,
+      "word_count": 1139,
       "open_questions": 4
     },
     {
       "article_id": "movement-archive-turn",
-      "title": "The Movement's Archive Turn, 1985-1987",
+      "title": "When the Camps Looked Back",
       "wiki_folder": "connections/institutional-lineage",
       "status": "draft",
       "status_history": [
@@ -13585,6 +13678,12 @@
           "by": "auto",
           "task": "WRITE",
           "note": "Twelfth cut under p_452, and a merge as well as a cut: it joins the history-making paragraphs from 'The magazine's last three years, 1985-1987' to the whole of the separate archives section, which were one subject filed in two places. Thirteen paragraphs, 1,493 words. Its first open question is the sharpest lead in the article: twice in two years every member camp in Canada was asked in writing to produce its own history, and Kanawana was a member camp both years."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 0,
@@ -13593,14 +13692,17 @@
         "src_ia_canadian_camping_collection"
       ],
       "cross_links": [
-        "canadian-camping-movement",
-        "cca-national-office",
-        "association-founding-dates",
-        "quebec-camping-association",
-        "between-centennials"
+        "connections/institutional-lineage/association-founding-dates",
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/cca-national-office",
+        "connections/institutional-lineage/national-camping-day",
+        "documents/green-triangle",
+        "history/kanawana-in-the-1980s",
+        "history/oldest-camp-question",
+        "traditions/badges-and-honours"
       ],
       "file_id": null,
-      "word_count": 2946,
+      "word_count": 1076,
       "open_questions": 4
     },
     {
@@ -14952,7 +15054,7 @@
         "site/camp-perrot"
       ],
       "file_id": null,
-      "word_count": 1286,
+      "word_count": 1277,
       "tags": [
         "history"
       ],
@@ -17393,7 +17495,7 @@
         "traditions/cit-lit-program"
       ],
       "file_id": null,
-      "word_count": 1494,
+      "word_count": 1495,
       "tags": [
         "connections"
       ],

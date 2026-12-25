@@ -70,7 +70,7 @@ By then the camp was getting ready for a party. That story is in [[history/cente
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 - [[traditions/acid-rain|The Stranger with the Chainsaw: Acid Rain and Kanawana]]
 - [[history/camperships|Camperships: Helping Families Pay for Camp]]
-- [[connections/institutional-lineage/movement-archive-turn|The Movement's Archive Turn, 1985-1987]]
+- [[connections/institutional-lineage/movement-archive-turn|When the Camps Looked Back]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 
 ## Sources

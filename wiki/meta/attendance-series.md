@@ -177,7 +177,7 @@ Nobody knows how many people have been to Kanawana altogether. In its report for
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[history/modern-era|The Modern Era (1995-Present)]]
 - [[site/camp-otoreke|Camp Otoreke]]
-- [[connections/institutional-lineage/cca-statistics|The Association's Own Statistics, and the One Camp in Ten]]
+- [[connections/institutional-lineage/cca-statistics|Counting the Camps of Canada]]
 
 ## Sources
 

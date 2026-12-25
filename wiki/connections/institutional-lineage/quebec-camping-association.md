@@ -74,10 +74,10 @@ Ten camps were trying to join for the first time. The following winter the assoc
 
 - [[connections/institutional-lineage/quebec-camp-accreditation|Inspecting a Quebec Camp]]
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
-- [[connections/institutional-lineage/association-founding-dates|Founding Dates of the Camping Associations]]
-- [[connections/institutional-lineage/french-language-camping-national|French-Language Camping in the National Association]]
+- [[connections/institutional-lineage/association-founding-dates|When Were the Camping Associations Founded?]]
+- [[connections/institutional-lineage/french-language-camping-national|French Joins the Canadian Camping Association]]
 - [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]]
-- [[connections/institutional-lineage/cca-national-office|The National Office and the Federal Money]]
+- [[connections/institutional-lineage/cca-national-office|"Will We Survive?" The National Camping Office]]
 - [[connections/institutional-lineage/ymca-quebec-history|The Montreal YMCA, Kanawana's Parent]]
 - [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
 - [[people/derek-walsh|Derek Walsh]]
