@@ -93,6 +93,7 @@ In 1957, Mickey Stein was staying in the old Pagé family farmhouse when he obse
 - [[people/j-w-mcconnell|J.W. McConnell]]
 - [[site/lake-wilson|Lake Wilson]]
 - [[history/founding-1894|Founding of Camp Kanawana (1894)]]
+- [[site/kanawana-land|How Kanawana Got Its Land]]
 
 ## Sources
 

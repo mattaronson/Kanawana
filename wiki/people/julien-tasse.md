@@ -87,6 +87,8 @@ Naming it after him was fitting and, apparently, futile. The failure of the name
 - [[people/multi-year-index|Named People Across Multiple Years]]
 - [[meta/plaque-audit|The Plaque Audit]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[site/dining-hall|The Dining Hall]]
+- [[traditions/horses-and-farm-animals|Horses and Farm Animals at Kanawana]]
 
 ## Sources
 

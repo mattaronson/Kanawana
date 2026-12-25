@@ -214,6 +214,7 @@ not the summer directorship.)*
 - [[traditions/pip-alumni-award|The Pip Alumni Award]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[people/sean-day|Sean Day]]
+- [[traditions/knights-of-kanawana|The Order of the Knights of Kanawana]]
 
 ## Sources
 

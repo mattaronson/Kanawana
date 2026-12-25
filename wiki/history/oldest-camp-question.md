@@ -85,6 +85,7 @@ Even the date of 1894 has not always been the camp's own answer. For much of its
 - [[meta/attendance-series|Attendance, 1894-2023]]
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
 - [[connections/related-camps/quebec-camp-landscape|The Quebec Camp Landscape]]
+- [[site/kanawana-post-office|The Kanawana Post Office]]
 
 ## Sources
 

@@ -74,6 +74,7 @@ Each entry is given as the board paints it. The right-hand column records where 
 - [[traditions/order-of-owens|The Order of Owens]]
 - [[people/multi-year-index|Named People Across Multiple Years]]
 - [[meta/plaque-audit|The Plaque Audit]]
+- [[traditions/badges-and-honours|Badges, Cups and the Large K]]
 
 ## Sources
 

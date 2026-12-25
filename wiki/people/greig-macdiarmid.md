@@ -114,6 +114,7 @@ directorships and this is not one; what changes is the length of his association
 - [[people/w-h-spearman|W. H. Spearman]]
 - [[history/interwar-era|The Interwar Era]]
 - [[site/camp-becsies|Camp Becsies]]
+- [[traditions/fires-of-friendship|Fires of Friendship]]
 
 ## Sources
 

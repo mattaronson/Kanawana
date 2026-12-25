@@ -81,6 +81,7 @@ nothing read here writes it out in full.
 - [[people/rh-hanagan|R.H. Hanagan]]
 - [[traditions/section-names|Section Names and Age Groupings]]
 - [[documents/kanawana-in-media|Kanawana in Media and Culture]]
+- [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]
 
 ## Sources
 

@@ -99,6 +99,8 @@ The counsellors-in-training of 1984 painted this one. It has their names, and a 
 - [[traditions/traditions-and-culture|Traditions and Culture]]
 - [[traditions/plaque-culture|What the Plaques Say Besides Names]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[site/kanawana-post-office|The Kanawana Post Office]]
+- [[traditions/motto-and-spelling|Non Nobis Solum and the K in Kamp]]
 
 ## Sources
 
