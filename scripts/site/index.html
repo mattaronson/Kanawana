@@ -44,6 +44,7 @@ header input::placeholder{color:#d5dccd;opacity:1}
 .big{font-size:clamp(36px,5vw,64px)}
 .signs{padding-block:80px;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:48px;align-items:start}
 .signs>div img{width:min(300px,80%);margin-top:30px;transform:rotate(-7deg);filter:drop-shadow(0 12px 10px #0005)}
+.signs>div .arms{width:min(380px,100%);transform:none;filter:none;mix-blend-mode:multiply}
 .signs ol{list-style:none;margin:0;padding:0}
 .signs a{display:flex;align-items:center;gap:18px;text-decoration:none;color:#fff8e4;background:var(--c);padding:13px 54px 13px 22px;margin-bottom:9px;clip-path:polygon(0 0,calc(100% - 28px) 0,100% 50%,calc(100% - 28px) 100%,0 100%);transform:rotate(var(--r));line-height:1.3}
 .signs a:hover{filter:brightness(1.12)}.signs b{font:400 23px/1.1 var(--slab);flex:0 0 7em}
@@ -87,7 +88,7 @@ footer p{margin:30px 0 0;max-width:60ch;font-size:15px}
 dialog{border:0;padding:0;background:none;max-width:94vw;max-height:94vh;color:var(--pale)}dialog::backdrop{background:#0e1526ee}
 dialog img{max-height:80vh;margin:auto;border:9px solid #fff}dialog p{font-size:15px;line-height:1.5;text-align:center;margin:12px auto;max-width:60ch}
 dialog button{display:block;margin:auto;min-height:44px;padding:0 22px;border-radius:4px;border:1px solid var(--pale);background:none}
-@media(max-width:760px){.fore p{width:100%}.pen{width:110px;bottom:auto;top:215px}.signs,.lead{grid-template-columns:minmax(0,1fr)}.signs{gap:24px;padding-block:60px}.signs>div img{width:150px}.signs b{flex-basis:5.6em;font-size:19px}.signs a{padding-inline:16px 40px;gap:12px;font-size:16px}
+@media(max-width:760px){.fore p{width:100%}.pen{width:110px;bottom:auto;top:215px}.signs,.lead{grid-template-columns:minmax(0,1fr)}.signs{gap:24px;padding-block:60px}.signs>div img{width:150px}.signs>div .arms{width:min(270px,80%);margin-inline:auto}.signs b{flex-basis:5.6em;font-size:19px}.signs a{padding-inline:16px 40px;gap:12px;font-size:16px}
 .tiles a,.tiles a:first-child{grid-column:1/-1;height:280px}.band{padding-block:60px}.lead{padding-top:36px}.list,.rel{columns:1}header form{flex:1 1 100%}nav{gap:0 18px}nav a{font-size:16px}
 .body figure,.body figure.wide{float:none;width:100%;margin:24px 0}.body figure.tall{float:none;width:78%;margin:24px 0}}
 @media print{header,footer{display:none}}
@@ -122,7 +123,7 @@ function home(){
   const f=A.foreword;
   main.innerHTML=`<div class="homewrap"><section class="hero">${pic(site.photos.hero)}<img class="pen" src="img/pennant.webp" width="570" height="1000" alt="Green felt YMCA pennant with the camp crest"><div class="title"><div class="wrap"><i>The history of</i><h1>Kamp Kanawana</h1></div></div></section>
   ${f?`<section class="fore"><div class="wrap"><p>${esc(f.lead)}</p><p class="small">${esc(f.byline)}</p><a class="go" href="#foreword">Read the foreword</a></div></section>`:''}
-  <section class="wrap signs"><div><h2 class="big">Which way?</h2><img src="img/k.webp" width="612" height="700" alt="Green felt letter K, a camp award from about 1940"></div><ol>${YEARS.filter(y=>A[y[1]]).map(([y,s],i)=>`<li><a href="#${s}" style="--c:${SIGN[i%4]};--r:${TILT[i%4]}"><b>${y}</b><span>${esc(A[s].title)}</span></a></li>`).join('')}</ol></section>
+  <section class="wrap signs"><div><h2 class="big">Which way?</h2>${site.drawings.includes('arms')?'<img class="arms" src="img/arms.webp" width="748" height="1078" alt="Arms with a birch torch, red paddle and green axe on a navy and green shield, and the motto Non Nobis Solum">':'<img src="img/k.webp" width="612" height="700" alt="Green felt letter K, a camp award from about 1940">'}</div><ol>${YEARS.filter(y=>A[y[1]]).map(([y,s],i)=>`<li><a href="#${s}" style="--c:${SIGN[i%4]};--r:${TILT[i%4]}"><b>${y}</b><span>${esc(A[s].title)}</span></a></li>`).join('')}</ol></section>
   <section class="band"><div class="wrap"><h2 class="big">Stories to start with</h2><div class="tiles">${STORIES.filter(s=>A[s]?.img).slice(0,5).map(s=>`<a href="#${s}">${pic(site.photos[s]||A[s].img,'loading="lazy"')}<h3>${esc(A[s].title)}</h3></a>`).join('')}</div></div></section></div>`;
 }
 function cat(c){

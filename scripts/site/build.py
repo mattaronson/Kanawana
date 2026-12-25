@@ -3,7 +3,7 @@
 
 Usage: python3 scripts/site/build.py <output dir> [--root <repo root>] [--drawings <folder>]
 
---drawings: folder of torch, axe, paddle and canoe .webp files for the section pages. They are kept
+--drawings: folder of torch, axe, paddle and canoe .webp files for the section pages, and arms.webp for the home page. They are kept
 out of this public repository; without the folder the site is built without them.
 
 Embargoed blocks, internal sections (Open Questions, Research Notes, Revision History), status lines
