@@ -43,7 +43,7 @@ The whole ceremony was printed in the association's magazine so that any camp co
 
 The Fire-lighter came in, "in costume if desired," and lit the fire without a word. Everyone sang "O Canada." Then came a speech about the voyageurs, whom it claimed as fellow campers: "We Campers of 1967 are thrilled with the realization that we belong to an illustrious line of Campers who helped to create our Country's colourful story."
 
-There was a new hymn for the night, "Canada's Our Country," by Mary S. Edgar, who had founded Glen Bernard Camp and was the first editor of the association's magazine:
+There was a new hymn for the night, "Canada's Our Country," by [[connections/institutional-lineage/mary-edgar|Mary S. Edgar]], who had founded Glen Bernard Camp and was the first editor of the association's magazine:
 
 > From the western Mountains / To the eastern seas / O'er the boundless prairies / Lakes and land of trees: / From our Arctic tundras / To the southernland, / Canada's our Country. / Pledge we heart and hand.
 

@@ -9,7 +9,7 @@ For most of the twentieth century a good camper was somebody who could walk into
 
 ## "Inheritors, our debt is paid"
 
-By 1970 Mary S. Edgar had been in camping for more than half a century. She had started Glen Bernard Camp in Ontario, and before that, from 1915 to 1919, she directed [[connections/related-camps/camp-oolahwan|Camp Oolahwan]], the Montreal YWCA's camp in the Laurentians. That November, when she was Honorary President of the Canadian Camping Association, the magazine printed a page of her poems.[^1]
+By 1970 [[connections/institutional-lineage/mary-edgar|Mary S. Edgar]] had been in camping for more than half a century. She had started Glen Bernard Camp in Ontario, and before that, from 1915 to 1919, she directed [[connections/related-camps/camp-oolahwan|Camp Oolahwan]], the Montreal YWCA's camp in the Laurentians. That November, when she was Honorary President of the Canadian Camping Association, the magazine printed a page of her poems.[^1]
 
 One was called "Hymn for the Space-Age." People had walked on the moon the year before, and her hymn starts among the stars, with "Earth-born mortals" who "venture far." Then it turns around and looks back at the ground:[^2]
 

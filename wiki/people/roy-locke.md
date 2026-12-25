@@ -32,7 +32,7 @@ No copy of Locke's manual has turned up in this project's sources (`p_285`).
 | Date | Standing |
 |---|---|
 | June 1949 | "Kanawana, at present directed by Roy Locke, **Vice-President of the Quebec Section**"^19 |
-| December 1950 | Attended the Canadian Camping Association's board meeting in Montreal on 10 December, with president Anne Vail, Mary Edgar of [[connections/related-camps/camp-oolahwan|Camp Oolahwan]] and Agnes Mutchler of the [[connections/related-camps/camp-lighthall|Junior League Camp]]^20 |
+| December 1950 | Attended the Canadian Camping Association's board meeting in Montreal on 10 December, with president Anne Vail, [[connections/institutional-lineage/mary-edgar|Mary Edgar]] and Agnes Mutchler of the [[connections/related-camps/camp-lighthall|Junior League Camp]]^20 |
 | February 1951 | "Roy D. Locke, **president of the Quebec Association**", chairing a conference's programme committee^20 |
 | April 1952 | "Roy D. Locke director of Y.M.C. Kamp Kanawana is **president of the Quebec Camping Association**"^14 |
 | June 1953 | "Mr. Roy Locke, **Past President of the Q.C.A.**, gave an impressive speech entitled 'Dividends of Camping'"^16 |

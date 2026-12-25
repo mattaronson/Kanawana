@@ -15,7 +15,7 @@ The YMCA had been taking boys and young men out of the cities since the 1880s, f
 
 The Montreal association's camp of 1894 was Quebec's first residential summer camp, and it is one of the oldest in Canada. How old the others are, and which was first, is argued in [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]] and [[connections/related-camps/early-ymca-camps|Canada's Early YMCA Camps]].
 
-Girls soon had camps too. Camp Northway in Algonquin Park opened in 1906. In Quebec, Mary S. Edgar started [[connections/related-camps/camp-oolahwan|Camp Oolahwan]] for the YWCA in 1917, and Ferna Halliday and Mabel Jamieson opened [[connections/related-camps/camp-ouareau|Camp Ouareau]] in 1922.[^3] Kanawana would stay a boys' camp until 1968.
+Girls soon had camps too. Camp Northway in Algonquin Park opened in 1906. In Quebec, [[connections/institutional-lineage/mary-edgar|Mary S. Edgar]] started [[connections/related-camps/camp-oolahwan|Camp Oolahwan]] for the YWCA in 1917, and Ferna Halliday and Mabel Jamieson opened [[connections/related-camps/camp-ouareau|Camp Ouareau]] in 1922.[^3] Kanawana would stay a boys' camp until 1968.
 
 ## New ideas arrive at the lake
 
@@ -49,7 +49,7 @@ Kanawana people turn up all through those years. Finlay was the association's se
 
 ## What membership was worth
 
-Belonging was good for more than conferences. By 1975 the Quebec association was accrediting every one of its camps afresh each year. A member camp could also hire counsellors from abroad more easily. From 1977 a letter from the director, on proof of membership, was enough to bring one through the border without the usual labour permit.[^19] Not many came. All the camps of Quebec together had 21 foreign counsellors in 1980 and 12 in 1983.[^20]
+Belonging was good for more than conferences. By 1975 the Quebec association was [[connections/institutional-lineage/quebec-camp-accreditation|accrediting every one of its camps]] afresh each year. A member camp could also hire counsellors from abroad more easily. From 1977 a letter from the director, on proof of membership, was enough to bring one through the border without the usual labour permit.[^19] Not many came. All the camps of Quebec together had 21 foreign counsellors in 1980 and 12 in 1983.[^20]
 
 There were limits to what the movement would do. In 1982 its magazine complained that "just about anyone is allowed to direct a camp." The members talked it over and decided against licensing directors. A year later they decided against inspecting camps nationally, and left that to the provinces.[^21] [[connections/institutional-lineage/cca-director-certification|Certifying the Camp Director]] follows the argument. Only about one Canadian camp in ten belonged at all, as [[connections/institutional-lineage/cca-statistics|the association's own figures]] show.
 
@@ -65,6 +65,7 @@ The money for the national office gave out soon afterwards, and the magazine sto
 
 ## Related Articles
 
+- [[connections/institutional-lineage/camp-storytelling|How Camps Make Their Legends]]
 - [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
 - [[connections/institutional-lineage/association-founding-dates|Founding Dates of the Camping Associations]]
@@ -73,7 +74,7 @@ The money for the national office gave out soon afterwards, and the magazine sto
 - [[connections/institutional-lineage/cca-national-office|The National Office and the Federal Money]]
 - [[connections/institutional-lineage/taylor-statten|Taylor Statten and the Canadian Camping Movement]]
 - [[connections/institutional-lineage/wallace-forgie|A. Wallace Forgie]]
-- [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and the Other YMCA Camps]]
+- [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and Other Camps]]
 - [[people/cushing-family|The Cushing Family and YMCA Camping]]
 - [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
 

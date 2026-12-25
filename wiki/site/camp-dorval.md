@@ -139,7 +139,7 @@ search. No document joins those to Dorval.
 - [[site/camp-becsies|Camp Becsies]]
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[connections/related-camps/quebec-camp-landscape|The Quebec Camp Landscape]]
+- [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
 
 ## Sources
 

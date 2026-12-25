@@ -15,7 +15,7 @@ The Maritime YMCA, based in Truro, held its first boys' camp around 1890.[^1] Ke
 
 The boys slept in floorless bell tents on the grassy hills above Merigomish Harbour. About 1905 the camp passed to the Halifax YMCA. Girls came in 1939, and the first building, a dining hall, went up for them.[^3]
 
-Big Cove closed in 1976 for want of repairs, and reopened in 1980.[^4] In 1989 the whole country's YMCA camps marked its hundredth birthday with a relay of campfires. Kanawana took its turn, and [[connections/related-camps/points-of-contact|Points of Contact]] describes that night and other links between the camps.
+Big Cove closed in 1976 for want of repairs, and reopened in 1980.[^4] In 1989 the whole country's YMCA camps marked its hundredth birthday with campfires, and each was sent ashes from a fire at Big Cove. Kanawana was one of the 29, and [[connections/related-camps/points-of-contact|Points of Contact]] describes the plan and other links between the camps.
 
 ## Camp Stephens, Lake of the Woods
 
@@ -51,8 +51,8 @@ Fannie L. Case took her students from Rochester camping in Algonquin Park in 190
 ## Related Articles
 
 - [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]
-- [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and the Other YMCA Camps]]
-- [[connections/related-camps/quebec-camp-landscape|The Quebec Camp Landscape]]
+- [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and Other Camps]]
+- [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
 - [[people/t-duncan-patton|T. Duncan Patton]]
 - [[people/nelson-mcewen|Nelson McEwen]]

@@ -71,9 +71,9 @@ Everything above counts **Canadian Camping Association member camps**, which wer
 
 *The camp numbers are identical across the two years and the swimming numbers are not.* That is either a genuinely flat two years or a figure carried over, and **nothing here decides which** — so 48 and 24,500 are firm for 1964 and provisional for 1965. It is worth saying because a series built by taking each year's feature at face value would record a suspiciously stable camp system on the strength of one number printed twice.
 
-**Why this is worth more than a stray number.** The question of how many YMCA camps Canada had, and whether that number fell, has been stuck on the fact that the available figures came from different kinds of instrument. This one is the *same* instrument as the **twenty-nine YMCA camps** that each burned an hour of the 1989 centenary relay campfire: both are counts published by the national body. So there is now a national series of two comparable points, **48 residence campsites in 1965** and **twenty-nine camps in 1989**. The modern figure of six is not a third point in that series — it is the number of overnight YMCA camps this project could *name* from separate association websites, which is a different thing entirely.
+**Why this is worth more than a stray number.** The question of how many YMCA camps Canada had, and whether that number fell, has been stuck on the fact that the available figures came from different kinds of instrument. This one is the *same* instrument as the **twenty-nine YMCA camps** that each planned a 29-hour campfire for the 1989 centenary: both are counts published by the national body. So there is now a national series of two comparable points, **48 residence campsites in 1965** and **twenty-nine camps in 1989**. The modern figure of six is not a third point in that series — it is the number of overnight YMCA camps this project could *name* from separate association websites, which is a different thing entirely.
 
-*Two cautions belong with it.* "Residence campsites" counts **sites**, not camps or associations, and a single camp can hold more than one site — Kanawana's own Lac Becscies annex is exactly that case. And the 1989 relay counted the camps that **took part**, which is a floor for the number existing rather than the number itself.
+*Two cautions belong with it.* "Residence campsites" counts **sites**, not camps or associations, and a single camp can hold more than one site — Kanawana's own Lac Becscies annex is exactly that case. And the 1989 celebration counted the camps that **took part**, which is a floor for the number existing rather than the number itself.
 
 ## Open Questions
 
@@ -90,11 +90,12 @@ Everything above counts **Canadian Camping Association member camps**, which wer
 
 ## Related Articles
 
+- [[connections/institutional-lineage/quebec-camp-accreditation|Inspecting a Quebec Camp]]
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]] — the parent article
-- [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association / Association des Camps du Québec]] — the Quebec rows, and the province where member and accredited camps were the same number
+- [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]] — the Quebec rows, and the province where member and accredited camps were the same number
 - [[connections/institutional-lineage/cca-national-office|The National Office and the Federal Money, 1969-1988]] — who compiled these figures, and on whose payroll
 - [[meta/attendance-series|The Attendance Series]] — Kanawana's own numbers, which these are the denominator for
-- [[connections/related-camps/quebec-camp-landscape|The Quebec Camping Landscape]]
+- [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
 
 ## Sources
 

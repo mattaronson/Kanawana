@@ -725,7 +725,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": "1EmzjwZxmQKJhFrNsbFGn1HbdseFBM9E7",
-      "word_count": 1406,
+      "word_count": 1407,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed header (Status casing 'E1 Reviewed' -> 'E1-reviewed', Sources field was free-text descriptions instead of a count), moved the 'Correction, 2026-07-09' paragraph into a new Research Notes > Revision History section, folded the orphaned 'R3 Verification Notes' H3 (no parent heading) into Research Notes. No facts, citations, or open questions dropped; status unchanged. | 2026-07-11: Added wiki-link to Camp Pine Crest (now a standalone article) in prose and Related Articles. | 2026-08-14: NEW Annual Trophy section from operator photographs -- the L&V perpetual trophy (winners shields 1947-2025) documented for the first time; no winners table published as the shields are not reliably legible in the current images. NOTE: this article is E1-reviewed and has received substantive new content; warrants a re-REVIEW pass. | 2026-08-14 (2nd pass): winners roll TRANSCRIBED from the trophy photos -- 74 of 79 seasons legible; 1949/1958/1961 obscured, 1952 team illegible, no 2021 shield found. Surfaced conflict c_021 (trophy 2020 shield vs Owens skipping both 2020-21 vs Day's documented two-season closure vs YMCA's '78th edition'). New lead: 'Kanawana Stampede 1976 Champions' plaque, undocumented anywhere. | 2026-08-14 (3rd pass): c_021 RESOLVED -- the 2020 Games were played remotely, 2021 not held. Corrected the body's standing inference that the skipped season was 'most likely 2020' to the now-documented 2021. | 2026-08-14 (4th pass): winners roll now 78 of 79 contested seasons -- 1949/1952/1958 supplied, 2026 (Lumbermen) added. Only 1961 unknown. Standings L41 V37. | 2026-08-14 (5th pass): added a Balance of the Series analysis (running lead 1947-2026, Lumbermen peak +7 in 1978, Voyageur recovery 1979-95). 1961 kept UNKNOWN -- operator recalls Voyageurs but the reasoning is abductive and cannot confirm the run it would create. | 2026-08-14 (6th pass): CORRECTED the balance section -- running totals had omitted the unknown 1961 rather than treating it as displacing all later totals, making the published 'Voyageurs led only in the first two seasons' claim false under either reading. Now given both ways. Added a levelling analysis: earliest possible tie 2029 (if 1961=V) or 2031 (if 1961=L).",
       "tags": {
         "era": [
@@ -1468,7 +1468,7 @@
         "traditions/winter-programming"
       ],
       "file_id": "1oqLoU6_bzWD_9jXwXQgYNm_EqLCEfNjR",
-      "word_count": 2328,
+      "word_count": 2329,
       "notes": "v4.75: Noosphere section expanded — Zinner thesis (McGill 1973), Third World Village model, Montreal-matin article. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, renamed the orphaned 'R3 Verification Notes' H2 to the standard 'Research Notes' heading and condensed its bullet list into a single HTML-comment process-log entry. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -2181,7 +2181,7 @@
         "quebec-camp-landscape"
       ],
       "file_id": null,
-      "word_count": 1597,
+      "word_count": 1593,
       "open_questions": 4
     },
     {
@@ -3060,7 +3060,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 1875,
+      "word_count": 1879,
       "notes": "v4.75: McEwen as CCA co-founder with Taylor Statten added. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- added the standardized two-line header (previously had only the old-style HTML-comment header), moved the c_020 (OCA founding-date reconciliation) editorial-resolution narrative into a new visible Revision History section. Corrected open_questions count (was stale at 5, actual is 6). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -3123,7 +3123,7 @@
         "movement-archive-turn"
       ],
       "file_id": null,
-      "word_count": 3662,
+      "word_count": 3656,
       "open_questions": 4
     },
     {
@@ -4760,7 +4760,7 @@
       "article_id": "myths-and-legends",
       "title": "Kanawana Myths and Legends",
       "wiki_folder": "traditions",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -4821,6 +4821,12 @@
           "at": "2026-09-04",
           "by": "auto",
           "task": "RESEARCH"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -4898,44 +4904,45 @@
         "f_1972",
         "f_1973",
         "f_1974",
-        "f_1975"
+        "f_1975",
+        "f_4621",
+        "f_4665"
       ],
       "sources_cited": [
-        "src_ia_kanawana_history_1951",
         "src_brochure_1922",
         "src_concordia_atom_12B04",
-        "src_concordia_fonds",
-        "src_fireside_canada_anson_minor",
         "src_fireside_canada_chasse_galerie",
-        "src_fowke_anson_minor_1981",
-        "src_gas_bag_1923",
         "src_green_triangle_1933_07_08",
-        "src_haring_breslerman_1977",
         "src_history_1935",
+        "src_ia_canadian_camping_collection",
         "src_ia_green_triangle_collection",
-        "src_ia_kanawana_report_1987",
-        "src_ia_ymca_montreal_fonds_collection",
-        "src_kanawana_facts",
+        "src_ia_kanawana_history_1951",
         "src_mcmorris_thesis",
         "src_oral_aronson",
-        "src_puzzlebox_cropsey_origins",
-        "src_usc_folklore_cropsey",
-        "src_wikipedia_big_cove",
-        "src_ymca_website"
+        "src_web_globe_mail_shatner",
+        "src_web_quebec_folklore_2026",
+        "src_ymcaq_kanawana_histoire_fr_2026"
       ],
       "open_questions": 5,
       "cross_links": [
-        "canadian-camping-movement",
-        "council-ring",
-        "founding-1894",
-        "lake-wilson",
-        "matt-aronson",
-        "rl-charlton",
-        "the-kanawana-site",
-        "traditions-and-culture"
+        "connections/institutional-lineage/camp-storytelling",
+        "connections/institutional-lineage/indian-lore-programming",
+        "documents/green-triangle",
+        "history/before-1894",
+        "history/founding-1894",
+        "history/oldest-camp-question",
+        "people/ralph-dawson",
+        "people/rl-charlton",
+        "site/council-ring",
+        "site/indigenous-names-and-land",
+        "site/places-and-locations",
+        "traditions/chopsy",
+        "traditions/circus-and-cuckoo-day",
+        "traditions/fires-of-friendship",
+        "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 8571,
+      "word_count": 1971,
       "notes": "R1-R2 RALPH completed 2026-02-27. Four myths documented (oldest camp, name meaning, Indian heritage, founding narrative). Legends: haunted house (1935), Cropsey archetype, Anson Minor (Canadian parallel), Chopsy (Kanawana-local). Quebec folklore context. Fireside Canada podcast as source. 17 KB facts cited. 19 sources. Chopsy needs oral history. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- trimmed the header's dated parenthetical, moved the embedded 'Update (2026-07-10)' and 'Correction (2026-07-10)' paragraphs into a new Research Notes > Revision History section (article had none before). No facts, citations, or open questions dropped; status unchanged. | 2026-07-11: Fixed link-text bug (\"R.L. Charlton\" text was linked to people/ralph-dawson); now correctly points to the new people/rl-charlton.md. | 2026-07-11: p_214 VERIFY -- searched Furness Withy/Bermuda Line fleet records for a ship named Kanawana (5 surfaces, zero matches); updated Myth 2 prose and Sources with the null result.",
       "tags": {
         "era": [
@@ -5359,7 +5366,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1549,
+      "word_count": 1554,
       "notes": "Stub created 2026-02-27. Comprehensive inventory of named places, buildings, structures (current and historical). Includes Grand Portage and Longhouse from oral tradition (no written documentation found). Superintendent's house fire May 2023. Infirmary (5 beds), 30ft climbing wall, workshop pavilion added from web research. 13 open questions.",
       "tags": {
         "era": [
@@ -6200,7 +6207,7 @@
         "traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 3179,
+      "word_count": 3188,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed a malformed header (Sources field was listing raw source IDs, and a duplicate 'Last Updated' line existed), moved the c_002 editorial-resolution parenthetical into a new Research Notes > Revision History section. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6354,7 +6361,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 1845,
+      "word_count": 1847,
       "notes": "RALPH R1 complete (2026-06-21): 30+ web searches returned zero new facts. Article meets draft criteria (Overview summary, 3 content sections, 3 sources). All remaining open questions require physical Concordia Archives access (P0145/12G). BAnQ newspaper facts (f_1326-f_1339) checked — none mention Camp Perrot. Advanced stub→draft. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- removed duplicate old-style HTML-comment header, moved the '12G sub-series' correction and the Batch 7 research-pass summary into a new Research Notes > Revision History section (this article previously had no Research Notes section). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6381,7 +6388,7 @@
       "article_id": "camp-oolahwan",
       "title": "Camp Oolahwan",
       "wiki_folder": "connections/related-camps",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -6462,6 +6469,12 @@
           "by": "auto",
           "task": "RESEARCH",
           "note": "Word-for-word read of Canadian Camping, issue 128 (Vol. 31 No. 6, December 1979): Marjorie A. Booth named as director of Camp Oolahwan immediately before becoming the CCA's first Executive Director in November 1979 -- the second named director in the article's whole span, after Mary Edgar. Establishes that Oolahwan was an operating YWCA residential camp in the late 1970s with a professionally recruited director. Sources 25 -> 26."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -6513,32 +6526,36 @@
         "f_5240",
         "f_5241",
         "f_1320",
-        "f_1321"
+        "f_1321",
+        "f_2493",
+        "f_2702",
+        "f_2726",
+        "f_5009",
+        "f_5821"
       ],
       "sources_cited": [
-        "src_chenier_junior_league_chr",
-        "src_lac_ywca_montreal_fonds",
-        "src_macleans_1956_junior_league",
-        "src_mccord_junior_league_fonds",
-        "src_trent_mary_edgar_finding_aid",
-        "src_ia_canadian_camping_collection",
-        "src_ia_the_lookout_1993",
         "src_cache_canadiancampingmagazine_vol18no1_1965dec",
         "src_cache_canadiancampingmagazine_vol19no1_1966dec",
+        "src_ia_canadian_camping_collection",
+        "src_ia_kanawana_report_1977",
         "src_ia_margaret_eaton_album_168_1928",
-        "src_ia_kanawana_report_1977"
+        "src_ia_the_lookout_1993",
+        "src_trent_mary_edgar_finding_aid"
       ],
       "open_questions": 2,
       "cross_links": [
-        "camp-ouareau",
-        "canadian-camping-movement",
-        "taylor-statten",
-        "traditions-and-culture",
-        "coeducation-gender",
-        "maureen-mcbride"
+        "connections/institutional-lineage/indian-lore-programming",
+        "connections/institutional-lineage/mary-edgar",
+        "connections/related-camps/camp-lighthall",
+        "connections/related-camps/camp-ouareau",
+        "connections/related-camps/quebec-camp-landscape",
+        "history/girls-at-a-boys-camp",
+        "people/maureen-mcbride",
+        "traditions/cit-lit-program",
+        "traditions/swimming-at-kanawana"
       ],
       "file_id": null,
-      "word_count": 7691,
+      "word_count": 1762,
       "notes": "2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- removed duplicate old-style HTML-comment header, moved the c_018 and c_002 editorial-resolution narratives out of prose into a new visible Revision History section, trimmed the header's dated parenthetical. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -7341,7 +7358,7 @@
         "people/murray-shantz"
       ],
       "file_id": null,
-      "word_count": 3204,
+      "word_count": 3201,
       "tags": {
         "era": [
           "1910s",
@@ -7522,7 +7539,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 1714,
+      "word_count": 1713,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- trimmed the header's dated parenthetical; fixed a genuine citation-numbering bug where the Sources list had two entries each numbered '17.' and '22.' (disambiguated as 17b./22b., three inline markers corrected to point at the right one). No facts, source content, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -7813,9 +7830,9 @@
     },
     {
       "article_id": "quebec-camp-landscape",
-      "title": "The Quebec Camping Landscape",
+      "title": "Kanawana's Neighbours: The Camps of Quebec",
       "wiki_folder": "connections/related-camps",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "draft",
@@ -7865,6 +7882,12 @@
           "at": "2026-09-05T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -7911,39 +7934,38 @@
         "f_6275",
         "f_2966",
         "f_1551",
-        "f_1477"
+        "f_1477",
+        "f_4939"
       ],
       "sources_cited": [
-        "src_camp_dorval_1928",
-        "src_concordia_12N_camping_associations",
         "src_ct_fiches_neighbour_camps_2026",
         "src_donneesquebec_bnlq_2026",
         "src_ia_canadian_camping_collection",
-        "src_trent_qca_fonds",
-        "src_ymf_sgw_ymca_annual_report_1933",
-        "src_moses_union_united_proud_past_2008",
-        "src_cache_sgw_ymca_annual_report_1930",
-        "src_ymf_sgw_ymca_annual_report_1942"
+        "src_ymf_sgw_ymca_annual_report_1933"
       ],
       "open_questions": 4,
       "cross_links": [
-        "a-ross-seaman",
-        "camp-oolahwan",
-        "camp-otoreke",
-        "camp-ouareau",
-        "camp-perrot",
-        "camp-pine-crest",
-        "camp-weredale",
-        "canadian-camping-movement",
-        "founding-1894",
-        "history/oldest-camp-question",
-        "lv-games",
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/quebec-camping-association",
+        "connections/related-camps/camp-lighthall",
+        "connections/related-camps/camp-oolahwan",
+        "connections/related-camps/camp-ouareau",
+        "connections/related-camps/camp-pine-crest",
+        "connections/related-camps/camp-weredale",
+        "connections/related-camps/early-ymca-camps",
+        "connections/related-camps/points-of-contact",
+        "people/a-ross-seaman",
         "people/tony-shorgan",
-        "quebec-camping-association",
-        "site/camp-dorval"
+        "site/camp-becsies",
+        "site/camp-dorval",
+        "site/camp-otoreke",
+        "site/camp-perrot",
+        "site/camp-thunderbird",
+        "site/kanawana-land",
+        "traditions/lv-games"
       ],
       "file_id": null,
-      "word_count": 5884,
+      "word_count": 1674,
       "notes": "2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- folded the former 'R3 Verification Notes'/'E1 Review Notes' H3 sub-headings into a proper '## Research Notes' section (HTML-comment process log), trimmed the header's dated parenthetical. This article's main body had no embedded prose sediment to begin with. No facts, citations, or open questions changed; status unchanged. | 2026-07-11 (Workstream B): added the \"Camps at a Glance\" summary table and an explanatory paragraph tying it to the places/-vs-context/ folder split, per the approved wiki-expansion plan -- this page now serves as the satellite/peer-camp hub. No new facts/sources; surfaced a new open question (#6, present-day status of several camps unconfirmed). | 2026-07-11: Linked \"Camp Pine Crest\" table row and prose bullet to the new standalone places/camp-pine-crest.md article. | 2026-08-14 p_226: L&V origin claim softened from 'direct origin/source' to the documented 'inspired by' (YMCA Quebec's own wording); duplicate Pine Crest blog source consolidated; quebec-camp-landscape's stale Hayo-Went-Ha reading, retracted in lv-games.md on 2026-07-09, corrected here too.",
       "tags": {
         "era": [
@@ -8269,7 +8291,7 @@
         "site/camp-dorval"
       ],
       "file_id": null,
-      "word_count": 3482,
+      "word_count": 3484,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header, softened a dated bold-label marker in prose. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8359,7 +8381,7 @@
         "ymca-quebec-history"
       ],
       "file_id": null,
-      "word_count": 2493,
+      "word_count": 2490,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass (FINAL article of Wave 2) -- removed a duplicate old-style HTML-comment header, softened a dated bold-label marker in prose. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8379,9 +8401,9 @@
     },
     {
       "article_id": "sgw-concordia-connection",
-      "title": "Sir George Williams / Concordia University and Camp Kanawana",
+      "title": "Sir George Williams, Concordia and Kanawana",
       "wiki_folder": "connections/institutional-lineage",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -8413,6 +8435,12 @@
           "by": "auto",
           "task": "RESEARCH",
           "note": "The Georgian question, open since 2026-07-09, answered by downloading and grepping all 292 issues. 290 carry neither camp's name; the two that do are a staff advertisement and a retirement notice, not reporting -- the paper's relationship to the camp was a labour market, not a subject. Also puts H. G. Dimock inside the association in February 1962, a year before he founded the department this article is about. The article's own claim that searching needs a human is superseded: it needs downloading, and the McGill corpus is raised as p_479."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -8438,30 +8466,40 @@
         "f_6257",
         "f_6258",
         "f_1457",
-        "f_6299"
+        "f_6299",
+        "f_5380",
+        "f_5385",
+        "f_5386",
+        "f_5396",
+        "f_5399",
+        "f_5400",
+        "f_5403",
+        "f_5443"
       ],
       "sources_cited": [
-        "src_ia_mcgill_daily",
-        "src_ia_the_georgian",
-        "src_ia_georgian_1962_02_20",
-        "src_ia_georgian_1961_10_03",
         "src_concordia_magazine_1988_01",
+        "src_ia_georgian_1962_02_20",
+        "src_sgw_calendar_1941_42",
+        "src_sgw_postgrad_1957_10",
         "src_sgw_yearbook_1942",
         "src_sgw_yearbook_1943",
-        "src_sgw_calendar_1941_42",
-        "src_sgw_postgrad_1957_10"
+        "src_ymf_sgw_ymca_annual_report_1943"
       ],
       "open_questions": 4,
       "cross_links": [
-        "harold-potter",
-        "hedley-dimock",
-        "a-ross-seaman",
-        "ymca-quebec-history",
-        "directors-index",
-        "sources-index"
+        "connections/institutional-lineage/ymca-quebec-history",
+        "people/a-ross-seaman",
+        "people/directors-index",
+        "people/hedley-dimock",
+        "people/murray-shantz",
+        "people/notable-alumni/harold-potter",
+        "people/notable-alumni/stuart-mclean",
+        "people/ross-seaman-fund",
+        "site/camp-otoreke",
+        "site/otoreke-ski-lodge"
       ],
       "file_id": null,
-      "word_count": 2475,
+      "word_count": 1572,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header, corrected the Sources count in the header (was 8, actual is 9). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8488,9 +8526,9 @@
     },
     {
       "article_id": "winter-programming",
-      "title": "Winter and Year-Round Programming",
+      "title": "Winter at Kanawana",
       "wiki_folder": "traditions",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -8521,6 +8559,12 @@
           "at": "2026-09-06T03:40:00Z",
           "by": "auto",
           "task": "REVIEW"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -8545,43 +8589,65 @@
         "f_1872",
         "f_1873",
         "f_4843",
-        "f_2434"
+        "f_2434",
+        "f_2379",
+        "f_2413",
+        "f_4942",
+        "f_4955",
+        "f_5075",
+        "f_5076",
+        "f_5101",
+        "f_5104",
+        "f_5117",
+        "f_5550"
       ],
       "sources_cited": [
         "src_buxton_guernsey_montreal_inside_out_1976",
+        "src_cache_sgw_ymca_annual_report_1971_1972",
+        "src_cache_sgw_ymca_annual_report_1972_1973",
         "src_concordia_atom_12B07",
-        "src_ia_kanawana_report_1975",
+        "src_ia_kanawana_place_to_grow_1988",
+        "src_ia_kanawana_report_1969",
         "src_ia_ymca_annual_1971_72",
         "src_ia_ymca_annual_1972_73",
         "src_ia_ymca_annual_1996",
+        "src_kanawana_facts",
+        "src_linkedin_leduc",
+        "src_mediaterre_kanawana_2009",
+        "src_oral_aronson",
         "src_veillette_pistes_ski_fond_quebec_1977",
-        "src_guide_plein_air_quebec_1991",
-        "src_ymf_sgw_ymca_annual_report_1945",
-        "src_ymf_sgw_ymca_annual_report_1947",
-        "src_ymf_p0145_news_release_1970_01_29",
-        "src_ymf_news_release_1969_11_28",
-        "src_ymf_sgw_ymca_annual_report_1970_1971",
-        "src_cache_sgw_ymca_annual_report_1971_1972",
-        "src_cache_sgw_ymca_annual_report_1972_1973",
+        "src_ymca_bulletin_1970_02_13",
+        "src_ymca_kanawana_groups_rentals",
         "src_ymf_1985_07_montreal_ymca_day_camp_report",
         "src_ymf_1987_10_montreal_ymca_day_camp_report",
         "src_ymf_1988_02_26_day_camp_recommendations",
-        "src_ymf_sgw_ymca_annual_report_2001_2002",
-        "src_ymca_bulletin_1970_02_13",
-        "src_ymf_the_green_triangle_1976_09",
-        "src_ymf_the_green_triangle_1982_11_15_eng",
+        "src_ymf_ka_news_1977_12_01",
+        "src_ymf_ka_news_1979_12_01",
+        "src_ymf_news_release_1969_11_28",
         "src_ymf_news_release_1973_10_26",
-        "src_ia_kanawana_report_1969"
+        "src_ymf_p0145_news_release_1970_01_29",
+        "src_ymf_sgw_ymca_annual_report_1945",
+        "src_ymf_sgw_ymca_annual_report_1947",
+        "src_ymf_sgw_ymca_annual_report_1970_1971",
+        "src_ymf_sgw_ymca_annual_report_2001_2002",
+        "src_ymf_the_green_triangle_1982_11_15_eng"
       ],
       "open_questions": 3,
       "cross_links": [
-        "environmental-history",
-        "programs-activities",
-        "the-kanawana-site",
-        "places-and-locations"
+        "history/green-camp",
+        "people/david-leduc",
+        "people/geoff-anderson",
+        "people/leo-robitaille",
+        "site/kanawana-buildings",
+        "site/kanawana-land",
+        "site/otoreke-ski-lodge",
+        "site/the-kanawana-site",
+        "traditions/environmental-history",
+        "traditions/groups-at-kanawana",
+        "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 4718,
+      "word_count": 2087,
       "tags": {
         "era": [
           "1970s",
@@ -8713,7 +8779,7 @@
         "indian-lore-programming"
       ],
       "file_id": null,
-      "word_count": 2841,
+      "word_count": 2839,
       "tags": {
         "era": [],
         "region": "not-applicable",
@@ -9494,7 +9560,7 @@
         "pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 1449,
+      "word_count": 1450,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. Set to stub (not draft) per CLAUDE.md pipeline requirements -- only 2 genuinely distinct sources exist, below the 3+ threshold for draft.",
       "tags": {
         "era": [
@@ -9629,7 +9695,7 @@
         "founding-1894"
       ],
       "file_id": null,
-      "word_count": 2336,
+      "word_count": 2334,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md \"Other Notable Alumni\" section. Synthesizes existing research including myths-and-legends.md Batch 7 finding (1951 primary source naming Charlton as the person who proposed the camp name). Fixed a pre-existing link-text bug in myths-and-legends.md (text \"R.L. Charlton\" was linked to people/ralph-dawson instead of a Charlton article). Corrected a dangling source_id reference (src_concordia_fonds_12A -> src_concordia_p0145_12a_finding_aid, affecting f_1151) in kb/facts.json while preparing this article. | 2026-07-11: p_214 VERIFY -- Open Question 3 marked exhausted (5-surface Furness fleet search, zero matches).",
       "tags": {
         "era": [
@@ -9985,7 +10051,7 @@
         "traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 2947,
+      "word_count": 2949,
       "notes": "2026-07-11: Workstream C2 spawn -- the one genuine new-place candidate on the approved shortlist (Camp Stephens and Camp Dorval held/folded into the satellite hub per the plan). Synthesizes already-cited facts from lv-games.md and quebec-camp-landscape.md; no new research conducted. | 2026-08-14 p_226: L&V origin claim softened from 'direct origin/source' to the documented 'inspired by' (YMCA Quebec's own wording); duplicate Pine Crest blog source consolidated; quebec-camp-landscape's stale Hayo-Went-Ha reading, retracted in lv-games.md on 2026-07-09, corrected here too.",
       "tags": {
         "era": [
@@ -10014,6 +10080,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -10038,49 +10110,53 @@
         "f_1935",
         "f_1966",
         "f_1967",
-        "f_1968"
+        "f_1968",
+        "f_5592",
+        "f_5596",
+        "f_5598",
+        "f_5815",
+        "f_5825"
       ],
       "sources_cited": [
-        "src_concordia_fonds",
-        "src_concordia_ymca_fonds_12B04_finding_aid",
-        "src_green_triangle_1933_07_08",
         "src_green_triangle_1938",
-        "src_history_1935",
         "src_ia_green_triangle_collection",
-        "src_readers_digest_camp_shapes_lives",
-        "src_spirit_kanawana_blog",
-        "src_ymf_ka_news_1978_04_28",
-        "src_ymf_the_green_triangle_1932_07_23",
-        "src_ymf_the_green_triangle_1935_08_04",
-        "src_ymf_the_green_triangle_1936_10_17",
-        "src_ymf_the_green_triangle_1936_08_01",
-        "src_ymf_the_green_triangle_1938_06_02",
-        "src_ymf_the_green_triangle_1976_09",
-        "src_ymf_the_green_triangle_1982_11_15_eng",
-        "src_ymf_the_green_triangle_1936_08_13",
-        "src_ymf_the_green_triangle_1939_07_01",
-        "src_ymf_the_green_triangle_1939_07_29",
-        "src_ymf_the_green_triangle_1940_08_04",
-        "src_ymf_the_green_triangle_1940_08_22",
-        "src_ymf_the_green_triangle_1935_08_17",
-        "src_ymf_the_green_triangle_1937_03_30",
-        "src_ymf_the_green_triangle_1939_07_22",
-        "src_ymf_the_green_triangle_1940_06_27",
-        "src_ymf_sgw_ymca_annual_report_1938",
         "src_ia_kanawana_report_1975",
         "src_ia_kanawana_report_1977",
-        "src_oral_aronson_green_triangle_orientation"
+        "src_ia_kanawana_report_1979",
+        "src_oral_aronson_green_triangle_orientation",
+        "src_readers_digest_camp_shapes_lives",
+        "src_ymf_ka_news_1978_04_28",
+        "src_ymf_the_green_triangle_1932_07_23",
+        "src_ymf_the_green_triangle_1935_08_17",
+        "src_ymf_the_green_triangle_1936_08_13",
+        "src_ymf_the_green_triangle_1936_10_17",
+        "src_ymf_the_green_triangle_1937_03_30",
+        "src_ymf_the_green_triangle_1938_06_02",
+        "src_ymf_the_green_triangle_1939_07_01",
+        "src_ymf_the_green_triangle_1939_07_22",
+        "src_ymf_the_green_triangle_1939_07_29",
+        "src_ymf_the_green_triangle_1940_08_22",
+        "src_ymf_the_green_triangle_1976_09",
+        "src_ymf_the_green_triangle_1982_11_15_eng"
       ],
       "open_questions": 3,
       "cross_links": [
-        "camp-songs-cheers",
-        "directors-index",
-        "matt-aronson",
-        "myths-and-legends",
-        "traditions-and-culture"
+        "documents/kanawana-on-the-radio",
+        "documents/selling-kanawana",
+        "history/girls-at-a-boys-camp",
+        "history/interwar-era",
+        "people/directors-index",
+        "people/page-family",
+        "people/w-h-spearman",
+        "traditions/badges-and-honours",
+        "traditions/cheers-and-yells",
+        "traditions/circus-and-cuckoo-day",
+        "traditions/lv-games",
+        "traditions/music-between-the-wars",
+        "traditions/myths-and-legends"
       ],
       "file_id": null,
-      "word_count": 6195,
+      "word_count": 2122,
       "notes": "2026-07-11: Workstream C3 spawn -- newsletter/award/symbol synthesized into standalone article, cited as a source in 13+ articles but never its own subject. No new research conducted. Corrected two dangling source_id references (src_web_readers_digest_buckland -> src_readers_digest_camp_shapes_lives; src_ia_green_triangle_1938 -> src_green_triangle_1938) in kb/facts.json while preparing this article. | 2026-08-14 p_226: applied the programs/places BLOCKING fixes from the p_218 audit.",
       "tags": {
         "era": [
@@ -10186,7 +10262,7 @@
         "notable-alumni"
       ],
       "file_id": null,
-      "word_count": 5777,
+      "word_count": 5783,
       "notes": "2026-07-11: Workstream C3 spawn -- structured, decades-spanning program synthesized from 5 scattered articles into a standalone article. No new research conducted. Individual plaque-roster names deliberately not reproduced here (privacy carve-out for C5-listed names already collectively catalogued in directors-index.md). | 2026-08-14 p_226: applied the programs/places BLOCKING fixes from the p_218 audit.",
       "tags": {
         "era": [
@@ -10709,7 +10785,7 @@
         "directors-index"
       ],
       "file_id": null,
-      "word_count": 1121,
+      "word_count": 1124,
       "notes": "2026-07-11: Spawned per operator's direct authorization revising the C5 privacy policy (see plan file Status Update). Subject is also this KB's own primary oral-history source -- a novel situation flagged transparently in Research Notes. Per operator's explicit instruction, personal/family detail from f_0566 (wife, daughters, neighborhood) deliberately excluded even though he published it himself; article covers camp history and public/professional role only. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -11341,7 +11417,7 @@
         "site/camp-perrot"
       ],
       "file_id": null,
-      "word_count": 1617,
+      "word_count": 1614,
       "notes": "Verified claim by claim 2026-12-23 (p_287)."
     },
     {
@@ -11830,7 +11906,7 @@
         "camp-perrot"
       ],
       "file_id": null,
-      "word_count": 2942
+      "word_count": 2944
     },
     {
       "article_id": "t-duncan-patton",
@@ -12050,7 +12126,7 @@
         "history/coeducation-gender"
       ],
       "file_id": null,
-      "word_count": 1834
+      "word_count": 1839
     },
     {
       "article_id": "named-places-and-camp-vocabulary",
@@ -12344,7 +12420,7 @@
         "quebec-camping-association"
       ],
       "file_id": null,
-      "word_count": 5276
+      "word_count": 5270
     },
     {
       "article_id": "oldest-camp-question",
@@ -12519,11 +12595,11 @@
         "site/camp-otoreke"
       ],
       "file_id": null,
-      "word_count": 1913
+      "word_count": 1925
     },
     {
       "article_id": "points-of-contact",
-      "title": "Points of Contact: Kanawana and the Other YMCA Camps",
+      "title": "Points of Contact: Kanawana and Other Camps",
       "wiki_folder": "connections/related-camps",
       "status": "draft",
       "status_history": [
@@ -12538,6 +12614,12 @@
           "at": "2026-09-05T00:00:00Z",
           "by": "auto",
           "task": "RESEARCH"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -12601,42 +12683,43 @@
         "f_4795",
         "f_4796",
         "f_4841",
-        "f_4842"
+        "f_4842",
+        "f_4798"
       ],
       "sources_cited": [
-        "src_cache_sgw_ymca_annual_report_1894_1895",
         "src_campstephens_alumni_blog",
         "src_ia_canadian_camping_collection",
-        "src_ia_kanawana_history_1951",
         "src_ia_kanawana_place_to_grow_1988",
-        "src_ia_ymca_montreal_fonds_collection",
-        "src_knowhistory_beausoleil",
-        "src_oca_camp_directory",
-        "src_oral_aronson_lv_2020_remote",
-        "src_oral_aronson_lv_trophy_gaps_2026",
-        "src_photo_lv_annual_trophy",
+        "src_ia_ymca_annual_1989_fr",
         "src_rky_camp",
-        "src_rooted_beausoleil_ch5",
-        "src_wikipedia_big_cove",
         "src_ymca_ontario_camp_enumeration",
         "src_ymca_simcoe_kitchikewana",
-        "src_ymca_three_rivers_wabanaki",
-        "src_ymca_website",
-        "src_ymcabc_camps",
-        "src_ymcagta_pinecrest_games",
-        "src_ymcaswo_cqe"
+        "src_ymcagta_pinecrest_games"
       ],
       "open_questions": 8,
       "cross_links": [
-        "history/oldest-camp-question",
-        "traditions/lv-games",
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/related-camps/camp-lighthall",
+        "connections/related-camps/camp-oolahwan",
         "connections/related-camps/camp-pine-crest",
-        "people/t-duncan-patton",
+        "connections/related-camps/early-ymca-camps",
+        "connections/related-camps/quebec-camp-landscape",
+        "documents/green-triangle",
+        "history/oldest-camp-question",
         "people/a-ross-seaman",
-        "connections/institutional-lineage/canadian-camping-movement"
+        "people/edgar-smee",
+        "people/hay-finlay",
+        "people/nelson-mcewen",
+        "people/ross-bannerman",
+        "people/roy-locke",
+        "people/t-duncan-patton",
+        "site/camp-otoreke",
+        "site/council-ring",
+        "traditions/lv-games",
+        "traditions/lv-games-trophy"
       ],
       "file_id": null,
-      "word_count": 5100
+      "word_count": 1766
     },
     {
       "article_id": "jared-macsween",
@@ -12671,7 +12754,7 @@
         "connections/related-camps/points-of-contact"
       ],
       "file_id": null,
-      "word_count": 1005,
+      "word_count": 1006,
       "tags": [
         "people",
         "pip-award",
@@ -12892,12 +12975,12 @@
         "movement-archive-turn"
       ],
       "file_id": null,
-      "word_count": 2424,
+      "word_count": 2418,
       "open_questions": 3
     },
     {
       "article_id": "quebec-camping-association",
-      "title": "The Quebec Camping Association / Association des Camps du Québec",
+      "title": "The Quebec Camping Association",
       "wiki_folder": "connections/institutional-lineage",
       "status": "draft",
       "status_history": [
@@ -12907,34 +12990,45 @@
           "by": "auto",
           "task": "WRITE",
           "note": "Second spinout from canadian-camping-movement.md under p_452, and the first one taken after the cross-article prose duplication audit (project-docs/prose-duplication-audit.md) established that the block was not already written elsewhere. 4,434 words of the parent's body moved, plus a new overview, open questions and cross-links. Entered as draft, not at the parent's E1-reviewed: the material was reviewed inside the parent, but this article's structure and framing are new and have not been verified as a whole."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 0,
       "kb_facts_used": [
-        "f_6201"
+        "f_6201",
+        "f_4990",
+        "f_4991"
       ],
       "sources_cited": [
         "src_ia_canadian_camping_collection",
         "src_kk_prep_guide_2025",
-        "src_banq_acq_rapport_annuel",
-        "src_concordia_mirror_12n04"
+        "src_ymf_news_release_1969_01_22"
       ],
       "cross_links": [
-        "canadian-camping-movement",
-        "association-founding-dates",
-        "derek-walsh",
-        "quebec-camp-landscape",
-        "camp-ouareau",
-        "oldest-camp-question",
-        "ymca-quebec-history",
-        "cca-national-office",
-        "cca-statistics",
-        "cca-director-certification",
-        "french-language-camping-national",
-        "movement-archive-turn"
+        "connections/institutional-lineage/association-founding-dates",
+        "connections/institutional-lineage/camp-directors-in-print",
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/cca-national-office",
+        "connections/institutional-lineage/french-language-camping-national",
+        "connections/institutional-lineage/quebec-camp-accreditation",
+        "connections/institutional-lineage/ymca-quebec-history",
+        "connections/related-camps/camp-ouareau",
+        "connections/related-camps/quebec-camp-landscape",
+        "history/oldest-camp-question",
+        "people/a-ross-seaman",
+        "people/derek-walsh",
+        "people/hay-finlay",
+        "people/roy-locke",
+        "people/tony-shorgan",
+        "traditions/order-of-owens"
       ],
       "file_id": null,
-      "word_count": 9576,
+      "word_count": 1851,
       "open_questions": 8
     },
     {
@@ -12965,7 +13059,7 @@
         "derek-walsh"
       ],
       "file_id": null,
-      "word_count": 2893,
+      "word_count": 2892,
       "open_questions": 4
     },
     {
@@ -12996,7 +13090,7 @@
         "association-founding-dates"
       ],
       "file_id": null,
-      "word_count": 3492,
+      "word_count": 3486,
       "open_questions": 4
     },
     {
@@ -13026,7 +13120,7 @@
         "between-centennials"
       ],
       "file_id": null,
-      "word_count": 2952,
+      "word_count": 2946,
       "open_questions": 4
     },
     {
@@ -13233,7 +13327,7 @@
         "myths-and-legends"
       ],
       "file_id": null,
-      "word_count": 7066
+      "word_count": 7073
     },
     {
       "article_id": "acid-rain",
@@ -13497,7 +13591,7 @@
         "notable-alumni"
       ],
       "file_id": null,
-      "word_count": 2843,
+      "word_count": 2844,
       "notes": "Created 2026-09-07. The two Kidds were on Kanawana's staff six years apart and were brothers; the material had accumulated inside traditions-and-culture.md's 1940 circus passage, which does not fit two biographies. Filed under notable-alumni on the hub-and-spoke test: J. Roby Kidd would warrant an article if Kanawana had never existed. One article rather than two, on the cushing-family and page-family precedent, because the Kanawana story is one story.",
       "tags": {
         "era": [
@@ -13559,7 +13653,7 @@
         "history/wartime-kanawana"
       ],
       "file_id": null,
-      "word_count": 1794
+      "word_count": 1796
     },
     {
       "article_id": "the-lookout",
@@ -14070,7 +14164,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1221,
+      "word_count": 1224,
       "tags": [
         "people"
       ],
@@ -14213,7 +14307,7 @@
         "people/t-duncan-patton"
       ],
       "file_id": null,
-      "word_count": 1277,
+      "word_count": 1287,
       "tags": [
         "connections"
       ],
@@ -14344,7 +14438,7 @@
         "site/otoreke-between-the-wars"
       ],
       "file_id": null,
-      "word_count": 1790,
+      "word_count": 1792,
       "tags": [
         "site"
       ],
@@ -14424,7 +14518,7 @@
         "traditions/camp-songs-cheers"
       ],
       "file_id": null,
-      "word_count": 1961,
+      "word_count": 1964,
       "tags": [
         "site"
       ],
@@ -14483,7 +14577,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 1280,
+      "word_count": 1281,
       "tags": [
         "site"
       ],
@@ -15335,7 +15429,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 907,
+      "word_count": 906,
       "tags": [
         "traditions"
       ],
@@ -16604,7 +16698,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 1138,
+      "word_count": 1137,
       "tags": [
         "history"
       ],
@@ -16648,7 +16742,185 @@
         "connections"
       ],
       "notes": "Split from environmental-history 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "mary-edgar",
+      "title": "Mary S. Edgar",
+      "wiki_folder": "connections/institutional-lineage",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [],
+      "sources_cited": [
+        "src_ia_canadian_camping_collection",
+        "src_trent_mary_edgar_finding_aid"
+      ],
+      "open_questions": 1,
+      "cross_links": [
+        "connections/institutional-lineage/association-founding-dates",
+        "connections/institutional-lineage/camp-storytelling",
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/indian-lore-programming",
+        "connections/institutional-lineage/no-trace-camping",
+        "connections/institutional-lineage/taylor-statten",
+        "connections/related-camps/camp-oolahwan",
+        "connections/related-camps/camp-ouareau",
+        "history/centennial-1967",
+        "site/council-ring"
+      ],
+      "file_id": null,
+      "word_count": 1253,
+      "tags": [
+        "connections"
+      ],
+      "notes": "Split from camp-oolahwan 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "quebec-camp-accreditation",
+      "title": "Inspecting a Quebec Camp",
+      "wiki_folder": "connections/institutional-lineage",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [],
+      "sources_cited": [
+        "src_ia_canadian_camping_collection"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "connections/institutional-lineage/camp-directors-in-print",
+        "connections/institutional-lineage/cca-director-certification",
+        "connections/institutional-lineage/cca-statistics",
+        "connections/institutional-lineage/quebec-camping-association",
+        "connections/related-camps/camp-ouareau",
+        "people/directors-index",
+        "site/les-voyageurs-de-la-verendrye",
+        "traditions/cit-lit-program"
+      ],
+      "file_id": null,
+      "word_count": 1491,
+      "tags": [
+        "connections"
+      ],
+      "notes": "Split from quebec-camping-association 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "chopsy",
+      "title": "The Legend of Chopsy",
+      "wiki_folder": "traditions",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_0535",
+        "f_0537",
+        "f_0538",
+        "f_0541",
+        "f_1186",
+        "f_1187",
+        "f_1188",
+        "f_1191",
+        "f_1192",
+        "f_1194",
+        "f_1209"
+      ],
+      "sources_cited": [
+        "src_fowke_anson_minor_1981",
+        "src_haring_breslerman_1977",
+        "src_ia_kanawana_report_1987",
+        "src_ia_ymca_montreal_fonds_collection",
+        "src_oral_aronson"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "connections/institutional-lineage/camp-storytelling",
+        "people/matt-aronson",
+        "site/dining-hall",
+        "site/places-and-locations",
+        "traditions/myths-and-legends",
+        "traditions/plaque-culture",
+        "traditions/section-names"
+      ],
+      "file_id": null,
+      "word_count": 1493,
+      "tags": [
+        "traditions"
+      ],
+      "notes": "Split from myths-and-legends 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "camp-storytelling",
+      "title": "How Camps Make Their Legends",
+      "wiki_folder": "connections/institutional-lineage",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_0526",
+        "f_0527",
+        "f_0535",
+        "f_0536",
+        "f_0539",
+        "f_0540",
+        "f_0541",
+        "f_0542",
+        "f_2724",
+        "f_2801",
+        "f_2802"
+      ],
+      "sources_cited": [
+        "src_fireside_canada_anson_minor",
+        "src_fowke_anson_minor_1981",
+        "src_haring_breslerman_1977",
+        "src_ia_canadian_camping_collection",
+        "src_puzzlebox_cropsey_origins",
+        "src_usc_folklore_cropsey",
+        "src_web_cropsey_2026"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/indian-lore-programming",
+        "connections/institutional-lineage/mary-edgar",
+        "traditions/camp-songs-cheers",
+        "traditions/chopsy",
+        "traditions/myths-and-legends"
+      ],
+      "file_id": null,
+      "word_count": 2038,
+      "tags": [
+        "connections"
+      ],
+      "notes": "Split from myths-and-legends 2026-12-25 (project-docs/spinout-rule.md)."
     }
   ],
-  "article_count": 182
+  "article_count": 186
 }

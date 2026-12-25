@@ -58,7 +58,7 @@ The summer campers changed as well. In 2004 about four in every hundred had help
 - [[history/modern-era|The Modern Era]]
 - [[history/camperships|Camperships]]
 - [[traditions/groups-at-kanawana|Groups at Kanawana]]
-- [[traditions/winter-programming|Winter and Year-Round Programming]]
+- [[traditions/winter-programming|Winter at Kanawana]]
 - [[people/sean-day|Sean Day]]
 - [[meta/attendance-series|The Attendance Series]]
 

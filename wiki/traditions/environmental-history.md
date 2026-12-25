@@ -82,7 +82,7 @@ The rest of the camping world was changing its habits too. [[connections/institu
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[traditions/wilderness-camp-1973|The Wilderness Camp of 1973]]
 - [[traditions/groups-at-kanawana|Groups at Kanawana]]
-- [[traditions/winter-programming|Winter and Year-Round Programming]]
+- [[traditions/winter-programming|Winter at Kanawana]]
 - [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
 - [[history/timeline-overview|Timeline Overview]]

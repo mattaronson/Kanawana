@@ -69,7 +69,7 @@ for the count and what remains unaccounted for.
 - [[people/bruce-netherwood|Bruce Netherwood]]
 - [[people/notable-alumni/carol-skinner|Carol Skinner]]
 - [[people/hedley-dimock|Hedley Dimock and the Science of Camping]]
-- [[connections/related-camps/points-of-contact|Points of Contact with Other Camps]]
+- [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and Other Camps]]
 
 ## Sources
 

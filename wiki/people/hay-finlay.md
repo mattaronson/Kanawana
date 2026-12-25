@@ -117,8 +117,8 @@ which Van Wagner also founded, in 1937.
 
 - [[people/directors-index|The Directors Index]] — the 1922 season and its roster
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
-- [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association / Association des Camps du Québec]] — founded by his Nominingue co-founder
-- [[connections/related-camps/quebec-camp-landscape|The Quebec Camping Landscape]] — where Camp Nominingue sits
+- [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]] — founded by his Nominingue co-founder
+- [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]] — where Camp Nominingue sits
 
 ## Sources
 

@@ -190,7 +190,7 @@ Neither year is preferred here.
 - [[people/a-ross-seaman|A. Ross Seaman]] — clowning at the same 1940 circus
 - [[people/w-j-holliday|Captain William J. Holliday]] — ran the North Branch where Roby Kidd did boys' work
 - [[people/geoffrey-guiton|Geoffrey Guiton]] — North Branch Boys' Secretary, and the camp's contact for that branch
-- [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams and Concordia]]
+- [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni]]
 - [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]
 

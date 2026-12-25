@@ -73,7 +73,7 @@ By then there was talk of finding another place, "further removed from civilizat
 - [[history/before-1894|Before Kanawana: The Road to the First Camp]]
 - [[people/billy-ball|Billy Ball]]
 - [[people/ralph-dawson|Ralph Dawson]]
-- [[connections/related-camps/quebec-camp-landscape|The Quebec Camping Landscape]]
+- [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
 
 ## Sources
 

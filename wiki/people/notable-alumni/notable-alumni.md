@@ -132,7 +132,7 @@ Attended Camp Kanawana for six summers before becoming a camp counsellor and can
 - [[people/sean-day|Sean Day]]
 - [[people/notable-alumni/harold-potter|Harold H. Potter]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams / Concordia University and Camp Kanawana]]
+- [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 
 ## Open Questions
