@@ -11,7 +11,7 @@ The experiment ran in 1942 and 1943.[^2] It was wet, there were not enough boats
 
 ## The romance of a small island
 
-The camp was for members of the Central branch, on Drummond Street, who were from twelve to fifteen years old. The fee "merely pays the cost of food," the brochure explained, and was "set to appeal to the boy of modest means." It made the most of the place:[^3]
+The camp was for members of the Central branch, on Drummond Street, who were from twelve to fifteen years old. The fee "merely pays the cost of food and up-keep," the brochure explained, and was "set to appeal to the boy of modest means." It made the most of the place:[^3]
 
 > "Nearby forest land, a large field for games, the vast array of islands in the river to be explored and the romance of living on a small island itself will make this camping experience a memorable one."
 
@@ -21,17 +21,17 @@ Which island it was is a small mystery. The brochure puts it near Saint-Eustache
 
 ## A week in August
 
-One week was written up in full. On Friday, August 6, 1943, twenty-two boys and leaders from the Central branch went out to the island.[^5] The director was A. T. Dodds, who worked with boys at the branch. Simon Toye, a scout leader from Camp Tamaracouta, was the assistant. Mrs. Dodds came along "as dietician and cook." Four of the older boys had a tent each to look after.[^6]
+One week was written up in full. On Friday, August 6, 1943, twenty-two boys and leaders from the Central branch went out to the island.[^5] The director was A. T. Dodds, who worked with boys at the branch. The assistant was Simon Toye, a leader at the branch for many years and a scout leader at Tamaracouta, the Boy Scouts' camp. Mrs. Dodds came along "as dietician and cook." Four of the older boys had a tent each to look after.[^6]
 
 They got up at ten to eight for a wash and a dip. After breakfast came inspection and camp projects, two swims a day, a rest hour, and a campfire at nine. Then the tent leaders read from the Bible, and the lights went out at 9:35.
 
-There were hikes in the woods nearby, a lifesaving class for eight, volleyball, and a game called Commandos. Work parties went off to the neighbouring islands for firewood. Now and then there was an excursion to a place called Kozy Korners. Boating around the island was the favourite, "but due to the fact that there were only two row-boats for twenty-two people, this sport was limited." The brochure had promised "sufficient row boats for all."
+There were hikes in the woods nearby, a lifesaving class for eight, volleyball, and a game called Commandos. Work parties went off to the neighbouring islands for firewood. Now and then there was an excursion to a place called Kozy Korners. There was boating around the island every day, "but due to the fact that there were only two row-boats for twenty-two people, this sport was limited." The brochure had promised "sufficient row boats for all."
 
 ## The outside fireplace
 
 Not much went according to plan in the kitchen. The oven did not work and the stove was too slow, so they built a fireplace outdoors and cooked everything on it for the last five days. "Many kitchen utensils listed must have been stolen," Dodds reported. The nearest shops were dear. Even so, the food came to fourteen and a half cents a meal for each person.[^7]
 
-There was plenty of company. Thirty-two visitors turned up in the course of the week, and each was given a tour of the island. Mr. and Mrs. Nurse came several times, and on the last visit they "brought homemade cookies and dessert for all the boys at camp which was very much appreciated."[^8]
+There was plenty of company. Thirty-two visitors turned up in the course of the week, and each was given a tour of the island. A Montreal couple named Nurse came several times with their son and daughter, and on the last visit they "brought homemade cookies and dessert for all the boys at camp which was very much appreciated."[^8]
 
 "Despite the cold and wet weather encountered the boys enjoyed the camp," said the report.
 

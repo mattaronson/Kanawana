@@ -30,7 +30,7 @@ They also worked out what the camp was for. The report of 1963 put it in one lin
 
 A crew was five campers and a tripper, usually a university student. Six people fitted into two canoes. On a portage two of them carried the canoes, and the other four took the packs with all the food, tents and bedrolls.[^6]
 
-To get in, a boy had to be healthy and able to swim 150 yards.[^7] He got to know his crew over a few days of training, and then they left. "The rule of the 'I's'" was all the instruction a group and its leader really needed: "Initiative, Imagination, and Inventiveness."[^8]
+To get in, a boy had to be healthy and able to swim 150 yards.[^7] He got to know his crew over a few days of training, and then they left. The main requirements of a group and its leader were summed up as "the rule of the 'I's'": "Initiative, Imagination, and Inventiveness."[^8]
 
 In an emergency the leaders counted on the bush telephones of the Canadian International Paper Company and on the fire rangers in their towers.[^9]
 
@@ -38,7 +38,7 @@ David Blake, who directed the camp in 1967, said best what the trips were for. "
 
 ## Who came
 
-The numbers were never large. Fifteen boys went in 1961, forty in 1963, and only nine in 1964, with seven leaders to look after them.[^11] Forty-one went in 1966, and forty-one again in 1967.[^12]
+The numbers were never large. Fifteen boys went in 1961, forty in 1963, about fifty in 1964 and forty-five in 1965.[^11] Forty-one went in 1966, and forty-one again in 1967.[^12]
 
 They came from far away, too. The crews of 1967 had boys from Montreal and northern Quebec, Ontario, New Brunswick, Massachusetts, California and Czechoslovakia. In 1968 there were some from the Bahamas, France and Belgium.[^13]
 
@@ -46,7 +46,7 @@ Girls joined in the 1970s. Kanawana's first all-female canoe trip went out in 19
 
 ## Back to Kanawana
 
-When there was no longer money for a truck to reach the base in the north, the Voyageurs moved back to Kanawana. That was in 1972.[^15] One director after another warned that the camp would disappear into the bigger one. Yves St. Pierre declared in 1970 that they were "personally violently opposed." Michael James, twelve years later, thought "it would be a sin."
+When there was no longer money for a truck to reach the base in the north, the Voyageurs moved back to Kanawana. That was in 1972.[^15] One director after another warned that the camp would disappear into the bigger one. "I am personally violently opposed to any change of this nature," wrote Yves St. Pierre in 1970. Michael James, twelve years later, thought "it would be a sin."
 
 It took a long time, but that is more or less what happened. The Voyageurs became Kanawana's own long-distance canoe trip. How they got there, and what their directors had to say about it, is in [[site/voyageurs-later-years|The Later Voyageurs]].
 
@@ -54,7 +54,7 @@ Kanawana still runs trips under the name. In 2026 there were three kinds of Voya
 
 ## Who ran it
 
-The directors we know of are these. No report has turned up for the other years.[^17]
+These are the directors whose names we have.[^17]
 
 | Year | Director |
 |---|---|
@@ -98,7 +98,7 @@ Two other things have similar names. The [[connections/institutional-lineage/voy
 [^8]: YMCA of Montreal, annual report for 1961. The camp's own report for 1960 has the rule too. <!-- src_ymf_sgw_ymca_annual_report_1961 src_ymf_1960_les_voyageurs_de_la_verendrye_report -->
 [^9]: *Explorations into Quebec's Wild North*, brochure, 1963. <!-- src_ymf_1963_explorations_into_quebecs_wild_north_brochure -->
 [^10]: "Les Voyageurs de la Vérendrye, Camp Director's Report 1967," by David Blake. <!-- src_ymf_1967_les_voyageurs_de_la_verendrye_camp_directors_report -->
-[^11]: YMCA of Montreal, annual report for 1961; camp report for 1963; annual report for the year ended 31 May 1965, on the summer of 1964. <!-- f_5089 f_5094 src_ymf_sgw_ymca_annual_report_1961 src_ymf_sgw_ymca_annual_report_1964 -->
+[^11]: YMCA of Montreal, annual report for 1961; camp report for 1963; annual reports for the years ended 31 May 1965 and 1966, on the summers of 1964 and 1965. The figure for 1964 is worked out from the report's totals, 585 boys for Kanawana and the Voyageurs together and 535 for Kanawana alone. The scanned page seems to say "9 older boys and 7 leaders," but it has lost digits in other places, and the number may be 49. <!-- f_5089 src_ymf_sgw_ymca_annual_report_1961 src_ymf_1963_les_voyageurs_de_la_verendrye_annual_report src_ymf_sgw_ymca_annual_report_1964 src_ymf_sgw_ymca_annual_report_1965 -->
 [^12]: YMCA of Montreal, annual reports for 1966-67 and 1967. <!-- f_5097 src_cache_sgw_ymca_annual_report_1966_67 src_cache_sgw_ymca_annual_report_1967 -->
 [^13]: YMCA of Montreal, annual reports for 1967 and for the year ended 31 May 1969. <!-- f_5109 src_ymf_sgw_ymca_annual_report_1968 -->
 [^14]: The plaque of 1972 in the dining hall; *Canadian Camping* Vol. 27 No. 2 (January 1975), directory issue. <!-- f_1564 src_flickr_kanawana_plaque_album src_ia_canadian_camping_1975_01 -->

@@ -180,3 +180,7 @@ would settle it.
 #### Research Notes
 
 <!-- R1 RALPH loop 2026-09-06. Article spawned under p_441 after the 1943 season report was read whole. RETRIEVE: the report, then a grep across the whole fonds cache for "Thunderbird", which surfaced the 1943 brochure and the 1943 and 1944 annual reports; then three web searches, all of which returned only the Vancouver Island, Charlotte, Rochester and Atlanta camps of the same name and nothing Montreal. ANALYZE: the brochure gives the location three ways and the 1944 report gives the association's own verdict on the experiment. The Camp Perrot succession is left as an explicitly unproven reading. CONCLUDE: the online record is empty; everything further is in the fonds and in Laval-area local sources. -->
+
+## Review, 2026-12-25
+
+Restored "and up-keep" to the fee quotation; boating was daily, not "the favourite"; Simon Toye was also a long-time leader at Central Branch. A camper's medical matter in the 1943 report is deliberately left out of the article.

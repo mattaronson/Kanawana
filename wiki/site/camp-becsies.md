@@ -39,17 +39,17 @@ The same issue had an advice column, and a letter in it from "A Becsis Girl." Sh
 
 It was a joke worth keeping. The paper had printed the same letter three years earlier, that time from [[connections/related-camps/camp-lighthall|a Junior League girl]].
 
-Two weeks after the Becsis Girl's letter, "the whole girls' section" of Becsies came to the all-camp regatta. This, the paper said, "made it rather pleasant for all concerned," and especially for the starters, "who seemed to camp down around Farewell Rock most of the afternoon."[^13] Kanawana was a camp for boys only, and would be for another thirty-three years.
+The following Thursday, "the whole girls' section" of Becsies came to the all-camp regatta. This, the paper said, "made it rather pleasant for all concerned," and especially for the starters, "who seemed to camp down around Farewell Rock most of the afternoon."[^13] Kanawana was a camp for boys only, and would be for another thirty-three years.
 
 ## The way to everywhere
 
 After 1936 the Orphans' Home is not mentioned again, and nobody wrote down why.[^14] For Kanawana's campers the lake was still the first stop on the way to somewhere else. The trail to Morin Heights went by it, and so did the trail to Otoreke.
 
-It was a good place to stop, too. In July 1940 eight Seniors went over for the night and found that they had forgotten a broom and a lamp. Two of them "hiked and rowed back to camp" that night to get them.[^15] Later that month most of the Juvenile camp marched over for the day. "A great time was had by all, even those who had been there before," and the sandy beach was "especially good for red hats to learn swimming."[^16] And the lake had a loon. When something snapped in the Chief's car in 1938, it "shrieked like Becsies loon."[^17]
+It was a good place to stop, too. In July 1940 eight Seniors went over for the night and found that they had forgotten a broom and a lamp. Two of them "hiked and rowed back to camp" that night to get them.[^15] Later that month most of the Juvenile camp marched over for the day. "A great time was had by all, even those who had been there before," and the sandy beach was "especially good for red hats to learn swimming."[^16] And the lake had a loon. In a comic poem of 1938 about the Chief's car, something snaps and "shrieked like Becsies loon."[^17]
 
 ## Families with tents
 
-By the early 1960s the YMCA had turned the place into a campground for families, and had a brochure printed for it.[^18] Family camping was in fashion, so Kanawana's own committee took charge of the site. "Lake Becsies, a beautiful clear water lake, is the site of the Family Camping Grounds of the Montreal YMCA," said the report on 1964. It was "a mile and a half from the boys' camp."[^19]
+By the early 1960s the YMCA had turned the place into a campground for families, and had a brochure printed for it.[^18] Family camping was in fashion, and the site was developed by the YMCA's Boys' Camping Committee, which also looked after Kanawana. "Lake Becsies, a beautiful clear water lake, is the site of the Family Camping Grounds of the Montreal YMCA," said the report on 1964. It was "a mile and a half from the boys' camp."[^19]
 
 ## "It has become too well known"
 
@@ -63,7 +63,7 @@ By the end of the summer of 1971 there was less enthusiasm:[^22]
 
 > "Our Becsies property has become over-run with the 'locals' using it for weekend picnics and old staff and Campers using it for a place to 'crash'. It has become too well known. To place a guard on the property would be poor local P.R. and only a gesture."
 
-It had even had more people dropping in than Kanawana did. The director still thought that a hostel for young travellers might work, if there was somebody on the site to look after them. But the better idea was to sell the land, and spend the money on canoe trips and on the camp's worn-out buildings.[^23]
+It had even had more people dropping in than Kanawana did. The director still thought that a hostel for young travellers might work, if there was somebody on the site to look after them. But the better idea was to sell the land, and spend the money on hikes and trips and on the camp's worn-out buildings.[^23]
 
 It took fifteen years. The property was finally sold in 1986.
 

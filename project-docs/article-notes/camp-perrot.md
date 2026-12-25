@@ -488,3 +488,7 @@ clearest single instance of it.
 
 - **2026-07-10** — Corrected an inaccurate claim that Camp Perrot has its own dedicated archival sub-series (P0145/12G). A direct read of Concordia's full master finding-aid PDF shows "12G" has no descriptive entry at all — the structure jumps from 12F (Weredale) to 12H (Ski lodge); Camp Perrot material exists only as comparison documents within sub-series 12A. See "A Note on Archival Cataloguing," above.
 - **2026-07-10** — Batch 7 research pass: 11 Camp Perrot annual reports/brochures found digitized on Internet Archive, substantially advancing location, founding year, capacity, age range, programming, and documented staff overlap with Kanawana (A. Ross Seaman, Margaret Seaman, Hedley Dimock).
+
+## Review, 2026-12-25
+
+Corrected: Ross Seaman signed the 1950 report as director, so 1950 and 1951, and Margaret Seaman ran the girls' camp in 1950 as well as 1952. Vera Rutherford's name was dropped from the office passage, since the 1948 report does not say that the shared worker was Rutherford. Cut "It never did expand to the east" (no source). Added Cochrane's own admission of 1959 about whom the camp served.

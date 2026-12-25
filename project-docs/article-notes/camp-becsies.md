@@ -208,3 +208,7 @@ went both ways across the gender line.
 15. *The Green Triangle*, Vol. IV No. 7, **4 August 1935**, and Volume 5, **Re-union Number, 17 October 1936** [src_ymf_the_green_triangle_1935_08_04, src_ymf_the_green_triangle_1936_10_17]. Cached under `sources/cache/ymca-montreal-fonds/`; read word for word 2026-09-07 under p_482.
 16. YMCA of Montreal annual report for the year ending 30 April **1927** [src_ymf_sgw_ymca_annual_report_1927], on the **1926** season: "Hikes were organized to Lac Manitou, Val Morin, Sixteen Island Lake, L'Achigan, **Becsis**, Morin Heights, Otoreke and Shawbridge, with total attendance of **240**." At [f_5646].
 17. Kamp Kanawana's own annual reports for **1969** [src_ia_kanawana_report_1969] and **1970** [src_ia_kanawana_report_1970] and director's report for **1971** [src_ia_kanawana_report_1971], cached in `sources/cache/ymca-montreal-fonds/`. Read as a run 2026-09-07 under `p_491`; the 1969-to-1971 reversal over the **Becsies** property, from "full potential" to "sell it now", is at [f_5671].
+
+## Review, 2026-12-25
+
+Corrected: the regatta was the Thursday after the letter, 1 August 1935, not two weeks later; the campground was developed by the Boys' Camping Committee; "hikes and trips", not canoe trips; the loon line comes from a comic poem. Not cached, so not checked at the source: Batshaw and Camp Amy Molson histories, becsscie.com, the heritage register, the toponymy commission.

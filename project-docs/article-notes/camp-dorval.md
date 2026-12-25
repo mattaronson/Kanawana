@@ -174,3 +174,7 @@ search. No document joins those to Dorval.
 2. Concordia University Archives, YMCA of Montreal fonds, sub-series **P0145/12E**, Camp Dorval, **1926-1928**, 0.5 cm of textual records [src_concordia_12E]; the "Camp Dorval director's report" (1926) and "Report on Camp Dorval season 1928" are at [f_1852], and the sub-series description at [f_1365]. The **1926** director's report has not been read.
 3. *Report on Camp Dorval for the season of 1928* [src_camp_dorval_1928]. The **$75** lease, the roughly **$500** season, the twenty-cent meals and the recommendation that the camp be continued are at [f_1979]; **Dent Harrison**'s motor launch on **Lake St. Louis** is at [f_5005].
 4. YMCA of Montreal annual reports for the years ending 31 March **1942** [src_ymf_sgw_ymca_annual_report_1942] **1943** [src_ymf_sgw_ymca_annual_report_1943] and **1944** [src_ymf_sgw_ymca_annual_report_1944]. The **Lakeshore Club** leased on Lake St. Louis in **1941**, the "for years the Association has sought a place in near proximity to the city" passage, the **May to October** season, and the wartime use of the association's outdoor properties "by men of the Forces" are all at [f_5644].
+
+## Review, 2026-12-25
+
+Corrected: the back taxes of $75 were owed on the house used in 1927, not the 1928 house. The flat statement that the Lakeshore Club was a different house is now "no report connects them" (f_5644). f_5642 says MacKinnon ran Kanawana in 1917-1919; the article keeps 1916-1918 and 1920, from the directors' index.

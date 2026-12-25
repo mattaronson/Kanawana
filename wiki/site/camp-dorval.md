@@ -27,7 +27,7 @@ More than two hundred boys used it that year. A weekend cost each of them a doll
 
 ## A spin on the lake
 
-The summer of 1928 began with some bills. The last year's boats and canoes had been "destroyed or stolen," and there were seventy-five dollars in back taxes to pay on the house, as well as seventy-five for the lease. The whole season cost about $500, including dishes and two new rowboats.[^5]
+The summer of 1928 began with some bills. The last year's boats and canoes had been "destroyed or stolen," and there were seventy-five dollars in back taxes to pay on the house they had used in 1927. The boys went back to the big house of 1925 and 1926, and the lease on that was another seventy-five. The whole season cost about $500, including dishes and two new rowboats.[^5]
 
 A boy paid twenty cents a meal and ten cents for the weekend. For that there was running and jumping, football and softball, swimming, boating, hiking, checkers and campfires. Some of the boys, the report noted, "preferred just to rest." On Sundays there were no competitive games, and a short service came after dinner.
 
@@ -76,6 +76,6 @@ The YMCA went on looking. During the war it tried an island in the Rivière des 
 [^8]: "Report on Camp Dorval, Season 1928." <!-- src_camp_dorval_1928 -->
 [^9]: "Report on Camp Dorval, Season 1928." <!-- src_camp_dorval_1928 -->
 [^10]: YMCA of Montreal, annual report for the year ending 31 March 1929. Whether anyone camped at Dorval in 1929 is not known. The surviving records are dated 1926 to 1928. <!-- src_ymf_sgw_ymca_annual_report_1929 src_concordia_12E -->
-[^11]: YMCA of Montreal, annual report for the year ending 31 March 1942. It was not the same house as the one of the 1920s. <!-- f_5644 src_ymf_sgw_ymca_annual_report_1942 -->
+[^11]: YMCA of Montreal, annual report for the year ending 31 March 1942. No report connects the house with the one of the 1920s. <!-- f_5644 src_ymf_sgw_ymca_annual_report_1942 -->
 [^12]: YMCA of Montreal, annual report for the year ending 31 March 1943. <!-- src_ymf_sgw_ymca_annual_report_1943 -->
 [^13]: YMCA of Montreal, annual report for the year ending 31 March 1944. <!-- src_ymf_sgw_ymca_annual_report_1944 -->

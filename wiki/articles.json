@@ -6710,7 +6710,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 1844,
+      "word_count": 1888,
       "notes": "RALPH R1 complete (2026-06-21): 30+ web searches returned zero new facts. Article meets draft criteria (Overview summary, 3 content sections, 3 sources). All remaining open questions require physical Concordia Archives access (P0145/12G). BAnQ newspaper facts (f_1326-f_1339) checked — none mention Camp Perrot. Advanced stub→draft. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- removed duplicate old-style HTML-comment header, moved the '12G sub-series' correction and the Batch 7 research-pass summary into a new Research Notes > Revision History section (this article previously had no Research Notes section). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8793,6 +8793,7 @@
       "open_questions": 6,
       "cross_links": [
         "connections/institutional-lineage/ymca-quebec-history",
+        "connections/related-camps/camp-lighthall",
         "connections/related-camps/quebec-camp-landscape",
         "documents/green-triangle",
         "people/greig-macdiarmid",
@@ -8806,7 +8807,7 @@
         "site/the-kanawana-site"
       ],
       "file_id": null,
-      "word_count": 1679,
+      "word_count": 1686,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header, softened a dated bold-label marker in prose. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -14118,7 +14119,7 @@
         "site/camp-perrot"
       ],
       "file_id": null,
-      "word_count": 1087,
+      "word_count": 1108,
       "notes": "Spawned 2026-09-06 under p_441 from the first read of the 1943 season report. The camp was previously known to this project only as a Concordia sub-series number.",
       "tags": {
         "era": [
@@ -14734,6 +14735,7 @@
         "src_ymf_p0145_news_release_1970_2",
         "src_ymf_sgw_ymca_annual_report_1961",
         "src_ymf_sgw_ymca_annual_report_1964",
+        "src_ymf_sgw_ymca_annual_report_1965",
         "src_ymf_sgw_ymca_annual_report_1968"
       ],
       "open_questions": 4,
@@ -14752,7 +14754,7 @@
         "traditions/wilderness-camp-1973"
       ],
       "file_id": null,
-      "word_count": 1406,
+      "word_count": 1456,
       "tags": [
         "spinout"
       ],
@@ -14995,7 +14997,7 @@
         "site/camp-thunderbird"
       ],
       "file_id": null,
-      "word_count": 1207
+      "word_count": 1224
     },
     {
       "article_id": "the-lookout",
@@ -17143,7 +17145,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 2260,
+      "word_count": 2293,
       "tags": [
         "site"
       ],
@@ -17203,7 +17205,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 2321,
+      "word_count": 2322,
       "tags": [
         "site"
       ],
@@ -17910,11 +17912,11 @@
         "src_ymf_1948_report_of_the_montreal_ymca_camp_perrot_for_boys_and_girls",
         "src_ymf_1950_camp_perrot_annual_report",
         "src_ymf_1953_camp_perrot_annual_report",
-        "src_ymf_1958_camp_perrot_annual_report",
         "src_ymf_sgw_ymca_annual_report_1947",
         "src_ymf_sgw_ymca_annual_report_1948",
         "src_ymf_sgw_ymca_annual_report_1949",
-        "src_ymf_sgw_ymca_annual_report_1951"
+        "src_ymf_sgw_ymca_annual_report_1951",
+        "src_ymf_sgw_ymca_annual_report_1955"
       ],
       "open_questions": 0,
       "cross_links": [
@@ -17930,7 +17932,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 1521,
+      "word_count": 1543,
       "tags": [
         "site"
       ],
@@ -17969,6 +17971,7 @@
         "src_ymf_1946_the_new_ymca_camp_on_isle_perrot_brochure",
         "src_ymf_1947_report_of_the_montreal_ymca_camp_perrot_for_boys_and_girls",
         "src_ymf_1948_camp_perrot_season_report",
+        "src_ymf_1950_camp_perrot_annual_report",
         "src_ymf_1952_camp_perrot_annual_report",
         "src_ymf_1954_camp_perrot_girls_camp",
         "src_ymf_1958_camp_perrot_annual_report",
@@ -17984,7 +17987,7 @@
         "site/camp-perrot-summers"
       ],
       "file_id": null,
-      "word_count": 923,
+      "word_count": 947,
       "tags": [
         "site"
       ],
@@ -18017,13 +18020,19 @@
         "src_cache_1969_camp_perrot_family_centre",
         "src_cache_sgw_ymca_annual_report_1966_67",
         "src_camp_perrot_1959_fresh_look",
+        "src_ymf_1951_camp_perrot_annual_report",
         "src_ymf_1976_05_28_soumission_projet_pas_de_panique",
         "src_ymf_metropolitan_building_committee_1966_10_26",
         "src_ymf_metropolitan_building_committee_1967_11_08",
         "src_ymf_news_release_1966_12_05_2",
+        "src_ymf_news_release_1969_11_28",
+        "src_ymf_p0145_news_release_1969_05_29",
         "src_ymf_p0145_news_release_1969_09_02",
+        "src_ymf_sgw_ymca_annual_report_1960",
         "src_ymf_sgw_ymca_annual_report_1961",
-        "src_ymf_sgw_ymca_annual_report_1963"
+        "src_ymf_sgw_ymca_annual_report_1962",
+        "src_ymf_sgw_ymca_annual_report_1963",
+        "src_ymf_sgw_ymca_annual_report_1982_1983"
       ],
       "open_questions": 0,
       "cross_links": [
@@ -18036,7 +18045,7 @@
         "site/otoreke-later-years"
       ],
       "file_id": null,
-      "word_count": 880,
+      "word_count": 906,
       "tags": [
         "site"
       ],
