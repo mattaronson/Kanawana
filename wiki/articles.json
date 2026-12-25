@@ -4390,7 +4390,7 @@
       "article_id": "stuart-mclean",
       "title": "Stuart McLean",
       "wiki_folder": "people/notable-alumni",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -4433,6 +4433,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "REVIEW"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -4495,26 +4501,46 @@
         "f_1897",
         "f_1898",
         "f_2211",
-        "f_1488"
+        "f_1488",
+        "f_4941",
+        "f_4949",
+        "f_5457"
       ],
       "sources_cited": [
-        "src_mclean_vinyl_cafe_notebooks_2010",
-        "src_dlb_362_canadian_literary_humorists_2011",
+        "src_canadian_encyclopedia_mclean",
+        "src_cbc_mclean_fund_2017",
+        "src_cbc_mclean_obit",
         "src_concordia_thursday_report_1997_03_27",
         "src_concordia_thursday_report_2004_10_07",
-        "src_ia_kanawana_report_1975"
+        "src_dlb_362_canadian_literary_humorists_2011",
+        "src_ia_kanawana_report_1974",
+        "src_ia_kanawana_report_1975",
+        "src_mclean_letter_from_camp",
+        "src_mclean_vinyl_cafe_notebooks_2010",
+        "src_mcmaster_mclean",
+        "src_mcmaster_mclean_fonds",
+        "src_montrealer_mclean",
+        "src_ourkids_mclean",
+        "src_samaritanmag_mclean",
+        "src_wikipedia_stuart_mclean",
+        "src_ymca_john_island_mclean_speech",
+        "src_ymca_mclean_fund",
+        "src_ymca_pip_adam"
       ],
       "open_questions": 4,
       "cross_links": [
-        "coeducation-gender",
-        "directors-index",
-        "pip-alumni-award",
-        "sources-index",
-        "traditions-and-culture",
-        "sean-day"
+        "documents/kanawana-on-the-radio",
+        "history/camperships",
+        "people/a-ross-seaman",
+        "people/derek-walsh",
+        "people/directors-index",
+        "people/notable-alumni/notable-alumni",
+        "people/ross-seaman-fund",
+        "people/sean-day",
+        "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 3431,
+      "word_count": 1572,
       "notes": "E1 REVIEW (2026-02-19): Fixed header source IDs. All 7 checklist items PASS. RALPH R1: 26 new facts, 10 new sources. Pip Award year resolved (2009). Full biography: 1400 words, 13 sources, 9 sections. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header again (had drifted back to raw IDs since the 2026-02-19 fix). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -7223,7 +7249,7 @@
       "article_id": "terry-mosher",
       "title": "Terry Mosher (Aislin)",
       "wiki_folder": "people/notable-alumni",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -7254,6 +7280,12 @@
           "at": "2026-07-09T18:00:00Z",
           "by": "auto",
           "task": "RESEARCH"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 3,
@@ -7289,17 +7321,28 @@
         "f_2229"
       ],
       "sources_cited": [
+        "src_aislin_com",
+        "src_canadapost_mosher",
+        "src_canadian_encyclopedia_mosher",
+        "src_concordia_mosher_2018",
+        "src_mccord_aislin_50",
         "src_montrealer_mosher_2016_kerr",
-        "src_suburban_mosher_2015"
+        "src_oral_aronson",
+        "src_suburban_mosher_2015",
+        "src_wikipedia_mosher",
+        "src_ymca_pip_mosher"
       ],
       "open_questions": 3,
       "cross_links": [
-        "pip-alumni-award",
-        "stuart-mclean",
-        "directors-index"
+        "history/postwar-gap",
+        "people/directors-index",
+        "people/notable-alumni/notable-alumni",
+        "people/notable-alumni/stuart-mclean",
+        "traditions/pip-alumni-award",
+        "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1145,
+      "word_count": 943,
       "tags": {
         "era": [
           "1950s",
@@ -7613,7 +7656,7 @@
       "article_id": "notable-alumni",
       "title": "Notable Alumni of Camp Kanawana",
       "wiki_folder": "people/notable-alumni",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -7650,6 +7693,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "REVIEW"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 3,
@@ -7726,33 +7775,46 @@
         "f_1439"
       ],
       "sources_cited": [
-        "src_ia_kanawana_report_1977",
-        "src_ia_kanawana_report_1979",
-        "src_ymf_1954_camp_perrot_annual_report"
+        "src_clouston_obituary",
+        "src_fagstein_cbc_montreal",
+        "src_flickr_kanawana_plaque_album",
+        "src_harries_obituary",
+        "src_marston_obituary",
+        "src_postmedia_nature_deficit_2026",
+        "src_prabook_buckland",
+        "src_readers_digest_camp_shapes_lives",
+        "src_ymca_pip_mosher",
+        "src_ymca_pip_sharpe",
+        "src_ymca_quebec_pip_macsween_2026"
       ],
       "open_questions": 3,
       "cross_links": [
-        "bruce-netherwood",
-        "carol-skinner",
-        "chris-adam",
-        "dave-twynam",
-        "directors-index",
-        "edgar-smee",
-        "james-orbinski",
-        "john-cleghorn",
-        "pip-alumni-award",
-        "richard-patten",
-        "rl-charlton",
-        "sam-lazarus",
-        "sean-day",
-        "stuart-mclean",
-        "terry-mosher",
-        "traditions-and-culture",
-        "site/camp-perrot",
-        "people/murray-shantz"
+        "connections/institutional-lineage/sgw-concordia-connection",
+        "people/bruce-netherwood",
+        "people/dave-twynam",
+        "people/directors-index",
+        "people/edgar-smee",
+        "people/jared-macsween",
+        "people/notable-alumni/carol-skinner",
+        "people/notable-alumni/chris-adam",
+        "people/notable-alumni/harold-potter",
+        "people/notable-alumni/james-orbinski",
+        "people/notable-alumni/john-cleghorn",
+        "people/notable-alumni/kidd-brothers",
+        "people/notable-alumni/pip-and-james-caddell",
+        "people/notable-alumni/richard-patten",
+        "people/notable-alumni/rob-braide",
+        "people/notable-alumni/stuart-mclean",
+        "people/notable-alumni/terry-mosher",
+        "people/rl-charlton",
+        "people/sam-lazarus",
+        "people/sean-day",
+        "traditions/camp-songs-cheers",
+        "traditions/pip-alumni-award",
+        "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 3150,
+      "word_count": 1151,
       "tags": {
         "era": [
           "1910s",
@@ -8746,7 +8808,7 @@
       "article_id": "harold-potter",
       "title": "Harold H. Potter",
       "wiki_folder": "people/notable-alumni",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -8777,6 +8839,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "REVIEW"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -8792,23 +8860,35 @@
         "f_1447",
         "f_1448",
         "f_1449",
-        "f_1450"
+        "f_1450",
+        "f_5590",
+        "f_5594"
       ],
       "sources_cited": [
+        "src_concordia_potter_fonds",
+        "src_potter_camp_laquemac",
+        "src_warren_reflections",
+        "src_wikipedia_potter",
+        "src_ymf_sgw_ymca_annual_report_1943",
+        "src_ymf_the_green_triangle_1935_07_13",
         "src_ymf_the_green_triangle_1935_08_17",
+        "src_ymf_the_green_triangle_1936_08_01",
+        "src_ymf_the_green_triangle_1936_10_17",
         "src_ymf_the_green_triangle_1937_03_30",
-        "src_ymf_sgw_ymca_annual_report_1943"
+        "src_ymf_the_green_triangle_1939_07_29"
       ],
       "open_questions": 4,
       "cross_links": [
-        "sgw-concordia-connection",
-        "hedley-dimock",
-        "directors-index",
-        "notable-alumni",
-        "ymca-quebec-history"
+        "connections/institutional-lineage/sgw-concordia-connection",
+        "history/interwar-era",
+        "people/a-ross-seaman",
+        "people/hedley-dimock",
+        "people/notable-alumni/kidd-brothers",
+        "people/notable-alumni/notable-alumni",
+        "traditions/music-between-the-wars"
       ],
       "file_id": null,
-      "word_count": 2486,
+      "word_count": 1075,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass (FINAL article of Wave 2) -- removed a duplicate old-style HTML-comment header, softened a dated bold-label marker in prose. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -9359,6 +9439,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "REVIEW"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -9378,11 +9464,13 @@
       ],
       "open_questions": 2,
       "cross_links": [
-        "canoe-trips",
-        "directors-index"
+        "history/centennial-1967",
+        "people/directors-index",
+        "people/notable-alumni/notable-alumni",
+        "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 1678,
+      "word_count": 615,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header. No facts, citations, or open questions dropped; status unchanged (draft). | 2026-08-12 (p_218 VERIFY): removed the \"Possible Family Connection\" section and its obituary source per CLAUDE.md Phase 2 privacy rule -- it published genealogy about private individuals who were minors, on a disputed-confidence inference, and concluded no link to the subject existed. f_1952 preserved in KB, no longer reproduced in prose. See article Research Notes. | 2026-08-14 p_225 research: deep web research resolved three long-standing questions against PRIMARY sources (YMCA of Montreal news release 1970 + annual reports 1977-79 on Internet Archive; Camp Pascobac's own history page; broadcasting-history.ca).",
       "tags": {
         "era": [],
@@ -9716,6 +9804,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -9734,17 +9828,19 @@
         "src_concordia_orbinski",
         "src_wikipedia_orbinski",
         "src_ymca_quebec_pip_orbinski_2024",
-        "src_ymf_pour_votre_information_2000_12",
-        "src_ymf_ka_news_1979_02"
+        "src_ymf_ka_news_1979_02",
+        "src_ymf_pour_votre_information_2000_12"
       ],
       "open_questions": 2,
       "cross_links": [
-        "notable-alumni",
-        "pip-alumni-award",
-        "john-cleghorn"
+        "people/derek-walsh",
+        "people/notable-alumni/john-cleghorn",
+        "people/notable-alumni/notable-alumni",
+        "traditions/motto-and-spelling",
+        "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 984,
+      "word_count": 719,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. Public figure (Nobel Peace Prize acceptance on behalf of MSF, Order of Canada) -- no new research conducted, synthesizes already-cited facts.",
       "tags": {
         "era": [
@@ -9773,6 +9869,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -9785,25 +9887,29 @@
         "f_1069",
         "f_1093",
         "f_1126",
-        "f_1670"
+        "f_1670",
+        "f_5221"
       ],
       "sources_cited": [
+        "src_cache_sgw_ymca_annual_report_1996",
         "src_canadian_encyclopedia_cleghorn",
+        "src_flickr_kanawana_plaque_album",
         "src_oral_aronson",
         "src_wikipedia_john_cleghorn",
         "src_ymca_quebec_pip_skinner",
-        "src_flickr_kanawana_plaque_album",
-        "src_cache_sgw_ymca_annual_report_1996",
         "src_ymf_ka_news_1979_02"
       ],
       "open_questions": 2,
       "cross_links": [
-        "notable-alumni",
-        "pip-alumni-award",
-        "james-orbinski"
+        "history/postwar-gap",
+        "people/notable-alumni/james-orbinski",
+        "people/notable-alumni/notable-alumni",
+        "traditions/canoe-trips",
+        "traditions/pip-alumni-award",
+        "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 1167,
+      "word_count": 654,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. Combines oral history (src_oral_aronson) with documented sources (Wikipedia, Canadian Encyclopedia); no conflict exists between them so no resolution needed. Corrected dangling source_id reference (src_cleghorn_wikipedia -> src_wikipedia_john_cleghorn) in kb/facts.json while preparing this article.",
       "tags": {
         "era": [
@@ -9830,6 +9936,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -9849,17 +9961,25 @@
         "src_cbc_dawson_green_gown",
         "src_dawson_adam_ggmsm",
         "src_dawson_chris_adam",
+        "src_flickr_kanawana_plaque_album",
+        "src_ia_kanawana_report_1979",
+        "src_ia_kanawana_report_1987",
         "src_ka_news_1980",
-        "src_ymca_pip_adam"
+        "src_ymca_pip_adam",
+        "src_ymf_annual_report_1989_202301"
       ],
       "open_questions": 2,
       "cross_links": [
-        "notable-alumni",
-        "pip-alumni-award",
-        "environmental-history"
+        "history/green-camp",
+        "history/kanawana-in-the-1980s",
+        "people/a-ross-seaman",
+        "people/kanawana-committee",
+        "people/notable-alumni/notable-alumni",
+        "traditions/environmental-history",
+        "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 483,
+      "word_count": 768,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. No new research conducted, synthesizes already-cited facts. Corrected dangling source_id reference (src_ymca_quebec_pip_adam_2017 -> src_ymca_pip_adam) in kb/facts.json while preparing this article.",
       "tags": {
         "era": [
@@ -9980,6 +10100,12 @@
           "at": "2026-07-11T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -10001,23 +10127,29 @@
         "f_2069"
       ],
       "sources_cited": [
+        "src_cache_news_release_1965",
+        "src_cache_sgw_ymca_annual_report_1966_67",
         "src_flickr_kanawana_plaque_album",
         "src_ia_ymca_annual_report_1977_78",
         "src_ia_ymca_annual_report_1978_79",
         "src_patten_obituary",
         "src_wikipedia_richard_patten",
         "src_ymca_quebec_pip_skinner",
-        "src_ymf_1965_the_chestnut"
+        "src_ymf_1965_the_chestnut",
+        "src_ymf_news_release_1973_11_28"
       ],
       "open_questions": 3,
       "cross_links": [
-        "notable-alumni",
-        "pip-alumni-award",
-        "dave-twynam",
-        "directors-index"
+        "connections/institutional-lineage/sgw-concordia-connection",
+        "history/postwar-gap",
+        "people/dave-twynam",
+        "people/derek-walsh",
+        "people/directors-index",
+        "people/notable-alumni/notable-alumni",
+        "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 1480,
+      "word_count": 814,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. No new research conducted. Corrected two dangling source_id references (src_patten_wikipedia -> src_wikipedia_richard_patten; src_hpmcgarry_patten_obituary -> src_patten_obituary) in kb/facts.json while preparing this article. | 2026-08-14 p_225 research: deep web research resolved three long-standing questions against PRIMARY sources (YMCA of Montreal news release 1970 + annual reports 1977-79 on Internet Archive; Camp Pascobac's own history page; broadcasting-history.ca).",
       "tags": {
         "era": [
@@ -10052,6 +10184,12 @@
           "at": "2026-09-05T00:00:00Z",
           "by": "auto",
           "task": "RESEARCH"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -10062,24 +10200,27 @@
         "f_1062",
         "f_1072",
         "f_1128",
-        "f_1460"
+        "f_1460",
+        "f_4823",
+        "f_4824"
       ],
       "sources_cited": [
         "src_alscanada_skinner_memorial_2021",
+        "src_flickr_kanawana_plaque_album",
         "src_gazette_skinner_als_2016",
-        "src_ottawa_citizen_skinner_als_2018",
-        "src_skinner_blog_livelovelaugh",
         "src_ymca_pip_skinner",
-        "src_ymca_quebec_pip_macsween_2026",
         "src_ymca_quebec_pip_skinner"
       ],
       "open_questions": 5,
       "cross_links": [
-        "notable-alumni",
-        "pip-alumni-award"
+        "connections/related-camps/points-of-contact",
+        "history/centennial-1994",
+        "people/notable-alumni/notable-alumni",
+        "traditions/motto-and-spelling",
+        "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 1449,
+      "word_count": 707,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. Set to stub (not draft) per CLAUDE.md pipeline requirements -- only 2 genuinely distinct sources exist, below the 3+ threshold for draft.",
       "tags": {
         "era": [
@@ -14505,6 +14646,12 @@
           "at": "2026-09-07T14:02:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -14516,35 +14663,44 @@
         "f_5570",
         "f_5571",
         "f_5572",
-        "f_5573"
+        "f_5573",
+        "f_5589",
+        "f_5593",
+        "f_5599",
+        "f_5747",
+        "f_5751"
       ],
       "sources_cited": [
+        "src_georgian_spirit_1967",
         "src_ia_canadian_camping_1950_06",
         "src_ia_canadian_camping_collection",
-        "src_ia_canadian_camping_1983_summer",
-        "src_ia_canadian_camping_1988_winter",
         "src_kidd_international_legacy",
-        "src_georgian_spirit_1967",
-        "src_ymf_the_green_triangle_1940_07_29",
-        "src_passionate_educators",
+        "src_ymf_sgw_ymca_annual_report_1938",
+        "src_ymf_sgw_ymca_annual_report_1939",
+        "src_ymf_the_green_triangle_1935_06_30",
         "src_ymf_the_green_triangle_1935_08_17",
+        "src_ymf_the_green_triangle_1936_08_01",
+        "src_ymf_the_green_triangle_1936_10_17",
         "src_ymf_the_green_triangle_1937_03_30",
         "src_ymf_the_green_triangle_1940_06_27",
-        "src_ymf_sgw_ymca_annual_report_1939",
-        "src_ymf_sgw_ymca_annual_report_1938"
+        "src_ymf_the_green_triangle_1940_07_29"
       ],
       "open_questions": 5,
       "cross_links": [
-        "directors-index",
-        "traditions-and-culture",
-        "a-ross-seaman",
-        "w-j-holliday",
-        "geoffrey-guiton",
-        "sgw-concordia-connection",
-        "notable-alumni"
+        "connections/institutional-lineage/sgw-concordia-connection",
+        "history/interwar-era",
+        "history/wartime-kanawana",
+        "people/a-ross-seaman",
+        "people/boys-work-secretaries",
+        "people/howie-langille",
+        "people/nelson-mcewen",
+        "people/notable-alumni/notable-alumni",
+        "people/page-family",
+        "people/w-h-spearman",
+        "traditions/circus-and-cuckoo-day"
       ],
       "file_id": null,
-      "word_count": 2843,
+      "word_count": 1339,
       "notes": "Created 2026-09-07. The two Kidds were on Kanawana's staff six years apart and were brothers; the material had accumulated inside traditions-and-culture.md's 1940 circus passage, which does not fit two biographies. Filed under notable-alumni on the hub-and-spoke test: J. Roby Kidd would warrant an article if Kanawana had never existed. One article rather than two, on the cushing-family and page-family precedent, because the Kanawana story is one story.",
       "tags": {
         "era": [

@@ -42,7 +42,7 @@ The names are engraved on a wooden board at camp, one brass strip for each. The 
 | 2008 | [[people/notable-alumni/richard-patten\|Richard Patten]] | Went to YMCA day camps | Ontario cabinet minister |
 | 2009 | [[people/notable-alumni/stuart-mclean\|Stuart McLean]] | Counsellor and assistant director | Writer and host of CBC Radio's *Vinyl Cafe* |
 | 2011 | [[people/bruce-netherwood\|Bruce Netherwood]] | Camp director | Ran camps for a YMCA in Massachusetts |
-| 2012 | [[people/notable-alumni/john-cleghorn\|John Cleghorn]] | Camper | Chairman and chief executive of the Royal Bank |
+| 2012 | [[people/notable-alumni/john-cleghorn\|John Cleghorn]] | Camper and counsellor | Chairman and chief executive of the Royal Bank |
 | 2013 | [[people/sam-lazarus\|Sam Lazarus]] and the Lazarus family | Camper and staff | Volunteer at an orphanage in Ghana |
 | 2014 | Jeniene Phillips-Birks | Alumna | Television journalist and community volunteer |
 | 2015 | [[people/notable-alumni/terry-mosher\|Terry "Aislin" Mosher]] | Camper, 1952 and 1953 | Editorial cartoonist of the Montreal *Gazette* |
@@ -52,7 +52,7 @@ The names are engraved on a wooden board at camp, one brass strip for each. The 
 | 2019 | Amy Ornstein | Staff | Pediatrician and advocate for abused children |
 | 2022 | Karl Cernovitch | Not recorded | Leader in emergency medicine |
 | 2023 | [[people/sean-day\|Sean Day]] | Camper, counsellor and camp director | Stepped down as director that spring |
-| 2024 | [[people/notable-alumni/james-orbinski\|James Orbinski]] | Camper and counsellor | Head of Médecins Sans Frontières; accepted its Nobel Peace Prize in 1999 |
+| 2024 | [[people/notable-alumni/james-orbinski\|James Orbinski]] | Counsellor | Head of Médecins Sans Frontières; accepted its Nobel Peace Prize in 1999 |
 | 2025 | Alexandra Olshefsky | Camper, Ranger and Knight of Kanawana | Public defender and community volunteer |
 | 2026 | [[people/jared-macsween\|Jared MacSween]] | Camper 1982-86, staff 1987-91 | Manager of the YMCA's Cedar Glen Outdoor Centre |
 
