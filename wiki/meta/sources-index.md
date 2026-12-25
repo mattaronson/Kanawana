@@ -118,7 +118,7 @@ Note also that `archives.concordia.ca` is **not** the catalogue — it redirects
 
 | Source | Date | Notes |
 |--------|------|-------|
-| Montreal Gazette — "YMCA Summer Camp Kanawana" | 1897-07-07 | Earliest known newspaper reference. |
+| Montreal Gazette, "Y.M.C.A. Summer Camp" | 1897-07-07 | Earliest known newspaper report of the camp. It does not use the name Kanawana. |
 | Montreal Gazette — "At Camp Kanawana" | 1918-07-11 | 110 members, detailed activities, Woodcraft League visit. |
 | Montreal Gazette — "Youngsters Have Gay Time at Camp" | 1918-07-27 | Additional 1918 coverage. |
 | Montreal Gazette — "YMCA Boys Leave for Kamp Kanawana" | 1913-07-07 | Two detachments, M.F. Furey, Dr. Hamilton. Behind paywall. |

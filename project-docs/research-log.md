@@ -7341,3 +7341,13 @@ still to be supplied, which may carry a signature; and the operator's alumni net
 **Limits:** misses "Kanawana's" and at least one plain hit; often fails with HTTP 502. A failure is not a null.
 **Used:** the 1994 director's job advertisement, George Barker 1942, the astronomer R. M. Motherwell, the 1912 mail contracts, the 1974 orienteering map, Dimock in 1963 and 1969.
 **True nulls:** Kanawanna, Kanawanans. **Failed, not nulls:** Kanawana's, Kanawanaians, Lac Kanawana, Lake Kanawana and the split spellings.
+
+## 2026-12-24 -- Article cleanup trial
+
+Rewrote founding-1894, modern-era and a-ross-seaman for readers and moved their working notes and open questions to `project-docs/article-notes/`. Rule: `project-docs/article-cleanup-rule.md`. Comparison tool: `scripts/wiki/cleanup_compare.py`. Not extended to other articles until the operator has judged the trial.
+
+## Three trial articles restyled and split (2026-12-25)
+
+Operator directions: 200 to 2,500 words, more storytelling, ordinary footnotes, less hedging, long articles split by subject, more pictures. founding-1894, modern-era and a-ross-seaman became nine articles (new: before-1894, first-years-at-lake-kanawana, camperships, kanawana-today, local-advisory-committee, ross-seaman-fund). Nothing was dropped: the longer text of each is in project-docs/article-notes/. The checks now read [^N] footnotes with ids in comments (scripts/verify/article_text.py). Three report pages were fetched from the Internet Archive as pictures: annual report 1894-95 p. 38, Junior Camp Committee report 1900 p. 1, Patton memoir p. 2. The founding article had used a photograph catalogued as c.1915 beside the summer of 1894; it is now in the 1910-1923 article.
+
+The operator doubts the *Gazette* item of 7 July 1897 (f_0441, f_0948, f_1466). The only thing held is a Newspapers.com clipping page; "Kanawana" occurs in the clipping's title, and none of the article's text is held. **Settled the same day:** the Google News Archive has the issue free (p. 3, column 1). The heading is "Y.M.C.A. Summer Camp." and Kanawana is not in the article; the clipper added it. New facts f_6305 to f_6307, KB v12.14, conflict c_081. Newspapers.com itself refused automated reading and was left alone.

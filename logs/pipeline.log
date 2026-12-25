@@ -9528,3 +9528,7 @@ THIS COMPLETES THE FULL OPERATOR-APPROVED PLAN (can-you-systematically-work-iter
 [2026-12-24] p_492: 249 unused facts read, 177 placed or linked, 72 left out; eight facts corrected. KB v12.12.
 
 [2026-12-24] p_463: archive.org full-text route found and used; f_6298 to f_6304 added. KB v12.13.
+
+[2026-12-24] Cleanup trial: founding-1894, modern-era, a-ross-seaman rewritten; notes moved to project-docs/article-notes.
+[2026-12-25T00:00:00Z] WRITE restyle and split of founding-1894, modern-era, a-ross-seaman into nine articles; numbered footnotes; three report-page images added; checks extended (article_text.py)
+[2026-12-25T00:00:00Z] RESEARCH Gazette 7 July 1897 read in full; f_0441, f_0948, f_1466 corrected; f_6305-f_6307 added; KB v12.14

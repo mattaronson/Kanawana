@@ -109,9 +109,15 @@ def build():
                              % (record['article_id'], path))
             return None, None, None, 1
         text = io.open(path, encoding='utf-8').read()
+        # A cleaned article's questions live in its notes file.
+        notes = os.path.join(ROOT, 'project-docs', 'article-notes',
+                             record['article_id'] + '.md')
+        questions = text
+        if not OPEN_QUESTIONS.search(text) and os.path.exists(notes):
+            questions = io.open(notes, encoding='utf-8').read()
         numbering = []
         for field, value in (('word_count', len(text.split())),
-                             ('open_questions', count_open_questions(text, numbering))):
+                             ('open_questions', count_open_questions(questions, numbering))):
             if record.get(field) != value:
                 changes.append('%s %s: %s -> %s'
                                % (record['article_id'], field, record.get(field), value))

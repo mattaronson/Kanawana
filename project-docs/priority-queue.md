@@ -56,7 +56,7 @@ Material already within reach that has not been fetched, extracted or read.
 | 35 | `p_212` | P3 | pending | Pursue Quebec vital-records/genealogy sources (Drouin collection, Ancestry Quebec) to determine whether Rob Braide (broadcaster, b |
 | 36 | `p_266` | P4 | pending | Reclassify src_ebay_valcartier_ymca_postcard |
 | 37 | `p_231` | P0 | pending | THE BIG SEAM |
-| 38 | `p_086` | P1 | blocked | Ingest 1897 Montreal Gazette article via Newspapers |
+| 38 | `p_086` | P1 | completed | Ingest 1897 Montreal Gazette article via Newspapers |
 | 39 | `p_134` | P1 | blocked | Conduct oral history session: operator answers project-docs/oral-history-instrument |
 | 40 | `p_049` | P2 | blocked | Access Concordia Archives P145/12B07 — retrieve song sheets (1925, 1927) and Kanawana song books (1941-1945) for full lyrics extraction |
 | 41 | `p_058` | P2 | blocked | Extract full text from Gazette July 7, 1913 article (newspapers |

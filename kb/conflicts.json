@@ -1258,6 +1258,23 @@
       "status": "open",
       "notes": "The 1978 report describes the opening that year; the 1988 list was drawn up ten years later. The wiki keeps 1978. Not settled.",
       "created_at": "2026-12-24"
+    },
+    {
+      "conflict_id": "c_081",
+      "description": "Lake Saint-Joseph island: already owned by the association in July 1897 (Gazette), or bought in 1898 (McMorris thesis).",
+      "fact_ids": [
+        "f_6307",
+        "f_1942"
+      ],
+      "entity": "Lake Saint-Joseph island",
+      "attribute": "date of purchase",
+      "values": [
+        "owned by July 1897",
+        "bought 1898"
+      ],
+      "status": "open",
+      "notes": "The newspaper may be using 'owned' loosely for leased land. Stated in a footnote of history/founding-1894. Not settled.",
+      "created_at": "2026-12-25"
     }
   ]
 }

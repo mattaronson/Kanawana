@@ -76,11 +76,14 @@ def common_words(texts):
     return w
 
 def wiki_files():
-    for root, _, fs in os.walk(os.path.join(ROOT, 'wiki')):
-        for f in fs:
-            if f.endswith('.md'):
-                p = os.path.join(root, f)
-                yield os.path.relpath(p, ROOT), io.open(p, encoding='utf-8').read()
+    # An article's notes file (project-docs/article-notes) holds what a cleanup
+    # moved out of it, embargoed blocks included, so the same rule applies there.
+    for top in ('wiki', os.path.join('project-docs', 'article-notes')):
+        for root, _, fs in os.walk(os.path.join(ROOT, top)):
+            for f in fs:
+                if f.endswith('.md'):
+                    p = os.path.join(root, f)
+                    yield os.path.relpath(p, ROOT), io.open(p, encoding='utf-8').read()
 
 def blocks(text):
     """(register_id, span_text) for each well-formed embargo block."""

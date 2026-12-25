@@ -486,7 +486,7 @@ the recruitment stream its own data called marginal. [f_5810]
 
 ## Journalism
 
-**1897 Montreal Gazette.** *The Montreal Gazette* published an article about YMCA Summer Camp Kanawana on July 7, 1897 — just three years after founding. This is the earliest known newspaper coverage of the camp.^13
+**1897 Montreal Gazette.** On July 7, 1897, *The Gazette* ran a paragraph headed "Y.M.C.A. Summer Camp" about the association's camp at Sainte-Agathe, "the fourth annual holiday encampment" [f_6305]. It is the earliest newspaper report of the camp found so far. It does not use the name Kanawana, which belongs to the site opened in 1910; a clipping of it on Newspapers.com was given the title "YMCA Summer Camp Kanawana" by whoever saved it.^13
 
 **1913 Montreal Gazette.** On July 7, 1913, *The Gazette* reported two detachments of Montreal YMCA boys leaving for Kamp Kanawana, with programmes adapted for specific ages including instruction in athletics, educational subjects, and Bible study.^11
 
@@ -626,7 +626,7 @@ Kanawana; photograph supplied by the operator.^40*
 10. McMaster University Library, Stuart McLean fonds.
 11. "Kamp Kanawana." *The Montreal Gazette*, July 7, 1913.
 12. McMorris, Grace (2023). "An Experience That Lasts a Lifetime." MA thesis, Concordia University. Figure 3.5 (Ottawa Journal coverage).
-13. Montreal Gazette articles on Camp Kanawana (Newspapers.com collection): Jul 7 1897, Jul 11 1918, Aug 5 1942, Nov 17 1962. URL: https://www.newspapers.com/article/the-gazette-ymca-summer-camp-kanawana/35176458/
+13. Montreal Gazette articles on Camp Kanawana (Newspapers.com collection): Jul 7 1897 (read in full in the Google News Archive, p. 3 [src_gazette_1897]), Jul 11 1918, Aug 5 1942, Nov 17 1962. URL: https://www.newspapers.com/article/the-gazette-ymca-summer-camp-kanawana/35176458/
 14. YMCA Camp Kanawana Flickr account. URL: https://www.flickr.com/photos/kanawana/
 15. Kamp Kanawana YouTube channel. URL: https://www.youtube.com/c/KampKanawana
 16. CBC News (April 2021). "Summer sleepaway camps in jeopardy." URL: https://www.cbc.ca/news/canada/montreal/pandemic-summer-camps-quebec-overnight-1.5995429

@@ -46,7 +46,7 @@
 | `p_212` | P3 | pending | Pursue Quebec vital-records/genealogy sources (Drouin collection, Ancestry Quebec) to determine whether Rob Braide (broa |
 | `p_266` | P4 | pending | Reclassify src_ebay_valcartier_ymca_postcard |
 | `p_231` | P1 | pending | THE BIG SEAM -- NUMBERS CORRECTED 2026-08-25. The Concordia-digitized YMCA of Montreal fonds on Internet Archive holds 1 |
-| `p_086` | P1 | blocked | Ingest 1897 Montreal Gazette article via Newspapers.com — earliest known newspaper reference to Camp Kanawana |
+| `p_086` | P1 | completed | Ingest 1897 Montreal Gazette article via Newspapers.com — earliest known newspaper reference to Camp Kanawana |
 | `p_134` | P1 | blocked | Conduct oral history session: operator answers project-docs/oral-history-instrument.md (any subset). Then extract KB fac |
 | `p_058` | P2 | blocked | Extract full text from Gazette July 7, 1913 article (newspapers.com/newspage/419795762/) — two detachments of YMCA boys, |
 | `p_087` | P2 | blocked | Ingest 1918 Montreal Gazette article — record 110 campers, YMCA London filming |

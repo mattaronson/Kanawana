@@ -98,6 +98,9 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from article_text import classic  # noqa: E402
+
 BASELINE = 23           # the deliberate floor, 2026-09-08; backlog cleared
 #                         (was 136 when this check was written, the same day)
 
@@ -130,7 +133,7 @@ def main() -> int:
             if aid not in registered:
                 continue
             with open(os.path.join(root, name), encoding='utf-8') as fh:
-                text = fh.read()
+                text = classic(fh.read())
             start, end = sources_region(text)
             if start < 0:
                 continue

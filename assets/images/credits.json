@@ -5320,6 +5320,92 @@
       "status": "acquired",
       "priority": 2,
       "notes": "Photographed in hand on a kitchen counter; unrelated household objects are in frame and are not described. The same design ran on t-shirts that year per oral history. Designer unidentified: see p_504."
+    },
+    {
+      "id": "img_annual_report_first_summer_camp_1895",
+      "title": "The first Summer Camp, in the annual report for 1894-95",
+      "date": "1895",
+      "date_precision": "exact",
+      "source": "YMCA of Montreal, annual report for the year ending 30 April 1895, p. 38",
+      "source_ref": "Internet Archive item sgw-ymca-annual-report-1894-1895, leaf n39",
+      "source_url": "https://archive.org/details/sgw-ymca-annual-report-1894-1895",
+      "rights": "Document created before 1949 -- public domain in Canada. Credit the YMCA of Montreal fonds, digitized by Concordia University Records Management and Archives.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "founding-1894"
+      ],
+      "target_filename": "1895-annual-report-first-summer-camp.jpg",
+      "filename": "1895-annual-report-first-summer-camp.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "article-restyle-2026-12-25"
+    },
+    {
+      "id": "img_junior_camp_committee_report_1900",
+      "title": "Report of Junior Camp Committee, 1900, first page",
+      "date": "1900-11-30",
+      "date_precision": "exact",
+      "source": "Report of the Junior Camp Committee, 30 November 1900",
+      "source_ref": "Internet Archive item 1900-11-30-report-of-the-junior-camp-committee, leaf n0",
+      "source_url": "https://archive.org/details/1900-11-30-report-of-the-junior-camp-committee",
+      "rights": "Document created before 1949 -- public domain in Canada. Credit the YMCA of Montreal fonds, digitized by Concordia University Records Management and Archives.",
+      "linked_facts": [
+        "f_2322"
+      ],
+      "suggested_articles": [
+        "founding-1894"
+      ],
+      "target_filename": "1900-junior-camp-committee-report.jpg",
+      "filename": "1900-junior-camp-committee-report.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "article-restyle-2026-12-25"
+    },
+    {
+      "id": "img_patton_memoir_jones_island_1919",
+      "title": "T. Duncan Patton's memoir, page 2: Jones' Island and the search for a camp",
+      "date": "1919-08",
+      "date_precision": "exact",
+      "source": "T. Duncan Patton, Brief Autobiographical Sketch of Association Career, August 1919, p. 2",
+      "source_ref": "Internet Archive item 1919-08-brief-autobiographical-sketch-of-association-career, leaf n1",
+      "source_url": "https://archive.org/details/1919-08-brief-autobiographical-sketch-of-association-career",
+      "rights": "Document created before 1949 -- public domain in Canada. Credit the YMCA of Montreal fonds, digitized by Concordia University Records Management and Archives.",
+      "linked_facts": [
+        "f_2075"
+      ],
+      "suggested_articles": [
+        "before-1894",
+        "t-duncan-patton"
+      ],
+      "target_filename": "1919-patton-memoir-jones-island.jpg",
+      "filename": "1919-patton-memoir-jones-island.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "article-restyle-2026-12-25"
+    },
+    {
+      "id": "img_gazette_ymca_summer_camp_1897",
+      "title": "\"Y.M.C.A. Summer Camp,\" Montreal Gazette, 7 July 1897",
+      "date": "1897-07-07",
+      "date_precision": "exact",
+      "source": "The Gazette (Montreal), 7 July 1897, p. 3",
+      "source_ref": "Google News Archive",
+      "source_url": "https://news.google.com/newspapers?nid=Fr8DH2VBP9sC&dat=18970707&printsec=frontpage&hl=en",
+      "rights": "Published 1897 -- public domain in Canada.",
+      "linked_facts": [
+        "f_6305",
+        "f_6306",
+        "f_6307"
+      ],
+      "suggested_articles": [
+        "founding-1894",
+        "kanawana-in-media"
+      ],
+      "target_filename": "1897-gazette-ymca-summer-camp.png",
+      "filename": "1897-gazette-ymca-summer-camp.png",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "article-restyle-2026-12-25"
     }
   ],
   "moving_images": [
