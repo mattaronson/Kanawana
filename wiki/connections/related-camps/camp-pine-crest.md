@@ -15,9 +15,9 @@ Pine Crest grew out of the Broadview Boys' Institute in Toronto, which had been 
 
 There may be a second line in the family tree. The central Toronto YMCA had a boys' camp called Couchiching, near Orillia, and its director was the young [[connections/institutional-lineage/taylor-statten|Taylor Statten]]. Statten's daughter Adele Ebbs was asked in 1986 what had become of it. "That Camp Couchiching just stopped," she said, "and as far as I know it went up to Torrance and became Pine Crest."[^3]
 
-The first long-serving leader we know by name is Everett Cameron, whom everybody called Cammy. He had taken up camping as a YMCA secretary in the First World War, and spent about fourteen years at Pine Crest, first running the programme and then the camp, before he went home to the West in 1938.[^4]
+The first long-serving leader we know by name is Everett Cameron, whom everybody called Cammy. He had taken up camping as a YMCA secretary in the First World War, and spent about fourteen years at Pine Crest, first running the programme and then the camp, before he moved back to the West in 1938.[^4]
 
-C. R. Blackstock, known as Blackie, directed it in the late 1930s too, and was remembered as "inspired and creative."[^5] He left to open his own camp, Mazinaw, in 1940. He thought children needed less teaching about nature than adults supposed:
+C. R. Blackstock, known as Blackie, directed it in the late 1930s too, and was remembered as "inspired and creative."[^5] He opened his own camp, Mazinaw, in 1940. He thought children needed less teaching about nature than adults supposed:
 
 > "Conservation isn't something that needs to be taught; you expose people to the situation, and they're sharp enough to see."
 

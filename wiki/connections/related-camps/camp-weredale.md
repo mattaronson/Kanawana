@@ -7,7 +7,7 @@
 
 Camp Weredale is a summer camp on Lac l'Achigan, in Saint-Hippolyte, about fifty-five miles north of Montreal. It opened in 1934 for the boys of Weredale House, a home for boys in Westmount, and it still runs today for boys and girls of six to seventeen.[^1]
 
-It was never a YMCA camp, but for a few years it nearly became Kanawana's other half. In 1979 the Weredale Foundation signed a lease with the Montreal YMCA, and the two worked together into the early 1980s.
+It was never a YMCA camp, but for a few years the YMCA had plans to make it Kanawana's other half. In 1979 the Weredale Foundation signed a lease with the Montreal YMCA, and the two worked together into the early 1980s.
 
 ## The Boys' Home
 
@@ -37,9 +37,9 @@ In December 1970 Radio Sir George, the student station, took on Christmas. There
 
 Boys from Weredale House also came to Kanawana. The camp's director reported in 1975 that "Kanawana accepted children from an orphanage, Weredale House," along with about twenty-five other children whose stay the camp sponsored.[^10]
 
-In 1977 Weredale House joined with Summerhill Homes, the Girls' Cottage School and Allencroft to form Youth Horizons, which later became part of the Batshaw centres.[^11] The camp on Lac l'Achigan was left without the home it had been built for. The YMCA had reports drawn up on Kanawana, [[site/camp-otoreke|Camp Otoreke]] and Camp Weredale side by side, and by about 1980 there was a plan to run Kanawana and Weredale as one operation on two sites.[^12]
+In 1977 Weredale House joined with Summerhill Homes, the Girls' Cottage School and Allencroft to form Youth Horizons, which later became part of the Batshaw centres.[^11] The camp on Lac l'Achigan was left without the home it had been built for. That same year the YMCA had a proposal to run Kanawana and Weredale as one operation on two sites. In 1980 there were more plans, and a set of reports on Kanawana, [[site/camp-otoreke|Camp Otoreke]] and Camp Weredale side by side.[^12]
 
-It went further than a plan. The lease between the Weredale Foundation and the Montreal YMCA was signed in 1979. The files that follow it include a proposal for a day camp in 1980, the rental of a cottage for YMCA staff in 1981, and the papers of a "Comité Weredale" that was meeting until 1982.[^13]
+It went further than a plan. The lease between the Weredale Foundation and the Montreal YMCA was signed in 1979. The files that follow it include a proposal for a day camp in 1980, the rental of a cottage for YMCA staff in 1981, and the papers of a "Comité Weredale" from 1981 and 1982.[^13]
 
 The YMCA had a particular use for the place. "Camp Weredale, on Lake l'Achigan, has a specific purpose," it wrote in 1979: "to be a French camp also able to receive English-speaking campers."[^14] That was a new part for a camp built by Westmount Rotarians, and it belongs to the larger story of [[traditions/french-language-camping|French-language camping]] at the YMCA.
 
@@ -64,7 +64,7 @@ The Weredale Foundation runs the camp for boys and girls. Four groups of about e
 
 [^1]: Weredale Foundation, Camp Weredale, weredalecamp.com; Batshaw Centres History, "The History of Camp Weredale."
 [^2]: *Dictionary of Canadian Biography*, "Charles Alexander."
-[^3]: Batshaw Centres History, "The History of Camp Weredale," batshawcentreshistory.ca. In the 1920s the boys also went to a camp they shared at Sainte-Marguerite.
+[^3]: Batshaw Centres History, "The History of Camp Weredale," batshawcentreshistory.ca. In the 1920s the boys also went to a camp they shared at Sainte-Marguerite. A camp directory of 1975 gives the founding year of Camp Weredale as 1933.
 [^4]: YMCA of Montreal, annual report for the year ending 30 April 1922. It does not say whether the YMCA sent boys there, or staff. <!-- f_5174 src_ymf_sgw_ymca_annual_report_1921_1922 -->
 [^5]: Agnes Knox Mutchler, "Quebec Camps," *Canadian Camping*, vol. 1, no. 3, June 1949. <!-- f_5202 src_ia_canadian_camping_collection -->
 [^6]: YMCA of Montreal, news release, 1964. <!-- f_5202 src_ymf_news_release_1964_7 -->
@@ -73,7 +73,7 @@ The Weredale Foundation runs the camp for boys and girls. Four groups of about e
 [^9]: *The Paper*, Sir George Williams University, 7 December 1970. <!-- src_sgw_the_paper_1970_12_07 -->
 [^10]: *Kamp Kanawana Director's Report*, 1975. <!-- src_ia_kanawana_report_1975 -->
 [^11]: Batshaw Centres History, timeline. <!-- src_batshaw_timeline_page -->
-[^12]: YMCA of Montreal fonds, Concordia University Archives, sub-series 12A, camp planning documents, 1977 to 1983.
+[^12]: YMCA of Montreal fonds, Concordia University Archives, sub-series 12A, camp planning documents, 1977 to 1983. <!-- f_0804 f_2238 src_concordia_ymca_fonds_12a src_concordia_fonds -->
 [^13]: YMCA of Montreal fonds, Concordia University Archives, sub-series 12F, Camp Weredale. <!-- src_concordia_atom_12F -->
 [^14]: YMCA of Montreal, "The Montreal Fact '75-'79," a review of its language policy. <!-- f_5436 src_ymf_1979_the_montreal_fact_75_79 -->
 [^15]: *Kamp Kanawana Director's Report*, 1979. <!-- src_ia_kanawana_report_1979 -->

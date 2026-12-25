@@ -276,3 +276,10 @@ camp. Per the privacy rule, nothing was pursued about Denise Lamer beyond the ca
  (5) The Camp Amy Molson question is NOT reopened; the article still routes it to camp-oolahwan.md.
  The three Critical/Important open questions are unchanged and none of them is a verification failure --
  they need an archive or a document that has not been found, which does not block R3-verified. -->
+
+## Review, 2026-12-25
+
+- "An earlier director was Margaret Seaman" removed as unsupported: Mutchler directed from 1948 to at least 1961, and the June 1967 profile gives no dates for Seaman. Now "at some time before 1967".
+- 1939: the paper says the staff "drove" over; it does not say they were invited. The "later still" for Steve Gannon's car was an inference and is out.
+- Added the McCord Stewart Museum's line about Camp Amy Molson, with the camp's own contrary founding story in the footnote (conflict c_018, still open).
+- The McCord description (1921, 300 a year, 12,000 in all) is not cached. Checked against f_1859 only.

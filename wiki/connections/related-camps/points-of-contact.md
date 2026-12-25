@@ -30,9 +30,9 @@ By 1977 the two camps were working together. Kanawana's Counsellors in Training 
 
 ## People who carried things along
 
-[[people/t-duncan-patton|T. Duncan Patton]] was the first to go from one YMCA camp to another. Patton led Montreal's first boys' camp in 1891, helped to plan the one that became Kanawana, and then moved to Winnipeg in 1894, where the YMCA was starting to camp on the Lake of the Woods.[^10]
+[[people/t-duncan-patton|T. Duncan Patton]] was an early one. Patton led Montreal's first boys' camp in 1891, helped to plan the one that became Kanawana, and then moved to Winnipeg in 1894, where the YMCA was starting to camp on the Lake of the Woods.[^10]
 
-[[people/nelson-mcewen|Nelson McEwen]] came the other way. McEwen directed Winnipeg's Camp Stephens from 1924 to 1927, and then came to Montreal to take charge of boys' work, Kanawana included.[^11]
+[[people/nelson-mcewen|Nelson McEwen]] came the other way. McEwen directed Winnipeg's Camp Stephens from 1924 to 1927, and then came to Montreal as Boys' Work Secretary. McEwen was director of Kanawana in 1930 and 1931.[^11]
 
 The chain did not stop there. In Saint John after the war, McEwen recruited [[people/ross-bannerman|Ross Bannerman]], who directed Camp Pascobac in New Brunswick in 1951 and Camp Stephens in 1956. In 1969 Bannerman wrote a report on Kanawana, and the next year became head of the whole Montreal YMCA.[^12]
 
@@ -42,11 +42,11 @@ Smaller things travelled too. In July 1940 *The Green Triangle* announced a new 
 
 ## A manual, and a seminar
 
-In 1953 Stan Symington, who looked after boys' work for the YMCAs of Canada, toured the eastern camps and wrote about them for *Canadian Camping*. Down east, Symington was told that theirs were the "best dum camps" in the country. In Montreal the stop was to see [[people/roy-locke|Roy Locke]], who was about to take over Kanawana.[^15]
+In 1953 Stan Symington, who looked after boys' work for the YMCAs of Canada, toured the eastern camps and wrote about them for *Canadian Camping*. Down east, Symington was told that theirs were the "best dum camps" in the country. In Montreal Symington called on [[people/roy-locke|Roy Locke]], who ran Kanawana, had charge of boys' work for the whole city, and was now planning for [[site/camp-perrot|Camp Perrot]] as well.[^15]
 
 Locke was working on something "of interest to all camp people in Canada." YMCA camps were always changing directors, and each new one had to start from nothing. Locke's answer was a loose-leaf manual that set down how everything was done, from programs to equipment, for whoever came next.
 
-[[people/a-ross-seaman|A. Ross Seaman]], who followed, was in demand as a teacher. In November 1967 Seaman was the resource person at the first seminar for camp directors of the Atlantic provinces, in Moncton. Eighteen men and women came, from as far as Corner Brook, through the first snowstorm of the winter.[^16]
+[[people/a-ross-seaman|A. Ross Seaman]], who directed Kanawana through most of the 1960s, was in demand as a teacher. In November 1967 Seaman was the resource person at the first seminar for camp directors of the Atlantic provinces, in Moncton. Eighteen men and women came, from as far as Corner Brook, through the first snowstorm of the winter.[^16]
 
 ## Ashes from Big Cove
 
@@ -54,7 +54,7 @@ In 1989 YMCA camping in Canada turned a hundred, counting from the first camp at
 
 The birthday was planned as one big campfire in many places. Ashes were gathered from a fire at Big Cove and sent to all the YMCA's residential camps. There were 29 of them, Kanawana included. Each was to keep a fire going for 29 hours, one hour for every camp, and the campers would compare "our songs, legends, customs and lifestyles." Then ashes from all the fires were to be buried that October in a time capsule at Geneva Park in Ontario, with the signatures of everyone who had taken part.[^17]
 
-No account of Kanawana's own night by the fire has turned up. Perhaps somebody who was there remembers it.
+No account of Kanawana's own night by the fire has turned up.
 
 ## Where did the Lumbermen and Voyageurs come from?
 
@@ -85,7 +85,7 @@ Pine Crest has published a book about its first hundred years. Its title is *Lum
 
 [^1]: Kamp Kanawana brochure, 1922, which says they had been going for about ten years.
 [^2]: *The Green Triangle*, 13 August 1932.
-[^3]: *The Green Triangle*, 27 July 1935. Spelling has been tidied.
+[^3]: *The Green Triangle*, 27 July 1935. Spelling has been tidied. This issue says that the cup came back to Kanawana "after a five years' absence," which does not fit with the paper's story of 1932.
 [^4]: *The Green Triangle*, 17 August 1935.
 [^5]: Profile of A. Ross Seaman, *Canadian Camping*, 1967. The dates are not given. <!-- src_ia_canadian_camping_collection -->
 [^6]: YMCA of Montreal, annual report for the year ending 31 March 1928; "Life-Saving Tests," newspaper clipping, 1928. The examiner was A. W. Ross of the Royal Life Saving Society.
@@ -93,11 +93,11 @@ Pine Crest has published a book about its first hundred years. Its title is *Lum
 [^8]: Intermediate Section Log, 17 July 1946, in Grace McMorris, *An Experience That Lasts a Lifetime*, MA thesis, Concordia University, 2023.
 [^9]: *Kamp Kanawana Director's Report 1977*. Christmas Day was one of the camp's special days in the summer.
 [^10]: T. Duncan Patton, "Brief Autobiographical Sketch of Association Career," August 1919. <!-- f_2291 f_2295 -->
-[^11]: Camp Stephens Alumni blog, which has McEwen directing Kanawana until 1947. The camp's own season records name McEwen as director only in 1930 and 1931. <!-- f_1382 src_campstephens_alumni_blog -->
+[^11]: Camp Stephens Alumni blog, which has McEwen directing Kanawana until 1947. The camp's own season records name McEwen as director only in 1930 and 1931. <!-- f_1382 f_1387 src_campstephens_alumni_blog -->
 [^12]: Camp Stephens Alumni blog; YMCA of Montreal news release, 27 November 1970. <!-- f_1384 src_campstephens_alumni_blog -->
-[^13]: Kamp Kanawana brochure, 1922; Anne Vail, profile of F. M. Van Wagner, *Canadian Camping*, 1954. <!-- src_ia_canadian_camping_collection -->
+[^13]: Kamp Kanawana brochure, 1922; Anne Vail, profile of F. M. Van Wagner, *Canadian Camping*, February 1954. A later history of the outdoors in Quebec dates Camp Nominingue to 1911. <!-- f_4939 src_ia_canadian_camping_collection -->
 [^14]: *The Green Triangle*, 21 July 1940.
-[^15]: Stan Symington, *Canadian Camping*, December 1953. The camps visited were Naskapie, Pascobac, Wapomeo, Barachois, Magaguadavic, Y's Acres, Sherbrooke, Holland Cove and Big Cove. <!-- src_ia_canadian_camping_collection -->
+[^15]: Stan Symington, *Canadian Camping*, December 1953. The camps visited were Naskapie, Pascobac, Wapomeo, Barachois, Magaguadavic, Y's Acres, Sherbrooke, Holland Cove and Big Cove. Symington wrote that Locke "takes over" Kanawana, but Locke had been running it since 1947. <!-- src_ia_canadian_camping_collection -->
 [^16]: Tom Creighton, *Canadian Camping*, Winter 1968. <!-- f_3288 src_ia_canadian_camping_collection -->
 [^17]: YMCA of Montreal, annual report, 1989, written before the fires were lit. <!-- f_1864 src_ia_ymca_annual_1989_fr -->
 [^18]: YMCA of Greater Toronto, "Celebrating Tradition with the Pine Crest Games." <!-- f_4758 src_ymcagta_pinecrest_games -->

@@ -228,3 +228,10 @@ The name "Oolahwan" may derive from the Lakota word *olówaŋ* meaning "song" or
 
 <!-- RALPH process log (informal, not reader-facing). -->
 <!-- R2 RALPH loop completed 2026-06-13. 33 queries across web search, geographic databases, blog posts, social media. Key discoveries: (1) Closure attributed to "rising costs and changing times" per alumna blog; (2) property 345 acres sold for $1.47M; (3) 1915 vs 1917 founding date discrepancy; (4) Summer Space successor ages 10-13, discontinued 2020; (5) CBC radio segment; (6) original 1917 building still standing as sugar shack; (7) geographic coordinates confirmed; (8) possible Lakota "olowan" (song) etymology. Online sources near exhaustion; Mary Edgar 109-page paper and CBC audio segment are remaining extraction targets. -->
+
+## Review, 2026-12-25
+
+- Cut the paragraph on the origin of the name. The Lakota suggestion was this project's own guess and had no source.
+- May Brown "came to Montreal in 1945" is now "went back to Montreal in 1945", as Brown tells it; the association Brown led is now named.
+- Link label for the "Indian Lore" article now matches its title.
+- Not cached, checked against the KB only: the closing, the sale price, Summer Space, the 2017 reunion, "Land of the Silver Birch".

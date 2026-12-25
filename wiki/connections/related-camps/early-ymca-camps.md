@@ -32,7 +32,7 @@ It closed for one summer in the First World War. Fifty-four of the older campers
 ![A page of T. Duncan Patton's memoir](../../../assets/images/documents/1919-patton-memoir-jones-island.jpg)
 *A page of Patton's memoir, typed in 1919, on Jones' Island and the search for a camp near Sainte-Agathe. YMCA of Montreal fonds, Concordia University.*
 
-A generation later [[people/nelson-mcewen|Nelson McEwen]] made the trip the other way. McEwen directed Camp Stephens from 1924 to 1927, came to Montreal as Boys' Work Secretary, and directed Kanawana for about twenty years, until 1947.[^11]
+A generation later [[people/nelson-mcewen|Nelson McEwen]] made the trip the other way. McEwen directed Camp Stephens from 1924 to 1927, came to Montreal as Boys' Work Secretary, and was director of Kanawana in 1930 and 1931.[^11]
 
 ## Ottawa's claim
 
@@ -46,7 +46,7 @@ A better date for Ottawa is 1893, one year before Kanawana. Charles Plewman, who
 
 A. L. Cochrane began taking boys on camping trips in 1900 and went on to direct Camp Temagami for fifty seasons.[^18] Cochrane's camp of 1900, on Lake Muskoka, was "generally recorded as the first private camp in Canada."[^19]
 
-Fannie L. Case took her students from Rochester camping in Algonquin Park in 1905. The camp that grew out of those trips, Northway Lodge, was called "the first girls' camp in Canada" when Case died in 1955.[^20] The same has been said of [[connections/related-camps/camp-oolahwan|Camp Oolahwan]], founded by Mary S. Edgar in 1917.
+Fannie L. Case took her students from Rochester camping in Algonquin Park in 1905. The camp that grew out of those trips, Northway Lodge, was called "the first girls' camp in Canada" when Case died in 1955.[^20] The same has been said of [[connections/related-camps/camp-oolahwan|Camp Oolahwan]], which opened in Quebec in 1917 with Mary S. Edgar as its director.
 
 ## Related Articles
 
@@ -70,7 +70,7 @@ Fannie L. Case took her students from Rochester camping in Algonquin Park in 190
 [^8]: T. Duncan Patton, "Brief Autobiographical Sketch of Association Career," August 1919, Internet Archive. <!-- f_2291 f_2295 src_ia_autobiographical_sketch_1919 -->
 [^9]: Patton, "Brief Autobiographical Sketch," 1919. <!-- f_4666 src_ia_autobiographical_sketch_1919 -->
 [^10]: Lake of the Woods Museum newsletter, Summer 2016. <!-- f_4839 src_muse_kenora_camp_stephens_125 -->
-[^11]: Camp Stephens Alumni blog. <!-- f_1382 src_campstephens_alumni_blog -->
+[^11]: Camp Stephens Alumni blog, which has McEwen directing Kanawana until 1947. Kanawana's own season records name McEwen as director only in 1930 and 1931. <!-- f_1382 f_1387 src_campstephens_alumni_blog -->
 [^12]: "A Survey of Junior Camping in Ontario," Toronto Nursery Education Association, February 1955, printed in *Canadian Camping*. <!-- f_2674 src_ia_canadian_camping_collection -->
 [^13]: Arnold Fraser, "Personality: A. 'Ace' Milks," *Canadian Camping*, June 1954. <!-- f_2662 f_4755 src_ia_canadian_camping_1954_06 -->
 [^14]: Dudley's first camp was the next year, at Orange Lake, New Jersey. It became Camp Dudley. <!-- f_4753 f_4754 -->

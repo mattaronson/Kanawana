@@ -17,8 +17,6 @@ In the early years the girls came for short stays. Edgar remembered in 1971 that
 
 The YWCA believed that young women needed self-confidence and the ability to "laugh and have fun." The girls played sports, learned about nature and sang around the campfire. "Land of the Silver Birch" was one of the songs.[^6]
 
-Nobody has settled where the name came from. One suggestion is the Lakota word *olówaŋ*, meaning "song," but Lakota was never spoken in the Laurentians.
-
 ## The summer of 1928
 
 Two newspaper clippings, saved in the photograph album of the camp's sports manager, show Oolahwan at its busiest. That July had "beaten all records for attendance, accommodation having been taxed to the utmost by applications from hundreds of city girls."[^7]
@@ -46,7 +44,7 @@ Ross knew Kanawana too. In 1927 Ross had held two examinations there, and the bo
 
 Kanawana was a boys' camp until 1968, so a visit from Oolahwan was an occasion. Kanawana played host now and then in the 1940s.[^9]
 
-One is remembered for a welcome that makes hard reading now. On 17 July 1946 a few boys of the Intermediate Section "played the part of the Indians," their skin covered with cocoa powder, and met the Oolahwan girls at the gate.[^10] Oolahwan had its own version of the same game. A photograph from the 1970s shows girls there in "Indian" costumes.[^11] [[connections/institutional-lineage/indian-lore-programming|"Indian" Programs at Camp]] looks at where these customs came from.
+One is remembered for a welcome that makes hard reading now. On 17 July 1946 a few boys of the Intermediate Section "played the part of the Indians," their skin covered with cocoa powder, and met the Oolahwan girls at the gate.[^10] Oolahwan had its own version of the same game. A photograph from the 1970s shows girls there in "Indian" costumes.[^11] [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" at Canadian Camps]] looks at where these customs came from.
 
 ![The Kanawana gate](../../../assets/images/historical/concordia-1940-1960-frontgate.jpg)
 *The Kanawana gate, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
@@ -57,9 +55,9 @@ In 1977 the contact was of another kind. Kanawana's thirteen C.I.T.s spent eight
 
 ## The women who ran it
 
-Ferna Halliday, a graduate of Queen's University, was the Montreal YWCA's secretary from 1918 to 1921 and looked after the girls at Oolahwan.[^13] It was Halliday's first real taste of camp, and it "whetted her appetite for camping."[^14] In 1922 Halliday and Jamieson opened [[connections/related-camps/camp-ouareau|Camp Ouareau]], which is still going. [[connections/related-camps/camp-ouareau|Ouareau]]'s later director, Dorothy Percival, learned the work at Oolahwan too, running it for the YWCA for about two years from 1922.[^15]
+Ferna Halliday, a graduate of Queen's University, was the Montreal YWCA's secretary from 1918 to 1921 and looked after the girls at Oolahwan.[^13] It was Halliday's first real taste of camp, and it "whetted her appetite for camping."[^14] In 1922 Halliday and Jamieson opened [[connections/related-camps/camp-ouareau|Camp Ouareau]], which is still going. Ouareau's later director, Dorothy Percival, learned the work at Oolahwan too, running it for the YWCA for about two years from 1922.[^15]
 
-May Brown came to Montreal in 1945 to study at McGill, and worked at Oolahwan as program director and then as director. In the spring of 1947 the YWCA sent her to Ottawa, to one of the first meetings about a national camping association. There she met Mary Edgar for the first time.[^16] Brown was later its president.[^17]
+May Brown went back to Montreal in 1945 to study at McGill, and worked at Oolahwan as program director and then as director. In the spring of 1947 the YWCA sent her to Ottawa, to one of the first meetings about a national association for camps. There she met Mary Edgar for the first time.[^16] Brown later became president of the Canadian Camping Association.[^17]
 
 Marjorie Booth, from Toronto by way of the YWCA in Saint John, had her first summer as director in 1977, the camp's sixtieth. About six campers in ten were French-speaking by then, she recalled, and announcements were made in both languages.[^18] In late 1979 she left to become the first executive director of the Canadian Camping Association.[^19]
 

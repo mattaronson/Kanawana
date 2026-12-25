@@ -145,3 +145,11 @@ The camps also shared overlapping communities of Montreal youth workers. Frank E
 ##### Revision History
 
 - **2026-07-10** — Major correction: this article previously described the Kanawana-Weredale two-site plan as simply "proposed" and then "ultimately abandoned." A direct fetch of Concordia's static finding-aid page for sub-series 12F showed this understated what happened: Box HA1894 documents an actual signed 1979 lease agreement between the Weredale Foundation and the Montreal YMCA, plus continuing joint files through 1981-1982. The Overview and "Relationship to Camp Kanawana" sections were rewritten to reflect this. Youth Horizons' 1977 formation date was independently re-confirmed the same pass (resolving Open Question 2a, below).
+
+## Review, 2026-12-25
+
+- The two-site proposal was dated "by about 1980". The finding aid dates the proposal 1977 (f_0804, f_2238), with further plans and the three-camp situation reports in 1980. Order corrected.
+- "A 'Comité Weredale' that was meeting until 1982" is now "the papers of" one, 1981 and 1982, which is all the file list shows.
+- Footnote added on 1933 (directory of January 1975) against 1934 (the camp's own history). 1934 kept.
+- The 1977 director's report describes a two-site plan entirely on Kanawana's own land (f_2443). How that relates to the Kanawana and Weredale proposal of the same year is not known.
+- Not cached: the Batshaw pages, the Dictionary of Canadian Biography entry, the finding aid for 12F.

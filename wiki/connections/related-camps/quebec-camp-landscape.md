@@ -1,6 +1,6 @@
 # Kanawana's Neighbours: The Camps of Quebec
 
-*Status: draft | Sources: 22*
+*Status: draft | Sources: 23*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -55,11 +55,11 @@ Kanawana was for boys until 1968, but girls were camping nearby long before that
 
 [[connections/related-camps/camp-oolahwan|Camp Oolahwan]], the YWCA's camp at Sainte-Marguerite, opened in 1917. Its campers visited Kanawana in the 1940s.[^7] Ferna Halliday, who looked after the girls there, went on to found [[connections/related-camps/camp-ouareau|Camp Ouareau]] with Mabel Jamieson in 1922. It is one of the two oldest girls' camps still running in Canada.[^8]
 
-[[connections/related-camps/camp-lighthall|Camp Lighthall]] was the nearest of all. The Junior League of Montreal ran it for girls from the city's poorer districts, and for years it was simply "the Junior League Camp." It turns up again and again in the Kanawana newspaper of the 1930s.
+[[connections/related-camps/camp-lighthall|Camp Lighthall]] was close enough to walk to. The Junior League of Montreal ran it for girls from the city's poorer districts, and for years it was simply "the Junior League Camp." It turns up again and again in the Kanawana newspaper of the 1930s.
 
 In 1926 Father Adélard Desrosiers opened the Colonie de vacances Sainte-Jeanne-d'Arc at Contrecoeur, for French-speaking girls. Families paid what they could.[^9]
 
-Camp Hiawatha at Sainte-Agathe, founded in 1932, was taking boys and girls together by 1975. It had places for 85 of each, starting at age five, and offered them golf, ice hockey and riding.[^10]
+Camp Hiawatha at Sainte-Agathe, founded in 1932, was taking boys and girls together by 1975. It had places for 85 of each, starting at age five, and offered them golf, tennis and ice hockey.[^10]
 
 ## Jewish camps
 
@@ -75,17 +75,17 @@ Camp Macaulay was farther off, on the Ottawa River near Hawkesbury. It belonged 
 
 ## Camps with a cause
 
-[[connections/related-camps/camp-weredale|Camp Weredale]], on Lac l'Achigan, opened in 1934 for boys from Weredale House, a home for boys in Westmount. In 1979 its foundation signed a lease with the Montreal YMCA, and the two worked together until 1982.
+[[connections/related-camps/camp-weredale|Camp Weredale]], on Lac l'Achigan, opened in 1934 for boys from Weredale House, a home for boys in Westmount. In 1979 its foundation signed a lease with the Montreal YMCA, and the two worked together into the early 1980s.[^18]
 
-[[people/tony-shorgan|Tony Shorgan]], who brought the French-speaking camp directors of Quebec together in the 1950s, directed the Crippled Children's camp, founded in 1938.[^18] The Old Brewery Mission, which cared for Montreal's homeless, had its camp at Wentworth-Nord, about 20 kilometres west of Kanawana.[^19]
+[[people/tony-shorgan|Tony Shorgan]], who brought the French-speaking camp directors of Quebec together in the 1950s, directed the Crippled Children's camp, founded in 1938.[^19] The Old Brewery Mission, which cared for Montreal's homeless, had its camp at Wentworth-Nord, about 20 kilometres west of Kanawana.[^20]
 
 ## Cousins farther away
 
-Kanawana also belonged to a family of YMCA camps across the country. The best-known gift from one to another came from [[connections/related-camps/camp-pine-crest|Camp Pine Crest]] in Muskoka, which gave Kanawana the idea for the [[traditions/lv-games|L&V Games]] in 1947.[^20]
+Kanawana also belonged to a family of YMCA camps across the country. The best-known gift from one to another came from [[connections/related-camps/camp-pine-crest|Camp Pine Crest]] in Muskoka, which by the YMCA's own account inspired Kanawana's [[traditions/lv-games|L&V Games]] in 1947.[^21]
 
-Big Cove in Nova Scotia and Camp Stephens on the Lake of the Woods are thought to be older than Kanawana, and [[connections/related-camps/early-ymca-camps|Canada's Early YMCA Camps]] tells their story. Ontario had Kitchikewana, on Beausoleil Island since 1919, and Wanakita, which opened in 1953 with 373 boys and took its name from a beach at Kitchikewana.[^21] [[connections/related-camps/points-of-contact|Points of Contact]] follows the people, the games and one famous campfire that travelled among them.
+Big Cove in Nova Scotia and Camp Stephens on the Lake of the Woods are thought to be older than Kanawana, and [[connections/related-camps/early-ymca-camps|Canada's Early YMCA Camps]] tells their story. Ontario had Kitchikewana, on Beausoleil Island since 1919, and Wanakita, which opened in 1953 with 373 boys and took its name from a beach at Kitchikewana.[^22] [[connections/related-camps/points-of-contact|Points of Contact]] follows the people, the games and the campfire ashes that travelled among them.
 
-Closer to home, the camps of the province met through [[connections/institutional-lineage/quebec-camping-association|the Quebec Camping Association]]. Pripstein's belonged to it as well as Kanawana, and the conference for its fortieth anniversary, in 1977, was chaired by the director of camps for Montreal's Catholic Community Services.[^22]
+Closer to home, the camps of the province met through [[connections/institutional-lineage/quebec-camping-association|the Quebec Camping Association]]. Pripstein's belonged to it as well as Kanawana, and the conference for its fortieth anniversary, in 1977, was chaired by the director of camps for Montreal's Catholic Community Services.[^23]
 
 ## Related Articles
 
@@ -104,7 +104,7 @@ Closer to home, the camps of the province met through [[connections/institutiona
 
 ## Sources
 
-[^1]: Canadian Camping Association Directory, *Canadian Camping*, vol. 27, no. 2, January 1975. The years are the camps' own, and only member camps are listed. Camp Nominingue appears under 1925, but a history of the outdoors in Quebec dates it to 1911: Paul Larue and Pierre Bélec, *Le Québec en plein air* (2016). <!-- f_4867 f_4939 src_ia_canadian_camping_collection -->
+[^1]: Canadian Camping Association Directory, *Canadian Camping*, vol. 27, no. 2, January 1975. The years are the camps' own, and only member camps are listed. Camp Nominingue appears under 1925, but a history of the outdoors in Quebec dates it to 1911: Paul Larue and Pierre Bélec, *Le Québec en plein air* (2016). The directory gives 1933 for Weredale, whose own history says 1934. <!-- f_4867 f_4939 src_ia_canadian_camping_collection -->
 [^2]: Canadian Camping Association Directory, January 1975. <!-- f_4866 src_ia_canadian_camping_collection -->
 [^3]: Wikipedia, "Camp Tamaracouta."
 [^4]: *Kamp Kanawana Annual Report*, 1964.
@@ -121,8 +121,9 @@ Closer to home, the camps of the province met through [[connections/institutiona
 [^15]: Commission de toponymie du Québec, "Camp Olier"; Canadian Camping Association Directory, January 1975, which names the director as Côme Lalande. <!-- f_4894 src_ct_fiches_neighbour_camps_2026 src_ia_canadian_camping_collection -->
 [^16]: *Western Home Monthly*, February 1931. It is probably the same as the Macaulay Camp at L'Orignal, Ontario, which the United Church ran for Montreal mothers and small children around 1960. <!-- f_6273 f_2966 -->
 [^17]: YMCA of Montreal, annual report for the year ending 31 March 1933. It says only "Camp Macaulay," and the name, city and years all fit the church's camp. <!-- f_6275 src_ymf_sgw_ymca_annual_report_1933 -->
-[^18]: Canadian Camping Association Directory, January 1975. "Crippled Children" was the camp's name at the time. <!-- f_4868 src_ia_canadian_camping_collection -->
-[^19]: Commission de toponymie du Québec, *Toponymes officiels*. <!-- src_donneesquebec_bnlq_2026 -->
-[^20]: YMCA Quebec, "Summer Camp Kanawana: History," ymcaquebec.org; YMCA of Greater Toronto, "Celebrating tradition with the Pine Crest Games."
-[^21]: YMCA of Simcoe/Muskoka, Camp Kitchikewana page; Wikipedia, "Camp Wanakita"; Glen Herbert, history of Camp Wanakita.
-[^22]: *Canadian Camping*, vol. 30, no. 2, April 1978, and vol. 29, no. 2, March 1977. <!-- src_ia_canadian_camping_collection -->
+[^18]: YMCA of Montreal fonds, Concordia University Archives, sub-series 12F, Camp Weredale. <!-- f_1956 src_concordia_atom_12F -->
+[^19]: Canadian Camping Association Directory, January 1975. "Crippled Children" was the camp's name at the time. <!-- f_4868 src_ia_canadian_camping_collection -->
+[^20]: Commission de toponymie du Québec, *Toponymes officiels*. <!-- src_donneesquebec_bnlq_2026 -->
+[^21]: YMCA Quebec, "Summer Camp Kanawana: History," ymcaquebec.org; YMCA of Greater Toronto, "Celebrating tradition with the Pine Crest Games."
+[^22]: YMCA of Simcoe/Muskoka, Camp Kitchikewana page; Wikipedia, "Camp Wanakita"; Glen Herbert, history of Camp Wanakita.
+[^23]: *Canadian Camping*, vol. 30, no. 2, April 1978, and vol. 29, no. 2, March 1977. <!-- src_ia_canadian_camping_collection -->

@@ -5946,11 +5946,14 @@
         "f_5174",
         "f_5202",
         "f_2217",
-        "f_5436"
+        "f_5436",
+        "f_2238"
       ],
       "sources_cited": [
         "src_batshaw_timeline_page",
         "src_concordia_atom_12F",
+        "src_concordia_fonds",
+        "src_concordia_ymca_fonds_12a",
         "src_ia_canadian_camping_collection",
         "src_ia_kanawana_report_1975",
         "src_ia_kanawana_report_1979",
@@ -5972,7 +5975,7 @@
         "traditions/french-language-camping"
       ],
       "file_id": null,
-      "word_count": 1137,
+      "word_count": 1165,
       "notes": "2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass (final article of 8) -- fixed a malformed header (the 'Sources:' field was listing raw source IDs instead of a count), moved the embedded 'Correction (2026-07-10)' paragraph into a new Research Notes > Revision History section, and fixed a real inconsistency the sediment had introduced: the Overview still described the two-site plan as 'ultimately abandoned' even though the article's own later correction established a signed 1979 lease and joint files through 1981-82 -- rewritten to match. Corrected open_questions count (was stale at 5, actual is 6, counting sub-item 2a). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6564,7 +6567,7 @@
         "traditions/french-language-camping"
       ],
       "file_id": null,
-      "word_count": 1727,
+      "word_count": 1728,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed a malformed header (Sources field was listing raw source IDs, and a duplicate 'Last Updated' line existed), moved the c_002 editorial-resolution parenthetical into a new Research Notes > Revision History section. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6912,7 +6915,7 @@
         "traditions/swimming-at-kanawana"
       ],
       "file_id": null,
-      "word_count": 1766,
+      "word_count": 1748,
       "notes": "2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- removed duplicate old-style HTML-comment header, moved the c_018 and c_002 editorial-resolution narratives out of prose into a new visible Revision History section, trimmed the header's dated parenthetical. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8438,9 +8441,11 @@
         "f_2966",
         "f_1551",
         "f_1477",
-        "f_4939"
+        "f_4939",
+        "f_1956"
       ],
       "sources_cited": [
+        "src_concordia_atom_12F",
         "src_ct_fiches_neighbour_camps_2026",
         "src_donneesquebec_bnlq_2026",
         "src_ia_canadian_camping_collection",
@@ -8468,7 +8473,7 @@
         "traditions/lv-games"
       ],
       "file_id": null,
-      "word_count": 1674,
+      "word_count": 1705,
       "notes": "2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- folded the former 'R3 Verification Notes'/'E1 Review Notes' H3 sub-headings into a proper '## Research Notes' section (HTML-comment process log), trimmed the header's dated parenthetical. This article's main body had no embedded prose sediment to begin with. No facts, citations, or open questions changed; status unchanged. | 2026-07-11 (Workstream B): added the \"Camps at a Glance\" summary table and an explanatory paragraph tying it to the places/-vs-context/ folder split, per the approved wiki-expansion plan -- this page now serves as the satellite/peer-camp hub. No new facts/sources; surfaced a new open question (#6, present-day status of several camps unconfirmed). | 2026-07-11: Linked \"Camp Pine Crest\" table row and prose bullet to the new standalone places/camp-pine-crest.md article. | 2026-08-14 p_226: L&V origin claim softened from 'direct origin/source' to the documented 'inspired by' (YMCA Quebec's own wording); duplicate Pine Crest blog source consolidated; quebec-camp-landscape's stale Hayo-Went-Ha reading, retracted in lv-games.md on 2026-07-09, corrected here too.",
       "tags": {
         "era": [
@@ -10967,7 +10972,7 @@
         "traditions/lv-games"
       ],
       "file_id": null,
-      "word_count": 1451,
+      "word_count": 1449,
       "notes": "2026-07-11: Workstream C2 spawn -- the one genuine new-place candidate on the approved shortlist (Camp Stephens and Camp Dorval held/folded into the satellite hub per the plan). Synthesizes already-cited facts from lv-games.md and quebec-camp-landscape.md; no new research conducted. | 2026-08-14 p_226: L&V origin claim softened from 'direct origin/source' to the documented 'inspired by' (YMCA Quebec's own wording); duplicate Pine Crest blog source consolidated; quebec-camp-landscape's stale Hayo-Went-Ha reading, retracted in lv-games.md on 2026-07-09, corrected here too.",
       "tags": {
         "era": [
@@ -12994,9 +12999,12 @@
         "f_2279",
         "f_4898",
         "f_4899",
-        "f_5202"
+        "f_5202",
+        "f_1859",
+        "f_1860"
       ],
       "sources_cited": [
+        "src_camp_amy_molson_mcgill_paper",
         "src_ia_canadian_camping_1949_06",
         "src_ia_canadian_camping_1958_04",
         "src_ia_canadian_camping_1961_12",
@@ -13004,6 +13012,7 @@
         "src_ia_canadian_camping_1975_01",
         "src_ia_canadian_camping_1976_01",
         "src_ia_green_triangle_collection",
+        "src_mccord_junior_league_fonds",
         "src_mccord_junior_league_p685",
         "src_mcmorris_thesis",
         "src_trent_cca_fonds_umbrella"
@@ -13019,7 +13028,7 @@
         "site/camp-perrot"
       ],
       "file_id": null,
-      "word_count": 1477
+      "word_count": 1539
     },
     {
       "article_id": "t-duncan-patton",
@@ -13898,7 +13907,9 @@
         "f_4796",
         "f_4841",
         "f_4842",
-        "f_4798"
+        "f_4798",
+        "f_1387",
+        "f_4939"
       ],
       "sources_cited": [
         "src_campstephens_alumni_blog",
@@ -13928,12 +13939,13 @@
         "people/roy-locke",
         "people/t-duncan-patton",
         "site/camp-otoreke",
+        "site/camp-perrot",
         "site/council-ring",
         "traditions/lv-games",
         "traditions/lv-games-trophy"
       ],
       "file_id": null,
-      "word_count": 1768
+      "word_count": 1833
     },
     {
       "article_id": "jared-macsween",
@@ -15694,7 +15706,8 @@
         "f_4838",
         "f_4839",
         "f_4840",
-        "f_4977"
+        "f_4977",
+        "f_1387"
       ],
       "sources_cited": [
         "src_campstephens_125_chapel_2016",
@@ -15726,7 +15739,7 @@
         "people/t-duncan-patton"
       ],
       "file_id": null,
-      "word_count": 1290,
+      "word_count": 1317,
       "tags": [
         "connections"
       ],

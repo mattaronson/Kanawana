@@ -150,3 +150,9 @@ It is worth recording here for two reasons. It is a dated fact about Camp Ouarea
 ##### Revision History
 
 - **2026-07-10** — Conflict c_002 (Camp Oolahwan centennial reunion date) resolved in favour of September 8–10, 2017, per the YWCA's own announcement — weighted as the organizing institution's primary-source statement over a local blog's conflicting date.
+
+## Review, 2026-12-25
+
+- Overview said the directors "spent sixty years working out" how the two languages could share a camp. The sources show Bertram in 1964 and Allen in 1977 and 1985, so it now says two directors wrote well about it.
+- Quotations, the language days of 1964 and the survey percentages of 1977 match the magazine.
+- Not cached: the camp's own history page (1921 land, fathers' permission, 1941 fire).

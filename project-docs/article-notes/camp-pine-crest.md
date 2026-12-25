@@ -106,3 +106,9 @@ The same interview is emphatic that the Council Ring did **not** come from that 
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article synthesizes already-researched facts (f_0192, f_0332, f_0370-f_0373, f_0815, f_0826, f_1299-f_1301, f_1304, f_1312, f_1885, f_1887, f_1934), the product of prior RESEARCH passes documented in lv-games.md's own Research Notes (R3 VERIFY). No new web research was conducted for this spawn -- this is a synthesis/WRITE task drawing an already-well-sourced peer camp out from being merely a cited source into its own standalone article, per the plan's C2 rationale (genuine missing place entity, not an alias). -->
+
+## Review, 2026-12-25
+
+- Blackstock "left to open" Mazinaw: the source gives the camp and the year, not the reason for leaving. Now "He opened his own camp, Mazinaw, in 1940."
+- Cameron "went home to the West" is now "moved back to the West" (born in Ontario, raised in British Columbia).
+- The 1952, 1962 and 1986 pieces were read against the cache and match. The YMCA of Greater Toronto pages were checked against the KB only.

@@ -7,7 +7,7 @@
 
 Camp Ouareau is a girls' camp on Lac Ouareau, in Notre-Dame-de-la-Merci in the Laurentians. Two women from the Montreal YWCA, Mabel Jamieson and Ferna Halliday, opened it in 1922. It is one of the two oldest girls' camps still running in Canada,[^1] and today it welcomes girls and gender minorities aged six to sixteen.
 
-No visit between Ouareau and Kanawana is on record. The two camps are neighbours of another kind. Ouareau's founders came out of the same Montreal world as [[connections/related-camps/camp-oolahwan|Camp Oolahwan]], the girls' camp that did visit Kanawana, and Ouareau's directors spent sixty years working out how English and French children can share a camp in Quebec.
+No visit between Ouareau and Kanawana is on record. The two camps are neighbours of another kind. Ouareau's founders came out of the same Montreal world as [[connections/related-camps/camp-oolahwan|Camp Oolahwan]], the girls' camp that did visit Kanawana, and two of Ouareau's directors wrote especially well about how English and French children can share a camp in Quebec.
 
 ## Two women and a lake
 

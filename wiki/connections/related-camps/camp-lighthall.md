@@ -1,6 +1,6 @@
 # Camp Lighthall
 
-*Status: draft | Sources: 16*
+*Status: draft | Sources: 17*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -17,7 +17,7 @@ The story of its beginning was told in 1949 by its director, Agnes Knox Mutchler
 
 Which Miss Lighthall she meant is not recorded. The family's name was on the camp by the 1970s, when the national camp directories listed it as Camp Lighthall, at Saint-Sauveur-des-Monts.[^3]
 
-In 1949 the camp took a hundred girls for three weeks, three times a summer.[^2] Mutchler had become director the year before, and from 1956 ran it as a year-round job.[^4] An earlier director was Margaret Seaman, whose husband, [[people/a-ross-seaman|Ross Seaman]], ran Kanawana. She had also directed the girls' section at [[site/camp-perrot|Camp Perrot]].[^5]
+In 1949 the camp took a hundred girls for three weeks, three times a summer.[^2] Mutchler had become director the year before, and from 1956 ran it as a year-round job.[^4] Margaret Seaman, whose husband, [[people/a-ross-seaman|Ross Seaman]], ran Kanawana, directed the camp too at some time before 1967. She had also directed the girls' section at [[site/camp-perrot|Camp Perrot]].[^5]
 
 ## Down the trail
 
@@ -48,7 +48,7 @@ That evening there was a concert on the gallery of the Lodge, something the pape
 
 Lorne Hamilton, meanwhile, had needed to borrow a bathing suit on a visit to the girls. "The only bathing attire they have at Junior League is decidedly feminine," the paper explained, and the one suit to be had was a "daring 1936 red flannel model."[^12]
 
-In the summer of 1939 three carloads of Kanawana staff were invited to the "christening of two beautiful new buildings with Ginger Ale." Mrs. Perrault, who chaired the building committee, and Mrs. Bert Hough, the camp director, received them. There was "singing, square-dancing, and refreshments," and they came home "at a late hour," later still for the car whose guide, Steve Gannon, had lost his way. The next day some of them went back "for the alleged purpose of aiding the Junior League Girls' preparations for their first batch of campers that evening." The paper added: "This reason has been accepted pro tem."[^13]
+In the summer of 1939 three carloads of Kanawana staff drove over for the "christening of two beautiful new buildings with Ginger Ale." Mrs. Perrault, who chaired the building committee, and Mrs. Bert Hough, the camp director, received them. There was "singing, square-dancing, and refreshments," and they came home "at a late hour." Steve Gannon, who was guiding one of the cars, had lost his way. The next day some of them went back "for the alleged purpose of aiding the Junior League Girls' preparations for their first batch of campers that evening." The paper added: "This reason has been accepted pro tem."[^13]
 
 The friendship lasted into the war years. A Kanawana section report of July 1943 has counsellors slipping away to meet the women on staff at the girls' camp.[^14] There is more about those evenings in [[history/girls-at-a-boys-camp|Girls at a Boys' Camp]].
 
@@ -68,7 +68,7 @@ In 1976 the camp took 150 girls aged six to fourteen, in four sessions of twelve
 
 By then Lighthall had a brother camp. Doug Anakin was the director of both Lighthall and Camp Lewis, a boys' camp at Saint-Adolphe-d'Howard, and ran them from one office on Sherbrooke Street in Montreal.[^16] Camp Lewis was even older than Lighthall. It had begun in 1918 as the summer camp of the boys' home that later opened [[connections/related-camps/camp-weredale|Camp Weredale]].
 
-The directory of January 1976 is the last sign of Camp Lighthall. When it closed, and what became of the buildings, is not known.
+The directory of January 1976 is the last sign of Camp Lighthall. When it closed, and what became of the buildings, is not known. The McCord Stewart Museum, which keeps the Junior League's papers, says that "today, Camp Amy Molson carries on its mission."[^17]
 
 ## Related Articles
 
@@ -96,3 +96,4 @@ The directory of January 1976 is the last sign of Camp Lighthall. When it closed
 [^14]: Intermediate Section Report, 5 July 1943, in Grace McMorris, *An Experience That Lasts a Lifetime*, MA thesis, Concordia University, 2023. <!-- src_mcmorris_thesis -->
 [^15]: Marilyn Ward, "Play Making: A New Approach to Programme," with a foreword by Agnes Knox Mutchler, *Canadian Camping*, vol. 10, no. 3, April 1958. <!-- src_ia_canadian_camping_1958_04 -->
 [^16]: *Canadian Camping Magazine*, vol. 28, no. 2, January 1976, directory of Quebec camps. <!-- src_ia_canadian_camping_1976_01 -->
+[^17]: McCord Stewart Museum, Junior League of Montreal fonds (P685). Camp Amy Molson's own history says instead that the Montreal Ladies' Benevolent and Protestant Orphans' Society founded that camp in 1944. <!-- f_1859 f_1860 src_mccord_junior_league_fonds src_camp_amy_molson_mcgill_paper -->
