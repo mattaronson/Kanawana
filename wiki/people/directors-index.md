@@ -724,6 +724,7 @@ Rewritten 2026-08-14. **The 1947–2003 gap, which framed this project's researc
 - [[history/founding-1894|Founding of Camp Kanawana (1894)]]
 - [[history/wartime-kanawana|Wartime Kanawana]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
+- [[site/voyageurs-lac-landron|The Voyageurs at Lac Landron (1960-1969)]]
 
 ## Sources
 

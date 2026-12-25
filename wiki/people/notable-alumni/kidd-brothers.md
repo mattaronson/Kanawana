@@ -192,6 +192,7 @@ Neither year is preferred here.
 - [[people/geoffrey-guiton|Geoffrey Guiton]] — North Branch Boys' Secretary, and the camp's contact for that branch
 - [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams and Concordia]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni]]
+- [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]
 
 ## Sources
 

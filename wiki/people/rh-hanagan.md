@@ -97,6 +97,7 @@ Eastern Communities executive secretaryship six years before the 1954 move this 
 - [[history/wartime-kanawana|Wartime Kanawana]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[site/camp-perrot|Camp Perrot]]
+- [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]
 
 ## Sources
 

@@ -84,6 +84,7 @@ The next chapter is [[history/wartime-kanawana|Kanawana in Wartime]].
 - [[people/ralph-dawson|Ralph Dawson]]
 - [[people/rl-charlton|R. L. Charlton]]
 - [[history/timeline-overview|Timeline: Camp Kanawana Decade by Decade]]
+- [[traditions/a-day-at-camp|A Day at Camp]]
 
 ## Sources
 

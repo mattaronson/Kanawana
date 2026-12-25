@@ -461,6 +461,7 @@ The Canadian Summer Camp Research Project (CSCRP, 2006–2011), conducted by the
 - [[people/j-w-mcconnell|J.W. McConnell]]
 - [[traditions/pip-alumni-award|The Pip Alumni Award]]
 - [[traditions/winter-programming|Winter and Year-Round Programming]]
+- [[connections/institutional-lineage/canoe-trip-safety|How Canoe Trips Got Safer (1975-1982)]]
 
 ## Sources
 

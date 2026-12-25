@@ -113,6 +113,7 @@ In 1968 the camp's cautious first step was to let in some ten-year-old girls. Ne
 - [[history/centennial-1967|Centennial Year (1967)]]
 - [[history/timeline-overview|Timeline: Camp Kanawana Decade by Decade]]
 - [[people/notable-alumni/stuart-mclean|Stuart McLean]]
+- [[traditions/horses-and-farm-animals|Horses and Farm Animals at Kanawana]]
 
 ## Sources
 

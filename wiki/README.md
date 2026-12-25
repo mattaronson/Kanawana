@@ -11,7 +11,7 @@ Camp Kanawana is a YMCA of Montreal residential summer camp founded in 1894 (as 
 ## Core — Kanawana Itself
 
 - **[[history/timeline-overview\|History]]** — the camp's own timeline, era by era, from founding to today
-- **[[site/places-and-locations\|The Site]]** — the physical camp: buildings, lakes, the Council Ring, and the land itself
+- **[[site/the-kanawana-site\|The Site]]** — the physical camp: buildings, lakes, the Council Ring, and the land itself
 - **[[traditions/programs-activities\|Traditions & Programs]]** — programming, culture, songs, games, and rites that define camp life
 - **[[people/directors-index\|People]]** — the founders, directors, and staff who built and ran Kanawana
 - **[[documents/kanawana-in-media\|Documents & Media]]** — the camp's own publications and its appearances in outside media

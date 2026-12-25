@@ -1,0 +1,82 @@
+{
+  "hero": {
+    "file": "images/historical/concordia-kanawana-1.jpg",
+    "cap": "Tents on the shore at Kanawana, about 1915, Concordia University Archives",
+    "crop": [
+      0.02,
+      0.1,
+      0.99,
+      0.93
+    ]
+  },
+  "history": {
+    "file": "images/historical/concordia-1940-1960-fullcampphoto.jpg",
+    "cap": "The whole camp, between 1940 and 1960, Concordia University Archives",
+    "crop": [
+      0.06,
+      0.08,
+      0.94,
+      0.92
+    ]
+  },
+  "people": {
+    "file": "images/historical/concordia-1960-1980-staff-photo.jpg",
+    "cap": "Staff, between 1960 and 1980, Concordia University Archives",
+    "crop": [
+      0.06,
+      0.05,
+      0.94,
+      0.95
+    ]
+  },
+  "site": {
+    "file": "images/historical/concordia-1940-1960-sunsetrock.jpg",
+    "cap": "Sunset Rock, between 1940 and 1960, Concordia University Archives",
+    "crop": [
+      0.05,
+      0.03,
+      0.97,
+      0.97
+    ]
+  },
+  "traditions": {
+    "file": "images/historical/concordia-1940-1960-srwaterfront.jpg",
+    "cap": "The senior waterfront, between 1940 and 1960, Concordia University Archives",
+    "crop": [
+      0.125,
+      0.15,
+      0.89,
+      0.83
+    ]
+  },
+  "connections": {
+    "file": "images/historical/concordia-1914-1940-swimteam.jpg",
+    "cap": "The swim team, between 1914 and 1940, Concordia University Archives",
+    "crop": [
+      0.21,
+      0.09,
+      0.87,
+      0.9
+    ]
+  },
+  "documents": {
+    "file": "images/historical/concordia-1914-1940-settingup.jpg",
+    "cap": "Setting up camp, between 1914 and 1940, Concordia University Archives",
+    "crop": [
+      0.05,
+      0.06,
+      0.95,
+      0.94
+    ]
+  },
+  "meta": {
+    "file": "images/historical/concordia-1900-1914.jpg",
+    "cap": "An album page, between 1900 and 1914, Concordia University Archives",
+    "crop": [
+      0,
+      0,
+      1,
+      1
+    ]
+  }
+}

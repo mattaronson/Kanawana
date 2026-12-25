@@ -72,6 +72,7 @@ No YMCA record of the event is known, so nobody can say what the camp made of it
 - [[traditions/programs-activities|Programs and Activities]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[traditions/french-language-camping|French-Language Camping]]
+- [[traditions/groups-at-kanawana|Visiting Groups at Kanawana]]
 
 ## Sources
 

@@ -136,6 +136,7 @@ The camp's pre-season staff bulletin of **28 April 1978** is the only document i
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association / Association des Camps du Québec]] — the body he was president of the English Section of
+- [[traditions/wilderness-camp-1973|Wilderness Camp, 1973]]
 
 ## Sources
 

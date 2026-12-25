@@ -200,6 +200,7 @@ The "1970s photograph" showing a standing totem pole is McMorris's thesis Figure
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[traditions/lv-games|The L&V Games]]
+- [[traditions/fires-of-friendship|Fires of Friendship]]
 
 ## Open Questions
 

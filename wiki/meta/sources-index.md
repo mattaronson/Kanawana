@@ -372,6 +372,7 @@ count roughly doubled between v5.07 and v6.06.
 - [[people/harold-cross|Harold C. Cross]]
 - [[traditions/pip-alumni-award|The Pip Alumni Award]]
 - [[people/notable-alumni/stuart-mclean|Stuart McLean]]
+- [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 
 ## Open Questions
 

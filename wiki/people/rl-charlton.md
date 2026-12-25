@@ -101,6 +101,7 @@ The Concordia Archives also hold undated photographs of "R. H. Dawson" (likely R
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[traditions/myths-and-legends|Myths and Legends of Camp Kanawana]]
 - [[history/founding-1894|Founding of Camp Kanawana (1894)]]
+- [[site/kanawana-land|How Kanawana Got Its Land]]
 
 ## Sources
 

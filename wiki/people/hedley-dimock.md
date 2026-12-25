@@ -123,6 +123,7 @@ Both George Williams College in Chicago (where H.S. Dimock held a deanship) and 
 - [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
+- [[traditions/values-for-living|Values for Living: The Tent Group in the 1950s]]
 
 ## Sources
 

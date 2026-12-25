@@ -107,6 +107,7 @@ Two tools came out of the verify pass on the articles above, and both exist beca
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[traditions/traditions-and-culture|Traditions and Culture]]
 - [[traditions/plaque-culture|What the Plaques Say Besides Names]] — what the boards carry when they are not listing people
+- [[site/dining-hall|The Dining Hall]]
 
 ## Sources
 

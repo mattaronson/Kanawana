@@ -41,7 +41,7 @@ So three separate documents now put an at-capacity family ski programme at Kanaw
 
 **And the camp opened the Long House that winter for families who could not pay.** Two months earlier, the bilingual release of 28 November 1969 announced it in its French column: "Poursuivant sa politique **d'aide aux familles désavantagées**, le Kamp Kanawana **ouvrira les portes de 'Long House' cet hiver**. Les préparatifs sont déjà complétés."^17
 
-So the winter of 1969-70 had two distinct programmes running at Kanawana, and this article had neither. One was a popular Saturday ski day run by a city branch and oversubscribed. The other was the [[site/places-and-locations|Long House]] — the 1952 waterfront recreation hall, demolished in 1978 — opened under a stated policy of aid to disadvantaged families. The release gives no numbers, no dates and no organiser for it, only that the preparations were finished.
+So the winter of 1969-70 had two distinct programmes running at Kanawana, and this article had neither. One was a popular Saturday ski day run by a city branch and oversubscribed. The other was the [[site/kanawana-buildings|Long House]] — the 1952 waterfront recreation hall, demolished in 1978 — opened under a stated policy of aid to disadvantaged families. The release gives no numbers, no dates and no organiser for it, only that the preparations were finished.
 
 So in the winter of 1969-70 there were groomed downhill runs at Kanawana, ski instruction, a supervised nursery, and more demand than the programme could take — run by a **city branch**, not by the camp. The Timeline below dates a ski tow to 1971-72 and Winter Outdoor Family Camping to 1972-73. Those entries stand: the 1972-73 report describes *infrastructure*, a lift and two groomed slopes, which this bulletin does not mention, and "Winter Outdoor Family Camping" may be a distinct named programme. What does not stand is the shape of the story. Organised, advertised, oversubscribed winter family programming was happening here three years before the date this article gives for its beginning.
 
@@ -200,6 +200,8 @@ residential offering beside it, or a single season's experiment is not stated.
 - [[traditions/programs-activities|Programs and Activities]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[site/places-and-locations|Places and Locations at Kanawana]]
+- [[site/kanawana-buildings|The Buildings of Kanawana]]
+- [[traditions/groups-at-kanawana|Visiting Groups at Kanawana]]
 
 ## Sources
 

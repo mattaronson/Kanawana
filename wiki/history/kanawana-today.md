@@ -48,6 +48,7 @@ The circumstances were renovations. Late in the spring Pierre-Laporte told the c
 - [[people/local-advisory-committee|The Local Advisory Committee]]
 - [[traditions/programs-activities|Programs and Activities]]
 - [[site/the-kanawana-site|The Kanawana Site]]
+- [[traditions/a-day-at-camp|A Day at Camp]]
 
 ## Sources
 

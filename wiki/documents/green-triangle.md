@@ -339,6 +339,8 @@ directing the Senior Section from an armchair on the Lookout veranda in the issu
 - [[traditions/camp-songs-cheers|Camp Songs and Cheers]]
 - [[people/directors-index|Directors and Staff of Camp Kanawana]]
 - [[people/matt-aronson|Matt Aronson]]
+- [[traditions/badges-and-honours|Badges, Cups and the Large K]]
+- [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]
 
 ## Sources
 

@@ -310,9 +310,9 @@
     },
     {
       "article_id": "canoe-trips",
-      "title": "Canoe Tripping at Kanawana",
+      "title": "Canoe Trips at Kanawana",
       "wiki_folder": "traditions",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "E1-reviewed",
@@ -365,6 +365,12 @@
           "at": "2026-09-05T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -406,53 +412,75 @@
         "f_5135",
         "f_5257",
         "f_5017",
-        "f_5052"
+        "f_5052",
+        "f_1564",
+        "f_1571",
+        "f_1581",
+        "f_1662",
+        "f_1708",
+        "f_1719",
+        "f_1721",
+        "f_1722",
+        "f_1723",
+        "f_2532",
+        "f_4946",
+        "f_5008",
+        "f_5076",
+        "f_5077",
+        "f_5092",
+        "f_5432",
+        "f_5614",
+        "f_5626",
+        "f_5699",
+        "f_5766",
+        "f_5776",
+        "f_5792",
+        "f_5804",
+        "f_5806",
+        "f_5813"
       ],
       "sources_cited": [
-        "src_concordia_fonds",
+        "src_flickr_kanawana_concordia_historical_album",
         "src_flickr_kanawana_plaque_album",
         "src_history_1935",
         "src_ia_canadian_camping_collection",
         "src_ia_kanawana_directors_report_1976",
+        "src_ia_kanawana_report_1975",
+        "src_ia_kanawana_report_1977",
         "src_ia_sgw_ymca_annual_report_2001_2002_fr",
         "src_ia_the_lookout_1993",
+        "src_kanawana_facts",
+        "src_kanawana_physical_archive_scans_2026",
+        "src_kk_prep_guide_2026",
         "src_mcmorris_thesis",
         "src_porter_sargent_guides_1983_1987",
-        "src_radiocanada_sepaq_laverendrye_2022",
-        "src_reserve_laverendrye_history",
-        "src_wikipedia_lac_landron",
+        "src_ymcaq_kanawana_expedition_leadership_pages_2026",
+        "src_ymf_1948_camp_perrot_season_report",
+        "src_ymf_1951_camp_perrot_annual_report",
         "src_ymf_sgw_ymca_annual_report_1946",
         "src_ymf_sgw_ymca_annual_report_1948",
         "src_ymf_sgw_ymca_annual_report_1949",
         "src_ymf_sgw_ymca_annual_report_1963",
-        "src_ymf_1948_report_of_the_montreal_ymca_camp_perrot_for_boys_and_girls",
-        "src_ymcaq_kanawana_expedition_leadership_pages_2026",
-        "src_ymf_the_green_triangle_1940_07_21",
-        "src_flickr_kanawana_concordia_historical_album",
         "src_ymf_sgw_ymca_annual_report_2002_2003",
-        "src_ymf_sgw_ymca_annual_report_2002_2003_fr",
         "src_ymf_sgw_ymca_community_report_2010",
-        "src_ymcaq_kanawana_jobs_intl_leadership_2026",
-        "src_kk_prep_guide_2026",
-        "src_kk_prep_guide_2026_fr",
-        "src_ia_kanawana_report_1977",
-        "src_ia_kanawana_report_1975"
+        "src_ymf_the_green_triangle_1940_07_21"
       ],
       "open_questions": 4,
       "cross_links": [
-        "a-ross-seaman",
-        "camp-otoreke",
-        "canadian-camping-movement",
-        "centennial-1967",
-        "coeducation-gender",
-        "lv-games",
-        "programs-activities",
-        "the-kanawana-site",
+        "connections/institutional-lineage/canoe-trip-safety",
+        "history/centennial-1967",
+        "site/camp-otoreke",
+        "site/camp-perrot",
+        "site/les-voyageurs-de-la-verendrye",
+        "site/voyageurs-1959",
         "traditions/environmental-history",
-        "traditions/order-of-owens"
+        "traditions/lv-games",
+        "traditions/order-of-owens",
+        "traditions/plaque-culture",
+        "traditions/programs-activities"
       ],
       "file_id": "13MmwA1lO_3J3rJ7yEZjwsvT--vWooITy",
-      "word_count": 10224,
+      "word_count": 2133,
       "tags": {
         "era": [
           "1920s",
@@ -557,7 +585,7 @@
         "lv-games"
       ],
       "file_id": "13YtmB0kQvK5oBY-Kz_88vIgztYAH5x2e",
-      "word_count": 6092,
+      "word_count": 6096,
       "notes": "v4.75: 2020 Opening Campfire confirmed (Facebook Live). Tamaracouta totem pole theft noted.",
       "tags": {
         "era": [
@@ -828,9 +856,9 @@
     },
     {
       "article_id": "section-names",
-      "title": "Section Names and Age Groups",
+      "title": "Section Names at Kanawana",
       "wiki_folder": "traditions",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "E1-reviewed",
@@ -843,6 +871,12 @@
           "at": "2026-07-09T22:00:00Z",
           "by": "auto",
           "task": "RESEARCH"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -872,28 +906,42 @@
         "f_2343",
         "f_2344",
         "f_2345",
-        "f_2359"
+        "f_2359",
+        "f_5545",
+        "f_5689",
+        "f_5690"
       ],
       "sources_cited": [
-        "src_gazette_1974_summer_camps_clipping",
-        "src_ia_kanawana_report_1964",
+        "src_concordia_seaman_award_history_2007",
+        "src_flickr_kanawana_plaque_album",
+        "src_history_1935",
+        "src_ia_kanawana_directors_report_1976",
         "src_ia_kanawana_report_1969",
         "src_ia_kanawana_report_1970",
-        "src_ia_kanawana_report_1971",
+        "src_ia_kanawana_report_1977",
+        "src_ia_kanawana_report_1978",
+        "src_ia_kanawana_report_1979",
         "src_ia_ymca_montreal_annual_reports_collection",
+        "src_mcmorris_thesis",
+        "src_oral_aronson",
         "src_oral_aronson_rangers_wolf_lineage",
-        "src_ia_kanawana_directors_report_1976",
-        "src_ia_kanawana_report_1978"
+        "src_ymca_website",
+        "src_ymcaq_kanawana_programs_2026"
       ],
       "open_questions": 0,
       "cross_links": [
-        "coeducation-gender",
-        "programs-activities",
-        "traditions-and-culture",
-        "a-ross-seaman"
+        "history/coeducation-gender",
+        "people/a-ross-seaman",
+        "people/directors-index",
+        "people/howie-langille",
+        "people/ross-seaman-fund",
+        "site/les-voyageurs-de-la-verendrye",
+        "traditions/cit-lit-program",
+        "traditions/programs-activities",
+        "traditions/traditions-and-culture"
       ],
       "file_id": "1vObPDCKcgzCi8HVCEMuBzQCMPd0jk2ua",
-      "word_count": 3316,
+      "word_count": 1296,
       "tags": {
         "era": [
           "1920s",
@@ -1069,7 +1117,7 @@
         "traditions/section-names"
       ],
       "file_id": "1KW2yhoZ-wr_71sTPbLJ3v81KW4ZEJ_p-",
-      "word_count": 2072,
+      "word_count": 2079,
       "notes": "E1 REVIEW (2026-02-19): Fixed source header (src_ymca_facts→src_kanawana_facts), added Spectrum URL for McMorris thesis, added IA URLs for Facts sheet and Gas Bag. All claims cited, dates consistent, names cross-checked, tone encyclopedic. Advanced R3-verified → E1-reviewed. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, moved the c_001 editorial-resolution narrative into a new Research Notes > Revision History section, folded the orphaned 'R3 Verification Notes' H2 into Research Notes. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -1102,7 +1150,7 @@
       "article_id": "programs-activities",
       "title": "Programs and Activities at Kanawana",
       "wiki_folder": "traditions",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -1164,6 +1212,12 @@
           "by": "auto",
           "task": "RESEARCH",
           "note": "Hebertisme origin added from Canadian Camping Vol. 21 No. 3 (Spring 1969), found by the full word-for-word read (kb/reread/cc_findings.md, issue 82). Source [cc82] added."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -1331,28 +1385,40 @@
         "f_1526",
         "f_1529",
         "f_5878",
-        "f_1494"
+        "f_1494",
+        "f_1499",
+        "f_4938",
+        "f_4957",
+        "f_5064",
+        "f_5068",
+        "f_5072",
+        "f_5073",
+        "f_5100",
+        "f_5596",
+        "f_5597",
+        "f_5610",
+        "f_5676",
+        "f_5683",
+        "f_5767",
+        "f_5814"
       ],
       "sources_cited": [
-        "src_awesome_foundation_familles",
+        "src_brochure_1922",
         "src_cache_sgw_ymca_annual_report_1930",
         "src_cache_sgw_ymca_annual_report_1937",
-        "src_cache_sgw_ymca_annual_report_1996",
-        "src_concordia_12B03",
-        "src_concordia_atom_12B04",
-        "src_concordia_atom_12B07",
-        "src_concordia_p0145_12b01_finding_aid",
-        "src_glassdoor_outdoor_ed_director",
-        "src_ia_canadian_camping_collection",
-        "src_ia_sgw_ymca_annual_report_1959_short",
+        "src_gas_bag_1923",
+        "src_ia_kanawana_report_1970",
+        "src_ia_kanawana_report_1975",
+        "src_ia_kanawana_report_1978",
         "src_ia_ymca_montreal_news_bulletin_12_03",
         "src_indeed_companion_job",
         "src_kutz_if_by_miracle",
-        "src_lapresse_fitspirit_2011",
+        "src_leigh_evans_blog",
+        "src_mcmorris_thesis",
+        "src_newspapers_gazette_1918",
+        "src_njskylands_ymca_camps",
         "src_petit_fute_montreal_2011_2012",
-        "src_vss_journee_plein_air",
-        "src_wikipedia_woodcraft_league",
-        "src_ymf_1936_kamp_kanawana_broadcast_station_cfcf",
+        "src_postmedia_nature_deficit_2026",
         "src_ymf_news_release_1969_05_13_202501",
         "src_ymf_sgw_ymca_annual_report_1921_1922",
         "src_ymf_sgw_ymca_annual_report_1927",
@@ -1360,42 +1426,39 @@
         "src_ymf_sgw_ymca_annual_report_1932",
         "src_ymf_sgw_ymca_annual_report_1933",
         "src_ymf_sgw_ymca_annual_report_1938",
-        "src_ymf_sgw_ymca_annual_report_1939",
-        "src_ymf_sgw_ymca_annual_report_1955",
-        "src_ymf_sgw_ymca_annual_report_1957",
-        "src_ymf_sgw_ymca_annual_report_1958",
-        "src_ymf_sgw_ymca_annual_report_1960",
-        "src_ymf_sgw_ymca_annual_report_1961",
         "src_ymf_sgw_ymca_annual_report_1997",
-        "src_ymf_1973_wilderness_camp_directors_report",
-        "src_ymf_the_green_triangle_1939_07_22",
-        "src_kk_prep_guide_2026",
-        "src_njskylands_ymca_camps",
-        "src_ia_kanawana_report_1971",
-        "src_ia_kanawana_report_1970",
-        "src_ia_kanawana_report_1969",
-        "src_ymf_sgw_ymca_annual_report_1996_fr",
-        "src_ia_kanawana_report_1978",
-        "src_kk_prep_guide_2026_fr",
-        "src_ia_kanawana_report_1979",
-        "src_ia_kanawana_report_1975",
-        "src_ia_kanawana_report_1987",
-        "src_ia_kanawana_report_1977"
+        "src_ymf_sgw_ymca_annual_report_1998",
+        "src_ymf_the_green_triangle_1939_07_22"
       ],
       "open_questions": 7,
       "cross_links": [
-        "lv-games",
-        "canoe-trips",
-        "section-names",
-        "coeducation-gender",
-        "council-ring",
-        "founding-1894",
-        "traditions-and-culture",
-        "quebec-camp-landscape",
-        "french-language-camping"
+        "connections/related-camps/quebec-camp-landscape",
+        "history/camperships",
+        "history/coeducation-gender",
+        "history/founding-1894",
+        "history/project-noosphere",
+        "people/james-h-turner",
+        "site/council-ring",
+        "site/lake-wilson",
+        "site/les-voyageurs-de-la-verendrye",
+        "traditions/a-day-at-camp",
+        "traditions/badges-and-honours",
+        "traditions/canoe-trips",
+        "traditions/cit-lit-program",
+        "traditions/environmental-history",
+        "traditions/french-language-camping",
+        "traditions/groups-at-kanawana",
+        "traditions/horses-and-farm-animals",
+        "traditions/lv-games",
+        "traditions/section-names",
+        "traditions/swimming-at-kanawana",
+        "traditions/traditions-and-culture",
+        "traditions/values-for-living",
+        "traditions/wilderness-camp-1973",
+        "traditions/winter-programming"
       ],
       "file_id": "1oqLoU6_bzWD_9jXwXQgYNm_EqLCEfNjR",
-      "word_count": 18720,
+      "word_count": 2328,
       "notes": "v4.75: Noosphere section expanded — Zinner thesis (McGill 1973), Third World Village model, Montreal-matin article. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, renamed the orphaned 'R3 Verification Notes' H2 to the standard 'Research Notes' heading and condensed its bullet list into a single HTML-comment process-log entry. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -2055,7 +2118,7 @@
         "geoffrey-guiton"
       ],
       "file_id": null,
-      "word_count": 31738,
+      "word_count": 31745,
       "notes": "v4.75: Peter Goddard confirmed (Peter Gilling Goddard 1953-2016, obituary condolence). Nelson McEwen tenure extended c.1927-1947. Derek Walsh exhausted. Gap periods updated. | 2026-07-07: applied operator's standing conflict-resolution policy (documented sources take precedence over oral history) to resolve c_004, c_015, c_016, c_017 -- Gary White's Kanawana tenure narrowed to FY2001-2002, Sean Day's start corrected to 2008, Nicolas Garcia's spelling/end-date corrected to March 2014, Rossy Foundation corrected to Tyndale St-Georges. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- standardized header, moved dated correction narrative from table cells into a new visible Revision History section, corrected open_questions count (was stale at 7, actual count is and remains 14). No facts, citations, or open questions dropped; status unchanged. | 2026-07-11: Added wiki-links to Howie Langille and Ross Bannerman table rows and Related Articles, pointing to their new standalone Workstream C1 articles. | 2026-07-11: Added wiki-links to Bruce Netherwood (Camp Directors table, Pip Award table, Related Articles) pointing to the new standalone article. | 2026-07-11: Added wiki-links to Gary White, David Leduc, Kate Taylor, Marie-Pierre Lacasse table rows and Related Articles, pointing to new standalone institutional-role-director articles. | 2026-07-11: Added wiki-links to Greig Macdiarmid, Francois Dauphin, Nicolas Garcia, Morgan Carter, Arleen Boyer, Justin Caldwell (Two-Tier Era + Staff by Era tables) and Matt/Dan Aronson (Related Articles), per the operator's revised C5 policy.",
       "tags": {
         "era": [
@@ -2285,7 +2348,7 @@
         "timeline-overview"
       ],
       "file_id": null,
-      "word_count": 5462,
+      "word_count": 5468,
       "notes": "E1 REVIEW (2026-02-19): Fixed source counts (85 total, 74 extracted, 11 IA documents). Restructured with newspaper sources, Pip Award pages, biographical sources. 2026-06-21: Added 1966-67 annual report (f_1335), expanded 12B01/14D holdings detail (f_1337), expanded Kautz YMCA Archives entry (f_1339). Updated statistics to 138 sources, 1355 facts, KB v4.74. 2026-07-09: Resolved/clarified 3 of 7 open questions (McMorris thesis now read in full; Trent OCA/CCA fonds largely resolved via Derek Walsh; BAnQ Advitam notice clarified as a separate deposit from the Concordia fonds). Refreshed Source/KB Statistics tables to current totals (580 sources, 1790 facts, KB v5.02) -- the detailed primary/secondary/tertiary category breakdown remains a March-2026 tally, flagged stale, not recomputed this pass. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed the old-style HTML-comment header, replaced with the standardized header (Sources field uses the project's current total-sources count, since this meta article is itself a sources catalog rather than a cited-source article). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -3384,7 +3447,7 @@
       "article_id": "traditions-and-culture",
       "title": "Traditions and Culture at Kanawana",
       "wiki_folder": "traditions",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -3421,6 +3484,12 @@
           "at": "2026-07-09T22:00:00Z",
           "by": "auto",
           "task": "RESEARCH"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -3557,81 +3626,58 @@
         "f_1420",
         "f_1422",
         "f_1423",
-        "f_1421"
+        "f_1421",
+        "f_2281",
+        "f_4952",
+        "f_5405",
+        "f_5406",
+        "f_5710",
+        "f_5711"
       ],
       "sources_cited": [
         "src_camper_oath_2010_2013",
-        "src_concordia_atom_12A",
-        "src_concordia_atom_12B07",
-        "src_concordia_ymca_fonds_12B04_finding_aid",
-        "src_ia_kanawana_place_to_grow_1988",
-        "src_ia_kanawana_report_1987",
-        "src_ia_ymca_montreal_fonds_collection",
-        "src_ka_news_1980",
-        "src_oral_aronson",
-        "src_photo_knights_charter_challenges",
-        "src_ymf_the_gas_bag_extra_vol_13_no_1",
-        "src_ia_ymca_montreal_annual_reports_collection",
+        "src_concordia_atom_12B04",
         "src_elvin_box_from_braunau_2009",
-        "src_ymf_sgw_ymca_annual_report_2004_2005",
-        "src_ymf_sgw_ymca_annual_report_2002_2003",
-        "src_ymf_sgw_ymca_annual_report_2001_2002",
+        "src_gas_bag_1923",
+        "src_history_1935",
+        "src_leigh_evans_blog",
         "src_mcgill_daily_1938_03_02",
-        "src_ymf_the_green_triangle_1932_07_23",
-        "src_ymf_the_green_triangle_1932_07_30",
-        "src_ymf_the_green_triangle_1932_08_06",
+        "src_mcmorris_thesis",
+        "src_oral_aronson",
+        "src_ymf_ka_news_1981_04_21",
+        "src_ymf_sgw_ymca_annual_report_1897_1898",
+        "src_ymf_sgw_ymca_annual_report_1899",
+        "src_ymf_sgw_ymca_annual_report_1943",
+        "src_ymf_sgw_ymca_annual_report_1957",
+        "src_ymf_sgw_ymca_annual_report_2001_2002",
+        "src_ymf_sgw_ymca_annual_report_2004_2005",
         "src_ymf_the_green_triangle_1932_08_13",
         "src_ymf_the_green_triangle_1932_08_20",
         "src_ymf_the_green_triangle_1932_08_27",
-        "src_ymf_the_green_triangle_1933_07_29",
-        "src_ymf_the_green_triangle_1933_08_05",
-        "src_ymf_the_green_triangle_1933_08_12",
-        "src_ymf_the_green_triangle_1935_06_30",
-        "src_ymf_the_green_triangle_1935_07_06",
-        "src_ymf_the_green_triangle_1935_07_13",
-        "src_ymf_the_green_triangle_1935_07_20",
-        "src_ymf_the_green_triangle_1935_07_27",
-        "src_ymf_the_green_triangle_1936_08_01",
-        "src_ymf_the_green_triangle_1938_06_02",
-        "src_ymf_the_green_triangle_1940_07_21",
-        "src_ymf_the_green_triangle_1940_07_29",
-        "src_ymf_the_green_triangle_1938_07_09",
-        "src_ymf_the_green_triangle_1938_07_16",
-        "src_ymf_the_green_triangle_1938_08_06",
-        "src_ymf_the_green_triangle_1936_08_13",
-        "src_ymf_the_green_triangle_1939_07_01",
-        "src_ymf_the_green_triangle_1939_07_29",
-        "src_ymf_the_green_triangle_1940_08_04",
-        "src_ymf_the_green_triangle_1940_08_22",
-        "src_ymf_ka_news_1981_04_21",
-        "src_ymf_ka_news_1978_01",
-        "src_ymf_ka_news_1979_12_01",
-        "src_ymf_ka_news_1981_02_06",
-        "src_kidd_international_legacy",
-        "src_georgian_spirit_1967",
-        "src_passionate_educators",
-        "src_kanawana_physical_archive_scans_2026",
-        "src_ymf_the_green_triangle_1937_03_30",
-        "src_ia_kanawana_report_1964"
+        "src_ymf_the_green_triangle_1940_07_21"
       ],
       "open_questions": 5,
       "cross_links": [
-        "camp-songs-cheers",
-        "centennial-1967",
-        "council-ring",
-        "directors-index",
-        "lv-games",
-        "myths-and-legends",
-        "pip-alumni-award",
-        "programs-activities",
-        "section-names",
-        "stuart-mclean",
-        "the-kanawana-site",
+        "documents/green-triangle",
+        "history/centennial-1967",
+        "people/directors-index",
+        "site/council-ring",
+        "site/kanawana-post-office",
+        "traditions/badges-and-honours",
+        "traditions/camp-songs-cheers",
+        "traditions/circus-and-cuckoo-day",
+        "traditions/fires-of-friendship",
+        "traditions/lv-games",
+        "traditions/motto-and-spelling",
+        "traditions/myths-and-legends",
         "traditions/order-of-owens",
-        "traditions/knights-of-kanawana"
+        "traditions/pip-alumni-award",
+        "traditions/plaque-culture",
+        "traditions/programs-activities",
+        "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 14499,
+      "word_count": 2049,
       "notes": "E1 REVIEW (2026-02-19): Fixed non-existent src_concordia_12B04 in header (removed; src_concordia_atom_12B04 already present). Fixed '131-year history' ambiguity to 'more than 130 years'. All claims cited, dates consistent, names cross-checked, tone encyclopedic. | 2026-08-14: cross-linked to the new traditions/order-of-owens.md. | 2026-08-14: NEW prose section on the Order of the Knights of Kanawana, giving the proclamation text and the six challenges for knighthood (previously the KB held the oath and the 1980-2009 roll but not the criteria). NOTE: this article is E1-reviewed and has received substantive new content; warrants a re-REVIEW pass. | 2026-08-14 (2nd pass): charter mined further -- A/B/C skill-grading system across named activities (f_2004), 'Kamp' spelling in challenge 5 corroborating the pre-2005 usage (f_2005), and the birchbark medium/composition (f_2006).",
       "tags": {
         "era": [
@@ -3666,7 +3712,7 @@
       "article_id": "the-kanawana-site",
       "title": "The Kanawana Site",
       "wiki_folder": "site",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -3723,6 +3769,12 @@
           "by": "auto",
           "task": "RESEARCH",
           "note": "The post office's closing bracket goes from about a decade to about a year, on the table's own legend read edition by edition: undaggered in 1951, 1954 and 1956, daggered in 1957 and after. Two supersessions in place -- the undated 1950s volumes, which state their years on their title pages, and the old 1955-to-mid-1960s bracket. Opening end corroborated from the 1910 and 1911 editions."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 3,
@@ -3826,78 +3878,55 @@
         "f_1525",
         "f_2198",
         "f_6301",
-        "f_6302"
+        "f_6302",
+        "f_1428",
+        "f_1572",
+        "f_4890",
+        "f_5615",
+        "f_5662",
+        "f_5704"
       ],
       "sources_cited": [
-        "src_batshaw_camp_weredale",
-        "src_canadian_almanac_1917_1918",
-        "src_canadian_summer_job_directory_2006_2008",
-        "src_concordia_atom_12B01",
-        "src_concordia_atom_12F",
-        "src_flickr_kanawana_plaque_album",
-        "src_guide_officiel_postal_1917",
-        "src_ia_canadian_camping_collection",
-        "src_ia_kanawana_place_to_grow_1988",
-        "src_ia_kanawana_report_1964",
-        "src_ia_kanawana_report_1970",
-        "src_oral_aronson",
-        "src_oral_aronson_julien_tasse_caretaker",
-        "src_oral_aronson_sanctum_suez_raku",
-        "src_po_dept_annual_report_1915",
-        "src_rand_mcnally_quebec_1911",
-        "src_sessional_papers_1919",
-        "src_summer_camps_and_programs_1983",
-        "src_upu_dictionnaire_bureaux_poste_1909_1912",
-        "src_vss_plan_urbanisme_2024",
-        "src_vss_reglement_zonage_222_2008",
-        "src_wikimapia_kanawana",
-        "src_mcgraw_hill_directory_almanac_canada_1960s",
-        "src_ymf_sgw_ymca_annual_report_1952",
-        "src_ymf_sgw_ymca_annual_report_1953",
-        "src_ymf_sgw_ymca_annual_report_1957",
-        "src_ymf_sgw_ymca_annual_report_1958",
-        "src_ymf_sgw_ymca_annual_report_1963",
-        "src_ymf_sgw_ymca_annual_report_2006",
-        "src_ymf_sgw_ymca_annual_report_1919_montreal_men",
-        "src_ymf_sgw_ymca_annual_report_1933",
-        "src_ymf_sgw_ymca_annual_report_1913",
-        "src_ymf_ka_news_1977_12_01",
-        "src_mcgill_daily_1949_05_25",
-        "src_mcgill_daily_1989_02_20",
-        "src_ymf_sgw_ymca_annual_report_1920",
-        "src_ymf_1936_kamp_kanawana_broadcast_station_cfcf",
-        "src_ymcaq_kanawana_lodging_rental_2026",
-        "src_ymf_sgw_ymca_annual_report_1951",
-        "src_flickr_kanawana_concordia_historical_album",
-        "src_kanawana_physical_archive_scans_2026",
-        "src_ia_canadian_camping_1953_06",
-        "src_ymf_the_gas_bag_extra_vol_13_no_1",
-        "src_ia_kanawana_report_1977",
-        "src_ia_kanawana_history_1951",
-        "src_newspapers_gazette_1918b",
+        "src_brochure_1921",
         "src_brochure_1922",
-        "src_concordia_12B03",
-        "src_ymf_sgw_ymca_annual_report_1950",
-        "src_ymf_sgw_ymca_annual_report_1954",
-        "src_ymf_sgw_ymca_annual_report_1955",
-        "src_ymf_sgw_ymca_annual_report_1956",
-        "src_ia_kanawana_report_1979",
-        "src_ymf_sgw_ymca_annual_report_1917"
+        "src_ct_fiches_kanawana_2026",
+        "src_donneesquebec_bnlq_2026",
+        "src_flickr_kanawana_concordia_historical_album",
+        "src_history_1935",
+        "src_ia_kanawana_directors_report_1976",
+        "src_ia_kanawana_history_1951",
+        "src_ia_kanawana_place_to_grow_1988",
+        "src_ia_kanawana_report_1969",
+        "src_ia_kanawana_report_1970",
+        "src_ia_kanawana_report_1977",
+        "src_ia_kanawana_report_1978",
+        "src_vss_plan_urbanisme_2024",
+        "src_ymcaq_kanawana_lodging_rental_2026",
+        "src_ymf_1936_kamp_kanawana_broadcast_station_cfcf",
+        "src_ymf_sgw_ymca_annual_report_2006"
       ],
       "open_questions": 3,
       "cross_links": [
-        "founding-1894",
-        "council-ring",
-        "harold-cross",
-        "canoe-trips",
-        "traditions-and-culture",
-        "camp-otoreke",
-        "lake-wilson",
-        "j-w-mcconnell",
-        "places-and-locations"
+        "history/first-years-at-lake-kanawana",
+        "history/kanawana-today",
+        "people/j-w-mcconnell",
+        "people/page-family",
+        "site/camp-becsies",
+        "site/camp-otoreke",
+        "site/council-ring",
+        "site/dining-hall",
+        "site/indigenous-names-and-land",
+        "site/kanawana-buildings",
+        "site/kanawana-land",
+        "site/kanawana-post-office",
+        "site/lake-wilson",
+        "site/places-and-locations",
+        "site/the-lookout",
+        "traditions/environmental-history",
+        "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 14181,
+      "word_count": 1608,
       "notes": "E1 REVIEW (2026-02-19): Added ^4 citation for 1921 brochure (railway route). Fixed 'gorgeous views' promotional language. Standardized 'Harold C. Cross'. Added camp-otoreke cross-link. Removed KB fact IDs from Sources section. All claims cited, tone neutral. 2026-06-20: Added Indigenous territory context (f_1315) and Mille-Isles regional history (f_1314). 2026-06-21: Added 1976 Lovell's directory listing (f_1331) and 2023 superintendent's house fire (f_1333). | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- fixed a malformed header (the 'Sources:' field was listing raw source IDs instead of a count), moved the embedded 'Correction (2026-07-10)' paragraph about the Weredale lease into a new Research Notes > Revision History section (this article previously had no Research Notes section at all). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -4600,7 +4629,7 @@
         "cushing-family"
       ],
       "file_id": null,
-      "word_count": 2656,
+      "word_count": 2662,
       "notes": "RALPH R1 (2026-02-26): Lake Wilson naming claim CANNOT BE VERIFIED — plausible but no documentary evidence. McConnell family tree confirmed. YMCA connection 1901-1963 documented. 10 new KB facts (f_0516-f_0525). 1 new source (Fong biography). Research SATURATED for online sources. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header (was listing raw source IDs). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -5131,9 +5160,9 @@
     },
     {
       "article_id": "places-and-locations",
-      "title": "Places and Locations at Camp Kanawana",
+      "title": "Places and Names at Kanawana",
       "wiki_folder": "site",
-      "status": "E1-reviewed",
+      "status": "draft",
       "status_history": [
         {
           "status": "stub",
@@ -5171,6 +5200,12 @@
           "by": "auto",
           "task": "RESEARCH",
           "note": "The Lookout section rewritten off the new article: the building survives as F18 on the 2025 map, the name is documented from 1932, and the \"Pre-1894\" heading and chronology row are replaced, since the camp only reached Saint-Sauveur in 1910 and no document dates the building."
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -5283,70 +5318,42 @@
         "f_6302"
       ],
       "sources_cited": [
-        "src_brochure_1921",
         "src_brochure_1922",
-        "src_brochure_1923",
-        "src_cache_sgw_ymca_annual_report_1934",
-        "src_cache_sgw_ymca_annual_report_1937",
-        "src_cca_ross_macdonald_kanawana",
-        "src_clivus_multrum_projects",
-        "src_concordia_12B03",
-        "src_concordia_fonds",
-        "src_ct_fiches_kanawana_2026",
-        "src_donneesquebec_bnlq_2026",
-        "src_gas_bag_1923",
+        "src_flickr_kanawana_concordia_historical_album",
+        "src_flickr_kanawana_plaque_album",
         "src_green_triangle_1938",
         "src_history_1935",
-        "src_ia_kanawana_directors_report_1976",
-        "src_ia_kanawana_history_1951",
-        "src_ia_kanawana_place_to_grow_1988",
-        "src_ia_kanawana_report_1969",
         "src_ia_kanawana_report_1974",
-        "src_ia_kanawana_report_1977",
         "src_ia_kanawana_report_1978",
         "src_ia_kanawana_report_1979",
         "src_ia_kanawana_report_1987",
-        "src_ia_ymca_montreal_annual_reports_collection",
-        "src_journal_acces_fire_2023",
-        "src_ka_news_1980",
-        "src_kanawana_facts",
         "src_kk_prep_guide_2025",
-        "src_lapresse_ymca_2018",
-        "src_mcconnell_foundation_ymca",
         "src_mcmorris_thesis",
-        "src_mysummercamps_kanawana",
-        "src_oral_aronson",
-        "src_photo_trudeau_letter_1978",
-        "src_ymca_website",
-        "src_ymf_1928_kamp_kanawana_map",
-        "src_ymf_1936_kamp_kanawana_broadcast_station_cfcf",
+        "src_ymf_kanawana_orienteering_map_1974",
         "src_ymf_sgw_ymca_annual_report_1926",
-        "src_ymf_sgw_ymca_annual_report_1927",
-        "src_ymf_sgw_ymca_community_report_2010_fr",
-        "src_ymf_the_gas_bag_extra_vol_13_no_1",
-        "src_ymf_the_green_triangle_1933_08_12",
         "src_ymf_the_green_triangle_1935_06_30",
         "src_ymf_the_green_triangle_1935_07_06",
-        "src_ymf_the_green_triangle_1935_07_13",
-        "src_ymf_the_green_triangle_1938_07_09",
-        "src_ymf_the_green_triangle_1938_07_16",
-        "src_ymf_the_green_triangle_1938_08_06"
+        "src_ymf_the_green_triangle_1938_07_16"
       ],
       "open_questions": 6,
       "cross_links": [
-        "the-kanawana-site",
-        "council-ring",
-        "lake-wilson",
-        "camp-otoreke",
-        "founding-1894",
-        "harold-cross",
-        "traditions-and-culture",
-        "myths-and-legends",
-        "lv-games",
-        "the-lookout"
+        "people/greig-macdiarmid",
+        "site/camp-becsies",
+        "site/council-ring",
+        "site/indigenous-names-and-land",
+        "site/kanawana-buildings",
+        "site/kanawana-post-office",
+        "site/lake-wilson",
+        "site/les-voyageurs-de-la-verendrye",
+        "site/named-places-and-camp-vocabulary",
+        "site/the-kanawana-site",
+        "site/the-lookout",
+        "site/voyageurs-lac-landron",
+        "traditions/myths-and-legends",
+        "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 10600,
+      "word_count": 1549,
       "notes": "Stub created 2026-02-27. Comprehensive inventory of named places, buildings, structures (current and historical). Includes Grand Portage and Longhouse from oral tradition (no written documentation found). Superintendent's house fire May 2023. Infirmary (5 beds), 30ft climbing wall, workshop pavilion added from web research. 13 open questions.",
       "tags": {
         "era": [
@@ -5505,7 +5512,7 @@
         "traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 4317,
+      "word_count": 4327,
       "notes": "E1 REVIEW (2026-03-02): 10 fixes applied. Father-son inference reframed as neutral hypothesis. Earliest publication contradiction resolved. Kamp→Camp standardized. Hendry relocated. Unsourced synthesis removed. All 7 criteria PASS. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -5631,7 +5638,7 @@
         "the-kanawana-site"
       ],
       "file_id": null,
-      "word_count": 3072,
+      "word_count": 3078,
       "notes": "2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass (final article of 8) -- fixed a malformed header (the 'Sources:' field was listing raw source IDs instead of a count), moved the embedded 'Correction (2026-07-10)' paragraph into a new Research Notes > Revision History section, and fixed a real inconsistency the sediment had introduced: the Overview still described the two-site plan as 'ultimately abandoned' even though the article's own later correction established a signed 1979 lease and joint files through 1981-82 -- rewritten to match. Corrected open_questions count (was stale at 5, actual is 6, counting sub-item 2a). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -5814,7 +5821,7 @@
         "traditions/order-of-owens"
       ],
       "file_id": null,
-      "word_count": 1467,
+      "word_count": 1473,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6057,7 +6064,7 @@
         "wartime-kanawana"
       ],
       "file_id": null,
-      "word_count": 2825,
+      "word_count": 2831,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -6512,7 +6519,7 @@
         "maureen-mcbride"
       ],
       "file_id": null,
-      "word_count": 7687,
+      "word_count": 7691,
       "notes": "2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- removed duplicate old-style HTML-comment header, moved the c_018 and c_002 editorial-resolution narratives out of prose into a new visible Revision History section, trimmed the header's dated parenthetical. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -7519,7 +7526,7 @@
         "acid-rain"
       ],
       "file_id": null,
-      "word_count": 8835,
+      "word_count": 8842,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- trimmed the header's dated parenthetical; fixed a genuine citation-numbering bug where the Sources list had two entries each numbered '17.' and '22.' (disambiguated as 17b./22b., three inline markers corrected to point at the right one). No facts, source content, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -7637,7 +7644,7 @@
         "founding-1894"
       ],
       "file_id": null,
-      "word_count": 2427,
+      "word_count": 2433,
       "notes": "2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- removed duplicate old-style HTML-comment header (already had the new standardized header alongside it), moved the embedded 'Correction (2026-07-09)' paragraph into a new visible Revision History section, rewrote surrounding prose to state current understanding only. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8269,7 +8276,7 @@
         "site/camp-dorval"
       ],
       "file_id": null,
-      "word_count": 3476,
+      "word_count": 3482,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header, softened a dated bold-label marker in prose. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8581,7 +8588,7 @@
         "places-and-locations"
       ],
       "file_id": null,
-      "word_count": 4703,
+      "word_count": 4713,
       "tags": {
         "era": [
           "1970s",
@@ -9049,7 +9056,7 @@
         "wartime-kanawana"
       ],
       "file_id": null,
-      "word_count": 1325,
+      "word_count": 1331,
       "notes": "2026-07-11: Workstream C1 spawn. Synthesizes existing facts from directors-index.md and wartime-kanawana.md prior RESEARCH passes -- no new research conducted.",
       "tags": {
         "era": [
@@ -9629,7 +9636,7 @@
         "founding-1894"
       ],
       "file_id": null,
-      "word_count": 2330,
+      "word_count": 2336,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md \"Other Notable Alumni\" section. Synthesizes existing research including myths-and-legends.md Batch 7 finding (1951 primary source naming Charlton as the person who proposed the camp name). Fixed a pre-existing link-text bug in myths-and-legends.md (text \"R.L. Charlton\" was linked to people/ralph-dawson instead of a Charlton article). Corrected a dangling source_id reference (src_concordia_fonds_12A -> src_concordia_p0145_12a_finding_aid, affecting f_1151) in kb/facts.json while preparing this article. | 2026-07-11: p_214 VERIFY -- Open Question 3 marked exhausted (5-surface Furness fleet search, zero matches).",
       "tags": {
         "era": [
@@ -10080,7 +10087,7 @@
         "traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 6176,
+      "word_count": 6189,
       "notes": "2026-07-11: Workstream C3 spawn -- newsletter/award/symbol synthesized into standalone article, cited as a source in 13+ articles but never its own subject. No new research conducted. Corrected two dangling source_id references (src_web_readers_digest_buckland -> src_readers_digest_camp_shapes_lives; src_ia_green_triangle_1938 -> src_green_triangle_1938) in kb/facts.json while preparing this article. | 2026-08-14 p_226: applied the programs/places BLOCKING fixes from the p_218 audit.",
       "tags": {
         "era": [
@@ -10282,7 +10289,7 @@
         "site/council-ring"
       ],
       "file_id": null,
-      "word_count": 1543,
+      "word_count": 1548,
       "notes": "2026-07-11: Workstream C4 spawn (1 of 4). Connective-narrative synthesis, no new research conducted. | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -10839,7 +10846,7 @@
         "camp-becsies"
       ],
       "file_id": null,
-      "word_count": 3070,
+      "word_count": 3074,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy -- mis-categorized originally, since he's a substantially-documented 1935-1938 Camp Chief, not a plaque-only name. No new research conducted.",
       "tags": {
         "era": [
@@ -11200,7 +11207,7 @@
         "people/sean-day"
       ],
       "file_id": null,
-      "word_count": 4036,
+      "word_count": 4044,
       "tags": [
         "awards",
         "canoe-tripping",
@@ -12020,7 +12027,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 2089
+      "word_count": 2093
     },
     {
       "article_id": "knights-of-kanawana",
@@ -12065,7 +12072,7 @@
         "history/coeducation-gender"
       ],
       "file_id": null,
-      "word_count": 1827
+      "word_count": 1834
     },
     {
       "article_id": "named-places-and-camp-vocabulary",
@@ -12120,9 +12127,9 @@
     },
     {
       "article_id": "plaque-culture",
-      "title": "What the Plaques Say Besides Names",
+      "title": "What the Plaques Say",
       "wiki_folder": "traditions",
-      "status": "R3-verified",
+      "status": "draft",
       "status_history": [
         {
           "status": "draft",
@@ -12135,6 +12142,12 @@
           "at": "2026-09-02T11:46:42Z",
           "by": "auto",
           "task": "VERIFY"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -12154,25 +12167,36 @@
         "f_1697",
         "f_2351",
         "f_2352",
-        "f_2353"
+        "f_2353",
+        "f_2457",
+        "f_5717",
+        "f_5798",
+        "f_5805",
+        "f_5897"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
+        "src_ia_kanawana_report_1977",
+        "src_ia_kanawana_report_1978",
         "src_ia_kanawana_report_1987",
         "src_oral_aronson_sanctum_suez_raku",
-        "src_ia_kanawana_report_1978",
-        "src_ia_kanawana_report_1977"
+        "src_ymf_sgw_ymca_annual_report_1995"
       ],
       "open_questions": 3,
       "cross_links": [
-        "traditions/traditions-and-culture",
-        "traditions/camp-songs-cheers",
-        "site/indigenous-names-and-land",
         "meta/plaque-audit",
-        "site/the-kanawana-site"
+        "people/joanna-hoad",
+        "site/council-ring",
+        "site/dining-hall",
+        "site/indigenous-names-and-land",
+        "traditions/camp-songs-cheers",
+        "traditions/circus-and-cuckoo-day",
+        "traditions/cit-lit-program",
+        "traditions/lv-games",
+        "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 2372
+      "word_count": 1552
     },
     {
       "article_id": "julien-tasse",
@@ -12227,7 +12251,7 @@
         "people/directors-index"
       ],
       "file_id": null,
-      "word_count": 2040,
+      "word_count": 2051,
       "reader_facing": true
     },
     {
@@ -12342,7 +12366,7 @@
         "quebec-camping-association"
       ],
       "file_id": null,
-      "word_count": 5254
+      "word_count": 5258
     },
     {
       "article_id": "oldest-camp-question",
@@ -12517,7 +12541,7 @@
         "site/camp-otoreke"
       ],
       "file_id": null,
-      "word_count": 1908
+      "word_count": 1913
     },
     {
       "article_id": "points-of-contact",
@@ -13283,51 +13307,73 @@
           "at": "2026-09-07T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 0,
       "kb_facts_used": [
         "f_6124",
         "f_6125",
-        "f_6121"
+        "f_6121",
+        "f_1564",
+        "f_5018",
+        "f_5025",
+        "f_5051",
+        "f_5054",
+        "f_5089",
+        "f_5094",
+        "f_5097",
+        "f_5109",
+        "f_5614",
+        "f_6119",
+        "f_6122",
+        "f_6236",
+        "f_6238"
       ],
       "sources_cited": [
         "src_cache_sgw_ymca_annual_report_1966_67",
         "src_cache_sgw_ymca_annual_report_1967",
-        "src_porter_sargent_guides_1983_1987",
+        "src_concordia_fonds",
+        "src_flickr_kanawana_plaque_album",
+        "src_ia_canadian_camping_1975_01",
+        "src_mcmorris_thesis",
+        "src_ymcaq_kanawana_expedition_leadership_pages_2026",
         "src_ymf_1959_report_of_older_boys_camps_summer",
         "src_ymf_1960_les_voyageurs_de_la_verendrye_report",
+        "src_ymf_1960_the_adventures_of_the_voyageurs_of_verendrye_brochure",
+        "src_ymf_1963_explorations_into_quebecs_wild_north_brochure",
         "src_ymf_1963_les_voyageurs_de_la_verendrye_annual_report",
-        "src_ymf_1966_les_voyageurs_de_la_verendrye_report",
         "src_ymf_1967_les_voyageurs_de_la_verendrye_camp_directors_report",
-        "src_ymf_1969_les_voyageurs_de_la_verendrye_report",
         "src_ymf_1970_les_voyageurs_de_la_verendrye_directors_report",
-        "src_ymf_1973_08_19_les_voyageurs_de_la_verendrye_final_report",
         "src_ymf_1974_les_voyageurs_de_la_verendrye_report_on_summer",
-        "src_ymf_1979_les_voyageurs_de_la_verendrye_report",
+        "src_ymf_1982_les_voyageurs_de_la_verendrye_review",
         "src_ymf_p0145_news_release_1970_2",
         "src_ymf_sgw_ymca_annual_report_1961",
-        "src_ymf_sgw_ymca_annual_report_1963",
         "src_ymf_sgw_ymca_annual_report_1964",
-        "src_ymf_sgw_ymca_annual_report_1968",
-        "src_ymf_1982_les_voyageurs_de_la_verendrye_review",
-        "src_ymf_1960_the_adventures_of_the_voyageurs_of_verendrye_brochure",
-        "src_ymf_sgw_ymca_annual_report_1958",
-        "src_ymf_sgw_ymca_annual_report_1962"
+        "src_ymf_sgw_ymca_annual_report_1968"
       ],
       "open_questions": 4,
       "cross_links": [
-        "traditions/canoe-trips",
+        "connections/institutional-lineage/voyageur-canoe-pageant",
+        "history/centennial-1967",
+        "history/coeducation-gender",
         "people/a-ross-seaman",
         "people/derek-walsh",
         "site/camp-otoreke",
-        "history/centennial-1967",
-        "history/coeducation-gender",
-        "connections/institutional-lineage/voyageur-canoe-pageant",
-        "traditions/lv-games"
+        "site/voyageurs-1959",
+        "site/voyageurs-lac-landron",
+        "site/voyageurs-later-years",
+        "traditions/canoe-trips",
+        "traditions/lv-games",
+        "traditions/wilderness-camp-1973"
       ],
       "file_id": null,
-      "word_count": 12766,
+      "word_count": 1399,
       "tags": [
         "spinout"
       ],
@@ -13373,7 +13419,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 1230,
+      "word_count": 1235,
       "tags": [
         "spinout"
       ],
@@ -13473,7 +13519,7 @@
         "notable-alumni"
       ],
       "file_id": null,
-      "word_count": 2837,
+      "word_count": 2843,
       "notes": "Created 2026-09-07. The two Kidds were on Kanawana's staff six years apart and were brothers; the material had accumulated inside traditions-and-culture.md's 1940 circus passage, which does not fit two biographies. Filed under notable-alumni on the hub-and-spoke test: J. Roby Kidd would warrant an article if Kanawana had never existed. One article rather than two, on the cushing-family and page-family precedent, because the Kanawana story is one story.",
       "tags": {
         "era": [
@@ -13927,7 +13973,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 769,
+      "word_count": 774,
       "tags": [
         "history"
       ],
@@ -14740,12 +14786,1007 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 2329,
+      "word_count": 2343,
       "tags": [
         "history"
       ],
       "notes": "Commissioned by the operator 2026-12-25."
+    },
+    {
+      "article_id": "kanawana-land",
+      "title": "How Kanawana Got Its Land",
+      "wiki_folder": "site",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_1808",
+        "f_2127",
+        "f_2252",
+        "f_4947",
+        "f_5082",
+        "f_5083",
+        "f_5086",
+        "f_5093",
+        "f_5193",
+        "f_5227",
+        "f_5429",
+        "f_5712",
+        "f_5817",
+        "f_5826",
+        "f_6056"
+      ],
+      "sources_cited": [
+        "src_canadian_summer_job_directory_2006_2008",
+        "src_concordia_12B03",
+        "src_ia_kanawana_history_1951",
+        "src_ia_kanawana_place_to_grow_1988",
+        "src_ia_kanawana_report_1964",
+        "src_ia_kanawana_report_1977",
+        "src_kanawana_facts",
+        "src_mcgill_daily_1989_02_20",
+        "src_mcmorris_thesis",
+        "src_ymf_ka_news_1977_12_01",
+        "src_ymf_sgw_ymca_annual_report_1907",
+        "src_ymf_sgw_ymca_annual_report_1913",
+        "src_ymf_sgw_ymca_annual_report_1917",
+        "src_ymf_sgw_ymca_annual_report_1920",
+        "src_ymf_sgw_ymca_annual_report_1952",
+        "src_ymf_sgw_ymca_annual_report_1953",
+        "src_ymf_sgw_ymca_annual_report_1957",
+        "src_ymf_sgw_ymca_annual_report_1958",
+        "src_ymf_sgw_ymca_annual_report_1963"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "connections/related-camps/camp-weredale",
+        "history/first-years-at-lake-kanawana",
+        "people/derek-walsh",
+        "people/j-w-mcconnell",
+        "people/page-family",
+        "people/rl-charlton",
+        "site/camp-becsies",
+        "site/camp-otoreke",
+        "site/kanawana-buildings",
+        "site/lake-wilson",
+        "site/the-kanawana-site",
+        "site/the-lookout"
+      ],
+      "file_id": null,
+      "word_count": 1646,
+      "tags": [
+        "site"
+      ],
+      "notes": "Split from the-kanawana-site 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "kanawana-buildings",
+      "title": "The Buildings of Kanawana",
+      "wiki_folder": "site",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_0216",
+        "f_0572",
+        "f_0575",
+        "f_1530",
+        "f_1688",
+        "f_1788",
+        "f_2120",
+        "f_2351",
+        "f_4828",
+        "f_4830",
+        "f_5178",
+        "f_5605",
+        "f_5624",
+        "f_5640",
+        "f_5646",
+        "f_5647",
+        "f_5649",
+        "f_5824",
+        "f_6280"
+      ],
+      "sources_cited": [
+        "src_brochure_1922",
+        "src_brochure_1923",
+        "src_cache_sgw_ymca_annual_report_1934",
+        "src_cache_sgw_ymca_annual_report_1937",
+        "src_cca_ross_macdonald_kanawana",
+        "src_clivus_multrum_projects",
+        "src_concordia_12B03",
+        "src_flickr_kanawana_plaque_album",
+        "src_ia_kanawana_directors_report_1976",
+        "src_ia_kanawana_history_1951",
+        "src_ia_kanawana_place_to_grow_1988",
+        "src_ia_kanawana_report_1974",
+        "src_ia_kanawana_report_1977",
+        "src_ia_kanawana_report_1978",
+        "src_ia_kanawana_report_1979",
+        "src_ia_kanawana_report_1987",
+        "src_journal_acces_fire_2023",
+        "src_lapresse_ymca_2018",
+        "src_mcconnell_foundation_ymca",
+        "src_mcmorris_thesis",
+        "src_oral_aronson",
+        "src_oral_aronson_sanctum_suez_raku",
+        "src_photo_trudeau_letter_1978",
+        "src_ymca_website",
+        "src_ymf_1936_kamp_kanawana_broadcast_station_cfcf",
+        "src_ymf_sgw_ymca_annual_report_1919_montreal_men",
+        "src_ymf_sgw_ymca_annual_report_1933",
+        "src_ymf_sgw_ymca_annual_report_1951",
+        "src_ymf_sgw_ymca_annual_report_1952",
+        "src_ymf_sgw_ymca_annual_report_1953",
+        "src_ymf_sgw_ymca_annual_report_1954",
+        "src_ymf_sgw_ymca_annual_report_1955",
+        "src_ymf_sgw_ymca_annual_report_1956",
+        "src_ymf_sgw_ymca_annual_report_1958"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "history/modern-era",
+        "people/julien-tasse",
+        "people/roy-locke",
+        "site/camp-perrot",
+        "site/council-ring",
+        "site/dining-hall",
+        "site/kanawana-land",
+        "site/places-and-locations",
+        "site/the-kanawana-site",
+        "site/the-lookout",
+        "traditions/section-names"
+      ],
+      "file_id": null,
+      "word_count": 2037,
+      "tags": [
+        "site"
+      ],
+      "notes": "Split from the-kanawana-site 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "dining-hall",
+      "title": "The Dining Hall",
+      "wiki_folder": "site",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_0196",
+        "f_1530",
+        "f_1579",
+        "f_2120",
+        "f_2357",
+        "f_2358",
+        "f_5178",
+        "f_5193",
+        "f_5625",
+        "f_5634",
+        "f_5640",
+        "f_5650"
+      ],
+      "sources_cited": [
+        "src_cca_ross_macdonald_kanawana",
+        "src_flickr_kanawana_plaque_album",
+        "src_ia_canadian_camping_1953_06",
+        "src_ia_kanawana_directors_report_1976",
+        "src_ia_kanawana_history_1951",
+        "src_ia_kanawana_place_to_grow_1988",
+        "src_ia_kanawana_report_1977",
+        "src_ia_kanawana_report_1979",
+        "src_kanawana_physical_archive_scans_2026",
+        "src_mcmorris_thesis",
+        "src_oral_aronson",
+        "src_oral_aronson_julien_tasse_caretaker",
+        "src_ymca_website",
+        "src_ymf_1936_kamp_kanawana_broadcast_station_cfcf",
+        "src_ymf_sgw_ymca_annual_report_1913",
+        "src_ymf_sgw_ymca_annual_report_1919_montreal_men",
+        "src_ymf_sgw_ymca_annual_report_1920",
+        "src_ymf_sgw_ymca_annual_report_1952",
+        "src_ymf_sgw_ymca_annual_report_1953"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "history/first-years-at-lake-kanawana",
+        "meta/plaque-audit",
+        "people/julien-tasse",
+        "people/roy-locke",
+        "site/kanawana-buildings",
+        "site/the-kanawana-site",
+        "traditions/lv-games",
+        "traditions/plaque-culture"
+      ],
+      "file_id": null,
+      "word_count": 1045,
+      "tags": [
+        "site"
+      ],
+      "notes": "Split from the-kanawana-site 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "kanawana-post-office",
+      "title": "The Kanawana Post Office",
+      "wiki_folder": "site",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_4936",
+        "f_5345",
+        "f_6265",
+        "f_6266",
+        "f_6267",
+        "f_6268",
+        "f_6269",
+        "f_6270",
+        "f_6271",
+        "f_6272",
+        "f_6301"
+      ],
+      "sources_cited": [
+        "src_canadian_almanac_1917_1918",
+        "src_mcgraw_hill_directory_almanac_canada_1960s",
+        "src_po_dept_annual_report_1911",
+        "src_po_dept_annual_report_1912",
+        "src_po_dept_annual_report_1913",
+        "src_po_dept_annual_report_1915",
+        "src_po_quebec_distribution_1919",
+        "src_postal_guide_1927_08_fr",
+        "src_postal_guide_1939",
+        "src_postal_guide_1954",
+        "src_rand_mcnally_quebec_1911",
+        "src_sessional_papers_1919",
+        "src_ymf_the_green_triangle_1935_07_06"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "history/first-years-at-lake-kanawana",
+        "history/kanawana-today",
+        "history/postwar-gap",
+        "site/places-and-locations",
+        "site/the-kanawana-site",
+        "traditions/traditions-and-culture"
+      ],
+      "file_id": null,
+      "word_count": 798,
+      "tags": [
+        "site"
+      ],
+      "notes": "Split from the-kanawana-site 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "a-day-at-camp",
+      "title": "A Day at Camp",
+      "wiki_folder": "traditions",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_0140",
+        "f_5003",
+        "f_5067",
+        "f_5603"
+      ],
+      "sources_cited": [
+        "src_green_triangle_1938",
+        "src_kk_prep_guide_2026",
+        "src_ymf_1936_kamp_kanawana_broadcast_station_cfcf",
+        "src_ymf_sgw_ymca_annual_report_1927"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "history/interwar-era",
+        "history/kanawana-today",
+        "site/council-ring",
+        "site/lake-wilson",
+        "traditions/camp-songs-cheers",
+        "traditions/programs-activities",
+        "traditions/swimming-at-kanawana"
+      ],
+      "file_id": null,
+      "word_count": 1188,
+      "tags": [
+        "traditions"
+      ],
+      "notes": "Split from programs-activities 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "swimming-at-kanawana",
+      "title": "Swimming at Kanawana",
+      "wiki_folder": "traditions",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_0314",
+        "f_4929",
+        "f_5003",
+        "f_5064",
+        "f_5086",
+        "f_5167",
+        "f_5168",
+        "f_5240",
+        "f_5603",
+        "f_5676",
+        "f_5797"
+      ],
+      "sources_cited": [
+        "src_flickr_kanawana_plaque_album",
+        "src_gas_bag_1923",
+        "src_ia_canadian_camping_collection",
+        "src_ia_kanawana_report_1970",
+        "src_ia_kanawana_report_1978",
+        "src_ia_margaret_eaton_album_168_1928",
+        "src_kk_prep_guide_2026",
+        "src_ymf_1936_kamp_kanawana_broadcast_station_cfcf",
+        "src_ymf_sgw_ymca_annual_report_1921_1922",
+        "src_ymf_sgw_ymca_annual_report_1928",
+        "src_ymf_sgw_ymca_annual_report_1955"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "connections/related-camps/camp-oolahwan",
+        "people/derek-walsh",
+        "site/lake-wilson",
+        "traditions/a-day-at-camp",
+        "traditions/plaque-culture",
+        "traditions/programs-activities",
+        "traditions/traditions-and-culture"
+      ],
+      "file_id": null,
+      "word_count": 1008,
+      "tags": [
+        "traditions"
+      ],
+      "notes": "Split from programs-activities 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "values-for-living",
+      "title": "Values for Living: The Tent Group in the 1950s",
+      "wiki_folder": "traditions",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_5084",
+        "f_5086",
+        "f_5087",
+        "f_5088",
+        "f_5100",
+        "f_5256"
+      ],
+      "sources_cited": [
+        "src_ia_sgw_ymca_annual_report_1959_short",
+        "src_ymf_news_release_1969_05_13_202501",
+        "src_ymf_sgw_ymca_annual_report_1955",
+        "src_ymf_sgw_ymca_annual_report_1957",
+        "src_ymf_sgw_ymca_annual_report_1958",
+        "src_ymf_sgw_ymca_annual_report_1960",
+        "src_ymf_sgw_ymca_annual_report_1961"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "history/postwar-gap",
+        "people/a-ross-seaman",
+        "people/hedley-dimock",
+        "traditions/cit-lit-program",
+        "traditions/programs-activities"
+      ],
+      "file_id": null,
+      "word_count": 899,
+      "tags": [
+        "traditions"
+      ],
+      "notes": "Split from programs-activities 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "horses-and-farm-animals",
+      "title": "Horses and Farm Animals at Kanawana",
+      "wiki_folder": "traditions",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_2412",
+        "f_5100",
+        "f_5672",
+        "f_5692",
+        "f_5793",
+        "f_5809"
+      ],
+      "sources_cited": [
+        "src_ia_kanawana_report_1969",
+        "src_ia_kanawana_report_1970",
+        "src_ia_kanawana_report_1971",
+        "src_ia_kanawana_report_1987",
+        "src_kk_prep_guide_2026",
+        "src_ymf_news_release_1969_05_13_202501"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "history/coeducation-gender",
+        "history/kanawana-in-the-1980s",
+        "people/julien-tasse",
+        "traditions/environmental-history",
+        "traditions/programs-activities"
+      ],
+      "file_id": null,
+      "word_count": 785,
+      "tags": [
+        "traditions"
+      ],
+      "notes": "Split from programs-activities 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "wilderness-camp-1973",
+      "title": "Wilderness Camp, 1973",
+      "wiki_folder": "traditions",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_5478",
+        "f_5479"
+      ],
+      "sources_cited": [
+        "src_ymf_1973_wilderness_camp_directors_report"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "people/derek-walsh",
+        "site/les-voyageurs-de-la-verendrye",
+        "traditions/canoe-trips",
+        "traditions/programs-activities"
+      ],
+      "file_id": null,
+      "word_count": 901,
+      "tags": [
+        "traditions"
+      ],
+      "notes": "Split from programs-activities 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "groups-at-kanawana",
+      "title": "Visiting Groups at Kanawana",
+      "wiki_folder": "traditions",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_1117",
+        "f_1819",
+        "f_2249",
+        "f_5767",
+        "f_5796",
+        "f_5800"
+      ],
+      "sources_cited": [
+        "src_awesome_foundation_familles",
+        "src_cache_sgw_ymca_annual_report_1996",
+        "src_ia_canadian_camping_collection",
+        "src_ia_kanawana_report_1978",
+        "src_ia_kanawana_report_1979",
+        "src_lapresse_fitspirit_2011",
+        "src_vss_journee_plein_air",
+        "src_ymf_sgw_ymca_annual_report_1996_fr",
+        "src_ymf_sgw_ymca_annual_report_1998"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "history/project-noosphere",
+        "site/the-kanawana-site",
+        "traditions/environmental-history",
+        "traditions/french-language-camping",
+        "traditions/programs-activities",
+        "traditions/winter-programming"
+      ],
+      "file_id": null,
+      "word_count": 907,
+      "tags": [
+        "traditions"
+      ],
+      "notes": "Split from programs-activities 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "motto-and-spelling",
+      "title": "Non Nobis Solum and the K in Kamp",
+      "wiki_folder": "traditions",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_0607",
+        "f_1567",
+        "f_1570",
+        "f_1581",
+        "f_1751",
+        "f_1767",
+        "f_1768"
+      ],
+      "sources_cited": [
+        "src_becket_mottos",
+        "src_brochure_1922",
+        "src_hayowentha",
+        "src_ia_green_triangle_collection",
+        "src_kanawana_physical_archive_scans_2026",
+        "src_lcc_lion_2024",
+        "src_lcc_lion_magazine_2024",
+        "src_mcmorris_thesis",
+        "src_newspapers_gazette_1913",
+        "src_wayback_ymcakanawana_homepage_2005_2015",
+        "src_wayback_ymcamontreal_annualreport_2003_2004",
+        "src_wikipedia_non_nobis_solum",
+        "src_ymca_quebec_pip_skinner",
+        "src_ymf_sgw_ymca_annual_report_2001_2002",
+        "src_ymf_sgw_ymca_annual_report_2002_2003",
+        "src_ymf_sgw_ymca_annual_report_2004_2005",
+        "src_ymf_the_green_triangle_1932_07_23"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "documents/green-triangle",
+        "people/notable-alumni/carol-skinner",
+        "people/notable-alumni/stuart-mclean",
+        "site/indigenous-names-and-land",
+        "traditions/badges-and-honours",
+        "traditions/knights-of-kanawana",
+        "traditions/pip-alumni-award",
+        "traditions/traditions-and-culture"
+      ],
+      "file_id": null,
+      "word_count": 1216,
+      "tags": [
+        "traditions"
+      ],
+      "notes": "Split from traditions-and-culture 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "circus-and-cuckoo-day",
+      "title": "The Circus and Cuckoo Day",
+      "wiki_folder": "traditions",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_5805",
+        "f_6231"
+      ],
+      "sources_cited": [
+        "src_gazette_1942_parade",
+        "src_history_1935",
+        "src_ia_canadian_camping_1950_06",
+        "src_ia_kanawana_report_1977",
+        "src_kidd_international_legacy",
+        "src_newspapers_gazette_1942",
+        "src_ymf_the_green_triangle_1932_07_30",
+        "src_ymf_the_green_triangle_1932_08_06",
+        "src_ymf_the_green_triangle_1932_08_13",
+        "src_ymf_the_green_triangle_1932_08_20",
+        "src_ymf_the_green_triangle_1932_08_27",
+        "src_ymf_the_green_triangle_1933_08_05",
+        "src_ymf_the_green_triangle_1935_07_06",
+        "src_ymf_the_green_triangle_1935_07_13",
+        "src_ymf_the_green_triangle_1935_07_27",
+        "src_ymf_the_green_triangle_1938_08_06",
+        "src_ymf_the_green_triangle_1939_07_01",
+        "src_ymf_the_green_triangle_1940_07_29",
+        "src_ymf_the_green_triangle_1940_08_22"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "documents/green-triangle",
+        "history/girls-at-a-boys-camp",
+        "history/interwar-era",
+        "people/a-ross-seaman",
+        "people/greig-macdiarmid",
+        "people/howie-langille",
+        "people/notable-alumni/kidd-brothers",
+        "people/page-family",
+        "people/rh-hanagan",
+        "traditions/fires-of-friendship",
+        "traditions/plaque-culture",
+        "traditions/traditions-and-culture"
+      ],
+      "file_id": null,
+      "word_count": 1793,
+      "tags": [
+        "traditions"
+      ],
+      "notes": "Split from traditions-and-culture 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "fires-of-friendship",
+      "title": "Fires of Friendship",
+      "wiki_folder": "traditions",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_2391",
+        "f_5629"
+      ],
+      "sources_cited": [
+        "src_camp_fuller_depression",
+        "src_history_1935",
+        "src_ia_kanawana_report_1964",
+        "src_mcmorris_thesis",
+        "src_ymca_europe_friendship_torch",
+        "src_ymf_1965_the_chestnut",
+        "src_ymf_the_green_triangle_1932_07_30",
+        "src_ymf_the_green_triangle_1932_08_06",
+        "src_ymf_the_green_triangle_1935_07_06",
+        "src_ymf_the_green_triangle_1935_07_13",
+        "src_ymf_the_green_triangle_1937_03_30",
+        "src_ymf_the_green_triangle_1938_06_02"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "history/girls-at-a-boys-camp",
+        "history/interwar-era",
+        "people/greig-macdiarmid",
+        "site/council-ring",
+        "traditions/canoe-trips",
+        "traditions/french-language-camping",
+        "traditions/traditions-and-culture"
+      ],
+      "file_id": null,
+      "word_count": 1518,
+      "tags": [
+        "traditions"
+      ],
+      "notes": "Split from traditions-and-culture 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "badges-and-honours",
+      "title": "Badges, Cups and the Large K",
+      "wiki_folder": "traditions",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_1581",
+        "f_1582",
+        "f_4925",
+        "f_4926"
+      ],
+      "sources_cited": [
+        "src_brochure_1922",
+        "src_gas_bag_1923",
+        "src_history_1935",
+        "src_ia_kanawana_place_to_grow_1988",
+        "src_ia_kanawana_report_1965",
+        "src_kanawana_physical_archive_scans_2026",
+        "src_photo_knights_charter_challenges",
+        "src_readers_digest_camp_shapes_lives",
+        "src_ymf_1965_the_chestnut",
+        "src_ymf_the_gas_bag_extra_vol_13_no_1",
+        "src_ymf_the_green_triangle_1932_07_23",
+        "src_ymf_the_green_triangle_1935_07_20",
+        "src_ymf_the_green_triangle_1935_07_27",
+        "src_ymf_the_green_triangle_1940_07_29"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "documents/green-triangle",
+        "site/council-ring",
+        "traditions/knights-of-kanawana",
+        "traditions/lv-games",
+        "traditions/order-of-owens",
+        "traditions/pip-alumni-award",
+        "traditions/programs-activities",
+        "traditions/swimming-at-kanawana",
+        "traditions/traditions-and-culture"
+      ],
+      "file_id": null,
+      "word_count": 1663,
+      "tags": [
+        "traditions"
+      ],
+      "notes": "Split from traditions-and-culture 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "voyageurs-1959",
+      "title": "The First Voyageurs (1959)",
+      "wiki_folder": "site",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_5017",
+        "f_5482",
+        "f_6118",
+        "f_6309"
+      ],
+      "sources_cited": [
+        "src_ymf_1959_report_of_older_boys_camps_summer",
+        "src_ymf_1960_the_adventures_of_the_voyageurs_of_verendrye_brochure",
+        "src_ymf_1963_explorations_into_quebecs_wild_north_brochure"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "people/a-ross-seaman",
+        "people/hedley-dimock",
+        "site/camp-perrot",
+        "site/lake-wilson",
+        "site/les-voyageurs-de-la-verendrye",
+        "site/voyageurs-lac-landron",
+        "site/voyageurs-later-years",
+        "traditions/canoe-trips"
+      ],
+      "file_id": null,
+      "word_count": 1692,
+      "tags": [
+        "site"
+      ],
+      "notes": "Split from les-voyageurs-de-la-verendrye 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "voyageurs-lac-landron",
+      "title": "The Voyageurs at Lac Landron (1960-1969)",
+      "wiki_folder": "site",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_5019",
+        "f_5020",
+        "f_5021",
+        "f_5022",
+        "f_5025",
+        "f_5050",
+        "f_5051",
+        "f_5052",
+        "f_5061",
+        "f_5062",
+        "f_5091",
+        "f_5094",
+        "f_5097",
+        "f_5133"
+      ],
+      "sources_cited": [
+        "src_cache_sgw_ymca_annual_report_1966_67",
+        "src_ymf_1959_report_of_older_boys_camps_summer",
+        "src_ymf_1960_les_voyageurs_de_la_verendrye_report",
+        "src_ymf_1963_les_voyageurs_de_la_verendrye_annual_report",
+        "src_ymf_1966_les_voyageurs_de_la_verendrye_report",
+        "src_ymf_1967_les_voyageurs_de_la_verendrye_camp_directors_report",
+        "src_ymf_1969_les_voyageurs_de_la_verendrye_report",
+        "src_ymf_proposed_base_camp_of_les_voyageurs_de_la_verendrye",
+        "src_ymf_sgw_ymca_annual_report_1963",
+        "src_ymf_sgw_ymca_annual_report_1964"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "people/a-ross-seaman",
+        "people/hedley-dimock",
+        "site/les-voyageurs-de-la-verendrye",
+        "site/voyageurs-1959",
+        "site/voyageurs-later-years",
+        "traditions/canoe-trips"
+      ],
+      "file_id": null,
+      "word_count": 2261,
+      "tags": [
+        "site"
+      ],
+      "notes": "Split from les-voyageurs-de-la-verendrye 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "voyageurs-later-years",
+      "title": "The Later Voyageurs (1970-1988)",
+      "wiki_folder": "site",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_1564",
+        "f_4946",
+        "f_5054",
+        "f_5055",
+        "f_5057",
+        "f_5058",
+        "f_5059",
+        "f_5060",
+        "f_5062",
+        "f_5108",
+        "f_6237",
+        "f_6238",
+        "f_6239",
+        "f_6248"
+      ],
+      "sources_cited": [
+        "src_flickr_kanawana_plaque_album",
+        "src_ia_canadian_camping_1975_01",
+        "src_kanawana_facts",
+        "src_porter_sargent_guides_1983_1987",
+        "src_ymf_1966_les_voyageurs_de_la_verendrye_report",
+        "src_ymf_1970_les_voyageurs_de_la_verendrye_directors_report",
+        "src_ymf_1973_08_19_les_voyageurs_de_la_verendrye_final_report",
+        "src_ymf_1974_les_voyageurs_de_la_verendrye_report_on_summer",
+        "src_ymf_1979_les_voyageurs_de_la_verendrye_report",
+        "src_ymf_1982_les_voyageurs_de_la_verendrye_review",
+        "src_ymf_p0145_news_release_1970_2"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "history/coeducation-gender",
+        "history/kanawana-in-the-1980s",
+        "people/derek-walsh",
+        "site/les-voyageurs-de-la-verendrye",
+        "site/voyageurs-1959",
+        "site/voyageurs-lac-landron",
+        "traditions/canoe-trips"
+      ],
+      "file_id": null,
+      "word_count": 2321,
+      "tags": [
+        "site"
+      ],
+      "notes": "Split from les-voyageurs-de-la-verendrye 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "canoe-trip-safety",
+      "title": "How Canoe Trips Got Safer (1975-1982)",
+      "wiki_folder": "connections/institutional-lineage",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_4061",
+        "f_4091",
+        "f_5021",
+        "f_5057"
+      ],
+      "sources_cited": [
+        "src_ia_canadian_camping_collection",
+        "src_ymf_1967_les_voyageurs_de_la_verendrye_camp_directors_report",
+        "src_ymf_1979_les_voyageurs_de_la_verendrye_report",
+        "src_ymf_1982_les_voyageurs_de_la_verendrye_review"
+      ],
+      "open_questions": 0,
+      "cross_links": [
+        "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/quebec-camping-association",
+        "history/kanawana-today",
+        "site/les-voyageurs-de-la-verendrye",
+        "site/voyageurs-later-years",
+        "traditions/canoe-trips",
+        "traditions/environmental-history"
+      ],
+      "file_id": null,
+      "word_count": 1571,
+      "tags": [
+        "connections"
+      ],
+      "notes": "Split from canoe-trips 2026-12-25 (project-docs/spinout-rule.md)."
     }
   ],
-  "article_count": 146
+  "article_count": 164
 }
