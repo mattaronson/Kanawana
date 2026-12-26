@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 6321,
+  "fact_count": 6322,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -113842,6 +113842,23 @@
         "Westmount YMCA"
       ],
       "date_ref": "1960-05-20",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6360",
+      "claim": "Display advertisement of the Westmount YMCA, 4585 Sherbrooke St. West, in the Westmount Examiner, 26 May 1950, p. 5: \"KAMP KANAWANA FOR BOYS. Ages 8 to 16. July 1st to Aug. 26th. Woodland Camp in the Laurentians. Expert Supervision. Boating - Swimming - Hiking. Canoeing and Sailing. Canoe Trips for Older Boys. CAMP DIRECTOR: ROY D. LOCKE.\" It has a drawing of a boy fishing from a boat.",
+      "sources": [
+        "src_westmount_examiner_1950_05_26"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Roy D. Locke",
+        "Westmount YMCA"
+      ],
+      "date_ref": "1950-05-26",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "ralph_loop"

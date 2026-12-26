@@ -12802,6 +12802,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -12820,7 +12826,8 @@
         "f_6253",
         "f_6254",
         "f_6255",
-        "f_6260"
+        "f_6260",
+        "f_6360"
       ],
       "sources_cited": [
         "src_cache_canadiancampingmagazine_vol16_no1_1963dec",
@@ -12839,6 +12846,7 @@
         "src_mcgill_daily_1949_05_25",
         "src_mcmorris_thesis",
         "src_stamp_canadian_obituary_record",
+        "src_westmount_examiner_1950_05_26",
         "src_ymf_1960_the_adventures_of_the_voyageurs_of_verendrye_brochure",
         "src_ymf_sgw_ymca_annual_report_1945",
         "src_ymf_sgw_ymca_annual_report_1948",
@@ -12867,7 +12875,7 @@
         "site/kanawana-buildings"
       ],
       "file_id": null,
-      "word_count": 1442,
+      "word_count": 1551,
       "notes": "Verified claim by claim 2026-12-23 (p_287)."
     },
     {

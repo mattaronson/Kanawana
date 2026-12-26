@@ -30571,6 +30571,24 @@
       "notes": "PDF of the issue downloaded from BAnQ and supplied by Matt Aronson, 2026-12-26. All 24 pages searched in machine text; p. 9 read as an image.",
       "read_state": "extracted",
       "read_state_basis": "read 2026-12-26: 24 pages searched, p. 9 read as an image"
+    },
+    {
+      "source_id": "src_westmount_examiner_1950_05_26",
+      "type": "periodical",
+      "title": "The Westmount Examiner, 26 May 1950",
+      "date": "1950-05-26",
+      "date_precision": "exact",
+      "origin": "user_provided",
+      "origin_url": "https://numerique.banq.qc.ca/patrimoine/details/52327/4822214",
+      "cache_path": null,
+      "char_count": 0,
+      "ingested_at": "2026-12-26T00:00:00Z",
+      "extracted": true,
+      "extraction_version": "12.21",
+      "reliability": "secondary",
+      "notes": "PDF of the issue downloaded from BAnQ and supplied by Matt Aronson, 2026-12-26. All 16 pages searched in machine text; p. 5 read as an image.",
+      "read_state": "extracted",
+      "read_state_basis": "read 2026-12-26: 16 pages searched, p. 5 read as an image"
     }
   ],
   "source_count": 1671
