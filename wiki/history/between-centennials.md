@@ -43,9 +43,6 @@ The camp also made room for children whose families could not have sent them. In
 
 [[people/derek-walsh|Derek Walsh]] directed the camp from 1974. His assistant in 1974 and 1975 had started at Kanawana as a counsellor in 1969, and was better known later as the voice of CBC's *The Vinyl Cafe*: [[people/notable-alumni/stuart-mclean|Stuart McLean]]. When McLean left Montreal for Toronto, Walsh sublet McLean's apartment.[^6]
 
-![The staff of 1976](../../assets/images/historical/p0145-02-4799-staff-1976.jpg)
-*The staff of 1976. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4799, CC BY-NC-ND 4.0.*
-
 Kerry Finucan was assistant director in 1977 and 1978. Walsh thanked him in the 1977 report for "a more flexible and relevant system of interest groups."[^7] When Walsh left in 1979, [[people/dave-twynam|Dave Twynam]] took over.
 
 ![Canoe trip plaque, 1975](../../assets/images/plaques/senior-boys-1975.jpg)
@@ -54,9 +51,6 @@ Kerry Finucan was assistant director in 1977 and 1978. Walsh thanked him in the 
 ## What camp cost in 1975
 
 The national camping directory of January 1975 shows Kanawana at a glance. It offered tripping, swimming, sailing, arts and crafts and a C.I.T. program, with a nurse in camp and a doctor on call. Four two-week sessions ran back to back from 25 June to 20 August 1975.[^8] A camper could stay for all eight weeks.
-
-![Paddling, 1974](../../assets/images/historical/p0145-02-5106-canoe-1974.jpg)
-*On the water in 1974. Concordia University Archives, YMCA of Montreal fonds, P0145-02-5106, CC BY-NC-ND 4.0.*
 
 | Length of stay, 1975 | Fee |
 |---|---|
@@ -68,6 +62,9 @@ The national camping directory of January 1975 shows Kanawana at a glance. It of
 Les Voyageurs de la Vérendrye was listed as a camp in its own right, with places for fifteen boys and five girls aged 13 to 17. Two weeks of wilderness canoeing cost $225, and three weeks cost $300.[^9]
 
 By 1976 the two were listed together, with 98 places for boys and 91 for girls. Two weeks cost $210.[^10] The summer's third session opened on 29 July, while the Olympics were on in Montreal.
+
+![The staff of 1976](../../assets/images/historical/p0145-02-4799-staff-1976.jpg)
+*The staff of 1976. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4799, CC BY-NC-ND 4.0.*
 
 ![The kitchen crew](../../assets/images/historical/concordia-1960-1980-kitchen-crew.jpg)
 *The kitchen crew, some time between 1960 and 1980. Concordia University Archives. Copyright All rights reserved by Kanawana.*
