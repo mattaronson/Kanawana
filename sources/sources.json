@@ -30287,6 +30287,38 @@
       "read_state": "partial",
       "read_state_basis": "Only the page named in the notes, read as a page image 2026-12-24.",
       "notes": "Image 4. The January 1964 issue (archive.org item N028410) has a portrait."
+    },
+    {
+      "source_id": "src_ia_p0145_camp_photographs_2026",
+      "type": "catalog_reference",
+      "title": "Photographs of Kamp Kanawana, YMCA of Montreal fonds P0145-02, Concordia University Archives",
+      "date": "1913-2001",
+      "origin_url": "https://archive.org/details/ymca-montreal-fonds",
+      "date_precision": "approximate",
+      "origin": "internet_archive",
+      "cache_path": null,
+      "char_count": 0,
+      "ingested_at": "2026-12-26T01:00:00Z",
+      "extracted": true,
+      "extraction_version": "v12.18",
+      "reliability": "primary",
+      "notes": "Fifty-four photographs, each its own Internet Archive item (P0145-02-NNNN), most uploaded 16 October 2026. All 54 viewed 2026-12-26. CC BY-NC-ND 4.0. Titles and dates are the archive's and are sometimes wrong; see f_6318."
+    },
+    {
+      "source_id": "src_ia_canadian_manhood_1914_1918",
+      "type": "periodical",
+      "title": "Canadian Manhood, the national YMCA magazine, six issues, 1914 to about 1918",
+      "date": "1914-1918",
+      "origin_url": "https://archive.org/details/canadian-manhood-vol-02-no-04",
+      "date_precision": "approximate",
+      "origin": "internet_archive",
+      "cache_path": null,
+      "char_count": 0,
+      "ingested_at": "2026-12-26T01:00:00Z",
+      "extracted": true,
+      "extraction_version": "v12.18",
+      "reliability": "primary",
+      "notes": "Read as machine text 2026-12-26: vol. 1 no. 3, vol. 2 nos. 2, 3 and 4, vol. 4 no. 4, and Enlarged Series vol. 1 no. 1. No mention of Kanawana. Twenty other national YMCA bulletins (1931-1960s) and one pamphlet uploaded the same day were read with the same result."
     }
   ],
   "source_count": 1670

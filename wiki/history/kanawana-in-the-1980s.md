@@ -51,6 +51,9 @@ No later issue of the magazine is known. [[traditions/acid-rain|The Stranger wit
 
 The buildings needed work, and through the second half of the decade they got it. Kanawana had been "the object of a rejuvenation operation" for five years, the YMCA said in its report for 1989, and $250,000 had been spent on it.[^12] The next year's report named the camp as one of three places the association was making long-term building plans for, with the Downtown YMCA and the Du Parc YMCA.[^13]
 
+![The Lodge in the 1980s](../../assets/images/historical/p0145-02-0056-lodge-1980s.jpg)
+*The Lodge in the 1980s, with a moose antler over the door. Concordia University Archives, YMCA of Montreal fonds, P0145-02-0056, CC BY-NC-ND 4.0.*
+
 ![Plaque of the staff of 1990](../../assets/images/plaques/staff-1990.jpg)
 *The staff of 1990, with a birchbark double K. Copyright All rights reserved by Kanawana.*
 

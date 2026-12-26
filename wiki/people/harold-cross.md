@@ -11,7 +11,7 @@ Harold C. Cross directed Kanawana for the summers of 1926, 1927 and 1928, and le
 
 Cross joined the YMCA's paid staff in about 1912, as the boys' worker at the North Branch in Montreal.[^2] The camp on Lake Kanawana was only a few years old. In the summer of 1913 it had 162 boys, "in charge of Messrs. D. J. Evans, Harold Cross, and H. A. Lordly for successive portions of the season."[^3]
 
-It would be thirteen years before Cross ran another season. By the next year he was General Secretary of the YMCA in Charlottetown, and from about 1915 he was overseas with the Canadian YMCA during the First World War.[^4] After that came Victoria, British Columbia, where he was again in charge of the boys' work.[^5]
+It would be thirteen years before Cross ran another season. By the next year he was General Secretary of the YMCA in Charlottetown. At the end of 1915 the national YMCA magazine called him "the recognized leader in work for teen age boys and young men" on the whole of Prince Edward Island. After that he was overseas with the Canadian YMCA during the First World War.[^4] After that came Victoria, British Columbia, where he was again in charge of the boys' work.[^5]
 
 ## Back to Montreal
 
@@ -77,7 +77,7 @@ Cross retired at the end of February 1953, "after 41 years of loyal and devoted 
 [^1]: YMCA of Montreal, annual reports for the years ending 31 March 1927, 1928 and 1929, and "Come to Kanawana," 1928. Some accounts have Cross starting in 1925, but the association's report on that summer names Philip Paterson as director. <!-- src_ymf_sgw_ymca_annual_report_1926 src_ymf_sgw_ymca_annual_report_1927 src_ymf_1928_come_to_kanawana_brochure -->
 [^2]: *YMCA Year Book and Official Rosters*, volumes for 1911-12 to 1913-14, and for 1921, which gives 1912 as the year Cross entered YMCA work. The volume for 1911-12 already lists Cross at the North Branch. <!-- src_umedia_ymca_yearbook_series src_ymca_year_book_official_rosters_1921 -->
 [^3]: YMCA of Montreal, annual report for the year ending 30 April 1914. <!-- src_ymf_sgw_ymca_annual_report_1914 -->
-[^4]: *YMCA Year Book*, 1914-15 to 1916-17. Cross is listed among the National Council's "Overseas Representatives." <!-- src_umedia_ymca_yearbook_series -->
+[^4]: *YMCA Year Book*, 1914-15 to 1916-17. Cross is listed among the National Council's "Overseas Representatives." *Canadian Manhood*, December 1915, still has Cross in Charlottetown. <!-- f_6317 src_umedia_ymca_yearbook_series src_ia_canadian_manhood_1914_1918 -->
 [^5]: *YMCA Year Book*, 1918-19 and 1921; Concordia University Archives, YMCA of Montreal fonds, P145/14H, "Personal Reminiscences-Victoria, B.C. 1919-25, by Harold C. Cross." <!-- src_umedia_ymca_yearbook_series src_ymca_year_book_official_rosters_1921 src_concordia_fonds_14H -->
 [^6]: YMCA of Montreal, annual report for the year ending 31 March 1926. Cross succeeded Cecil L. Brown, who had left for Calgary. <!-- src_ymf_sgw_ymca_annual_report_1926 -->
 [^7]: YMCA of Montreal, annual reports for the years ending 31 March 1925 and 1926. <!-- src_ymf_sgw_ymca_annual_report_1925 src_ymf_sgw_ymca_annual_report_1926 -->

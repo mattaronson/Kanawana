@@ -47,9 +47,15 @@ The lower pavilion was replaced in the fall of 1951.[^12] The next summer the ca
 
 > "Campers and staff will look back on 1952 as the year of the 'Long House'."
 
+![The Long House, July 1952](../../assets/images/historical/p0145-02-4701-long-house-1952.jpg)
+*The Long House on 6 July 1952, about a week before it was dedicated. The archive calls it "Kamp Kanawana Lodge." Concordia University Archives, YMCA of Montreal fonds, P0145-02-4701, CC BY-NC-ND 4.0.*
+
 It was opened and dedicated in the middle of July. There was a large stone fireplace and a stage. In winter it held the camp's whole fleet of 50 boats and canoes. The waterfront directors lived in it, and there were dances.[^14]
 
 A new craft shop came in 1953, "similar to the Long House" and overlooking the lake.[^15] In 1960 it was dedicated as the Millen Memorial Craft Shop.[^16]
+
+![A building in the style of the Long House](../../assets/images/historical/p0145-02-4697-craft-shop-c1952.jpg)
+*"Kamp Kanawana Lodge," about 1952. With its slanting roof and its place above the lake, this is probably the new craft shop. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4697, CC BY-NC-ND 4.0.*
 
 ![Woodworking](../../assets/images/historical/concordia-kanawana-2.jpg)
 *Woodworking above the lake, about 1955. Copyright All rights reserved by Kanawana.*

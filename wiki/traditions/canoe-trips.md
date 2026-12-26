@@ -18,6 +18,9 @@ There were awards for canoeing at Kanawana by 1920,[^1] but trips came a little 
 
 It did not take much to outfit one. Herbert Bell, a trip leader from another camp, made a list in 1926 of what two people needed for ten days in Algonquin Park, down to the six candles and the four loaves of bread. With $8 to rent the canoe, it came to $25.78.[^3]
 
+![A row of canoes](../../assets/images/historical/p0145-02-5150-canoes-at-the-dock.jpg)
+*Canoes at Kanawana, undated. Concordia University Archives, YMCA of Montreal fonds, P0145-02-5150, CC BY-NC-ND 4.0.*
+
 By 1935 Kanawana's campers were making a four-day trip to [[site/camp-otoreke|Otoreke]].[^4] The next year the first trips went to Lake Archambault, up beyond St. Donat, and in 1937 there were eight of them.[^2]
 
 ## Up north with Jack Cameron
@@ -67,6 +70,9 @@ Tripping was changing in those years, and not only at Kanawana. Life jackets bec
 ## From two miles to a hundred
 
 In the 1980s an American guide to summer camps told parents that Kanawana's trips ran "from 2 mile hikes to 100 mile wilderness canoe trips through northern Quebec according to age and ability of campers."[^17]
+
+![Paddling, 1974](../../assets/images/historical/p0145-02-5106-canoe-1974.jpg)
+*On the water in 1974. Concordia University Archives, YMCA of Montreal fonds, P0145-02-5106, CC BY-NC-ND 4.0.*
 
 In 1993, the camp's 99th summer, there were four Voyageur trips and 38 others. More than four hundred Kanawanians went paddling, in Papineau-Labelle and La Vérendrye.[^18] A month-long trip, the Adventurer, was added in 1998.[^19] For a while, in the early 2000s, there was money for a program to build canoes as well as paddle them.[^20]
 

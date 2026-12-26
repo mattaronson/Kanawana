@@ -26,6 +26,9 @@ In 1927 the camp changed direction. It had been encouraging the boys to take on 
 
 There was plenty to choose from that summer: rowing, canoeing, bandaging, boxing, knot tying, diving, birds, trees, archery and more. Men from the Forestry Department in Ottawa spent several days in camp to teach.[^7] By 1929 there was photography as well, and model aircraft, and a new craft shop for the carpenters.[^8]
 
+![Basket weaving on a log porch](../../assets/images/historical/p0145-02-5065-basket-weaving.jpg)
+*Basket weaving on the porch of a log building, undated. The big pan on the floor is for soaking the cane. Concordia University Archives, YMCA of Montreal fonds, P0145-02-5065, CC BY-NC-ND 4.0.*
+
 ## Who came to camp
 
 In 1926 the camp did something it rarely did, and wrote down who its boys were. The words belong to their time:[^9]
@@ -49,6 +52,9 @@ Three summers later the camp paper took the staff to task. In July 1939 *The Gre
 The point behind the joke was that a leader who does the campers' work robs them of the chance to learn it. "It is twice as hard to sit by and watch someone else do it badly. But this is the cross the leader must bear."
 
 The same issue introduced Ken Westervelt, a graduate of Colgate University, who had come to run nature craft. Westervelt planned a labelled nature trail, bird walks at dawn, and a museum. "We already have a fine collection of rocks and shells as a nucleus."[^17]
+
+![A canoe under sail](../../assets/images/historical/p0145-02-5084-sailing-canoe.jpg)
+*A canoe under sail "at the Y Laurentian Camp," undated. Concordia University Archives, YMCA of Montreal fonds, P0145-02-5084, CC BY-NC-ND 4.0.*
 
 ![The woodworking shop](../../assets/images/historical/concordia-1940-1960-woodworking.jpg)
 *The woodworking shop, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*

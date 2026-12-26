@@ -17,6 +17,9 @@ On 26 June 1941 the camp went on the radio. Howie Langille, who had the title of
 
 So the idea was nearly twenty years old, at least, when the plaques in the dining hall take up the story. The earliest CIT plaque we have a picture of is from 1960. It has ten names on it, and Ron McCallum is painted at the bottom as director.[^2]
 
+![Leaders sitting on logs by the lake](../../assets/images/historical/p0145-02-5063-leaders-meeting.jpg)
+*A leaders' meeting beside the lake, undated. Concordia University Archives, YMCA of Montreal fonds, P0145-02-5063, CC BY-NC-ND 4.0.*
+
 ![The CIT plaque of 1960](../../assets/images/plaques/cit-1960.jpg)
 *The CITs of 1960 and their director, Ron McCallum. Copyright All rights reserved by Kanawana.*
 

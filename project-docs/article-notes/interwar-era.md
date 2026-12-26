@@ -114,3 +114,5 @@ Checked against the 1921-1923 brochures, the 1919, 1924, 1925 and 1929 annual re
 - Council Ring: "in tiers" and "Silver Bay in 1910" removed. McMorris has neither. Jensen and Seton rest on f_1563 (inferred), now cited apart. The canvas teepee of 1927 was not said to be in the ring.
 - "The first anyone had tried" is now "the earliest we know of."
 - Not cached, checked against KB facts only: the Gazette of 1918, HistClo, Wikipedia, the Birch Bark Roll, the Motherwell obituary.
+
+- 2026-12-26: photograph of a log cabin going up in 1927 added; which building it became is not known (f_6316).

@@ -86,6 +86,9 @@ In more recent years the closing ceremony of each session has had its own song, 
 
 Many camp songs are never written down. New campers learn them from old ones, in the first days, by hearing them over and over. A counsellor at another camp, Christine Nixon of Camp Oconto, explained in 1980 why that mattered. It helps the new ones "to quickly feel like a part of camp and that they really belong."[^17]
 
+![Two guitars and a pair of drumsticks](../../assets/images/historical/p0145-02-4891-guitars-on-the-tent-steps.jpg)
+*A band on the steps of a tent, undated. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4891, CC BY-NC-ND 4.0.*
+
 Some paper has survived. Concordia's archives have Kanawana song sheets from 1925 and 1927 and song books from 1941 to 1945.[^18] The songbook of the YMCA's other camp, from about the same time, can be read in full, all 93 songs of it. [[documents/otoreke-songbook|The Otoreke Songbook]] goes through it.
 
 ## Related Articles

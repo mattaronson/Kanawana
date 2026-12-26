@@ -63,6 +63,9 @@ Les Voyageurs de la Vérendrye was listed as a camp in its own right, with place
 
 By 1976 the two were listed together, with 98 places for boys and 91 for girls. Two weeks cost $210.[^10] The summer's third session opened on 29 July, while the Olympics were on in Montreal.
 
+![The staff of 1976](../../assets/images/historical/p0145-02-4799-staff-1976.jpg)
+*The staff of 1976. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4799, CC BY-NC-ND 4.0.*
+
 ![The kitchen crew](../../assets/images/historical/concordia-1960-1980-kitchen-crew.jpg)
 *The kitchen crew, some time between 1960 and 1980. Concordia University Archives. Copyright All rights reserved by Kanawana.*
 

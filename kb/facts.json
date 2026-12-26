@@ -2,7 +2,7 @@
   "version": "12.18",
   "kb_version": "12.18",
   "migrated_from": "3.3",
-  "fact_count": 6274,
+  "fact_count": 6280,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -113015,6 +113015,104 @@
       "conflicts_with": [],
       "added_version": "12.17",
       "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6313",
+      "claim": "A photograph of the Long House: P0145-02-4701, titled \"Kamp Kanawana Lodge - July 6, 1952\", shows a long timber hall with a slanting roof on the shore, a deck full of people, a stone chimney at the back and canoes and rowing boats along the front. The archive does not call it the Long House. The identification rests on the 1952 annual report, which says a \"spacious waterfront recreation hall\" with a \"large stone fireplace\" and room for the boats was dedicated in mid-July 1952 (f_2116). P0145-02-4829, undated, shows the same building from the side with a diving board beside it. || CONFIRMED 2026-12-25: Matt Aronson recognized the building in P0145-02-4701 as the Long House.",
+      "sources": [
+        "src_ia_p0145_camp_photographs_2026",
+        "src_oral_aronson"
+      ],
+      "confidence": "inferred",
+      "category": "site",
+      "entities": [
+        "Long House"
+      ],
+      "date_ref": "1952-07-06",
+      "conflicts_with": [],
+      "added_version": "v12.18",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6314",
+      "claim": "P0145-02-4697, titled \"Kamp Kanawana Lodge [1952]\", shows a smaller building above the lake with the slanting roof and diagonal boards of the Long House, and work tables visible through its windows. The YMCA report of 1953 describes a new craft shop \"similar to the Long House\" and overlooking the lake, so this is probably that craft shop. The archive's date is in brackets, meaning a guess. Not proven.",
+      "sources": [
+        "src_ia_p0145_camp_photographs_2026"
+      ],
+      "confidence": "inferred",
+      "category": "site",
+      "entities": [
+        "craft shop",
+        "Long House"
+      ],
+      "date_ref": "c. 1952",
+      "conflicts_with": [],
+      "added_version": "v12.18",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6315",
+      "claim": "P0145-02-4791, \"Kamp Kanawana Staff\", undated, shows seven men in bathing suits with a life ring marked KAMP KANAWANA. The second from the right wears KLS on the chest, the Kanawana Life Saver award. It is the only picture of the letters being worn that this project has found.",
+      "sources": [
+        "src_ia_p0145_camp_photographs_2026"
+      ],
+      "confidence": "stated",
+      "category": "traditions",
+      "entities": [
+        "KLS"
+      ],
+      "date_ref": null,
+      "conflicts_with": [],
+      "added_version": "v12.18",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6316",
+      "claim": "P0145-02-4819 is titled \"Building a log cabin - 1927, Kamp Kanawana\". Boys and three or four men are setting the first courses of peeled logs in thick woods. The camp history of 1951 says the lodge and museum were built in 1927 (f_2120), but nothing on the photograph says which building this is.",
+      "sources": [
+        "src_ia_p0145_camp_photographs_2026"
+      ],
+      "confidence": "stated",
+      "category": "site",
+      "entities": [
+        "log cabin"
+      ],
+      "date_ref": "1927",
+      "conflicts_with": [],
+      "added_version": "v12.18",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6317",
+      "claim": "Canadian Manhood, the national YMCA magazine, says in its issue of December 1915 that \"H. C. Cross is the recognized leader in work for teen age boys and young men not only in Charlottetown but in Prince Edward Island as well\", and that he also looks after the soldiers. The previous issue lists \"H. C. Cross\" for the Aldershot military camp among the summer's workers. So Harold Cross was still in Charlottetown late in 1915, before going overseas (f_5307).",
+      "sources": [
+        "src_ia_canadian_manhood_1914_1918"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Harold Cross"
+      ],
+      "date_ref": "1915",
+      "conflicts_with": [],
+      "added_version": "v12.18",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6318",
+      "claim": "Three photographs in the Concordia set are filed as camp views and should not be used as Kanawana without more proof. P0145-02-4687 (\"Kamp Kanawana [195-]\") shows a wide, flat shoreline that is not Lake Kanawana. P0145-02-4916 (\"The New Lodge, Kamp Kanawana\") shows a two-storey white-railed building on the water that fits the new lodge described on the Camp Otoreke postcard of August 1944, with the party room upstairs and changing rooms below (f_2206). P0145-02-4713 (\"YCMA Camp 1915\") shows a building between two lakes and does not name the camp.",
+      "sources": [
+        "src_ia_p0145_camp_photographs_2026"
+      ],
+      "confidence": "inferred",
+      "category": "site",
+      "entities": [
+        "Camp Otoreke"
+      ],
+      "date_ref": null,
+      "conflicts_with": [],
+      "added_version": "v12.18",
+      "added_by": "ralph_loop"
     }
   ]
 }

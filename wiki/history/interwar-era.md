@@ -47,6 +47,9 @@ In 1927, when [[people/harold-cross|Harold Cross]] was director, the ring gained
 
 In 1928 the ring was rebuilt to seat 325.[^17]
 
+![Boys building a log cabin, 1927](../../assets/images/historical/p0145-02-4819-building-a-log-cabin-1927.jpg)
+*"Building a log cabin," 1927. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4819, CC BY-NC-ND 4.0.*
+
 ![Map of Kamp Kanawana, 1928](../../assets/images/maps/kanawana-map-1928.jpg)
 *The camp in 1928, drawn with a sense of humour. The Council Ring and chapel are at the top, near the ball field, and the golfer is at work below the lake. YMCA of Montreal fonds, Concordia University Archives, reproduced in McMorris, 2023.*
 

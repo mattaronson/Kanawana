@@ -7359,3 +7359,10 @@ existing articles and cached sources. Errors found and fixed on the way: the 194
 1941, not the summer before; the scarlet fever was in 1940; the second 75th birthday was the summer of 1983; the Council
 Ring was rebuilt in 1928. Open disagreements are under "Needs a decision" in each notes file. The operator replaced the
 rule on naming living people (CLAUDE.md, Phase 2 section 7).
+
+## 2026-12-26: new Concordia uploads on the Internet Archive
+
+- Searched the archive.org catalogue for "kanawana", YMCA with Montreal, "SGW YMCA" and "Green Triangle" (1,323 items, 663 not named in this project's files), and for every identifier starting P0145 (504 items).
+- Found 54 camp photographs, most of them uploaded on 16 October 2026. All were looked at, 17 went into articles, and three have doubtful labels (f_6313 to f_6318).
+- Read 26 national YMCA periodicals uploaded on 27 August 2026 (354 pages of machine text). None names Kanawana, Saint-Sauveur or Shawbridge. One line on Harold Cross was used (f_6317).
+- Not checked: YMCA of Montreal photographs whose titles do not mention a camp.
