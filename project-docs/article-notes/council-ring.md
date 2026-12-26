@@ -263,3 +263,5 @@ Council Ring existence confirmed by 1935 History (independent of McMorris). Cons
 - The 1927-28 complaint about the food: the paper names Harris and Turfus and does not say they were campers. Now "two of those present."
 - Removed from the footnote on the 1935 council the statement that the 1935 history calls the Council of the Tribes an "introduction." The history says only that the season "speaks well for their introduction again next year."
 - Not checked against a cached text: Seton's own wording and the oral-history items, which rest on the KB facts.
+
+- 2026-12-26: CORRECTION from Matt Aronson. The time capsule is buried at the Closing Fire, not burned. Older text above that says "burned" or "burning" is wrong (f_1219).

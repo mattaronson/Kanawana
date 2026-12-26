@@ -75,7 +75,7 @@ The benches are logs cut from trees at camp, set in three rows, with room for mo
 
 Each session has its Opening Campfire there. So do the [[traditions/lv-games|L&V Games]], and the Closing Fire ends the summer.[^26] In 2020, when the pandemic kept campers at home, the Opening Campfire went out live on Facebook.[^27]
 
-One custom has come through every change. At the Closing Fire a time capsule of the summer is burned, with its people, its events and its best moments. The next year it is dug up and read aloud at the Opening Fire.[^28] In 1935 the camp's historian signed off in the same spirit:[^29]
+One custom has come through every change. At the Closing Fire a time capsule of the summer is buried, with its people, its events and its best moments. The next year it is dug up and read aloud at the Opening Fire.[^28] In 1935 the camp's historian signed off in the same spirit:[^29]
 
 > "...we are about to bury this short History, in order that it may be unearthed at the first all-camp fire next Season."
 
