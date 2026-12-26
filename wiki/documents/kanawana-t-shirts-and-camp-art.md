@@ -34,7 +34,7 @@ There was art for grown-up campers as well. A silkscreen for the reunion of 7 Ap
 
 ## A tent, a sun and a fish, 2019
 
-In the camp's 125th year a new design went onto mugs and t-shirts. It is drawn in a single white line. A tent stands between two evergreens with a figure on either side, one holding an axe and one a pair of poles. The sun above it is the YMCA's Y, a fish swims in the water underneath, and KANAWANA curves along the bottom.[^7] Who drew it is not known.[^8]
+In the camp's 125th year a new design went onto mugs and t-shirts. It is drawn in a single white line. A tent stands between two evergreens with a figure on either side, one holding an axe and one a canoe paddle. The sun above it is the YMCA's Y, a fish swims in the water underneath, and KANAWANA curves along the bottom.[^7] Who drew it is not known.[^8]
 
 ![A black mug with a white line drawing of a tent, two trees, two figures, a sun and a fish](../../assets/images/artifacts/mug-kanawana-2019.jpg)
 *The mug of 2019. Design copyright Camp YMCA Kanawana / YMCAs of Québec. Photograph supplied by Matt Aronson.*
@@ -65,11 +65,11 @@ Both say PERSONNEL and then STAFF on the back, the French above the English and 
 ## Sources
 
 [^1]: Recollection of Matt Aronson, former camper, counsellor and programme director, 2026. There have been a few exceptions. <!-- f_5848 src_oral_aronson_merch_design_2026 -->
-[^2]: Kamp Kanawana, director's report, 1978.
+[^2]: Kamp Kanawana, director's report, 1978. <!-- src_ia_kanawana_report_1978 -->
 [^3]: Two drawings, about the 1980s, Camp Kanawana archives. <!-- f_1580 src_kanawana_physical_archive_scans_2026 -->
 [^4]: Staff t-shirt art, 1988 and 1991, Camp Kanawana archives. <!-- f_1580 src_kanawana_physical_archive_scans_2026 -->
 [^5]: "Staff '91 Kanawana," drawing with printer's notes, 1991, Camp Kanawana archives. <!-- f_1580 src_kanawana_physical_archive_scans_2026 -->
-[^6]: Kamp Kanawana Reunion, silkscreen positive, 1989, Camp Kanawana archives.
+[^6]: Kamp Kanawana Reunion, silkscreen positive, 1989, Camp Kanawana archives. <!-- f_1578 src_kanawana_physical_archive_scans_2026 -->
 [^7]: Kanawana mug, 2019. The date, and the use of the design on t-shirts, are from the recollection of Matt Aronson. <!-- f_5854 f_5855 src_photo_kanawana_mug_2019 src_oral_aronson_merch_design_2026 -->
 [^8]: It is remembered as the work of a former camper who had also designed for Hudson's Bay, but no name has been found. <!-- f_5856 src_oral_aronson_merch_design_2026 -->
 [^9]: Recollection of Matt Aronson, 2026. <!-- f_5849 src_oral_aronson_merch_design_2026 -->

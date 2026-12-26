@@ -1,98 +1,80 @@
 # Howie Langille
 
-*Status: draft | Sources: 6*
-*Last Updated: 2026-12-24*
+*Status: draft | Sources: 12*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-Howie Langille served on the leadership staff of Camp Kanawana through the second half of the 1930s and into the war years, rising from Senior Director in 1935 to Camp Chief by 1941. He is the best-documented wartime director, thanks to a surviving CFCF radio broadcast script in which he personally described that season's operations. No source gives his full name, birth or death dates, or any biographical detail beyond his years at Kanawana.
+One day in the summer of 1933 the Kanawana staff took on the rest of the camp at baseball, and lost, 14 to 11. The camp newspaper picked out one play. "The highlight of the game," it reported, "came from Mr Howard Langille who stopped a fast one with his left headlight."[^1] Langille was a student then, working his way through McGill. Eight summers later he was Chief of the camp, and in the second year of the war he went on the radio to tell Montreal what Kanawana was for.
 
-## 1935: Senior Director
+![The dining hall at Kanawana, some time between 1914 and 1940](../../assets/images/historical/concordia-1914-1940.jpg)
+*The dining hall, some time between 1914 and 1940. Concordia University Archives.*
 
-The 1935 season chronicle names Langille as Senior Director, one of three section directors under Camp Chief Greig Macdiarmid — alongside Junior Director Ernie Taylor and Juvenile Director Lorne Hamilton.^1 ^2 "Senior" here refers to the Seniors age section (boys 14 to 17), one of the camp's three age-based divisions at the time.^2
+## A student on the staff
 
-## 1941: Camp Chief and the CFCF Broadcast
+J. Howard Langille was Howie to the camp and "Mr. Langille" to its newspaper. In 1932-33 the Montreal YMCA took him on at its Central Branch as a Fellowship Secretary, one of the young people who worked for the Y while they studied, and he entered McGill.[^2] He was at Kanawana that same summer.
 
-By 1941, Langille had become overall Camp Chief, having succeeded Macdiarmid (last documented as Chief in a July 1938 newsletter) at some point in the intervening two or three years.^1 ^3 On June 26, 1941, Langille went on CFCF radio to promote summer registrations, describing the camp's "48th season" — counting from the 1894 founding rather than the 1910 permanent-site acquisition.^1 ^3 The broadcast is the single richest surviving account of any wartime Kanawana season: total staff of 68, with 45 counsellors selected from 58 trained applicants; more than 30 evacuee children from Britain and continental Europe in attendance; registrations running 30 percent above the previous year; and J.W. Perks, Assistant Superintendent of the Protestant School Board, chairing the Personnel Committee.^1 ^3
+He turned up in the news again in August. At the camp circus of 1933 he did very well at the games, or so it seemed:[^3]
 
-No director is documented at Kanawana between Langille's 1941 season and R.H. Hanagan's confirmed presence in 1942, suggesting Langille was directly succeeded by Hanagan, though no source states this explicitly.^1
+> "Mr. Langille received over forty Sun kisses; but rumour has it that he payed just about as many dollars for them, so he wasn't so hot after all."
 
-**And he was at camp by 1933**, two years before the Senior directorship this article starts from. The
-*Green Triangle*'s account of the Kanawana Circus of 3 August 1933 has him among the staff attractions:
-"**Mr. Langille** received over forty Sun kisses; but rumour has it that he paid just about as many
-dollars for them, so he wasn't so hot after all."^4 It is a joke in a camp newspaper and it establishes
-one thing only, but that one thing is a date: he is "Mr. Langille," an adult member of staff, at
-Kanawana in the summer of 1933. His documented run therefore reaches from 1933 to the 48th season of
-1941, and he was on staff alongside [[people/greig-macdiarmid|Greig Macdiarmid]] years before serving
-as his Senior Director.
+## The year of the 110 oranges
 
-## Howard Langille, and where he went
+In 1935 Langille had the Seniors, the oldest boys.[^4] [[people/greig-macdiarmid|Greig Macdiarmid]] was in his first summer as Chief, with Ernie Taylor leading the Juniors and Lorne Hamilton the Juveniles.[^5]
 
-**His first name is Howard, his previous post was Halifax, and he left Montreal for London, Ontario.**
-Three sentences in two Montreal annual reports settle what this article's first open question has been
-asking, and both reports were in this project's cache the whole time — passed over because a plain search
-for "Langille" does not match the way the OCR sets it, broken across a line as "Lan- gille."^5 ^6
+That year's circus gave out oranges as prizes, some 250 of them, and Langille set a camp record. About 110 of the oranges, wrote *The Green Triangle*, "went to Howie Langille either by hook or by crook."[^6] [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]] has the rest of that afternoon.
 
-The report for the year ending 31 March 1939, on the year's staff changes: "**Mr. John P. Kidd**, Acting
-Boys' Work Secretary of Central Branch, resigned to accept a similar position with the **Brantford**
-Association, and **Mr. Howard Langille, B.A.**, for several years on the staff of the **Halifax
-Y.M.C.A.**, was appointed to succeed him. **Mr. Langille secured his university education at McGill while
-one of our Fellowship Secretaries.**"^5
+He finished his training in 1936-37 and went to work for the YMCA in Halifax.[^7] He was not away for long. In 1938-39 [[people/notable-alumni/kidd-brothers|John P. Kidd]] left the Central Branch for Brantford, and Langille came back to Montreal to follow him as Boys' Work Secretary.[^8] The person at that desk looked after the Y's work with boys in the middle of the city, and [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries]] tells about the others who sat there.
 
-Four things at once. **"Howie" is Howard.** He came to Montreal from **Halifax**, after several years
-there. He took his degree at **McGill** while working for the Montreal association as a **Fellowship
-Secretary**, which is the association's own training scheme — so he was a Montreal YMCA man before Halifax
-as well as after. And the post he was appointed to is the one that ran the camp's own department:
-**Boys' Work Secretary of Central Branch**, the desk traced at [[people/boys-work-secretaries|Montreal's
-Boys' Work Secretaries]]. The 1933 report has him arriving that year as a
-Fellowship Secretary at Central and entering McGill [f_6292]; the 1937 report has him finishing his training and
-leaving for Halifax [f_6293]. *That is also why he was at camp in 1933 as a "Mr." and on the leadership staff
-by 1935*: he was a Fellowship Secretary of the association then, not a visitor.
+## Chief
 
-**He is also the man who replaced a Kidd.** John P. Kidd, of the two brothers at
-[[people/notable-alumni/kidd-brothers|the Kidd brothers]], left the same acting secretaryship for
-Brantford in that year — so the Central boys' desk passed **Kidd to Langille** in 1938-39.
+When Macdiarmid went overseas at the end of 1939, Kanawana needed a new Chief. At the circus of July 1940 there were 330 oranges to be won, "but Chief failed to reach the all camp record for winning them. He set this record in 1935, when he won 110 oranges, either by hook or by crook."[^9] The paper did not trouble to say who the Chief was. Every boy knew, and so can we, because the record was Langille's.
 
-**And the departure.** The report for the year ending 31 March 1942: "**J. H. Langille, Boys' Work
-Secretary of Central Branch, resigned to take a position with the London Y.M.C.A.**"^6 That is the year
-after the CFCF broadcast and the 48th season, and it fits the succession this article infers: he leaves
-the Montreal association, and Hanagan is at camp in 1942. *A caution on the initials.* The 1939 report
-writes **Howard** and the 1942 report writes **J. H.** — plausibly J. Howard Langille, a man going by his
-second given name, which is common enough and is what "Howie" would follow. **It is not asserted here**;
-two Montreal reports three years apart give two forms of one Central Branch boys' secretary's name, and
-nothing read here writes it out in full.
+The Chief of 1940 seems to have enjoyed himself. On a staff day off the paper had "'Chief' shooting a thirty-five - then going to the third hole after dinner," and that week he slept out at Farewell Rock with two of the others.[^10]
 
-## Open Questions
+## Ten minutes to nine
 
-1. ~~[Important] What was Langille's full name, and what became of him after 1941?~~ **[Answered
-   2026-09-08, both halves, and see the section above.]** His first name is **Howard**, per the
-   Montreal annual report that appointed him; he left for the **London Y.M.C.A.** in the year ending
-   March 1942. *What is still open is narrower*: the 1942 report calls him **J. H.**, so his full name
-   is probably **J. Howard Langille** and this project has not seen it written out. Birth and death
-   dates remain unknown, and the London, Ontario association's own records are now the obvious place
-   to look for the rest of his career.
-2. [Important] When exactly did Langille succeed Macdiarmid as Camp Chief? Bracketed only to 1938–1941 by the last dated mention of each man.
-3. [Nice-to-have] Did Langille's tenure end in 1941, or did he continue in a reduced or different capacity before Hanagan's 1942 appearance? The succession is inferred from absence of contrary evidence, not stated directly by any source.
+On the evening of Thursday, June 26, 1941, two days before camp opened, Langille sat down in the studio of station CFCF. The announcer asked him what he would look for if he were choosing a camp for a boy. He had no doubt about it:[^11]
+
+> "Leadership would be my first concern. I personally would want to know the staff and counsellors conducting the camp, their training, experience and enthusiasm in counselling boys."
+
+He talked about the swimming lessons and the lifeguards, and about the 58 people who had trained that year for 45 places as counsellors. He liked counsellors to think for themselves, he said, but "camp traditions do exert a tremendous influence" on them. To show what he meant, he read out a farewell letter that two junior counsellors, Dave and Don, had left behind the summer before:[^11]
+
+> "Tomorrow we are leaving dear old Kanawana, leaving behind fond faces, but taking back with us memories that will be cherished and retained in our uppermost thoughts. Friendships formed in camp should always be."
+
+Kanawana expected thirty or more boys that summer who had been sent to Canada from England, Scotland and the continent of Europe to be out of the way of the war. Langille said that the camp "has frequently been referred to as an international boys' camp," and that boys from other countries had been important to it all through its history. [[history/wartime-kanawana|Kanawana in Wartime]] tells more about that summer, and [[documents/kanawana-on-the-radio|Kanawana on the Radio]] about the broadcasts.
+
+![The waterfront at swim time, about 1940](../../assets/images/historical/concordia-kanawana-6.jpg)
+*The waterfront at swim time, about 1940. Concordia University Archives.*
+
+## On to London
+
+It was Langille's last summer as Chief. Before the end of March 1942 he had left Montreal to work for the London YMCA.[^12] [[people/rh-hanagan|R. H. Hanagan]] was Camp Director that summer. What became of Howie Langille after that is not known.
 
 ## Related Articles
 
+- [[people/greig-macdiarmid|Greig Macdiarmid]]
+- [[people/rh-hanagan|R. H. Hanagan]]
+- [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]
+- [[people/notable-alumni/kidd-brothers|The Kidd Brothers]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[history/wartime-kanawana|Wartime Kanawana]]
-- [[people/rh-hanagan|R.H. Hanagan]]
-- [[traditions/section-names|Section Names and Age Groupings]]
-- [[documents/kanawana-in-media|Kanawana in Media and Culture]]
+- [[documents/kanawana-in-media|Kanawana in Film, Print and Art]]
 - [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]
+- [[traditions/section-names|Section Names at Kanawana]]
 
 ## Sources
 
-1. CFCF Radio Broadcast, June 26, 1941 — "YMCA Kamp Kanawana" [src_cfcf_1941].
-2. "A History of Kamp Kanawana" (1935 Season Chronicle) [src_history_1935].
-3. McMorris, Grace (2023). "An Experience That Lasts a Lifetime." MA thesis, Concordia University [src_mcmorris_thesis].
-4. *The Green Triangle*, Vol. II Nos. 4 and 5, **29 July** and **5 August 1933** [src_ymf_the_green_triangle_1933_07_29, src_ymf_the_green_triangle_1933_08_05]. Cached under `sources/cache/ymca-montreal-fonds/`; read word for word 2026-09-07 under p_482.
-
-5. YMCA of Montreal annual report for the year ending **31 March 1939** [src_ymf_sgw_ymca_annual_report_1939], the staff-changes paragraph: John P. Kidd's departure for Brantford and Howard Langille's appointment to succeed him, with the Halifax service, the McGill degree and the Fellowship Secretaryship. Read 2026-09-08 under p_490. See [f_5747].
-6. YMCA of Montreal annual report for the year ending **31 March 1942** [src_ymf_sgw_ymca_annual_report_1942], the resignations paragraph: "J. H. Langille, Boys' Work Secretary of Central Branch, resigned to take a position with the London Y.M.C.A." Read 2026-09-08 under p_490. See [f_5747].
-## Research Notes
-
-<!-- RALPH process log (informal, not reader-facing). This article synthesizes existing, already-researched facts (f_0047, f_0048, f_0078, f_0092, f_0941) drawn from directors-index.md and wartime-kanawana.md's prior RESEARCH passes on the 1935 chronicle, the 1941 CFCF broadcast, and the McMorris thesis. No new web research was conducted for this spawn; Langille remains one of the thinnest-documented directors in the KB (5 facts, 3 sources, all pre-existing) despite being the best-documented single wartime season. -->
+[^1]: *The Green Triangle*, 8 July 1933. <!-- src_ymf_the_green_triangle_1933_07_08 -->
+[^2]: YMCA of Montreal, annual report for the year ending 31 March 1933. The report for 1936-37 gives his name as "J. Howard Langille." What the J stood for is not known. <!-- f_6292 src_ymf_sgw_ymca_annual_report_1933 -->
+[^3]: *The Green Triangle*, 5 August 1933. <!-- f_5502 src_ymf_the_green_triangle_1933_08_05 -->
+[^4]: "A History of Kamp Kanawana," 1935 season. <!-- f_0078 src_history_1935 -->
+[^5]: "A History of Kamp Kanawana," 1935 season. <!-- src_history_1935 -->
+[^6]: *The Green Triangle*, 27 July 1935. <!-- src_ymf_the_green_triangle_1935_07_27 -->
+[^7]: YMCA of Montreal, annual report for the year ending 31 March 1937. <!-- f_6293 src_cache_sgw_ymca_annual_report_1937 -->
+[^8]: YMCA of Montreal, annual report for the year ending 31 March 1939. It says that Langille had been in Halifax "for several years," but the report for 1936-37 has him leaving Montreal only that year. <!-- f_5747 src_ymf_sgw_ymca_annual_report_1939 -->
+[^9]: *The Green Triangle*, 29 July 1940. It is the only evidence for who was Chief in 1940. The first document to call Langille Chief by name is from June 1941. <!-- src_ymf_the_green_triangle_1940_07_29 -->
+[^10]: *The Green Triangle*, 21 July 1940. The others were Bob Robinson and Ed Raaflaub. <!-- src_ymf_the_green_triangle_1940_07_21 -->
+[^11]: "Y.M.C.A. Kamp Kanawana," script for a broadcast on station CFCF, 8.50 p.m., 26 June 1941. Small typing slips have been corrected. <!-- f_0047 f_0048 f_0092 src_cfcf_1941 -->
+[^12]: YMCA of Montreal, annual report for the year ending 31 March 1942. It says only "the London Y.M.C.A.," which is presumably the one in Ontario. <!-- f_5747 src_ymf_sgw_ymca_annual_report_1942 -->

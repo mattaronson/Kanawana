@@ -57,9 +57,9 @@ Langille also spoke of fathers who came to camp and talked of "the good old days
 
 ## The forces, and the other camps
 
-The YMCA's other places in the country went partly to war work. In 1943 the association reported that "Camp Otoreke at Lake St. Joseph, our Lakeshore Club at Dorval, and the Y.M.C.A. Ski Lodge at Ste-Adèle were continuously used, in the[ir] seasons, by men of the Forces."[^8] The Lakeshore Club was new. Central Branch had leased it in 1941, and its story is told in [[site/camp-dorval|Camp Dorval]].
+The YMCA's other places in the country went partly to war work. In 1943 the association reported that "Camp Otoreke at Lake St. Joseph, our Lakeshore Club at Dorval, and the Y.M.C.A. Ski Lodge at Ste. Adele were continuously used, in their seasons, by men of the Forces."[^8] The Lakeshore Club was new. Central Branch had leased it in 1941, and its story is told in [[site/camp-dorval|Camp Dorval]].
 
-Kanawana is not on the list. The other three were places for grown-ups. [[site/camp-otoreke|Otoreke]] was the men's camp. Kanawana went on being a camp for boys.
+Kanawana is not on the list. The other three were places for grown-ups. [[site/camp-otoreke|Otoreke]] had been taking young men and women since 1935. Kanawana went on being a camp for boys.
 
 By 1942 the director was [[people/rh-hanagan|R. H. Hanagan]], whose detailed reports tell us much of what we know about the middle of the decade.[^9]
 
@@ -72,34 +72,34 @@ In the summer of 1940 one camper came down with a mild case of scarlet fever, tw
 
 Mumps came in the sixth and seventh weeks of 1944.[^11]
 
-The worst was 1946. Polio was in Montreal that summer, and six campers caught it.[^12] A pediatrician, [[people/cushing-family|Dr. Cushing]], came up to look at the camp and advised that the trips be cancelled but the camp stay open. Most doctors, the YMCA reported, told parents that "conditions at camp were more favorable for children than were those in the city."[^13] Attendance still dropped for the second half of the season. By the end of the summer three of the six boys were out of hospital.[^12]
+The worst was 1946. Polio was in Montreal that summer, and six campers caught it.[^12] A pediatrician, [[people/cushing-family|Dr. Cushing]], came up to look at the camp and approved of keeping it open. Canoe trips, hikes and visits were cancelled.[^12] Most doctors, the YMCA reported, told parents that "conditions at camp were more favorable for children than were those in the city."[^13] Even so, attendance dropped for the second half of the season. By the end of the summer three of the six boys were out of hospital.[^12]
 
 The next year brought a new chief. That story is in [[history/postwar-gap|The Postwar Years]].
 
 ## Related Articles
 
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
-- [[history/interwar-era|Kanawana Between the Wars]]
-- [[history/postwar-gap|The Postwar Years]]
+- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
+- [[history/postwar-gap|The Postwar Years (1947-1969)]]
 - [[people/howie-langille|Howie Langille]]
 - [[people/rh-hanagan|R. H. Hanagan]]
 - [[people/cushing-family|The Cushing Family]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[documents/kanawana-in-media|Kanawana in Media]]
-- [[history/timeline-overview|Timeline: Camp Kanawana Decade by Decade]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[documents/kanawana-in-media|Kanawana in Film, Print and Art]]
+- [[history/timeline-overview|Kanawana Year by Year]]
 
 ## Sources
 
 [^1]: Kamp Kanawana broadcast script, station CFCF, 10 June 1939, [Internet Archive](https://archive.org/details/1939-06-10-kamp-kanawana-broadcast-station-cfcf). <!-- src_ia_cfcf_1939 src_ia_kanawana_broadcast_cfcf_1939 -->
 [^2]: *The Green Triangle*, 21 July 1940. A copy of the camp's brochure for that summer is at Trent University Archives, in the Ontario Camping Association fonds. <!-- f_5520 f_2231 src_ymf_the_green_triangle_1940_07_21 src_trent_oca_finding_aid_pdf -->
 [^3]: *The Green Triangle*, 21 and 29 July 1940. <!-- src_ymf_the_green_triangle_1940_07_21 src_ymf_the_green_triangle_1940_07_29 -->
-[^4]: YMCA Kamp Kanawana broadcast script, station CFCF, 26 June 1941, [Internet Archive](https://archive.org/details/1941-06-26-ymca-kamp-kanawana-broadcast-station-cfcf).
-[^5]: CFCF broadcast script, 26 June 1941; "History of Kamp Kanawana, 1935," [Internet Archive](https://archive.org/details/a-history-of-kamp-kanawana-1935).
+[^4]: YMCA Kamp Kanawana broadcast script, station CFCF, 26 June 1941, [Internet Archive](https://archive.org/details/1941-06-26-ymca-kamp-kanawana-broadcast-station-cfcf). <!-- src_cfcf_1941 -->
+[^5]: CFCF broadcast script, 26 June 1941; "History of Kamp Kanawana, 1935," [Internet Archive](https://archive.org/details/a-history-of-kamp-kanawana-1935). <!-- src_cfcf_1941 src_history_1935 -->
 [^6]: The government scheme was the Children's Overseas Reception Board. Figures from Wikipedia, the National Archives (UK) and Ingenium Canada. How the boys at Kanawana had come to Canada is not recorded.
-[^7]: Grace McMorris, *An Experience That Lasts a Lifetime: Building Modernity, Man, and Nation at the YMCA of Montreal's Kamp Kanawana, 1894-1967*, MA thesis, Concordia University, 2023, chapter 1, [Spectrum](https://spectrum.library.concordia.ca/id/eprint/992763/).
+[^7]: Grace McMorris, *An Experience That Lasts a Lifetime: Building Modernity, Man, and Nation at the YMCA of Montreal's Kamp Kanawana, 1894-1967*, MA thesis, Concordia University, 2023, chapter 1, [Spectrum](https://spectrum.library.concordia.ca/id/eprint/992763/). <!-- src_mcmorris_thesis -->
 [^8]: YMCA of Montreal, annual report for the year ending 31 March 1943. <!-- f_5644 src_ymf_sgw_ymca_annual_report_1943 -->
-[^9]: McMorris, *An Experience That Lasts a Lifetime*. Hanagan's director's report for 1946 is in the YMCA of Montreal fonds, Concordia University Archives.
+[^9]: McMorris, *An Experience That Lasts a Lifetime*. Hanagan's director's report for 1946 is in the YMCA of Montreal fonds, Concordia University Archives. <!-- src_mcmorris_thesis src_concordia_fonds -->
 [^10]: YMCA of Montreal, annual report, 1941, Internet Archive. The report covers the year ending 31 March 1941, so the summer it describes is that of 1940. McMorris, citing the same report, gives 1941. <!-- src_ia_ymca_montreal_annual_reports_collection -->
-[^11]: McMorris, *An Experience That Lasts a Lifetime*, chapter 1.
-[^12]: McMorris, *An Experience That Lasts a Lifetime*, chapter 1. The YMCA's own report for the season mentions the epidemic but not the cases at camp.
+[^11]: McMorris, *An Experience That Lasts a Lifetime*, chapter 1. <!-- src_mcmorris_thesis -->
+[^12]: McMorris, *An Experience That Lasts a Lifetime*, chapter 1. The YMCA's own report for the season mentions the epidemic but not the cases at camp. <!-- src_mcmorris_thesis src_ymf_sgw_ymca_annual_report_1947 -->
 [^13]: YMCA of Montreal, annual report, 1947, Internet Archive. <!-- src_ia_ymca_montreal_annual_reports_collection -->

@@ -1,11 +1,11 @@
 # How Kanawana Got Its Land
 
-*Status: draft | Sources: 22*
+*Status: draft | Sources: 23*
 *Last Updated: 2026-12-25*
 
 ## Overview
 
-The Montreal YMCA bought its lake in 1910 and went on buying around it for more than fifty years. A rich man gave it a second lake. A neighbour's farm became the front entrance. Twice, people drew up plans to rebuild the camp or move it somewhere else. Through all of that nobody could say for certain how big the place was, because it seems nobody had ever measured it.
+The Montreal YMCA bought its lake in 1910 and went on buying around it for more than fifty years. A rich man gave it a second lake. A neighbour's farm became the front entrance. More than once, people drew up plans to rebuild the camp or move it somewhere else. Through all of that nobody could say for certain how big the place was, because it seems nobody had ever measured it.
 
 ## Lost in the snow
 
@@ -28,7 +28,7 @@ It was not an expensive empire. The association's accounts for 1920 put a value 
 ![Tents on the lakeshore](../../assets/images/historical/concordia-1914-1940-tentsby-lake.jpg)
 *Tents between the trees and the water, some time between 1914 and 1940. Concordia University Archives.*
 
-There were smaller purchases along the way. In 1916 the YMCA agreed to buy "a site for a new baseball field near the Camp," found "through the kindness of Mr. W. D. Staveley, C.E."[^8] In 1926 it bought 12 acres on Lac Becsies, where [[site/camp-becsies|Camp Becsies]] was.[^9]
+There were smaller purchases along the way. In 1916 the YMCA agreed to buy "a site for a new baseball field near the Camp," found "through the kindness of Mr. W. D. Staveley, C.E."[^8] In 1926 it bought 12 acres on Lac Becsies, where [[site/camp-becsies|Camp Becsies]] would be built.[^9]
 
 ## The farm at the gate
 
@@ -65,7 +65,7 @@ The bulldozers did not get far. On December 1, 1977, Walsh's newsletter to the s
 
 In 1988 the task force went further. Its members loved the place. They called Kanawana "one of the most value laden, powerful and needed operations of the Montreal YMCA." They also thought its buildings were worn out and that the city was coming too close. They recommended that the YMCA consider selling the site and buying another one, of 1,000 to 1,500 acres, still in the Laurentians.[^22]
 
-It never happened. The land on Lac Becsies had been sold in 1986 and [[site/camp-otoreke|Otoreke]] was sold in 1987, but Kanawana stayed on the lake that Charlton's committee found after the storm.
+It never happened. The land on Lac Becsies had been sold in 1986 and [[site/camp-otoreke|Otoreke]] was sold in 1987.[^23] Kanawana stayed on the lake that Charlton's committee found after the storm.
 
 ## Related Articles
 
@@ -77,13 +77,13 @@ It never happened. The land on Lac Becsies had been sold in 1986 and [[site/camp
 - [[site/lake-wilson|Lake Wilson]]
 - [[site/camp-becsies|Camp Becsies]]
 - [[connections/related-camps/camp-weredale|Camp Weredale]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1923)]]
+- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1924)]]
 
 ## Sources
 
 [^1]: YMCA of Montreal, annual report for the year ending 30 April 1907. <!-- f_6056 src_ymf_sgw_ymca_annual_report_1907 -->
 [^2]: "Kamp Kanawana History," read at a staff training course, 6 June 1951. <!-- src_ia_kanawana_history_1951 -->
-[^3]: YMCA of Quebec, history of the camp, ymcaquebec.org. Which lots were sold, and for how much, is not known. The 1936 radio script puts the purchase in 1909. <!-- src_kanawana_facts -->
+[^3]: YMCA of Quebec, history of the camp, ymcaquebec.org. Which lots were sold, and for how much, is not known. The 1936 radio script puts the purchase in 1909. <!-- src_ymcaq_kanawana_histoire_fr_2026 src_ymf_1936_kamp_kanawana_broadcast_station_cfcf -->
 [^4]: YMCA of Montreal, annual report, 1913. <!-- f_5193 src_ymf_sgw_ymca_annual_report_1913 -->
 [^5]: *Kanawana... A Place to Grow*, report of the Kanawana Camping Task Force, YMCA of Montreal, 1988, for the date; "Kamp Kanawana History," 1951. <!-- src_ia_kanawana_place_to_grow_1988 src_ia_kanawana_history_1951 -->
 [^6]: YMCA of Montreal, annual report, 1920. <!-- src_ymf_sgw_ymca_annual_report_1920 -->
@@ -97,9 +97,10 @@ It never happened. The land on Lac Becsies had been sold in 1986 and [[site/camp
 [^14]: *Kamp Kanawana Annual Report*, 1964; Montreal *Gazette*, 18 April 1974; advertisement, *The McGill Daily*, 20 February 1989. <!-- f_5429 src_ia_kanawana_report_1964 src_mcgill_daily_1989_02_20 -->
 [^15]: *Kanawana... A Place to Grow*, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->
 [^16]: *Kanawana... A Place to Grow*. The figures are credited to a Royal LePage report of 1989, so this copy must have been finished after the date it carries. <!-- src_ia_kanawana_place_to_grow_1988 -->
-[^17]: YMCA of Quebec, ymcaquebec.org. A summer job directory printed 500 acres in its 2006 edition and 550 in 2008. <!-- f_4947 src_canadian_summer_job_directory_2006_2008 -->
+[^17]: YMCA of Quebec, Camp YMCA Kanawana, "Facilities," ymcaquebec.org, read September 2026. A summer job directory printed 500 acres in its 2006 edition and 550 in 2008. <!-- f_0581 f_4947 src_ymcaq_kanawana_facilities_2026 src_canadian_summer_job_directory_2006_2008 -->
 [^18]: *Kanawana... A Place to Grow*, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->
 [^19]: *Kamp Kanawana Director's Report*, 1977. <!-- src_ia_kanawana_report_1977 -->
 [^20]: *Kamp Kanawana Director's Report*, 1977. <!-- f_5817 f_5826 src_ia_kanawana_report_1977 -->
 [^21]: *Ca-News*, 1 December 1977. <!-- f_5227 src_ymf_ka_news_1977_12_01 -->
 [^22]: *Kanawana... A Place to Grow*, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->
+[^23]: *Kanawana... A Place to Grow*, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->

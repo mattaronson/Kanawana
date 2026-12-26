@@ -1,184 +1,109 @@
-# Indigenous Place Names and Land History
+# Indigenous Names and the Land
 
-*Status: R3-verified | Sources: 18*
-*Last Updated: 2026-09-08 (a 1976 trip destination named as an Indigenous community)*
+*Status: draft | Sources: 21*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-Camp Kanawana sits on unceded land historically occupied by the **Weskarini Algonquin** (also called the Petite-Nation, one of the Algonquin bands of the Ottawa River watershed), within a broader region also connected to the Kanien'kehá:ka (Mohawk) — nearby Mohawk communities include Kanesatake and Kahnawake.^9 Several place names associated with the camp derive from, or imitate, Indigenous languages. The camp's early programming also drew heavily on romanticized versions of Indigenous cultures, a practice common across North American organized camping in the early twentieth century.
+The YMCA arrived at Lake Kanawana in 1910. People had been living and travelling in these hills for a very long time before that.
 
-## "Kanawana"
+The camp stands on the traditional territory of the Weskarini Algonquin, land that was never given up by treaty.[^1] The camp also has a name that sounds Indigenous, and for years its map showed an "Indian Grave." The people and their history are real. The name and the grave are another matter.
 
-The meaning of the name "Kanawana" has been a subject of camp lore for over a century. According to a 1951 camp history document, "Kanawana" was said to mean "lots to eat" in an Indigenous language.^1 According to Ralph Dawson's 1933 history, the meaning was not learned until years after the name was adopted.^2 The specific Indigenous language has never been identified in any known source.^1
+![Tents beside the lake at Kanawana, between 1914 and 1940](../../assets/images/historical/concordia-1914-1940-tentsby-lake.jpg)
+*Tents by the lake, some time between 1914 and 1940. Public domain in Canada.*
 
-The word does not exist in Kanien'kéha (the Mohawk language). The closest attested Kanien'kéha term is "kanà:wa" (swamp).^3 McMorris notes the phonetic similarity to Kahnawá:ke, the Mohawk reserve near Montreal.^3 The Kanawha River in West Virginia, which has a similar name, derives its name from a Shawnee or Delaware word.^4
+## The people of the Petite-Nation
 
-The naming likely reflects the broader practice of YMCA and summer camps adopting pseudo-Indigenous names in the early twentieth century, a practice McMorris examines in her chapter on "playing Indian."^3
+The Weskarini were one of the Algonquin peoples of the Ottawa River and the rivers that run into it. The French called them the Petite-Nation. Two Mohawk (Kanien'kehá:ka) communities, Kanesatake and Kahnawake, are nearby as well.[^2]
 
-## What the province's own record says, and does not
+Rivers were the roads. The water around the camp belongs to the basin of the Rivière du Nord, which comes down from Sainte-Agathe past Saint-Sauveur and Saint-Jérôme and meets the Ottawa at the Lake of Two Mountains.[^3] Archaeologists have been at work in the Laurentians since 2015. Their finds show that these hills were part of a network of Indigenous contacts that reached across the Northeast.[^4]
 
-Quebec has a naming authority, the **Commission de toponymie du Québec**, and its file on this camp was
-read in full on 6 September 2026.^15 Four names are officially registered here: **Lac Kanawana** (fiche
-31996), the lieu-dit **Kanawana** (31995), **Lac Wilson** (67247) — all three officialised 5 December
-1968 and published in the Gazette on 15 March 1969 — and, seventeen years later, **Camp Kanawana**
-itself (144200), registered under the entity class *Camp* on 7 November 1985 and published 30 August
-1986. The camp is a Quebec place name in its own right, which nothing in this project had recorded.
+In the 1650s war with the Iroquois drove the Weskarini from much of their country. Many are said to have been killed in 1653 near Petit Lac Nominingue, some seventy or eighty kilometres north of where the camp is now.[^5] The Algonquin nation survived, and has communities in Quebec and Ontario today.
 
-**The Commission does not know what "Kanawana" means either.** All four fiches carry the same sentence
-under *Origine et signification*:^15
+Has anyone looked for traces of that older life at the camp itself? There is no record of it.
 
-> "L'origine de ce nom et, le cas échéant, sa signification n'ont pu être déterminées jusqu'à
-> maintenant. La Commission de toponymie invite toute personne détenant une information sur l'un ou
-> l'autre de ces aspects à lui en faire part."
+## The farmers
 
-Each is stamped *dernière mise à jour: 7 octobre 2020*. So Open Question 1 below is not merely open in
-this project; it is open in the provincial record, and the province is asking. That cuts both ways: this
-wiki holds the 1951 camp history's statement that the lake was renamed from **Lake St. Louis**, and that
-**Lac Desjardins** became Lake Wilson after J. W. McConnell bought the land and gave it to the YMCA,
-naming the lake for his son.^16 Neither statement is in the Commission's file, and both are exactly what
-its standing invitation asks for.
+The next people to settle here were farmers. They came in about 1837 to the côte Saint-Elmire, the farm road that runs by the camp, "fleeing the rebellion to seek calm and security in the mountains." Among them were Jean-Baptiste Desjardins and Magloire Pagé.[^6] Both names stayed on the land. There was once a Lake Desjardins, and the [[people/page-family|Pagé family]] farm at the camp gate was the YMCA's neighbour for half a century. How the camp bought its shoreline is told in [[site/kanawana-land|How Kanawana Got Its Land]].
 
-**Two cautions about the dates.** The 1968 date is not a renaming. **26,229 of the 131,634 rows** in the
-province's official-toponym file carry the decision date 5 December 1968 — a fifth of the entire Quebec
-register — so it marks the Commission registering names already in use, not a decision about these
-lakes.^17 And the register of **de-officialised** names, all 13,951 rows of it, contains no trace of
-either change: no Lake St. Louis becoming Lac Kanawana, no Lac Desjardins becoming Lac Wilson.^17 Both
-renamings happened decades before the Commission opened a file, and survive only in the camp's own
-paper.
+## A committee chooses a name
 
-*A near-miss worth flagging for anyone who searches this again:* a **different** Lac Saint-Louis, at
-Morin-Heights about eight kilometres northwest, **was** de-officialised on 7 November 1985 and is now
-**Lac Franc**. It is not Kanawana's lake. Three more lakes within a few kilometres were re-registered in
-the same years — Lac Raquette became **Lac Loranger** in 1988, barely a kilometre north; Lac Black
-became **Lac Dawson** at Mille-Isles in 1985; Lac Thibault became **Lac aux Castors** in 2000 — so this
-stretch of the Laurentians was being actively renamed while Kanawana's two lake names were left exactly
-as the camp had made them.^17
+When the YMCA's committee found the place, the lake was called Lake St. Louis. They needed a name for the camp, and one of them, [[people/rl-charlton|R. L. Charlton]], proposed "Kanawana." It was adopted, and the lake was renamed to match.[^7]
 
-**And the linguistic classification, which is not an etymology.** The open dataset behind the register
-gives *Origine linguistique: **Algonquin*** for all three Kanawana entries, and *Anglais* for Lac
-Wilson.^17 That field says which language a name is taken to belong to; the fiche says whether anyone
-knows what it means. The Commission asserts the first and disclaims the second, and the two should not
-be run together. Nor does the name appear in the Commission's register of **Noms traditionnels
-autochtones** — 2,675 Indigenous place names, of which not one falls within half a degree of this
-camp.^17 The province classes "Kanawana" as Algonquin in origin, does not know what it means, and does
-not list it among Quebec's traditional Indigenous names. That is the sharpest form this question has
-taken, and it settles it in neither direction.
+So the name went from the camp to the lake. It did not come from anyone who had lived beside it.
 
-## "Otoreke"
+Campers have long been told that it means "lots to eat." That story, the steamship that comes into it and the search for a real Mohawk word are in [[traditions/myths-and-legends|Kanawana Myths and Legends]]. The short answer is that nobody has ever found the language it is supposed to come from. The historian Grace McMorris thinks the committee simply wanted something that sounded Indigenous.[^8]
 
-In 1909, Camp Jubilee (the YMCA's original camp at Lake Saint-Joseph) was renamed Camp Otoreke, an Iroquoian word meaning "north."^5
+The second lake was renamed too. J. W. McConnell bought the land around Lake Desjardins and gave it to the YMCA, and it became [[site/lake-wilson|Lake Wilson]], after McConnell's son.[^9]
 
-## "Oolahwan"
+## Quebec would like to know
 
-The name of Camp Oolahwan (the YWCA camp on Lake Walfred, near Sainte-Marguerite) may derive from the Lakota word *olówaŋ* meaning "song" or "to sing," though Lakota is not an indigenous language of the Laurentian region.^6
+Every official place name in Quebec has a file at the Commission de toponymie. Lac Kanawana was entered in 1968. Camp Kanawana got an entry of its own in 1985.[^10]
 
-## The Renaming Question, and What Other Camps Have Done
+Under "Origin and meaning," both files say the same thing:
 
-Kanawana's name has never been reviewed, but the question it raises is live across North American
-camping, and two documented outcomes bracket the range. In early 2023 **YMCA Camp Wabanaki** became
-**YMCA Camp Waabanaki** on the recommendation of a local elder, as part of reconciliation work with
-the local Indigenous community; the corrected spelling means "a new dawn day."^11 At the other end,
-**Camp Kummoniwanna** — whose name is a settler pun rather than an Indigenous word at all — has been
-the subject of renaming pressure of a different kind. Both cases are set out in Frances Parish's "The
-Journey to Reconciliation in North American Summer Camps" (*McGill International Review*, 24 January
-2024).^12
+> "L'origine de ce nom et, le cas échéant, sa signification n'ont pu être déterminées jusqu'à maintenant."
 
-That article is worth flagging precisely for what it does **not** contain. It was read in full and
-mentions neither Kanawana, nor Otoreke, nor the YMCA of Montreal, nor Montreal or Quebec anywhere.^12
-It is a precedent for the question, not a source about this camp. The distinction matters here more
-than usual: the Waabanaki case shows a YMCA camp changing a name that was *already* Indigenous in
-origin, on Indigenous advice — a narrower and better-evidenced action than anything the record
-currently supports for a name whose source language, as the section above records, has never been
-identified in any known source.
+The origin of the name, and its meaning, if it has one, could not be determined to date. The Commission does not know what "Kanawana" means, and invites anybody who knows something to get in touch.[^11]
 
-**A camp director who avoided an Indigenous name on purpose, and one who published a wrong etymology in the same issue.** The two habits of the movement are visible side by side in the autumn of 1986. **W. E. "Ted" Yard**, director of the Toronto YMCA's Camp Pine Crest 1946-1963, gave his own camp the British Columbia place name **Hollyburn** in part because "he felt that we should not make a big thing out of Indian Lore by imitating them but by celebrating with them… there again was another reason why we didn't call our Camp an Indian name."^13 That is the only instance this project has found of a Canadian camp director stating, in print, that he declined to take an Indigenous name — and it comes from a YMCA man working in the same decades and the same movement as Kanawana's own directors, who never recorded any comparable reflection. See [[site/council-ring|The Council Ring]] for his position on the ceremony itself.
+Another of the province's lists puts "Kanawana" down as Algonquin, without saying why. It does not appear among the 2,675 names in the register of traditional Indigenous place names.[^12]
 
-Twenty pages earlier the same issue opened a new feature, "What's in a Name?", with **Illahee Northwoods Camp**, glossing "Illahee" as **Cree for "House by the Water."**^13 The word is not Cree: *illahee* is Chinook Jargon, the Pacific Northwest trade language, in which it means land, ground or country — not a house, and not on the Prairies or in the northern woods where Cree is spoken. The magazine printed it without qualification. It is recorded here as a small, dated example of how camp name-etymologies were made and circulated in this movement: asserted from within the camp, published nationally, and not checked. Kanawana's own etymology — "beautiful waters," source language never identified — reached this wiki by exactly that route, and should be read with the same caution.
+## The neighbours' names
 
-## Indigenous Programming — moved to its own article
+Kanawana had plenty of company. In 1909 the YMCA's older camp near Saint-Adolphe-d'Howard became [[site/camp-otoreke|Camp Otoreke]]. The name is said to be Iroquoian for "north," or for "home in the north."[^13] The YWCA's [[connections/related-camps/camp-oolahwan|Camp Oolahwan]] may have taken its name from *olówaŋ*, a word for "song" in Lakota, which is a language of the Plains.[^14]
 
-**This section grew into an article.** It ran to 5,791 words, almost two-thirds of a page whose title
-is about place names and land, and most of it was not about Kanawana at all: Mary S. Edgar learning
-the practice at an American training school, Ernest Thompson Seton assembling a rite out of Lakota
-address, an Omaha song and a Longfellow poem, a Montreal YMCA evening class of 1932 in which "Indian
-Lore" sat between leathercraft and whittling, and a national trade journal printing an Algonquin
-chief teaching canoe construction two pages away from a missionary pastiche presented as Indigenous
-devotion.
+Meanings were handed out freely. In 1986 the magazine *Canadian Camping* explained that a camp called Illahee had a Cree name meaning "House by the Water." In fact *illahee* means "land" in Chinook Jargon, a trade language of the Pacific coast.[^15] One camp was called Kummoniwannago. Say it aloud.[^16]
 
-**What belongs here is the short version.** Under Harold Cross's directorship, about 1925 to 1928,
-Kanawana added a totem pole to its Council Ring (1927) and built a teepee out of old canvas, and its
-"Council of Tribes" ceremony closed on a chant that turns out to be an Omaha prayer with five hands
-between the people whose prayer it was and the boys singing it — Seton printed it in *The Book of
-Woodcraft and Indian Lore* in 1912, crediting Alice Fletcher, who had it from the Omaha themselves.^14 **The camp itself left no statement
-about any of it** — a systematic sweep of every cached document in this project returns nothing, in
-any decade — so its practice can only be read against the shape of the surrounding movement.
+Sometimes a name has been put right. Early in 2023 YMCA Camp Wabanaki became Camp Waabanaki, on the advice of a local elder. The new spelling means "a new dawn day."[^17]
 
-That shape, where it came from, and the movement's own long argument with itself about it are set out
-at [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" in Canadian Camping, and
-Where Kanawana's Came From]]. The ceremony and its texts are at [[site/council-ring|The Council Ring]].
+## The "Indian Grave"
 
+On the camp maps of 1928, 1941 and 1962 there is a spot on the far shore of Lake Kanawana marked "Indian Grave."[^18]
 
-## Pre-Colonial and Land History
+![Map of Kamp Kanawana, 1941](../../assets/images/maps/concordia-1941-map.jpg)
+*The camp map of 1941. The "Indian Grave" is just left of the fold, below the name of the lake. "Indians and Settlers," a favourite game, is at the top. Public domain in Canada.*
 
-The Weskarini Algonquin were dispersed by Iroquois warfare in the 1650s; a major massacre occurred in 1653 near Petit Lac Nominingue, northwest of Arundel — roughly 70-80 km north of the Camp Kanawana site, but within the same territorial zone.^10 Archaeological fieldwork in the Laurentians since 2015 (researchers Francis Lamothe, Karine Taché, and Roland Tremblay) has shown that the Laurentian landscape was integrated within Indigenous interaction networks spanning several regions of the greater Northeast — evidence of land use long predating European settlement.^10 The camp's watershed, the Rivière du Nord, flows approximately 125-137 km from Sainte-Agathe-des-Monts through Val-David, Sainte-Adèle, Saint-Sauveur, Prévost, and Saint-Jérôme before reaching the Ottawa River at the Lake of Two Mountains.^10
+No record has turned up of a burial there, or of who first put the words on the map. By 1946 it was already a thing of the past. That July a leader wrote that the boys had played Indians and Settlers near "what used to be the Indian Grave," and that the game had "revived the myth."[^19] Camps of the time were sometimes advised to make up a burial ground, for atmosphere. [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" at Canadian Camps]] has the instructions. Whether Kanawana's was one of those is not known.
 
-The Kanawana site sits in the municipality of Saint-Sauveur, in the Laurentian highlands. The area was settled by French-Canadian pioneers in the 1830s-1850s, with Jean-Baptiste Desjardins and Magloire Pagé among the first settlers of côte Saint-Elmire (c. 1837).^7 The YMCA purchased the property from the Pagé family circa 1910, and additional land (the "Pagé farm") in 1960.^8
+The maps tell a story of their own. McMorris counted the people drawn on them. In 1928 there were four "Indians" and more than twenty white boys. By 1962 the Indians had gone, and only the labels were left.[^20] The same years saw the rise and slow fading of the pageants at [[site/council-ring|the Council Ring]].
 
+## A canoe trip north
 
-## A trip destination on an Indigenous community's land, 1976
+In the summer of 1976 the camp sent out more than 85 trips. The director's report lists some of the places they went, and among them is the "Manewan Indian Reservation."[^21] This was probably Manawan, a community of the Atikamekw nation, well to the north in Lanaudière.
 
-Everything above concerns the *names* the camp used and the land it sits on. One line in the camp's own 1976
-director's report concerns somewhere it went. Listing that season's canoe trips, it names "**Papineau-Labelle
-Park, Manewan Indian Reservation, Kempt Lake, 31 Mile Lake**."^18
-
-**"Manewan" is almost certainly Manawan**, the Atikamekw community in Lanaudière, about 200 km north of the
-camp. If that reading is right — and the spelling is the report's, not this article's — it is **the only trip
-destination in this project on an Indigenous community's land**, which is worth setting beside the "Indian
-Lore" programming the camp ran in the same decades and which is treated at
-[[connections/institutional-lineage/indian-lore-programming|its own article]]. *The report says nothing about
-permission, hosts, or what the campers did there*, and this wiki should not supply any of it. Recorded as a
-destination named once, with the identification flagged as probable. [f_5806]
-
-
-## Open Questions
-
-1. [Critical] What is the actual linguistic origin of "Kanawana"? Is it a genuine Indigenous word, a corruption, or a fabrication? Resolution may require consultation with Mohawk or Algonquin language specialists. **Narrowed 2026-09-06:** the Commission de toponymie classes the name as Algonquin in origin but states on the fiche that its origin and meaning "n'ont pu être déterminées," and it is absent from the province's register of traditional Indigenous names. So the question is open in the provincial record too, and the Commission has a standing invitation for information — which this project could answer in part, since it holds the 1951 history's account of the renaming from Lake St. Louis.
-2. [Important] What is the pre-colonial history of the camp site? Were there Indigenous settlements or seasonal use areas at Lake Kanawana or Lake Wilson?
-3. [Important] Has the YMCA made any formal land acknowledgement regarding the Kanawana site?
-4. *[Moved 2026-09-07 with the section it belongs to: "When and why were the 'Indian programming' elements (totem pole, Council of Tribes, Zuni Council) discontinued?" It is now question 6 at [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" in Canadian Camping]].]*
+The report gives only the name. If it was Manawan, those campers had paddled to a place where Indigenous people were living, and not a mark on a camp map.
 
 ## Related Articles
 
-- [[traditions/myths-and-legends|Kanawana Myths and Legends]]
-- [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" in Canadian Camping, and Where Kanawana's Came From]] — the programming, its origins and the movement's argument with itself
 - [[site/council-ring|The Council Ring]]
+- [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" at Canadian Camps]]
+- [[traditions/myths-and-legends|Kanawana Myths and Legends]]
+- [[site/kanawana-land|How Kanawana Got Its Land]]
+- [[site/lake-wilson|Lake Wilson]]
+- [[people/page-family|The Pagé Family of Saint-Sauveur]]
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]
-- [[people/harold-cross|Harold C. Cross]]
-- [[people/page-family|The Page Family of Saint-Sauveur]]
-- [[site/the-kanawana-site|The Kanawana Site]]
 
 ## Sources
 
-1. McMorris, Grace (2023). "An Experience That Lasts a Lifetime." MA thesis, Concordia University. Citing 1951 camp history.
-2. Dawson, Ralph (1933). "History of Kamp Kanawana." Concordia Archives P0145/12A.
-3. McMorris thesis: Kanien'kéha linguistic analysis and "playing Indian" chapter.
-4. Wikipedia, "Kanawha River."
-5. QAHN, "The YMCA Camp of Saint-Adolphe d'Howard."
-6. Lakota language analysis of "Oolahwan."
-7. Société d'histoire et de généalogie des Pays-d'en-Haut; Ville de Saint-Sauveur.
-8. McMorris thesis: land acquisition history.
-9. KB: Weskarini Algonquin (Petite-Nation) traditional territory; nearby Mohawk communities Kanesatake and Kahnawake.
-10. Phase 2 indigenous/land-history research (recovered June 2026): Weskarini dispersal (1653 Petit Lac Nominingue), Laurentian archaeology since 2015 (Lamothe, Taché, Tremblay), Rivière du Nord course.
-11. YMCA Camp Waabanaki renaming, 2023 [src_waaseyaa_camp_traditions_2023]. See [f_0831].
-12. Parish, Frances. "The Journey to Reconciliation in North American Summer Camps," *McGill International Review*, 24 January 2024 [src_mironline_reconciliation_camps]. Read in full; contains no mention of Kanawana, Otoreke, the YMCA of Montreal, Montreal or Quebec. See [f_2205].
-13. "Personality Profile: W. E. (Ted) Yard (1919-1983)" — interview with Shirley Yard and Ted Yard Jr., pp. 10-15, and "What's in a Name?", p. 5 — *Canadian Camping Magazine* Vol. 38 No. 2 (Fall 1986) [src_ia_canadian_camping_collection]. Found by the word-for-word re-read of the digitized run (issue 159). The Chinook Jargon derivation of *illahee* is not stated by the magazine and is supplied here.
-14. Ernest Thompson Seton, *The Book of Woodcraft and Indian Lore* (Doubleday, Page, 1912) [src_seton_book_of_woodcraft_1912]. The Omaha Tribal Prayer and its Fletcher credit at p. 145; the Peace Pipe Ceremony at pp. 148-149. Read in full 2026-09-05. See [f_4855], [f_4857].
-15. Commission de toponymie du Québec, official fiches for **Lac Kanawana** (no_seq 31996), the lieu-dit **Kanawana** (31995), **Lac Wilson** (67247) and **Camp Kanawana** (144200), each stamped "dernière mise à jour: 7 octobre 2020" [src_ct_fiches_kanawana_2026]. Fetched and read 2026-09-06 (p_264); cached at `sources/cache/toponymie/`. The fiche pages answer a direct GET on `no_seq`; the Commission's search form is an ASP.NET postback and returned no results to a scripted POST, so the fiches were located through the open dataset at note 34. See [f_4874], [f_4875].
-16. The 1951 Kamp Kanawana history, on both renamings [src_ia_kanawana_history_1951]. See [f_2371] (Lac Desjardins to Lake Wilson, for J. W. McConnell's son), [f_2372] (Lake St. Louis to Lake Kanawana). The oral-history version of the Desjardins renaming is [f_1206].
-17. Données Québec open datasets published by the Commission de toponymie: *Toponymes officiels* (131,634 rows), *Toponymes désofficialisés* (13,951 rows) and *Noms traditionnels autochtones* (2,675 rows) [src_donneesquebec_bnlq_2026]. Downloaded and queried 2026-09-06; not cached in the repo (27 MB), with every row that matters quoted in [f_4874], [f_4876], [f_4877], [f_4878].
-18. *Kamp Kanawana Director's Report 1976* [src_ia_kanawana_directors_report_1976], its Hike & Trip section. Read 2026-09-08 under p_441. See [f_5806].
-
-## Research Notes
-
-<!-- Created as stub 2026-06-24 from existing KB facts (Phase 2 autonomous spawning). Advanced stub → draft → R3-verified 2026-06-26: VERIFY pass confirmed every claim cited (etymology f_0248-f_0250/f_0672; Otoreke f_0426; Oolahwan; Indian programming f_0689/f_0692; land history f_1516/f_1557-f_1559; Mohawk/Weskarini territory). Dates cross-checked against timeline. Sources are McMorris thesis, QAHN, Concordia fonds, and recovered Phase 2 research. Remaining for E1: REVIEW pass for tone/cross-link reciprocity, and the [Critical] open question on the actual linguistic origin of "Kanawana" (needs Mohawk/Algonquin language specialist). -->
+[^1]: Quebec Anglophone Heritage Network, history of the Laurentians; Indigenous Tourism Quebec. <!-- f_1088 src_qahn_laurentians_history src_indigenous_tourism_quebec -->
+[^2]: Quebec Anglophone Heritage Network; Indigenous Tourism Quebec. <!-- f_1088 src_qahn_laurentians_history src_indigenous_tourism_quebec -->
+[^3]: The river is about 130 kilometres long. <!-- f_1559 src_phase2_indigenous_research -->
+[^4]: Fieldwork by Francis Lamothe, Karine Taché and Roland Tremblay. <!-- f_1558 src_phase2_indigenous_research -->
+[^5]: The date and place come from a modern summary, and the original account has not been checked. <!-- f_1557 src_phase2_indigenous_research -->
+[^6]: Société d'histoire et de généalogie des Pays-d'en-Haut. <!-- f_1516 src_shgph_saint_sauveur -->
+[^7]: "Kamp Kanawana History," a talk given at a training course, June 1951. <!-- f_2372 f_1969 src_ia_kanawana_history_1951 -->
+[^8]: Grace McMorris, "An Experience That Lasts a Lifetime," MA thesis, Concordia University, 2023. <!-- f_0672 src_mcmorris_thesis -->
+[^9]: "Kamp Kanawana History," 1951. <!-- f_2371 src_ia_kanawana_history_1951 -->
+[^10]: Commission de toponymie du Québec. The lake's date, 5 December 1968, is the day the province registered some 26,000 existing names at once. <!-- f_4874 f_4876 src_ct_fiches_kanawana_2026 -->
+[^11]: Commission de toponymie du Québec, files for Lac Kanawana and Camp Kanawana, updated 7 October 2020. The file for Lac Wilson says it too. <!-- f_4875 src_ct_fiches_kanawana_2026 -->
+[^12]: Commission de toponymie du Québec, open data. <!-- f_4878 src_donneesquebec_bnlq_2026 -->
+[^13]: Quebec Anglophone Heritage Network, "The YMCA Camp of Saint-Adolphe d'Howard," which gives both meanings. <!-- f_0426 f_0811 src_qahn_howard -->
+[^14]: This is only a suggestion. Lakota was never spoken in the Laurentians, and the camp's own explanation of the name is not recorded.
+[^15]: "What's in a Name?", *Canadian Camping*, Fall 1986. <!-- src_ia_canadian_camping_collection -->
+[^16]: Frances Parish, "The Journey to Reconciliation in North American Summer Camps," *McGill International Review*, 24 January 2024. <!-- f_2205 src_mironline_reconciliation_camps -->
+[^17]: Waaseyaa Consulting, "A Necessary Movement: The Creation of Culturally Appropriate Summer Camp Traditions," 2023; Parish, 2024. <!-- f_0831 f_2205 src_waaseyaa_camp_traditions_2023 -->
+[^18]: The maps of 1928 and 1962 are reproduced in McMorris, 2023. <!-- f_1811 f_1812 src_mcmorris_thesis -->
+[^19]: Intermediate Section log, 24 July 1946, quoted in McMorris, 2023. <!-- src_mcmorris_thesis -->
+[^20]: McMorris, 2023. <!-- f_0720 src_mcmorris_thesis -->
+[^21]: *Kamp Kanawana Director's Report 1976*. The spelling is the report's. <!-- f_5806 src_ia_kanawana_directors_report_1976 -->

@@ -5,9 +5,9 @@
 
 ## Overview
 
-In August 1971 forty-six teenagers arrived at Kanawana to play at being the world. They were split into a rich village, a middle-class village and a poor one, handed unequal shares of money and food, and armed with water pistols full of paint. Then everyone waited to see what would happen.[^1]
+In August 1971 forty-six young people arrived at Kanawana to play at being the world. They were split into a rich village, a middle-class village and a poor one, handed unequal shares of money and food, and armed with water pistols full of paint. Then everyone waited to see what would happen.[^1]
 
-Within days there had been a coup, trade agreements, massacres and plans for war crimes trials. The players had also abolished money and voted to bring it back, partly because they were bored.[^2]
+Within days there had been a coup, trade agreements, massacres and plans for war crimes trials. One village had abolished money, and the coup had brought it back, partly because the players were bored.[^2]
 
 It was not a YMCA program. An outside group had rented the camp for it.
 
@@ -44,7 +44,7 @@ Beyond that there were no instructions. "We wanted to see what would evolve from
 
 ## The coup of 27 August
 
-The players had arrived on 22 August. At one point the rich village voted to do away with money. It did not last. On 27 August a "capitalist" faction seized power, killed six of its opponents with paint and won over the one person who had stayed neutral.[^1]
+The players had arrived on 22 August. At one point the rich village voted to do away with money. It did not last. On 27 August a "capitalist" faction seized power, killed six of its opponents with paint and won over the one person who had stayed neutral. Money came back with them.[^1]
 
 Things grew rougher between the villages, and the players were startled by what they were capable of. Zinner described a raid on the poor camp:[^9]
 
@@ -56,22 +56,20 @@ There was a good deal of cooperation as well, since the villages needed one anot
 
 > "The English paranoia was based on economics primarily, rather than on language. They knew they were sitting on the goods, and they knew the other camps weren't."
 
-## Bringing back the money
+## Why the money came back
 
-The strangest turn was one that nobody had planned. The players had the power to do without the money system, and they voted to bring it back. They gave their reason:[^11]
+The strangest turn was one that nobody had planned. The players had been free to do without the money system, and some of them argued for having it back. Zinner remembered what they said:[^11]
 
 > "We came here to learn about the real world and we don't want to be fantasizing in an idyllic Noosphere. Let us grapple with structures as they exist in the world and let us proceed from there."
 
-Zinner thought there was another reason. "They were really bored," the analyst said. "The thing wasn't challenging enough for them."
-
-No YMCA record of the event is known, so nobody can say what the camp made of its visitors.
+Zinner thought there was another reason. "They were really bored," Zinner said. "The thing wasn't challenging enough for them."
 
 ## Related Articles
 
 - [[history/between-centennials|Between Centennials: Kanawana from 1968 to 1979]]
-- [[traditions/programs-activities|Programs and Activities]]
+- [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[site/the-kanawana-site|The Kanawana Site]]
-- [[traditions/french-language-camping|French-Language Camping]]
+- [[traditions/french-language-camping|French at Kanawana]]
 - [[traditions/groups-at-kanawana|Visiting Groups at Kanawana]]
 
 ## Sources

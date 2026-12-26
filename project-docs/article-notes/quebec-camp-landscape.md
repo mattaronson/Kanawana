@@ -367,3 +367,12 @@ Several patterns emerge from the Quebec and Canadian camp landscape:
 ##### Revision History
 
 - **2026-07-11** (Workstream B) — Added the "Camps at a Glance" summary table (Camp | Operating Body | Relationship to Kanawana | Active Years | Status Today | Article) and an explanatory paragraph tying the table's "Operating Body" column directly to the wiki's places/-vs-context/ folder split, per the approved wiki-expansion plan. This page now serves as the wiki's satellite/peer-camp hub. No new facts or sources were added — the table summarizes claims already cited in this article's own body text below. Building the table surfaced a new open question (present-day status of several camps was never checked) — see Open Questions #6.
+
+## Review, 2026-12-25
+
+- Hiawatha did not offer riding. In the directory "Riding (extra)" is the last line of the entry above, Green Acres. Now golf, tennis and ice hockey.
+- Lighthall "the nearest of all" had no source; now "close enough to walk to".
+- Weredale and the YMCA "until 1982" is now "into the early 1980s", with a footnote for the lease.
+- Pine Crest's part in the L&V Games is now given as the YMCA's own account.
+- Directory year for Weredale (1933) added to the first footnote.
+- Not cached, checked against the KB only: the Wikipedia pages, the CBC reports, Wanakita, the 2016 book.

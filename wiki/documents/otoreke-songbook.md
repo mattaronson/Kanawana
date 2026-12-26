@@ -5,7 +5,7 @@
 
 ## Overview
 
-The song books that Kanawana used in the 1940s are in the archives at Concordia University, but their contents have not been listed. The one from the Montreal YMCA's other camp, [[site/camp-otoreke|Camp Otoreke]], can be read from cover to cover. It holds 93 songs, and shows what a Montreal YMCA camp was singing in about 1941.[^1]
+In about 1941 [[site/camp-otoreke|Camp Otoreke]], the Montreal YMCA's camp for young men and women, had a songbook with 93 songs in it.[^1] Kanawana had song books of its own in those years, but nobody has listed what is in them. Otoreke's can be read from cover to cover, and it is the best guide there is to what a Montreal YMCA camp was singing.
 
 It is part parlour, part music hall and part campfire. It begins with the camp's own song and ends with "Vive la Canadienne!"
 
@@ -23,7 +23,7 @@ Camps like to put themselves into other people's songs, and Otoreke did it with 
 
 > "You can't go to heaven on a Bleury street car, 'Cause the gosh-darn thing don't go that far."
 
-> "You can't go to heaven in an Otoreke boat"
+> "You can't go to heaven in an Otoreke boat, 'Cause the goll-darn things don't stay afloat."
 
 Number 73 is the "Battle Hymn of the Republic." Kanawana had words of its own to that tune, in the old camp song "Dear Old Kanawana." [[traditions/camp-songs-cheers|Camp Songs]] has them.
 
@@ -49,11 +49,11 @@ The numbers are the book's own. It skips number 19.[^1]
 - [[site/otoreke-between-the-wars|Otoreke Between the Wars (1910-1945)]]
 - [[traditions/camp-songs-cheers|Camp Songs]]
 - [[traditions/music-between-the-wars|Music at Camp Between the Wars]]
-- [[traditions/french-language-camping|French-Language Camping at Kanawana]]
+- [[traditions/french-language-camping|French at Kanawana]]
 
 ## Sources
 
 [^1]: Camp Otoreke songbook, YMCA of Montreal fonds, Concordia University. The book has no date printed in it; 1941 is the archive's. The archive holds Kanawana song books of 1941 to 1945. <!-- f_6234 f_5602 src_ymf_1941_camp_otoreke_songs -->
-[^2]: "The Voice of Youth," script of a CBM radio broadcast, 10 November 1938. <!-- src_ia_ymca_montreal_fonds_collection -->
+[^2]: "The Voice of Youth," script of a CBM radio broadcast, 10 November 1938. <!-- src_ymf_1938_11_10_the_voice_of_youth_no_30 src_ymf_1938_11_10_the_voice_of_youth -->
 [^3]: Camp Otoreke songbook, number 56. <!-- f_6235 src_ymf_1941_camp_otoreke_songs -->
 [^4]: Camp Otoreke songbook, numbers 76, 81, 84, 85 and 87. <!-- f_6234 src_ymf_1941_camp_otoreke_songs -->

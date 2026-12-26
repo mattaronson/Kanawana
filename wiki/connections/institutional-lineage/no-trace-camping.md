@@ -5,7 +5,7 @@
 
 ## Overview
 
-For most of the twentieth century a good camper was somebody who could walk into the woods with an axe and build a home. By 1980 a good camper was somebody who could walk out again and leave no sign of having been there. The change can be followed in the pages of *Canadian Camping*, the magazine of the association that Kanawana belonged to. It began with a hymn.
+For most of the twentieth century a good camper was somebody who could walk into the woods with an axe and build a home. By 1980 a good camper was somebody who could walk out again and leave no sign of having been there. The change can be followed in the pages of *Canadian Camping*, the magazine of the association that Kanawana belonged to. This account of it starts with a hymn.
 
 ## "Inheritors, our debt is paid"
 
@@ -57,16 +57,16 @@ They had eight suggestions. The first was to carry out everything you carried in
 
 The last one was "Spread the word!"
 
-There is no record of what Kanawana's trippers made of all this. They were relearning a good deal in those years, about life jackets and cold water as well as fires, as [[connections/institutional-lineage/canoe-trip-safety|How Canoe Trips Got Safer]] tells.
+Canadian camps were relearning a good deal about canoe trips in those years, life jackets and cold water as well as fires, as [[connections/institutional-lineage/canoe-trip-safety|How Canoe Trips Got Safer]] tells.
 
 ## Related Articles
 
 - [[traditions/environmental-history|Nature and the Environment at Kanawana]]
 - [[history/green-camp|Quebec's First Green Camp]]
-- [[traditions/acid-rain|Acid Rain and the Camps, 1979-1988]]
+- [[traditions/acid-rain|The Stranger with the Chainsaw: Acid Rain and Kanawana]]
 - [[connections/institutional-lineage/canoe-trip-safety|How Canoe Trips Got Safer (1975-1982)]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
-- [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]
 
 ## Sources

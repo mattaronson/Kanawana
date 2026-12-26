@@ -1,6 +1,6 @@
 # The Kanawana Site
 
-*Status: draft | Sources: 21*
+*Status: draft | Sources: 22*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -16,7 +16,7 @@ This article is about the lay of the land and how people get there. Others take 
 
 **Lake Kanawana** is the one everybody knows, with the beach, the docks and the canoes. It covers about 24 hectares and goes down 12.4 metres at its deepest.[^2] It was called Lake St. Louis until the camp arrived and gave it a new name.[^3]
 
-[[site/lake-wilson|Lake Wilson]] lies to the south, through a narrow channel that campers call the Suez. A dam there holds the water at the right height for the summer. Letting it out is one of the camp's oldest closing ceremonies. It was done in 1935 "before the eyes of the assembled campers."[^4] This is where campers go for an overnight, or for the sunset.
+[[site/lake-wilson|Lake Wilson]] lies to the south, through a narrow channel that campers call the Suez. A dam there holds the water at the right height for the summer. Letting it out used to be part of the end of the season. It was done in the last week of the summer of 1935 "before the eyes of the assembled campers."[^4] This is where campers go for an overnight, or for the sunset.
 
 **Round Lake** is the small one. On Quebec's official maps it is Lac Rond, a name registered in 1970.[^5] A stream runs from it down into Lake Wilson.
 
@@ -46,7 +46,7 @@ Volunteers and scientists still keep an eye on the lake. Every two weeks from Ju
 
 ## Getting there
 
-In 1922 the trip began with the 7:30 a.m. train from Place Viger Station. The boys got off at Piedmont, 45 miles up the line, with six miles still to go.[^14]
+In 1922 the trip began with the 7:30 a.m. train from Place Viger Station. The brochure put the camp 45 miles from Montreal. The boys got off at Piedmont and were driven the last six miles.[^14]
 
 By the 1940s there were trains from the Canadian National's Tunnel Station as well, and people had cars. A copy of the camp map from 1941 has the directions printed down the side:[^15]
 
@@ -64,13 +64,13 @@ At the end of the road there was the gate.
 
 ## The other ten months
 
-"Kamp Kanawana is in use only 1/6th of the year," the director, Geoff Anderson, complained in 1969.[^18] Other people did find their way there. In 1970 the camp was rented to several packs of Cubs and a troop of Scouts, Beaconsfield High School, the Boys Brigade of Montreal, an Aquadyne club, a settlement house and a media workshop, among others.[^19] The staff were not sure they liked it. The report wanted the visitors to have a separate place to eat, because the campers "do not have enough time for themselves."
+"Kamp Kanawana is in use only 1/6th of the year," the director, Geoff Anderson, complained in 1969.[^18] Other people did find their way there. In 1970 the camp was rented to several packs of Cubs and a troop of Scouts, Beaconsfield High School, the Boys Brigade of Montreal, an Aquadyne club, a settlement house and a media workshop, among others.[^19] The staff were not sure they liked it. The report worried about visitors sharing the boats and the swimming when the campers "do not have enough time for themselves," and wanted a separate place for them, with its own kitchen.[^20]
 
-The camp has kept at it. Skiers were there in the 1940s, and [[traditions/winter-programming|Winter and Year-Round Programming]] follows them up to the present. In 2026 anyone could book a cabin, a canvas tent on a platform or a campsite on Lake Wilson, in spring and fall. The whole camp, for up to 160 people, was $5,150 a night, and the YMCA suggested it for weddings.[^20]
+The camp has kept at it. Skiers were there in the 1940s, and [[traditions/winter-programming|Winter and Year-Round Programming]] follows them up to the present. In 2026 anyone could book a cabin, a canvas tent on a platform or a campsite on Lake Wilson, in spring and fall. The whole camp, for up to 160 people, was $5,150 a night, and the YMCA suggested it for weddings.[^21]
 
 ## Older than the camp
 
-People knew these hills long before 1910. The Laurentians are in the traditional territory of the Anishinaabe, or Algonquin, whose land here was never covered by a treaty.[^21] European settlers came to the area in the 1830s. [[site/indigenous-names-and-land|Indigenous Names and the Land]] looks at that history, and at what the camp made of it. The farm families who were there when the YMCA arrived are in [[people/page-family|The Pagé Family of Saint-Sauveur]].
+People knew these hills long before 1910. The Laurentians are in the traditional territory of the Anishinaabe, or Algonquin, whose land here was never covered by a treaty.[^22] European settlers came to the area in the 1830s. [[site/indigenous-names-and-land|Indigenous Names and the Land]] looks at that history, and at what the camp made of it. The farm families who were there when the YMCA arrived are in [[people/page-family|The Pagé Family of Saint-Sauveur]].
 
 ## Related Articles
 
@@ -83,13 +83,13 @@ People knew these hills long before 1910. The Laurentians are in the traditional
 - [[site/council-ring|The Council Ring]]
 - [[site/the-lookout|The Lookout]]
 - [[site/camp-otoreke|Camp Otoreke]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1923)]]
+- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1924)]]
 - [[people/j-w-mcconnell|J. W. McConnell]]
 
 ## Sources
 
 [^1]: YMCA of Quebec, ymcaquebec.org; YMCA of Montreal, annual report, 2006. The figure has varied a great deal over the years: see [[site/kanawana-land|How Kanawana Got Its Land]]. <!-- src_ymf_sgw_ymca_annual_report_2006 -->
-[^2]: Conseil régional de l'environnement des Laurentides, atlas of lakes, Lac Kanawana, crelaurentides.org. The lake is about 318 metres above sea level.
+[^2]: Conseil régional de l'environnement des Laurentides, atlas of lakes, Lac Kanawana, crelaurentides.org. The lake is about 318 metres above sea level. <!-- f_1401 src_crel_lac_kanawana_2 -->
 [^3]: "Kamp Kanawana History," read at a staff training course, 6 June 1951. <!-- src_ia_kanawana_history_1951 -->
 [^4]: "A History of Kamp Kanawana," 1935. <!-- src_history_1935 -->
 [^5]: Commission de toponymie du Québec, official register of place names. No island in any of the three lakes has an official name. <!-- f_4890 src_donneesquebec_bnlq_2026 src_ct_fiches_kanawana_2026 -->
@@ -99,7 +99,7 @@ People knew these hills long before 1910. The Laurentians are in the traditional
 [^9]: *Kanawana... A Place to Grow*, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->
 [^10]: *Kanawana... A Place to Grow*, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->
 [^11]: *Kamp Kanawana Director's Annual Report*, 1978. <!-- src_ia_kanawana_report_1978 -->
-[^12]: Conseil régional de l'environnement des Laurentides, Lac Kanawana, station 573 of Quebec's volunteer lake-monitoring network.
+[^12]: Conseil régional de l'environnement des Laurentides, Lac Kanawana, station 573 of Quebec's volunteer lake-monitoring network. <!-- f_1122 f_1401 src_crel_lac_kanawana_2 -->
 [^13]: Ville de Saint-Sauveur, draft *Plan d'urbanisme*, March 2024. The plan gives the camp no legal protection. <!-- src_vss_plan_urbanisme_2024 -->
 [^14]: Kamp Kanawana brochures, 1921 and 1922. <!-- src_brochure_1921 src_brochure_1922 -->
 [^15]: Camp map with directions, 1941, Concordia University Archives. <!-- f_1572 src_flickr_kanawana_concordia_historical_album -->
@@ -107,5 +107,6 @@ People knew these hills long before 1910. The Laurentians are in the traditional
 [^17]: YMCA of Quebec, "Camp YMCA Kanawana," ymcaquebec.org. It gives the distance as 90 kilometres. The 1988 report says 75.
 [^18]: *Kamp Kanawana Annual Report*, 1969. <!-- src_ia_kanawana_report_1969 -->
 [^19]: *Kamp Kanawana Annual Report*, 1970. <!-- f_5704 src_ia_kanawana_report_1970 -->
-[^20]: Camp YMCA Kanawana, "Lodging & Equipment Rental," ymcaquebec.org, read September 2026. Another page of the same site takes groups of up to 250. <!-- f_5615 src_ymcaq_kanawana_lodging_rental_2026 -->
-[^21]: Municipality of Morin-Heights, "Indigenous History." The date of settlement is for the neighbouring municipality of Mille-Isles: Wikipedia, "Mille-Isles, Quebec."
+[^20]: *Kamp Kanawana Annual Report*, 1970. <!-- src_ia_kanawana_report_1970 -->
+[^21]: Camp YMCA Kanawana, "Lodging & Equipment Rental," ymcaquebec.org, read September 2026. Another page of the same site takes groups of up to 250. <!-- f_5615 src_ymcaq_kanawana_lodging_rental_2026 -->
+[^22]: Municipality of Morin-Heights, "Indigenous History." The date of settlement is for the neighbouring municipality of Mille-Isles: Wikipedia, "Mille-Isles, Quebec."

@@ -5,15 +5,15 @@
 
 ## Overview
 
-Kanawana has never been a quiet place. In 1923 the camp's own paper, *The Gas Bag*, looked back on "the evenings around the fire with their story-telling and their sing-songs" as among the things nobody should forget.[^1] A century later the camp still promises "sitting around a camp fire, singing call-and-response songs in the forest."[^2]
+Kanawana has never been a quiet place. In 1923 the camp's own paper, *The Gas Bag*, looked back on "the evenings around the fire with their story-telling and their sing-songs" as among the things nobody should forget.[^1] A century later an article paid for by the YMCA was still describing campers "sitting around a campfire, singing call-and-response songs in the forest."[^2]
 
-Along the way it has had at least three camp songs of its own. The one sung now was written in a single night at the end of the summer of 1977, for a banquet, and its author forgot all about it.
+Along the way it has had at least three camp songs of its own. The one sung now was written in a single night at the end of the summer of 1977, and its author forgot all about it.
 
 This article is about the songs. [[traditions/cheers-and-yells|Cheers and Yells]] has the shouting, including the Marching Song, and [[traditions/music-between-the-wars|Music at Camp Between the Wars]] has the pianos, choirs and radio shows.
 
 ## "Dear Old Kanawana"
 
-The first camp song we have the words to went to the tune of "John Brown's Body," better known as the "Battle Hymn of the Republic." It was being sung by about 1925. A council-ring play of that time ends with the Big Chief being asked to "sing the song of the tribes of Kanawana," and this was it:[^3]
+The first camp song we have the words to went to the tune of "John Brown's Body," better known as the "Battle Hymn of the Republic." It was being sung by the middle of the 1920s. A council-ring play of that time ends with the Big Chief being asked to "sing the song of the tribes of Kanawana," and this was it:[^3]
 
 > Mine eyes have seen the glories of a thousand camps or more
 > By placid inland waters and the ocean's mighty roar
@@ -30,7 +30,7 @@ It was printed in the song books that the camp used in the 1940s. The same books
 > My Kanawana, Kamp of the free
 > Spirit mind and body unite to proclaim democracy
 
-Spirit, mind and body were what the YMCA set out to build in a boy. Nobody has found out who wrote it.
+Spirit, mind and body were what the YMCA set out to build in a boy.
 
 ## Max Ford's verse
 
@@ -45,7 +45,7 @@ On 30 July 1932 *The Green Triangle* printed a verse signed by Max Ford:[^5]
 > Telling me there's one place, Kanawana,
 > Where my tired soul can e'er be free.
 
-It was made to be sung, and within the week it had been taken for a walk. A party of juniors was caught in bad weather on the way home from Shawbridge. Some of them sang the theme song from *Sunshine Susie*, "while others expressed their feelings by singing 'I wish I was back at dear Old Kanawana.'"[^6]
+A week later something very like it was being sung on the road. A party of juniors was caught in bad weather on the way home from Shawbridge. Some of them sang the theme song from *Sunshine Susie*, "while others expressed their feelings by singing 'I wish I was back at dear Old Kanawana.'"[^6]
 
 The next summer four people drove up from Montreal at night through rain and storm. "As soon as we had left Montreal behind us," one of them wrote, "someone, Graham Pelley I think, started up the camp song and believe me we all joined in most heartily." They sang all the way to camp, through "Marois," "The Nonsense Song," "Sea-Side," the old cheer "Yo Triumphy" and "a host of others."[^7] The piece was headed with the first line of Ford's verse, so that was probably the camp song they meant.
 
@@ -65,9 +65,9 @@ Richard "Itche" Kerr ran the Counsellor-in-Training program in 1977. The camp di
 
 By 1981 it was in the camp's medley, between two nonsense chants. A handwritten sheet from that year has it starting "On my way to Kanawana / I met an old friend."[^11]
 
-Whenever the song was introduced, his old Kamp nickname went with it, as "the mysterious author of long ago." About 1992 Kerr turned up early and unannounced to give a song workshop, met three of the staff on the trails, and mentioned the nickname. He was surprised by "the obvious awe and amazement in the faces of those three staff." "You wrote that song!" they said.[^10]
+Whenever the song was introduced, Kerr's old Kamp nickname went with it, as "the mysterious author of long ago." Not long before, Kerr had turned up at pre-camp, early and unannounced to give a song workshop, met three of the staff on the trails, and mentioned the nickname. Kerr was surprised by "the obvious awe and amazement in the faces of those three staff." "You wrote that song!" they said.[^10]
 
-Kerr's own recording, four and a half minutes long, is in the archives at Concordia University, and the song is heard in the camp's film of 1993, *The Experience that Lasts a Lifetime*.[^12] In 2007 Kerr received the first [[traditions/pip-alumni-award|Pip Alumni Award]].
+Kerr's own recording, four and a half minutes long, is in the archives at Concordia University, and the song is heard in the camp's film of 1993, *The Experience that Lasts a Lifetime*.[^12] In 2007 Kerr received the first [[traditions/pip-alumni-award|Pip Award]].
 
 ## Grace
 
@@ -84,7 +84,7 @@ In more recent years the closing ceremony of each session has had its own song, 
 
 ## How a song is kept
 
-Most camp songs are never written down. New campers learn them from old ones, in the first days, by hearing them over and over. A counsellor at another camp, Christine Nixon of Camp Oconto, explained in 1980 why that mattered. It helps the new ones "to quickly feel like a part of camp and that they really belong."[^17]
+Many camp songs are never written down. New campers learn them from old ones, in the first days, by hearing them over and over. A counsellor at another camp, Christine Nixon of Camp Oconto, explained in 1980 why that mattered. It helps the new ones "to quickly feel like a part of camp and that they really belong."[^17]
 
 Some paper has survived. Concordia's archives have Kanawana song sheets from 1925 and 1927 and song books from 1941 to 1945.[^18] The songbook of the YMCA's other camp, from about the same time, can be read in full, all 93 songs of it. [[documents/otoreke-songbook|The Otoreke Songbook]] goes through it.
 
@@ -96,7 +96,7 @@ Some paper has survived. Concordia's archives have Kanawana song sheets from 192
 - [[documents/otoreke-songbook|The Otoreke Songbook]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[traditions/myths-and-legends|Kanawana Myths and Legends]]
-- [[traditions/pip-alumni-award|The Pip Alumni Award]]
+- [[traditions/pip-alumni-award|The Pip Award]]
 - [[traditions/lv-games|The L&V Games]]
 - [[people/maureen-mcbride|Maureen McBride]]
 - [[site/council-ring|The Council Ring]]
@@ -105,7 +105,7 @@ Some paper has survived. Concordia's archives have Kanawana song sheets from 192
 ## Sources
 
 [^1]: *The Gas Bag*, reunion number, 1923. <!-- src_gas_bag_1923 -->
-[^2]: YMCAs of Quebec, "Camp YMCA Kanawana," https://www.ymcaquebec.org/en/summer-camp-kanawana. <!-- src_ymca_website -->
+[^2]: Ursula Leonowicz, "Rewilding childhood," Postmedia Content Works, sponsored by the YMCAs of Québec, 4 March 2026. <!-- src_postmedia_nature_deficit_2026 -->
 [^3]: "Dear Old Kanawana," Kanawana song books, and "Tribes of Kanawana in Council: a ten minute skit," song sheets and skits, 1925-1927, both quoted in Grace McMorris, *An Experience That Lasts a Lifetime*, MA thesis, Concordia University, 2023. <!-- src_mcmorris_thesis -->
 [^4]: "My Kanawana," Kanawana song books, quoted in McMorris, *An Experience That Lasts a Lifetime*, chapter 1. <!-- src_mcmorris_thesis -->
 [^5]: *The Green Triangle*, vol. 1 no. 2, 30 July 1932. <!-- f_2384 src_ymf_the_green_triangle_1932_07_30 -->

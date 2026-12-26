@@ -5,9 +5,9 @@
 
 ## Overview
 
-Every year the cabins have to be filled again. Over the years there have been brochures by the thousand, a booth at the shopping centre, a card on every camper's birthday and, one year, a letter to every consulate in Montreal.
+Every year the cabins have to be filled again. Over the years there have been brochures by the thousand, a booth at the shopping centre, a card on every camper's birthday and, one year, a mailing to every consulate in Montreal.
 
-In the 1970s the camp asked new parents how they had heard of it. The commonest answer, most years, was that somebody they knew had told them.
+In the 1970s the camp asked new parents how they had heard of it. The commonest answer was a friend or a neighbour.
 
 ## Brochures, booths and telephone calls
 
@@ -34,20 +34,20 @@ Walsh was also interviewed on four radio stations, and for articles in the *Mont
 
 ## "How did you hear about Kamp Kanawana?"
 
-For four years the camp put that question to the parents of its new campers.
+From 1974 the camp put that question to the parents of its new campers.
 
 | How they heard | 1974 | 1975 | 1976 | 1977 |
 |---|---|---|---|---|
-| Friend or neighbour | 30% | 8% | 51% | 47% |
-| Relative of a former camper | 36% | 20% | 20% | 9% |
+| Friend or neighbour | 30% | 38% | 51% | 47% |
+| Relative of a former camper | 4% | 21% | 20% | 9% |
 | YMCA branch | 15% | 20% | 18% | 19% |
-| Advertising | 14.9% | 9% | 7% | 4% |
+| Advertising | 15% | 9% | 7% | 4% |
 | Quebec Camping Association | | 6% | 3% | 7% |
 | School | 2% | 4% | 1% | 4% |
 
 In 1977 a few also named a member of the camp staff, a newspaper article or the Kanawana Outing Club.[^7]
 
-Friends and family did most of the work, and advertising did less each year. Walsh drew the lesson: "I am not convinced that it is really necessary to spend large sums of money, however, due to our lower registration, it must be considered for '78." The question went on being asked, and in 1979 advertising accounted for 4.25% of new campers.[^8]
+Friends and neighbours came first every year, and advertising did less each time. Walsh wrote in 1977: "I am not convinced that it is really necessary to spend large sums of money, however, due to our lower registration, it must be considered for '78." The question went on being asked. Advertising brought in 8% in 1978 and about 4% in 1979.[^8]
 
 ## Everything at once, 1987
 
@@ -55,7 +55,7 @@ Ten years later the camp tried nearly everything. The 1987 report has a list, wi
 
 Some of the best publicity cost nothing. There were two articles in the *Gazette*, one in the *Journal de Montréal*, mentions on CHOM and CJAD, and an interview at the camp itself. The story of the camp on the air is in [[documents/kanawana-on-the-radio|Kanawana on the Radio]].
 
-![A bilingual advertisement headed Voyageurs](../../assets/images/art/voyageurs-ad-1981.jpg)
+![A bilingual advertisement headed Les Voyageurs de la Vérendrye](../../assets/images/art/voyageurs-ad-1981.jpg)
 *An advertisement for the Voyageurs programme, about 1981. Copyright All rights reserved by Kanawana.*
 
 One line from those student papers lasted. The *McGill Daily* advertisement of 20 February 1989 ends, "The experience that lasts a Lifetime!"[^10] Four years later it was the title of a film about the camp, which is described in [[documents/kanawana-in-media|Kanawana in Film, Print and Art]].
@@ -66,7 +66,7 @@ One line from those student papers lasted. The *McGill Daily* advertisement of 2
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
 - [[documents/green-triangle|The Green Triangle]]
 - [[people/derek-walsh|Derek Walsh]]
-- [[meta/attendance-series|Attendance at Kanawana, 1894-2023]]
+- [[meta/attendance-series|How Many Came to Camp]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
 
 ## Sources
@@ -77,7 +77,7 @@ One line from those student papers lasted. The *McGill Daily* advertisement of 2
 [^4]: John Latimer, "Promotion," *Canadian Camping*, vol. 29, no. 1, February 1977. <!-- f_3940 src_cache_canadiancampingmagazine_vol29_no1_1977february -->
 [^5]: Kamp Kanawana, director's report, 1977. James Simpkins, the cartoonist who drew Jasper the Bear, was working in those years, but nothing shows that this is the same person. <!-- f_5649 f_5682 src_ia_kanawana_report_1977 -->
 [^6]: Kamp Kanawana, director's report, 1977. <!-- f_5825 src_ia_kanawana_report_1977 -->
-[^7]: Kamp Kanawana, director's report, 1977. The three extra answers, 5%, 3% and 2%, appear only in 1977. The column for 1975 adds up to well under 100, so its figures may be misprinted. <!-- f_5825 src_ia_kanawana_report_1977 -->
-[^8]: Kamp Kanawana, director's report, 1979.
+[^7]: Kamp Kanawana, director's reports, 1975 and 1977, rounded. The columns for 1974 and 1975 follow the 1975 report. The 1977 report reprints them with two figures that look like slips of the typewriter: 36% for relatives in 1974, where the earlier report has 3.6%, and 8% for friends in 1975, where it has 38.1%. The answers for staff, newspaper and Outing Club in 1977 were 5%, 3% and 2%. <!-- f_5825 src_ia_kanawana_report_1975 src_ia_kanawana_report_1977 -->
+[^8]: Kamp Kanawana, director's reports, 1978 and 1979. <!-- src_ia_kanawana_report_1978 src_ia_kanawana_report_1979 -->
 [^9]: Kamp Kanawana, director's report, 1987. <!-- f_5810 src_ia_kanawana_report_1987 -->
 [^10]: Advertisement, *The McGill Daily*, 20 February 1989, p. 14. <!-- f_5428 src_mcgill_daily_1989_02_20 -->

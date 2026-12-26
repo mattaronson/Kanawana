@@ -11,7 +11,7 @@ Before it was [[site/camp-otoreke|Camp Otoreke]], the Montreal YMCA's camp on La
 
 In 1895 the camp was open for all of July and August, with a cook and tents, and people were already saying it needed a house.[^1] The committee went at it a step at a time. By the spring of 1898 it had bought two islands, put up a log kitchen and an ice-house for $75, and let a contract for a log cabin, 40 feet by 22, with a large open fireplace.[^2] It had also leased the fishing on Lake St. Mary, next door, for ten years.[^3]
 
-It was a small affair at first. In 1897 a party of seven or eight went up for the Queen's Birthday and another for ten days in September, on either side of the regular season.[^4]
+It was a small affair at first. In 1897 a party of seven went up for the Queen's Birthday and a party of eight for ten days in September, on either side of the regular season.[^4]
 
 ## The club house
 
@@ -26,9 +26,9 @@ A photograph of 1904 shows it in use: two storeys, a brick chimney, a wide cover
 
 Eighty-five men came that season, most of them between the 9th of July and the 4th of September. Few stayed long. Twenty-eight had between one and two weeks, and another twenty-eight came for what the committee called "odd days."[^8]
 
-Four men shared the charge of the camp: Archibald McKellar, an assistant secretary of the association; C. B. Powter, its assistant physical director; A. R. Ross; and [[people/billy-ball|Billy Ball]], who had brought the first party to the lake in 1894.[^9] In June 1902 Powter came back to the same lake with about 50 boys and opened a camp of his own, "Sans Egal," which people knew as Powter's Camp.[^10]
+Four men shared the charge of the camp: Archie Mackellar, an assistant secretary of the association; C. B. Powter, its assistant physical director; A. R. Ross; and [[people/billy-ball|Billy Ball]], who had brought the first party to the lake in 1894.[^9] In June 1902 Powter came back to the same lake with about 50 boys and opened a camp of his own, "Sans Egal," which people knew as Powter's Camp.[^10]
 
-The boys had visitors that July. Among them were Dr. Harry Shaw and Dr. Charles Ogilvy, "old members of the Junior Department," who came up for a short time. They are the earliest old boys known to have gone back.[^11]
+The boys had visitors that summer. Among them were Dr. Harry Shaw and Dr. Charles Ogilvy, "old members of the Junior Department," who came up for a short time. They are the earliest old boys known to have gone back.[^11]
 
 ![The Association Summer Camp, Lake St. Joseph](../../assets/images/documents/1899-association-summer-camp-lake-st-joseph.jpg)
 *"The Association Summer Camp, Lake St. Joseph," from the annual report of 1899. A flag flies in front of the big tent, whose sides are rolled up. YMCA of Montreal fonds, Concordia University.*
@@ -70,7 +70,7 @@ By then there was talk of finding another place, "further removed from civilizat
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[site/otoreke-between-the-wars|Otoreke Between the Wars (1910-1945)]]
 - [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
-- [[history/before-1894|Before Kanawana: The Road to the First Camp]]
+- [[history/before-1894|Before Kanawana: The Road to the First Camp (1873-1893)]]
 - [[people/billy-ball|Billy Ball]]
 - [[people/ralph-dawson|Ralph Dawson]]
 - [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
@@ -83,10 +83,10 @@ By then there was talk of finding another place, "further removed from civilizat
 [^4]: YMCA of Montreal, annual report, 1897-98. <!-- f_5994 -->
 [^5]: YMCA of Montreal, annual report for the year ending 30 April 1899. <!-- f_4912 src_ia_ymca_montreal_annual_reports_collection -->
 [^6]: YMCA of Montreal, annual report for the year ending 30 April 1900, which speaks of the club house as "completed and opened" in the 1899 season. <!-- f_5998 -->
-[^7]: BaladoDécouverte, heritage tour of Saint-Adolphe-d'Howard. The tour does not say whether this cabin, which it says could house 25 young men, was the club house.
+[^7]: BaladoDécouverte, heritage tour of Saint-Adolphe-d'Howard. The tour does not say whether this cabin, which it says could house 25 young men, was the club house. <!-- f_1836 src_baladodecouverte_howard -->
 [^8]: YMCA of Montreal, annual report for the year ending 30 April 1899. The total of 85 includes parties in May and September. <!-- f_4912 src_ia_ymca_montreal_annual_reports_collection -->
 [^9]: YMCA of Montreal, annual report for the year ending 30 April 1899; *Year Book* of the Young Men's Christian Associations, 1898. <!-- f_4911 f_4980 src_ymca_yearbook_1898 -->
-[^10]: An account by Powter's son, 1962. See [[connections/related-camps/quebec-camp-landscape|The Quebec Camping Landscape]].
+[^10]: An account by Powter's son, 1962. See [[connections/related-camps/quebec-camp-landscape|The Quebec Camping Landscape]]. <!-- f_2986 -->
 [^11]: YMCA of Montreal, annual report for the year ending 30 April 1899. <!-- f_4913 -->
 [^12]: *Seventh Annual Report of the Current Camp Committee*, 10 December 1900, YMCA of Montreal fonds, Concordia University. The secretary was very likely [[people/ralph-dawson|Ralph H. Dawson]], but the initials cannot be read. <!-- f_4880 f_4884 src_ia_seventh_annual_report_current_camp_1900 -->
 [^13]: *Seventh Annual Report of the Current Camp Committee*, 1900. The regular season ran from 14 July to 4 September. The report leaves blanks where the attendance should be. <!-- f_4880 f_4881 f_6021 -->

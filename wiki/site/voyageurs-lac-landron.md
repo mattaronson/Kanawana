@@ -5,7 +5,7 @@
 
 ## Overview
 
-For about ten summers, [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]] had a camp in the bush of northern Quebec. It was first in an old lumber camp on Lac Nanouatan, and from 1963 on Lac Landron, "300 miles north of Montreal."
+For about a dozen summers, [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]] had a camp in the bush of northern Quebec. It was first in an old lumber camp on Lac Nanouatan, and from 1963 on Lac Landron, "300 miles north of Montreal."
 
 Teenagers spent a few days there to learn how to paddle, carry and cook. Then they disappeared into the woods for weeks. While they were gone, a director and one or two base camp boys packed food, mended canoes and drove a hard-working truck along the lumber company's roads to find them.
 
@@ -13,7 +13,7 @@ Teenagers spent a few days there to learn how to paddle, carry and cook. Then th
 
 The [[site/voyageurs-1959|first Voyageurs]], in 1959, had started from Kanawana. In 1960 the YMCA gave them a base in the north. They took over two buildings of an old lumber camp on the shore of Lac Nanouatan, fixed them up, and called one a base cabin and the other a supply shack.
 
-Jack Organ and [[people/a-ross-seaman|A. Ross Seaman]] had set it going. The staff were students: Organ, Glenn Lane, Art Perry and Roger Wilson led the trips, Frank Carpenter was the business manager, and Gus Oki, who was about to begin a doctorate, became the director.[^1] They had their campers from Kanawana. Three thousand folders went out that winter, some of them to every senior whose section director had put his name forward.[^2]
+Jack Organ and [[people/a-ross-seaman|A. Ross Seaman]] had set it going. The staff were students: Organ, Glenn Lane, Art Perry and Roger Wilson led the trips, Frank Carpenter was the business manager, and Gus Oki, who was about to begin a doctorate, became the director.[^1] They had their campers from Kanawana. Three thousand folders went out that spring, some of them to every senior whose section director had put his name forward.[^2]
 
 The site was handy for the mail and the bus, and that was about all. The lake was shut in by rapids. The ground was sandy, so that everything got dirty, and the woods had been cut. Fishermen came by in numbers. The staff wanted "a real 'bush camp'," and it took them until 1963 to get it.[^3]
 
@@ -31,11 +31,11 @@ The first summer at Landron began badly. The woods were so dry that the camp was
 
 So the crews were left to it. After a while every one of them had a project. One was a Giant Water Swing, "an idea which couldn't possibly originate anywhere but in the imaginative group mind of five adolescents." Another crew put up a teepee of birch bark, 20 feet high and 32 across, and moved in.[^7]
 
-When the woods opened they made up for lost time. In the second half of the summer one crew found a secluded lake and stayed there, among beaver cuttings and wolf tracks. Another took "a very long and rough trip," because that was what that crew needed.[^8]
+When the woods finally opened there were eight days left, enough for a few short trips. In the second half of the summer one crew found a secluded lake and stayed there, among beaver cuttings and wolf tracks. Another took "a very long and rough trip," because that was what that crew needed.[^8]
 
 Forty boys came that year. The camp wanted them to rely on each other, to be comfortable in company, to do some thinking about life, and to learn a self-discipline that did not come from a leader. The report admitted that nobody could really measure any of that.
 
-It also described an experiment. The year before, the camp had hired a tripper who knew the bush but had never worked with young people, and the results were "very discouraging." In 1963 it did the opposite, and hired somebody who knew young people and had no camp skills at all. That worked very well. Candidates had been tested, too, on an "attitude scale of Counselor prediction" devised by [[people/hedley-dimock|Dr. Dimock]].[^9]
+It also described an experiment. The year before, the camp had hired a tripper who knew the bush but had never worked with young people, and the results were "very discouraging." In 1963 it did the opposite, and hired somebody who knew young people and had no camp skills at all. That worked very well. The camp also made use of an "attitude scale of Counselor prediction" devised by [[people/hedley-dimock|Dr. Dimock]].[^9]
 
 The director's notes on the members of that staff are kept in the passage below, and are due for review on 1 January 2040.
 
@@ -78,13 +78,13 @@ staff positions."
 
 ## How a crew was made
 
-In 1964 there were only nine boys, with seven leaders. Two years later the camp was busy again, with 41 teenagers over seven weeks. They came from Montreal, Halifax, Arvida, and Williamstown, Massachusetts.[^10]
+In 1964 there were about fifty boys. Two years later there were 41 teenagers over seven weeks. They came from Montreal, Halifax, Arvida, and Williamstown, Massachusetts.[^10]
 
-Jack Soule, the director in 1966, put the crews together on the way north. Soule rode the bus with the boys from Montreal to Lac Landron and interviewed them one after another, asking who wanted to be with whom. "It worked quite well and there was only one instance in which a change had to be made on account of personality clashes." The trippers that year were Mike Brennon, Udo Buechner, Ralph Fisher and Todd Sewell.[^11]
+Jack Soule, the director in 1966, put the crews together on the way north. Soule rode the bus with the boys from Montreal to Lac Landron and interviewed them, and sorted them mainly by the preferences they gave. "It worked quite well and there was only one instance in which a change had to be made on account of personality clashes." The trippers that year were Mike Brennon, Udo Buechner, Ralph Fisher and Todd Sewell.[^11]
 
 Three days of training came next. The boys tipped canoes, packed and carried packs, learned to use an axe, chose a campsite and read a map. Each crew planned its own trip and had it checked by the director.
 
-Soule had one real surprise. "One problem that occurred both periods was smoking." Nobody had thought to make a rule. Soule wanted it settled by the next summer, "so that camp does not become a place for boys to gain the smoking habit."[^11]
+Soule had one real surprise. "One problem that occurred both periods was smoking." The camp had not asked parents whether their sons were allowed to. Soule wanted it settled by the next summer, "so that camp does not become a place for boys to gain the smoking habit."[^11]
 
 ## "Look what I've done"
 
@@ -106,15 +106,15 @@ One of the trippers of those years left a long letter addressed to "Dear Dave (B
 
 Food was a matter of arithmetic. Five kinds of meat, with potatoes, macaroni or rice, made 15 kinds of stew. Tomato paste brought that to 30, and cheese to 60, "admittedly some will taste nearly the same."[^13]
 
-## The last good summer
+## "It was a good summer"
 
-The camp at Landron was at its best in 1969. There was a large log cabin, never quite finished, and a new oval one with a fireplace. There was a steam bath for six. The supply shed was "screened enough except for mice and squirrels."
+By 1969 the camp at Landron was well settled. There was a large log cabin, never quite finished, and a new one for two people, with a fireplace. There was a steam bath for six. The supply shed was "screened enough except for mice and squirrels."
 
 The staff had little building left to do, "a possible reflection of our philosophical shift from active involvement to meditative detachment." It was Blake's third summer, and the best of the three. "I think the majority of the boys achieved most of their goals plus many they never knew existed."
 
 But the lake was not as lonely as it had been. The paper company had opened a public campsite down the bay. Tourists fired guns at all hours, somebody was building a cabin on one of the islands, and there were mining claims staked around the camp. "A good look should be taken at steps necessary to lease the property before we lose it by default," Blake warned.[^14]
 
-The report ends simply: "It was a good summer." What happened next is told in [[site/voyageurs-later-years|The Later Voyageurs]].
+The report ends simply: "It was a good summer." There would be only a few more at Landron. What happened next is told in [[site/voyageurs-later-years|The Later Voyageurs]].
 
 ## Related Articles
 
@@ -123,7 +123,7 @@ The report ends simply: "It was a good summer." What happened next is told in [[
 - [[site/voyageurs-later-years|The Later Voyageurs (1970-1988)]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
-- [[people/hedley-dimock|Hedley Dimock and the Science of Camping]]
+- [[people/hedley-dimock|Hedley Dimock and the Kanawana Counsellors]]
 
 ## Sources
 
@@ -136,7 +136,7 @@ The report ends simply: "It was a good summer." What happened next is told in [[
 [^7]: The swing is in the camp's report for 1963. The teepee is in the YMCA's annual report covering that summer, which has the crew at base for five days because of the fire hazard. <!-- src_ymf_1963_les_voyageurs_de_la_verendrye_annual_report src_ymf_sgw_ymca_annual_report_1963 -->
 [^8]: "Annual Report 1963." <!-- src_ymf_1963_les_voyageurs_de_la_verendrye_annual_report -->
 [^9]: "Annual Report 1963." <!-- src_ymf_1963_les_voyageurs_de_la_verendrye_annual_report -->
-[^10]: YMCA of Montreal, annual reports for the year ended 31 May 1965 and for 1966-67. The director's list for 1966 has 25 boys in the first period and 17 in the second. <!-- f_5094 f_5097 src_ymf_sgw_ymca_annual_report_1964 src_cache_sgw_ymca_annual_report_1966_67 -->
+[^10]: YMCA of Montreal, annual reports for the year ended 31 May 1965 and for 1966-67. The report on 1964 gives 585 boys for Kanawana and the Voyageurs together, and 535 for Kanawana alone. The director's list for 1966 has 25 boys in the first period and 17 in the second. <!-- f_5097 src_ymf_1966_les_voyageurs_de_la_verendrye_report src_ymf_sgw_ymca_annual_report_1964 src_cache_sgw_ymca_annual_report_1966_67 -->
 [^11]: "Les Voyageurs de la Vérendrye, 1966," by Jack Soule. <!-- f_5061 src_ymf_1966_les_voyageurs_de_la_verendrye_report -->
 [^12]: "Les Voyageurs de la Vérendrye, Camp Director's Report 1967," by David Blake. <!-- f_5020 f_5021 f_5022 src_ymf_1967_les_voyageurs_de_la_verendrye_camp_directors_report -->
 [^13]: Letter to "Dave (Boss)," filed with the report for 1959. It was written after the camp had moved north. <!-- f_5019 src_ymf_1959_report_of_older_boys_camps_summer -->

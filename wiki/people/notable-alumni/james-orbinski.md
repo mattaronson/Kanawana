@@ -1,71 +1,55 @@
 # James Orbinski
 
-*Status: draft | Sources: 7*
-*Last Updated: 2026-12-22 (the camp newsletter places him among its staff by early 1979)*
+*Status: draft | Sources: 6*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-Dr. James Orbinski is a Canadian physician and humanitarian who served as President of the International Council of Médecins Sans Frontières (MSF) and accepted the 1999 Nobel Peace Prize on the organization's behalf. A former counsellor at Camp Kanawana, known to its staff by early 1979, he received the camp's Pip Alumni Award in 2024 — the award's 15th recipient.^1 ^2
+In 1999 a doctor from Notre-Dame-de-Grâce accepted the Nobel Peace Prize. James Orbinski was there for Médecins Sans Frontières, or Doctors Without Borders, whose volunteers go into wars and epidemics when most other people are trying to get out. He was its international president.[^1]
 
-## Early Life and Education
+A year later his old summer camp put him up for a peace prize too.
 
-Orbinski was born in 1960 in England and grew up in Notre-Dame-de-Grâce, Montreal.^1 He attended John XXIII High School in Montreal before Dawson CEGEP, then earned a BA in Psychology from Trent University (1984), an MD from McMaster University (1990), and an MA in International Relations from the University of Toronto (1998).^1 ^3 ^4
+## News from Banff
 
-## Humanitarian Career
+Orbinski was born in England in 1960 and grew up in Montreal. He went to John XXIII High School and then to Dawson College.[^1] At some point he became a counsellor at Kanawana.[^2]
 
-Orbinski co-founded MSF Canada in 1990 and served as President of the International Council of MSF from 1998 to 2001, accepting the 1999 Nobel Peace Prize on the organization's behalf.^5 His MSF field missions included Peru (1992), Somalia (1992–93), Afghanistan (1994), Rwanda during the 1994 genocide, and Zaire during the refugee crisis that followed it (1996–97).^5 For his work during the Rwandan genocide he received the Meritorious Service Cross (1997); in 2017 he received the Concordia University Loyola Medal.^4 He co-founded Dignitas International in 2004, a medical and research NGO focused on HIV/AIDS and tuberculosis, and was made an Officer of the Order of Canada in 2009.^1 He authored *An Imperfect Offering: Humanitarian Action for the 21st Century* (2008), winner of the Shaughnessy Cohen Award for Political Writing.^4 He currently serves as Principal of Massey College at the University of Toronto.^1
+The first glimpse of him is in *Ka-News*, the newsletter that [[people/derek-walsh|Derek Walsh]], the camp director, sent to his staff. Walsh had been out west, and in February 1979 he passed on the gossip: "I saw James Orbinski and John Lawrence while visiting in the Banff area. Both are doing well."[^3] He did not stop to explain who James Orbinski was, and went on to list other former staff who were living there.
 
-## At Kanawana
+## Into the wars
 
-The camp's staff newsletter, *Ka-News*, is the earliest record of him. In February 1979 director Derek Walsh, back from a trip west, told the staff: "I saw James Orbinski and John Lawrence while visiting in the Banff area. Both are doing well."^7 The letter then lists other "former staff" living there. It gives Orbinski no post, but it names him to a staff readership without explanation, which implies he had worked at camp by the summer of 1978, when he was about eighteen [f_5886]. This article used to give his camp years as the "1980s–1990s", citing the 2024 award release. The release gives no years. The phrase comes from the earlier award releases, where it describes James Caddell.
+He took a degree in psychology at Trent University and then studied medicine at McMaster. In 1990, the year he qualified as a doctor, he helped to found the Canadian branch of Médecins Sans Frontières.[^1]
 
-## The Camp Nominated Him, in 2000
+Then he went where it was needed. He was in Peru in 1992, in Somalia that winter, and in Afghanistan in 1994. That same year he was in Rwanda during the genocide, and afterwards he worked among the refugees in Zaire.[^1] Canada gave him the Meritorious Service Cross for what he did in Rwanda.[^4]
 
-The Montreal YMCA's staff bulletin *Pour votre information* of December 2000 lists that year's
-nominations for the association's peace award, one from each unit that put a name forward. Alongside a
-community organiser nominated by YMCA Saint-Laurent and a women's coalition nominated by YMCA
-Pointe-Saint-Charles stands:^6
+From 1998 to 2001 he was president of the organization's international council, and so it fell to him to give the Nobel lecture.[^1]
 
-> **Dr. James Orbinsky, mis en candidature par le Kamp Kanawana.** Le Dr. James Orbinsky est
-> actuellement président de Médecins sans frontières… Récipiendaire du Prix Nobel de la paix en 1999,
-> **il a été moniteur au Kamp Kanawana avant de se joindre à MSF en 1990**.
+## Kanawana's nominee
 
-*("Dr. James Orbinski, nominated by Kamp Kanawana… Recipient of the 1999 Nobel Peace Prize, he was a
-counsellor at Kamp Kanawana before joining MSF in 1990." The bulletin spells the surname "Orbinsky"
-throughout.)*
+Every year the Montreal YMCA gives a peace medal, and its branches send in names. In 2000 one branch put forward a community organizer. Another put forward a coalition of women's groups. Kamp Kanawana put forward Dr. James Orbinski.[^5]
 
-**Two things follow.** The nomination is a fact about the camp as much as about him: **Kanawana put him
-forward as its peace-maker**, a year after the Nobel, and the entry the association printed leads with
-the camp connection rather than with his medicine. And the sentence gives a **firm upper bound where
-this article had only a decade**: open question 1 below notes that sources give his Kanawana years as
-"1980s–1990s." The camp's own parent organisation says he was a counsellor there **before joining MSF
-in 1990**, which closes the range at the top. For the start, see the 1979 newsletter above.
+The YMCA's staff bulletin explained why he was the camp's to nominate. He had been "moniteur au Kamp Kanawana avant de se joindre à MSF en 1990," a counsellor at Kamp Kanawana before he joined MSF in 1990. Then it quoted a line from his Nobel speech. More than simply offering aid, he had said, "nous visons à permettre à chaque personne de regagner ses droits et sa dignité en tant qu'être humain": we aim to let every person regain their rights and their dignity as a human being.[^5]
 
-The bulletin also quotes his Nobel acceptance speech, in French translation, as its statement of what
-a peace-maker is: more than offering aid, "**nous visons à permettre à chaque personne de regagner ses
-droits et sa dignité en tant qu'être humain**."
+It sits well beside the camp's motto, *Non Nobis Solum*, "Not for ourselves alone."
 
-## Open Questions
+## The fifteenth name
 
-1. [Nice-to-have, **narrowed 2026-12-22**] What years specifically did Orbinski attend Kanawana as a camper, and later as a counsellor? No source read shows him as a camper, and the "1980s–1990s" once given here was James Caddell's span, not his. The association's own bulletin of December 2000 says he was a counsellor there **before joining MSF in 1990**, which closes the top of the range. The February 1979 *Ka-News* implies he was on staff by 1978. Whether he was ever a camper is not established.
-2. [Nice-to-have] Which section(s) or programs was Orbinski associated with as a counsellor? No source specifies.
+Orbinski kept at it. In 2004 he helped to found Dignitas International, which treats people with HIV and tuberculosis and studies how to do it better.[^1] In 2008 he wrote a book about what he had seen, *An Imperfect Offering: Humanitarian Action for the 21st Century*, and it won the Shaughnessy Cohen prize for political writing.[^4] He was made an Officer of the Order of Canada in 2009,[^1] and Concordia University gave him its Loyola Medal in 2017.[^4]
+
+In the summer of 2024 he became the fifteenth person to receive [[traditions/pip-alumni-award|the Pip Award]], which honours people who carry the values of Kanawana into the wider world.[^6] By then he was directing a global health institute at York University in Toronto. It was forty-five years since Derek Walsh had seen him near Banff and reported that he was doing well.
 
 ## Related Articles
 
-- [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
-- [[traditions/pip-alumni-award|The Pip Alumni Award]]
+- [[traditions/pip-alumni-award|The Pip Award]]
+- [[people/derek-walsh|Derek Walsh]]
+- [[traditions/motto-and-spelling|Non Nobis Solum and the K in Kamp]]
 - [[people/notable-alumni/john-cleghorn|John Cleghorn]]
+- [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
 
 ## Sources
 
-1. YMCA Quebec, "Dr. James Orbinski Receives the Camp YMCA Kanawana Pip Award" (2024) [src_ymca_quebec_pip_orbinski_2024].
-2. YMCA Quebec, Pip Award news releases (2007–2024), recipient numbering [src_ymca_quebec_pip_orbinski_2024].
-3. Wikipedia, "James Orbinski" [src_wikipedia_orbinski].
-4. Concordia University, "Notable Concordians: James Orbinski" [src_concordia_orbinski].
-5. YMCA Quebec, "Dr. James Orbinski Receives the Camp YMCA Kanawana Pip Award" (2024), MSF career detail [src_ymca_quebec_pip_orbinski_2024].
-6. *Pour votre information*, YMCA of Montreal, **December 2000** [src_ymf_pour_votre_information_2000_12], the YMCA Peace Medal nominations. Cached at `sources/cache/ymca-montreal-fonds/pour-votre-information-2000-12.txt`; read word for word 2026-09-07 under p_482. In French; quotations translated back where noted.
-7. *Ka-News*, YMCA of Montreal, **February 1979** [src_ymf_ka_news_1979_02], signed "Derek" (Walsh). Cached at `sources/cache/ymca-montreal-fonds/ka-news-1979-02.txt`. See [f_5886].
-
-## Research Notes
-
-<!-- RALPH process log (informal, not reader-facing). This article synthesizes an already-well-documented paragraph in notable-alumni.md (facts f_0423, f_0953, f_1006, f_1075, f_1080, f_1130, f_1235, f_1562), itself the product of prior RESEARCH passes citing YMCA Quebec press releases, Wikipedia, and Concordia's Notable Concordians page. No new web research was conducted for this spawn. notable-alumni.md's "Pip Award Recipients Without Standalone Articles" section has been trimmed accordingly and now points here. -->
+[^1]: "James Orbinski," Wikipedia. <!-- src_wikipedia_orbinski -->
+[^2]: *Pour votre information*, staff bulletin of the YMCA of Montreal, December 2000. The bulletin gives no years beyond "before 1990," and no source describes Orbinski as a camper. <!-- src_ymf_pour_votre_information_2000_12 -->
+[^3]: *Ka-News*, February 1979. <!-- f_5886 src_ymf_ka_news_1979_02 -->
+[^4]: Concordia University, "Notable Concordians: James Orbinski." <!-- src_concordia_orbinski -->
+[^5]: *Pour votre information*, December 2000. The bulletin is in French and spells the name "Orbinsky." <!-- src_ymf_pour_votre_information_2000_12 -->
+[^6]: YMCAs of Québec, "Dr. James Orbinski Receives the Camp YMCA Kanawana 'Pip' Award," 25 July 2024. https://www.ymcaquebec.org/en/news/dr-james-orbinski-receives-the-camp-ymca-kanawana-pip-award <!-- src_ymca_quebec_pip_orbinski_2024 -->

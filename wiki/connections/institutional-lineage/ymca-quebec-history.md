@@ -1,148 +1,118 @@
-# The YMCA of Montreal / YMCAs of Quebec
+# The Montreal YMCA, Kanawana's Parent
 
-*Status: E1-reviewed | Sources: 15*
-*Last Updated: 2026-12-24*
+*Status: draft | Sources: 22*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-The YMCA of Montreal, founded November 25, 1851, was the first YMCA in North America, predating the Boston YMCA by approximately one month.^1 ^2 The founding meeting was held at St. Helen Street Baptist Church in Old Montreal.^1 J.H. Winn was elected first president.^1 T. James Claxton's father was directly involved in the founding; Claxton chronicled the history in a 1944 letter to G.W. Birks, a document that links the YMCA's institutional memory to Camp Kanawana's founding era.^1
+Kanawana belongs to the YMCA, and the YMCA in Montreal is the oldest in North America. A few young men started it in a Baptist church in November 1851, about a month before Boston had one.[^1] It has been a prayer meeting, a mission to sailors, a gymnasium, a night school that turned into a university, a shelter for refugees and a great many swimming pools. Since 1894 it has also been a summer camp.
 
-*That attribution needs checking.* A T. J. Claxton was already an adult delegate in 1864 [f_5905] and President in 1870 [f_5909]. The author of a 1944 letter must be a younger namesake, or the date is wrong.
+The association is now called the YMCAs of Quebec. Its story is a good deal longer than the camp's.
 
-**It nearly ended after eleven years.** On 17 November 1862 ten members met in a room in the Mechanics' Institute to decide whether the association should be disbanded, and resolved to revive it [f_5917].
+## Two shillings and sixpence
 
-The organization has now run for over 170 years, evolving from a young men's Christian association into a broad-based community organization. It established Camp Kanawana in 1894 as one of the earliest YMCA camps in Canada, and the camp remains its sole residential camp today.^1
+One of the founders had been to London on business and had seen the young YMCA there. He came home with the idea. On 25 November 1851 the Montreal Young Men's Christian Association was formed at the St. Helen Street Baptist Church. Any young man who signed the constitution could join, and membership cost two shillings and sixpence a year.[^2] J. H. Winn was the first president.[^1]
 
-YMCA Montreal's national context: Canadian YMCAs formed a "National Federation" in 1912.^12 A body catalogued in a 1972 archival source under the name "National Council YMCAs of Canada" may or may not be the same organization under a later name — this has not been confirmed and is noted here as an open naming discrepancy rather than resolved fact. Concordia's master finding-aid PDF (checked 2026-07-10) confirms "National Council of YMCAs of Canada" is the consistent name Concordia's own archivists use for this body's entire documented span, 1892-1999 — i.e., the "National Council" name is not merely a 1972 snapshot but the term used across the full fonds. This doesn't resolve whether "National Federation" (1912) and "National Council" are the same body under different names at different times or genuinely distinct organizations, since no item-level constitutive document was accessible to check a founding date directly.
+It was there for the religious and mental improvement of its members, and for young men who came to the city as strangers. Its people held Bible classes, ran a library and called on the ships in the harbour. In one year they made 1,150 visits to ships. They even asked the Admiralty in London for an old warship to use as a sailors' chapel. The Admiralty offered one, but it would have cost too much to bring over.[^2]
 
-## Buildings
+In 1857 the association took a stand. It belonged to a confederation of North American YMCAs, some of which, in the American South, turned away Black members. Montreal resigned, because "southern Associations which reject Christian young men of color from membership, are connected with this Confederation." Kingston and Halifax followed. Montreal came back only in 1863, when a convention in Chicago recognized the right of all to meet as equals.[^2]
 
-The Montreal YMCA built a succession of purpose-built facilities reflecting its growth:^1
+## Ten people in a little room
 
-| Year | Building | Notes |
-|------|----------|-------|
-| 1873 | Victoria Square | First purpose-built YMCA building |
-| 1891 | Dominion Square | Reportedly the tallest building in the British Empire at the time |
-| 1912 | Drummond Street | Cost $540,206; became YMCA headquarters |
-| 1931 | Drummond Street annex | 500-room residential addition, built during the Great Depression |
+By then the association had almost died. Its membership had shrunk until a meeting could not be held for want of a quorum.[^2] On 17 November 1862, the annual report recalled, "ten members met in a little room in the Mechanics' Institute," to decide "whether the Association should be disbanded, or not."[^3]
 
-The Drummond Street address (1435 Drummond Street) served as the organizational headquarters through much of the 20th century and is referenced in Camp Kanawana documents and correspondence. The YMCA moved into the building in 1912, adding the 12-storey residential annex in 1930–31; the building was demolished in 2002.^10 On October 11, 2023, YMCA Quebec publicly announced its intent to sell its (successor) downtown Montreal building — the clearest indication yet that the organization no longer maintains a permanent flagship downtown presence of the scale described above.^11
+They prayed, talked it over and voted, all of them, to carry on. Within a year or so there were 200 members. In 1867 the association was host to an international convention, where the first YMCA organized by Black Americans, from New York, was welcomed as a full delegation for the first time.[^2]
 
-**The association's own account in 1928 tied its summer camps to the 1891 building.** The 1928 campaign prospectus says that with the Dominion Square building, put up in 1891, the work was broadened to include a physical programme, boys' work and summer camps [f_6152]. The 1928 Expansion Campaign sought $1,500,000, and the prospectus says it was nineteen years since the last appeal for capital funds [f_6154].
+In 1874 the board hired a general secretary named [[people/da-budge|D. A. Budge]], who kept the job for 39 years. That same year it set up a committee for work with boys, one of the first on the continent.[^2]
 
-In 2024 the association chose a real estate broker to handle the sale of the building on Drummond and Stanley streets and to help select a new programme site [f_6169].
+## The buildings, and a camp
 
-## Sir George Williams University
+For its first twenty years the association rented rooms and kept having to move. Then it began to build. It opened its own building on Victoria Square in October 1873, with a hall, a library and a reading room.[^2] In December 1891 it moved to a much larger one on Dominion Square, on the spot where the Sun Life Building now stands. This one had a gymnasium, a pool and bowling alleys.[^4]
 
-In 1926, the YMCA of Montreal organized Sir George Williams College as its educational arm, named after YMCA founder George Williams.^3 The college received a university charter in 1948, becoming Sir George Williams University (SGWU).^3 [[people/notable-alumni/stuart-mclean|Stuart McLean]], who would become one of Kanawana's most prominent alumni, graduated from SGWU with a BA in Applied Social Science in 1971.
+With more room came more to do. The work was broadened, the association said later, "to include a physical program, boys' work, summer camps."[^5]
 
-On August 24, 1974, SGWU merged with Loyola College to form Concordia University.^3 The Concordia University Archives (YMCA of Montreal fonds, P0145) now hold the most significant collection of Camp Kanawana historical records.
+![Men of Montreal, the summer camp number, 1904](../../../assets/images/documents/1904-men-of-montreal-summer-camp-number-cover.jpg)
+*The association put its camp on the cover of its annual report for 1904. YMCA of Montreal fonds, digitized by Concordia University Records Management and Archives.*
 
-## Renaming and Restructuring
+The summer camp began in 1894, when [[people/billy-ball|Billy Ball]] took some boys to Lake Saint-Joseph, in the Laurentians. They moved to Saint-Sauveur in 1910, and the camp became Kanawana. [[history/founding-1894|The Founding of Camp Kanawana]] has that story, and [[history/oldest-camp-question|another article]] asks whether it is the oldest camp in Canada.
 
-In January 2009, the YMCA du Grand Montréal and its eight regional branches took the name "Ys du Québec"; the organization now operates as Les YMCA du Québec / The YMCAs of Quebec (ymcaquebec.org).^1 ^8 The same period saw a 2008 decision to build a new centre in the Ahuntsic-Cartierville borough and renovations at Camp Kanawana (2007–2009) framed as part of the organization's commitment to sustainable development.^8 As of 2025, the organization operates 9 centres and 36 service points, serving over 120,000 people annually.^1
+Budge had a hand in the history of sport as well. A McGill student named James Naismith came to talk about joining religion with athletics, and Budge sent him to the YMCA's training school at Springfield, Massachusetts. There, in 1891, Naismith invented basketball.[^6]
 
-In November 2019, the YMCAs of Quebec underwent a major strategic restructuring, closing the Guy-Favreau and Hochelaga-Maisonneuve centres and shifting away from large fitness facilities toward community-based programs.^4 Camp Kanawana was closed for two consecutive summers (2020 and 2021) due to COVID-19.^6 In summer 2024, a new "Kanawana Adventure" day camp program was launched at the Saint-Sauveur site — the first day camp to operate at the residential camp location.^7 Day camps were discontinued across YMCA Quebec in fall 2025; Camp YMCA Kanawana's summer residential program continues as the organization's flagship outdoor program.^1 ^4
+## Drummond Street
 
-## Chief Executives
+In 1912 the association moved to Drummond Street. The new building cost $540,206, and for most of the century it was the heart of the YMCA in Montreal.[^1] Kanawana had its office there.
 
-Pascale Audette was named President and CEO of the YMCAs of Quebec effective January 6, 2025 — the first woman to hold this position in the organization's 170-year history.^5
+The city was growing fast, and so were the branches: Westmount, Park Avenue, Pointe-Saint-Charles, Verdun. In 1928 the association went out to raise $1,500,000.[^7] It explained why. In the previous year 6,118 young men had stayed in the Drummond Street building, which had fewer than 200 rooms. The only place in Montreal where a boy could go to high school in the evening was the YMCA, and that autumn it had turned away 200 applicants.[^5] A tall residence went up beside the old building in the early 1930s, in the worst of the Depression.[^8]
 
-**She had a long line of predecessors, and until 2026-09-08 this article named none of them.** The cached annual reports sign themselves, so the succession can be read straight off the signature blocks:^13
+![A YMCA pennant with the Kanawana crest, 1930s](../../../assets/images/artifacts/ymca-pennant-crest.jpg)
+*A felt pennant from about the 1930s, with the YMCA's name and Kanawana's crest. Copyright All rights reserved by Kanawana.*
 
-| Chief executive | Documented span | Title as printed |
-|---|---|---|
-| K. W. Johnston | FY1980–81 | *Directeur général* / Director General and Chief Executive Officer |
-| S. (Sol) Kasimer | FY1981–82 to at least 1985 | Director General and Chief Executive Officer |
-| Michael Goldbloom | by 1992 to 1 June 1994 | President and Chief Executive Officer |
-| Bernard W. Matte | from 1 June 1994, signing through 1996 | President and Chief Executive Officer |
-| Michael Weil | April 1997 to FY2000–01 | President and Chief Executive Officer |
-| Stéphane Vaillancourt | 2002 to 2024 | President and Chief Executive Officer |
-| Pascale Audette | from 6 January 2025 | President and CEO |
+The evening classes grew into Sir George Williams College, founded in 1926 and named after the man who had started the YMCA in London. It became a university, and in 1974 a part of Concordia. The college and the camp shared a building and a good many people. [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]] is about them.
 
-Two of the entries carry more than a name. **Goldbloom left for a newspaper**: "On June 1, 1994, Michael
-Goldbloom resigned as the President and Chief Executive Officer of the Montreal YMCA to become the President
-and Publisher of *The Gazette*." **Matte was an insider**, elected effective the same day, after fifteen
-years as a volunteer and a term as Chairman of the Board from 1985 to 1988. **Weil came back**: he had begun
-his career at the Montreal YMCA in 1979, ran the Saint-Laurent and Downtown branches among other posts, left
-to be CEO of the YM-YWCA of Winnipeg, and returned in April 1997 to the chief executive's office.^13 [f_5764]
-[f_5765] *One of those four posts now has a date.* The 1988 report's Branch Boards of Management list gives
-the Saint-Laurent board as "Berger, Craig; Bisscheroux, John; Brownrigg, Marlyn; Buteau, Georges; Daly, Henry
-A.; Girard, Robert; Manios, Irène; Parent, Roch; **Weil, Michael (YMCA)**" — the "(YMCA)" marker being this
-series' convention for the branch's own staff member on its board. So he was running Saint-Laurent in **1988**,
-nine years after joining the association and nine before the chief executive's office.^15 [f_5778]
+## A different city
 
-**And one of them came back.** Michael Goldbloom signs the association's community reports for **2010, 2011
-and 2012** as **Chair of the Board of Directors**, sixteen years after resigning its chief executive's office
-for *The Gazette*; the 2013 board list gives him as "Goldbloom, Michael — Chair of the Board — **Bishop's
-University**," the association's own document supplying his day job. He appears again in the 2014, 2015, 2017
-and 2018 reports, in a roll of past leaders and major donors that also carries
-[[people/notable-alumni/john-cleghorn|John E. Cleghorn]], Paul Dunne and Michael Novak.^14 This wiki has
-documented former Kanawana staff returning to the camp's advisory committee after their paid tenures — Morgan
-Carter, Arleen Boyer, Roxanne Martel, Matt Hamerman. The same thing happens at the top of the association, and
-across two decades. [f_5775]
+In 1951 the association turned 100, and [[people/harold-cross|Harold Cross]], once the director of Kanawana, wrote its history. It had 7,031 members and six centres.[^9]
 
-*Two cautions about the table.* The 1992 report lists **Sol Kasimer as Director General and Michael Goldbloom
-as President and Chief Executive Officer in the same governance block**, so these were two coexisting posts
-for at least part of the 1980s and 1990s and the table flattens them. And the spans are the years the cached
-reports cover: 1986–1991 was not checked for this, and the 2024 report supplies the end of
-Vaillancourt's term.
+Montreal was changing, and in the 1960s and 1970s the YMCA changed with it. Until 1964, by its own account, it had been open to Protestants only. That year it began to welcome Catholics and to work in both languages.[^9] Kanawana, a boys' camp for three-quarters of a century, took its first girls in 1968. The YMCA put its policy on bilingualism in writing in 1975, and began opening centres in new parts of the city and working with immigrants, families and young people in trouble.[^9]
 
-*The gap is now closed.* The 2024 impact report records the retirement of Stéphane Vaillancourt after 22 years at the head of the association, and the farewell letter is signed 2002-2024 [f_6168].
+For its 125th birthday, in 1976, the association set out to raise $9.5 million. Part of that was to make Kanawana into a camp and outdoor centre for all seasons.[^10] [[people/kanawana-committee|The Kanawana Committee]] tells how the association looked after its camp over the years.
 
-**The Kanawana connection is Weil's, and it is by marriage.** Judy Weil sat on Camp Kanawana's local advisory
-committee from its founding year, FY2002–03, and chaired it in FY2004–05, in the years just after Michael
-Weil left the chief executive's office. The association's 2009 report names them together: the Gabrielle and
-Maurice A. Massé Award went that March "to Judy and Michael Weil, **a couple** who has contributed greatly to
-the successes of The YMCAs of Québec through their involvement over many years as directors, employees, and
-volunteers."^13 This project has been wrong about name matches before, so it is worth saying that the
-relationship here is not an inference from a shared surname: the association printed it. See
-[[people/directors-index|Directors and Staff of Camp Kanawana]] for the committee rosters.
+By the 150th, in 2001, there were ten centres, 1,700 volunteers and 100,000 people taking part every year. Many refugees spent their first nights in Canada at the YMCA residence downtown.[^9]
 
-## Connection to Kanawana
+## The people in charge
 
-The YMCA of Montreal established Camp Kanawana in 1894, making it one of the oldest continuously operating YMCA camps in Canada. The camp has remained under YMCA Quebec governance throughout its history, though the specific organizational relationship has evolved:
+K. W. Johnston ran the association at the start of the 1980s, and then Sol Kasimer.[^11] Michael Goldbloom was president in the early 1990s, and left on 1 June 1994 to become publisher of the *Gazette*. Bernard W. Matte, who took over the same day, had been a volunteer for fifteen years.[^12] Goldbloom came back in 2010, this time as the unpaid chair of the board.[^13]
 
-- In the founding era (1894–1920s), camp was organized directly by YMCA Montreal's Boys' Work department. [**Note**: Earlier versions of this article named "Herbert C. Wilkinson" and "Eldon 'Pop' Evans" as founding-era Boys' Work figures; however, exhaustive web searches (23+ queries for Wilkinson, 26+ for Evans) found zero biographical records, zero KB facts, and zero source references for either name. These names are unverified and may require confirmation from Concordia Archives (YMCA fonds P0145) or YMCA Montreal annual reports.]
-- Through the mid-20th century, camp operations were managed under the YMCA Montreal's camping portfolio, with governance passing through a series of bodies documented in the Concordia archives: the Kamp Kanawana Committee (1910–1939), the Kamp Kanawana Board of Management (1939–1946), a Camp Executive Committee (1946–1958), a dedicated Camping Branch with its own Board of Management (by 1969–1970), and the Camping and Outdoor Education Branch (records 1972–1979).^9 The chronology now extends one step further: a Special Intercommittee Task Force on Camping and a French-language "Comité du service des camps" appear in Concordia's finding aid with records into 1981–82, narrowing (but not closing) the governance gap — no body has been identified for 1983–2003.^9
-- By the 2000s, the camp director (Sean Day, c. 2004–2023) also held the title "Regional Director of Camps for YMCA Quebec," reflecting the broader provincial structure.
-- Camp Kanawana is now the sole remaining residential camp in the YMCA Quebec system, following the closure or transfer of Camp Weredale and other satellite programs.
+Michael Weil had started at the Montreal YMCA in 1979 and had gone away to run the one in Winnipeg. In April 1997 he came home as president.[^14] Judy Weil was on Kanawana's advisory committee when it began, in 2002, and later chaired it. In 2009 the association gave the two of them its Massé Award for what they had done "over many years as directors, employees, and volunteers."[^15]
 
-## Open Questions
+Stéphane Vaillancourt led it for 22 years, from 2002 to 2024.[^16] On 6 January 2025 Pascale Audette became president, the first woman in the job.[^17]
 
-1. ~~Resolved (2026-06-11)~~ The renaming to "Ys du Québec" took effect in January 2009 (YMCA du Grand Montréal + 8 regional branches).^8
-2. [Important, narrowed 2026-07-09] What was the organizational structure governing Camp Kanawana in the 1980s–1990s? The archival record now documents governance bodies through 1981–82 (Special Intercommittee Task Force on Camping; Comité du service des camps), narrowing the previously-1979-bounded gap; the period 1983–2003 remains undocumented online.
-3. [Nice-to-have] What other camps did the YMCA of Montreal operate before Kanawana became the sole camp?
-4. ~~[Nice-to-have] What is the full history of the Drummond Street building, and when did YMCA Quebec vacate it?~~ [Resolved 2026-07-09] Occupied from 1912, 12-storey annex added 1930–31, building demolished in 2002; the organization's subsequent downtown building was itself put up for sale as of October 2023.
-5. [Nice-to-have, new 2026-07-09] Is the "National Council YMCAs of Canada" (per a 1972-catalogued archival source) the same body as the "National Federation" YMCA Canada says was formed in 1912, under a later name, or a distinct organization? Unconfirmed.
+## A new name, and hard choices
+
+In January 2009 the Montreal association and its branches around the province took one name, the YMCAs of Quebec.[^18]
+
+The old building on Drummond Street had come down in 2002.[^8] In November 2019 the association closed two centres, Guy-Favreau and Hochelaga-Maisonneuve, and said it would put less of its effort into large gyms and more into work in the neighbourhoods.[^19] A few months later came the pandemic. Kanawana lost two summers, 2020 and 2021. In October 2023 the association announced that it meant to sell its downtown building, and the next year it chose a broker.[^20]
+
+In the summer of 2024 it tried something new at Saint-Sauveur, a day camp called Kanawana Adventure.[^21] But in 2025, after 40 years, it gave up its day camps altogether.[^22] That left Kanawana as its only camp. In 2025 it had 862 campers, and a new outdoor library, a natural playground and a place to fish.[^22]
+
+The association now counts nine centres and more than 120,000 people a year.[^1]
 
 ## Related Articles
 
-- [[history/founding-1894|Founding of Camp Kanawana (1894)]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[people/notable-alumni/stuart-mclean|Stuart McLean]]
+- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[people/da-budge|D. A. Budge]]
+- [[people/harold-cross|Harold C. Cross]]
+- [[people/kanawana-committee|The Kanawana Committee]]
+- [[people/local-advisory-committee|The Local Advisory Committee]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
+- [[connections/institutional-lineage/association-founding-dates|When Were the Camping Associations Founded?]]
 - [[connections/related-camps/camp-weredale|Camp Weredale]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
-- [[connections/institutional-lineage/association-founding-dates|Founding Dates of the Camping Associations]] — when the CCA and the Quebec association actually began, which their own officers disagreed about
+- [[people/notable-alumni/stuart-mclean|Stuart McLean]]
+- [[people/notable-alumni/john-cleghorn|John Cleghorn]]
 
 ## Sources
 
-1. YMCAs of Quebec, "History." URL: https://www.ymcaquebec.org/en/about-us/history
-2. The Canadian Encyclopedia, "YMCA." URL: https://www.thecanadianencyclopedia.ca/en/article/ymca
-3. Concordia University, "History." URL: https://www.concordia.ca/about/history.html
-4. Canada NewsWire, "YMCAs of Quebec restructuring announcement" (November 2019).
-5. YMCAs of Quebec, "Pascale Audette appointed President & CEO" (November 2024).
-6. MSN/media reports, Camp Kanawana closed summers 2020 and 2021 due to COVID-19.
-7. YMCAs of Quebec, "Kanawana Adventure" day camp announcement (2024).
-8. Observatoire de l'action humanitaire, "Young Men's Christian Association — Historique." URL: https://www.observatoire-humanitaire.org/fr/index.php?page=fiche-ong.php&part=historique&chapitre=244&id=114 (retrieved via search excerpts, June 2026; direct fetch blocked).
-9. Concordia University Archives, YMCA of Montreal fonds P0145 (AtoM finding aid): committee, board of management, and camping branch records, 1910–1982 (Special Intercommittee Task Force on Camping; Comité du service des camps).
-10. Concordia University Archives, YMCA of Montreal fonds P0145: Drummond Street building history — occupied 1912, 12-storey annex 1930–31, demolished 2002 [src_concordia_drummond_ymca_building].
-11. YMCAs of Quebec, announcement of intent to sell downtown Montreal building (October 11, 2023) [src_ymcaquebec_downtown_sale_2023].
-12. YMCA Canada, institutional history: 1912 "National Federation" formation [src_ymca_canada_history].
-13. YMCA of Montreal annual reports, the signature blocks and governance pages of the volumes for **1980-81, 1981-82, 1984, 1985, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1998-99, 1999-2000, 2000-01, 2001-02, 2002-03, 2004-05** and **2009** [src_ymf_sgw_ymca_annual_report_1980_1981, src_ymf_sgw_ymca_annual_report_1981_1982, src_ymf_sgw_ymca_annual_report_1984, src_ymf_sgw_ymca_annual_report_1985, src_ymf_sgw_ymca_annual_report_1992, src_cache_sgw_ymca_annual_report_1993, src_cache_sgw_ymca_annual_report_1994, src_ymf_sgw_ymca_annual_report_1995, src_cache_sgw_ymca_annual_report_1996, src_ymf_sgw_ymca_annual_report_1997, src_ymf_sgw_ymca_annual_report_2001_2002, src_ymf_sgw_ymca_annual_report_2002_2003, src_ymf_sgw_ymca_annual_report_2004_2005, src_ymf_sgw_ymca_annual_report_2009]. Read 2026-09-08 under p_487. The 1997 volume's outgoing board chairman's message for Michael Weil's arrival and prior career; the 1994 volume for Goldbloom's resignation and Matte's election; the 2009 volume for the Heritage Club dinner and the Massé Award. See [f_5764] and [f_5765].
-14. The YMCAs of Québec, community reports for **2010**, **2011**, **2012**, **2013**, **2014**, **2015**, **2017** and **2018** [src_ymf_sgw_ymca_community_report_2010, src_ymf_sgw_ymca_community_report_2011, src_ymf_sgw_ymca_community_report_2012, src_ymf_sgw_ymca_community_report_2013, src_ymf_sgw_ymca_community_report_2014, src_ymf_sgw_ymca_community_report_2015, src_ymf_sgw_ymca_community_report_2017, src_ymf_sgw_ymca_community_report_2018], the signature blocks and board and donor lists. Read 2026-09-08 under p_487. See [f_5775].
-15. YMCA of Montreal annual report **1988** [src_ymf_sgw_ymca_annual_report_1988], the *Branch Boards of Management* page. Read 2026-09-08 under p_487. See [f_5778].
-
-## Research Notes
-
-<!-- RALPH R1 completed 2026-03-16. Web research on YMCA Quebec organizational history. 7 KB facts (f_1019-f_1025). Sources: YMCA Quebec website, Canadian Encyclopedia, Concordia history page, Canada NewsWire 2019, YMCA Quebec leadership announcement 2024. Key findings: Founded Nov 25 1851 at St. Helen Street Baptist Church, first in North America. Purpose-built buildings at Victoria Square (1873), Dominion Square (1891), Drummond Street (1912). SGWU organized 1926 as YMCA education arm. Renamed Le Y du Québec c.2009. Major restructuring Nov 2019. Pascale Audette first woman CEO Nov 2024. Research SATURATED for online sources — deeper institutional history would require YMCA Quebec archives or the Concordia P0145 fonds. -->
+[^1]: YMCAs of Quebec, "History," https://www.ymcaquebec.org/en/about-us/history; *The Canadian Encyclopedia*, "YMCA," https://www.thecanadianencyclopedia.ca/en/article/ymca. <!-- src_ymca_quebec_history -->
+[^2]: *Historical Sketch of the Young Men's Christian Association of Montreal*, presented at its jubilee, June 1901. <!-- src_ia_historical_sketch_1901 -->
+[^3]: YMCA of Montreal, annual report, 1863. The *Historical Sketch* of 1901 counts nine, and a chairman. <!-- f_5917 src_ymf_sgw_ymca_annual_report_1863 -->
+[^4]: *Historical Sketch*, 1901; YMCA of Montreal, annual report, 1976, "125 Colourful Years." <!-- src_ia_historical_sketch_1901 src_ymf_annual_report_1976_125_colourful_years -->
+[^5]: YMCA of Montreal, *Building Better Citizenship*, campaign prospectus, 1928. <!-- src_ymf_sgw_building_better_citizenship_prospectus_1928 -->
+[^6]: See [[people/da-budge|D. A. Budge]].
+[^7]: YMCA of Montreal, *Building Better Citizenship*, campaign prospectus, 1928. <!-- f_6154 src_ymf_sgw_building_better_citizenship_prospectus_1928 -->
+[^8]: Concordia University Archives, YMCA of Montreal fonds, history of the Drummond Street building. <!-- src_concordia_drummond_ymca_building -->
+[^9]: *The Montreal YMCA*, anniversary publication, 2001. <!-- src_ymf_the_montreal_ymca_1851_2001_anniversary_publication -->
+[^10]: YMCA of Montreal, annual report, 1976, "125 Colourful Years." <!-- src_ymf_annual_report_1976_125_colourful_years -->
+[^11]: YMCA of Montreal, annual reports, 1980-81, 1981-82 and 1985. <!-- f_5765 src_ymf_sgw_ymca_annual_report_1980_1981 src_ymf_sgw_ymca_annual_report_1981_1982 src_ymf_sgw_ymca_annual_report_1985 -->
+[^12]: YMCA of Montreal, annual report, 1994. <!-- f_5765 src_cache_sgw_ymca_annual_report_1994 -->
+[^13]: The YMCAs of Québec, community reports, 2010 to 2013. <!-- f_5775 src_ymf_sgw_ymca_community_report_2010 src_ymf_sgw_ymca_community_report_2011 src_ymf_sgw_ymca_community_report_2012 src_ymf_sgw_ymca_community_report_2013 -->
+[^14]: YMCA of Montreal, annual report, 1997. <!-- f_5764 src_ymf_sgw_ymca_annual_report_1997 -->
+[^15]: The YMCAs of Québec, annual report, 2009; YMCA of Montreal, annual reports, 2002-03 and 2004-05. <!-- f_5764 src_ymf_sgw_ymca_annual_report_2009 src_ymf_sgw_ymca_annual_report_2002_2003 src_ymf_sgw_ymca_annual_report_2004_2005 -->
+[^16]: YMCAs of Quebec, impact report, 2024. <!-- f_6168 src_ymf_ymca_rapport_impact_2024 -->
+[^17]: YMCAs of Quebec, announcement of November 2024. <!-- src_ymca_audette_2024 -->
+[^18]: Observatoire de l'action humanitaire, "Young Men's Christian Association," https://www.observatoire-humanitaire.org/fr/index.php?page=fiche-ong.php&part=historique&chapitre=244&id=114. <!-- src_observatoire_ymca -->
+[^19]: YMCAs of Quebec, news release, November 2019. <!-- src_newswire_ymca_2019 -->
+[^20]: YMCAs of Quebec, announcement of 11 October 2023, and impact report, 2024. <!-- f_6169 src_ymcaquebec_downtown_sale_2023 src_ymf_ymca_rapport_impact_2024 -->
+[^21]: YMCAs of Quebec, announcement of Kanawana Adventure, 2024. <!-- src_ymcaquebec_kanawana_adventure_2024 -->
+[^22]: YMCAs of Quebec, impact report, 2025. <!-- src_ymf_ymca_impact_report_2025 -->

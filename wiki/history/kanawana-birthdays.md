@@ -1,13 +1,13 @@
 # Kanawana's Two Birthdays
 
-*Status: draft | Sources: 14*
+*Status: draft | Sources: 15*
 *Last Updated: 2026-12-25*
 
 ## Overview
 
 Kanawana celebrated its 75th anniversary in 1968. It celebrated its 75th again in 1983. Eleven years after that, it turned a hundred.
 
-Nobody had lost count. The camp has two beginnings, and for most of the twentieth century it used both. One is 1894, when the Montreal YMCA held its first summer camp on Lake Saint-Joseph. The other is 1909-10, when the boys moved to a lake of their own at Saint-Sauveur and the name Kanawana came into use. Which birthday you heard about depended on who was talking, and sometimes on the month.
+Nobody had lost count. The camp has two beginnings, and for most of the twentieth century it used both. One is 1894, when the Montreal YMCA held its first summer camp on Lake Saint-Joseph. The other is 1909 or 1910, when the YMCA found the boys a lake of their own at Saint-Sauveur and the name Kanawana came into use. Which birthday you heard about depended on who was talking, and sometimes on the month.
 
 ## One camp that became two
 
@@ -53,16 +53,14 @@ The same thing happened as late as 2001. The YMCA's 150th anniversary book says 
 
 ## Settling on 1894
 
-In the end the older date won. In March 1988 the camp advertised for staff in *The Link*, a student newspaper at Concordia: "For 93 years we have shared our excitement for discovery, personal growth and leadership with the youth of Montreal."[^14] In the autumn of 1993 the alumni newsletter announced that Kanawana was entering its hundredth year, and in 1994 it celebrated its [[history/centennial-1994|centennial]].
-
-It has counted from Lake Saint-Joseph since.
+In the end the older date won. In March 1988 the camp advertised for staff in *The Link*, a student newspaper at Concordia: "For 93 years we have shared our excitement for discovery, personal growth and leadership with the youth of Montreal."[^14] In the autumn of 1993 the alumni newsletter announced that Kanawana was entering its hundredth year.[^15] It celebrated its [[history/centennial-1994|centennial]] in 1994, and it has counted from Lake Saint-Joseph ever since.
 
 ## Related Articles
 
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
-- [[history/founding-1894|The Founding of Camp Kanawana]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana]]
-- [[history/centennial-1994|The 1994 Centennial]]
+- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1924)]]
+- [[history/centennial-1994|Kanawana Turns a Hundred: The 1994 Centennial]]
 - [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[documents/green-triangle|The Green Triangle]]
@@ -71,10 +69,10 @@ It has counted from Lake Saint-Joseph since.
 
 [^1]: Quebec Anglophone Heritage Network, on the YMCA camp at Saint-Adolphe-d'Howard. It dates the name Otoreke to 1909. <!-- f_0426 f_0811 f_0486 src_concordia_fonds -->
 [^2]: "Come to Kanawana" brochures for 1928 and 1929, YMCA of Montreal fonds. <!-- f_5030 src_ymf_1928_come_to_kanawana_brochure src_ymf_1929_come_to_kanawana_brochure -->
-[^3]: *A History of Kamp Kanawana*, 1935.
+[^3]: *A History of Kamp Kanawana*, 1935. <!-- src_history_1935 -->
 [^4]: *The Green Triangle*, Re-union Number, 17 October 1936. Twenty-seven yearly reunions would put the first in 1909 or 1910. <!-- src_ymf_the_green_triangle_1936_10_17 src_ymf_the_green_triangle_1935_08_04 -->
 [^5]: YMCA of Montreal, annual report for the year ended 31 May 1984. A 75th year in 1983 counts from 1909. The next report says the camp had been running "for the past 75 years." <!-- f_5047 src_ymf_sgw_ymca_annual_report_1984 src_ymf_sgw_ymca_annual_report_1985 -->
-[^6]: Radio broadcast, 26 June 1941.
+[^6]: Radio broadcast, station CFCF, 26 June 1941. <!-- src_ia_kanawana_broadcast_cfcf_1941 -->
 [^7]: YMCA of Montreal, annual report for the year ended 31 May 1969. <!-- f_5109 src_ymf_sgw_ymca_annual_report_1968 -->
 [^8]: YMCA of Montreal, *125 Colourful Years*, 1976. <!-- f_5045 src_ymf_annual_report_1976_125_colourful_years -->
 [^9]: Kamp Kanawana advertisement, 1982, Camp Kanawana archives. <!-- f_1574 src_kanawana_physical_archive_scans_2026 -->
@@ -83,3 +81,4 @@ It has counted from Lake Saint-Joseph since.
 [^12]: "The Voice of Youth," no. 30, script, 10 November 1938. <!-- f_5485 src_ymf_1938_11_10_the_voice_of_youth_no_30 -->
 [^13]: *The Montreal YMCA 1851-2001*, 150th anniversary book. <!-- src_ymf_the_montreal_ymca_1851_2001_anniversary_publication -->
 [^14]: *The Link* (Concordia University), March 1988. Ninety-three years before 1988 is 1895, one year off the usual date. <!-- f_5448 src_concordia_link_1988_03_22 -->
+[^15]: *The Lookout*, Kanawana alumni newsletter, vol. 1 no. 3, autumn 1993. <!-- src_ia_the_lookout_1993 -->

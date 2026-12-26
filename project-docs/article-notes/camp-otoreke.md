@@ -27,6 +27,11 @@
 - **1898 season's accounts.** Receipts of $984.32 less $939.71 is $44.61; the report prints $41.62.
 - **The 1950 annual report's year-end.** The longer version cites the same volume as ending 31 March 1950 (note 39) and 31 December 1950 (note 68). The articles say only "annual report, 1950."
 
+## Review, 2026-12-25
+
+- "Chairlifts that finished it" had no source; the review blames cars. The name "Otoreke Summer Lodge for Adults" is already in the 1958 report. "The Pripstein family" is now Chaim (Charles) Pripstein, 1941 (f_0644, f_1293).
+- The cached QAHN page gives the closing in 1982 but not the sale in 1987 or the Iroquoian meaning. Those rest on f_1243, f_2207, f_0426 and f_0811. The Wikipedia, BaladoDécouverte and Larue sources are not cached and were not re-read.
+
 ## Longer version
 
 The article as it stood before it was shortened, with every detail and citation.

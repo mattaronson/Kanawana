@@ -820,3 +820,14 @@ The guide does not explain the change. [[people/matt-aronson|Matt Aronson]], an 
 33. Montreal YMCA / The YMCAs of Québec, annual report for the year ended 31 December 2009 and community reports for 2010 and 2011, the Foundation pages [src_ymf_sgw_ymca_annual_report_2009, src_ymf_sgw_ymca_community_report_2010, src_ymf_sgw_ymca_community_report_2011].
 34. The YMCAs of Québec, community report 2014, French and English editions, the donor-designated allocation list [src_ymf_sgw_ymca_community_report_2014_fr, src_ymf_sgw_ymca_community_report_2014].
 35. Camp YMCA Kanawana, registration package, consent and inherent-risk sections, ymcaquebec.org/en/summer-camp-kanawana/jobs [src_ymcaq_kanawana_jobs_intl_leadership_2026].
+
+## Review, 2026-12-25
+
+- Corrected: 862 "young people" is "campers" in the English 2025 report and "jeunes" in the French.
+- Corrected: the leftover food is dated only to the 2000-01 report, not to 2001.
+- Corrected: Mountaineers and the all-gender tent are one thing, opened in 2022; the article had them as two steps. It now agrees with history/coeducation-gender.md.
+- The "four times as many young people" claim is from Médiaterre, March 2009 [f_1510], before the cabins and pavilion were built. Moved and footnoted.
+- Day's 250-camper remark now follows the CBC wording as held in [f_0923] and [f_1472]; "under the rules" is not in it. The CBC pages, Montreal Families and Médiaterre are not cached.
+- Leduc's staff of 75 is from an undated profile, so it was taken out here.
+- The 2007 annual report, in both languages, lists François Dauphin as "Director YMCA Kanawana", against the oral history of Sean Day from 2005.
+- Slezak ran the camp from the fourth session of 2023, not for "the second half" of the summer [f_1737].

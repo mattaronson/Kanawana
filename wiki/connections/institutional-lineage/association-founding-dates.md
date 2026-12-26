@@ -1,90 +1,81 @@
-# Founding Dates of the Camping Associations
+# When Were the Camping Associations Founded?
 
-*Status: draft | Sources: 4*
-*Last Updated: 2026-09-07 (a contemporaneous 1936 source, the first in this article)*
+*Status: draft | Sources: 13*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-Neither the Canadian Camping Association nor the Quebec Camping Association has a settled
-founding date, and the disagreements are not between outside historians. They are between the
-associations' own presidents, their own publications, and the people who were in the room. The CCA
-printed two different foundings in a single issue of its own magazine. Its founder's daughter, who
-kept the minutes, gave a third date and was talked out of it by her interviewer on the ground that
-an anniversary was already being celebrated. The Quebec association ran on two datings and chose to
-commemorate the later one.
+In the summer of 1986 the Canadian Camping Association was in the middle of its fiftieth birthday when its magazine sat down with Adele Ebbs. She was the daughter of [[connections/institutional-lineage/taylor-statten|Taylor Statten]], the association's first president, and as a young woman she had kept the minutes for the little group of directors who started it all. The interviewer read her the official dates and asked if they sounded right.
 
-This article collects those competing datings and the evidence behind each. It does not
-choose between them. Every dating here comes from inside the associations, which is what makes the
-disagreement worth recording rather than resolving: it shows that the people running these bodies in
-the 1980s did not agree about when their own institutions had begun. The open conflict record is
-`c_029`.
+"'36 sounds early to me," she said. She had always thought it was 1938.
 
-It matters to this wiki because Kanawana's own age is contested on the same pattern —
-see [[history/oldest-camp-question|The Oldest Camp Question]] — and because the Quebec association's
-dates decide what "the movement" Kanawana belonged to actually was, and from when.
+"We may be celebrating 50 years under false pretenses," said the interviewer, "so let's not upset that apple cart."
 
-## The Canadian Camping Association: 1936, c.1947, or 1938
+"No, 50 years makes it '36," Ebbs agreed. "Well, I'll buy that."[^1]
 
-**A sitting president dates the association to about 1947 — in the same issue that dates it to 1936.** In the autumn of 1985 the magazine reprinted the presidential article **Douglas G. McEwen** had published in **Autumn 1967**, and one sentence in it cuts across everything the association said about itself in the 1980s: "**For the first 20 years of its life the Canadian Camping Association's strength has lain in strong provincial associations.**"^1 Twenty years before 1967 is **1947**. That is not a recollection at eighty or a historian's inference; it is the sitting president describing the span of his own association's life, in its own magazine, and placing its beginning two decades back rather than three.
+The year of the founding has never been quite settled, and neither has the city. A director of Kanawana was close by when it happened.
 
-**The same issue carries the opposite dating twice.** Its president's message opens "In 1986 CCA/ACC will be celebrating fifty years of service to children and youth in Canada," and the publications catalogue bound into it repeats in both languages that "the Canadian Camping Association was founded in 1936."^1 The association printed both datings in one issue without apparently noticing, which is the most useful thing about the find: people inside it were operating on both at once. Neither is preferred here. It is the strongest evidence yet for the two-stage reading offered above — a 1936 founding out of the Ontario association's circle, then constitution as a genuinely national body at Ottawa across 1946-49 — because a Manitoba-based president in 1967, with no Toronto institutional memory to defend, naturally dated the association from the second stage. See conflict `c_029`.
+## Six friends and their secrets
 
-**The founder's daughter said 1938, and was talked out of it in print.** In the association's own fiftieth anniversary issue, the magazine interviewed **Adele Ebbs** — Taylor Statten's daughter, secretary to the founding circle, and the person who kept its minutes. Asked whether the received dates sounded right, she said: "**'36 sounds early to me**… '33 sounds right." Told that her father had helped F. M. Van Wagner form the Quebec Camping Association in 1937, she answered: "**Well that is why I thought the Canadian Camping Association was not until…** my impression was that it was **1938**." The interviewer replied, "We may be celebrating 50 years under false pretenses, so let's not upset that apple cart," and she conceded: "No, 50 years makes it '36. Well, I'll buy that."^2
+It began with friends. In the early 1930s six Ontario camp directors met four or five times a year in one another's houses: Mary S. Edgar, Mary G. Hamilton, Ferna Halliday, Ernie Chapman, A. L. Cochrane and Statten. They all owned their camps, and they were rivals as well as friends.
 
-**The best-placed living witness to the founding put it two years later than the association did, reasoning from the sequence of the Quebec association, and was overruled on the ground that the anniversary was already under way.** With Douglas McEwen's c.1947 dating of 1967, the founding-date question now has three answers, all from inside the association: **1936 in its 1980s literature, c.1947 from its president in 1967, and 1938 from the founder's daughter in 1986.** None is preferred here. A 1937 Quebec association followed by a 1938 national one is exactly the sequence a founding-circle secretary would remember, while 1936 is what a later corporate record of reorganisation would show — which is once more consistent with the two-stage reading. See conflict `c_029`.
+"A great deal of it was social," Ebbs remembered, "and anything they talked about was sort of trivial in a way because they had secrets. Nobody ever knew what anybody paid their staff."[^1]
 
-## A document of the year itself, and it says the association did not exist yet
+Out of those evenings came the Ontario Camping Association, in 1933. John Gilchrist, whose family was close to [[connections/institutional-lineage/mary-edgar|Mary Edgar]], put the purpose more kindly. The six wanted "a vehicle where they could exchange ideas and learn things from one another."[^2]
 
-Everything above is recollection: presidents and founders' children remembering in the 1980s what had happened half a century before. **This is not.** The YMCA of Montreal's own *News Bulletin* for **May 1936** reports, three or four weeks after the event, an **Institute for Camp Leaders** arranged by the executive of the **Ontario and Quebec Boys' Work Secretaries Association**: "some **200 camp leaders** assembled at **Toronto Central Y.M.C.A.** for Saturday and Sunday, **April 4 and 5, 1936**," under Prof. **Charles Hendry** of George Williams College, Chicago, **Dr W. E. Blatz** of the University of Toronto, **Dr Harold Edwards**, and **Taylor Statten**.^4 They worked on programme building, individual adjustment, the training and supervision of leadership, and health and sanitation, splitting into four groups by long- and short-term boys' and girls' camps. Ernest Majury of the Big Brothers' Movement gave a preliminary report on a study of **homesickness**, and Hendry described what the **American Camping Association** was doing about standards.
+## The committee of 1936
 
-**Then the sentence that bears on this whole article:**
+The one account written at the time comes from the Montreal YMCA. On the weekend of 4 and 5 April 1936 some 200 camp leaders met at the Central YMCA in Toronto, at the invitation of the YMCA's boys' work secretaries of Ontario and Quebec. They talked about programs, health and the training of counsellors, and heard a report on homesickness. Before they went home they did one thing more, as the Montreal YMCA's *News Bulletin* reported in May:[^3]
 
-> "One of the most interesting outcomes of the Institute was the appointment of a committee which was asked to make contact with camp groups not represented at the Institute, to discover the terms of affiliation with the American Camping Association and **to make plans for another gathering at which organization of a Canadian Camping Association might be definitely considered**."^4
+> "One of the most interesting outcomes of the Institute was the appointment of a committee which was asked ... to make plans for another gathering at which organization of a Canadian Camping Association might be definitely considered."
 
-**So on 5 April 1936 the Canadian Camping Association did not exist**, and what existed instead was a committee with a convenor and a brief. Its members are named: **Taylor Statten (convenor)**, Miss M. Donaldson (secretary), **Miss Mary Edgar**, **A. L. Cochrane**, Rev. E. R. McLean, Miss E. Law, Miss M. Trotter, Miss E. Tyhurst, Dr Kenneth Rogers, Miss M. Jamieson, Miss Evelyn Craw, Miss M. Collver, Miss Dorothy Kirkpatrick, **W. J. G. Macdiarmid**, **O. VanWagner**, George Ross and G. S. Patterson.^4
+Statten was put in charge of the committee. Mary Edgar and A. L. Cochrane were on it, and so was W. J. G. Macdiarmid, [[people/greig-macdiarmid|Greig Macdiarmid]] to his friends, who was the Chief at Kanawana.[^3]
 
-Three things follow, and a fourth does not. **First, it explains the 1936 date without endorsing it**: 1936 is the year the organizing committee was struck, which is exactly the kind of thing an association counts fifty years from and a participant does not call the founding. That reconciles the association's own "fifty years in 1986" with **Adele Ebbs's 1938** rather than pitting them against each other. **Second, it corroborates the supper club from outside her memory**: Edgar, Hamilton, Chapman, Cochrane and Statten are all on one or other of the two 1936 committees. **Third, Quebec is in the parent body's own name**, and an **O. VanWagner** sits on the organizing committee a year before F. M. Van Wagner founded the Quebec association — *whether they are the same man is not established here and should not be assumed*. **What it does not do is date the founding.** It fixes only that the founding had not happened by April 1936 and that a further gathering was planned. See conflict `c_029`, which this narrows and does not close.
+So in April 1936 there was no Canadian Camping Association yet. By the association's own account there was one a few weeks later, on 20 May, at the same Toronto YMCA.[^4]
 
-## The founding circle was the Ontario association's
+![Tents beside the lake at Kanawana](../../../assets/images/historical/concordia-1914-1940-tentsby-lake.jpg)
+*Tents by the lake at Kanawana, some time between 1914 and 1940. Concordia University Archives.*
 
-**Before the association there was a supper club.** Ebbs describes what preceded it: "in the early 30's there were regular meetings, mostly social — **Edgar, Hamilton, Halliday, Chapman, Cochrane and Statten**, those six," meeting in each other's houses "4 or 5 times a year," where "**a great deal of it was social and anything they talked about was sort of trivial in a way because they had secrets. Nobody ever knew what anybody paid their staff.**" The six were Mary S. Edgar of Glen Bernard, Mary G. Hamilton of Camp Tanamakoon, Ferna Halliday of Camp Oconto, Ernie Chapman of Camp Kagawong, A. L. Cochrane of Camp Temagami, and Statten; **Ebbs became their secretary and "finally started to take notes sometime before I got married, and that was 1935"** — so minutes of the pre-founding meetings exist from about 1934-35. Charles Plewman and the Dansons joined soon after. Of Arnold Ward she remarks that the circle was of "private Camp Directors and maybe because Arnold Ward was an **agency** Camp Director" he was not part of it — the private/agency division at the association's very origin. She gives the early presidential sequence as **Taylor Statten, Dais Gass, Anne Vail, Ted Yard, Irv Haladner, F. M. Van Wagner**.^2
+## Or was it Ottawa?
 
-**The founding six were the Ontario association's, and a second witness says so.** Interviewed about Mary S. Edgar, **John Gilchrist** listed the circle unprompted — "**Taylor Statten, Ferna Halliday, A. L. Cochrane, Mary Hamilton, Ernie Chapman**… and **Mary S. Edgar**. They got together and decided they wanted to form a Camping Association as a vehicle where they could exchange ideas and learn things from one another" — and the interviewer identified it: "**That was the Ontario Camping Association. Taylor Statten was the first President, in 1933.**"^3 That is the same six Adele Ebbs named in 1986, from an independent witness, and it attaches them to the **provincial** founding. The supper club of private directors this article recorded from Ebbs is therefore the OCA's founding circle; whatever happened nationally in 1936, 1938 or 1947 was a separate act, which removes one recurring source of confusion from `c_029`.
+Charles Plewman, another of the early directors, remembered it differently. "We did know there were camps in Quebec," Plewman said in 1976, "so we invited them to a meeting and we all met in Ottawa and decided to have a Canadian Camping Association."[^5]
 
-## The Quebec association: 1937, 1938, 1958, or January 1961
+There certainly were early meetings in Ottawa. May Brown, who later became the association's president, went to one in the spring of 1947. She was directing [[connections/related-camps/camp-oolahwan|Camp Oolahwan]], the Montreal YWCA's camp, and called it "one of the first meetings." It was the first time she had met many of the people she had heard so much about, Mary Edgar among them.[^6]
 
-**The Quebec association also ran on two datings — and it celebrated the second.** In the summer of 1986 the Quebec column reported that its members would "**again celebrate the 25th anniversary of the Quebec Camping Association**" at their August meeting at Camp Trois-Saumons, explaining: "**Le regroupement des responsables des camps des communautés anglophone et francophone avait lieu notamment en janvier 1961**" — "the reorganization of the directors of the French and English speaking camping community took place primarily in January of 1961."^2 **So the association dated itself from the January 1961 amalgamation rather than from the 1937 founding of the English Section**, which is why different sources answer the question of the QCA's founding differently: 1937 is the English Section, 1961 the bilingual association. It also fixes the amalgamation to January 1961 from the association's own mouth.
+The association was given its Letters Patent, the document that made it a legal body, at Ottawa in November 1949.[^7] It may be that the friends of the 1930s and the national body of the 1940s have become mixed up in people's memories.
 
-**A fourth date for the birth of Quebec camping — from the Quebec seat on the national board.** In the winter of 1987 **Ken Willis**, writing as CCA/ACC Vice-President (Quebec Region), opened his column with a flat statement and a plan: "**The organized camping movement in Quebec was born in 1938.** Tony Shorgun, who has been involved in camping during many of the intervening years, is already at work laying plans for the **50th Anniversary of this birth** which, obviously, will be held next year."^3
+The presidents did not agree either. The annual meeting on 1 March 1967 was said to mark the association's 27th anniversary, which would make it 1940. That autumn the president, Douglas McEwen, wrote about "the first 20 years of its life," which would make it about 1947.[^8] When the magazine reprinted McEwen's article in the autumn of 1985, the president's message in the same issue announced that 1986 would mark "fifty years" of service.[^9]
 
-This article already carries three datings for Kanawana's own provincial association: **1937** from the archival holdings, corroborated by Alta Kahn's "coming-of-age party" of 1958; the founding of the **French section in 1958**; and **January 1961**, the amalgamation the ACQ itself commemorated as its twenty-fifth anniversary in 1986. Willis adds **1938**, and not in passing — a fiftieth anniversary was being organised around it for 1988, which means the year was the premise of an event rather than a slip in a column.
+## Quebec's four birthdays
 
-**It is also the year Adele Ebbs gave for the national association, and for the opposite reason.** Ebbs dated the CCA to 1938 *because* she remembered her father helping F. M. Van Wagner form the Quebec association in 1937. Willis dates Quebec camping itself to 1938. The two recollections cannot both stand as offered, and what they establish between them is that **the 1937/1938 boundary was genuinely unclear to the people who were present at it** — which is a finding about the record, not a reason to prefer either. See conflict `c_029`. If the 1988 anniversary took place it will have produced a programme or commemorative publication compiled by Shorgun, a name new to this project; that document would be a participant's history of Quebec camping, and Kanawana would be in it.
+The [[connections/institutional-lineage/quebec-camping-association|Quebec Camping Association]] could choose from even more. The English-speaking directors organized on 11 February 1937.[^10] The French-speaking directors started their own association in 1958, with [[people/tony-shorgan|Tony Shorgan]] as one of the leaders, and the two joined under one charter in January 1961.[^11]
 
-## Open Questions
+In August 1986 the members were to meet at Camp Trois-Saumons and celebrate a twenty-fifth anniversary, counting from 1961.[^12] A few months later Ken Willis, Quebec's vice-president on the national board, wrote that "the organized camping movement in Quebec was born in 1938." Shorgan was already planning a fiftieth anniversary for 1988.[^13] Two years after turning twenty-five, the movement was getting ready to turn fifty.
 
-1. [Important] Did the 1988 fiftieth-anniversary celebration of Quebec camping take place? Ken
-   Willis records **Tony Shorgun** already laying plans for it in the winter of 1987. A programme or
-   commemorative publication compiled by Shorgun would be a participant's history of Quebec camping,
-   and Kanawana would be in it. Shorgun is a name new to this project.
-2. [Important] Do the pre-founding minutes survive? Adele Ebbs "finally started to take notes
-   sometime before I got married, and that was 1935," so minutes of the supper-club meetings should
-   exist from about 1934-35. Where they are held is unknown.
-3. [Nice-to-have] Which dating did the CCA's incorporation documents use? The association's January
-   1975 national directory refers to two incorporations; the corporate record would fix at least the
-   legal dates, though not the felt ones.
+Kanawana knows the problem. It has counted its own birthdays from 1894 and from 1909, sometimes in the same year. [[history/kanawana-birthdays|Kanawana's Two Birthdays]] has that story, and [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]] takes up the bigger one.
 
 ## Related Articles
 
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]] — the parent article
-- [[history/oldest-camp-question|The Oldest Camp Question]] — the same problem, for Kanawana itself
-- [[connections/institutional-lineage/taylor-statten|Taylor Statten]] — whose daughter kept the minutes
-- [[history/founding-1894|Founding, 1894]] — where Kanawana's own competing clocks are tabulated
-- [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]] — the Quebec association's own institutional history
+- [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
+- [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
+- [[connections/institutional-lineage/taylor-statten|Taylor Statten, the Chief]]
+- [[connections/institutional-lineage/movement-archive-turn|When the Camps Looked Back]]
+- [[people/greig-macdiarmid|Greig Macdiarmid]]
+- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/kanawana-birthdays|Kanawana's Two Birthdays]]
 
 ## Sources
 
-1. Douglas G. McEwen, "Camping… A Retrospective — Canadian Camping Association Comes of Age," pp. 11-12, a reprint of his presidential article of Autumn 1967, with Janet Adamson's "The President's Message," p. 5, and the CCA/ACC *Publications* catalogue, *Canadian Camping Magazine* Vol. 37 No. 4 (Autumn 1985) [src_ia_canadian_camping_collection]. Found in the word-for-word read of the digitized run.
-2. "Personality Profile: Taylor Statten — Interview with Adele Ebbs," pp. 10-16, and "Camping From Coast To Coast," the Quebec column, p. 4, *Canadian Camping Magazine* Vol. 38 (1986) [src_ia_canadian_camping_collection]. The association's own fiftieth anniversary issue.
-3. Ken Willis, "Quebec Regional News," p. 5, and "Personality Profile — Mary S. Edgar," the interview with Barbara and John Gilchrist, pp. 9-15, *Canadian Camping Magazine* (Winter 1987) [src_ia_canadian_camping_collection].
-4. "Institute for Camp Leaders," *The News Bulletin* Vol. 12 No. 3 (May 1936), YMCA of Montreal [src_ia_ymca_montreal_news_bulletin_12_03]. Internet Archive item `the-news-bulletin-vol-12-no-03`, in the `ymca-montreal-fonds` collection. **The only contemporaneous source in this article**; everything else here is 1980s recollection. Found 2026-09-07 by the enumeration at [f_5243]. See [f_5247].
+[^1]: "Personality Profile: Taylor Statten," interview with Adele Ebbs, *Canadian Camping Magazine*, vol. 38, no. 1, Summer 1986. Ebbs said that she began to take notes some time before her marriage in 1935. <!-- src_ia_canadian_camping_collection -->
+[^2]: "Personality Profile: Mary S. Edgar," interview with Barbara and John Gilchrist, *Canadian Camping Magazine*, vol. 38, no. 3, Winter 1987. <!-- src_ia_canadian_camping_collection -->
+[^3]: "Institute for Camp Leaders," *The News Bulletin*, YMCA of Montreal, vol. 12, no. 3, May 1936. The committee had seventeen members. One of them was an "O. VanWagner," who may or may not be F. M. Van Wagner, the founder of the Quebec association. <!-- f_5247 src_ia_ymca_montreal_news_bulletin_12_03 -->
+[^4]: Canadian Camping Association, "History," ccamping.org.
+[^5]: Jay Haddad, "Interview: Charles Plewman," recorded in 1976, *Canadian Camping*, vol. 33, no. 6, Winter 1982. <!-- src_ia_canadian_camping_collection -->
+[^6]: Jay Haddad, "Interview: May Brown," recorded in 1976, *Canadian Camping*, vol. 34, no. 2, Summer 1982. <!-- src_ia_canadian_camping_collection -->
+[^7]: *Canadian Camping*, directory issues of January 1975 and January 1976, which give 5 November. Another account says 4 November. <!-- src_ia_canadian_camping_collection -->
+[^8]: *Canadian Camping*, vol. 19, no. 4, June 1967, and Douglas McEwen's article in vol. 20, no. 1, Autumn 1967. The June issue also credited the founding to F. Nelson McEwen, the YMCA's national boys' work secretary and Douglas McEwen's father, together with Statten. <!-- src_ia_canadian_camping_collection -->
+[^9]: "The President's Message," *Canadian Camping*, vol. 37, no. 3, Autumn 1985. <!-- src_ia_canadian_camping_collection -->
+[^10]: "Joint Charter," *Canadian Camping*, vol. 13, no. 3, April 1961. <!-- src_ia_canadian_camping_collection -->
+[^11]: Tony Shorgan, "Birth of the French Camping Association," *Canadian Camping*, vol. 17, no. 3, April 1965; "Joint Charter," April 1961. <!-- src_cache_canadiancampingmagazine_vol17no3_1965april src_ia_canadian_camping_collection -->
+[^12]: "Camping From Coast To Coast," *Canadian Camping Magazine*, vol. 38, no. 1, Summer 1986, which announced the meeting. <!-- src_ia_canadian_camping_collection -->
+[^13]: Ken Willis, "Quebec Regional News," *Canadian Camping Magazine*, vol. 38, no. 3, Winter 1987. Whether the party of 1988 took place is not known. <!-- src_ia_canadian_camping_collection -->

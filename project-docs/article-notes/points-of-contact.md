@@ -451,3 +451,13 @@ decline should be tested against the YMCA's own records before it is asserted.
 25. *Kanawana… A Place to Grow*, YMCA of Montreal report, 1988, "Programme Highlights" [src_ia_kanawana_place_to_grow_1988]. States the 1947 creation of the Lumbermen and Voyageurs competition outright. See [f_4798].
 26. Operator account (Matt Aronson), 2026-08-14: the 2020 Games were contested remotely and the 2021 Games were not held [src_oral_aronson_lv_2020_remote]; and the four shields illegible in the photographs, supplied directly [src_oral_aronson_lv_trophy_gaps_2026]. See [f_2007], [f_2010].
 27. "Chapter 5: Camp Kitchikewana," *Rooted: Beausoleil Island* (Know History podcast), 18 October 2021, 12m10s [src_rooted_beausoleil_ch5]; the series page [src_knowhistory_beausoleil]. Heard via a machine transcript made on 2026-09-05 and cached with its provenance, since no transcript is published. See [f_4841], [f_4842].
+
+## Review, 2026-12-25
+
+- Symington's visit: the text said Locke "was about to take over Kanawana" in 1953. Locke had been Camp Chief since 1947. Symington did write "takes over"; the footnote says so.
+- McEwen's years at Kanawana changed to 1930 and 1931, as in nelson-mcewen.md.
+- "A. Ross Seaman, who followed" removed: Locke left in 1954 and Seaman began in 1959.
+- Patton "was the first to go from one YMCA camp to another" had no source. Now "an early one".
+- The Green Triangle contradicts itself about the baseball cup: won for the first time since 1921 in August 1932, back "after a five years' absence" in July 1935. Noted in the footnote.
+- Footnote added on Camp Nominingue, 1925 or 1911.
+- The Ontario camps' pages were checked against the KB only.

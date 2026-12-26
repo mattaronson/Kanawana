@@ -52,7 +52,7 @@ The boys' and girls' sections were physically apart, but they shared campfires, 
 
 > "There were no 'mother or father' roles played (ie boys gathering wood while the girls cooked). Each person shared the responsibility and the dialogue around the fire at night took on extra significance. School, sex, the world, war, ecology, sing songs, etc., were all part of the campfires."
 
-At the back of the report the director made the case for carrying on, and it was very much a case for 1970. Young people were growing up in a society that had "confused and frustrated" them, with "double standards and taboos," and were deciding for themselves about drugs and sex. If the camp was going to talk with them about it, "I see this done, as it is in the city, in a coed setting." The Y's old single-sex teen clubs had already gone. Kanawana could reach the young through canoe tripping, he added, "a different type of 'trip' to turn them on."[^10]
+At the back of the report the director, [[people/james-h-turner|James H. Turner]], made the case for carrying on, and it was very much a case for 1970. Young people were growing up in a society that had "confused and frustrated" them, with "double standards and taboos," and were deciding for themselves about drugs and sex. If the camp was going to talk with them about it, "I see this done, as it is in the city, in a coed setting." The Y's old single-sex teen clubs had already gone. Kanawana could reach the young through canoe tripping, he added, "a different type of 'trip' to turn them on."[^10]
 
 There was a price. More campers meant more tent platforms squeezed in among the old ones, and with them "a feeling of overcrowding and lack of privacy." Support facilities, "parliaments" and staff quarters among them, had not kept up.[^11] The report also passed on comments from staff and parents about "the 'smell' at camp," and put it down to septic tanks "inadequate for the size and type (coed) of camp we operate."[^12]
 
@@ -99,7 +99,7 @@ The program list that the camp published in 2026 gives a gender for every progra
 | Voyageurs | 14-17 | Everyone |
 | Trailblazers and Foresters | 16-17 | Everyone |
 
-In 1968 the camp's cautious first step was to let in some ten-year-old girls. Nearly sixty years later, it is the oldest campers who paddle and train together, and the youngest who still have sections of their own.
+In 1968 the camp's cautious first step was to let in some ten-year-old girls. Nearly sixty years later, the older campers paddle and train together, and the camp's main sections are still one for the boys and one for the girls.
 
 ## Related Articles
 
@@ -107,12 +107,12 @@ In 1968 the camp's cautious first step was to let in some ten-year-old girls. Ne
 - [[history/girls-at-a-boys-camp|Girls at a Boys' Camp (1923-1967)]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[traditions/section-names|Section Names at Kanawana]]
-- [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
-- [[traditions/programs-activities|Programs and Activities]]
+- [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[traditions/lv-games|The L&V Games]]
-- [[history/centennial-1967|Centennial Year (1967)]]
-- [[history/timeline-overview|Timeline: Camp Kanawana Decade by Decade]]
+- [[history/centennial-1967|Paddling to Ottawa: Kanawana in Canada's Centennial Year (1967)]]
+- [[history/timeline-overview|Kanawana Year by Year]]
 - [[people/notable-alumni/stuart-mclean|Stuart McLean]]
 - [[traditions/horses-and-farm-animals|Horses and Farm Animals at Kanawana]]
 
@@ -135,7 +135,7 @@ In 1968 the camp's cautious first step was to let in some ten-year-old girls. Ne
 [^15]: *Canadian Camping*, January 1975. The ages were 13 to 17. The directory does not say why there were fewer places for girls. <!-- f_3816 src_ia_canadian_camping_collection -->
 [^16]: *Ka-News '78*, staff bulletin, 28 April 1978. <!-- f_5465 src_ymf_ka_news_1978_04_28 -->
 [^17]: Les YMCA du Québec, annual report, 2007, French edition. Translated from the French: "on apprend à se connaître, à être véritablement soi-même, sans fard et à l'abri du regard des garçons. C'est un moment propice pour nouer des liens d'amitié." <!-- f_5761 src_ymf_sgw_ymca_annual_report_2007_fr -->
-[^18]: YMCAs of Quebec, summer camp pages, https://www.ymcaquebec.org/en/summer-camp-kanawana. <!-- f_0453 -->
+[^18]: YMCAs of Quebec, summer camp pages, https://www.ymcaquebec.org/en/summer-camp-kanawana. <!-- f_0830 src_ymcaq_kanawana_session_pages_2026 -->
 [^19]: Montreal Families, "Gender-Expansive Options at Summer Camp."
-[^20]: "Camp YMCA Kanawana Stands with Trans Campers," official Facebook post, undated. <!-- src_facebook_trans_inclusion -->
+[^20]: "Camp YMCA Kanawana Stands with Trans Campers," official Facebook post, undated. <!-- f_1818 src_facebook_trans_inclusion -->
 [^21]: Camp YMCA Kanawana, "Find a Summer Camp," September 2026, https://www.ymcaquebec.org/en/summer-camp-kanawana/programs. The table leaves out variations on the main sections. The Mountaineers are not on the list, and it is not clear whether the tent is still offered. <!-- f_5612 src_ymcaq_kanawana_programs_2026 -->

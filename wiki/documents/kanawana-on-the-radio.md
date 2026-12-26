@@ -5,9 +5,9 @@
 
 ## Overview
 
-On a Thursday evening in November 1938, a crowd of Kanawana boys gathered in a Montreal radio studio, sang their camp songs, told a story about a bad-tempered king, and blew up a paper bag on the air.
+On a Thursday evening in November 1938, a crowd of Kanawana boys gathered in a Montreal radio studio, sang their camp songs, told a story about a bad-tempered king, and burst a paper bag on the air.
 
-Radio was how the camp talked to the whole city in the years before the war, and it went on being mentioned on Montreal stations into the 1980s. The scripts of several of the early programmes survive, down to the sound effects.
+In the years before the war, radio gave the camp a way to talk to the whole city, and Kanawana went on being mentioned on Montreal stations into the 1980s. The scripts of several of the early programmes survive, down to the sound effects.
 
 ## "The simple natural life"
 
@@ -17,7 +17,7 @@ The earliest programme known went out in 1936 on CFCF, a station that had grown 
 
 *The Voice of Youth* went out on station CBM at a quarter past seven, "a radio journal for boys and girls" run as if it were a newspaper office. Ted Moorhouse played the editor-in-chief, Jerry Wilmot was the announcer, and the bills were paid by the Canada Starch Company, makers of Crown Brand Corn Syrup. On 10 November 1938 the whole issue was given over to the camp. "It's Kanawana night," said Moorhouse.[^3]
 
-The boys had rehearsed on the Tuesday, upstairs in the Willingdon Room of the Central YMCA on Drummond Street. The letter calling them in told them they would practise for a while "and then slip across the street to C.B.M. Studios for a few minutes longer." It ended, "Tell your friends so that they can listen in and hear you over the air," and was signed "CHIEF."[^4] That was the camp director, [[people/greig-macdiarmid|Greig Macdiarmid]].
+The boys were to rehearse on the Tuesday, upstairs in the Willingdon Room of the Central YMCA on Drummond Street. The letter calling them in said they would practise for a while "and then slip across the street to C.B.M. Studios for a few minutes longer." It ended, "Tell your friends so that they can listen in and hear you over the air," and was signed "CHIEF."[^4] That was the camp director, [[people/greig-macdiarmid|Greig Macdiarmid]].
 
 Moorhouse introduced the camp to listeners. "For twenty-nine years now, Kanawana has been a by-word amongst the boys of Montreal," runs the script, and it goes on to the four lakes, three swimming wharves, forty boats, craft shop, library and outdoor chapel. The camp was "one of the oldest and largest camps in the Laurentians." [[history/kanawana-birthdays|Kanawana's Two Birthdays]] explains why the count began in 1909 and not in 1894.
 
@@ -43,7 +43,7 @@ The last word went to the corn syrup. Listeners who kept up their energy with it
 
 The following spring CFCF gave the camp three Saturday evenings in a row. The first two belonged to Macdiarmid and to Dr. Mitchell, the camp's medical advisor. On 10 June 1939 a camper, a leader and a father came in to talk about what the announcer called "the Boy's Paradise in the Laurentians."[^7]
 
-Junior Taylor was fourteen and had not missed a summer since 1935, and put the case for camp as well as anyone has:
+Junior Taylor was fourteen and had not missed a summer since 1935. This was Taylor's case for camp:
 
 > You know, in the city, there's always someone to tell a boy what he shouldn't do. But at camp they tell you what you can do and there's always somebody there to help you do it.[^8]
 
@@ -61,28 +61,28 @@ In 1976 CJAD gave the camp a feature. The director's report thanks "Andy Barrie 
 
 In 1987 the camp was mentioned on CHOM and CJAD, and one interview was done at the lake itself. The report says that "Radio CBC conducted Canada AM interview at Kamp Kanawana."[^14]
 
-Later still came *The Vinyl Cafe*. In July 2005 [[people/notable-alumni/stuart-mclean|Stuart McLean]], who had been a counsellor there in the early 1970s, came back and recorded an episode at camp.[^15]
+Later still came *The Vinyl Cafe*. In July 2005 [[people/notable-alumni/stuart-mclean|Stuart McLean]], who had worked there in the late 1960s and the 1970s, came back and recorded an episode at camp.[^15]
 
 ## Related Articles
 
 - [[documents/kanawana-in-media|Kanawana in Film, Print and Art]]
 - [[documents/selling-kanawana|How Kanawana Found Its Campers]]
 - [[traditions/camp-songs-cheers|Camp Songs]]
-- [[traditions/music-between-the-wars|Music Between the Wars]]
+- [[traditions/music-between-the-wars|Music at Camp Between the Wars]]
 - [[people/greig-macdiarmid|Greig Macdiarmid]]
 - [[people/howie-langille|Howie Langille]]
 - [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
 
 ## Sources
 
-[^1]: Station history given with the CFCF broadcast of 26 June 1941. <!-- src_cfcf_1941 -->
-[^2]: Kamp Kanawana broadcast script, 1936. YMCA of Montreal fonds, Concordia University.
+[^1]: Station history given with the CFCF broadcast of 26 June 1941. <!-- f_0628 src_cfcf_1941 -->
+[^2]: Kamp Kanawana broadcast script, 1936. YMCA of Montreal fonds, Concordia University. <!-- src_ymf_1936_kamp_kanawana_broadcast_station_cfcf -->
 [^3]: "The Voice of Youth," no. 30, 10 November 1938, script. YMCA of Montreal fonds, Concordia University. <!-- src_ymf_1938_11_10_the_voice_of_youth_no_30 -->
 [^4]: "Kanawana Goes on the Air," letter of 7 November 1938. YMCA of Montreal fonds, Concordia University. <!-- f_5002 src_ymf_1938_11_07_kanawana_goes_on_the_air -->
 [^5]: "The Voice of Youth," 10 November 1938, script. <!-- f_2112 f_5002 src_ymf_1938_11_10_the_voice_of_youth -->
 [^6]: "The Voice of Youth," 10 November 1938, script. The spelling of the boys' names is the script's. <!-- f_5002 src_ymf_1938_11_10_the_voice_of_youth -->
-[^7]: Kamp Kanawana broadcast script, station CFCF, 10 June 1939. YMCA of Montreal fonds, Concordia University.
-[^8]: The same script. The word "shouldn't" is partly illegible in the copy.
+[^7]: Kamp Kanawana broadcast script, station CFCF, 10 June 1939. YMCA of Montreal fonds, Concordia University. <!-- src_ia_kanawana_broadcast_cfcf_1939 -->
+[^8]: The same script. The word "shouldn't" is partly illegible in the copy. <!-- src_ia_kanawana_broadcast_cfcf_1939 -->
 [^9]: Kamp Kanawana broadcast script, station CFCF, 26 June 1941. YMCA of Montreal fonds, Concordia University. <!-- src_cfcf_1941 -->
 [^10]: Kamp Kanawana, annual report, 1969. <!-- f_5688 src_ia_kanawana_report_1969 -->
 [^11]: Kamp Kanawana, director's report, 1976. <!-- f_5660 src_ia_kanawana_directors_report_1976 -->

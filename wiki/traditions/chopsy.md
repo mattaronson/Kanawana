@@ -94,7 +94,7 @@ Chopsy's is still on the camp map of 2025.[^16] On the board of 2006 the sun is 
 - [[people/matt-aronson|Matt Aronson]]
 - [[site/dining-hall|The Dining Hall]]
 - [[traditions/section-names|Section Names at Kanawana]]
-- [[traditions/plaque-culture|Plaques at Kanawana]]
+- [[traditions/plaque-culture|What the Plaques Say]]
 
 ## Sources
 
@@ -109,8 +109,8 @@ Chopsy's is still on the camp map of 2025.[^16] On the board of 2006 the sun is 
 [^9]: Papers of the YMCA of Montreal, 1921 to 1993, Concordia University. Only part of the collection can be read online, and the camp newspaper of the 1940s survives only for the first summer. <!-- src_ia_ymca_montreal_fonds_collection -->
 [^10]: Oral history, Matt Aronson. <!-- f_1209 src_oral_aronson -->
 [^11]: Lee Haring and Mark Breslerman, "The Cropsey Maniac," *New York Folklore* 3, 1977, pp. 15-27. <!-- f_0535 src_haring_breslerman_1977 -->
-[^12]: John Kotula, "The Story of Stumpy: Every Camp Needs a Good Ghost Story," Medium. <!-- f_0538 -->
+[^12]: John Kotula, "The Story of Stumpy: Every Camp Needs a Good Ghost Story," Medium. <!-- f_0538 src_puzzlebox_cropsey_origins -->
 [^13]: Edith Fowke, "The Tale of Anson Minor: An Ontario Camp Legend," *Ethnologies* 3:1, 1981, pp. 3-15. <!-- f_0541 src_fowke_anson_minor_1981 -->
 [^14]: The comparison is with the versions of Cropsey that have been published. <!-- f_1191 f_0537 -->
-[^15]: Plaques in the Kanawana dining hall, "Last Trip of 2000," "Chopsy '06" and "Chopsys 2008."
-[^16]: Camp YMCA Kanawana, *Preparation Guide*, Summer 2025.
+[^15]: Plaques in the Kanawana dining hall, "Last Trip of 2000," "Chopsy '06" and "Chopsys 2008." <!-- f_1649 f_1605 f_1606 src_flickr_kanawana_plaque_album -->
+[^16]: Camp YMCA Kanawana, *Preparation Guide*, Summer 2025. <!-- f_1802 src_kk_prep_guide_2025 -->

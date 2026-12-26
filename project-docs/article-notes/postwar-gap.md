@@ -157,3 +157,11 @@ In 1960–1961, Hedley Gardner Dimock — Coordinator of Staff Development and T
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article synthesizes already-researched facts drawn from directors-index.md's Gap Periods section and the standalone articles for A. Ross Seaman, Nelson McEwen, Ross Bannerman, Hedley Dimock, and Camp Perrot -- the product of many prior RESEARCH passes across this project's history. No new web research was conducted for this spawn -- this is a Workstream C4 connective-narrative WRITE task. The 1947-1958 true gap (Open Question 1) is presented honestly as unresolved, matching CLAUDE.md's own standing designation of the "1947-2003 director gap" as a named research priority, rather than papered over with speculation. -->
+
+## Review, 2026-12-25
+
+Checked against the 1951 history, the 1954 to 1959 annual reports, the 1969 camp report and KB facts.
+- McEwen in 1947: the note cited only the Camp Stephens blog, which supports the move to Saint John but not the two summers at Kanawana or the national post, and which has McEwen leaving Montreal. McMorris, the 1938 annual report and the federal education surveys added, and the difference stated.
+- "Read aloud" to staff is now "presented," as the typescript says.
+- Seaman "joined the department": now teaching there part-time. Notes added for Bannerman and for the university paragraph.
+- Not cached: the blog, the Abrams and Ney memoirs, the Concordia finding aids.

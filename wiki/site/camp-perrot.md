@@ -51,11 +51,11 @@ What the campers did all day, from the breakfasts cooked outside their tents to 
 
 [[people/rh-hanagan|R. H. Hanagan]], who directed the YMCA's boys' and girls' camps, supervised Perrot in its early years. In 1946 the resident director of the boys' camp was Gordon Mackey, and Mackey came by way of Kanawana. The brochure introduced a man who had been "a camper, counsellor and Section director of Kamp Kanawana," and who had just spent two and a half years as a flying officer in the Royal Canadian Air Force, in "Africa, India, China, and other parts of the world."[^11] Mackey later chaired the Perrot committee, and by 1960 the one behind [[site/les-voyageurs-de-la-verendrye|Les Voyageurs]].
 
-A. T. Dodds was director in 1947 and 1948, and Verlie Dodds ran the girls' camp.[^12] Seaman had charge in 1951.[^13] Donald Cochrane, a physical education teacher from Lachine, took over in 1952 and stayed until the end, longer than anybody else.[^14] Margaret Seaman, Ross Seaman's wife, directed the girls that same summer of 1952.
+A. T. Dodds was director in 1947 and 1948, and Verlie Dodds ran the girls' camp.[^12] Seaman had charge in 1950 and 1951.[^13] Donald Cochrane, a physical education teacher from Lachine, took over in 1952 and stayed until the end, longer than anybody else.[^14] Margaret Seaman, Ross Seaman's wife, directed the girls in 1950 and again in 1952.
 
 ## Kanawana next door
 
-The two camps answered to the same YMCA committee and, in 1948, shared one overworked person downtown. Vera Rutherford of the Camp Office did the paperwork for both. "Many obvious difficulties arose," wrote Dodds, asking for the job to be split.[^15]
+The two camps answered to the same YMCA committee and, in 1948, shared one person in a downtown office, who did the paperwork for both. "Many obvious difficulties arose," wrote Dodds, asking for the job to be split.[^15]
 
 Île Perrot was already on Kanawana's canoe routes. In 1945 the middle group of Kanawana's trippers made journeys of a week or so to the island.[^16] Perrot counted twenty Kanawana paddlers in two visits in 1948, and another trip stopped there in 1951.[^17] In 1954 Kanawana gave Perrot a canoe, which allowed it "to keep three canoes out."[^18]
 
@@ -66,13 +66,13 @@ Not everyone thought of Perrot as the lesser of the two. Cochrane knew many camp
 
 ## "Why should Camp Perrot be closed?"
 
-The city was coming closer. In 1947 the camp had come back to find that "a colony of cottagers" had bought the land beside it. The report that year said that they "left a deep impression that we should at once look to our fences and expand to the East before the camp is enclosed."[^20] It never did expand to the east.
+The city was coming closer. In 1947 the camp had come back to find that "a colony of cottagers" had bought the land beside it. The report that year said that they "left a deep impression that we should at once look to our fences and expand to the East before the camp is enclosed."[^20]
 
 At a meeting in July 1958 the committee talked about closing the camp as soon as another site could be found. The rumour ran through the staff, the campers and the neighbours. Numbers were down that summer too, from 311 to 260.[^21]
 
 In 1959 Cochrane sat down and wrote an answer. It was called "A Fresh Look at Camp Perrot," and it began with a visit to the camp, "as beautiful as ever." Then it took the committee's complaints one at a time: "limited programme," "limited site," "closing in by homes," "counsellors too young," "poor swimming," "bank erosion."[^22]
 
-Trees would hide the houses. A wall of railway ties would hold the bank. The river might look murky, but it was "clean dirt!" Counsellors would soon be easier to find, because Kanawana had just raised its minimum age to 17 and all of its sixteen-year-old Rangers would need somewhere to start. "There is not one person associated with the camp, present or past, who wants to see it close," Cochrane wrote, "and there is no reason why it should."[^23]
+Trees would hide the houses. A wall of railway ties would hold the bank. The river might look murky, but it was "clean dirt"! Counsellors would soon be easier to find, because Kanawana had just raised its minimum age to 17 and all of its sixteen-year-old Rangers would need somewhere to start. "There is not one person associated with the camp, present or past, who wants to see it close," Cochrane wrote, "and there is no reason why it should."[^23] But Cochrane was frank about one thing. For many years, the memorandum said, Perrot had not really served the families it was meant for, and most of its campers now came from homes with middle incomes.
 
 It was no use. "Due to the rapid encroachment of summer cottages and year-round housing," the annual report for 1959 explained, the committee had been wondering about the site for some time. At the end of that season it recommended that Perrot stop being a resident camp and become a place for the branches' day camps.[^24]
 
@@ -80,7 +80,7 @@ By the next summer the day campers had moved in. [[site/camp-perrot-later-years|
 
 ## Related Articles
 
-- [[site/camp-perrot-summers|Summers at Camp Perrot (1944-1959)]]
+- [[site/camp-perrot-summers|Summers at Camp Perrot]]
 - [[site/camp-perrot-girls-camp|The Girls' Camp at Perrot]]
 - [[site/camp-perrot-later-years|Camp Perrot's Second Life (1960-1982)]]
 - [[site/camp-dorval|Camp Dorval]]
@@ -88,10 +88,10 @@ By the next summer the day campers had moved in. [[site/camp-perrot-later-years|
 - [[site/camp-becsies|Camp Becsies]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[people/rh-hanagan|R. H. Hanagan]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
-- [[connections/institutional-lineage/ymca-quebec-history|The YMCA of Montreal]]
+- [[connections/institutional-lineage/ymca-quebec-history|The Montreal YMCA, Kanawana's Parent]]
 
 ## Sources
 
@@ -107,7 +107,7 @@ By the next summer the day campers had moved in. [[site/camp-perrot-later-years|
 [^10]: Camp Perrot, annual report, 1950. <!-- f_5674 src_ymf_1950_camp_perrot_annual_report -->
 [^11]: "The New Y.M.C.A. Camp on Isle Perrot," brochure, 1946. <!-- src_ymf_1946_the_new_ymca_camp_on_isle_perrot_brochure -->
 [^12]: Camp Perrot, reports for 1947 and 1948. The 1947 report is signed by both of them, and by O. N. H. Owens as chairman. <!-- f_5032 src_ymf_1947_report_of_the_montreal_ymca_camp_perrot_for_boys_and_girls src_ymf_1948_camp_perrot_season_report -->
-[^13]: Camp Perrot, eighth annual report, 1951. <!-- f_5048 src_ymf_1951_camp_perrot_annual_report -->
+[^13]: Camp Perrot, annual reports, 1950 and 1951. The report for 1950 also has Margaret Seaman in charge of the girls. <!-- f_5048 src_ymf_1950_camp_perrot_annual_report src_ymf_1951_camp_perrot_annual_report -->
 [^14]: Camp Perrot, annual reports, 1952 to 1958, and Cochrane's memorandum of 1959. The brochure of about 1958 describes the director as a McGill graduate who taught in the Lachine schools. <!-- f_5048 src_ymf_1952_camp_perrot_annual_report src_ymf_1953_camp_perrot_annual_report src_ymf_1954_camp_perrot_annual_report src_ymf_1958_camp_perrot_annual_report src_camp_perrot_1959_fresh_look -->
 [^15]: Camp Perrot, season report for 1948. <!-- f_5698 src_ymf_1948_camp_perrot_season_report -->
 [^16]: Grace McMorris, "An Experience That Lasts a Lifetime" (MA thesis, Concordia University, 2023).

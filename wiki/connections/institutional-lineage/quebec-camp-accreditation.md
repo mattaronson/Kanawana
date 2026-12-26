@@ -24,7 +24,7 @@ The visitors asked to see the camp's goals in writing, its budgets and its insur
 Kanawana was on the list that year, with room for 90 boys and 90 girls, and so was its canoe-tripping camp, [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]. The directory told parents that every camp in it had been visited and had met the standards.[^4]
 
 ![The kitchen crew](../../../assets/images/historical/concordia-1960-1980-kitchen-crew.jpg)
-*Ready for inspection: the Kanawana kitchen crew, some time between 1960 and 1980. Copyright All rights reserved by Kanawana.*
+*The Kanawana kitchen crew, some time between 1960 and 1980. Copyright All rights reserved by Kanawana.*
 
 ## The night before
 
@@ -44,7 +44,7 @@ Yes-or-no questions were to be avoided. A director might ask, "What do you respe
 
 > "Did you listen, or did you talk too much? Did you give the candidate time to finish the story, or did you interrupt? Did you really listen, or were you impatient to hear the answer you wanted?"
 
-The Quebec government thought enough of this work to pay for a full-time training officer in 1976, and the next winter it put up $300,000 for the spring training program.[^7] Its other departments could be less welcome. In December 1976 the association passed on some news with a shudder: "A somewhat scary proposal is now being made by the Department of Labour...Waterfronts in camps may not be deeper than six feet!!!"[^8] Nothing more was heard of it in the association's news.
+The Quebec government thought enough of this work to pay for a full-time training officer in 1976, and the next winter it put up $300,000 for the spring training program.[^7] Its other departments could be less welcome. In December 1976 the association passed on some news with a shudder: "A somewhat scary proposal is now being made by the Department of Labour...Waterfronts in camps may not be deeper than six feet!!!"[^8]
 
 ![Kamp Kanawana senior waterfront](../../../assets/images/historical/concordia-1940-1960-srwaterfront.jpg)
 *The senior waterfront at Kanawana, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
@@ -67,11 +67,11 @@ Three consultants visited 76 camps in the summer of 1986. The next summer five o
 
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
 - [[connections/institutional-lineage/cca-director-certification|Certifying the Camp Director]]
-- [[connections/institutional-lineage/cca-statistics|The Association's Own Figures]]
+- [[connections/institutional-lineage/cca-statistics|Counting the Camps of Canada]]
 - [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]]
 - [[connections/related-camps/camp-ouareau|Camp Ouareau]]
-- [[traditions/cit-lit-program|The CIT and LIT Programs]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
+- [[people/directors-index|Who Ran Kanawana]]
 
 ## Sources
 
@@ -88,5 +88,5 @@ Three consultants visited 76 camps in the summer of 1986. The next summer five o
 [^11]: Canadian Camping Association statistics for 1982 and 1983, *Canadian Camping*, vol. 35, no. 2, Summer 1983, and vol. 36, no. 2, Summer 1984. <!-- src_ia_canadian_camping_collection -->
 [^12]: Claire Menard, report of the Quebec association, *Canadian Camping*, vol. 35, no. 2, Summer 1983. Translated from the French: "un renouvellement important." <!-- src_ia_canadian_camping_collection -->
 [^13]: "Camping From Coast To Coast," *Canadian Camping Magazine*, vol. 38, no. 1, Summer 1986. Translated from the French: "le changement de directeur, par exemple." <!-- src_ia_canadian_camping_collection -->
-[^14]: YMCA of Montreal, annual reports, 1986 to 1989. It is not known whether the camp was visited that summer.
+[^14]: YMCA of Montreal, annual reports, 1986 to 1989.
 [^15]: *Canadian Camping Magazine*, vol. 38, no. 2, Fall 1986; Henri Chalifoux, "Quebec Camping Association," vol. 39, no. 2, Fall 1987. In 1987 the English text says "over eighty" camps and the French says "près de quatre-vingts," nearly eighty. <!-- src_ia_canadian_camping_collection -->

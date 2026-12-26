@@ -319,3 +319,7 @@ association is documenting about Kanawana in these years. [f_5779]
 #### Research Notes
 
 <!-- RALPH process log (informal, not reader-facing). This article synthesizes already-researched facts drawn from coeducation-gender.md, directors-index.md's Gap Periods section, and the standalone articles for Stuart McLean, Dave Twynam, Richard Patten, and Bruce Netherwood -- the product of many prior RESEARCH passes. No new web research was conducted for this spawn -- this is a Workstream C4 connective-narrative WRITE task. Both directorial gaps (1976-1978, and the 1981-1985 Goddard span) are presented honestly as open questions rather than papered over. -->
+
+## Review, 2026-12-25
+
+- 'Teenagers' at Project Noosphere became 'young people': they were 15 to 20.

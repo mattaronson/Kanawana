@@ -864,3 +864,10 @@ line on another's is the shape of the decision as it appears in the ledger. See
 ##### Revision History
 
 - **2026-07-10** — Corrected the characterization of the Kanawana-Weredale two-site plan: this article previously implied the 1977-1980 proposal was simply abandoned. Concordia's sub-series 12F finding aid, fetched directly, documents an actual signed 1979 lease between the Weredale Foundation and the Montreal YMCA, plus joint files running through 1981-1982. See [[connections/related-camps/camp-weredale|Camp Weredale]] for the full finding.
+
+## Review, 2026-12-25
+
+- "One of the camp's oldest closing ceremonies" went beyond the one documented year, 1935.
+- In 1922, 45 miles was the distance from Montreal to the camp, not to Piedmont.
+- The 1970 quotation about time was about visitors joining in boating and swimming, not about meals alone. Reworded.
+- Added source ids for the lake atlas and the lake-monitoring network. Those pages, and the pages behind the treaty and settlement note, are not cached and were checked against KB facts only.

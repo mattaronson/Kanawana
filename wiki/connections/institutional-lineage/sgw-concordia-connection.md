@@ -27,7 +27,7 @@ One of them, MacArthur Pat. Gordon, described the life in the college yearbook o
 
 They were a lively crowd. They elected a president and a secretary, took a six-week course in gymnastics in which they taught one another, and played volleyball against their teachers. In 1943 the yearbook reported that the professors had taken "the over confident Fellowship aspirants down a peg or two." At the athletic awards night the Fellowship students waited on tables, "under the able guidance of head-waiter G. N. Barker."[^7]
 
-Four of them finished their degrees that spring: Murray Shantz, George Barker, Gordon Patrick and Lloyd Welton.[^8] Kanawana knew at least two of them. [[people/murray-shantz|Murray Shantz]] became its director in the 1950s. Barker had been appointed to the camp's staff in February 1942, when the newspaper at home in Newmarket, Ontario, thought it worth a notice, and by 1943 was running [[site/otoreke-ski-lodge|the Otoreke Ski Lodge]].[^9]
+Four of them were finishing their degrees that spring: Murray Shantz, George Barker, Gordon Patrick and Lloyd Welton.[^8] Kanawana knew at least two of them. [[people/murray-shantz|Murray Shantz]] became its director in the 1950s. Barker had been appointed to the camp's staff in February 1942, when the newspaper at home in Newmarket, Ontario, thought it worth a notice, and by 1943 was running [[site/otoreke-ski-lodge|the Otoreke Ski Lodge]].[^9]
 
 [[people/a-ross-seaman|A. Ross Seaman]], who followed Shantz as director of Kanawana, had been a Fellowship man at Sir George in the 1940s as well.[^10]
 
@@ -42,11 +42,11 @@ In February 1962 the student newspaper, *The Georgian*, ran an advertisement for
 
 ## The camp goes to university
 
-The advertisement was signed by Seaman and by Dr. H. G. Dimock, who was in charge of training the YMCA's staff.[^12] [[people/hedley-dimock|Hedley Dimock]] had studied Kanawana's counsellors in 1960 and 1961, to find out what made a good one and how a summer at camp changed them.[^13]
+The advertisement was signed by Seaman and by Dr. H. G. Dimock, who was in charge of training the YMCA's staff.[^12] [[people/hedley-dimock|Hedley Dimock]] had studied Kanawana's counsellors in the summer of 1960, to find out what made a good one and how a summer at camp changed them.[^13]
 
 In 1963 both of them moved into the university. Sir George set up a Department of Applied Social Science, with Dimock as its first chairman, and Seaman taught there part-time from the start.[^14] A research centre came with it, the Centre for Human Relations and Community Studies. The centre was said to have grown "directly out of Sir George Williams University's roots in the community, specifically through the YMCA of Montreal."[^15]
 
-Seaman had already carried the camp into the classroom. During the YMCA years, Concordia's magazine recalled, "he introduced camping courses to the Sir George curriculum."[^16] In April 1970 the university held a seminar on research into camp leadership.[^17] The next year a Kanawana counsellor named [[people/notable-alumni/stuart-mclean|Stuart McLean]] graduated in Applied Social Science.[^18]
+Seaman carried the camp into the classroom as well. During the YMCA years, Concordia's magazine recalled, "he introduced camping courses to the Sir George curriculum."[^16] In April 1970 the university held a seminar on research into camp leadership.[^17] The next year a Kanawana counsellor named [[people/notable-alumni/stuart-mclean|Stuart McLean]] graduated in Applied Social Science.[^18]
 
 ## Growing apart
 
@@ -59,13 +59,13 @@ In 2019 the YMCA and Concordia went into the camp business together. Their first
 ## Related Articles
 
 - [[people/notable-alumni/harold-potter|Harold H. Potter]]
-- [[people/hedley-dimock|Hedley Dimock and the Science of Camping]]
+- [[people/hedley-dimock|Hedley Dimock and the Kanawana Counsellors]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
-- [[people/murray-shantz|Murray Shantz]]
+- [[people/murray-shantz|Murray B. Shantz]]
 - [[people/ross-seaman-fund|The A. Ross Seaman Fund and Cup]]
 - [[site/camp-otoreke|Camp Otoreke]]
-- [[connections/institutional-lineage/ymca-quebec-history|The YMCA of Montreal]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
+- [[connections/institutional-lineage/ymca-quebec-history|The Montreal YMCA, Kanawana's Parent]]
+- [[people/directors-index|Who Ran Kanawana]]
 
 ## Sources
 

@@ -1059,3 +1059,12 @@ report does not say so, and this article does not assume it.
 
 <!-- RALPH process log (informal, not reader-facing). -->
 <!-- R3 VERIFY pass (2026-02-19) corrected and expanded the R1 draft: removed an unsupported "85 campers" claim (replaced with sourced 1918 enrollment data, f_0437); added 1918 activities (f_0437, f_0438, f_0440), the 1922-1923 badge system (f_0304, f_0305, f_0314-f_0319), 1925 canoe trips and camp councils (f_0236, f_0207), section-structure evolution (f_0214, f_0215, f_0140), canoe-trip development history (f_0240-f_0243), the Rangers/DAFA program (f_0465), and contemporary details (technology-free policy f_0380, pre-COVID enrollment f_0464, environmental mission f_0477, daily schedule f_0379); expanded source list with URLs; resolved the 1920s extraction gap in Open Questions. -->
+
+## Review, 2026-12-25
+
+- Kanawoodstock was running in 1978 (director's report), not only "from the 1990s on".
+- 1975 questionnaire: dances were fifth and jazz ballet sixth, not "close behind" first.
+- 1959: six trips from a base at Lake Wilson; the camp's own report added beside McMorris, who gives La Vérendrye Park as the base.
+- 2026 activities: paddle boarding, woodworking and the ropes course are in the 2026 preparation guide, not in the Postmedia article, which was the only source cited.
+- The Fossils' help is documented to 1932, so "into" and not "through" the Depression.
+- Not cached, checked against KB facts only: News Bulletin of May 1936, the Companion posting, Leigh Evans's blog, NJ Skylands.

@@ -65,11 +65,11 @@ All this time a bigger idea was in the air. In 1969 the director, [[people/geoff
 
 > "It is a luxury that we will soon not be able to justify either on social or economic grounds... Basically, Kamp Kanawana is in use only 1/6th of the year. We must make plans to develop a much greater use of our property year round."
 
-What stood in the way, Anderson said, was an old and inadequate dining hall and kitchen, and a lack of space. By the spring of 1973 the YMCA had finished "a comprehensive proposal" for running the camp in all seasons.[^19] A new year-round site was even begun in 1977. [[site/kanawana-land|The Land at Kanawana]] tells what became of those plans.
+The same report complained of an old and inadequate dining hall and kitchen, and of a lack of space. By the spring of 1973 the YMCA had finished "a comprehensive proposal" for running the camp in all seasons.[^19] In 1977 the bulldozers even arrived to clear the way for a new year-round site, but it was never opened. [[site/kanawana-land|The Land at Kanawana]] tells that story.
 
-In the meantime the camp found other ways to be useful. In the 1980s the YMCA's city day camps sent their senior staff to Kanawana to train. The session in 1985 was "very successful," and in 1987 it was "our major training event for senior staff." The day camps liked it so much that in 1988 they asked for a site of their own there, though no record shows that they got one.[^20]
+In the meantime the camp found other ways to be useful. In the 1980s the YMCA's city day camps sent their senior staff to Kanawana to train. The session in 1985 was "very successful," and in 1987 it was "our major training event for senior staff." In 1988 the day camps asked for a site of their own there. No record shows that they got one.[^20]
 
-An undated camp fact sheet gives 1996 as the year when Kanawana began to run residential programs all year.[^21] [[people/david-leduc|David Leduc]], who directed the camp around the end of that decade, had charge of its winter programs as well as its summer ones.[^22]
+An undated camp fact sheet gives 1996 as the year when Kanawana began to run residential programs all year.[^21] [[people/david-leduc|David Leduc]], who directed the camp in 2004, had charge of its winter programs as well as its summer ones.[^22]
 
 ## Hot chocolate at the end of the day
 
@@ -90,14 +90,14 @@ More than half a century after the West Island families, it is still partly abou
 ## Related Articles
 
 - [[history/green-camp|Quebec's First Green Camp]]
-- [[site/kanawana-land|The Land at Kanawana]]
+- [[site/kanawana-land|How Kanawana Got Its Land]]
 - [[site/kanawana-buildings|The Buildings of Kanawana]]
 - [[site/otoreke-ski-lodge|The Otoreke Ski Lodge]]
 - [[traditions/groups-at-kanawana|Visiting Groups at Kanawana]]
 - [[traditions/environmental-history|Nature and the Environment at Kanawana]]
-- [[traditions/programs-activities|Programs and Activities]]
+- [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[site/the-kanawana-site|The Kanawana Site]]
-- [[people/leo-robitaille|Leo Robitaille]]
+- [[people/leo-robitaille|Leo J. Robitaille]]
 - [[people/geoff-anderson|Geoff Anderson]]
 
 ## Sources
@@ -123,7 +123,7 @@ More than half a century after the West Island families, it is still partly abou
 [^19]: YMCA of Montreal, annual report for the year ended 31 May 1973. <!-- src_cache_sgw_ymca_annual_report_1972_1973 -->
 [^20]: Montreal YMCA day camp reports, July 1985 and October 1987, and day camp recommendations, 26 February 1988. <!-- f_5117 src_ymf_1985_07_montreal_ymca_day_camp_report src_ymf_1987_10_montreal_ymca_day_camp_report src_ymf_1988_02_26_day_camp_recommendations -->
 [^21]: "YMCA Kamp Kanawana Facts," undated. The YMCA's annual report for 1996 mentions a new program for a visiting group, but it took place in the summer. <!-- src_kanawana_facts src_ia_ymca_annual_1996 -->
-[^22]: David Leduc, LinkedIn profile. The dates are not given there. <!-- f_1478 src_linkedin_leduc -->
+[^22]: David Leduc, LinkedIn profile. The profile gives no dates; Matt Aronson remembers Leduc directing in 2004. <!-- f_1478 src_linkedin_leduc -->
 [^23]: YMCA of Montreal, annual report, 2001-2002. <!-- src_ymf_sgw_ymca_annual_report_2001_2002 -->
 [^24]: Médiaterre, "Camp Y Kanawana poursuit sa revitalisation," March 2009. <!-- f_1510 src_mediaterre_kanawana_2009 -->
 [^25]: Camp Kanawana facilities information; oral history, Matt Aronson. <!-- f_0029 f_0451 src_oral_aronson -->

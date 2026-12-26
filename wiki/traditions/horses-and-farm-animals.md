@@ -5,7 +5,7 @@
 
 ## Overview
 
-For four summers, from 1968 to 1971, Kanawana had horses. Campers loved them, and the camp twice decided to give them up. Sixteen years later there was one more summer with animals, when goats, sheep and chickens were brought in to cure homesickness.
+For four summers, from 1968 to 1971, Kanawana had horses. Campers loved them, and the camp twice decided to give them up. Sixteen years later there was one more summer with animals, when goats, sheep and chickens were brought in, partly to cure homesickness.
 
 ## Girls and horses
 
@@ -21,27 +21,25 @@ Then the director recommended ending it again, this time because of the cost. "I
 
 ## A cure for homesickness
 
-In 1987 the animals came back, and brought their friends. "Horses, sheep, goats, rabbits and chickens shared their summer with our campers for the first time at Kamp Kanawana," wrote the director, Jay Netherwood. For many of the children it was a first chance to see, feed and pet them.[^6]
+In 1987 there were horses at camp again, and this time they had company. "Horses, sheep, goats, rabbits and chickens shared their summer with our campers for the first time at Kamp Kanawana," wrote the director, [[people/bruce-netherwood|Jay Netherwood]]. For many of the children it was a first chance to see, feed and pet them.[^6]
 
 There was a plan behind it. The youngest campers would look after the animals, learn some responsibility and make a friend, and so feel less homesick. "Animals are often easier to communicate to than are humans."
 
 It did not go quite as intended. There was nobody whose job it was to run the farm. The children came to visit, and the Counsellors-in-Training did the chores. The CITs "found this to be rewarding," Netherwood reported, but "it was not the objective of the program." The homesickness was helped after all, by "the wild animals in our nature program."
 
-Netherwood would have tried the farm again with someone in charge of it. There is no record that it happened.
+Netherwood would have tried the farm again with someone in charge of it. For the next summer the report suggested something simpler: raise grouse, and let them go on the last day of camp.
 
 ## Missing home
 
 Homesickness is as old as camp. In 1971 the director thought that parents who kept telephoning made it worse.[^7] The guide that parents receive today is gentler. It tells them that excitement and nervousness before camp are normal, and passes on advice from Chris Thurber, a psychologist who writes about summer camps. Have a couple of "practice runs" away from home first. Talk through a day at camp together. Say that you will miss them, and that you know they will have a good time.[^8]
 
-No goats are required.
-
 ## Related Articles
 
-- [[traditions/programs-activities|Programs and Activities]]
+- [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[people/julien-tasse|Julien Tassé]]
 - [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
-- [[traditions/environmental-history|Environmental Education and Stewardship]]
+- [[traditions/environmental-history|Nature and the Environment at Kanawana]]
 
 ## Sources
 

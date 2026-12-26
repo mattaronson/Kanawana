@@ -3,3 +3,8 @@
 ## Open Questions
 
 This article was split from `the-kanawana-site` and `places-and-locations` on 25 December 2026. Its open questions, disagreements between sources and longer text are in `project-docs/article-notes/the-kanawana-site.md` and `project-docs/article-notes/places-and-locations.md`.
+
+## Review, 2026-12-25
+
+- Hospital quotation corrected. "Comfortable quarters should any boy become ill" is in no brochure. The 1922 brochure says the new hospital "assures comfortable quarters for any slight cases of illness."
+- "Everyone slept in tents" changed to "the campers all slept in tents." The footnote on tents now cites 1922 for the wooden floors and 1923 for eight to ten boys.

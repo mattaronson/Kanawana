@@ -104,7 +104,7 @@ and another considered as a camp tripper, and remarks on how each received advic
 
 Seventeen campers came in 1981, and eleven in 1982.[^10] Michael James, the director, began the report for 1982 bravely. "Although this year, 'Les Voyageurs' cannot boast about the number of campers we had, we can boast about the things that did happen with the small number who were there."
 
-What happened was 125 miles in twelve days, paddling ten hours a day. The campers "made it," and they had learned how to do it safely. James thought that something else came of it, too. "Many campers and staff who have shared just one two or three week canoe trip have remained friends for life."
+What happened was 125 miles in twelve days, at ten hours a day. The campers "made it," and they had learned how to do it safely. James thought that something else came of it, too. "Many campers and staff who have shared just one two or three week canoe trip have remained friends for life."
 
 By then most of the trips no longer went to La Vérendrye Park at all. There were more people there every year, and more garbage, and so the Voyageurs went northeast of it.
 
@@ -112,7 +112,7 @@ James had grasped the camp's real trouble. "Les Voyageurs has only one year camp
 
 And if it became just another part of Kanawana? "Personally I think it would be a sin."
 
-The report ends with a treasure. Woodhouse had drawn "a fantastic map" of all the Voyageur routes of the past ten years. It was in the equipment box at the farm house, and "it must be taken care of."[^11]
+The report also mentions a treasure. Woodhouse had put together "a fantastic map" of all the Voyageur routes of the past ten years. It was in the equipment box at the farm house, and "it must be taken care of."[^11]
 
 James's note on another staff member is kept below, and is due for review on 1 January 2065.
 

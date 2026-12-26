@@ -7,7 +7,7 @@
 
 For nearly forty years, from 1949 to 1988, the people who ran Canada's summer camps had a magazine of their own. In *Canadian Camping* they argued about standards, confessed to small sins, passed on what worked and complained about one another's garbage.
 
-Kanawana's directors belonged to that conversation, and two of them wrote for it. The magazine is also the best place to find out what a good camp was supposed to be in the years when many former campers were there.
+Kanawana's directors belonged to that conversation, and two of them, Roy Locke and Jay Netherwood, wrote for it. The magazine is also the best place to find out what a good camp was supposed to be in the years when many former campers were there.
 
 ## Learning by mistakes
 
@@ -23,7 +23,7 @@ Rules were the easy part. Camps were competing hard for campers and for good sta
 
 ## Tin cans by the fireplace
 
-One of the angriest pieces the magazine printed was by Elizabeth Wardley Raymer, director of Camp Tanamakoon in Algonquin Park. In 1958 Raymer went back to a campsite remembered from canoe trips in the 1930s. There were "three mountains of rusting tin cans within fifty feet of the fireplace," broken glass, and food scraps floating in the shallows.[^4]
+Elizabeth Wardley Raymer, director of Camp Tanamakoon in Algonquin Park, wrote an angry piece for the magazine in April 1958. The summer before, Raymer had gone back to a campsite remembered from canoe trips in the 1930s. There were "three mountains of rusting tin cans within fifty feet of the fireplace," broken glass, and food scraps floating in the shallows.[^4]
 
 Raymer blamed the camps, and asked what sort of adults they thought they were raising. By the end of the 1970s the magazine was printing advice on [[connections/institutional-lineage/no-trace-camping|leaving no trace]]. Kanawana's own trippers were part of that change, which is described in [[connections/institutional-lineage/canoe-trip-safety|How Canoe Trips Got Safer]] and [[traditions/environmental-history|Nature and the Environment at Kanawana]].
 
@@ -35,7 +35,7 @@ M. C. MacCulloch, a section director at Bolton Camp, set down the rule on punish
 
 > In no instance may justice at camp take the form of physical punishment. We are not parents and these are not our children.[^7]
 
-In the winter of 1985 child abuse was on the programme of a national course for camp directors, for what seems to have been the first time.[^8]
+In the winter of 1985 child abuse was one of the subjects at a course for camp directors in Bolton, Ontario.[^8]
 
 ## Nine forms for $3.30
 
@@ -43,23 +43,23 @@ By 1980 a camp could buy its paperwork ready-made. The Ontario association sold 
 
 There were how-to pamphlets as well. One of the first, in 1981, was *How to Promote Your Camp*, price 75 cents. Its author was [[people/derek-walsh|Derek Walsh]], who had directed Kanawana until 1979. How the camp did it is in [[documents/selling-kanawana|How Kanawana Found Its Campers]].
 
-The magazine stopped in 1988. That story belongs to [[connections/institutional-lineage/cca-national-office|The National Office and the Federal Money]].
+The magazine stopped in 1988, for want of money. [[connections/institutional-lineage/cca-national-office|"Will We Survive?" The National Camping Office]] tells how that happened.
 
 ## Related Articles
 
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
-- [[people/roy-locke|Roy Locke]]
+- [[people/roy-locke|Roy D. Locke]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[connections/institutional-lineage/cca-director-certification|Certifying the Camp Director]]
 - [[connections/institutional-lineage/canoe-trip-safety|How Canoe Trips Got Safer (1975-1982)]]
-- [[traditions/cit-lit-program|The CIT/LIT Program]]
+- [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 
 ## Sources
 
 [^1]: Roy D. Locke, "A Manual of Operations," *Canadian Camping*, vol. 5, no. 3, June 1953. <!-- src_ia_canadian_camping_collection -->
 [^2]: Keith Cleverdon, "A Challenge to All," *Canadian Camping*, April 1955. <!-- f_2686 src_ia_canadian_camping_collection -->
 [^3]: John Hoyle, on the Business Principles of the Ontario Camping Association, *Canadian Camping*, February 1957. <!-- f_2745 src_ia_canadian_camping_collection -->
-[^4]: Elizabeth Wardley Raymer, *Canadian Camping*, 1958. <!-- f_2815 src_ia_canadian_camping_collection -->
+[^4]: Elizabeth Wardley Raymer, *Canadian Camping*, April 1958. <!-- f_2815 src_ia_canadian_camping_collection -->
 [^5]: Elsie K. Palter, "Counsellors Can Help Their Campers," *Canadian Camping*, April 1964. <!-- f_3108 src_ia_canadian_camping_collection -->
 [^6]: Elsie Palter, "When Stealing Occurs at Camp," *Canadian Camping*, April 1970. <!-- f_3395 src_ia_canadian_camping_collection -->
 [^7]: M. C. MacCulloch, *Canadian Camping*, Summer 1969. <!-- f_3352 src_ia_canadian_camping_collection -->

@@ -15,7 +15,7 @@ For Wilderness II a boy had to reach the "C" level in Kanawana's own campcraft a
 
 ## Games, not lessons
 
-Walsh had two counsellors, John Evans and Perry Olshansky, and gave them the credit for how well it went. They taught "with a game and competition approach, rather than formal instructions." The boys paddled singles and doubles, raced, did stunts and learned to portage. On land they practised with tools, tents, fires, maps and compasses. The great successes were a canoe orienteering race, the cooking, and "gadget making."[^2]
+Walsh had two counsellors, John Evans and Perry Olshansky, and gave them the credit for how well it went. They taught "with a game and competition approach, rather than formal instructions." The boys paddled singles and doubles, raced, did stunts and learned to portage. On land they practised with tools, tents, fires, maps and compasses. The great successes were the canoe races, one of them an orienteering race, the cooking, and "gadget making."[^2]
 
 The day began at seven, when the cooks were woken. Mornings were for the water and afternoons for the land, with a swim after each. At eight in the evening there was a fire.[^3]
 
@@ -33,7 +33,7 @@ The equipment came from all over. Kanawana's Hike & Trip department lent ten can
 
 Walsh had advice for whoever did it next. Leave two or three days between the end of Kanawana and the start of Wilderness Camp, so that the staff could have a rest. Get the boys out of the main camp early and bring them back late. And do something about the neighbours, because "there was a problem with several unannounced groups from Camp Tamaracouta."[^7]
 
-There might be one-week canoe trips as well, Walsh thought, and solo overnights for boys who wanted them. The program should go on "if people of John's and Perry's caliber are available." The YMCA's archives hold papers on a Wilderness Survival Camp dated from 1973 to 1975.[^8]
+There might be one-week canoe trips as well, Walsh thought, and solo overnights for boys who wanted them. The program should go on "if people of John's and Perry's caliber are available." It does seem to have gone on for a while. In the YMCA's archives Walsh's report is filed with brochures and plans for a Wilderness Survival Camp, the last of them dated 1975.[^8]
 
 ## The award list
 
@@ -58,11 +58,11 @@ r_0007, review 2061-01-01. The aggregate is given above; this is the roster itse
 | Ian Wright | W-II | 13 |
 <!-- /embargo:r_0007 -->
 
-The list is a small record of a good week. It is set apart because it grades boys by name, and most of them are probably still living.
+The list is set apart because it grades boys by name, and most of them are probably still living.
 
 ## Related Articles
 
-- [[traditions/programs-activities|Programs and Activities]]
+- [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]
@@ -76,4 +76,4 @@ The list is a small record of a good week. It is set apart because it grades boy
 [^5]: *Wilderness Camp Director's Report, 1973*, "Finances." <!-- f_5478 src_ymf_1973_wilderness_camp_directors_report -->
 [^6]: *Wilderness Camp Director's Report, 1973*, "Equipment." The report writes "Kurley Kate." <!-- src_ymf_1973_wilderness_camp_directors_report -->
 [^7]: *Wilderness Camp Director's Report, 1973*, "Recommendations." <!-- f_5479 src_ymf_1973_wilderness_camp_directors_report -->
-[^8]: Finding aid, YMCA of Montreal fonds, series 12J, Concordia University Archives. The papers have not been read, and it is not certain that this was the same program.
+[^8]: Finding aid, YMCA of Montreal fonds, series 12J, Concordia University Archives. The later papers have not been read. <!-- f_1366 src_concordia_mirror_12j -->

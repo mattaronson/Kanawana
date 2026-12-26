@@ -1,88 +1,177 @@
-# Timeline Overview: Camp Kanawana Decade by Decade
+# Kanawana Year by Year
 
-*Status: draft | Sources: 0 (hub page — synthesizes existing wiki articles; no new sources)*
-*Last Updated: 2026-07-11*
+*Status: draft | Sources: 58*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-This is a navigation hub, not a new research article: it draws together what the rest of the wiki already documents, decade by decade, so a reader can see the camp's whole span at a glance and jump to the fuller treatment. Every claim below is already cited in the linked articles — this page adds no new facts. Where a decade has no dedicated article yet, the section below is necessarily thin; that thinness is itself informative; see Open Questions.
+In the summer of 1894 a party of 23 went camping on a lake near Sainte-Agathe, and the YMCA of Montreal reported that it had been "a decided success." The camp has been to another lake since then, and has had several dozen directors. It has had two world wars, a scarlet fever quarantine and a pandemic. It is still going.
 
-**Attendance figures for roughly sixty seasons between 1894 and 2023 are collected in [[meta/attendance-series|Attendance at Kanawana]]** — kept as a separate article because six of its figures are contradicted by the association's own other reports, and those flags need to travel with the numbers.
+This is the short version of the story. Each entry leads to an article that tells it properly. [[people/directors-index|Who Ran Kanawana]] has the full list of directors, and [[meta/attendance-series|How Many Came to Camp]] has the numbers.
 
-## Decades at a Glance
+## Islands in a lake, 1873 to 1909
 
-| Decade | Key Events | Camp/On-Site Director(s) | Dedicated Article? | Approx. KB Facts |
-|--------|-----------|---------------------------|---------------------|-------------------|
-| 1890s | Camp Jubilee founded (1894) at Lake Saint-Joseph | Billy Ball (1894) | [[history/founding-1894\|Founding of Camp Kanawana]] | ~73 |
-| 1900s | Camp Jubilee continues at Lake Saint-Joseph | John Roy (1901) | [[history/founding-1894\|Founding of Camp Kanawana]] | ~56 |
-| 1910s | 1909: renamed Camp Otoreke; 1910: Saint-Sauveur site acquired, "Kanawana" name adopted | (gap 1902–1920) | [[history/first-years-at-lake-kanawana\|The First Years at Lake Kanawana]] | ~94 |
-| 1920s | Growth into a full physical camp; Council Ring built (1922); Woodcraft League charter (1922); totem pole (1927) | G.D. Brandon (1921), Ereaux (1922), R.E.G. Davis (1923), Paterson (1924–1925), Harold C. Cross (c. 1926–1928) | [[history/interwar-era\|The Interwar Era]] | ~161 |
-| 1930s | 1933: Ralph Dawson writes the first camp history; Depression-era finances undocumented, staffing record continues | Nelson McEwen (c.1927–1947, overseer), Ralph Dawson (1933?), Greig Macdiarmid (1935–1939) | [[history/interwar-era\|The Interwar Era]] | ~155 |
-| 1940s | Wartime operations, British evacuees (attended 1940, revealed in the June 1941 broadcast); 1946 polio outbreak | Howie Langille (1941), R.H. Hanagan (1942, 1946) | [[history/wartime-kanawana\|Wartime Kanawana]] | ~158 |
-| 1950s | Thinly documented years; three directors now named | Roy D. Locke (1947–1954), Murray B. Shantz (1955–1958), A. Ross Seaman (from 1959) | [[history/postwar-gap\|The Postwar Gap]] | ~78 |
-| 1960s | Coeducation pilot begins (1967–1970), formalized 1968/1969; Canada's Centennial (1967 Centenary Journey) | A. Ross Seaman (1959–1968), Geoff Anderson (1969) | [[history/centennial-1967\|The 1967 Centennial]]; [[history/postwar-gap\|The Postwar Gap]] | ~168 |
-| 1970s | Coeducation consolidated; first all-female Voyageur trip (1972); section structure reorganized along gender lines by the early 1980s | Derek Walsh / Stuart McLean (asst., 1974–75), Dave Twynam (1979–1982) | [[history/between-centennials\|Between Centennials]] | ~124 |
-| 1980s | Section/program structure matures | Nancy Sawyer (asst., 1980), Peter Goddard (~1981–1985?), Jay Netherwood (1986–**1987, documented**), Bruce Netherwood (1988–) | [[history/kanawana-in-the-1980s\|Kanawana in the 1980s]] | ~105 |
-| 1990s | Bruce Netherwood directorship (to 1994); camp's Centennial (1994); Two-Tier Era begins (1995) | Bruce Netherwood (1989–1994); Arleen Boyer (Exec.) / Joanna Hoad (on-site) from 1995 | [[history/centennial-1994\|The 1994 Centennial]]; [[history/modern-era\|The Modern Era]] | ~93 |
-| 2000s | Two-Tier Era continues; green shift/environmental education programming (2006–2012) | Gary White, François Dauphin, Sean Day (Exec.); Morgan Carter, Dave Leduc, Nicolas Garcia (on-site) | [[history/modern-era\|The Modern Era]] | ~189 |
-| 2010s | Sean Day / Kate Taylor era; environmental-education branding solidifies | Sean Day (Exec.); Kate Taylor (on-site, 2013–2023) | [[history/modern-era\|The Modern Era]] | ~120 |
-| 2020s | Leadership transition (2023); Mountaineer program (2022); day camp launch (2024) | Marie-Pierre Lacasse (Exec., 2023–); Kevin Slezak, Justin Caldwell (on-site); Quinn Durand (asst., 2025–) | [[history/modern-era\|The Modern Era]] | ~146 |
+| Year | What happened |
+|---|---|
+| 1873 | The YMCA begins its work with boys in Montreal.[^1] |
+| 1891 | T. Duncan Patton takes a party of boys camping on Jones' Island, in the first Montreal boys' camp anyone recorded. See [[history/before-1894\|Before Kanawana]].[^2] |
+| 1894 | The first summer camp, for "23 workers and boys," at Lake Saint-Joseph. [[people/billy-ball\|Billy Ball]] is in charge. See [[history/founding-1894\|The Founding of Camp Kanawana]].[^3] |
+| 1897 | *The Gazette* sends its readers news of "the fourth annual holiday encampment."[^4] |
+| 1898 | The YMCA buys land at Lake Saint-Joseph that it has been leasing from the government, 33 acres at a dollar an acre.[^5] |
 
-*Fact counts are approximate: a KB fact can span multiple decades (e.g. a person's tenure) and is counted once per decade it touches, so the column totals exceed the KB's total fact count. See [[meta/sources-index|Sources and Archives]] for the KB's overall statistics.*
+![The cover of Men of Montreal, 1904](../../assets/images/documents/1904-men-of-montreal-summer-camp-number-cover.jpg)
+*The camp's club house at Lake Saint-Joseph, on the cover of the YMCA's magazine in 1904. YMCA of Montreal fonds, Concordia University.*
 
-## The 1890s–1910s: Founding
+## A lake of its own, 1910 to 1919
 
-Camp Jubilee was founded in 1894 by Billy Ball at Lake Saint-Joseph, in the Township of Howard (now Saint-Adolphe-d'Howard) — Quebec's first residential summer camp and among the oldest in Canada. (This page previously said "Canada's second-oldest, after Big Cove YMCA Camp (1889)"; that ranking was withdrawn on 2026-09-05 because Big Cove's own director dates his camp to 1891 and YMCA Camp Stephens claims a start in 1891 — see [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]] and conflict `c_031`.) The camp moved to its present Saint-Sauveur site around 1910, adopting the name "Kanawana." Full detail, including the still-unresolved 1902–1920 directorial gap, is in [[history/founding-1894|Founding of Camp Kanawana (1894)]]; the original Lake Saint-Joseph site continued independently as [[site/camp-otoreke|Camp Otoreke]]. The years before it are in [[history/before-1894|Before Kanawana]], and the first years at Saint-Sauveur in [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana]].
+| Year | What happened |
+|---|---|
+| 1910 | Camp opens on a new lake at Saint-Sauveur, with room for 70 and [[people/w-j-holliday\|W. J. Holliday]] in charge. The lake is renamed Kanawana. See [[history/first-years-at-lake-kanawana\|The First Years at Lake Kanawana]].[^6] |
+| 1910 | On 13 July Kanawana gets its own summer [[site/kanawana-post-office\|post office]], which stays open until about 1956.[^7] |
+| 1912 | [[people/j-w-mcconnell\|J. W. McConnell]] gives the camp the land around the next lake, which is named [[site/lake-wilson\|Lake Wilson]] for his son.[^8] |
+| 1913 | The campers hold a banquet in November. The menu calls it a gathering of "Kamp Kanawana Kampers."[^9] |
+| 1918 | Frank Lawes of London films the camp for a reel about YMCA work around the world.[^10] |
 
-## The 1920s–1930s: Growth Between the Wars
+## Council fires and torches, 1920 to 1938
 
-Now fully covered in [[history/interwar-era|The Interwar Era]]: the camp's growth from a small tented operation into a sophisticated physical plant — the Council Ring (1922), totem pole (1927), and Woodcraft League charter (1922) all date to this stretch — under a succession of directors (Brandon, Ereaux, Paterson, Cross, McEwen, Dawson, Macdiarmid) whose individual tenures are also tabulated in [[people/directors-index|Directors and Staff of Camp Kanawana]]. Ralph Dawson's 1933 "History of Kamp Kanawana" is the camp's own first historical self-account.
+| Year | What happened |
+|---|---|
+| 1920 | A new [[site/dining-hall\|dining hall]] is finished. It is the one still in use.[^11] J. G. MacKinnon is the first person the records call "Director."[^12] |
+| 1922 | The [[site/council-ring\|Council Ring]] is built, and the camp joins the Woodcraft League.[^13] |
+| 1926 | [[people/harold-cross\|Harold Cross]] begins three summers as director.[^14] |
+| 1927 | A totem pole goes up at the Council Ring.[^15] |
+| 1928 | The ring is rebuilt with seats for 325.[^16] |
+| 1932 | The camp paper, [[documents/green-triangle\|*The Green Triangle*]], brings out its first issue on 23 July.[^17] Ten days later the boys carry torches they have carved themselves to the [[traditions/fires-of-friendship\|Fires of Friendship]].[^18] |
+| 1935 | The season opens with eleven days of rain, "a new record for the Kanawana district." See [[history/interwar-era\|Kanawana Between the Wars]].[^19] |
 
-## The 1940s: Wartime
+## War and after, 1939 to 1958
 
-Fully covered in [[history/wartime-kanawana|Wartime Kanawana]]: the 1941 season under Howie Langille (48th season, 68 staff, and thirty or more evacuees from England, Scotland and Europe in camp), R.H. Hanagan's 1942 and 1946 directorships, and the 1946 polio outbreak that the camp weathered on medical advice rather than closing.
+| Year | What happened |
+|---|---|
+| 1939 | [[documents/kanawana-on-the-radio\|Kanawana is on the radio]] in June, on station CFCF. In December [[people/greig-macdiarmid\|Greig Macdiarmid]], the Chief, goes overseas with the YMCA's war services.[^20] |
+| 1940 | Three boys catch scarlet fever, and the whole camp is quarantined for about four weeks.[^21] |
+| 1941 | Under [[people/howie-langille\|Howie Langille]], thirty or more boys evacuated from Britain and Europe come to camp. See [[history/wartime-kanawana\|Kanawana in Wartime]].[^22] |
+| 1947 | [[people/roy-locke\|Roy Locke]] becomes Camp Chief.[^23] Lumbermen and Voyageurs meet in the first [[traditions/lv-games\|L&V Games]].[^24] |
+| 1955 | [[people/murray-shantz\|Murray Shantz]] takes over as director. See [[history/postwar-gap\|The Postwar Years]].[^25] |
 
-## The 1950s: The Post-War Gap
+![The gate at Kanawana](../../assets/images/historical/concordia-1940-1960-frontgate.jpg)
+*The front gate, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
 
-Now covered in [[history/postwar-gap|The Postwar Gap]] — the thinnest-documented decade in the camp's history. Nelson McEwen departed in 1947; Roy D. Locke became Camp Chief that summer, Murray B. Shantz is named as director from 1956 to 1958, and A. Ross Seaman from 1959. A few seasons between them rest on inference; see that article and [[people/directors-index|Directors and Staff of Camp Kanawana]]'s Gap Periods section.
+## Everything changes, 1959 to 1979
 
-## The 1960s: Centennial and Coeducation
+| Year | What happened |
+|---|---|
+| 1959 | [[people/a-ross-seaman\|Ross Seaman]] begins ten summers as director.[^26] The first canoe crews of [[site/voyageurs-1959\|Les Voyageurs]] set out.[^27] The camp's sections get [[traditions/section-names\|new names]], among them Pathfinders, Pioneers and Coureurs de Bois.[^28] |
+| 1967 | For Canada's hundredth birthday, seven boys and two counsellors paddle from Deep River to Ottawa. See [[history/centennial-1967\|Paddling to Ottawa]].[^29] |
+| 1968 | Girls come to Kanawana as campers for the first time, 66 of them. See [[history/coeducation-gender\|Coeducation and Gender at Kanawana]].[^30] |
+| 1969 | [[people/geoff-anderson\|Geoff Anderson]] is director.[^31] |
+| 1970 | [[people/james-h-turner\|James H. Turner]] begins two summers as director.[^32] |
+| 1971 | Some forty-five young people act out the world's quarrels over money, with paint in their water pistols, in [[history/project-noosphere\|Project Noosphere]].[^33] |
+| 1972 | The first all-female canoe trip. Its plaque says "Power to the Women!"[^34] Who directed the camp that summer is not certain.[^35] |
+| 1973 | [[people/leo-robitaille\|Leo Robitaille]] is director.[^36] |
+| 1974 | [[people/derek-walsh\|Derek Walsh]] becomes director, with a young [[people/notable-alumni/stuart-mclean\|Stuart McLean]] as his assistant for two summers.[^37] |
+| 1976 | Doug Peets is the first camper to win the [[traditions/order-of-owens\|Order of Owens]], for the best tripper of the summer.[^38] |
+| 1979 | [[people/dave-twynam\|Dave Twynam]] follows Walsh.[^39] The [[traditions/knights-of-kanawana\|Knights of Kanawana]] are founded about now. See [[history/between-centennials\|Between Centennials]].[^40] |
 
-A. Ross Seaman's directorship (1959–1968) brought the 1959 section renaming and the La Vérendrye canoe-trip expansion — see [[history/postwar-gap|The Postwar Gap]] for the fuller account, including the Sir George Williams research bridge this decade produced. Canada's 1967 Centennial is covered fully in [[history/centennial-1967|The 1967 Centennial and Kanawana]] (the CCA Centenary Journey canoe trip to Ottawa). The Co-ed Camping Pilot Project began in 1967, leading to full coeducation by 1968–1969 — see [[history/coeducation-gender|Coeducation and Gender at Kanawana]].
+![Kanawana's First All Female Canoe Trip, 1972](../../assets/images/plaques/kanawanas-first-all-female-trip-1972.jpg)
+*The plaque for the canoe trip of 1972, with a petal for each paddler. Copyright All rights reserved by Kanawana.*
 
-## The 1970s: Consolidating Coeducation
+## Towards a hundred, 1980 to 1994
 
-Now covered in [[history/between-centennials|Between Centennials]]: the first all-female Voyageur canoe trip (1972, three years after formal coeducation), Derek Walsh's directorship and Stuart McLean's assistant-directorship (1974–1975), and Dave Twynam's directorship (1979–1982). The SGW/Concordia institutional pipeline (Dimock, Seaman, later Kass) is covered in [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams / Concordia University and Camp Kanawana]], though its individual milestones mostly predate this decade (1963, 1972).
+| Year | What happened |
+|---|---|
+| 1982 | Peter Goddard becomes director.[^41] |
+| 1983 | Goddard and his staff mail out 6,500 posters for a revived [[connections/institutional-lineage/national-camping-day\|National Camping Day]], on 14 April.[^42] |
+| 1986 | [[people/bruce-netherwood\|Jay Netherwood]] follows Goddard.[^43] |
+| 1988 | Netherwood warns Quebec's camps about [[traditions/acid-rain\|acid rain]], in French and in English. See [[history/kanawana-in-the-1980s\|Kanawana in the 1980s]].[^44] |
+| 1989 | [[people/bruce-netherwood\|Bruce Netherwood]] takes over from his brother.[^45] |
+| 1994 | Kanawana is a hundred. The camp is fuller than full, and more than 200 former campers and staff come back for Labour Day weekend. See [[history/centennial-1994\|Kanawana Turns a Hundred]].[^46] |
 
-## The 1980s: Between Centennials
+## The green camp years, 1995 to today
 
-Now covered in [[history/kanawana-in-the-1980s|Kanawana in the 1980s]] — one of the thinnest decades in the directorial record after the 1950s. Those documented are Nancy Sawyer (assistant, 1980), Peter Goddard (~1981–1985, dates uncertain), Jay Netherwood (1986–1989), and Bruce Netherwood, whose directorship began in 1988 and ran through the 1994 Centennial. No director is confirmed for 1976–1978 or for parts of the early 1980s.
+| Year | What happened |
+|---|---|
+| 1995 | The job is split in two. [[people/arleen-boyer\|Arleen Boyer]] works from the city and [[people/joanna-hoad\|Joanna Hoad]], the first woman to direct the camp, runs it at the lake.[^47] |
+| 2005 | [[people/sean-day\|Sean Day]] becomes Executive Director.[^48] |
+| 2006 | Building begins in December on [[history/green-camp\|Quebec's first green camp]].[^49] |
+| 2007 | The first [[traditions/pip-alumni-award\|Pip Award]] goes to Itche Kerr, who wrote the camp song.[^50] |
+| 2010 | Campers move into twelve new cabins.[^51] |
+| 2014 | Camp turns 120.[^52] |
+| 2020 | The pandemic closes the camp for this summer and the next.[^53] |
+| 2022 | The gates open again, and 655 campers come. The Mountaineers begin, a tent for campers of any gender.[^54] |
+| 2023 | [[people/marie-pierre-lacasse\|Marie-Pierre Lacasse]] becomes Executive Director.[^55] |
+| 2024 | Kanawana is 130. There are 782 campers, and a day camp for the first time.[^56] |
+| 2025 | [[people/justin-caldwell\|Justin Caldwell]] is camp director.[^57] The YMCA counts 862 young people at Kanawana. See [[history/modern-era\|The Modern Era]].[^58] |
 
-## The 1990s: A Second Centennial
-
-Bruce Netherwood's directorship ran through the camp's own Centennial year, 1994 — see [[history/centennial-1994|The 1994 Centennial]] for the Labor Day alumni reunion that marked it, and for the separate, easily-confused 1889–1989 YMCA-wide camping centenary that preceded it by five years. In 1995, the directorship split into the still-current two-tier structure — see [[history/modern-era|The Modern Era]] for the full narrative from that point forward.
-
-## The 2000s–2020s: The Two-Tier Era
-
-Now narrated as continuous history in [[history/modern-era|The Modern Era]], beyond the director-by-director tabulation in [[people/directors-index|Directors and Staff of Camp Kanawana]]'s Two-Tier Era tables. Within it: a major environmental "green shift" (2006–2012, detailed in [[traditions/environmental-history|Environmental Education and Stewardship at Kanawana]]); Sean Day's long Executive Directorship (2005–2023); Kate Taylor's on-site directorship through the COVID-19 pandemic (2013–2023); the Mountaineer all-gender program (2022); Marie-Pierre Lacasse's succession as Executive Director (2023–) and the launch of Kanawana's first-ever day camp (2024).
-
-## Open Questions
-
-1. [Important] The 1950s and 1980s are the two thinnest decades in the current record (both largely limited to bare director names and dates). Both gaps are already tracked as Open Questions on [[people/directors-index|Directors and Staff of Camp Kanawana]], [[history/postwar-gap|The Postwar Gap]], and [[history/between-centennials|Between Centennials]] — resolving them there would also fill in this page.
+What a summer there is like now is in [[history/kanawana-today|Kanawana Today]].
 
 ## Related Articles
 
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[meta/attendance-series|Attendance at Kanawana, 1894-2023]]
-- [[history/founding-1894|Founding of Camp Kanawana (1894)]]
-- [[history/interwar-era|The Interwar Era]]
-- [[history/wartime-kanawana|Wartime Kanawana]]
-- [[history/postwar-gap|The Postwar Gap]]
-- [[history/centennial-1967|The 1967 Centennial and Kanawana]]
-- [[history/between-centennials|Between Centennials]]
-- [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
-- [[history/centennial-1994|The 1994 Centennial]]
-- [[history/modern-era|The Modern Era]]
-- [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
-- [[traditions/environmental-history|Environmental Education and Stewardship at Kanawana]]
-- [[meta/sources-index|Sources and Archives]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[meta/attendance-series|How Many Came to Camp]]
+- [[history/kanawana-birthdays|Kanawana's Two Birthdays]]
+- [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]
+- [[traditions/environmental-history|Nature and the Environment at Kanawana]]
+- [[site/kanawana-land|How Kanawana Got Its Land]]
+- [[meta/sources-index|Where the History Comes From]]
+
+## Sources
+
+[^1]: YMCA of Montreal, annual report, 1884. <!-- f_5937 -->
+[^2]: T. Duncan Patton, "Brief Autobiographical Sketch of Association Career," August 1919. <!-- f_2291 src_ia_autobiographical_sketch_1919 -->
+[^3]: YMCA of Montreal, annual report, 1894-95. The municipality of Saint-Adolphe-d'Howard dates the first camp to 1893. <!-- src_ia_sgw_annual_report_1894_1895 -->
+[^4]: *The Gazette* (Montreal), 7 July 1897. <!-- f_6305 src_gazette_1897 -->
+[^5]: Grace McMorris, *An Experience That Lasts a Lifetime*, MA thesis, Concordia University, 2023. The association's report for the year ending in the spring of 1898 says that it had bought two of the islands it was leasing. It bought another at auction in 1901. <!-- f_0663 src_mcmorris_thesis src_ymf_sgw_ymca_annual_report_1897_1898 -->
+[^6]: YMCA of Montreal, annual report for the year ending 30 April 1910. <!-- src_ia_sgw_annual_report_1910 -->
+[^7]: Post Office Department, annual report for the year ended 31 March 1911; *The Canadian Almanac and Directory*, 1956 and 1957. <!-- f_6265 f_5345 src_po_dept_annual_report_1911 src_canadian_almanac_1917_1918 -->
+[^8]: *Kanawana... A Place to Grow*, YMCA of Montreal, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->
+[^9]: Kamp Kanawana reunion banquet menu, 26 November 1913, camp archive. <!-- f_1577 src_kanawana_physical_archive_scans_2026 -->
+[^10]: *The Gazette*, 11 July 1918. <!-- f_0439 src_newspapers_gazette_1918 -->
+[^11]: "Kamp Kanawana History," 1951. At camp the hall is often said to date from 1911. <!-- f_2120 src_ia_kanawana_history_1951 -->
+[^12]: YMCA of Montreal, annual report for the year ending 30 April 1920. <!-- f_5883 src_ymf_sgw_ymca_annual_report_1920 -->
+[^13]: Kamp Kanawana brochure, 1922; McMorris, 2023, citing the camp's season report. *The Green Triangle* in 1932 thought the ring was older, from about 1917 to 1920. <!-- f_0304 src_brochure_1922 src_mcmorris_thesis -->
+[^14]: YMCA of Montreal, annual report for the year ending 31 March 1927; "Come to Kanawana," 1928. <!-- src_ymf_sgw_ymca_annual_report_1927 src_ymf_1928_come_to_kanawana_brochure -->
+[^15]: McMorris, 2023, citing the season report for 1927. <!-- f_0233 src_mcmorris_thesis -->
+[^16]: *The Green Triangle*, 13 August 1932. <!-- f_2117 src_ymf_the_green_triangle_1932_08_13 -->
+[^17]: *The Green Triangle*, vol. 1, no. 1, 23 July 1932. <!-- src_ymf_the_green_triangle_1932_07_23 -->
+[^18]: *The Green Triangle*, 6 August 1932. The ceremony was on 2 August. <!-- src_ymf_the_green_triangle_1932_08_06 -->
+[^19]: "A History of Kamp Kanawana," 1935. <!-- f_5631 src_history_1935 -->
+[^20]: CFCF broadcast script, 10 June 1939; "In Memoriam: J. G. 'Greig' Macdiarmid," *Canadian Camping*, December 1962. <!-- src_ia_cfcf_1939 src_ia_canadian_camping_1962_12 -->
+[^21]: YMCA of Montreal, annual report for the year ending 31 March 1941. <!-- src_ia_ymca_montreal_annual_reports_collection -->
+[^22]: CFCF broadcast script, 26 June 1941. <!-- src_cfcf_1941 -->
+[^23]: "Kamp Kanawana History," 1951. <!-- src_ia_kanawana_history_1951 -->
+[^24]: *Kanawana... A Place to Grow*, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->
+[^25]: YMCA *Year Book*, 1957 and 1958. Shantz joined the Montreal staff in September 1954, so the summer of 1955 is presumed. <!-- src_umedia_ymca_yearbook_series -->
+[^26]: YMCA *Year Book*, 1959 to 1968. <!-- f_5266 src_umedia_ymca_yearbook_series -->
+[^27]: "Report of Older Boys Camp, Summer 1959." <!-- src_ymf_1959_report_of_older_boys_camps_summer -->
+[^28]: McMorris, 2023. <!-- src_mcmorris_thesis -->
+[^29]: YMCA of Montreal, news release of 28 July 1967, and annual report. McMorris, 2023, following the director's letter to parents, says six boys. <!-- f_5102 src_mcmorris_thesis src_ymf_news_release_1967_07_28_202412 -->
+[^30]: *Kanawana... A Place to Grow*, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->
+[^31]: Kamp Kanawana annual report, 1969. <!-- src_ia_kanawana_report_1969 -->
+[^32]: Kamp Kanawana annual report, 1970, and director's report, 1971. <!-- src_ia_kanawana_report_1970 src_ia_kanawana_report_1971 -->
+[^33]: "Strange games in the Quebec bush," *The McGill Daily*, 27 October 1972. <!-- src_mcgill_daily_1972_10_27 -->
+[^34]: Plaque in the Kanawana dining hall, 1972. <!-- f_1564 src_flickr_kanawana_plaque_album -->
+[^35]: The alumni newsletter *The Lookout* recalled in 1993 that Tom Potts was director for "part of 72." <!-- src_ia_the_lookout_1993 -->
+[^36]: Kamp Kanawana director's report, 1973. <!-- src_ia_kanawana_report_1973 -->
+[^37]: Kamp Kanawana directors' reports, 1974 and 1975. <!-- src_ia_kanawana_report_1974 src_ia_kanawana_report_1975 -->
+[^38]: *Kamp Kanawana Director's Report 1976*. <!-- f_2036 src_ia_kanawana_directors_report_1976 -->
+[^39]: Kamp Kanawana director's report, 1979. <!-- src_ia_kanawana_report_1979 -->
+[^40]: *Kanawana... A Place to Grow*, 1988, says 1979. The order's own charter says 1980. <!-- src_ia_kanawana_place_to_grow_1988 src_photo_knights_charter_challenges -->
+[^41]: YMCA of Montreal, annual reports. The exact dates of Goddard's time as director are not known. <!-- src_ia_ymca_montreal_annual_reports_collection -->
+[^42]: *Canadian Camping*, vol. 35, no. 2, Summer 1983. <!-- src_ia_canadian_camping_collection -->
+[^43]: YMCA of Montreal, annual reports, 1986 to 1989. The staff list for 1986 has both names, and Matt Aronson remembers Netherwood starting in 1985. <!-- src_ia_ymca_montreal_annual_reports_collection src_oral_aronson -->
+[^44]: Jay Netherwood, "L'Étranger" / "The Stranger," *Canadian Camping*, Winter 1988. <!-- src_ia_canadian_camping_collection -->
+[^45]: YMCA of Montreal, annual report, 1995. <!-- src_ymf_sgw_ymca_annual_report_1995 -->
+[^46]: YMCA of Montreal, annual report, 1994. <!-- src_ia_ymca_annual_1994 -->
+[^47]: YMCA of Montreal, annual report, 1995; recollections of Matt Aronson. <!-- f_5717 src_ymf_sgw_ymca_annual_report_1995 src_oral_aronson -->
+[^48]: Camp YMCA Kanawana website, December 2005; recollections of Matt Aronson. <!-- src_oral_aronson -->
+[^49]: YMCA of Montreal, annual report, 2006. The idea dates from the fall of 2005. <!-- src_ymf_sgw_ymca_annual_report_2006 -->
+[^50]: Pip Award board, Camp Kanawana. <!-- f_5830 src_photo_pip_award_plaque_2026 -->
+[^51]: YMCA of Montreal, annual report, 2009. <!-- src_ymf_sgw_ymca_annual_report_2009 -->
+[^52]: YMCA Quebec, announcement of 11 August 2014. <!-- src_ymca_quebec_newsroom_2014 -->
+[^53]: YMCAs of Québec, community and impact reports. <!-- src_ia_ymca_montreal_fonds_collection -->
+[^54]: YMCAs of Québec, impact report, 2022, and summer camp pages. <!-- src_ia_ymca_montreal_fonds_collection src_ymca_website -->
+[^55]: Recollections of Matt Aronson. <!-- src_oral_aronson -->
+[^56]: YMCAs of Québec, impact report, 2024. <!-- f_5586 src_ymf_ymca_impact_report_2024 -->
+[^57]: YMCAs of Québec, Camp YMCA Kanawana team page. <!-- src_ymca_kanawana_team_2025 -->
+[^58]: YMCAs of Québec, impact report, 2025. It does not say whether the figure includes the day camp. <!-- src_ymf_ymca_rapport_impact_2025 -->

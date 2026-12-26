@@ -153,3 +153,10 @@ In 2019, Concordia's Faculty of Fine Arts signed a partnership agreement with th
 11. "In Memoriam: Ross Seaman 1921-1987," *Concordia University Magazine* Vol. 11 No. 1 (January 1988), p. 28 [src_concordia_magazine_1988_01]. Concordia's own obituary of A. Ross Seaman, transcribed complete in `sources/cache/concordia-publications/2026-09-07-concordia-university-magazine-1988-seaman-obituary.txt`. Found 2026-09-07 by the whole-corpus sweep of the Internet Archive collection `rma-concordia-publications` under p_479. See [f_5380], [f_5385], [f_5386].
 12. Sir George Williams College, *The Annual Yearbook 1943* [src_sgw_yearbook_1943]; *The Annual Yearbook 1942* [src_sgw_yearbook_1942]; *Faculty of Arts, Science and Commerce Announcement 1941-1942* [src_sgw_calendar_1941_42]. Transcribed in the relevant part at `sources/cache/sgw-publications/2026-09-07-sgw-calendar-and-yearbooks-1941-1943.txt`. Found 2026-09-07 by the accounted sweep of `rma-concordia-publications` under p_479. See [f_5396], [f_5399], [f_5400], [f_5403].
 13. *The Postgrad* (Sir George Williams University alumni magazine), Vol. 13 No. 3, Thanksgiving Issue, October 1957 [src_sgw_postgrad_1957_10]. Class notes. Transcribed at `sources/cache/sgw-publications/2026-09-07-postgrad-alumni-notes-1955-1966.txt`. See [f_5443].
+
+## Review, 2026-12-25
+
+- Checked against the cached calendar and yearbook transcripts, the 1943 annual report, the Postgrad, the Georgian and Seaman's obituary. The quotations hold.
+- Dimock studied the counsellors in the summer of 1960. The reports came out in 1961. The article said 1960 and 1961.
+- "Seaman had already" introduced camping courses: the obituary says only during the YMCA career, so "already" was cut.
+- Not cached, not checked: Concordia's own history page (1926, 1948, 1974), the seminar of April 1970, the 2019 and 2024 camps (KB fact only).

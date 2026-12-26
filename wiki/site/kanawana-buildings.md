@@ -24,7 +24,7 @@ By the summer of 1922 the camp had a hospital, a dining pavilion and a second pa
 
 ## Cabins for the youngest
 
-Until 1936 everyone slept in tents. That year the smallest boys, those under twelve, got cabins, with bunks for seven boys and a counsellor and screens on the windows. They cost $1,250.[^6]
+Until 1936 the campers all slept in tents. That year the smallest boys, those under twelve, got cabins, with bunks for seven boys and a counsellor and screens on the windows. They cost $1,250.[^6]
 
 The big building season was in the middle of the war. In the fall of 1942 the camp board got permission from the government's construction controller to put up seven open-sided cabins for the Juniors and fourteen tent platforms for the older boys. Ross Wiggs supervised the design, and E. C. Page was the contractor.[^7]
 
@@ -35,7 +35,7 @@ The older sections kept their canvas, and still do. In 1959 the sections took th
 
 ## Pipes, power and wash day
 
-In 1923 the drinking water came from "two mountain spring wells," and food was kept cold in an icehouse that was "kept well filled."[^9] A water system and latrines came in 1938, and showers in 1939.[^10]
+About 1924 the drinking water came from "two mountain spring wells," and food was kept cold in an icehouse that was "kept well filled."[^9] A water system and latrines came in 1938, and showers in 1939.[^10]
 
 [[people/roy-locke|Roy Locke]] took over as Camp Chief in 1947, and by 1951 the camp had electricity, a new main wharf, chlorinated water and electric refrigerators.
 
@@ -58,7 +58,7 @@ The fifties were busy. The camp got an administration building in 1954 and a foo
 
 ## The hospital
 
-A doctor has been part of the camp since at least 1919.[^18] The hospital of 1922 promised "comfortable quarters should any boy become ill," and an old photograph shows the line for the nurse.[^19]
+A doctor has been part of the camp since at least 1919.[^18] The brochure of 1922 said that the new hospital "assures comfortable quarters for any slight cases of illness," and an old photograph shows the line for the nurse.[^19]
 
 ![The line at the infirmary](../../assets/images/historical/concordia-1940-1960-triage.jpg)
 *Outside the infirmary, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
@@ -107,19 +107,19 @@ There was one loss. Early in the morning of May 16, 2023, the superintendent's h
 - [[site/places-and-locations|Places and Names at Kanawana]]
 - [[site/kanawana-land|How Kanawana Got Its Land]]
 - [[people/julien-tasse|Julien Tassé]]
-- [[history/modern-era|The Modern Era]]
+- [[history/modern-era|The Modern Era (1995-Present)]]
 
 ## Sources
 
 [^1]: "Kamp Kanawana History," read at a staff training course, 6 June 1951. <!-- src_ia_kanawana_history_1951 -->
-[^2]: Kamp Kanawana brochure, 1923. <!-- src_brochure_1923 -->
+[^2]: Kamp Kanawana brochures, 1922 and about 1924. <!-- src_brochure_1922 src_brochure_1923 -->
 [^3]: Canadian Centre for Architecture, Ross & Macdonald fonds, fourteen drawings, 1913-1921. <!-- f_1530 src_cca_ross_macdonald_kanawana -->
-[^4]: Kamp Kanawana brochures, 1922 and 1923. <!-- src_brochure_1922 src_brochure_1923 -->
+[^4]: Kamp Kanawana brochures, 1922 and about 1924. <!-- src_brochure_1922 src_brochure_1923 -->
 [^5]: "Kamp Kanawana History," 1951. A list made in 1988 dates the Lodge to the 1880s, which would make it older than the camp. <!-- f_2120 src_ia_kanawana_history_1951 src_ia_kanawana_place_to_grow_1988 -->
 [^6]: Script of a broadcast about the camp on radio station CFCF, 1936; YMCA of Montreal, annual report for the year ending 31 March 1937. The broadcast calls the boys Juveniles, the report calls them Juniors, and the 1951 history calls them Bantams. <!-- f_5605 f_5647 src_ymf_1936_kamp_kanawana_broadcast_station_cfcf src_cache_sgw_ymca_annual_report_1937 -->
 [^7]: "Kamp Kanawana History," 1951. <!-- f_2120 src_ia_kanawana_history_1951 -->
 [^8]: Grace McMorris, *An Experience That Lasts a Lifetime*, MA thesis, Concordia University, 2023; YMCA of Quebec, ymcaquebec.org. <!-- f_0216 src_mcmorris_thesis src_ymca_website -->
-[^9]: Kamp Kanawana brochure, 1923. <!-- src_brochure_1923 -->
+[^9]: Kamp Kanawana brochure, filed under 1923 but almost certainly printed for 1924. <!-- src_brochure_1923 -->
 [^10]: "Kamp Kanawana History," 1951, also for the improvements under Roy Locke. <!-- f_2120 src_ia_kanawana_history_1951 -->
 [^11]: YMCA of Montreal, annual report for the year ending 31 March 1933. <!-- src_ymf_sgw_ymca_annual_report_1933 -->
 [^12]: YMCA of Montreal, annual report, 1951. The 1951 history says that "a new boat house to replace the lower pavilion" was planned for that September. The Long House appears to be the result. <!-- f_5624 src_ymf_sgw_ymca_annual_report_1951 src_ia_kanawana_history_1951 -->

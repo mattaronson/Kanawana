@@ -557,3 +557,7 @@ The Color War tradition (known at Kanawana as the L&V Games) typically includes 
 ##### Revision History
 
 - **2026-07-09** — Corrected an internal inconsistency: this article previously stated no section cheer had been recorded in any written source. The handwritten "Medley '81" cheer sheet (see Images) in fact records a Voyageurs sound-off chant and a girls'-section cheer verbatim (f_1566) — one section cheer is documented, not zero.
+
+## Review, 2026-12-25
+
+Checked against *The Gas Bag*, *The Green Triangle*, McMorris, *The Lookout* (1993) and the reports of 1977 and 1979. Corrected: Kerr does not say the song was written for a banquet. The "camp fire" quotation was not on the cached YMCA page; it comes from the sponsored Postmedia article of 4 March 2026, whose wording is now used. Kerr's pre-camp visit is no longer dated 1992, because "last summer" in the source is ambiguous. Not cached: the "Live a Lot" video and the oral history.

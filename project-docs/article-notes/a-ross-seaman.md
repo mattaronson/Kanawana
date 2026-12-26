@@ -435,3 +435,8 @@ The citations connected with Kanawana follow. They were written in praise of the
 26. "Seaman Awards for Community Leadership," photo caption, *Concordia's Thursday Report*, 23 May 2002 [src_concordia_thursday_report_2002_05_23].
 27. *The Chestnut* ("the pathfinder — Summer Summary"), Kamp Kanawana Pathfinder section publication, 1965 [src_ymf_1965_the_chestnut]. YMCA of Montreal fonds, digitized by Concordia University.
 28. *The Green Triangle*, Issue 2, 21 July 1940, and Vol. 47 No. 4, 29 July 1940 [src_ymf_the_green_triangle_1940_07_21, src_ymf_the_green_triangle_1940_07_29].
+
+## Review, 2026-12-25
+
+- He left for Cornwall in the fall of 1970 [f_6256], in place of 'a spell in the early 1970s'.
+- The children's names were removed as private family detail.

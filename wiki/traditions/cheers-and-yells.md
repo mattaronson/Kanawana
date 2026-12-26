@@ -26,13 +26,13 @@ The paper gave a tip on how to do it. The first line was to be "sung slowly," an
 
 ## On the road
 
-In August 1932 a party of hikers was on the way home from Morin Heights. "While passing farmhouses and D'Arcy McGee Camp," says *The Green Triangle*, "the hikers united in the Kanawana Yell."[^4] It worked, too. "We were greeted by several fair ladies," the writer noted.
+In August 1932 a party of hikers was riding home by car after a hike to Morin Heights. "While passing farmhouses and D'Arcy McGee Camp," says *The Green Triangle*, "the hikers united in the Kanawana Yell."[^4] It worked, too. "We were greeted by several fair ladies," the writer noted.
 
 ## The day of the bull's horn
 
 One rainy day in the summer of 1939 the Chief told every table in the dining hall to make up a yell and deliver it at supper. Nurse Rayner, Dr. Robb and Bill Green were the judges. "After a good deal of hulla-lu-hullo" the doctor called it a tie between Senior Table No. 1 and the staff.[^5]
 
-There had to be a shout-off. The staff won it, and the Seniors yelled that they had been cheated. The prize was a large hollow bull's horn filled with stale chocolates, "which were hesitatingly consumed by the staff." The paper promised to print the winning yells "if the demand is sufficient." It never did.
+There had to be a shout-off. The staff won it, and the Seniors yelled that they had been cheated. The prize was a large hollow bull's horn filled with stale chocolates, "which were hesitatingly consumed by the staff." The paper promised to print the winning yells "if the demand is sufficient."
 
 ## The Marching Song
 
@@ -84,16 +84,16 @@ In 1965 the Pathfinders, then a section of older boys who went on canoe trips, m
 > We're at Kamp to have a bash.
 > YEA, PATHFINDERS!
 
-Their newsletter explained that it "required maximum participation and group effort in order for it to sound really good in the dining hall." When someone shouted "Pathfinders, ARE YOU READY?" the answer was always "WE ARE."
+Their newsletter explained that it "required maximum participation and group effort in order for it to sound really good in the dining hall." It hoped that whenever someone shouted "Pathfinders, ARE YOU READY?" the answer would always be "WE ARE."
 
 It lasted. By 1970 the camp took girls as well, and the report for that summer describes two sections that lived apart but "seemed to act and react as one section most of the time." The proof it gave was the "Pathfinder yell in the dining hall."[^11]
 
 ## Medley '81
 
 ![A page of "Medley '81"](../../assets/images/art/song-medley-1981.jpg)
-*"Medley '81," in the handwriting of someone who was there. Copyright All rights reserved by Kanawana.*
+*"Medley '81," a handwritten sheet of songs and cheers. Copyright All rights reserved by Kanawana.*
 
-By 1981 there were girls in the dining hall as well, and they did not hold back. A handwritten sheet called "Medley '81" runs a whole string of cheers together. It opens with the shushing and "Kamp Kanawana are you ready?", goes into "We are the guys from Kanawana," and then hands over to the Junior Girls:[^12]
+By 1981 the girls had cheers of their own. A handwritten sheet called "Medley '81" runs a whole string of cheers together. It opens with the shushing and "Kamp Kanawana are you ready?", goes into "We are the guys from Kanawana," and then hands over to the Junior Girls:[^12]
 
 > I said 1-2-3-4-5
 > I said Junior Girls don't take no Jive
@@ -103,7 +103,7 @@ After that come "Alabibo-Alabybo, Alabibo-bybo-boom," a bit of [[traditions/camp
 
 ## Team yells
 
-[[traditions/lv-games|The L&V Games]] have always been noisy. The rules for 1958 set aside the Saturday night before the contests for each team to go off and "learn yells."[^13] A visitor who heard the Voyageurs win in 1993 compared it to a soccer stadium.
+[[traditions/lv-games|The L&V Games]], between the Lumbermen and the Voyageurs, had yells too. The rules for 1958 set aside the Saturday night before the contests for each team to go off and "learn yells."[^13] Itche Kerr, a guest at the closing banquet of 1993, heard the Voyageurs win and called it "a blast of human energy that would rival the roar of any soccer stadium crowd."
 
 ## Related Articles
 

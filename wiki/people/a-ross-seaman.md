@@ -40,15 +40,15 @@ Seaman spent his spare time on other people's camps too. He was secretary of the
 
 Canada's centennial year must have been a tiring one. In 1967 he was running Kanawana, presiding over the Quebec association and sitting as Quebec's vice-president on the national board, all at once. That August he also wrote to parents about [[history/centennial-1967|the Centenary Journey]], and in November he went to Moncton to teach the Atlantic provinces' first seminar for camp directors.[^14]
 
-He was still at it ten years later, among the past presidents at the Quebec association's fortieth anniversary conference in March 1977. With him was Norrey Owens, who had endowed [[traditions/order-of-owens|the Order of Owens]] at Kanawana the summer before.[^15]
+He was still at it ten years later, among the past presidents at the Quebec association's fortieth anniversary conference in March 1977. With him was [[people/norrey-owens|Norrey Owens]], who had presented the first [[traditions/order-of-owens|Order of Owens]] at Kanawana the summer before.[^15]
 
 ## The teacher
 
-He had been teaching part-time at Sir George Williams since 1963, in the new Applied Social Science department founded by another Kanawana man, [[people/hedley-dimock|Hedley Dimock]]. His specialty was working with groups of young people.[^16] After a spell in the early 1970s as Executive Director of the YM-YWCA in Cornwall, Ontario,[^17] he went to Dawson College in 1974. There he started the Community Recreation and Leadership Training program, and he led it for ten years.[^18]
+He had been teaching part-time at Sir George Williams since 1963, in the new Applied Social Science department founded by another Kanawana man, [[people/hedley-dimock|Hedley Dimock]]. His specialty was working with groups of young people.[^16] In the fall of 1970, after 25 years with the Montreal YMCA, he left to run the Y in Cornwall, Ontario,[^17] and in 1974 he went to Dawson College. There he started the Community Recreation and Leadership Training program, and he led it for ten years.[^18]
 
 When he retired from Dawson he went straight back to work at Concordia, in Leisure Studies. He and his wife, Margaret Bradley, also helped to build up Elderhostel, a learning program for older people, and were its hosts on the Loyola campus for three summers.[^19]
 
-Margaret Seaman was a camp director herself. She ran the girls' camp at Perrot in 1952, Camp Chapleau for the Old Brewery Mission, and the Junior League's camp, which later became [[connections/related-camps/camp-lighthall|Camp Lighthall]]. The Seamans had three children, Derek, Suzanne and Dawn, and their home community was Vankleek Hill, Ontario.[^20]
+Margaret Seaman was a camp director herself. She ran the girls' camp at Perrot in 1950 and 1952, Camp Chapleau for the Old Brewery Mission, and the Junior League's camp, which later became [[connections/related-camps/camp-lighthall|Camp Lighthall]]. The Seamans' home community was Vankleek Hill, Ontario.[^20]
 
 ## "Pass it on"
 
@@ -57,10 +57,10 @@ Ross Seaman died on 23 October 1987, at 66. Concordia's magazine called him a "c
 ## Related Articles
 
 - [[people/ross-seaman-fund|The A. Ross Seaman Fund and Cup]]
-- [[people/directors-index|Directors and Staff of Camp Kanawana]]
-- [[traditions/canoe-trips|Canoe Tripping at Kanawana]]
-- [[people/hedley-dimock|Hedley Dimock and the Science of Camping]]
-- [[people/murray-shantz|Murray Shantz]]
+- [[people/directors-index|Who Ran Kanawana]]
+- [[traditions/canoe-trips|Canoe Trips at Kanawana]]
+- [[people/hedley-dimock|Hedley Dimock and the Kanawana Counsellors]]
+- [[people/murray-shantz|Murray B. Shantz]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 
 ## Sources
@@ -73,7 +73,7 @@ Ross Seaman died on 23 October 1987, at 66. Concordia's magazine called him a "c
 [^6]: *Canadian Camping*, April 1951 and June 1967; Camp Perrot annual report, 1952; "A Fresh Look at Camp Perrot," 1959. <!-- src_ia_camp_perrot_collection src_camp_perrot_1959_fresh_look -->
 [^7]: Some accounts end his directorship in 1967, but the YMCA's own lists carry him through 1968. Grace McMorris, *An Experience That Lasts a Lifetime*, MA thesis, Concordia University, 2023; *YMCA Year Book*, 1959 to 1968. <!-- f_2081 f_5266 src_mcmorris_thesis -->
 [^8]: *Canadian Camping*, June 1967; La Vérendrye records, 1958-1982, YMCA of Montreal fonds, Concordia University Archives, P0145/12K. <!-- src_ia_canadian_camping_1967_06 -->
-[^9]: YMCA of Montreal, annual report, 1966-67. There were 488 campers aged 7 to 17 that season.
+[^9]: YMCA of Montreal, annual report, 1966-67. There were 488 campers aged 7 to 17 that season. <!-- f_1775 -->
 [^10]: *The Chestnut*, Pathfinder section, Kamp Kanawana, 1965. <!-- src_ymf_1965_the_chestnut -->
 [^11]: Laurel C. Leduc, "Seaman Awards Given for Community Involvement," *Concordia's Thursday Report*, 12 April 2001. The report does not name the camp. <!-- src_concordia_thursday_report_2001_04_12 -->
 [^12]: Montreal YMCA news release, 28 November 1969. <!-- f_5104 src_ymf_news_release_1969_11_28 -->
@@ -81,8 +81,8 @@ Ross Seaman died on 23 October 1987, at 66. Concordia's magazine called him a "c
 [^14]: *Canadian Camping*, December 1966 to Winter 1968. In the winter of 1973 he also led a session on funding at a national workshop. <!-- f_3288 f_3226 f_3287 -->
 [^15]: "News and Views from Across Canada," *Canadian Camping* Vol. 29 No. 2, March 1977, p. 1. <!-- src_ia_canadian_camping_collection -->
 [^16]: Concordia University, A. Ross Seaman Memorial Leadership Development Fund; "In Memoriam: Ross Seaman 1921-1987," January 1988. <!-- f_5373 -->
-[^17]: *Directory of Canadian Welfare Services*, 1974. <!-- f_4962 src_directory_canadian_welfare_services_1974 -->
-[^18]: Dawson College, A. Ross Seaman Memorial Scholarship.
+[^17]: Montreal YMCA news release, 25 September 1970; *Directory of Canadian Welfare Services*, 1974. <!-- f_6256 f_4962 src_ymf_news_release_1970_09_25 src_directory_canadian_welfare_services_1974 -->
+[^18]: Dawson College, A. Ross Seaman Memorial Scholarship. <!-- f_0632 src_dawson_seaman_scholarship -->
 [^19]: "In Memoriam: Ross Seaman 1921-1987," *Concordia University Magazine*, January 1988, p. 28. <!-- src_concordia_magazine_1988_01 -->
 [^20]: *Canadian Camping*, June 1967, p. 125; Camp Perrot annual report, 1952. <!-- src_ia_canadian_camping_1967_06 -->
 [^21]: *Concordia's Thursday Report*, 15 November 1990. <!-- src_concordia_thursday_report_1990_11_15 -->

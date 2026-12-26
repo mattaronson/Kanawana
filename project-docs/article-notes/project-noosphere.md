@@ -110,3 +110,8 @@ The camp is the venue and not the author, and this article does not pretend othe
 2. *Montreal-matin*, 24 August 1971 [src_banq_montreal_matin_1971_08_24]. BAnQ numérique: https://numerique.banq.qc.ca/patrimoine/details/52327/4512657
 3. Zinner, Gabor. "Noosphere — an experiment in simulation." MA thesis, McGill University, Department of Political Science, 1973 [src_mcgill_escholarship_zinner]. https://mcgill.scholaris.ca/items/070685e4-ddbd-4a34-9110-8420d80720aa — read in full 2026-07-08 after its host platform migrated to mcgill.scholaris.ca, having previously been access-gated. **The best witness on every number, and it never names the camp.**
 4. "Project: Gabor Zinner, interviewed by Phyllis Piatt" / "Strange games in the Quebec bush," *The McGill Daily* (The Review), Vol. 62 No. 28, 27 October 1972, pp. 2-3 [src_mcgill_daily_1972_10_27]. Transcribed at length in `sources/cache/mcgill/2026-09-07-zinner-noosphere-interview-1972.txt`. Found by the whole-corpus sweep of 9,890 McGill student publication items under p_479. See [f_5422]–[f_5425].
+
+## Review, 2026-12-25
+
+- Removed 'voted to bring it back'. The vote was the rich village's, to abolish money. The coup of 27 August restored the market [f_1784]. The interview says that players 'advocated' a return to capitalism. f_5425 says 'voted capitalism back in', which is the KB's own gloss.
+- 'Teenagers' became 'young people': they were 15 to 20.

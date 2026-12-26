@@ -11,7 +11,7 @@ This was on top of the everyday singing around the fire. [[traditions/camp-songs
 
 ## Poor Sunny
 
-The cook in 1923 was Sunny Hardy, and the boys of that summer made sure nobody forgot it. *The Gas Bag* printed "Sunny, How Long," a string of jokes at everyone's expense with a hungry chorus:[^2]
+The cook in 1923 was known as Sunny, and the boys of that summer made sure nobody forgot it. *The Gas Bag* printed "Sunny, How Long," a string of jokes at everyone's expense with a hungry chorus:[^2]
 
 > "Oh, Sunny, How long, how long must I wait
 > Can't I have it now, or must I hesitate."
@@ -45,13 +45,13 @@ Then Frank Patterson sat down at the piano and played Rachmaninoff's Prelude in 
 
 ## On the air
 
-Between 1936 and 1941 the camp made broadcasts on station CFCF in Montreal.[^8] The best of its broadcasts, though, came in the autumn, on another station. On 10 November 1938 the boys of Kanawana had an evening on CBM, in a program called "The Voice of Youth," and they sang as if they were back at camp.[^9]
+Between 1936 and 1941 the camp made broadcasts on station CFCF in Montreal.[^8] The most musical of its broadcasts, though, came in the autumn, on another station. On 10 November 1938 the boys of Kanawana had an evening on CBM, in a program called "The Voice of Youth," and they sang as if they were back at camp.[^9]
 
 They started with the "Kanawana Marching Song" and "Hi-Ho, Hi-Ho," from the *Snow White* film of the year before. Frank Sharpe, the announcer, said that it was like old times:
 
 > "...your singing recalls those zippy camp sing-songs in the dining hall, at Farewell Rock, around the fire-rafts on the lake, and - of course - at our Saturday Night Shows."
 
-Sharpe reminded John Pearson, their song leader, of "waving his arms at us when leading the sing-songs." Twelve-year-old Sandy Spence, who had once sung on a Sunday for "over 250 campers and visitors," gave them "My Old Kentucky Home." There was a chorus of "The World Is Waiting for the Sunrise" as well.
+John Pearson, their song leader, was remembered for "waving his arms at us when leading the sing-songs." Twelve-year-old Sandy Spence, who had once sung on a Sunday for "over 250 campers and visitors," gave them "My Old Kentucky Home." There was a chorus of "The World Is Waiting for the Sunrise" as well.
 
 Near the end Dick Abraham got out a guitar for what the script calls a "Kanawana song specialty," the story of Johnny Verbec and his sausage machine. "Grind out the sausage song, Dick," said Sharpe. It was an old comic song that many camps would have claimed. And then, as at the end of any night at camp, they sang "Taps."
 
@@ -62,8 +62,8 @@ The program had a skit and a story too. [[documents/kanawana-on-the-radio|Kanawa
 - [[traditions/camp-songs-cheers|Camp Songs]]
 - [[traditions/cheers-and-yells|Cheers and Yells]]
 - [[documents/otoreke-songbook|The Otoreke Songbook]]
-- [[history/interwar-era|Kanawana Between the Wars]]
-- [[people/notable-alumni/harold-potter|Harold Potter]]
+- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
+- [[people/notable-alumni/harold-potter|Harold H. Potter]]
 - [[documents/green-triangle|The Green Triangle]]
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
 
@@ -73,8 +73,8 @@ The program had a skit and a story too. [[documents/kanawana-on-the-radio|Kanawa
 [^2]: *The Gas Bag*, reunion number, 1923. <!-- src_gas_bag_1923 -->
 [^3]: *The Green Triangle*, 6 and 20 August 1932. The words of the hymn were not printed. <!-- src_ymf_the_green_triangle_1932_08_06 src_ymf_the_green_triangle_1932_08_20 -->
 [^4]: *The Green Triangle*, 29 July 1938. <!-- src_green_triangle_1938 -->
-[^5]: *The Green Triangle*, 17 August 1935; "History of Kamp Kanawana, 1935." <!-- src_history_1935 -->
+[^5]: *The Green Triangle*, 17 August 1935; "History of Kamp Kanawana, 1935." <!-- f_5594 src_ymf_the_green_triangle_1935_08_17 src_history_1935 -->
 [^6]: Script of a Kamp Kanawana broadcast on station CFCF, 1936. <!-- src_ia_ymca_montreal_fonds_collection -->
 [^7]: *The Green Triangle*, 1 July 1939. <!-- src_ymf_the_green_triangle_1939_07_01 -->
-[^8]: Concordia University Archives, P0145/12B04, radio broadcast scripts, 1936-1941. The one for 26 June 1941 announces the camp's 48th season. <!-- src_concordia_atom_12B04 src_cfcf_1941 -->
-[^9]: "The Voice of Youth," script, CBM, 10 November 1938. Dick Abraham's name is spelled "Abrahm" in the script. <!-- src_ia_ymca_montreal_fonds_collection -->
+[^8]: Concordia University Archives, P0145/12B04, radio broadcast scripts, 1936-1941. <!-- src_concordia_atom_12B04 src_cfcf_1941 -->
+[^9]: "The Voice of Youth," script, CBM, 10 November 1938. Dick Abraham's name is spelled "Abrahm" in the script. <!-- f_2112 src_ymf_1938_11_10_the_voice_of_youth -->

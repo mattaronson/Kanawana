@@ -42,7 +42,7 @@ For the next two summers the campers' own days ran on the same lines. The idea w
 
 ## Did it work?
 
-Somebody thought to check. In the summer of 1960 [[people/hedley-dimock|Hedley G. Dimock]], who trained staff for the Montreal Y, began a study of Kanawana's counsellors. It was paid for with a $1,200 grant from the Zeller Family Foundation.[^9] The next year's report said that "the change of attitudes and temperament in selected camp counsellors has been successfully measured." It did not say what the change was.
+Somebody thought to check. In the summer of 1960 [[people/hedley-dimock|Hedley G. Dimock]], who trained staff for the Montreal Y, began a study of Kanawana's counsellors. It was paid for with a $1,200 grant from the Zeller Family Foundation.[^9] The YMCA's report for that year said that "the change of attitudes and temperament in selected camp counsellors has been successfully measured." It did not say what the change was, and the next year's report only repeated the sentence.
 
 ## Still seven
 
@@ -50,11 +50,11 @@ The language of the 1950s faded. The number did not. When the YMCA announced Kan
 
 ## Related Articles
 
-- [[traditions/programs-activities|Programs and Activities]]
-- [[people/hedley-dimock|Hedley Dimock]]
-- [[traditions/cit-lit-program|The CIT and LIT Program]]
+- [[traditions/programs-activities|Programs and Activities at Kanawana]]
+- [[people/hedley-dimock|Hedley Dimock and the Kanawana Counsellors]]
+- [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
-- [[history/postwar-gap|Kanawana After the War]]
+- [[history/postwar-gap|The Postwar Years (1947-1969)]]
 
 ## Sources
 

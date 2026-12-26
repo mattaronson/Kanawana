@@ -264,3 +264,11 @@ E1 REVIEW PASS 2026-09-06 (p_219). Four findings, all fixed in place and all vis
      superseded, so notes 5-10 keep their numbers;
  (4) NO reciprocity: none of the four articles in Related Articles linked back. All four now do.
 Every other claim was checked against its note. Advanced R3-verified -> E1-reviewed. -->
+
+## Review, 2026-12-25
+
+- Anderson's 1969 report lists the old dining hall and the lack of space as problems of the camp, not as what stood in the way of year-round use.
+- "The day camps liked it so much" removed; the 1988 recommendations give no reason.
+- The first name in the 1947 count is misread in the scan ("Hightoon"); taken as eighteen.
+- Not cached: *A Place to Grow* (1988), Médiaterre (2009), the 1996 report, the 2026 rentals page, the Leduc profile. Checked against KB facts where there are any. f_0451 cannot be traced to a page; f_0029 and the 1982 letter support it.
+- "A new year-round site was even begun in 1977" softened: the December 1977 newsletter says that construction had not started (see site/kanawana-land).

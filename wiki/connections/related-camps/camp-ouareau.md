@@ -1,134 +1,100 @@
-# Camp Ouareau and Its Connections to Kanawana
+# Camp Ouareau
 
-*Status: E1-reviewed | Sources: 13*
-*Last Updated: 2026-09-04*
+*Status: draft | Sources: 15*
+*Last Updated: 2026-12-25*
 
 ## Overview
 
-Camp Ouareau is an all-girls summer camp (now serving girls and gender minorities aged 6–16) on Lac Ouareau in Notre-Dame-de-la-Merci, Quebec. Founded in 1922 by Mabel C. Jamieson and Ferna G. Halliday, according to the camp's official history, it is one of the two oldest summer camps exclusively for young girls still in operation in Canada.^1 Its connection to Camp Kanawana is through the YMCA/YWCA Montreal personnel network: Jamieson held a senior role in the YMCA or YWCA of Montreal during the same period Kanawana was establishing its program, and Camp Oolahwan (YWCA, est. 1917) campers visited Kanawana in 1946.
+Camp Ouareau is a girls' camp on Lac Ouareau, in Notre-Dame-de-la-Merci in the Laurentians. Two women from the Montreal YWCA, Mabel Jamieson and Ferna Halliday, opened it in 1922. It is one of the two oldest girls' camps still running in Canada,[^1] and today it welcomes girls and gender minorities aged six to sixteen.
 
-## Founding and Early History
+No visit between Ouareau and Kanawana is on record. The two camps are neighbours of another kind. Ouareau's founders came out of the same Montreal world as [[connections/related-camps/camp-oolahwan|Camp Oolahwan]], the girls' camp that did visit Kanawana, and two of Ouareau's directors wrote especially well about how English and French children can share a camp in Quebec.
 
-In 1921, Jamieson and Halliday acquired land from Mr. Leguerrier on Lac Ouareau. Under Quebec law at the time, the women needed their fathers' permission to purchase property.^2 The camp opened in 1922, with both co-founders serving as directors for the first two seasons (1922–1923). **The 1922 date is independently corroborated by the national association**, whose Central Region report for Spring 1982 lists among "some special anniversaries in the Central Region": "**(Qué) Camp Ouareau — 60 years**", alongside Glen Bernard Camp in Ontario at the same age.^11 A sixtieth anniversary observed in 1982 puts the founding at 1922, which is the camp's own date and not the competing 1920 claim — a second source, in a different decade and a different country's-worth of records, saying the same thing. Jamieson became sole director from 1924, serving until 1934.^1
+## Two women and a lake
 
-The Lodge, built in 1922, is one of the oldest log buildings still in use in Canada.^3 The property encompasses 14.5 hectares on Leguerrier Bay, including a peninsula and two islands, at 2464 Route 125, Notre-Dame-de-la-Merci.^2
+Mabel Jamieson had won the gold medal in philosophy at the University of Toronto, travelled the country as national secretary for women students, and then run the Montreal YWCA as its general secretary.[^2] Ferna Halliday, a Queen's graduate, joined her there to look after the work with girls. Jamieson called her Fen, and remembered her "zest for life."[^3]
 
-## Director Succession
+In 1921 they bought land on the lake from a Mr. Leguerrier. The camp's own history says that Quebec law obliged the two women to get their fathers' permission first.[^1] The log lodge they put up in 1922 still stands, and is one of the oldest log buildings in use in the country. The name of the lake is said to be Algonquin, meaning "far away."[^4]
 
-| Period | Director | Notes |
-|--------|----------|-------|
-| 1922–1923 | Mabel Jamieson & Ferna Halliday | Co-directors |
-| 1924–1934 | Mabel Jamieson | Sole director |
-| 1934–1954 | Dorothy Percival | Purchased site 1937; subsidized campers' schooling |
-| 1954–c.1994 | Joyce Bertram | Owner; introduced mascot "Bymph" |
-| 1994–present | Jacqui Raill | Counsellor since 1975; co-owner with husband Don Raill since 2002 |
+They ran the camp together for two years. Then Halliday left to open a camp of her own, Camp Oconto in Ontario. Jamieson had gone along to look at the site. As soon as the bargain was struck, the old man who owned it turned to her and asked, "Are you saved?" Halliday, Jamieson wrote, was "up to her old tricks." She stepped behind the old man and "stood grinning while I listened, with as solemn a face as possible" to what he had to say.[^3] Halliday ran Oconto until 1949 and was one of the founders of the Ontario Camping Association.
 
-## Founders
+Jamieson stayed at Ouareau until 1934, "beloved by her campers, staff and French-Canadian neighbours." Then she started something new on the same lake, a holiday colony where adults came to read French literature and speak French together. She called it The French Colony in the Laurentians.[^2]
 
-**Mabel C. Jamieson** was described as "secretary general of the YMCA of Montreal" c.1915–1920 in Camp Ouareau sources, though this claim has not been independently verified and may represent a conflation with the YWCA.^4 She was also National Student Secretary of the YWCA of Canada (1915) and a member of the Committee of the Sixteen (Montreal anti-vice committee, 1919).^4
+## Miss Percy
 
-**Ferna G. Halliday** was a Queen's University graduate and Secretary of YWCA Montreal (1918–1921), where she was responsible for girls at Camp Oolahwan.^5 After co-directing Camp Ouareau, she founded Camp Oconto in Tichborne, Ontario (1924), running it until 1949.^5 Halliday was a founding member of the Ontario Camping Association in 1933, alongside Mary Edgar, Taylor Statten, Ethel Statten, A.L. Cochrane, and Mary Hamilton.^5
+Dorothy Percival was a Westmount schoolteacher who had run Camp Oolahwan for the YWCA in the early 1920s. She came to Ouareau as a counsellor, became director when Jamieson left, and bought the camp in 1937. To everyone there she was Miss Percy. When she retired in the middle of the 1950s, a friend wrote of "her amazing patience, kindness and thoughtfulness, and, last but not least, that wonderful smile for everyone."[^5]
 
-## Connection to Kanawana
+Her years nearly saw the end of the camp. In May 1941 a forest fire burned south of the lake, but Ouareau was spared.[^1]
 
-Jamieson's role at the YMCA or YWCA of Montreal placed her within the same organization that operated Camp Kanawana.^4 Camp Oolahwan (YWCA, est. 1917) also sent visitors to Kanawana; in 1946, Kanawana campers were covered in cocoa powder to greet Oolahwan visitors as "Indians."^6 The Camp Oolahwan centennial reunion was held at Camp Ouareau on September 8–10, 2017 (the YWCA's own announcement is weighted over a local blog's differing date; see Revision History and [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]).^7
+## Joyce Bertram and Bymph
 
-Although Camp Ouareau operated in English from its founding, it became bilingual in 1976, and today roughly half of registrations are francophone.^4
+Joyce Bertram took over in 1954. By then she had already written down the stories of Bymph, the camp's own spirit, "half brownie and half nymph." She had them mimeographed in 1951 as *Coals from a Campfire*, seventy-five cents a copy, and dedicated them to "all those happy souls at Camp Ouareau."[^6]
 
-In 2014, Camp Ouareau changed its team names from Iroquois, Algonquin, and Micmac.^8
+She had an eye for a camp's small comedies. The last morning of camp was the time for pranks, and one summer it was suspiciously quiet. Then she came around the corner of the Lodge. There, in a perfect hollow square around the flagpole, stood the footwear of the whole camp: rubber boots for the juniors, penny loafers for the intermediates, thongs for the seniors. Many unwary counsellors were represented too, some of them, Bertram "was amused to note," with two left feet.[^7]
 
-## Madeleine Allen's 1977 Survey of Camp Parents
+French was spoken at Ouareau on Tuesdays, Thursdays and Saturdays, and English on Mondays, Wednesdays and Fridays. "And what about Sunday?" Bertram wrote in 1964. "I knew you would ask that." Her article about it slides from one language to the other in the middle of a sentence, as the girls did:[^8]
 
-In March 1977 Camp Ouareau's director published Part 1 of a survey asking parents why they sent their daughters to camp — the only systematic study of Quebec camp parents in the *Canadian Camping* run, and the closest thing this project has to evidence about what a Quebec camp's clientele actually wanted in the 1970s.^9
+> "It is a humbling thing for a Director to have to admit that la plupart de ses campeurs can do something more mieux than she can."
 
-The method is given in full. A questionnaire went to **150 parents** with the May camp mailing, against a total registration of **195 campers over the two-month season** (the gap accounts for families with more than one child, and for six-week and season campers; "the usual registration period is four weeks"). Returns were **unsigned and uncoded** "to encourage frankness," and **100 of 150 came back — a 66% response**. Parents ranked seven reasons for sending a child to camp: learning to live with others, widening contacts, developing independence, learning another language, family situations, fun in the out-of-doors, and learning skills.
+The girls brought dictionaries, English to French or French to English, "depending on whether elles demeurent à Outremont ou Westmount." At meals there was one more rule, "pas de mains pour parler." No talking with your hands.
 
-The results, by first-choice priority: **living with others 40%**, **fun in the out-of-doors 28%**, and **skills last**. Allen's own explanation for the last of these is a fact about her camp's families rather than about camping: "**Eighty-two per cent of the families have summer cottages available**," and most campers "come from large cities where swimming and sports are available in the schools and youth clubs." Broken down by age, "living with others" mattered about equally to parents of every group, but **fun was named first by 45% of parents of 13-15s against 15% of parents of 6-9s** — which prompted the survey's sharpest passage, a director questioning her own profession's structures:
+## What the parents wanted
 
-> "This leads me to question camps' emphasis on skills and of giving this older age group any automatic, built-in over emphasis of responsibility. **Should we not continue, or go back to, letting them just be themselves, to relax and have fun without the stresses and challenges of responsibility… be it tribal chiefs, test passing, 'super senior' programs, team leadership**, or what have we, unless they themselves, the individual camper, really wants it?"
+Madelene Ferguson Allen, director in the 1970s and 1980s, is the person to read on what a camp like this was for. In 1974 Allen described the day [[connections/institutional-lineage/quebec-camp-accreditation|the inspectors came to Ouareau]]. The next summer Allen collected the campers' own answers for a Sunday evening programme. Camp is, the girls said, "having your rainy day program spoiled by the sun." It is "going in a canoe and teasing your counsellor," "chipmunks playing tag on your roof at 6 a.m.," "getting more than one letter at mail call," and "Bymph."[^9]
 
-That is a Quebec camp director in 1977 asking whether the senior-camper leadership apparatus — the same family of structures as Kanawana's sections, tests and honours — served the campers or the camp.
+In 1977 Allen asked the parents of the camp's 195 girls why they sent them. A hundred of the 150 questionnaires came back. Forty per cent of the parents put learning to live with other people first, and twenty-eight per cent put fun in the outdoors. Learning skills came last, which was perhaps no surprise, since eighty-two per cent of the families had a summer cottage. One parent wanted an eleven-year-old "to have peace and privacy of herself, to think and dream."[^10]
 
-Two further findings are worth recording. On language, Allen states that "**Ouareau is the only English speaking, private, girls' camp in the province of Quebec**," that there was "a great desire on the part of many French speaking parents to have their children learn English," and that the camp therefore **capped francophone registration at 10% per section** so that those who came "will have the experience of almost total immersion." (The article's note above that Ouareau "became bilingual in 1976" should be read against this: in 1977 its own director describes an English-immersion camp with a francophone quota.) And on the parents themselves: **44 mothers and 47 fathers had been campers**, 14 and 15 of them on staff; **35 families had no camping experience at all**, and 26 had two camp-going parents. Of the campers, only a third had been to any other camp, and 60% of those to private camps.
+It was the parents of the oldest girls who most wanted them to have fun, and that made Allen wonder about the way camps load teenagers with duties:
 
-Allen closes with a caution this project can borrow: "Research was defined as the satisfying of curiosity… **a great number of children attend a certain camp because of a friend, or because of good advertising, or because a parent may just think it is a good idea.** I don't think for a moment that very many parents have all the criteria which I have listed in their minds when they make the decision to send a child to camp." Part 2 was promised but has not yet been reached in the read.
+> "Should we not continue, or go back to, letting them just be themselves, to relax and have fun without the stresses and challenges of responsibility... be it tribal chiefs, test passing, 'super senior' programs, team leadership"
 
-## Madelene Allen on the French-speaking child at an English camp (1985)
+## The kid who doesn't speak English
 
-In 1985 Allen won a Society of Camp Directors Awards Paper prize for an essay printed in *Canadian Camping* in English and in full French translation: "The Kid Who Doesn't Speak English… How Do We Help?" / "L'enfant qui ne parle pas anglais". It is the fullest treatment of the question anywhere in the magazine's digitized run, 1949-1988, and it opens by saying the profession was failing at it:
+Many French-speaking families sent their daughters to Ouareau to learn English.[^11] In 1985 Allen won a prize for an essay on how to look after them, and it is as useful now as it was then:[^12]
 
-> "We all know these children. They are the ones who step off the bus with big frightened eyes… **In too many cases the most short changed children at our summer camps are these children who don't speak English. Camps are not in tune with this growing segment of our camper population.**"^12
+> "We all know these children. They are the ones who step off the bus with big frightened eyes."
 
-Her method is specific enough to be tested against any camp's records. **Before arrival**, a letter from the director in the child's language — "translation can be expensive, but it is a worthwhile and necessary investment. You will find language students at your local university more than willing to earn a few dollars" — enclosing the daily timetable and "**a dictionary of fifty or so basic camp words… words such as assembly, bug juice, morning dip… words that he would never meet in his English class**." **On arrival**, the director meets the child personally, and if the response is tearful, "listen and then give him the biggest hug you can. **Body language is the most crucial communication tool you have at this moment.**"
+Write to the child before camp, Allen said, in the child's own language. Send a small dictionary of fifty or so camp words, "words such as assembly, bug juice, morning dip," that never come up in English class. When the child arrives in tears, "listen and then give him the biggest hug you can."
 
-**Then two deliberate refusals.** Do not place the child in a cabin with a fluent speaker of his own language: "Like a drowning man clinging to a life preserver, Jean Pierre will cling to that camper. Let him make the effort to find someone else who speaks French. In his search he will meet others who do not and **he will learn the magic of a smile**." And do not give him a fluent counsellor either — "a little is better than a lot in this case" — but do free one staff member for a few minutes each day, with a method shared consistently across the whole staff rather than delegated to one person.
+Allen's boldest advice was not to put a French child beside another French speaker. A child who has to go looking for someone to talk to will meet plenty of others on the way, "and he will learn the magic of a smile."
 
-The teaching method is the "**core phrase**", demonstrated by a swimming instructor who has other campers dive before asking the new child to, so that the word arrives attached to an action. Around it Allen sets out what staff should expect: exasperation ("it doesn't matter that they have told him something five times. **He didn't understand five times!**"); predictable withdrawal at bedtime, because "**it is absolutely exhausting to live in a foreign language. It is an indescribable form of fatigue which attacks body and soul as well as brain**" — with the instruction not to skip the tuck-in even so, since "he will recognize the kind tone of his voice"; a regression about ten days in, "a well documented effect of immersion," which she explains by the analogy of driving in a snowstorm, concentrating so hard on the road that no landmark registers; and, rarely and in younger children, "**an irrational fear of losing his own language and following from this the fear that his parents will not understand him when he returns home**."
+The counsellors came in for some advice as well. If a child has been told something five times and still has not done it, remember that "he didn't understand five times!" And do not be fooled by nodding. "Living in another language makes one a wonderful actor."
 
-Two practical rules close it. The **25% rule**: "assume that he understands about 25% of what he appears to understand. **Living in another language makes one a wonderful actor.**" And the **cabin dictionary**, built at rest hour by the whole cabin, each new English word illustrated and the French equivalent written beside it by the child himself — "he may think he doesn't know it, but as soon as he sees the picture the word will come to mind and he will discover he knows far more than he thought he did."^12
+## Edgar Blais
 
-Her ethical line is unqualified: "**A camp should not, under any circumstances, accept a child who does not speak English unless it is willing to become totally involved in giving the child the time and the teaching necessary to overcome the initial panic which comes from not understanding what is going on around him.**"
+Camps seldom write about their cooks. In 1979 Allen wrote a tribute to Edgar Blais, Ouareau's chef for seven years, who had just died:[^13]
 
-**For this project the essay is a standard, not a finding about Kanawana.** Kanawana was an English-language YMCA camp drawing on a bilingual city, and nothing in the record so far describes how it handled French-speaking campers. Allen was running a Quebec camp with the same problem twenty miles away and wrote down what she thought it required; any future evidence of Kanawana's practice should be read against it.
+> "No famous man whose death would make headlines, but a simple man who did so much for camping by making campers happy with what came from the kitchen."
 
-## Madelene Allen supplies the national devotional page (1987)
+Allen remembered the job interview. "Can you cook? Do you like children?" "Mais oui." "Can you take long hours and little help?" "Mais oui."
 
-In the spring of 1987 the national magazine's "Under Open Skies" devotional pages carried three texts "submitted by **Madelene Allen, Camp Ouareau, St. Donat, Quebec**": "A Camper's Prayer," a version of the Cub-Scout Prayer adapted from Catherine Marshall's *God Loves You*, and "**A Benediction**".^13
+## Today
 
-The last is worth setting down, because it is the same formula the magazine had printed anonymously as a "Council Closing" five months earlier, in different words:
+Jacqui Raill, who first came as a counsellor in 1975, became director in 1994, and has owned the camp with Don Raill since 2002.[^1] Its teams used to be called Iroquois, Algonquin and Micmac. Those names were changed in 2014.[^14]
 
-> "May the Silence of the hills, / The Joy of the wind, / The Music of the birds, / The Fire of the sun, / The strength of the trees, / And the Faith of youth, / In all of which is God, / Be in our hearts / Now and evermore."
-
-Two things follow. Allen is the only Quebec camp director this read has found supplying content to the national magazine's devotional pages, which is a small measure of the province's presence in the movement's shared material at a period when its presence in the movement's business was thinning. And the pairing of the two versions is evidence about how camp liturgy travelled — orally, in variants, without authors — which is set out at [[site/council-ring|The Council Ring]].
-
-## Edgar Blais, the camp's chef
-
-Camp records rarely name kitchen staff, and almost never remember them. Camp Ouareau's director wrote a tribute to hers in October 1979, and it is the only piece in the whole 1949-1988 run of *Canadian Camping* about a camp cook.^10
-
-> "Last week we lost our chef who had been with us for seven years. No famous man whose death would make headlines, but a simple man who did so much for camping by making campers happy with what came from the kitchen. **No executive post on the association, no articles written, just work at a hot stove for long hours.** Contributions to camping vary and I would like to ask you to spare a thought for an unknown to you, **Edgar Blais**, and to stop for a moment and appreciate your own chefs."
-
-The verse that follows records how he was hired and how he died: "**To our door he came, out of work, dejected. Sent to camp's winter door by Manpower. 'Can you cook? Do you like children?' 'Mais oui.' 'Can you take long hours and little help?' 'Mais oui.'**" — and, at the end, "**Edgar is gone, not by choice… But a notice in a small town paper was the final severance: 'est décédé accidentellement M. Edgar Blais.'**" He had been at Ouareau seven years, so from about 1972, and the tribute is bilingual in the way the camp was not: an English camp, a francophone cook, "Je t'aime Madame."
-
-It is worth recording here for two reasons. It is a dated fact about Camp Ouareau — a named employee, his years, his hiring through Canada Manpower, his accidental death in 1979. And it is the closest thing this project has to evidence about a category of camp worker who appears in no plaque, no directory and no accreditation report: at Kanawana as at Ouareau, the kitchen staff are almost entirely absent from the record, and this tribute is a reminder that the absence is a property of the records rather than of the camps.
-
-## Open Questions
-
-1. [Critical, confirmed dead end 2026-07-09] Was Mabel Jamieson actually secretary general of the YMCA (not YWCA) of Montreal? Concordia's own P0145 finding aid does not name Jamieson at all; Trent University's Ontario Camps Association finding aid contains only one incidental photo caption naming her among OCA social circles, with no title given. No source anywhere independently corroborates or refutes the "secretary general" claim beyond Camp Ouareau's own self-reported history page (which, as of 2026-07-09, no longer even states a title on its current site — just "school teacher"). Genuinely exhausted for online sources.
-2. [Important, confirmed dead end 2026-07-09] Did Jamieson and Halliday have any direct involvement with Kanawana programming or personnel? No source (Ouareau's own history/Wikipedia, the McMorris thesis, or the Trent OCA finding aid) documents any direct Ouareau-Kanawana visit or contact — the connection remains personnel-network-only (via Halliday's shared YWCA/YMCA ties to Camp Oolahwan), not an institutional one.
-3. [Nice-to-have, advanced 2026-07-09] What was the nature of Camp Oolahwan's visits to Kanawana beyond the 1946 episode? See [[connections/related-camps/camp-oolahwan|Camp Oolahwan]] — McMorris's thesis (read in full) confirms the visits were recurring through the 1940s, not a single 1946 event, and also documents a third camp with Kanawana contact, the Junior League Camp. This doesn't directly involve Ouareau, though.
-4. [Nice-to-have] A 1941 forest fire south of Lac Ouareau threatened Camp Ouareau — was Camp Kanawana affected by the same fire season?
+In September 2017 the women of Camp Oolahwan, whose own camp had closed, held their hundredth-anniversary reunion at Ouareau.[^15]
 
 ## Related Articles
 
-- [[connections/institutional-lineage/mary-edgar|Mary S. Edgar]]
-- [[connections/institutional-lineage/quebec-camp-accreditation|Inspecting a Quebec Camp]]
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]
-- [[connections/institutional-lineage/canadian-camping-movement|The Canadian Camping Movement]]
-- [[connections/related-camps/camp-weredale|Camp Weredale]]
-- [[connections/institutional-lineage/taylor-statten|Taylor Statten]]
-- [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
+- [[connections/institutional-lineage/quebec-camp-accreditation|Inspecting a Quebec Camp]]
+- [[connections/institutional-lineage/mary-edgar|Mary S. Edgar]]
+- [[traditions/french-language-camping|French at Kanawana]]
+- [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]
 
 ## Sources
 
-1. Camp Ouareau official history page. URL: https://www.campouareau.com/history
-2. Camp Ouareau property details (campouareau.com).
-3. Camp Ouareau Lodge description (campouareau.com).
-4. Wikipedia, "Camp Ouareau." URL: https://en.wikipedia.org/wiki/Camp_Ouareau — Jamieson YMCA/YWCA role disputed.
-4b. Camp Ouareau history page (campouareau.com) — Jamieson role claim.
-5. Camp Oconto history (campoconto.com). Halliday biography and OCA founding.
-5b. Ontario Camping Association, "History." URL: https://ontariocampsassociation.ca/about/history/ — OCA founding members.
-6. McMorris, Grace (2023). "An Experience That Lasts a Lifetime." MA thesis, Concordia University. 1946 Oolahwan visit incident.
-7. YWCA Camp Oolahwan centennial reunion announcement (dates disputed — see conflicts.json).
-8. Camp Ouareau 2014 team name change announcement (campouareau.com).
-9. Madeleine Allen, "Parental Motivation Affecting the Attendance of Children at Summer Camp, Part 1: Information collected from data from Camp Ouareau, a summer camp for girls," *Canadian Camping* Vol. 29 No. 2 (March 1977), pp. 4-7 [src_ia_canadian_camping_collection]. Found by the full word-for-word read of the run (`kb/reread/cc_findings.md`, issue 112). Her surname is spelled "Madelene" in the 1974 issue cited elsewhere in this wiki and "Madeleine" here; both are the director of Camp Ouareau.
-10. Madelene Allen, "A Tribute," *Canadian Camping* Vol. 31 No. 5 (October 1979), p. 7 [src_ia_canadian_camping_collection]. Found by the same read (issue 127). Her surname is spelled "Madelene" here and in 1974, "Madeleine" in the March 1977 survey; the same person.
-11. Jane McCutcheon, "Central Region News," *Canadian Camping* Vol. 34 No. 1 (Spring 1982), p. 6 [src_ia_canadian_camping_collection]. Found by the same read (issue 141).
-12. Madelene Ferguson Allen, "The Kid Who Doesn't Speak English… How Do We Help?" / "L'enfant qui ne parle pas anglais," a Society of Camp Directors Awards Paper, *Canadian Camping* Vol. 37 No. 2 (Summer 1985), pp. 12-17 [src_ia_canadian_camping_collection]. Found by the word-for-word re-read of the digitized run (issue 155).
-13. "Under Open Skies" / "À ciel ouvert," three texts submitted by Madelene Allen, Camp Ouareau, St. Donat, Quebec, *Canadian Camping Magazine* Vol. 38 No. 4 (Spring 1987), p. 28 [src_ia_canadian_camping_collection]. Found by the word-for-word re-read of the digitized run (issue 161).
-
-## Research Notes
-
-### Revision History
-
-- **2026-07-10** — Conflict c_002 (Camp Oolahwan centennial reunion date) resolved in favour of September 8–10, 2017, per the YWCA's own announcement — weighted as the organizing institution's primary-source statement over a local blog's conflicting date.
-
+[^1]: Camp Ouareau, "History," campouareau.com. The camp's sixtieth anniversary was noted in *Canadian Camping* in Spring 1982, which agrees with 1922. Jamieson, writing in 1956, put the start of the camp in 1920. <!-- src_ia_canadian_camping_collection -->
+[^2]: Ferna Graham Halliday, profile of Mabel C. Jamieson, *Canadian Camping*, vol. 8, no. 1, December 1955. Some accounts make her secretary of the Montreal YMCA. Both Halliday and Jamieson say it was the YWCA. <!-- src_ia_canadian_camping_collection -->
+[^3]: Mabel C. Jamieson, profile of Ferna Halliday, *Canadian Camping*, vol. 9, no. 1, December 1956; Camp Oconto, history, campoconto.com. <!-- src_ia_canadian_camping_collection -->
+[^4]: Camp Ouareau, campouareau.com.
+[^5]: Helen MacKey Hall-Wood, profile of Dorothy Percival, *Canadian Camping*, June 1956. The profile counts her years as director from 1937. The camp's history has her directing from 1934 and buying the camp in 1937. <!-- src_ia_canadian_camping_collection -->
+[^6]: Notice of *Coals from a Campfire*, *Canadian Camping*, vol. 3, no. 2, April 1951. <!-- src_ia_canadian_camping_collection -->
+[^7]: Joyce Bertram, "Camp Capers," *Canadian Camping*, December 1962. <!-- src_ia_canadian_camping_collection -->
+[^8]: Joyce Bertram, "L'Amie de ma Tente," *Canadian Camping*, vol. 17, no. 1, December 1964. <!-- src_ia_canadian_camping_collection -->
+[^9]: Madelene Allen, "Camp Is," *Canadian Camping Magazine*, January 1976. <!-- src_ia_canadian_camping_collection -->
+[^10]: Madeleine Allen, "Parental Motivation Affecting the Attendance of Children at Summer Camp," *Canadian Camping*, vol. 29, no. 2, March 1977. The magazine spelled the first name both Madelene and Madeleine. <!-- src_ia_canadian_camping_collection -->
+[^11]: Allen's survey of 1977 calls Ouareau "the only English speaking, private, girls' camp in the province of Quebec" and says that French-speaking girls were limited to a tenth of each section. The camp's own history says that it became bilingual in 1976, and that about half of its campers are now French-speaking. <!-- src_ia_canadian_camping_collection -->
+[^12]: Madelene Ferguson Allen, "The Kid Who Doesn't Speak English... How Do We Help?" *Canadian Camping*, vol. 37, no. 2, Summer 1985. <!-- src_ia_canadian_camping_collection -->
+[^13]: Madelene Allen, "A Tribute," *Canadian Camping*, vol. 31, no. 5, October 1979. <!-- src_ia_canadian_camping_collection -->
+[^14]: Camp Ouareau, announcement of new team names, 2014.
+[^15]: YWCA Montreal, announcement of the Camp Oolahwan centennial reunion, 8 to 10 September 2017.

@@ -1,6 +1,6 @@
 # Who Ran Kanawana
 
-*Status: draft | Sources: 56*
+*Status: draft | Sources: 57*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -29,7 +29,7 @@ This is a guide to those people. The table gives the names and the years, and th
 | 1922 | Lemuel P. Ereaux | Also the camp doctor[^14] |
 | 1923 | R. E. G. Davis | [^15] |
 | 1924–1925 | Philip G. Paterson | [^16] |
-| c. 1926–1928 | [[people/harold-cross\|Harold C. Cross]] | [^17] |
+| 1926–1928 | [[people/harold-cross\|Harold C. Cross]] | [^17] |
 | 1929 | George Porteous | "Chief Director"[^18] |
 | 1930–1931 | [[people/nelson-mcewen\|Nelson McEwen]] | [^19] |
 | 1932–1934 | [[people/w-h-spearman\|W. H. Spearman]] | [^20] |
@@ -46,71 +46,71 @@ This is a guide to those people. The table gives the names and the years, and th
 | 1974–1979 | [[people/derek-walsh\|Derek Walsh]] | Until February 1979[^31] |
 | 1979–1982 | [[people/dave-twynam\|G. David Twynam]] | [^32] |
 | 1982–1986 | Peter Goddard | [^33] |
-| 1986–1989 | Jay Netherwood | [^34] |
+| 1986–1989 | [[people/bruce-netherwood\|Jay Netherwood]] | [^34] |
 | 1989–1994 | [[people/bruce-netherwood\|Bruce Netherwood]] | [^35] |
 | 1995–2000 | [[people/joanna-hoad\|Joanna Hoad]] | Executive Director: [[people/arleen-boyer\|Arleen Boyer]][^36] |
 | 2001–2003 | [[people/morgan-carter\|Morgan Carter]] | Executive Director: [[people/gary-white\|Gary White]], 2000–2002[^37] |
 | 2004 | [[people/david-leduc\|David Leduc]] | [^38] |
 | 2005–2008 | [[people/nicolas-garcia\|Nicolas Garcia]] | Executive Director: [[people/sean-day\|Sean Day]], from 2005[^39] |
 | 2009–2014 | Nicolas Garcia | Executive Director: Sean Day[^40] |
-| 2013–2023 | [[people/kate-taylor\|Kate Taylor]] | Executive Director: Sean Day, to spring 2023[^41] |
+| 2015–2023 | [[people/kate-taylor\|Kate Taylor]] | Executive Director: Sean Day, to spring 2023[^41] |
 | 2023–2024 | Kevin Slezak | Executive Director: [[people/marie-pierre-lacasse\|Marie-Pierre Lacasse]][^42] |
 | 2025– | [[people/justin-caldwell\|Justin Caldwell]] | Executive Director: Marie-Pierre Lacasse[^43] |
 
-No name has come down for the summers of 1895, 1896, 1899, 1902, 1906, 1907, 1909, 1911, 1912, 1914, 1919, 1940, and 1943 to 1945. For 1901 there is only John Roy, an assistant secretary at the YMCA, who wrote letters from camp.[^44]
+No name has come down for the summers of 1895, 1896, 1899, 1902, 1906, 1907, 1909, 1911, 1912, 1914, 1919, 1940, and 1943 to 1945. For 1901 there is only John Roy, an assistant secretary at the YMCA, who wrote letters from camp.[^44] The Chief of 1940 was very likely [[people/howie-langille|Howie Langille]], because the camp paper gave that year's Chief the record for oranges that Langille had set in 1935.[^45]
 
 ## A fortnight at the lake
 
-The early camps were short, and the men in charge of them had other jobs. In 1898 there were two camps at Lake Saint-Joseph. Chapman and Paterson had twenty boys for two weeks. Then the men's camp opened with four people in charge, Archibald McKellar, C. B. Powter, A. R. Ross and W. H. Ball.[^45]
+The early camps were short, and the men in charge of them had other jobs. In 1898 there were two camps at Lake Saint-Joseph. Chapman and Paterson had twenty boys for two weeks. Then the men's camp opened with four people in charge, Archie Mackellar, C. B. Powter, A. R. Ross and W. H. Ball.[^46]
 
-Finding somebody was not always easy. In 1903, "on account of the difficulty in securing proper supervision, it was found necessary to take both Business and School Boys in one camp." Harry Ballantyne took charge of all 49.[^46]
+Finding somebody was not always easy. In 1903, "on account of the difficulty in securing proper supervision, it was found necessary to take both Business and School Boys in one camp." Harry Ballantyne took charge of all 49.[^47]
 
-W. J. Holliday was the YMCA's boys' work man when he ran the junior camp of 1908. Two years later he opened the new camp at Lake Kanawana, and in 1931 the association was still calling him "the first camp director."[^47] For the next decade the job usually belonged to whoever held that boys' work post, a story told in [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries]].
+W. J. Holliday was the YMCA's boys' work man when he ran the junior camp of 1908. Two years later he opened the new camp at Lake Kanawana, and in 1931 the association was still calling him "the first camp director."[^48] For the next decade the job usually belonged to whoever held that boys' work post, a story told in [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries]].
 
 ![Camp staff, 1915](../../assets/images/historical/concordia-1915-staff-group.jpg)
 *Camp staff in 1915. Concordia University Archives.*
 
-In 1920 the YMCA's annual report said that "Mr. MacKinnon has been appointed Director for this season." It is the first time the camp's records use the title.[^48]
+In 1920 the YMCA's annual report said that "Mr. MacKinnon has been appointed Director for this season." It is the first time the camp's records use the title.[^49]
 
 ## The Camp Chiefs
 
-Through the 1920s the camp changed hands often. Lem Ereaux, a fourth-year medical student at McGill, came to the job in 1922 with eleven summers of camp behind him, and was the camp doctor as well. In 1928 the brochure promised parents that camp would "again be under the personal direction of Harold C. Cross," who was "a camper of many years experience."[^49] The cooks, teachers and section leaders who worked for these men are in [[people/staff-1920s|On Staff in the 1920s]].
+Through the 1920s the camp changed hands often. Lem Ereaux, a fourth-year medical student at McGill, came to the job in 1922 with eleven summers of camp behind him, and was the camp doctor as well. In 1928 the brochure promised parents that camp would "again be under the personal direction of Harold C. Cross," who was "a camper of many years experience."[^50] The cooks, teachers and section leaders who worked for these men are in [[people/staff-1920s|On Staff in the 1920s]].
 
-One man gave the camp some continuity. R. H. Dawson served nineteen years on the camp committee, much of it as chairman, before resigning in the year that ended in March 1932.[^50] He never directed the camp. [[people/kanawana-committee|The Kanawana Committee]] has more about the volunteers behind the scenes.
+One man gave the camp some continuity. R. H. Dawson served nineteen years on the camp committee, much of it as chairman, before resigning in the year that ended in March 1932.[^51] He never directed the camp. [[people/kanawana-committee|The Kanawana Committee]] has more about the volunteers behind the scenes.
 
 The person in charge was the "Chief." The camp paper called W. H. Spearman "Chief" in 1932 and Greig Macdiarmid "Chief" from 1935. Macdiarmid's five summers are the longest run recorded up to that time, and they ended when the Chief went overseas with the YMCA's war services in December 1939. Howie Langille, who had led the Senior Section in 1935, was Camp Chief by 1941.
 
 ## Longer runs
 
-"Mr. Roy Locke became Camp Chief during the summer of '47," says a history of the camp read to the staff in 1951.[^51] He was the first of three directors who between them covered more than twenty years. Murray Shantz followed him, and then Ross Seaman, whose ten seasons from 1959 to 1968 took the camp from an all-boys summer to the first one with girls.
+"Mr. Roy Locke became Camp Chief during the summer of '47," says a history of the camp read to the staff in 1951.[^52] He was the first of three directors who between them covered more than twenty years. Murray Shantz followed him, and then Ross Seaman, whose ten seasons from 1959 to 1968 took the camp from an all-boys summer to the first one with girls.
 
 ![Kanawana staff, 1960s or 1970s](../../assets/images/historical/concordia-1960-1980-staff-photo.jpg)
 *Kanawana staff, some time between 1960 and 1980. Concordia University Archives. Copyright All rights reserved by Kanawana.*
 
-Derek Walsh came next to stay for some time. His assistant in 1974 and 1975 was a young [[people/notable-alumni/stuart-mclean|Stuart McLean]], and in 1977 and 1978 it was Kerry Finucan. The whole crew of Walsh's 1977 season, from the chef to the truck driver, is listed in [[people/staff-of-1977|The Staff of 1977]]. When Dave Twynam finished a first summer in 1979, the new director wrote that "the rewards have been tremendous."[^52]
+Derek Walsh came next to stay for some time. His assistant in 1974 and 1975 was a young [[people/notable-alumni/stuart-mclean|Stuart McLean]], and in 1977 and 1978 it was Kerry Finucan. The whole crew of Walsh's 1977 season, from the chef to the truck driver, is listed in [[people/staff-of-1977|The Staff of 1977]]. When Dave Twynam finished a first summer in 1979, the new director wrote that "the rewards have been tremendous."[^53]
 
 Jay Netherwood was followed as director in 1989 by Jay's brother Bruce, who saw the camp through its [[history/centennial-1994|centennial summer]].
 
 ## Two directors
 
-When Bruce Netherwood left at the end of 1994, the YMCA split the job in two. An Executive Director would work all year from Montreal, and a camp director would live on site for the season. The one at camp went on being called "Chief" until the early 2020s.[^53]
+When Bruce Netherwood left at the end of 1994, the YMCA split the job in two. An Executive Director would work all year from Montreal, and a camp director would live on site for the season. The one at camp went on being called "Chief" until the early 2020s.[^54]
 
-Arleen Boyer and Joanna Hoad were the first pair. Hoad, appointed in March 1995, was the first woman to direct the camp.[^54] Sean Day, who had grown up at Kanawana, became Executive Director in 2005 and stayed for eighteen years. Marie-Pierre Lacasse took over in the spring of 2023.
+Arleen Boyer and Joanna Hoad were the first pair. Hoad, appointed in March 1995, was the first woman to direct the camp.[^55] Sean Day, who had grown up at Kanawana, became Executive Director in 2005 and stayed for eighteen years. Marie-Pierre Lacasse took over in the spring of 2023.
 
-Justin Caldwell, the present camp director, has been part of Kanawana since 2004, as a junior counsellor, counsellor, section director, canoe guide and assistant director.[^55] Quinn Durand is assistant director and Amy Thomson is assistant to the directors.[^56] Many others have led one section or one program, and [[people/section-directors|The Section Directors]] tells about some of them.
+Justin Caldwell, the present camp director, has been part of Kanawana since 2004, as a junior counsellor, counsellor, section director, canoe guide and assistant director.[^56] Quinn Durand is assistant director and Amy Thomson is assistant to the directors.[^57] Many others have led one section or one program, and [[people/section-directors|The Section Directors]] tells about some of them.
 
 ## Related Articles
 
 - [[people/staff-1920s|On Staff in the 1920s]]
 - [[people/staff-of-1977|The Staff of 1977]]
 - [[people/section-directors|The Section Directors]]
-- [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900–1939]]
+- [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]
 - [[people/kanawana-committee|The Kanawana Committee]]
 - [[people/local-advisory-committee|The Local Advisory Committee]]
-- [[people/multi-year-index|Named People Across Multiple Years]]
+- [[people/multi-year-index|The Names That Come Back]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 - [[connections/institutional-lineage/cca-director-certification|Certifying the Camp Director]]
-- [[history/timeline-overview|Timeline Overview]]
+- [[history/timeline-overview|Kanawana Year by Year]]
 
 ## Sources
 
@@ -128,7 +128,7 @@ Justin Caldwell, the present camp director, has been part of Kanawana since 2004
 [^12]: YMCA of Montreal, annual report for the year ending 30 April 1920. <!-- f_5883 src_ymf_sgw_ymca_annual_report_1920 -->
 [^13]: Kamp Kanawana brochure, 1921. <!-- src_brochure_1921 -->
 [^14]: Kamp Kanawana brochure, 1922. <!-- src_brochure_1922 -->
-[^15]: YMCA of Montreal, annual report for the year ending in the spring of 1924: the camp "was open under the direction of Mr. R. E. G. Davis." *The Gas Bag* of 1923 calls him "Chief Davis" too. The brochure printed before that season had named Philip G. Paterson. <!-- src_ymf_sgw_ymca_annual_report_1924 src_gas_bag_1923 src_brochure_1923 -->
+[^15]: YMCA of Montreal, annual report for the year ending in the spring of 1924: the camp "was open under the direction of Mr. R. E. G. Davis." *The Gas Bag* of 1923 calls him "Chief Davis" too. A brochure filed under 1923 names Philip G. Paterson, but it was almost certainly printed for 1924, the year Paterson directed: it mentions the captain of McGill's 1924 rugby team. <!-- src_ymf_sgw_ymca_annual_report_1924 src_gas_bag_1923 src_brochure_1923 -->
 [^16]: YMCA of Montreal, annual reports for the years ending 31 March 1925 and 1926. <!-- src_ymf_sgw_ymca_annual_report_1925 src_ymf_sgw_ymca_annual_report_1926 -->
 [^17]: YMCA of Montreal, annual report for the year ending 31 March 1927, and "Come to Kanawana," 1928. <!-- src_ymf_sgw_ymca_annual_report_1927 src_ymf_1928_come_to_kanawana_brochure -->
 [^18]: "Come to Kanawana," 1929. George Porteous was Boys' Work Secretary of the North Branch YMCA. <!-- f_5029 src_ymf_1929_come_to_kanawana_brochure -->
@@ -154,19 +154,20 @@ Justin Caldwell, the present camp director, has been part of Kanawana since 2004
 [^38]: Recollections of Matt Aronson. No Executive Director is recorded between 2002 and 2005. <!-- src_oral_aronson -->
 [^39]: Camp YMCA Kanawana website, December 2005 onward. The YMCA's 2007 report lists [[people/francois-dauphin|François Dauphin]] as "Directeur YMCA Kanawana." That Nicolas Garcia was the director at camp from 2005 is the recollection of Matt Aronson; the first document to name Garcia is from June 2009. <!-- src_oral_aronson -->
 [^40]: Camp YMCA Kanawana parent guide, 2009, and contact pages, June 2010 to March 2014. <!-- f_1753 src_wayback_ymcakanawana_contactpage_2010_2014 -->
-[^41]: Recollections of Matt Aronson. These dates overlap with Garcia's, and by April 2015 the camp's contact page named Kristen Whitelaw. Taylor directed through the third session of 2023. <!-- src_oral_aronson -->
+[^41]: Recollections of Matt Aronson. The first year is approximate. By April 2015 the camp's contact page named Kristen Whitelaw. Taylor directed through the third session of 2023. <!-- src_oral_aronson -->
 [^42]: Recollections of Matt Aronson. Slezak, who had been assistant director, took over for the fourth session of 2023. <!-- src_oral_aronson -->
 [^43]: YMCAs of Québec, Camp YMCA Kanawana team page. <!-- src_ymca_kanawana_team_2025 -->
-[^44]: Concordia University Archives, YMCA of Montreal fonds, P145/12L. The letters do not say that John Roy was in charge.
-[^45]: YMCA of Montreal, annual report for the year ending 30 April 1899. <!-- f_4911 src_ia_ymca_montreal_annual_reports_collection -->
-[^46]: *Men of Montreal*, June 1904. <!-- f_5332 src_ymf_sgw_ymca_annual_report_1904_men_of_montreal -->
-[^47]: YMCA of Montreal, annual report for the year ending 31 March 1931. <!-- src_ymf_sgw_ymca_annual_report_1931 -->
-[^48]: YMCA of Montreal, annual report for the year ending 30 April 1920. <!-- f_5883 src_ymf_sgw_ymca_annual_report_1920 -->
-[^49]: Kamp Kanawana brochure, 1922, and "Come to Kanawana," 1928. <!-- src_brochure_1922 src_ymf_1928_come_to_kanawana_brochure -->
-[^50]: YMCA of Montreal, annual reports for the years ending in 1924 and 1932. <!-- src_ymf_sgw_ymca_annual_report_1924 src_ymf_sgw_ymca_annual_report_1932 -->
-[^51]: "Kamp Kanawana History," 6 June 1951. <!-- src_ia_kanawana_history_1951 -->
-[^52]: Kamp Kanawana director's report, 1979. <!-- src_ia_kanawana_report_1979 -->
-[^53]: Recollections of Matt Aronson. <!-- f_1728 src_oral_aronson -->
-[^54]: YMCA of Montreal, annual report, 1995. <!-- f_5717 src_ymf_sgw_ymca_annual_report_1995 -->
-[^55]: YMCAs of Québec, Camp YMCA Kanawana team page. <!-- f_1744 src_ymca_kanawana_team_2025 -->
-[^56]: YMCAs of Québec, Camp YMCA Kanawana team page. <!-- f_1745 f_1746 src_ymca_kanawana_team_2025 -->
+[^44]: Concordia University Archives, YMCA of Montreal fonds, P145/12L. The letters do not say that John Roy was in charge. <!-- f_0019 src_concordia_12L -->
+[^45]: *The Green Triangle*, 29 July 1940. <!-- src_ymf_the_green_triangle_1940_07_29 -->
+[^46]: YMCA of Montreal, annual report for the year ending 30 April 1899. <!-- f_4911 src_ia_ymca_montreal_annual_reports_collection -->
+[^47]: *Men of Montreal*, June 1904. <!-- f_5332 src_ymf_sgw_ymca_annual_report_1904_men_of_montreal -->
+[^48]: YMCA of Montreal, annual report for the year ending 31 March 1931. <!-- src_ymf_sgw_ymca_annual_report_1931 -->
+[^49]: YMCA of Montreal, annual report for the year ending 30 April 1920. <!-- f_5883 src_ymf_sgw_ymca_annual_report_1920 -->
+[^50]: Kamp Kanawana brochure, 1922, and "Come to Kanawana," 1928. <!-- src_brochure_1922 src_ymf_1928_come_to_kanawana_brochure -->
+[^51]: YMCA of Montreal, annual reports for the years ending in 1924 and 1932. <!-- src_ymf_sgw_ymca_annual_report_1924 src_ymf_sgw_ymca_annual_report_1932 -->
+[^52]: "Kamp Kanawana History," 6 June 1951. <!-- src_ia_kanawana_history_1951 -->
+[^53]: Kamp Kanawana director's report, 1979. <!-- src_ia_kanawana_report_1979 -->
+[^54]: Recollections of Matt Aronson. <!-- f_1728 src_oral_aronson -->
+[^55]: YMCA of Montreal, annual report, 1995. <!-- f_5717 src_ymf_sgw_ymca_annual_report_1995 -->
+[^56]: YMCAs of Québec, Camp YMCA Kanawana team page. <!-- f_1744 src_ymca_kanawana_team_2025 -->
+[^57]: YMCAs of Québec, Camp YMCA Kanawana team page. <!-- f_1745 f_1746 src_ymca_kanawana_team_2025 -->

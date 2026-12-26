@@ -3,3 +3,12 @@
 ## Open Questions
 
 This article was split from `traditions-and-culture` on 25 December 2026. Its open questions, decisions and longer text are in `project-docs/article-notes/traditions-and-culture.md`.
+
+## Review, 2026-12-25
+
+Checked against the Green Triangles of 1932-1940, which are cached.
+- Langille's 1933 prize was oranges, not candies: the paper's "Sun kiwses" is a joke on Sunkist (5 August 1933).
+- The 1938 boat carnival is in the issue of 16 July 1938, not 6 August; the Louis-Schmeling fight (22 June) was under three weeks earlier. f_5525 says "six weeks" and needs correcting.
+- The 1932 *Barber of Seville* song and blindfold boxing rest on f_5498; the scan of 27 August 1932 is garbled there, so the wording was softened and the singer dropped.
+- Snoop and Peep were "demon detectives" in a serial, not newsreaders. "Grand march" is "general march" (22 August 1940).
+- Not checked at source: the *Gazette* of 5 August 1942 is not cached (relied on f_0851).

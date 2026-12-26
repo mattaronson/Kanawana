@@ -27,7 +27,7 @@ There was another scare the winter after next, when the Legislative Assembly pas
 
 It was a sociable place. The Lake St. Joseph regatta and concert was an annual event by 1926, and the cottagers around the lake came to the camp's Sunday services along with the campers.[^8] The association's own secretaries held their yearly conference there before the 1925 season, and "voted the facilities for fellowship and work to be excellent."[^9]
 
-It was also losing money, $589.03 in 1926. [[people/w-j-holliday|W. J. Holliday]], who had opened Kanawana in 1910, ran it for two months that summer. When he went back to his city job in January he found it "too heavy for his depleted strength" and offered his resignation.[^10] The camp's committee suggested handing it over to someone else, and the directors gave it to the Metropolitan Physical and Recreational Committee.
+It was also losing money, $589.03 in 1926. [[people/w-j-holliday|W. J. Holliday]], who had opened Kanawana in 1910, ran it for two months that summer. That winter he offered his resignation from his city job, and was given a year's leave instead.[^10] The camp's committee suggested handing it over to someone else, and the directors gave it to the Metropolitan Physical and Recreational Committee.
 
 That worked. In 1927 the numbers doubled to 160, with men staying anywhere from a few days to six weeks.[^11] In 1928 there were 211, only five short of the record. The Metropolitan Board lent the camp $2,000 to make more room and replace the equipment, "some of which has been in use since the camp was organized."[^12]
 
@@ -45,9 +45,9 @@ Other YMCAs had tried it and liked it. So in 1935 the women came, 115 campers in
 
 C. J. McGerrigle, Executive Secretary of the North Branch, was the leader that first mixed summer, and Mrs. McGerrigle was the hostess. They came back year after year. By 1939 the season had stretched to a hundred days, from June 10th to September 17th.[^17]
 
-Then the war took Mr. McGerrigle overseas for the YMCA's War Services, and he was away nearly four years.[^18] Ron Hupfield, a student at Sir George Williams College, directed the camp in the meantime. In the fall of 1941 Hupfield was also managing The Pit, the student cafeteria in the basement of McGill's Strathcona Hall, where the *McGill Daily* introduced him as "director of the Y.M.C.A. Camp Otoreke."[^19]
+Then Mr. McGerrigle spent nearly four years with the YMCA's War Services, in Canada and overseas.[^18] Ron Hupfield, a student at Sir George Williams College, directed the camp in the meantime. In the fall of 1941 Hupfield was also managing The Pit, the student cafeteria in the basement of McGill's Strathcona Hall, where the *McGill Daily* introduced him as "director of the Y.M.C.A. Camp Otoreke."[^19]
 
-The McGerrigles returned after the war, and their long run at Otoreke continues in [[site/otoreke-later-years|Otoreke's Later Years]].
+Mr. McGerrigle was home before the war ended, and the couple's long run at Otoreke continues in [[site/otoreke-later-years|Otoreke's Later Years]].
 
 ## College week
 
@@ -61,7 +61,7 @@ The college yearbook for 1942 carried the camp's advertisement:[^21]
 
 ## A song for the lake
 
-Otoreke had [[documents/otoreke-songbook|a songbook]], which the archives date to 1941. The first song in it is the camp's own, to the tune of "Sierra Sue," an American song of 1916 that Bing Crosby had brought back in 1940:[^22]
+Otoreke had a songbook, which the archives date to 1941. The first song in it is the camp's own, to the tune of "Sierra Sue," an American song of 1916 that Bing Crosby had brought back in 1940:[^22]
 
 > Oh! Lake so blue at Otoreke,
 > And Suez too, so clear and cool,
@@ -72,12 +72,7 @@ Otoreke had [[documents/otoreke-songbook|a songbook]], which the archives date t
 > I'll go each year to Otoreke,
 > And love it more each time we meet.
 
-Suez was another lake. The camp's boats got a verse too, slipped into "You Can't Get to Heaven":
-
-> You can't go to heaven in an Otoreke boat,
-> 'Cause the goll-darn things don't stay afloat.
-
-The rest of the book's 93 songs are the ones everybody sang in 1941. [[traditions/camp-songs-cheers|Camp Songs and Cheers]] goes through them.
+The Suez was another stretch of water there. The camp's boats got a verse too, slipped into "You Can't Get to Heaven," and not a flattering one. [[documents/otoreke-songbook|The Otoreke Songbook]] has it, with the rest of the 93 songs.
 
 ## The war years
 
@@ -93,9 +88,9 @@ A postcard has survived from 3 August 1944. "Betty" wrote it, and the picture on
 - [[site/otoreke-early-years|The Island Camp on Lake Saint-Joseph (1894-1909)]]
 - [[site/otoreke-later-years|Otoreke's Later Years (1946-1982)]]
 - [[site/otoreke-ski-lodge|The Otoreke Ski Lodge]]
-- [[people/w-j-holliday|Captain William J. Holliday]]
+- [[people/w-j-holliday|W. J. Holliday]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
-- [[traditions/camp-songs-cheers|Camp Songs and Cheers]]
+- [[traditions/camp-songs-cheers|Camp Songs]]
 - [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]
 
 ## Sources
@@ -115,7 +110,7 @@ A postcard has survived from 3 August 1944. "Betty" wrote it, and the picture on
 [^13]: YMCA of Montreal, annual report for the year ending 31 March 1934. <!-- src_cache_sgw_ymca_annual_report_1934 -->
 [^14]: YMCA of Montreal, annual report for the year ending 31 March 1936. <!-- src_cache_sgw_ymca_annual_report_1936 -->
 [^15]: YMCA of Montreal, annual report for the year ending 31 March 1936. <!-- f_5071 -->
-[^16]: YMCA of Montreal, annual report for the year ending 31 March 1936. The increase was 53%. <!-- f_5071 src_cache_sgw_ymca_annual_report_1936 -->
+[^16]: YMCA of Montreal, annual report for the year ending 31 March 1936. The increase was 53%. Sixteen girls from the Southwestern Branch had already been among the 100 campers of 1931. <!-- src_ymf_sgw_ymca_annual_report_1932  f_5071 src_cache_sgw_ymca_annual_report_1936 -->
 [^17]: YMCA of Montreal, annual reports for the years ending 31 March 1936, 1938 and 1940. <!-- f_5188 src_ymf_sgw_ymca_annual_report_1938 src_ymf_sgw_ymca_annual_report_1940 -->
 [^18]: YMCA of Montreal, annual report for the year ending 31 March 1944. <!-- f_5188 src_ymf_sgw_ymca_annual_report_1944 -->
 [^19]: "Re-modelled Pit Re-opens," *The McGill Daily*, 9 October 1941; Sir George Williams College, *The Annual Yearbook 1942*. An alumni blog remembers "Ron and Valma" running the camp during the war. <!-- f_5407 src_mcgill_daily_1941_10_09 src_sgw_yearbook_1942 src_otoreke_blog_2005 -->

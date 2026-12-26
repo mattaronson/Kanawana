@@ -9,7 +9,7 @@ Summer camp fills Kanawana for eight weeks or so. For the rest of the year, and 
 
 ## The world in a fortnight
 
-In the summer of 1971 a group of young people borrowed the camp for two weeks. They divided 46 teenagers into three villages, rich, middling and poor, gave them money and coloured water pistols, and left them to it. There were coups and trade treaties. [[history/project-noosphere|Project Noosphere]] tells how it turned out.[^1]
+In the summer of 1971 a group of young people borrowed the camp for two weeks. They divided 46 people, most of them between 15 and 20, into three villages, rich, middling and poor, gave them money and coloured water pistols, and left them to it. There were coups and trade treaties. [[history/project-noosphere|Project Noosphere]] tells how it turned out.[^1]
 
 ## Cubs, scouts and canoeists
 
@@ -19,7 +19,7 @@ The next year's report counted heads. Ten groups brought about 540 people. The b
 
 ## Fifty students from Korea
 
-Those groups had mostly brought their own plans. In 1996 the camp tried something else. It invited 50 Korean students, aged 11 to 15, into the summer program itself. For four days they slept in tents, cooked on open fires and joined in with the campers. "This was the first time that programs were offered to groups other than summer campers," the YMCA reported.[^4]
+Those groups had borrowed the place. In 1996 the camp tried something else, and took 50 Korean students, aged 11 to 15, into its own program. For four days they slept in tents, cooked on open fires and joined in with the campers. "This was the first time that programs were offered to groups other than summer campers," the YMCA reported.[^4]
 
 It had been a cosmopolitan summer. The camp was 92 per cent full, and campers had come from "as far afield as the Arctic, Iceland, England, France, Germany, Spain, Russia, Hungary, Korea and the USA."[^5]
 
@@ -29,7 +29,7 @@ Two years later there were scout and guide troops, young people from two of the 
 
 One weekend in September 2011 the camp belonged to about fifty girls between 13 and 17. They had come with FitSpirit, an organization that encourages girls to be active. They went round four activities: yoga, canoeing, hiking and *hébertisme*. "Aucune activité n'est compétitive," explained *La Presse*: nothing was a contest. The weekend ended with "un énorme gâteau, un feu de camp et un party zumba."[^7]
 
-*Hébertisme* needs a word of explanation outside Quebec. It means an obstacle course in the woods, and it is named for Georges Hébert, a French naval officer who thought that people should train outdoors by running, climbing, jumping and balancing. Two Canadian Army officers, Father Raoul Cloutier and Georges Gauvreau, came across French physical training while they were stationed in France during the Second World War. About 1948 they built a course at Camp-École Trois-Saumons, east of Quebec City. By 1969 there were more than fifty in the province, and camp directors said that only the waterfront was more popular.[^8] When Kanawana got its own is not known, but it was in heavy use by 1978.[^9]
+*Hébertisme* needs a word of explanation outside Quebec. It means an obstacle course in the woods, and it is named for Georges Hébert, a French naval officer who thought that people should train outdoors by running, climbing, jumping and balancing. Two Canadian Army officers, Father Raoul Cloutier and Georges Gauvreau, came across French physical training while they were stationed in France during the Second World War. About 1948 they founded Camp-École Trois-Saumons, east of Quebec City, and a course was one of the first things there. By 1969 there were more than fifty in the province, and at many camps it was the main activity after the waterfront.[^8] Kanawana's own course was in heavy use by 1978.[^9]
 
 ## The neighbours
 
@@ -39,11 +39,11 @@ And once a year the town is invited. The *Journée plein air* is a day at the la
 
 ## Related Articles
 
-- [[traditions/programs-activities|Programs and Activities]]
+- [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[traditions/winter-programming|Winter at Kanawana]]
-- [[history/project-noosphere|Project Noosphere (1971)]]
-- [[traditions/french-language-camping|French-Language Camping and Kanawana]]
-- [[traditions/environmental-history|Environmental Education and Stewardship]]
+- [[history/project-noosphere|Project Noosphere: The Summer Kanawana Became the World (1971)]]
+- [[traditions/french-language-camping|French at Kanawana]]
+- [[traditions/environmental-history|Nature and the Environment at Kanawana]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 
 ## Sources
@@ -57,6 +57,6 @@ And once a year the town is invited. The *Journée plein air* is a day at the la
 [^7]: *La Presse*, 14 October 2011. <!-- f_2249 src_lapresse_fitspirit_2011 -->
 [^8]: Claude Cousineau, "Hebertisme," *Canadian Camping* Vol. 21 No. 3, Spring 1969, pp. 62-67, 82. <!-- src_ia_canadian_camping_collection -->
 [^9]: *Kamp Kanawana Director's Annual Report 1978*: "The Hebertism course, though still requiring more work, was used extensively by everyone particularly the senior boys section." <!-- src_ia_kanawana_report_1978 -->
-[^10]: English Montreal School Board, on overnight stays at Camp YMCA Kanawana, read in 2026.
+[^10]: English Montreal School Board, on overnight stays at Camp YMCA Kanawana, read in 2026. <!-- src_emsb_kanawana_experience -->
 [^11]: "Familles en nature: 4 saisons de plaisir," Awesome Foundation, spring 2013. <!-- f_1117 src_awesome_foundation_familles -->
 [^12]: Ville de Saint-Sauveur, notice of the Journée plein air of 27 August 2023. <!-- f_1819 src_vss_journee_plein_air -->
