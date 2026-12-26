@@ -46,7 +46,7 @@ Merrill had another job for the rest of the year. Geoff Merrill taught at Lower 
 
 Victor Badian was part of that. Merrill had taught Badian in Grades 6 and 7, and later encouraged him to apply for a job at the school.[^13] By January 1975 Badian was also on the national camping association's list for Camp Nominingue.[^14] In 2010 the camp's alumni named them both "Pillars of Nominingue."[^15]
 
-Kanawana had ties of its own to the school, and the two have the same motto, as [[traditions/motto-and-spelling|Non Nobis Solum and the K in Kamp]] tells. [[people/notable-alumni/stuart-mclean|Stuart McLean]] went from Lower Canada College to Kanawana's staff. [[people/joanna-hoad|Joanna Hoad]] went the other way, from directing the camp to a job at the school. Nothing shows that Merrill ever worked at Kanawana.
+Kanawana had ties of its own to the school, and the two have the same motto, as [[traditions/motto-and-spelling|Non Nobis Solum and the K in Kamp]] tells. [[people/notable-alumni/stuart-mclean|Stuart McLean]] went from Lower Canada College to Kanawana's staff. [[people/joanna-hoad|Joanna Hoad]] went the other way, from directing the camp to a job at the school. [[connections/institutional-lineage/lower-canada-college|Lower Canada College and Kanawana]] has the rest of them. Nothing shows that Merrill ever worked at Kanawana.
 
 ## The national association
 

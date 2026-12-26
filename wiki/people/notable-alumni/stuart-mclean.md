@@ -67,6 +67,7 @@ His family asked that, instead of flowers, people give to a fund for children wh
 
 ## Related Articles
 
+- [[connections/institutional-lineage/lower-canada-college|Lower Canada College and Kanawana]]
 - [[traditions/pip-alumni-award|The Pip Award]]
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
 - [[people/derek-walsh|Derek Walsh]]

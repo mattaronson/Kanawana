@@ -2335,6 +2335,7 @@
       ],
       "cross_links": [
         "connections/institutional-lineage/canadian-camping-movement",
+        "connections/institutional-lineage/lower-canada-college",
         "connections/institutional-lineage/quebec-camping-association",
         "connections/related-camps/points-of-contact",
         "connections/related-camps/quebec-camp-landscape",
@@ -2346,7 +2347,7 @@
         "traditions/motto-and-spelling"
       ],
       "file_id": null,
-      "word_count": 1301,
+      "word_count": 1311,
       "open_questions": 4
     },
     {
@@ -4675,6 +4676,7 @@
       ],
       "open_questions": 4,
       "cross_links": [
+        "connections/institutional-lineage/lower-canada-college",
         "documents/kanawana-on-the-radio",
         "history/camperships",
         "people/a-ross-seaman",
@@ -4687,7 +4689,7 @@
         "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 1703,
+      "word_count": 1709,
       "notes": "E1 REVIEW (2026-02-19): Fixed header source IDs. All 7 checklist items PASS. RALPH R1: 26 new facts, 10 new sources. Pip Award year resolved (2009). Full biography: 1400 words, 13 sources, 9 sections. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header again (had drifted back to raw IDs since the 2026-02-19 fix). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -9637,6 +9639,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 4,
@@ -9660,6 +9668,7 @@
       ],
       "open_questions": 4,
       "cross_links": [
+        "connections/institutional-lineage/lower-canada-college",
         "history/coeducation-gender",
         "history/modern-era",
         "people/arleen-boyer",
@@ -9670,7 +9679,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 501,
+      "word_count": 507,
       "tags": {
         "era": [
           "1990s",
@@ -11985,6 +11994,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -12018,6 +12033,7 @@
       ],
       "open_questions": 3,
       "cross_links": [
+        "connections/institutional-lineage/lower-canada-college",
         "history/kanawana-today",
         "people/local-advisory-committee",
         "people/notable-alumni/chris-adam",
@@ -12027,7 +12043,7 @@
         "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 473,
+      "word_count": 479,
       "notes": "2026-07-11: Spawned per operator's direct authorization revising the C5 privacy policy (see plan file Status Update). Subject is also this KB's own primary oral-history source -- a novel situation flagged transparently in Research Notes. Per operator's explicit instruction, personal/family detail from f_0566 (wife, daughters, neighborhood) deliberately excluded even though he published it himself; article covers camp history and public/professional role only. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -12071,6 +12087,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -12089,6 +12111,7 @@
       ],
       "open_questions": 3,
       "cross_links": [
+        "connections/institutional-lineage/lower-canada-college",
         "people/local-advisory-committee",
         "people/matt-aronson",
         "people/multi-year-index",
@@ -12096,7 +12119,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 314,
+      "word_count": 320,
       "notes": "2026-07-11: Spawned per operator's direct authorization revising the C5 privacy policy. Only 2 bare plaque-transcription facts exist; per operator's explicit choice, no invented tenure/roles/biography beyond what the plaques show. No new research conducted.",
       "tags": {
         "era": [
@@ -17298,6 +17321,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -17337,6 +17366,7 @@
       ],
       "open_questions": 0,
       "cross_links": [
+        "connections/institutional-lineage/lower-canada-college",
         "documents/green-triangle",
         "documents/kanawana-t-shirts-and-camp-art",
         "people/derek-walsh",
@@ -17349,7 +17379,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1282,
+      "word_count": 1295,
       "tags": [
         "traditions"
       ],
@@ -19128,7 +19158,66 @@
         "connections"
       ],
       "notes": "Split from canadian-camping-movement 2026-12-25 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "lower-canada-college",
+      "title": "Lower Canada College and Kanawana",
+      "wiki_folder": "connections/institutional-lineage",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_0842",
+        "f_1705",
+        "f_1707",
+        "f_1756",
+        "f_6340",
+        "f_6342",
+        "f_6343",
+        "f_6345",
+        "f_6346",
+        "f_6347"
+      ],
+      "sources_cited": [
+        "src_flickr_kanawana_plaque_album",
+        "src_ia_kanawana_report_1978",
+        "src_lcc_about",
+        "src_lcc_lion_2011_fall",
+        "src_lcc_lion_2011_spring",
+        "src_lcc_lion_2012_fall",
+        "src_lcc_lion_2017_spring",
+        "src_lcc_lion_2018_fall",
+        "src_lcc_lion_2018_spring",
+        "src_montrealer_mclean",
+        "src_oral_aronson",
+        "src_wayback_lcc_staffprofile_2001",
+        "src_ymf_ka_news_1978_10"
+      ],
+      "open_questions": 3,
+      "cross_links": [
+        "connections/related-camps/quebec-camp-landscape",
+        "people/dan-aronson",
+        "people/hay-finlay",
+        "people/joanna-hoad",
+        "people/matt-aronson",
+        "people/notable-alumni/stuart-mclean",
+        "traditions/cit-lit-program",
+        "traditions/motto-and-spelling"
+      ],
+      "file_id": null,
+      "word_count": 832,
+      "tags": [
+        "connections"
+      ],
+      "notes": "Split from founding-1894 2026-12-26 (project-docs/spinout-rule.md)."
     }
   ],
-  "article_count": 191
+  "article_count": 192
 }

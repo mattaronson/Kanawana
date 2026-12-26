@@ -1,7 +1,7 @@
 # Matt Aronson
 
 *Status: draft | Sources: 8*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -30,6 +30,7 @@ In the spring of 2026 the camp had to find a new place in Montreal for its buses
 
 ## Related Articles
 
+- [[connections/institutional-lineage/lower-canada-college|Lower Canada College and Kanawana]]
 - [[people/sean-day|Sean Day]]
 - [[traditions/chopsy|The Legend of Chopsy]]
 - [[traditions/cheers-and-yells|Cheers and Yells]]

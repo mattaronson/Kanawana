@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 6306,
+  "fact_count": 6309,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -20608,7 +20608,7 @@
     },
     {
       "fact_id": "f_1236",
-      "claim": "Stuart McLean attended Lower Canada College for high school before becoming a counsellor at Camp Kanawana in 1969. Both institutions use the motto 'Non Nobis Solum.' McLean is the only documented individual known to have attended both LCC and Kanawana, making him a confirmed personal bridge between the two institutions. However, no documented evidence exists of a deliberate motto adoption pathway from LCC to Kanawana.",
+      "claim": "Stuart McLean attended Lower Canada College for high school before becoming a counsellor at Camp Kanawana in 1969. Both institutions use the motto 'Non Nobis Solum.' McLean is the only documented individual known to have attended both LCC and Kanawana, making him a confirmed personal bridge between the two institutions. However, no documented evidence exists of a deliberate motto adoption pathway from LCC to Kanawana. || CORRECTION 2026-12-26: McLean is not the only one. See f_6345 and f_6346 for nine others, and f_1756 for Joanna Hoad.",
       "sources": [
         "src_ourkids_mclean",
         "src_montrealer_mclean"
@@ -26258,7 +26258,7 @@
     },
     {
       "fact_id": "f_1556",
-      "claim": "The 'Non Nobis Solum' motto shared by Lower Canada College and Camp Kanawana is coincidental: both derive independently from Cicero. LCC adopted it from founder Charles Fosbery's family crest (1909). LCC's current outdoor programs use Camp Minogami (near Shawinigan), not Kanawana.",
+      "claim": "The 'Non Nobis Solum' motto shared by Lower Canada College and Camp Kanawana is coincidental: both derive independently from Cicero. LCC adopted it from founder Charles Fosbery's family crest (1909). LCC's current outdoor programs use Camp Minogami (near Shawinigan), not Kanawana. || CORRECTION 2026-12-26: that the shared motto is coincidental is an inference and not shown by any document; the question is open. At least eleven people link the two places (f_6345, f_6346, f_1236, f_1756).",
       "sources": [
         "src_ia_penton_lcc",
         "src_facebook_ykanawana"
@@ -27383,7 +27383,7 @@
     },
     {
       "fact_id": "f_1615",
-      "claim": "A boat-shaped 'CITs of '96' plaque names Laura Penrose, Tara Ryan, Kirk Shannon, Heidi Shapiro, Marta Tanczarski, Melanie Taylor, Matthew Thomson, Matthew Woodrow, and Sian Slavicki; a companion black plaque reads 'This plaque is dedicated to the CIT of '96 for their hardwork & inspiration.' || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from cit-1996-2.jpg): cits: Laura Penrose, Tara Ryan, Kirk Shannon, Heidi Shapiro, Marta Tarczynski, Melanie Taylor, Matthew Thomson, Matthew Woodrow, Sian Slavicki. The text before this marker is the original record and is preserved unchanged. || NAME CORRECTED: 'Marta Tanczarski' is MARTA TARCZYNSKI. (p_292, 2026-08-28.) || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Laura Penrose' reads Laura Peronace; 'Marta Tarczynski' reads Marta Tarcznski; 'Matthew Woodrow' reads Matthew Woolhouse; 'Sian Slavicki' reads Sian Starke; note corrected: 'the plaque reads TARCZYNSKI' should be: TARCZNSKI, without a y; note corrected: 'all 9 names present and correct' should be: 9 names present, but Peronace, Woolhouse and Starke were misread; note corrected: 'A Viking-longship shape with shields along the gunwale' should be: a flag between two poles above a row of canoes seen end-on, on waves. PROBABLE, NOT CERTAIN: Matthew Woolhouse.",
+      "claim": "A boat-shaped 'CITs of '96' plaque names Laura Penrose, Tara Ryan, Kirk Shannon, Heidi Shapiro, Marta Tanczarski, Melanie Taylor, Matthew Thomson, Matthew Woodrow, and Sian Slavicki; a companion black plaque reads 'This plaque is dedicated to the CIT of '96 for their hardwork & inspiration.' || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from cit-1996-2.jpg): cits: Laura Penrose, Tara Ryan, Kirk Shannon, Heidi Shapiro, Marta Tarczynski, Melanie Taylor, Matthew Thomson, Matthew Woodrow, Sian Slavicki. The text before this marker is the original record and is preserved unchanged. || NAME CORRECTED: 'Marta Tanczarski' is MARTA TARCZYNSKI. (p_292, 2026-08-28.) || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Laura Penrose' reads Laura Peronace; 'Marta Tarczynski' reads Marta Tarcznski; 'Matthew Woodrow' reads Matthew Woolhouse; 'Sian Slavicki' reads Sian Starke; note corrected: 'the plaque reads TARCZYNSKI' should be: TARCZNSKI, without a y; note corrected: 'all 9 names present and correct' should be: 9 names present, but Peronace, Woolhouse and Starke were misread; note corrected: 'A Viking-longship shape with shields along the gunwale' should be: a flag between two poles above a row of canoes seen end-on, on waves. PROBABLE, NOT CERTAIN: Matthew Woolhouse. || CORRECTION 2026-12-26: Matthew Woolhouse is confirmed, by Matt Aronson and by the LCC Lion of Fall 2011, which gives Woolhouse and Kirk Shannon as cousins in the class of 1997. 'Woodrow' was a misreading.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -113567,6 +113567,76 @@
         "Lower Canada College"
       ],
       "date_ref": "1963",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6345",
+      "claim": "Eight Kanawana CITs of the 1990s were pupils of Lower Canada College. Class years are from the LCC Lion: Nick Martire '93 and Jackson Wightman '93 (CITs 1992); Toby Lyle '94, Adam Perritt '94 and Matt Aronson '95 (CITs 1993); Dan Aronson '96 (CIT 1995); Matthew Woolhouse '97 and Kirk Shannon '97, cousins (CITs 1996). Matt Aronson confirmed on 2026-12-26 that they are the same people.",
+      "sources": [
+        "src_lcc_lion_2011_fall",
+        "src_lcc_lion_2012_fall",
+        "src_lcc_lion_2018_fall",
+        "src_flickr_kanawana_plaque_album",
+        "src_oral_aronson"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Nick Martire",
+        "Jackson Wightman",
+        "Toby Lyle",
+        "Adam Perritt",
+        "Matt Aronson",
+        "Dan Aronson",
+        "Matthew Woolhouse",
+        "Kirk Shannon",
+        "Lower Canada College"
+      ],
+      "date_ref": "1992-1996",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6346",
+      "claim": "Ka-News, October 1978: 'Dave Scammell is busy studying at LCC.' The 1978 director's report has David Scammells on the staff and the 1979 staff plaque has Dave Scammells. Matt Aronson confirmed on 2026-12-26 that LCC here is Lower Canada College.",
+      "sources": [
+        "src_ymf_ka_news_1978_10",
+        "src_ia_kanawana_report_1978",
+        "src_flickr_kanawana_plaque_album",
+        "src_oral_aronson"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Dave Scammell",
+        "Lower Canada College"
+      ],
+      "date_ref": "1978",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6347",
+      "claim": "The word Kanawana does not occur in 18 Lower Canada College publications searched in December 2026: seventeen issues of the LCC Lion between Fall 2009 and Fall 2019, and the 2008-09 donor report.",
+      "sources": [
+        "src_lcc_lion_2011_spring",
+        "src_lcc_lion_2011_fall",
+        "src_lcc_lion_2012_fall",
+        "src_lcc_lion_2016_fall",
+        "src_lcc_lion_2017_spring",
+        "src_lcc_lion_2018_spring",
+        "src_lcc_lion_2018_fall"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Lower Canada College"
+      ],
+      "date_ref": "2009-2019",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "ralph_loop"
