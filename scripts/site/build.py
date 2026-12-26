@@ -114,6 +114,10 @@ class Site:
                 return ""
             u, w, h = got
             cap = (m.group(2) or "").strip() or html.escape(attrs.get("alt", ""))
+            # A caption is italic in the source, so a title inside one is upright and closes the <em> early.
+            # Captions are upright on the site: turn those tags around so that only the title is italic.
+            if re.search(r"</?em>", cap) and re.search(r"</?em>", cap).group() == "</em>":
+                cap = re.sub(r"<(/?)em>", lambda t: "<em>" if t.group(1) else "</em>", cap)
             first = first or dict(src=u, w=w, h=h, alt=html.unescape(attrs.get("alt", "")), cap=plain(cap))
             shape = "wide" if w > h * 1.9 else "tall" if h > w * 1.15 else ""
             return (f'<figure class="{shape}"><button class="zoom"><img loading="lazy" src="{u}" width="{w}" height="{h}" '
