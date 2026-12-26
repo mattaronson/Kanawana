@@ -20,7 +20,7 @@ From 1985 to 1988 the camp was missing from the association's lists of branch bo
 Walsh had run the camp until 1979 and was back ten years later as a volunteer. Jay Netherwood had just handed the job to his brother, [[people/bruce-netherwood|Bruce]].
 
 ![Plaque thanking the staff of 1979](../../assets/images/plaques/staff-1979.jpg)
-*A thank-you to the staff of 1979. The first name on it is Chris Adam, a name also found on the board ten years later. Copyright All rights reserved by Kanawana.*
+*A thank-you to the staff of 1979. The first name on it is Chris Adam, a name also found on the camp's governing board ten years later. Copyright All rights reserved by Kanawana.*
 
 ## The people behind the centennial
 

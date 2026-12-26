@@ -9,9 +9,9 @@ For nine summers a Netherwood ran Kanawana. Jay Netherwood was director from 198
 
 ## Promises to keep
 
-In 1984, before either of them was director, Bruce Netherwood was in charge of the CITs, the teenagers learning to be counsellors. Their board still hangs at camp. It has a canoe on dark water, eighteen names, Netherwood's across the bottom, and two lines from Robert Frost: "We have promises to keep / and miles to go before we sleep."[^2]
+In 1984, before either of them was director, Bruce Netherwood was in charge of the CITs, the teenagers learning to be counsellors. Their plaque still hangs at camp. It has a canoe on dark water, eighteen names, Netherwood's across the bottom, and two lines from Robert Frost: "We have promises to keep / and miles to go before we sleep."[^2]
 
-![The CIT board of 1984](../../assets/images/plaques/cit-1984.jpg)
+![The CIT plaque of 1984](../../assets/images/plaques/cit-1984.jpg)
 *The CITs of 1984, with Bruce Netherwood's name below the canoe. Copyright All rights reserved by Kanawana.*
 
 ## Jay's summers
@@ -63,7 +63,7 @@ At the South Shore YMCA he looked after Camp Burgess and Hayward and the day cam
 ## Sources
 
 [^1]: YMCA of Montreal, annual reports for 1986 to 1989 and 1995. That the two were brothers is the recollection of Matt Aronson, who has Jay Netherwood starting in 1985. The 1986 report lists both Peter Goddard and Jay Netherwood as director. <!-- f_1211 f_2091 f_2290 f_5772 src_oral_aronson -->
-[^2]: "'84 CIT's" board, Camp Kanawana. <!-- f_1610 src_flickr_kanawana_plaque_album -->
+[^2]: "'84 CIT's" plaque, Camp Kanawana. <!-- f_1610 src_flickr_kanawana_plaque_album -->
 [^3]: Kamp Kanawana director's report, 1987. <!-- src_ia_kanawana_report_1987 -->
 [^4]: Kamp Kanawana director's report, 1987. <!-- src_ia_kanawana_report_1987 -->
 [^5]: YMCA of Montreal, annual report, 1990. <!-- f_1867 src_ia_ymca_annual_1990 -->

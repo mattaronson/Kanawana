@@ -360,7 +360,7 @@ Facilities documented from the 1920s through the 1970s include:^5 ^11
 
 - **The Lookout**: A pre-existing structure on the site before Kanawana was founded — the oldest structure on the property^23
 - Two pavilions (a Dining Pavilion and a lakeside Pavilion, both new as of 1922)
-- **Dining Hall** (1911) — technically **Salle Julien Tassé**, renamed after the camp's caretaker of thirty-odd years following his death c. 1992–95. The name never entered ordinary use; everyone went on calling it the dining hall.^41 It is also the room where Kanawana's plaque wall hangs: all 151 surviving boards are mounted inside it. See [[people/julien-tasse|Julien Tassé]] and [[meta/plaque-audit|The Plaque Audit]].
+- **Dining Hall** (1911) — technically **Salle Julien Tassé**, renamed after the camp's caretaker of thirty-odd years following his death c. 1992–95. The name never entered ordinary use; everyone went on calling it the dining hall.^41 It is also the room where Kanawana's plaque wall hangs: all 151 surviving plaques are mounted inside it. See [[people/julien-tasse|Julien Tassé]] and [[meta/plaque-audit|The Plaque Audit]].
 - **Infirmary** (1920s?)^23
 ##### A dining hall extension that was drawn, and an architect who may be in another article
 

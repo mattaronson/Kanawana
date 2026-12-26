@@ -7,20 +7,20 @@
 
 Between the counsellor in the cabin and the [[people/directors-index|director of the camp]] there is usually a section director. This is the person who runs one age group or one program for the summer, whether that is the youngest boys, the Rangers, or the teenagers learning to be counsellors.
 
-Most of the names we have are on the walls of the dining hall, painted on the plaques and paddles that campers and staff left behind. Those boards show how often the person in charge had started out as a camper or a trainee.
+Most of the names we have are on the walls of the dining hall, painted on the plaques and paddles that campers and staff left behind. Those plaques show how often the person in charge had started out as a camper or a trainee.
 
 ## Working up
 
 It goes back a long way. In 1935 Howie Langille was director of the Senior Section, with Ernie Taylor over the Juniors and Lorne Hamilton over the Juveniles. Six years later [[people/howie-langille|Langille]] was Chief of the whole camp.[^1]
 
-Reiko Webster's name is on the board of the Counsellors in Training, or CITs, for 1986. In 1992 it is on another one, painted on a yellow paddle by that summer's CITs. This time it is at the bottom, with the words "Our Beloved Director."[^2]
+Reiko Webster's name is on the plaque of the Counsellors in Training, or CITs, for 1986. In 1992 it is on another one, painted on a yellow paddle by that summer's CITs. This time it is at the bottom, with the words "Our Beloved Director."[^2]
 
 ![The CIT paddle of 1992](../../assets/images/plaques/cit-1992.jpg)
 *The CITs' paddle of 1992, signed off to "Reiko Webster, our beloved director." Copyright All rights reserved by Kanawana.*
 
 David Leduc directed the Leaders in Training with Avigail Aronoff in 2002, and two years later [[people/david-leduc|Leduc]] was running the camp. One of the leaders they trained that summer was Matt Hamerman, who by 2006 was a section director too, in charge of the Coureurs de Bois.[^3]
 
-These are not rare cases. The names on the plaques include 86 people who can be followed from a camper's or trainee's board to a staff job on a later one.[^4] They are starred in the table in [[people/multi-year-index|The Names That Come Back]].
+These are not rare cases. The names on the plaques include 86 people who can be followed from a camper's or trainee's plaque to a staff job on a later one.[^4] They are starred in the table in [[people/multi-year-index|The Names That Come Back]].
 
 ![The Coureurs de Bois staff paddle of 2006](../../assets/images/plaques/c-de-bs-staff-2006.jpg)
 *The Coureurs de Bois staff of 2006, with Matt Hamerman as "SD," the section director. Copyright All rights reserved by Kanawana.*
@@ -29,7 +29,7 @@ These are not rare cases. The names on the plaques include 86 people who can be 
 
 The leadership program has had a director of its own at least since 1960, when Ron McCallum's name was painted under those of the CITs.[^5] Lynne Robinson, in 1975, was called the "Directress."[^6] Richard "Itche" Kerr had the job in [[people/staff-of-1977|1977]].[^7]
 
-The boards of the 1990s name them nearly every year. Sophie Caisse and Simon Heller were directors in 1993.[^8] Heller did it again in 1995 with Paula Cussen, and Rick Cordi followed in 1997.[^9] Maria English was CIT director in 1999 and 2000, and in the second summer worked beside a program director, Manuel Quiroga.[^10] [[traditions/cit-lit-program|The CIT/LIT Program]] tells what they were teaching.
+The plaques of the 1990s name them nearly every year. Sophie Caisse and Simon Heller were directors in 1993.[^8] Heller did it again in 1995 with Paula Cussen, and Rick Cordi followed in 1997.[^9] Maria English was CIT director in 1999 and 2000, and in the second summer worked beside a program director, Manuel Quiroga.[^10] [[traditions/cit-lit-program|The CIT/LIT Program]] tells what they were teaching.
 
 ## Rangers, juniors and seniors
 
@@ -60,9 +60,9 @@ The directors of the canoe-tripping camp at Lac Landron are listed in [[site/les
 [^7]: *Kamp Kanawana Director's Annual Report*, 1977. <!-- f_5821 src_ia_kanawana_report_1977 -->
 [^8]: CIT plaque, 1993. <!-- f_1568 src_flickr_kanawana_plaque_album -->
 [^9]: CIT plaques, 1995 and 1997. <!-- f_1614 f_1616 src_flickr_kanawana_plaque_album -->
-[^10]: CIT plaques, 1999 and 2000, and Staff 2000 board. The CIT plaque gives only the name Manuel; the staff board has it in full. <!-- f_1618 f_1620 f_1619 f_5896 src_flickr_kanawana_plaque_album -->
+[^10]: CIT plaques, 1999 and 2000, and Staff 2000 plaque. The CIT plaque gives only the name Manuel; the staff plaque has it in full. <!-- f_1618 f_1620 f_1619 f_5896 src_flickr_kanawana_plaque_album -->
 [^11]: Rangers plaque, 1959. <!-- f_1671 f_2401 src_flickr_kanawana_plaque_album -->
 [^12]: Rangers plaques, 2002 and 2003. <!-- f_1677 f_1678 src_flickr_kanawana_plaque_album -->
-[^13]: Rangers plaques, 2004 and 2005. The second has them as "Hannah S-Paris" and "Matt Iviott." Both names are on other boards in full. <!-- f_1679 f_1680 src_flickr_kanawana_plaque_album -->
+[^13]: Rangers plaques, 2004 and 2005. The second has them as "Hannah S-Paris" and "Matt Iviott." Both names are on other plaques in full. <!-- f_1679 f_1680 src_flickr_kanawana_plaque_album -->
 [^14]: JBC plaque, 2007. <!-- f_1633 src_flickr_kanawana_plaque_album -->
 [^15]: Senior Girl Staff plaque, 2008. <!-- f_1692 src_flickr_kanawana_plaque_album -->

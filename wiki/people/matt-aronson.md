@@ -9,7 +9,7 @@ Matt Aronson first came to Kanawana as a camper in 1985, and worked there on and
 
 ## Camper to Program Director
 
-Aronson was a camper for eight summers, from 1985 to 1992, and had [[people/sean-day|Sean Day]] as a counsellor.[^1] In 1993 came a summer as a counsellor-in-training. There were thirty-two CITs that year, and Aronson is second on the board that they left in the dining hall. The directors were Sophie Caisse and Simon Heller.[^2]
+Aronson was a camper for eight summers, from 1985 to 1992, and had [[people/sean-day|Sean Day]] as a counsellor.[^1] In 1993 came a summer as a counsellor-in-training. There were thirty-two CITs that year, and Aronson is second on the plaque that they left in the dining hall. The directors were Sophie Caisse and Simon Heller.[^2]
 
 ![The plaque of the C.I.T.'s of '93, yellow lettering on dark green](../../assets/images/plaques/cit-1993.jpg)
 *The CITs of 1993. Copyright All rights reserved by Kanawana.*
@@ -41,7 +41,7 @@ In the spring of 2026 the camp had to find a new place in Montreal for its buses
 
 [^1]: Oral history, Matt Aronson. <!-- src_oral_aronson -->
 [^2]: "C.I.T.'s of '93" plaque, Kanawana dining hall. <!-- f_1568 src_flickr_kanawana_plaque_album -->
-[^3]: Oral history, Matt Aronson. The staff board of 2002 also has the name. <!-- src_oral_aronson -->
+[^3]: Oral history, Matt Aronson. The staff plaque of 2002 also has the name. <!-- src_oral_aronson -->
 [^4]: Oral history, Matt Aronson. <!-- src_oral_aronson -->
 [^5]: Matt Aronson, "Spirit of Kanawana," https://kanawana.blogspot.com/ <!-- src_spirit_kanawana_blog -->
 [^6]: Les YMCA du Québec, *Rapport annuel 2009*. <!-- src_ymcaquebec_annualreport_2009 -->

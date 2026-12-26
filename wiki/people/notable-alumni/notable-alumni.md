@@ -25,16 +25,16 @@ Start with [[people/notable-alumni/stuart-mclean|Stuart McLean]], who came to vi
 
 ## Not for ourselves alone
 
-Many of these names are on one board at camp. [[traditions/pip-alumni-award|The Pip Award]] goes, most years, to a Kanawana person who has lived up to the motto, *Non Nobis Solum*, "Not for ourselves alone." It is named for a grandfather and a grandson, [[people/notable-alumni/pip-and-james-caddell|Pip and James Caddell]].
+Many of these names are on one plaque at camp. [[traditions/pip-alumni-award|The Pip Award]] goes, most years, to a Kanawana person who has lived up to the motto, *Non Nobis Solum*, "Not for ourselves alone." It is named for a grandfather and a grandson, [[people/notable-alumni/pip-and-james-caddell|Pip and James Caddell]].
 
-![A wooden board with small brass strips, each with a year and a name](../../../assets/images/plaques/pip-award-2026.jpg)
-*The Pip Award board in September 2026, with seventeen names. Photograph supplied by Matt Aronson.*
+![A wooden plaque with small brass strips, each with a year and a name](../../../assets/images/plaques/pip-award-2026.jpg)
+*The Pip Award plaque in September 2026, with seventeen names. Photograph supplied by Matt Aronson.*
 
 The first name on it is Richard Kerr, known at camp as "Itche." Kerr was honoured for volunteer work with people who have physical disabilities, and also wrote "On My Way to Kanawana," the camp's own song.[^1] You can read how it came to be written in [[traditions/camp-songs-cheers|the article on the camp's songs]].
 
 Jeniene Phillips-Birks, honoured in 2014, was a television journalist at CBC Montreal and a community volunteer.[^2] Marina Sharpe, a camper and then on the staff, is a lawyer and professor, an authority on the rights of refugees, who wrote a book about how the law protects them in Africa.[^3] Amy Ornstein is a pediatrician who speaks up for abused children. Karl Cernovitch is a leader in emergency medicine. Alexandra Olshefsky, a Ranger of 2002, became a public defender.[^4]
 
-Others on the board gave their best work to camps themselves. [[people/sam-lazarus|Sam Lazarus]] was a counsellor the younger campers ran to, and children still go to camp in his name. [[people/bruce-netherwood|Bruce Netherwood]] and [[people/sean-day|Sean Day]] each ran Kanawana for years, and [[people/jared-macsween|Jared MacSween]] runs a YMCA outdoor centre in Ontario.
+Others on the plaque gave their best work to camps themselves. [[people/sam-lazarus|Sam Lazarus]] was a counsellor the younger campers ran to, and children still go to camp in his name. [[people/bruce-netherwood|Bruce Netherwood]] and [[people/sean-day|Sean Day]] each ran Kanawana for years, and [[people/jared-macsween|Jared MacSween]] runs a YMCA outdoor centre in Ontario.
 
 ## What it did for them
 

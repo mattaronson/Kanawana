@@ -29,7 +29,7 @@ None of these is a record.
 - The six thousand people looking for a sock.
 - The arrival passage: the duffel bag, the dark, the loon, the canoe. It is a general picture, not anyone's account.
 - "No one underneath to say pass the milk."
-- "Maybe they were working from memory. Maybe they talked it over." Nobody recorded why the 1984 board says "we."
+- "Maybe they were working from memory. Maybe they talked it over." Nobody recorded why the 1984 plaque says "we."
 - "Who could have gone home," and the reading of the motto back into 1862 and 1900. No source connects them.
 
 ## Facts to be careful with
@@ -54,4 +54,4 @@ None of these is a record.
 Facts checked, voice left alone.
 - "Outlasted six directors" corrected to "at least eight". The directors' list has Seaman, Anderson, Turner, Robitaille, Walsh, Twynam, Goddard and Jay Netherwood all leaving between 1968 and 1989, inside Tasse's years at camp (about 1958 to at least 1990).
 - The 550 acres were cited to the 2026 guide, which does not give them. The camp's facilities page does.
-- Quotations from the 1900 report, The Green Triangle, the 1967 report, The Chestnut, the 1913 menu, the 1984 board and the pennant were compared with the text or the picture.
+- Quotations from the 1900 report, The Green Triangle, the 1967 report, The Chestnut, the 1913 menu, the 1984 plaque and the pennant were compared with the text or the picture.

@@ -199,5 +199,5 @@ McLean recorded "A Letter from Camp" for the *Vinyl Cafe* album *Up & Away* (201
 ## Review, 2026-12-25
 
 - In 1997 he "told stories about" Seaman. The source (f_5457) says that he talked about his memories of him. Corrected.
-- The 2009 Pip date now cites the award board (f_5830).
+- The 2009 Pip date now cites the award plaque (f_5830).
 - Not checked at first hand: the speech to camp directors (the cached PDF could not be read as text; f_0496, f_0497), and the *Thursday Report* items of 1997 and 2004 (f_5457), Wikipedia and CBC (KB facts).

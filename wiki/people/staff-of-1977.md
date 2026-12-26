@@ -99,10 +99,10 @@ The list was printed at the end of the season under the words "To the staff of 1
 
 ## Who came back
 
-Two summers later the staff board of 1979 has several of the same names on it, Sue Armstrong, Kevin Forster, Dave O'Donnell, Bob Woodhouse and "the Tassés" among them.[^7]
+Two summers later the staff plaque of 1979 has several of the same names on it, Sue Armstrong, Kevin Forster, Dave O'Donnell, Bob Woodhouse and "the Tassés" among them.[^7]
 
-![The staff board of 1979](../../assets/images/plaques/staff-1979.jpg)
-*"To the staff of '79, thank you verra large much!" The board hangs in the dining hall. Copyright All rights reserved by Kanawana.*
+![The staff plaque of 1979](../../assets/images/plaques/staff-1979.jpg)
+*"To the staff of '79, thank you verra large much!" The plaque hangs in the dining hall. Copyright All rights reserved by Kanawana.*
 
 Nancy Sawyer, who had helped with the hikes and trips in 1977, was assistant director of the whole camp by the spring of 1980. The camp newsletter that May found Sawyer interviewing staff and planning a reunion, while Julien and Yves Tassé sanded and painted the canoes. Forster had gone east to be director of Camp Glenburn in New Brunswick. "Good Luck Kev and Happy Kamping," the newsletter said.[^8]
 
@@ -124,5 +124,5 @@ Nancy Sawyer, who had helped with the hikes and trips in 1977, was assistant dir
 [^4]: Kamp Kanawana directors' reports, 1965, 1973 and 1977. <!-- f_6296 src_ia_kanawana_report_1965 src_ia_kanawana_report_1973 src_ia_kanawana_report_1977 -->
 [^5]: Kamp Kanawana director's report, 1977. <!-- src_ia_kanawana_report_1977 -->
 [^6]: Kamp Kanawana director's report, 1977. <!-- f_5818 src_ia_kanawana_report_1977 -->
-[^7]: Staff of 1979 board, Kanawana dining hall. <!-- src_flickr_kanawana_plaque_album -->
+[^7]: Staff of 1979 plaque, Kanawana dining hall. <!-- src_flickr_kanawana_plaque_album -->
 [^8]: *Ka-News*, May 1980. <!-- src_ka_news_1980 -->

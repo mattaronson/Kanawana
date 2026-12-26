@@ -9,9 +9,9 @@ Robert Evis, known as Robb, worked at Kanawana in the early 1990s and went on to
 
 ## At Kanawana
 
-Evis grew up in Montreal.[^1] By 1990 Evis was on the camp's staff. "Robert Evis" is the fifth name in the second column of the board that lists the staff of that summer.[^2] [[people/matt-aronson|Matt Aronson]], a trainee and then a junior counsellor in 1993 and 1994, remembers working alongside Evis in those summers.[^3] The board gives only names, so Evis's job at Kanawana is not known.
+Evis grew up in Montreal.[^1] By 1990 Evis was on the camp's staff. "Robert Evis" is the fifth name in the second column of the plaque that lists the staff of that summer.[^2] [[people/matt-aronson|Matt Aronson]], a trainee and then a junior counsellor in 1993 and 1994, remembers working alongside Evis in those summers.[^3] The plaque gives only names, so Evis's job at Kanawana is not known.
 
-![The Staff of 1990 board](../../assets/images/plaques/staff-1990.jpg)
+![The Staff of 1990 plaque](../../assets/images/plaques/staff-1990.jpg)
 *The staff of 1990. Robert Evis is the fifth name in the second column. Copyright All rights reserved by Kanawana.*
 
 ## Paddlefoot
@@ -33,7 +33,7 @@ Sue O'Rorke Evis "began her canoe tripping life as a camper at Taylor Statten Ca
 ## Sources
 
 [^1]: Paddlefoot, "Our Directors," http://paddlefoot.ca/our-director. <!-- f_5861 src_paddlefoot_director -->
-[^2]: "The Staff of 1990," board in the Kanawana dining hall. <!-- f_5880 src_flickr_kanawana_plaque_album -->
+[^2]: "The Staff of 1990," plaque in the Kanawana dining hall. <!-- f_5880 src_flickr_kanawana_plaque_album -->
 [^3]: Recollection of Matt Aronson. <!-- f_5871 src_oral_aronson -->
 [^4]: Paddlefoot, "Our History," http://paddlefoot.ca/our-history. <!-- f_5860 src_paddlefoot_history -->
 [^5]: Paddlefoot, https://paddlefoot.ca/. <!-- src_paddlefoot_home -->

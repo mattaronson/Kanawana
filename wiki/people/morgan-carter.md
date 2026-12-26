@@ -11,12 +11,12 @@ Morgan Carter directed Kanawana for three summers, from 2001 to 2003. Years late
 
 Carter followed [[people/joanna-hoad|Joanna Hoad]] as the director at camp in 2001.[^1] In those years Kanawana had a second director, whose job went on all year, and at first that was [[people/gary-white|Gary White]]. White left for the Westmount YMCA, and the association's report for 2002-03 has "Carter, Morgan M." in charge of the camp as Interim Director.[^2] No one is recorded in the year-round job for a while after that.
 
-The junior boys' counsellors of 2003 painted the whole chain of command on their board, by first names only: "Camp Director Morgan," then Marc, the assistant director, then Dave, the Chief, and the section directors, Matt and Laurie.[^3]
+The junior boys' counsellors of 2003 painted the whole chain of command on their plaque, by first names only: "Camp Director Morgan," then Marc, the assistant director, then Dave, the Chief, and the section directors, Matt and Laurie.[^3]
 
 ![The JBC's plaque of 2003, red lettering on blue](../../assets/images/plaques/junior-boys-counsellors-2003.jpg)
 *The junior boys' counsellors of 2003, with "Camp Director Morgan" at the top of the list on the right. Copyright All rights reserved by Kanawana.*
 
-Carter went canoe tripping as well. "Seven Days in Lav" is an undated board about a trip in La Vérendrye, the big wildlife reserve that Kanawana calls Lav for short. It has a birchbark canoe on it and ten names, with Morgan M. Carter's at the lower right of the list.[^4]
+Carter went canoe tripping as well. "Seven Days in Lav" is an undated plaque about a trip in La Vérendrye, the big wildlife reserve that Kanawana calls Lav for short. It has a birchbark canoe on it and ten names, with Morgan M. Carter's at the lower right of the list.[^4]
 
 [[people/david-leduc|David Leduc]] took over as director at camp in 2004.[^1]
 

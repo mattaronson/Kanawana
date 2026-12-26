@@ -407,7 +407,7 @@ seasons the reports never mention.
 
 **The plaque corpus.** Kanawana's cabin, section and staff plaques name people by season, and the person
 index built from them carries dated appearances for 1955, 1956, 1959–65, 1968, 1970, 1972, 1973, 1975,
-1979–90 and 1992–2010. A board naming a cabin's campers and their counsellor in a given summer was made
+1979–90 and 1992–2010. A plaque naming a cabin's campers and their counsellor in a given summer was made
 at camp, in that summer, for those people: it is direct physical evidence the season happened. That
 alone closes **1981–1984, 1989–90, 1992–93, 1995–97, 2002–04 and 2006–2010** [f_4850].^9 What it does not
 give is attendance. The corpus counts whoever appears on boards that survived, which swings from two

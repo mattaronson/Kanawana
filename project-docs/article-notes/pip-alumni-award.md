@@ -11,9 +11,9 @@
 
 ## Needs a decision
 
-- **Cernovitch or Cernovich.** The board has the first and the YMCA's release of 2026 has the second (`c_073`). The article follows the board and gives the other in a footnote.
+- **Cernovitch or Cernovich.** The plaque has the first and the YMCA's release of 2026 has the second (`c_073`). The article follows the plaque and gives the other in a footnote.
 - **The wording of the rules.** The old article quoted the award as going to the person who "best exemplifies the values of Non Nobis Solum" and cited the 2017 and 2018 releases. The releases of 2015, 2016, 2024 and 2026 that can be read say "best exemplifies the values of selflessness and contribution to the community." The article uses the second.
-- **Bruce Netherwood at camp.** The old table said "late 1980s-1990s." A CIT board names Netherwood in 1984, and the directorship ran to 1994. The article says "Camp director."
+- **Bruce Netherwood at camp.** The old table said "late 1980s-1990s." A CIT plaque names Netherwood in 1984, and the directorship ran to 1994. The article says "Camp director."
 - **Carol Skinner's death.** The old article called it undated. `people/notable-alumni/carol-skinner` dates it to 30 or 31 January 2021.
 
 ## Longer version
@@ -75,20 +75,20 @@ Caddell died on October 16, 2005 in Tupiza, Bolivia, at age 32, of pulmonary ede
 | 2020 | — | *No entry on the plaque* | — |
 | 2021 | — | *No entry on the plaque* | — |
 | 2022 | Karl Cernovitch | *Not yet established* | "A leader in emergency medicine"^23 ^28 |
-| 2023 | [[people/sean-day\|Sean Day]] | Camper, counsellor, then Director of Camp YMCA Kanawana and Regional Director of Camps, 2005 – April 2023 | Named on the plaque only; no citation for the award beyond the board itself^28 |
+| 2023 | [[people/sean-day\|Sean Day]] | Camper, counsellor, then Director of Camp YMCA Kanawana and Regional Director of Camps, 2005 – April 2023 | Named on the plaque only; no citation for the award beyond the plaque itself^28 |
 | 2024 | Dr. James Orbinski | Counsellor; on staff by about 1978 [f_5886] | President MSF International Council; accepted 1999 Nobel Peace Prize; Officer of the Order of Canada; Principal, Massey College, U of T^5 |
 | 2025 | Alexandra Olshefsky | Camper through 2002; **Ranger 2002**; **Knight of Kanawana 2002** | Public defender and community volunteer^23 |
 | 2026 | [[people/jared-macsween\|Jared MacSween]] | Camper 1982–86; staff 1987–91 | General Manager, YMCA Cedar Glen Outdoor Centre; Manager of Training, YMCA Ontario Regional Development Centre 2012–24; 20+ years in youth work — transitional housing in Toronto, a City of Montreal/YMCA youth drop-in centre, and YMCAs of Quebec camping programmes; BA Applied Human Science and Diploma in Social Studies, Concordia^23 |
 
 **The count, fixed by three ordinals.** The 2015 release calls Terry Mosher **"the eighth person to receive the award"**, YMCA Quebec calls Orbinski **the 15th recipient** (2024), and the 2026 release calls Jared MacSween **the 17th** — so the 16th falls in **2025**.^5 ^23 ^27 **The 2015 ordinal is the one that anchors the early years**, and it was found on 2026-09-07 in a page this project had cached and cited for eight facts without using this sentence. Counting the table above through 2015 gives exactly eight recipients, which it does only if **2010 had no award** — so the blank row there is now corroborated from outside the table rather than inferred from a gap in the newsroom. The release's list of previous recipients is *selective*: it omits Bruce Netherwood (2011) and Chris Adam (2017). But the names it does carry run in **chronological order**, which places **Karl Cernovich** between Amy Ornstein (2019) and James Orbinski (2024), and **Alexandra Olshefsky** after Orbinski — making Olshefsky the 16th, of 2025, and putting Cernovich in one of 2020–2023.
 
-**One recipient was already on this wiki's walls.** Alexandra Olshefsky, named in the 2026 release as a past recipient, is documented on two photographed dining-hall plaques from the 2002 season: the **Rangers 2002** board, which names her among eight Rangers, and the **Order of the Knights of Kanawana** roll, which carries "Lady Ali Olshefsky" for 2002 [f_4815]. The operator, who was staff that year, confirms she was a camper through 2002 and was knighted that summer [f_4816]. **Checked against the twenty-nine-name Knights roll, hers is the only name that also appears among the sixteen known Pip recipients** — knighted as a camper for mastery inside the camp, and given the Pip more than twenty years later for what she carried out of it. It is the first time this project can follow a Knight of Kanawana past the gate [f_4818]. *(This article stated an hour earlier that she appeared nowhere else in the wiki or KB. That was false and unchecked; see [f_4808].)*
+**One recipient was already on this wiki's walls.** Alexandra Olshefsky, named in the 2026 release as a past recipient, is documented on two photographed dining-hall plaques from the 2002 season: the **Rangers 2002** plaque, which names her among eight Rangers, and the **Order of the Knights of Kanawana** roll, which carries "Lady Ali Olshefsky" for 2002 [f_4815]. The operator, who was staff that year, confirms she was a camper through 2002 and was knighted that summer [f_4816]. **Checked against the twenty-nine-name Knights roll, hers is the only name that also appears among the sixteen known Pip recipients** — knighted as a camper for mastery inside the camp, and given the Pip more than twenty years later for what she carried out of it. It is the first time this project can follow a Knight of Kanawana past the gate [f_4818]. *(This article stated an hour earlier that she appeared nowhere else in the wiki or KB. That was false and unchecked; see [f_4808].)*
 
 **On the spelling.** Three documents give **Olshefsky** — both 2002 plaques and the 2026 release; the operator recalled *Olshevsky*. The documented spelling stands under the standing directive, and two of the three documents are contemporary painted records of that season [f_4817].
 
 #### The plaque, photographed 2026
 
-The award has a board at camp, and it is the only complete record of the roll this project holds. It was
+The award has a plaque at camp, and it is the only complete record of the roll this project holds. It was
 photographed and supplied by the operator on **15 September 2026**.^28 A bilingual header plate sits over
 two columns of engraved year strips, seventeen of them, running 2007 to 2026. Every strip is transcribed
 into the table above. [f_5830]
@@ -100,12 +100,12 @@ monde au-delà du camp." And in English: "In memory of Philip "Pip" Caddell (Kan
 (Kanawana '83-'91). Presented to Kanawanians who represent the values of Non Nobis Solum in the world beyond
 camp." [f_5833] The camp years on the plate agree with what this article already had for both men, so they
 corroborate rather than add. The French demonym does something else: **Kanawanien(ne)s**, gender-inclusive,
-engraved on a board still being added to in 2026. That is the same word that hid a 1978 *Ka-News* issue from
+engraved on a plaque still being added to in 2026. That is the same word that hid a 1978 *Ka-News* issue from
 this project's keyword triage, which classified it as never naming the camp because it spells the demonym
 only in French. The form is the camp's own usage, not one newsletter's.
 
 **Three years have no strip: 2010, 2020 and 2021.** The 2010 blank was already here, derived on 2026-09-07
-from Mosher's published ordinal; the board now attests it directly rather than by arithmetic. The 2020 and
+from Mosher's published ordinal; the plaque now attests it directly rather than by arithmetic. The 2020 and
 2021 absence is new, and it does not stand alone. [[traditions/order-of-owens|The Order of Owens]] records
 the same two-season interruption in its own roster, read there against Sean Day's announcement that YMCA
 Quebec would keep the overnight camp closed for 2021, a second consecutive closed summer. **Two separate
@@ -114,12 +114,12 @@ award records, one for campers and one for alumni, now show the same gap**, neit
 has none.
 
 **And the 2023 award went to the man who was running the camp.** Sean Day directed Kanawana from 2005 until
-April 2023 and received an award given, in the board's own words, for representing the camp's values "in the
+April 2023 and received an award given, in the plaque's own words, for representing the camp's values "in the
 world beyond camp." Nothing here explains the choice or dates the presentation within the year, and the
 coincidence with his departure is noted rather than interpreted.
 
 **A disagreement the plaque opens.** The 2022 strip is engraved **Cernovitch**; the YMCA release this article
-took the name from spells it **Cernovich**. The same board hyphenates **Phillips-Birks** where the release
+took the name from spells it **Cernovich**. The same plaque hyphenates **Phillips-Birks** where the release
 prints it open. Both are documented sources, so the standing direction that oral history yields to documents
 does not reach this and it is not resolved here — see `c_073`. The table above keeps the plaque's spelling
 for Cernovitch and Phillips-Birks and flags the alternative here; a third and independent source, a
@@ -130,7 +130,7 @@ professional register or a broadcast credit, would settle either. [f_5832]
 
 Searching for an obituary on 2026-09-05 found none — the several Carol and Carol Ann Skinner obituaries that surface belong to other people. It did, however, recover biography this article did not have: she was diagnosed with **ALS on 19 September 2013**, after her legs failed her while she was skating on the Rideau Canal earlier that year; she was a longtime **Kirkland** resident and a **McGill art history graduate**; she lived in **Ottawa** with her husband **Travis Skinner**; she gave up her work as an art therapist with the Canadian Mental Health Association because of the illness; and her teams raised more than **$26,000** across four annual ALS walks [f_4821].^24 ^25 **The two newspaper features that carry all this in full were not read** — both sit on PressReader, which returned HTTP 403. That is an access failure, not an absence, and the same is true of the obituary: it is unfound, not shown not to exist.
 
-**That gap is closed, by the award's own board.** This paragraph read, until 2026-09-15, that fourteen recipients preceded Orbinski, that this article could name only thirteen, and that the fourteenth was "either a 2010 recipient or a second award somewhere in 2020–2023." It is the second: **Sean Day, 2023**. The plaque photographed at camp carries seventeen engraved year strips and every one of them is transcribed into the table above. [f_5830] The arithmetic now closes from three directions at once rather than one: counting the board through 2015 gives eight, and the 2015 release calls Mosher the eighth; counting the strips before Orbinski gives fourteen, and YMCA Quebec calls Orbinski the fifteenth; Olshefsky is then sixteenth and MacSween seventeenth, which is what the 2026 release says of MacSween. Three published ordinals, three matches, and no slack left for a recipient the board does not name.
+**That gap is closed, by the award's own plaque.** This paragraph read, until 2026-09-15, that fourteen recipients preceded Orbinski, that this article could name only thirteen, and that the fourteenth was "either a 2010 recipient or a second award somewhere in 2020–2023." It is the second: **Sean Day, 2023**. The plaque photographed at camp carries seventeen engraved year strips and every one of them is transcribed into the table above. [f_5830] The arithmetic now closes from three directions at once rather than one: counting the plaque through 2015 gives eight, and the 2015 release calls Mosher the eighth; counting the strips before Orbinski gives fourteen, and YMCA Quebec calls Orbinski the fifteenth; Olshefsky is then sixteenth and MacSween seventeenth, which is what the 2026 release says of MacSween. Three published ordinals, three matches, and no slack left for a recipient the plaque does not name.
 
 **The 2019 recipient is confirmed twice over, and this article owes a correction on how it nearly lost her.** Dr. Amy Ornstein received the Pip Alumni Award in 2019 — confirmed by a member of the Pip Awards committee [f_4803],^22 and then **in print**: the sponsor's own 2026 news release lists among previous recipients "Dr. Amy Ornstein, an advocate for abused children" [f_4807].^23 She is Professor of Pediatrics and Head of the Division of General Pediatrics at Dalhousie University, and Medical Director of the IWK Suspected Trauma and Abuse Response Team; her degrees include a **BSc from Concordia** and an **MDCM from McGill** [f_4799].^21
 
@@ -213,6 +213,6 @@ In his memory, the annual "Five-Hole Sam" street hockey jamboree ("SAM JAM"), or
 ## Review, 2026-12-25
 
 - Table: Patten worked at YMCA day camps as a student (was "went to"); Sean Day was director from 2005 to 2023 and regional director (was only "stepped down"); MacSween is general manager of Cedar Glen.
-- "Only person to have both honours" now rests on the two boards, since the Knights' roll stops at 2009.
+- "Only person to have both honours" now rests on the two plaques, since the Knights' roll stops at 2009.
 - The Andrew Caddell quotation in f_1458 is not in the cached 2016 release; the original page is not cached. Kept on the KB fact.
 - Cernovitch or Cernovich is still open (c_073).

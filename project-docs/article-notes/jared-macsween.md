@@ -4,7 +4,7 @@
 
 1. **[Important]** What did he do at Kanawana in 1987–91? The release gives the span and nothing else.
    Section, role, and whether he was ever a director or a tripper are all unknown. One of the five
-   years now has physical evidence: **he is painted on the "Staff of 1990" board**, which names staff
+   years now has physical evidence: **he is painted on the "Staff of 1990" plaque**, which names staff
    without giving roles.^2
 2. **[Important]** What is his connection to Concordia's Applied Human Science department? That
    department is the descendant of the Sir George Williams programme Hedley Dimock built out of YMCA
@@ -71,7 +71,7 @@ for the count and what remains unaccounted for.
 
 1. **[Important]** What did he do at Kanawana in 1987–91? The release gives the span and nothing else.
    Section, role, and whether he was ever a director or a tripper are all unknown. One of the five
-   years now has physical evidence: **he is painted on the "Staff of 1990" board**, which names staff
+   years now has physical evidence: **he is painted on the "Staff of 1990" plaque**, which names staff
    without giving roles.^2
 2. **[Important]** What is his connection to Concordia's Applied Human Science department? That
    department is the descendant of the Sir George Williams programme Hedley Dimock built out of YMCA
@@ -97,7 +97,7 @@ for the count and what remains unaccounted for.
 #### Sources
 
 1. YMCA Quebec news release, "Jared MacSween Receives Camp YMCA Kanawana 'Pip' Award," Saint-Sauveur, 31 August 2026 [src_ymca_quebec_pip_macsween_2026]. The camper and staff years, both YMCA posts, the Concordia degrees, the Toronto residence and hockey coaching, the award dates, and the Caddell quotation. See [f_4805], [f_4806], [f_4810].
-2. Kanawana Flickr "Plaque" album, the "Staff of 1990" board, `assets/images/plaques/staff-1990.jpg` [src_flickr_kanawana_plaque_album]. See [f_5881].
+2. Kanawana Flickr "Plaque" album, the "Staff of 1990" plaque, `assets/images/plaques/staff-1990.jpg` [src_flickr_kanawana_plaque_album]. See [f_5881].
 
 #### Research Notes
 
@@ -112,8 +112,8 @@ release — no staff page, no news item, no directory entry. Recorded so a later
 NOT DONE, deliberately: no attempt was made to find personal information about a living private
 individual. Everything here is a professional role or a camp role stated in a public news release. -->
 
-<!-- CORRECTED 2026-12-22: this article said he did not appear in the plaque person index and cited the boards for a negative. The 1990 staff board had been transcribed as "Jared MacTavish", flagged low confidence. An enlargement reads MacSween (f_5881). The negative was a transcription error. -->
+<!-- CORRECTED 2026-12-22: this article said he did not appear in the plaque person index and cited the plaques for a negative. The 1990 staff plaque had been transcribed as "Jared MacTavish", flagged low confidence. An enlargement reads MacSween (f_5881). The negative was a transcription error. -->
 
 ## Review, 2026-12-25
 
-- No factual errors found and no changes made. The news release and the 1990 board were checked.
+- No factual errors found and no changes made. The news release and the 1990 plaque were checked.

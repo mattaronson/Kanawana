@@ -21,7 +21,7 @@ There was always something to mend. In 1964 the last toilets in camp were change
 
 The next winter he and the camp's woods produced 22,000 board feet of lumber and about a hundred cords of firewood. That, said the report for 1965, "would tell any Camp Committee member that Julien Tasse was hard at work last winter."
 
-Madame Tassé worked too. She did the camp's laundry in the summer, and for six weeks before opening day she cooked for the advance party, the crew that came up early to get the place ready.[^3] They were most likely the Advance Guard, who left boards of their own in the dining hall. On those of 1963 and 1964 Julien Tassé's name is set above the rest, between two painted arrows.[^4]
+Madame Tassé worked too. She did the camp's laundry in the summer, and for six weeks before opening day she cooked for the advance party, the crew that came up early to get the place ready.[^3] They were most likely the Advance Guard, who left plaques of their own in the dining hall. On those of 1963 and 1964 Julien Tassé's name is set above the rest, between two painted arrows.[^4]
 
 ![Advance Guard 63 plaque, with Julien Tassé's name between two arrows](../../assets/images/plaques/advance-guard-1963.jpg)
 *The Advance Guard of 1963. Copyright All rights reserved by Kanawana.*
@@ -40,16 +40,16 @@ By 1976 his title was Maintenance Supervisor, and his son Yves was working with 
 
 > "I'm still overwhelmed at the amount of patching up, transplants, repair work and construction that this man does every summer. Kanawana is truly fortunate to have such a capable caretaker as Julien, particularly during this time of construction and renovation."
 
-On the thank-you board that was painted for the staff of 1979, nearly everybody has a first and last name. The caretaker's family are simply "The Tassé's."[^11] The staff list for that summer calls Julien the Site Manager, with Yves and Mario Tassé on maintenance.[^12]
+On the thank-you plaque that was painted for the staff of 1979, nearly everybody has a first and last name. The caretaker's family are simply "The Tassé's."[^11] The staff list for that summer calls Julien the Site Manager, with Yves and Mario Tassé on maintenance.[^12]
 
 ## Father and son
 
-Julien and Yves were together on the Advance Guard's board in 1986, painted around a great fist gripping a post.[^13] In those years the camp's big maples were dying, and it fell to the Tassés to cut them down, a story told in [[traditions/acid-rain|The Stranger with the Chainsaw]].
+Julien and Yves were together on the Advance Guard's plaque in 1986, painted around a great fist gripping a post.[^13] In those years the camp's big maples were dying, and it fell to the Tassés to cut them down, a story told in [[traditions/acid-rain|The Stranger with the Chainsaw]].
 
 ![Advance Guard 86 plaque, with a painted fist gripping a post](../../assets/images/plaques/advance-guard-1986.jpg)
 *The Advance Guard of 1986, with Yves Tassé at the top left and Julien at the top right. Copyright All rights reserved by Kanawana.*
 
-Both of them are on the staff board of 1990 as well.[^14] It is the last one known with Julien's name.
+Both of them are on the staff plaque of 1990 as well.[^14] It is the last one known with Julien's name.
 
 ## Salle Julien Tassé
 

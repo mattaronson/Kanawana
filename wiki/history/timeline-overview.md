@@ -166,7 +166,7 @@ What a summer there is like now is in [[history/kanawana-today|Kanawana Today]].
 [^47]: YMCA of Montreal, annual report, 1995; recollections of Matt Aronson. <!-- f_5717 src_ymf_sgw_ymca_annual_report_1995 src_oral_aronson -->
 [^48]: Camp YMCA Kanawana website, December 2005; recollections of Matt Aronson. <!-- src_oral_aronson -->
 [^49]: YMCA of Montreal, annual report, 2006. The idea dates from the fall of 2005. <!-- src_ymf_sgw_ymca_annual_report_2006 -->
-[^50]: Pip Award board, Camp Kanawana. <!-- f_5830 src_photo_pip_award_plaque_2026 -->
+[^50]: Pip Award plaque, Camp Kanawana. <!-- f_5830 src_photo_pip_award_plaque_2026 -->
 [^51]: YMCA of Montreal, annual report, 2009. <!-- src_ymf_sgw_ymca_annual_report_2009 -->
 [^52]: YMCA Quebec, announcement of 11 August 2014. <!-- src_ymca_quebec_newsroom_2014 -->
 [^53]: YMCAs of Québec, community and impact reports. <!-- src_ia_ymca_montreal_fonds_collection -->

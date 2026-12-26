@@ -14,7 +14,7 @@
 5. [Nice-to-have] Is the award connected to a specific canoe trip, section, or ceremony — and where is it presented? The Pip Award has a documented ceremony; nothing is yet documented for this one.
 6. [Nice-to-have] "Susan Owen" (1992) is one letter from the award's own name. Coincidence is by far the likeliest explanation, but worth a single confirming check rather than an assumption.
 7. [Important] Resolve the two paddle-vs-roster spelling discrepancies: Oscar/Oskar Newsam (2008) and Russell/Russel Donahue (2009). The 2009 case differs *between the two paddles*, so a closer read of both artifacts — not just one — is needed.
-8. [Important] Both photographed paddles begin at 2005. What carries the 1976–2004 roster at camp — an earlier paddle, a board, or a written record? Locating it would move four decades of this roster from operator account to primary artifact, and would also settle the Norrey Owens namesake question (Open Questions 1–2).
+8. [Important] Both photographed paddles begin at 2005. What carries the 1976–2004 roster at camp — an earlier paddle, a plaque, or a written record? Locating it would move four decades of this roster from operator account to primary artifact, and would also settle the Norrey Owens namesake question (Open Questions 1–2).
 9. [Nice-to-have] Several Order of Owens recipients also appear on the [[traditions/traditions-and-culture|Knights of Kanawana]] roll — Denys Lawrence (Owens 1977; knighted 1980) and Dylan Applebaum (knighted 2009; Owens 2010) among them. Are the two honours formally related, sequential, or independent?
 
 ## Needs a decision
@@ -232,7 +232,7 @@ not the summer directorship.)*
 5. [Nice-to-have] Is the award connected to a specific canoe trip, section, or ceremony — and where is it presented? The Pip Award has a documented ceremony; nothing is yet documented for this one.
 6. [Nice-to-have] "Susan Owen" (1992) is one letter from the award's own name. Coincidence is by far the likeliest explanation, but worth a single confirming check rather than an assumption.
 7. [Important] Resolve the two paddle-vs-roster spelling discrepancies: Oscar/Oskar Newsam (2008) and Russell/Russel Donahue (2009). The 2009 case differs *between the two paddles*, so a closer read of both artifacts — not just one — is needed.
-8. [Important] Both photographed paddles begin at 2005. What carries the 1976–2004 roster at camp — an earlier paddle, a board, or a written record? Locating it would move four decades of this roster from operator account to primary artifact, and would also settle the Norrey Owens namesake question (Open Questions 1–2).
+8. [Important] Both photographed paddles begin at 2005. What carries the 1976–2004 roster at camp — an earlier paddle, a plaque, or a written record? Locating it would move four decades of this roster from operator account to primary artifact, and would also settle the Norrey Owens namesake question (Open Questions 1–2).
 9. [Nice-to-have] Several Order of Owens recipients also appear on the [[traditions/traditions-and-culture|Knights of Kanawana]] roll — Denys Lawrence (Owens 1977; knighted 1980) and Dylan Applebaum (knighted 2009; Owens 2010) among them. Are the two honours formally related, sequential, or independent?
 
 #### Related Articles
@@ -270,6 +270,6 @@ not the summer directorship.)*
 
 ## Review, 2026-12-25
 
-- The 1982 board also marks Lac Bruchési; the article now says "and other lakes".
+- The 1982 plaque also marks Lac Bruchési; the article now says "and other lakes".
 - L&V 2020 was not "everyone playing from home" but volunteers taking up challenges on their own and online (f_2007).
 - Ids added to the three plaque notes. All 54 names agree with f_1989 and f_1990.

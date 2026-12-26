@@ -37,8 +37,8 @@ In 2022 the YMCAs of Québec reported that Sam's family and friends had come tog
 
 In 2013 the [[traditions/pip-alumni-award|Pip Award]], which honours Kanawanians who live by the camp's motto in the wider world, went to "Sam Lazarus & the Lazarus Family."[^14]
 
-![The Pip Award board at Camp Kanawana](../../assets/images/plaques/pip-award-2026.jpg)
-*The Pip Award board. Sam Lazarus and his family are on the strip for 2013. Copyright All rights reserved by Kanawana.*
+![The Pip Award plaque at Camp Kanawana](../../assets/images/plaques/pip-award-2026.jpg)
+*The Pip Award plaque. Sam Lazarus and his family are on the strip for 2013. Copyright All rights reserved by Kanawana.*
 
 ## Related Articles
 
@@ -61,4 +61,4 @@ In 2013 the [[traditions/pip-alumni-award|Pip Award]], which honours Kanawanians
 [^11]: CBC News, "Annual street hockey jamboree honours Montreal West native," 21 August 2015. <!-- f_1140 src_cbc_sam_jam_2015 -->
 [^12]: YMCAs of Québec, impact report, 2022. Translated from the French: "Pour une autre année encore" and "vivre la magie du Camp YMCA Kanawana." <!-- f_5786 src_ymf_ymca_impact_report_2022_fr src_ymf_ymca_impact_report_2022_eng -->
 [^13]: The Sam Lazarus Fund, Fondation des YMCA du Québec, donation page on Zeffy. <!-- f_1141 src_zeffy_lazarus_fund -->
-[^14]: Pip Award board, Camp Kanawana. <!-- f_5830 src_photo_pip_award_plaque_2026 -->
+[^14]: Pip Award plaque, Camp Kanawana. <!-- f_5830 src_photo_pip_award_plaque_2026 -->

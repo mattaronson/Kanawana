@@ -5,7 +5,7 @@
 
 ## Overview
 
-John Cleghorn ran the Royal Bank of Canada. Before that he chaired the board of the Montreal YMCA, and long before that he was a Ranger at Kanawana, one of a small group of older campers, with his name on a painted board in the dining hall. He was a camper, then a counsellor, then the father of campers, and he kept coming back to paddle.
+John Cleghorn ran the Royal Bank of Canada. Before that he chaired the board of the Montreal YMCA, and long before that he was a Ranger at Kanawana, one of a small group of older campers, with his name on a painted plaque in the dining hall. He was a camper, then a counsellor, then the father of campers, and he kept coming back to paddle.
 
 ## Rangers 56
 
@@ -40,7 +40,7 @@ The YMCA's report of the evening went back to the beginning: "John's early exper
 
 He led the Royal Bank until 2001. Afterwards he was chairman of Canadian Pacific Railway and of the engineering company SNC-Lavalin, and from 1996 to 2003 he was chancellor of Wilfrid Laurier University. He is an Officer of the Order of Canada and a Companion of the Canadian Business Hall of Fame.[^1] YMCA Canada named him to its Fellowship of Honour.[^6]
 
-In 2012 Kanawana gave him an honour of its own, [[traditions/pip-alumni-award|the Pip Award]], for people who carry what they learned at camp into the wider world.[^7] His name is on two boards at Kanawana now, that one and the Rangers' of 1956.
+In 2012 Kanawana gave him an honour of its own, [[traditions/pip-alumni-award|the Pip Award]], for people who carry what they learned at camp into the wider world.[^7] His name is on two plaques at Kanawana now, that one and the Rangers' of 1956.
 
 ## Related Articles
 
@@ -59,4 +59,4 @@ In 2012 Kanawana gave him an honour of its own, [[traditions/pip-alumni-award|th
 [^4]: Oral history, Matt Aronson, 2024. <!-- src_oral_aronson -->
 [^5]: *Ka-News*, February 1979. <!-- f_5221 src_ymf_ka_news_1979_02 -->
 [^6]: "John Cleghorn," Wikipedia. <!-- src_wikipedia_john_cleghorn -->
-[^7]: Pip Award board, Camp YMCA Kanawana, photographed in September 2026; YMCAs of Québec, "ALS Advocate Carol Skinner Receives Camp YMCA Kanawana 'Pip' Alumni Award," 15 June 2016, which lists earlier recipients. <!-- f_5830 src_photo_pip_award_plaque_2026 src_ymca_quebec_pip_skinner -->
+[^7]: Pip Award plaque, Camp YMCA Kanawana, photographed in September 2026; YMCAs of Québec, "ALS Advocate Carol Skinner Receives Camp YMCA Kanawana 'Pip' Alumni Award," 15 June 2016, which lists earlier recipients. <!-- f_5830 src_photo_pip_award_plaque_2026 src_ymca_quebec_pip_skinner -->

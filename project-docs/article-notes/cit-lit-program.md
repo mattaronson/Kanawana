@@ -9,7 +9,7 @@
 ## Needs a decision
 
 - **When the CIT program began.** The camp's list of facts says the 1960s [f_0325]. The CFCF broadcast of 26 June 1941 describes it as established [f_2461]. The article follows 1941 and mentions the other in a footnote.
-- **Ron McCallum, 1960.** The board says only "Director" (`c_013`). The article reads this as director of the CITs, because A. Ross Seaman ran the camp.
+- **Ron McCallum, 1960.** The plaque says only "Director" (`c_013`). The article reads this as director of the CITs, because A. Ross Seaman ran the camp.
 - **1971 and 1973.** The changes of those years were quoted in the old open question without a fact id. They are cited to the two directors' reports by name, and need facts of their own.
 
 ## Longer version
@@ -27,7 +27,7 @@ Camp Kanawana's Counsellor-in-Training (CIT) and Leader-in-Training (LIT) progra
 
 **The Counsellor-in-Training programme was running at Kanawana by 1941 at the latest.** This article previously dated its introduction to the 1960s; that was wrong by at least twenty years, and the correction comes from the camp's own radio broadcast. On CFCF on 26 June 1941, Chief Howie Langille set out the whole leadership ladder on air: fifty-eight counsellors took that year's training course, the Personnel Committee under J. W. Perks of the Protestant School Board selected forty-five, others were taken as Assistant Counsellors, and below them "our youngest group to receive leadership training are known as **Counsellors in Training**, and are selected from our most experienced campers. Of course it is the hope and ambition of each of these to become a counsellor after several years of experience and training."^7 A leadership pipeline from experienced camper to counsellor was therefore formal, named and publicly described before the Second World War.^1 A. Ross Seaman's directorship (1959–1968) — which also oversaw the 1959 section renaming and the La Vérendrye canoe-tripping expansion — provides the most likely institutional context for the CIT program's creation, though no source directly credits Seaman with introducing it specifically. The earliest documented CIT cohort is captured on a 1960 dining-hall plaque naming Ron McCallum simply as "Director" — most likely of the CIT/leadership program specifically rather than of the camp, since A. Ross Seaman is documented as overall director that year, though this remains conflict **c_013**, not settled.^2 Grand Portage served as the CIT director's cabin through the 1980s and 1990s.^3
 
-From 1975 onward — the earliest post-1960 CIT record, a plaque naming Lynne Robinson as "Directress" — and regularly through the 1980s, 1990s and into the early 2000s, the program appears on surviving dining-hall and canoe-board plaques, naming successive cohorts and their program directors year over year.^2 This — a continuity record that, taken together with the 1960 plaque, spans at least three and a half decades before the program's most recent documented form. Individual CITs and program directors named on these plaques are already catalogued collectively in [[people/directors-index|Directors and Staff of Camp Kanawana]]'s Section and Program Directors table, consistent with this wiki's policy of treating undocumented recent staff as collective reference-table entries rather than standalone biographical subjects.
+From 1975 onward — the earliest post-1960 CIT record, a plaque naming Lynne Robinson as "Directress" — and regularly through the 1980s, 1990s and into the early 2000s, the program appears on surviving dining-hall and canoe plaques, naming successive cohorts and their program directors year over year.^2 This — a continuity record that, taken together with the 1960 plaque, spans at least three and a half decades before the program's most recent documented form. Individual CITs and program directors named on these plaques are already catalogued collectively in [[people/directors-index|Directors and Staff of Camp Kanawana]]'s Section and Program Directors table, consistent with this wiki's policy of treating undocumented recent staff as collective reference-table entries rather than standalone biographical subjects.
 
 #### 1969, inside the gap the plaques cannot cover
 
@@ -178,41 +178,41 @@ Its eleven chapters were: **Camp History & Philosophy**; Camp Facilities, Polici
 This wiki has described the camper-to-staff progression as a set of individual careers, and the
 [[people/multi-year-index|multi-year index]] now counts it in aggregate — 161 people traceable across
 more than one year, 69 of them from a junior rung to a staff-grade title. Neither of those shows the
-thing the boards actually record, which is that **people came up in groups**. Three cohorts can be
+thing the plaques actually record, which is that **people came up in groups**. Three cohorts can be
 counted directly, and the counts below were re-derived from the plaque index rather than repeated from
 the knowledge base.^12
 
-**Two-fifths of the 1995 CITs were on staff by 1997.** The "CITS 95" board carries 31 painted entries:
-29 CITs and their two directors. **Twelve of the 29 stand on the "Kanawana Staff 97" board** two
-summers later. That board has 76 names on it, so one CIT cohort supplied roughly a sixth of a staff of
+**Two-fifths of the 1995 CITs were on staff by 1997.** The "CITS 95" plaque carries 31 painted entries:
+29 CITs and their two directors. **Twelve of the 29 stand on the "Kanawana Staff 97" plaque** two
+summers later. That plaque has 76 names on it, so one CIT cohort supplied roughly a sixth of a staff of
 seventy-six, two years after the fact.
 
-**A whole tent of campers, all of them.** The "We Shower Tent" board of second session 2000 carries ten
+**A whole tent of campers, all of them.** The "We Shower Tent" plaque of second session 2000 carries ten
 entries — eight campers, plus a counsellor and a tripper. **All eight campers appear on a later
-board**: two as 2002 LITs, two as 2001 CITs and again on Staff 02, two on the Malibu trip of 2001, one
+plaque**: two as 2002 LITs, two as 2001 CITs and again on Staff 02, two on the Malibu trip of 2001, one
 on a nature trip in 2003 and Malibu in 2006, one as a 2002 Ranger. Not most of the tent. The tent.
 
 **Seven of twenty-four LITs became Junior Counsellors together.** Of the 24 Leaders in Training of
-2008, **seven are on the 2009 Junior Counsellors board**, which has eighteen names — so the 2008 LIT
+2008, **seven are on the 2009 Junior Counsellors plaque**, which has eighteen names — so the 2008 LIT
 cohort was better than a third of the next year's JCs.
 
 The point is not that individuals stayed, which is unremarkable, but that **the unit of continuity at
 Kanawana is the cohort**. A tent or a CIT class formed in one summer is visible as a group on boards
 painted two, three and six years later, in different programmes and at different ranks. That is what
 the 1941 broadcast describes as an ambition — "it is the hope and ambition of each of these to become a
-counsellor after several years of experience and training" — and the boards show it happening to
+counsellor after several years of experience and training" — and the plaques show it happening to
 groups of friends at once rather than to promising individuals one at a time.
 
 *A note on how the third count was arrived at, because it says something about the method.* The
 knowledge base recorded seven of the 2008 LITs as 2009 JCs; the index could only show six. Checking one
-against the other found the reason: the 2008 board paints "Justin 'JT' Pulfer", and this
-project had transcribed the 2009 board as "Justin J. Pulfer". The index normaliser strips a quoted
-nickname but keeps a middle initial, so one person sat in two rows. (The 2009 board has a quoted
+against the other found the reason: the 2008 plaque paints "Justin 'JT' Pulfer", and this
+project had transcribed the 2009 plaque as "Justin J. Pulfer". The index normaliser strips a quoted
+nickname but keeps a middle initial, so one person sat in two rows. (The 2009 plaque has a quoted
 nickname too, 'Jr' or 'JT'; the initial was our misreading, corrected 2026-12-23.) It is the seventh split of its kind found in this index, and the first
 found by **using the knowledge base as a test of the index rather than as a consumer of it**.^12
 
-*No new names are printed here.* Every individual in these three cohorts is already listed, board by
-board, in the [[people/multi-year-index|multi-year index]] and in
+*No new names are printed here.* Every individual in these three cohorts is already listed, plaque by
+plaque, in the [[people/multi-year-index|multi-year index]] and in
 [[people/directors-index|Directors and Staff of Camp Kanawana]]; this section counts them and does not
 re-publish them.
 
@@ -314,7 +314,7 @@ experience, which is the clearest statement this article has of what the program
 9. "A Counsellor and C.I.T. Training Program," *Canadian Camping* Vol. 32 No. 5 (October 1980), pp. 4-5, 12 [src_ia_canadian_camping_collection]. Found by the same read (issue 133). A national outline circulated to member camps, not a Kanawana document.
 10. Mary Milne, "Counsellor in Training Manual Review," p. 15, with the CCA Bookstore order form and chapter list; and the *Camp Counsellor's Handbook* 2nd edition advertisement, p. 8 — both *Canadian Camping* Vol. 36 No. 1 (Spring 1984) [src_ia_canadian_camping_collection]. Found by the word-for-word re-read of the digitized run (issue 150).
 11. Madelene Allen (Director, Camp Ouareau, and Quebec Camping Association Standards Committee), *Canadian Camping* Vol. 26 No. 2 (Winter/Spring 1974) [src_ia_canadian_camping_collection]. The night before the visitor, and the five CITs auditing the camp against the standards and their marking scheme. See [f_3784], [f_3785], [f_3823].
-12. Kanawana Flickr "Plaque" album [src_flickr_kanawana_plaque_album], via the plaque index at `kb/plaque-audit/person-index.json` — the boards "CITS 95", "Kanawana Staff 97", the We Shower Tent board of 2nd session 2000, the Leaders in Training of Summer 2008 and the 2009 Junior Counsellors board. Counts re-derived from the index 2026-09-06 under p_297. See [f_4932], [f_2340].
+12. Kanawana Flickr "Plaque" album [src_flickr_kanawana_plaque_album], via the plaque index at `kb/plaque-audit/person-index.json` — the plaques "CITS 95", "Kanawana Staff 97", the We Shower Tent plaque of 2nd session 2000, the Leaders in Training of Summer 2008 and the 2009 Junior Counsellors plaque. Counts re-derived from the index 2026-09-06 under p_297. See [f_4932], [f_2340].
 13. National Boys' Work Committee report, *The News Bulletin* Vol. 7 No. 1 (January 1931), YMCA of Montreal [src_ia_ymca_montreal_news_bulletin_07_01]. Internet Archive item `the-news-bulletin-vol-07-no-01`, in the `ymca-montreal-fonds` collection. Found 2026-09-07 by the enumeration at [f_5243]. See [f_5250].
 14. Derek Walsh, *Ka-News '78*, staff bulletin of 28 April 1978 [src_ymf_ka_news_1978_04_28]. Kanawana's own pre-season mailing to staff, cached at `sources/cache/ymca-montreal-fonds/ka-news-1978-04-28.txt`.
 15. Camp YMCA Kanawana, "Applying for a Leadership Program" and "Summer Camp Jobs" [src_ymcaq_kanawana_jobs_intl_leadership_2026], under `ymcaquebec.org/en/summer-camp-kanawana/`. Read 2026-09-07; cached with two sibling pages at `sources/cache/web-pages/ymcaquebec-kanawana-jobs-international-leadership-2026.txt`, one header line per page giving its own URL. See [f_5616].
@@ -329,8 +329,8 @@ experience, which is the clearest statement this article has of what the program
 
 ## Review, 2026-12-25
 
-Checked against the 1941 broadcast, camp reports 1969-1978, board photographs and the 2026 web pages.
+Checked against the 1941 broadcast, camp reports 1969-1978, plaque photographs and the 2026 web pages.
 - The 1931 Boys' Work Committee did not describe its camps as "laboratories"; it reported that some believed they should become so. Corrected.
 - The 1980 outline begins with "Camp History," meaning the camp's own, not the history of camping. Corrected.
 - Added source ids for the 1971 and 1973 reports.
-- Not checked at source: Leigh Evans's blog is not cached (relied on f_0624). f_1544 (1960 board) is marked disputed; the footnote says why.
+- Not checked at source: Leigh Evans's blog is not cached (relied on f_0624). f_1544 (1960 plaque) is marked disputed; the footnote says why.

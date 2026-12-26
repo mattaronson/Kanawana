@@ -4,7 +4,7 @@
 
 1. [New 2026-08-28, Nice-to-have] Is the **"Ian Cleghorn"** named on Kanawana's "Sailing Staff of 85" plaque (f_1685, nicknamed "Mau-Mau") a son of John Cleghorn? This article records that he "took his own children on canoe trips there every summer," and a child of a man born in 1941 would be about staffing age in 1985. The surname is uncommon but not unique and no source names his children, so this is a lead only. Resolvable by any source naming Cleghorn's children.
 
-2. [Nice-to-have, partly answered 2026-08-28] Which years did Cleghorn attend Kanawana? **1956 is now documented** — he is named on that year's Rangers plaque (f_1670). The surrounding years remain unknown; the album holds Rangers plaques for 1955, 1959, 1960, 1961, 1962, 1963 and 1964, and he is on none of them, which is weak evidence he attended only briefly but is not conclusive, since not every year's board survives.
+2. [Nice-to-have, partly answered 2026-08-28] Which years did Cleghorn attend Kanawana? **1956 is now documented** — he is named on that year's Rangers plaque (f_1670). The surrounding years remain unknown; the album holds Rangers plaques for 1955, 1959, 1960, 1961, 1962, 1963 and 1964, and he is on none of them, which is weak evidence he attended only briefly but is not conclusive, since not every year's plaque survives.
 3. [Nice-to-have] What prompted Cleghorn's continued canoe-tripping tradition at Kanawana with his own children, and over what span of years did it occur?
 
 ## Needs a decision
@@ -30,7 +30,7 @@ Cleghorn attended Westmount High School and graduated from McGill University in 
 
 Cleghorn served as Chairman and CEO of the Royal Bank of Canada from 1994 to 2001, and subsequently as Chairman of Canadian Pacific Railway and of SNC-Lavalin.^3 He is an Officer of the Order of Canada and a Companion of the Canadian Business Hall of Fame, and served as Chancellor of Wilfrid Laurier University from 1996 to 2003.^3 ^1 Cleghorn chaired the Montreal YMCA and was named an Officer of YMCA Canada's Fellowship of Honour, confirming institutional ties to the organization well beyond his own camp years.^1
 
-**The chairmanship now has a start date, and it comes from the camp.** Kanawana's staff newsletter for February 1979 runs it as camp news rather than corporate news: "Former K.K. counsellor and father of some present kampers is the new Chairman of the Board of the Montreal YMCA...Congratulations to John Cleghorn."^8 He was **37**, fifteen years before the Royal Bank chairmanship. Two things follow from a sentence written by his own camp's director. The counsellor year, which this article had only on the association's 1996 word for it, is **independently attested seventeen years earlier** — and by people who would have worked alongside him. And his children were at Kanawana while he chaired the association, which is the arrangement the article's opening line describes without a date.
+**The chairmanship now has a start date, and it comes from the camp.** Kanawana's staff newsletter for February 1979 runs it as camp news rather than corporate news: "Former K.K. counsellor and father of some present kampers is the new Chairman of the Plaque of the Montreal YMCA...Congratulations to John Cleghorn."^8 He was **37**, fifteen years before the Royal Bank chairmanship. Two things follow from a sentence written by his own camp's director. The counsellor year, which this article had only on the association's 1996 word for it, is **independently attested seventeen years earlier** — and by people who would have worked alongside him. And his children were at Kanawana while he chaired the association, which is the arrangement the article's opening line describes without a date.
 
 *What it does not settle is the span.* The 1996 Massé citation praises "the leadership he provided as Chairman of the Montreal YMCA **during a particularly tumultuous time in its history**," and an award given in 1996 reads more naturally as recent service than as service beginning seventeen years before. Either the chairmanship was long, or there were two of them, or the tumult was the turn of the 1980s. Nothing here decides it.
 
@@ -46,7 +46,7 @@ And it records an award this project did not have. At the **Heritage Club's 13th
 
 1. [New 2026-08-28, Nice-to-have] Is the **"Ian Cleghorn"** named on Kanawana's "Sailing Staff of 85" plaque (f_1685, nicknamed "Mau-Mau") a son of John Cleghorn? This article records that he "took his own children on canoe trips there every summer," and a child of a man born in 1941 would be about staffing age in 1985. The surname is uncommon but not unique and no source names his children, so this is a lead only. Resolvable by any source naming Cleghorn's children.
 
-2. [Nice-to-have, partly answered 2026-08-28] Which years did Cleghorn attend Kanawana? **1956 is now documented** — he is named on that year's Rangers plaque (f_1670). The surrounding years remain unknown; the album holds Rangers plaques for 1955, 1959, 1960, 1961, 1962, 1963 and 1964, and he is on none of them, which is weak evidence he attended only briefly but is not conclusive, since not every year's board survives.
+2. [Nice-to-have, partly answered 2026-08-28] Which years did Cleghorn attend Kanawana? **1956 is now documented** — he is named on that year's Rangers plaque (f_1670). The surrounding years remain unknown; the album holds Rangers plaques for 1955, 1959, 1960, 1961, 1962, 1963 and 1964, and he is on none of them, which is weak evidence he attended only briefly but is not conclusive, since not every year's plaque survives.
 3. [Nice-to-have] What prompted Cleghorn's continued canoe-tripping tradition at Kanawana with his own children, and over what span of years did it occur?
 
 #### Related Articles
@@ -73,6 +73,6 @@ And it records an award this project did not have. At the **Heritage Club's 13th
 ## Review, 2026-12-25
 
 - "Ran the biggest bank in Canada" had no source. Now "ran the Royal Bank of Canada".
-- The 2012 date of the Pip Award was cited to a release that does not give it. The award board (f_5830) is now cited too.
+- The 2012 date of the Pip Award was cited to a release that does not give it. The award plaque (f_5830) is now cited too.
 - Explained what a Ranger was, and rewrote the last sentence.
 - Not checked at first hand: the *Canadian Encyclopedia* and Wikipedia (f_1093, f_1126). The yearly canoe trips with his children are oral history only.

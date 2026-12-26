@@ -405,4 +405,4 @@ count roughly doubled between v5.07 and v6.06.
 ## Review, 2026-12-25
 
 - Desjardins, 2018: the million dollars went to the YMCAs of Quebec, and only part of it to the new pavilion at camp (La Presse, 15 May 2018). Corrected, and the source id added.
-- The rest agrees with the finding aid and KB as far as checked. The count of 1,500 names and 150 boards was not recounted.
+- The rest agrees with the finding aid and KB as far as checked. The count of 1,500 names and 150 plaques was not recounted.

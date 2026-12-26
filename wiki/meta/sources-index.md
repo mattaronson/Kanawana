@@ -5,7 +5,7 @@
 
 ## Overview
 
-Nobody ever sat down to write the whole history of Kanawana. It has to be put together from brochures, yearly reports, newspaper clippings, letters, radio scripts, painted boards and people's memories. Some of these are in a university archive in Montreal, and a surprising number can be read at home on the Internet. Others are hanging in the dining hall.
+Nobody ever sat down to write the whole history of Kanawana. It has to be put together from brochures, yearly reports, newspaper clippings, letters, radio scripts, painted plaques and people's memories. Some of these are in a university archive in Montreal, and a surprising number can be read at home on the Internet. Others are hanging in the dining hall.
 
 This is a guide to where it all is, for anyone who would like to look for themselves.
 
@@ -62,7 +62,7 @@ None of the three explains what Kanawana is. They expected their readers to know
 
 ## Walls and memories
 
-The dining hall has its own archive, in paint. About 150 boards have been photographed, with the names of more than 1,500 people. [[meta/plaque-audit|Reading the Plaques]] tells how they were read.[^15]
+The dining hall has its own archive, in paint. About 150 plaques have been photographed, with the names of more than 1,500 people. [[meta/plaque-audit|Reading the Plaques]] tells how they were read.[^15]
 
 And there are people who remember. [[people/matt-aronson|Matt Aronson]] was at Kanawana as a camper and on staff between 1985 and 2002, and has recorded a great deal that nobody wrote down at the time.[^16] Memory slips, so where a recollection and a document disagree, these articles follow the document, and say so in a note.
 

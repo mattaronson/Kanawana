@@ -76,15 +76,15 @@ The names Chopsy and Cropsey are very close, and the stories share an accident, 
 
 ## Chopsy today
 
-The name has outlived the cabin. It turns up on a canoe trip plaque from the end of the summer of 2000, and by 2006 the Coureurs des Bois, the section for teenaged boys, had a tent called Chopsy's.[^15] Its campers left painted boards in the dining hall.
+The name has outlived the cabin. It turns up on a canoe trip plaque from the end of the summer of 2000, and by 2006 the Coureurs des Bois, the section for teenaged boys, had a tent called Chopsy's.[^15] Its campers left painted plaques in the dining hall.
 
-![Chopsy's tent board, 2006](../../assets/images/plaques/chopsy-2006.jpg)
-*The Chopsy board of 2006, painted by a tent of Coureurs des Bois. Copyright All rights reserved by Kanawana.*
+![Chopsy's tent plaque, 2006](../../assets/images/plaques/chopsy-2006.jpg)
+*The Chopsy plaque of 2006, painted by a tent of Coureurs des Bois. Copyright All rights reserved by Kanawana.*
 
-![Chopsy's board, 2008](../../assets/images/plaques/chopsys-2008.jpg)
+![Chopsy's plaque, 2008](../../assets/images/plaques/chopsys-2008.jpg)
 *Chopsy's in 2008, in suitable colours. Copyright All rights reserved by Kanawana.*
 
-Chopsy's is still on the camp map of 2025.[^16] On the board of 2006 the sun is shining, and three figures sit happily on the grass in front of the tent.
+Chopsy's is still on the camp map of 2025.[^16] On the plaque of 2006 the sun is shining, and three figures sit happily on the grass in front of the tent.
 
 ## Related Articles
 

@@ -5,7 +5,7 @@
 1. When did Tassé start and finish as caretaker? The 1965 profile puts his start at about 1958; the finish is known only as "thirty-odd years" and a death around 1992–95.
 2. Was the renaming of the dining hall formal — a board resolution, a plaque, a dedication? No dedication plaque is among the 151 photographed.
 3. What was his exact death date? The range 1992–95 is as given by oral history.
-4. Who were the other three children? The 1964 report puts four Tassé children on the property; only Yves is named on any board.
+4. Who were the other three children? The 1964 report puts four Tassé children on the property; only Yves is named on any plaque.
 5. Do the YMCA of Montreal fonds at Concordia hold him in payroll, property or maintenance files? A caretaker would appear there rather than in programme records.
 
 ## Needs a decision
@@ -29,11 +29,11 @@ Julien Tassé was Camp Kanawana's caretaker for more than thirty years, from abo
 
 His is the longest service by any individual recorded in this wiki.
 
-#### Thirty years on the boards
+#### Thirty years on the plaques
 
 Four of the camp's painted plaques name Tassé outright and a fifth thanks his family:^2
 
-| Board | Year | How he appears |
+| Plaque | Year | How he appears |
 |---|---|---|
 | Advance Guard | 1963 | Set apart above the others, between painted arrows |
 | Advance Guard | 1964 | The same position |
@@ -41,7 +41,7 @@ Four of the camp's painted plaques name Tassé outright and a fifth thanks his f
 | Advance Guard | 1986 | Named with the section, alongside **Yves Tassé** |
 | The Staff of 1990 | 1990 | In the roster, again with Yves |
 
-Read as a camper's record this looks impossible: a boy in 1963 still turning up in 1990. Read correctly it is unremarkable. He was the man who lived there. The 1963 and 1964 boards set his name apart because he was the adult leading the Advance Guard, not because he was its most senior boy. The plural on the 1979 staff board — "The Tassé's" rather than a name — is a family being thanked, seven years before Yves is first named on his own.
+Read as a camper's record this looks impossible: a boy in 1963 still turning up in 1990. Read correctly it is unremarkable. He was the man who lived there. The 1963 and 1964 plaques set his name apart because he was the adult leading the Advance Guard, not because he was its most senior boy. The plural on the 1979 staff plaque — "The Tassé's" rather than a name — is a family being thanked, seven years before Yves is first named on his own.
 
 **Yves Tassé is his son**,^3 and the 1976 staff list has them on the payroll together, father as Maintenance Supervisor and son as Maintenance.^5 It is the only relationship across two generations recorded anywhere in this wiki.
 
@@ -55,7 +55,7 @@ When the last two blocks of flush toilets went in that year, completing the conv
 
 The same report describes his household. The camp had been trying for two years to enlarge the Caretaker's House: "As the **Tasse family** has increased, there are **four children as well as Mr. & Mrs. Tasse**, the present home is completely inadequate." **Frank Nobbs** drew a plan adding a twenty-by-twenty kitchen and another bedroom; with an adequate furnace it was costed at about $3,800, and "Julien and his assistant would do the actual construction." The report calls it "an essential addition." Whether it was built is not recorded.
 
-So Yves, first named on a board in 1986, was one of four children living on the property in 1964.
+So Yves, first named on a plaque in 1986, was one of four children living on the property in 1964.
 
 #### Maintenance Supervisor
 
@@ -64,7 +64,7 @@ The Director's Report for 1976 prints a full staff list with roles, and two line
 > **Jullen Tassé** — Maintenance Supervisor
 > **Yves Tassé** — Maintenance
 
-The camp's own title for him was **Maintenance Supervisor**, not caretaker — which is what everyone called the job. And Yves was on the payroll in 1976, ten years before the board on which he first appears.
+The camp's own title for him was **Maintenance Supervisor**, not caretaker — which is what everyone called the job. And Yves was on the payroll in 1976, ten years before the plaque on which he first appears.
 
 **1977 repeats both lines and names the whole crew.** That year's report gives him the same title and Yves the same one under him, and adds three more men to maintenance — Bill Perras, John Siverson and Jacques Labelle — so the crew was **five, two of them Tassés**.^8 The prose is the warmest any director gives him: "It was a busy summer for **Julien Tasse and his crew** as we began some of our planned renovations. I'm still **overwhelmed at the amount of patching up, transplants, repair work and construction that this man does every summer**. Kanawana is truly fortunate to have such a capable caretaker as Julien, particularly during this time of construction and renovation." Note the word: the director who titles him Maintenance Supervisor on the staff list calls him **caretaker** in the sentence, which is the answer to how the two names sat together.
 
@@ -88,7 +88,7 @@ The gap is worth stating rather than smoothing over. A caretaker is the person w
 
 #### The dining hall
 
-Kanawana's dining hall was built in **1911** and seats over 300.^7 It is the room where the camp's plaques hang — every roster, canoe-trip board and honour roll catalogued in [[meta/plaque-audit|the plaque audit]] is mounted inside it, including the four that carry Tassé's own name.
+Kanawana's dining hall was built in **1911** and seats over 300.^7 It is the room where the camp's plaques hang — every roster, canoe-trip plaque and honour roll catalogued in [[meta/plaque-audit|the plaque audit]] is mounted inside it, including the four that carry Tassé's own name.
 
 Naming it after him was fitting and, apparently, futile. The failure of the name to stick is the most telling thing recorded about him: a man can give a place three decades and still lose to the habit of calling a room what it has always been called.
 
@@ -97,7 +97,7 @@ Naming it after him was fitting and, apparently, futile. The failure of the name
 1. When did Tassé start and finish as caretaker? The 1965 profile puts his start at about 1958; the finish is known only as "thirty-odd years" and a death around 1992–95.
 2. Was the renaming of the dining hall formal — a board resolution, a plaque, a dedication? No dedication plaque is among the 151 photographed.
 3. What was his exact death date? The range 1992–95 is as given by oral history.
-4. Who were the other three children? The 1964 report puts four Tassé children on the property; only Yves is named on any board.
+4. Who were the other three children? The 1964 report puts four Tassé children on the property; only Yves is named on any plaque.
 5. Do the YMCA of Montreal fonds at Concordia hold him in payroll, property or maintenance files? A caretaker would appear there rather than in programme records.
 
 #### Related Articles
@@ -126,9 +126,9 @@ Naming it after him was fitting and, apparently, futile. The failure of the name
 
 **Provenance of individual claims.** Source 1 → [f_2357], [f_2358]. Source 2 → [f_1588], [f_1589], [f_1590], [f_1703], [f_1704]. Source 3 → [f_2356]. Source 4 → [f_2387], [f_2393]. Source 5 → [f_2439]. Source 6 held since 2026-08-25 at read_state "skimmed", read word for word 2026-09-07 under `p_482`; full text cached at `sources/cache/ymca-montreal-fonds/1965-the-chestnut.txt`. Source 4 full text cached at `sources/cache/ymca-montreal-fonds/1964-kamp-kanawana-annual-report.txt`.
 
-**A correction the body used to carry.** Until 2026-09-03 this article stated that no document from the camp or the YMCA of Montreal named Tassé at all, and that everything known of him rested on four painted boards and one person's memory. That was wrong: he is named in **eight** Kanawana annual and director's reports, all of which were already in this project's source list and none of which had been read. The re-read that found them is tracked as `p_304`. The claim is gone from the body rather than corrected in place, because a reader does not need the history of the article's own errors; it is preserved here.
+**A correction the body used to carry.** Until 2026-09-03 this article stated that no document from the camp or the YMCA of Montreal named Tassé at all, and that everything known of him rested on four painted plaques and one person's memory. That was wrong: he is named in **eight** Kanawana annual and director's reports, all of which were already in this project's source list and none of which had been read. The re-read that found them is tracked as `p_304`. The claim is gone from the body rather than corrected in place, because a reader does not need the history of the article's own errors; it is preserved here.
 
-**Table row count.** The table has five rows because the sentence counts four boards that NAME him plus one that thanks the family in the plural. The mismatch is deliberate.
+**Table row count.** The table has five rows because the sentence counts four plaques that NAME him plus one that thanks the family in the plural. The mismatch is deliberate.
 
 **Two earlier misreadings**, corrected in [f_2356]: that Julien might have been a boy on the 1963–64 plaques, and that he represented a camper-to-staff progression. He was staff throughout, which is why the progression count in the multi-year index fell from 71 to 70. That count later moved twice more, to 66 when the progression test was written as code rather than applied by eye, and to 69 when a bug in the alias lookup was fixed.
 

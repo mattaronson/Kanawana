@@ -59,4 +59,4 @@ Kanawana remembered him as well. In 2008 he was the second person ever to receiv
 [^7]: "Richard Patten," Wikipedia; obituary, Hulse, Playfair & McGarry. <!-- src_wikipedia_richard_patten src_patten_obituary -->
 [^8]: YMCA of Montreal, news release, 28 November 1973. <!-- src_ymf_news_release_1973_11_28 -->
 [^9]: YMCA of Montreal, annual reports, 1977-78 and 1978-79. <!-- src_ia_ymca_annual_report_1977_78 src_ia_ymca_annual_report_1978_79 -->
-[^10]: Pip Award board, Camp YMCA Kanawana, photographed in September 2026; YMCAs of Québec, "ALS Advocate Carol Skinner Receives Camp YMCA Kanawana 'Pip' Alumni Award," 15 June 2016, which lists earlier recipients. <!-- f_5830 src_photo_pip_award_plaque_2026 src_ymca_quebec_pip_skinner -->
+[^10]: Pip Award plaque, Camp YMCA Kanawana, photographed in September 2026; YMCAs of Québec, "ALS Advocate Carol Skinner Receives Camp YMCA Kanawana 'Pip' Alumni Award," 15 June 2016, which lists earlier recipients. <!-- f_5830 src_photo_pip_award_plaque_2026 src_ymca_quebec_pip_skinner -->

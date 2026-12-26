@@ -70,14 +70,14 @@ In the 1980s an American guide to summer camps told parents that Kanawana's trip
 
 In 1993, the camp's 99th summer, there were four Voyageur trips and 38 others. More than four hundred Kanawanians went paddling, in Papineau-Labelle and La Vérendrye.[^18] A month-long trip, the Adventurer, was added in 1998.[^19] For a while, in the early 2000s, there was money for a program to build canoes as well as paddle them.[^20]
 
-## The boards they brought home
+## The plaques they brought home
 
 A crew that comes home makes [[traditions/plaque-culture|a plaque]], and the plaques are the best record there is of the trips after 2000. One from 2001 is about a single portage, 6.4 kilometres long, and has a border of river stones. One from 2008 is for the Missinaibi River in Ontario, and "Voyageurs 21 Days Ultimate."
 
-Rob Shackell's name turns up again and again, on boards from 2001, 2005, 2008 and 2010. Shackell and Steve Wesley were the trippers on the "Ashuapmushuan Explosion" of 2010. Its board is scorched, and has a fire extinguisher attached.[^21]
+Rob Shackell's name turns up again and again, on plaques from 2001, 2005, 2008 and 2010. Shackell and Steve Wesley were the trippers on the "Ashuapmushuan Explosion" of 2010. Its plaque is scorched, and has a fire extinguisher attached.[^21]
 
 ![Ashuapmushuan plaque, 2010](../../assets/images/plaques/voyageurs-trip-2010.jpg)
-*The board of the "Ashuapmushuan Explosion," 2010. Copyright All rights reserved by Kanawana.*
+*The plaque of the "Ashuapmushuan Explosion," 2010. Copyright All rights reserved by Kanawana.*
 
 That same year a mother wrote to thank the camp and its guides, Joe and Elli. "She has not stopped talking about it since I picked her up on Friday, and it seems she has a new found belief in herself."[^22]
 

@@ -5,7 +5,7 @@
 
 ## Overview
 
-In the dining hall at Kanawana hangs a wooden board with a yellow and red shield and twenty-nine names in Gothic lettering. Every one is a Sir or a Lady. They are the Knights of Kanawana, who took on six challenges in the woods and on the water and got through them all.
+In the dining hall at Kanawana hangs a wooden plaque with a yellow and red shield and twenty-nine names in Gothic lettering. Every one is a Sir or a Lady. They are the Knights of Kanawana, who took on six challenges in the woods and on the water and got through them all.
 
 The order began in 1979. The names run from 1980 to 2009, which makes about one new knight a year.
 
@@ -35,7 +35,7 @@ They also promised "to be a true Kanawanian," and to give up "my Knighthood or L
 ![The roll of the Knights of Kanawana](../../assets/images/plaques/knights-of-kanawana.jpg)
 *The roll in the dining hall. The order, it says, is for "a select few campers who have excelled in mastering important skills and who reflect the spirit that is Kanawana." Copyright All rights reserved by Kanawana.*
 
-The names are spelled here as they are painted on the board.[^4]
+The names are spelled here as they are painted on the plaque.[^4]
 
 | Year | Knighted |
 |---|---|
@@ -57,9 +57,9 @@ Two of the first four were Ladies, Lindsay Kertland and Avril Chaplain. Six of t
 
 ## Sir, Lady and what came next
 
-Being knighted was seldom the end of a camp career. The other boards in the dining hall show a good many of the knights going on to bigger jobs. Susan Gamberg, Andrew Henle, Ryan Harbinson and Adrian Di Giovanni were all knighted in 1992, and all four were counsellors-in-training the next summer. Di Giovanni was still around in 1997, on the staff.[^6] Misha Artzy, a knight in 1988, was on staff in 1990. Josh Usheroff, knighted in 1998, was on staff in 2002.[^7]
+Being knighted was seldom the end of a camp career. The other plaques in the dining hall show a good many of the knights going on to bigger jobs. Susan Gamberg, Andrew Henle, Ryan Harbinson and Adrian Di Giovanni were all knighted in 1992, and all four were counsellors-in-training the next summer. Di Giovanni was still around in 1997, on the staff.[^6] Misha Artzy, a knight in 1988, was on staff in 1990. Josh Usheroff, knighted in 1998, was on staff in 2002.[^7]
 
-Denys Lawrence did it the other way round. His name was already on the staff board for 1979, the summer before he was knighted.[^7]
+Denys Lawrence did it the other way round. His name was already on the staff plaque for 1979, the summer before he was knighted.[^7]
 
 Lawrence was also one of six knights who won the camp's other great honour, [[traditions/order-of-owens|the Order of Owens]], for canoe trippers. The others are Eyal Artzy, Mike Zeltzer, Ryan Harbinson, Ian Braide and Dylan Applebaum.
 
@@ -67,9 +67,9 @@ And one knight has since won a different sort of honour. Ali Olshefsky was a Ran
 
 ## The empty years
 
-There are long gaps on the board. Nobody was knighted from 1983 to 1986, from 1989 to 1991, from 1995 to 1997, or from 2003 to 2007, and there is no name after 2009. The board does not say whether the order lapsed or whether nobody got through all six challenges. In 1988, just before one of the gaps, the camp said that it was still going.[^1]
+There are long gaps on the plaque. Nobody was knighted from 1983 to 1986, from 1989 to 1991, from 1995 to 1997, or from 2003 to 2007, and there is no name after 2009. The plaque does not say whether the order lapsed or whether nobody got through all six challenges. In 1988, just before one of the gaps, the camp said that it was still going.[^1]
 
-The last knights on the board are Sir Dylan Applebaum and Sir Dylan O'Brien, of 2009. By the terms of the charter, they and the other twenty-seven are Knights and Ladies of the Land still.
+The last knights on the plaque are Sir Dylan Applebaum and Sir Dylan O'Brien, of 2009. By the terms of the charter, they and the other twenty-seven are Knights and Ladies of the Land still.
 
 ## Related Articles
 
@@ -87,8 +87,8 @@ The last knights on the board are Sir Dylan Applebaum and Sir Dylan O'Brien, of 
 [^2]: Charter of the Order of the Knights of Kanawana, birchbark, proclaimed 1980 and dated 1981. <!-- f_1998 f_1999 f_2006 src_photo_knights_charter_challenges -->
 [^3]: Oath of the Knights of Kanawana, artwork and lettering by Greg Shevchenko, May 1981. <!-- f_1567 src_kanawana_physical_archive_scans_2026 -->
 [^4]: Roll of the Knights of Kanawana, dining hall, Camp Kanawana. <!-- f_1565 src_flickr_kanawana_plaque_album -->
-[^5]: The name has faded on the board. It was confirmed in 2026 by Matt Aronson, who was on staff that summer. <!-- f_4820 src_oral_aronson -->
-[^6]: Dining-hall boards for the CITs of 1993 and the staff of 1997. <!-- f_5890 src_flickr_kanawana_plaque_album -->
-[^7]: Dining-hall boards, Camp Kanawana, 1979 to 2002. <!-- src_flickr_kanawana_plaque_album -->
-[^8]: Rangers 2002 board, and Matt Aronson, who was on staff in 2002. <!-- f_4815 f_4816 src_flickr_kanawana_plaque_album src_oral_aronson -->
+[^5]: The name has faded on the plaque. It was confirmed in 2026 by Matt Aronson, who was on staff that summer. <!-- f_4820 src_oral_aronson -->
+[^6]: Dining-hall plaques for the CITs of 1993 and the staff of 1997. <!-- f_5890 src_flickr_kanawana_plaque_album -->
+[^7]: Dining-hall plaques, Camp Kanawana, 1979 to 2002. <!-- src_flickr_kanawana_plaque_album -->
+[^8]: Rangers 2002 plaque, and Matt Aronson, who was on staff in 2002. <!-- f_4815 f_4816 src_flickr_kanawana_plaque_album src_oral_aronson -->
 [^9]: YMCAs of Quebec, news release, "Jared MacSween Receives Camp YMCA Kanawana 'Pip' Award," 31 August 2026. <!-- f_4808 f_4818 src_ymca_quebec_pip_macsween_2026 -->

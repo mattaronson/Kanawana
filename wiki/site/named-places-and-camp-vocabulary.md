@@ -38,7 +38,7 @@ Trips have a shorthand of their own. **LAV** is La Vérendrye, the great wildlif
 
 ## Letters and numbers
 
-A plaque is small, and there are a lot of names to fit on it. When five swimmers crossed both lakes in August 1998, in [[traditions/swimming-at-kanawana|a five-kilometre swim]] from Wilson Falls to a place called Frogs Bog, their sections went on the board as **SB**, **JG** and **SGC**. Those are the Senior Boys, the Junior Girls and the Senior Girls.[^10] **C. de B.** is the Coureurs des Bois, and **S.D.** is the section director.
+A plaque is small, and there are a lot of names to fit on it. When five swimmers crossed both lakes in August 1998, in [[traditions/swimming-at-kanawana|a five-kilometre swim]] from Wilson Falls to a place called Frogs Bog, their sections went on the plaque as **SB**, **JG** and **SGC**. Those are the Senior Boys, the Junior Girls and the Senior Girls.[^10] **C. de B.** is the Coureurs des Bois, and **S.D.** is the section director.
 
 Even the year gets the treatment. The camp's two Ks go in the middle of it, so that 2007 comes out as 2KK7 and 2010 as 20KK10.
 

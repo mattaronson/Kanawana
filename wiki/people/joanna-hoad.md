@@ -15,13 +15,13 @@ The camp had just turned one hundred, and [[people/bruce-netherwood|Bruce Nether
 
 ## Raku
 
-Hoad had a dog named Raku, who found a place in camp history that first summer. In the third session of 1995 the whole camp played a game in which Raku had to be rescued. The board that remembers it is cut in the shape of a bone, with a paw print: "We saved Raku and the red-day tuck!"[^4] [[traditions/plaque-culture|Plaque Culture]] has a picture of it.
+Hoad had a dog named Raku, who found a place in camp history that first summer. In the third session of 1995 the whole camp played a game in which Raku had to be rescued. The plaque that remembers it is cut in the shape of a bone, with a paw print: "We saved Raku and the red-day tuck!"[^4] [[traditions/plaque-culture|Plaque Culture]] has a picture of it.
 
 ## Five years at the lake
 
 In 1996 the camp was 92 per cent full, with campers from as far away as the Arctic, Iceland, Russia and Hungary. Fifty students from Korea came for four days of sleeping in tents and cooking over open fires. The YMCA called it the first time that Kanawana had offered programs to groups other than summer campers.[^5] By her last year there were campers "between the ages of 3 and 60," as the YMCA put it, and two new cabins.[^6]
 
-![Staff board, 1997](../../assets/images/plaques/staff-1997.jpg)
+![Staff plaque, 1997](../../assets/images/plaques/staff-1997.jpg)
 *The staff of 1997, on a slab of wood with the bark left on. Joanna Hoad's name is in the second column. Copyright All rights reserved by Kanawana.*
 
 She also sat on the camp's [[people/local-advisory-committee|local board]].[^7]
@@ -44,7 +44,7 @@ In 2000 Hoad moved to Lower Canada College, a Montreal school, as its Director o
 [^1]: YMCA of Montreal, annual reports, 1995 to 1999–2000; oral history, Matt Aronson. <!-- f_5717 src_ymf_sgw_ymca_annual_report_1995 src_ymf_sgw_ymca_annual_report_1997 src_ymf_sgw_ymca_annual_report_1998 src_ymf_sgw_ymca_annual_report_1998_1999 src_ymf_sgw_ymca_annual_report_1999_2000 -->
 [^2]: Oral history, Matt Aronson. <!-- f_1730 -->
 [^3]: YMCA of Montreal, annual report, 1995. <!-- f_5717 src_ymf_sgw_ymca_annual_report_1995 -->
-[^4]: "3rd Session All-Kamp 1995" board, Camp Kanawana; oral history, Matt Aronson.
+[^4]: "3rd Session All-Kamp 1995" plaque, Camp Kanawana; oral history, Matt Aronson.
 [^5]: YMCA of Montreal, annual report, 1996. <!-- src_cache_sgw_ymca_annual_report_1996 -->
 [^6]: YMCA of Montreal, annual report, 1999–2000. <!-- src_ymf_sgw_ymca_annual_report_1999_2000 -->
 [^7]: YMCA of Montreal, annual report, 1996. <!-- src_cache_sgw_ymca_annual_report_1996 -->

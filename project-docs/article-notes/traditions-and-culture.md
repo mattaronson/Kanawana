@@ -687,7 +687,7 @@ The charter is a **birchbark sheet**, not paper: a painted black lake-and-island
 
 The order overlaps in membership with [[traditions/order-of-owens|the Order of Owens]]: Denys Lawrence was an Owens recipient in 1977 and among the first knights in 1980, and Dylan Applebaum was knighted in 2009 and received the Owens in 2010. Whether the two honours are formally related is undocumented.
 
-**The roll itself.** Twenty-nine people were invested between 1980 and 2009, each named on a dining-hall board with their year and the title Sir or Lady. This wiki recorded three of them until the [[meta/plaque-audit|plaque audit]] of August 2026 recovered the full list. The roll, the cross-references it opens up, and what its considerable gaps might mean are set out in **[[traditions/knights-of-kanawana|The Order of the Knights of Kanawana]]**.
+**The roll itself.** Twenty-nine people were invested between 1980 and 2009, each named on a dining-hall plaque with their year and the title Sir or Lady. This wiki recorded three of them until the [[meta/plaque-audit|plaque audit]] of August 2026 recovered the full list. The roll, the cross-references it opens up, and what its considerable gaps might mean are set out in **[[traditions/knights-of-kanawana|The Order of the Knights of Kanawana]]**.
 
 #### "Old Kanawanians": the word in 1938, in someone else's newspaper
 
@@ -746,8 +746,8 @@ account to set beside it.
 ![The Order of the Knights of Kanawana, 1981](../../assets/images/art/knights-of-kanawana-charter.jpg)
 *The 1981 induction document for “The Order of the Knights of Kanawana” (artwork and lettering by Greg Shevchenko, May 1981), giving the full oath text (f_1567). Copyright All rights reserved by Kanawana.*
 
-![Knights of Kanawana roll board, 1980-2009](../../assets/images/plaques/knights-of-kanawana.jpg)
-*A dining-hall roll board listing knighted campers by year, 1980-2009 (f_1565). Copyright All rights reserved by Kanawana.*
+![Knights of Kanawana roll plaque, 1980-2009](../../assets/images/plaques/knights-of-kanawana.jpg)
+*A dining-hall roll plaque listing knighted campers by year, 1980-2009 (f_1565). Copyright All rights reserved by Kanawana.*
 
 ![Honour-award ribbons, c.1920](../../assets/images/artifacts/award-ribbons-group.jpg)
 *A group of c.1920 honour-award ribbons spanning several departments. Copyright All rights reserved by Kanawana.*

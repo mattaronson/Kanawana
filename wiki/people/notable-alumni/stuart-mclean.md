@@ -89,7 +89,7 @@ His family asked that, instead of flowers, people give to a fund for children wh
 [^12]: *Concordia's Thursday Report*, 7 October 2004. <!-- src_concordia_thursday_report_2004_10_07 -->
 [^13]: Unpublished interview of 19 May 2010, quoted by David C. Greer in *Canadian Literary Humorists* (Gale, 2011). <!-- f_4949 src_dlb_362_canadian_literary_humorists_2011 -->
 [^14]: "Why the Family of Late Vinyl Café Host Stuart McLean Asks for Donations for Camp Kanawana," *Samaritanmag*, 2017. *Canadian Literary Humorists* gives the month. <!-- src_samaritanmag_mclean src_dlb_362_canadian_literary_humorists_2011 -->
-[^15]: Pip Award board, Camp YMCA Kanawana, photographed in September 2026; YMCAs of Québec, news releases on the Pip Award. <!-- f_5830 src_photo_pip_award_plaque_2026 src_ymca_pip_adam -->
+[^15]: Pip Award plaque, Camp YMCA Kanawana, photographed in September 2026; YMCAs of Québec, news releases on the Pip Award. <!-- f_5830 src_photo_pip_award_plaque_2026 src_ymca_pip_adam -->
 [^16]: Stuart McLean, "A Letter from Camp," *The Vinyl Cafe: Up & Away* (2016), disc three. <!-- src_mclean_letter_from_camp -->
 [^17]: McMaster University Library, Stuart McLean fonds. The gift was made in May 2016. <!-- src_mcmaster_mclean_fonds -->
 [^18]: McMaster University Library, Stuart McLean fonds, finding aid, boxes 90 and 92. <!-- src_mcmaster_mclean_fonds src_mcmaster_mclean -->
