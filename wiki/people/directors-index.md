@@ -1,7 +1,7 @@
 # Who Ran Kanawana
 
 *Status: draft | Sources: 58*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -139,7 +139,7 @@ That is Justin Caldwell, who has been part of Kanawana since 2004, as a junior c
 [^21]: *The Green Triangle*, 1935 to 1938; CFCF radio broadcast, 10 June 1939. <!-- src_green_triangle_1938 -->
 [^22]: CFCF radio broadcast, 26 June 1941. <!-- src_cfcf_1941 -->
 [^23]: *The Gazette*, 5 August 1942; McMorris, "An Experience That Lasts a Lifetime." <!-- src_mcmorris_thesis -->
-[^24]: "Kamp Kanawana History," read at a staff training course, 6 June 1951. Locke is named as director for 1947 to 1950 and for 1952, and is presumed to have directed in the other summers before leaving in September 1954. <!-- src_ia_kanawana_history_1951 -->
+[^24]: "Kamp Kanawana History," read at a staff training course, 6 June 1951. Locke is named as director for every summer from 1947 to 1952. The *Gazette* of 30 June 1951, p. 7, has him in the job "for the fifth consecutive year." He is presumed to have directed in 1953 and 1954 too, before leaving that September. Camp Perrot's reports for 1951 and 1953 call Locke executive secretary of the boys' camps, an office in the city. <!-- f_6365 src_gazette_1951_06_30 f_6364 src_ymf_1951_camp_perrot_annual_report src_ia_kanawana_history_1951 -->
 [^25]: YMCA *Year Book* for 1957 and 1958, and the agenda of the association's annual meeting, 16 April 1956. Shantz joined the YMCA's Montreal staff in September 1954, so 1955 is presumed. <!-- f_5265 src_umedia_ymca_yearbook_series -->
 [^26]: YMCA *Year Book*, 1959 to 1968, and Kamp Kanawana annual reports. <!-- f_5266 src_umedia_ymca_yearbook_series src_ia_kanawana_report_1964 src_ia_kanawana_report_1965 -->
 [^27]: Kamp Kanawana annual report, 1969; YMCA of Montreal, annual report for the year ending 31 May 1969. <!-- f_5753 src_ia_kanawana_report_1969 src_ymf_sgw_ymca_annual_report_1968 -->
@@ -154,7 +154,7 @@ That is Justin Caldwell, who has been part of Kanawana since 2004, as a junior c
 [^36]: YMCA of Montreal, annual reports, 1995 to 2000; recollections of Matt Aronson. <!-- src_ymf_sgw_ymca_annual_report_1995 src_oral_aronson -->
 [^37]: YMCA of Montreal, annual reports, 2000–2001 to 2002–2003; recollections of Matt Aronson. The last of these calls Carter Interim Director. <!-- f_5719 src_ymf_sgw_ymca_annual_report_2000_2001 src_ymf_sgw_ymca_annual_report_2001_2002 src_ymf_sgw_ymca_annual_report_2002_2003 src_oral_aronson -->
 [^38]: Recollections of Matt Aronson. No Executive Director is recorded between 2002 and 2005. <!-- src_oral_aronson -->
-[^39]: Camp YMCA Kanawana website, December 2005 onward. The YMCA's 2007 report lists [[people/francois-dauphin|François Dauphin]] as "Directeur YMCA Kanawana." No director at camp is recorded for these summers. <!-- f_1735 f_1759 src_ymcakanawana_com_wayback_2005_2007 src_ymcaquebec_annualreport_2007 -->
+[^39]: Camp YMCA Kanawana website, December 2005 to December 2007, which calls Day "directeur du camp estival et des programmes," director of the summer camp and its programs. The YMCA's 2007 report lists [[people/francois-dauphin|François Dauphin]] as "Directeur YMCA Kanawana." No other director at camp is recorded for these summers. <!-- f_1735 f_1797 f_1759 src_ymcakanawana_com_wayback_2005_2007 src_ymcaquebec_annualreport_2007 -->
 [^40]: Camp YMCA Kanawana parent guide, 2009, and contact pages, June 2010 to March 2014. That Garcia began in about 2008 is the recollection of Matt Aronson. <!-- f_1753 f_6335 src_wayback_ymcakanawana_contactpage_2010_2014 src_oral_aronson_checklist_2026_12 -->
 [^41]: Recollections of Matt Aronson. The first year is approximate. By April 2015 the camp's contact page named Kristen Whitelaw. Taylor directed through the third session of 2023. <!-- src_oral_aronson -->
 [^42]: Recollections of Matt Aronson. Slezak, who had been assistant director, took over for the fourth session of 2023. <!-- src_oral_aronson -->

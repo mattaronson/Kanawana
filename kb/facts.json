@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 6322,
+  "fact_count": 6327,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -22233,7 +22233,7 @@
     },
     {
       "fact_id": "f_1327",
-      "claim": "In 1937, the St-Jean Ambulance Association sent a qualified instructor to Camp Kanawana starting July 1 for a first aid course, as reported in Le Droit (Ottawa) on June 25, 1937.",
+      "claim": "In 1937, the St-Jean Ambulance Association sent a qualified instructor to Camp Kanawana starting July 1 for a first aid course, as reported in Le Droit (Ottawa) on June 25, 1937. || CORRECTION 2026-12-26: known only from a search extract of a BAnQ page that has not been read; looked for outside BAnQ and not confirmed.",
       "sources": [
         "src_banq_le_droit_1937_06_25"
       ],
@@ -22250,7 +22250,7 @@
     },
     {
       "fact_id": "f_1328",
-      "claim": "A 'Mr. Buckley' had 'many years experience in camping, both at Kanawana and at other camps in Canada and the United States,' as reported in The Westmount Examiner, March 29, 1935.",
+      "claim": "A 'Mr. Buckley' had 'many years experience in camping, both at Kanawana and at other camps in Canada and the United States,' as reported in The Westmount Examiner, March 29, 1935. || CORRECTION 2026-12-26: the person is Wilf (W. A.) Buckley, Boys' Work Secretary at Westmount from 1926-27 (f_6287), moved to the Southwestern Branch by the annual report for the year ending 31 March 1935, who took over the Junior section in the last week of July 1935 (The Green Triangle, 27 July 1935; f_2377). The Examiner page itself has not been read. || CONFIRMED 2026-12-26: the page has now been read (f_6361).",
       "sources": [
         "src_banq_westmount_examiner_1935_03_29"
       ],
@@ -22267,7 +22267,7 @@
     },
     {
       "fact_id": "f_1329",
-      "claim": "In 1962, the YMCA planned 'bigger and better' citizenship training and educational programs for youth and young adults at Kamp Kanawana, its eight city branches, and Sir George Williams University, as reported in The Westmount Examiner, November 16, 1962.",
+      "claim": "In 1962, the YMCA planned 'bigger and better' citizenship training and educational programs for youth and young adults at Kamp Kanawana, its eight city branches, and Sir George Williams University, as reported in The Westmount Examiner, November 16, 1962. || CORRECTION 2026-12-26: known only from a search extract of a BAnQ page that has not been read; looked for outside BAnQ and not confirmed.",
       "sources": [
         "src_banq_westmount_examiner_1962_11_16"
       ],
@@ -22285,7 +22285,7 @@
     },
     {
       "fact_id": "f_1330",
-      "claim": "In summer 1971, Camp Kanawana in Saint-Sauveur hosted 'Noosphere,' an international development education simulation for approximately 100 young Canadians aged 16-19, organized by Perspective-Jeunesse, as reported in Le Soleil, July 7, 1971.",
+      "claim": "In summer 1971, Camp Kanawana in Saint-Sauveur hosted 'Noosphere,' an international development education simulation for approximately 100 young Canadians aged 16-19, organized by Perspective-Jeunesse, as reported in Le Soleil, July 7, 1971. || CORRECTION 2026-12-26: \"approximately 100\" was the number announced beforehand; about 45 took part (f_1780, f_5425). The Le Soleil page has not been read.",
       "sources": [
         "src_banq_le_soleil_1971_07_07"
       ],
@@ -22303,7 +22303,7 @@
     },
     {
       "fact_id": "f_1331",
-      "claim": "In 1976, Lovell's Montreal City Directory listed 'Kamp Kanawana' at 1441 Drummond, Montreal, H3G 1WS, telephone 849-5331. A second listing appeared in Chateauguay with telephone 692-2801.",
+      "claim": "In 1976, Lovell's Montreal City Directory listed 'Kamp Kanawana' at 1441 Drummond, Montreal, H3G 1WS, telephone 849-5331. A second listing appeared in Chateauguay with telephone 692-2801. || CORRECTION 2026-12-26: the postal code is H3G 1W5, not 1WS: Canadian Camping, January 1976, lists Kanawana at 1441 Drummond St., H3G 1W5, 514-849-5331. The Chateauguay listing is not confirmed.",
       "sources": [
         "src_banq_lovell_1976"
       ],
@@ -22320,7 +22320,7 @@
     },
     {
       "fact_id": "f_1332",
-      "claim": "Le Devoir covered Camp Kanawana during its 1994 centennial year in at least 3 issues: January 15, July 6, and October 24, 1994. Full article texts are on BAnQ numérique but require in-person or card-holder access.",
+      "claim": "Le Devoir covered Camp Kanawana during its 1994 centennial year in at least 3 issues: January 15, July 6, and October 24, 1994. Full article texts are on BAnQ numérique but require in-person or card-holder access. || CORRECTION 2026-12-26: known only from a search extract of a BAnQ page that has not been read; looked for outside BAnQ and not confirmed.",
       "sources": [
         "src_banq_le_devoir_1994_centennial"
       ],
@@ -22353,7 +22353,7 @@
     },
     {
       "fact_id": "f_1334",
-      "claim": "Y camp counselors received three-day leader training at Camp Kanawana, as reported in The Sherbrooke Record, July 21, 1972.",
+      "claim": "Y camp counselors received three-day leader training at Camp Kanawana, as reported in The Sherbrooke Record, July 21, 1972. || CORRECTION 2026-12-26: known only from a search extract of a BAnQ page that has not been read; looked for outside BAnQ and not confirmed.",
       "sources": [
         "src_banq_sherbrooke_record_1972_07_21"
       ],
@@ -22987,7 +22987,7 @@
     },
     {
       "fact_id": "f_1369",
-      "claim": "The Noosphere simulation (1971) was modeled on a 'Third World Village' organized in Winnipeg the previous year (1970). It was the first time such an experience was attempted in Quebec. An 'education committee in Montreal with members from various development organizations' established the project.",
+      "claim": "The Noosphere simulation (1971) was modeled on a 'Third World Village' organized in Winnipeg the previous year (1970). It was the first time such an experience was attempted in Quebec. An 'education committee in Montreal with members from various development organizations' established the project. || CORRECTION 2026-12-26: known only from a search extract of a BAnQ page that has not been read; looked for outside BAnQ and not confirmed.",
       "sources": [
         "src_banq_le_soleil_1971_07_07"
       ],
@@ -23005,7 +23005,7 @@
     },
     {
       "fact_id": "f_1370",
-      "claim": "A second newspaper article about the Noosphere simulation appeared in Montreal-matin on August 24, 1971 (BAnQ: https://numerique.banq.qc.ca/patrimoine/details/52327/4512657).",
+      "claim": "A second newspaper article about the Noosphere simulation appeared in Montreal-matin on August 24, 1971 (BAnQ: https://numerique.banq.qc.ca/patrimoine/details/52327/4512657). || CORRECTION 2026-12-26: known only from a search extract of a BAnQ page that has not been read; looked for outside BAnQ and not confirmed.",
       "sources": [
         "src_banq_montreal_matin_1971_08_24"
       ],
@@ -24757,7 +24757,7 @@
     },
     {
       "fact_id": "f_1470",
-      "claim": "In November 1962, citizenship training and educational programs for youth and young adults were planned at Kamp Kanawana.\n\n[PROVENANCE CORRECTED 2026-09-07 under p_492. This fact cites src_newspapers_com_gazette, whose ONLY cached artifact is `sources/cache/web-pages/newspapers_gazette_1897.txt` -- 533,742 bytes of which 2,148 are visible text, all of it newspapers.com navigation chrome plus the line 'YMCA Summer Camp Kanawana / Article from 07 Jul 1897 / The Gazette (Montreal, Quebec, Canada)'. The words 1913, 1918, 1942, Furey, Hamilton and detachment do not occur in it. The record's TITLE claims coverage of 1897, 1913, 1918, 1942 and 1962 and its char_count of 533,742 makes it look substantial; the char_count is 99.6 per cent JavaScript. So this fact's CONTENT is not supported by anything on disk. It is NOT deleted and NOT presumed false -- somebody read it somewhere in June 2026 -- but the citation does not carry it. WHAT COVERS IT INSTEAD: f_1529, from the Westmount Examiner of 16 November 1962, reports the same citizenship-training plan one day earlier in a different paper. That is corroboration from a second title rather than a duplicate, and it is the one of these four whose substance is best supported. traditions/programs-activities.md already carries the Examiner version.]",
+      "claim": "In November 1962, citizenship training and educational programs for youth and young adults were planned at Kamp Kanawana.\n\n[PROVENANCE CORRECTED 2026-09-07 under p_492. This fact cites src_newspapers_com_gazette, whose ONLY cached artifact is `sources/cache/web-pages/newspapers_gazette_1897.txt` -- 533,742 bytes of which 2,148 are visible text, all of it newspapers.com navigation chrome plus the line 'YMCA Summer Camp Kanawana / Article from 07 Jul 1897 / The Gazette (Montreal, Quebec, Canada)'. The words 1913, 1918, 1942, Furey, Hamilton and detachment do not occur in it. The record's TITLE claims coverage of 1897, 1913, 1918, 1942 and 1962 and its char_count of 533,742 makes it look substantial; the char_count is 99.6 per cent JavaScript. So this fact's CONTENT is not supported by anything on disk. It is NOT deleted and NOT presumed false -- somebody read it somewhere in June 2026 -- but the citation does not carry it. WHAT COVERS IT INSTEAD: f_1529, from the Westmount Examiner of 16 November 1962, reports the same citizenship-training plan one day earlier in a different paper. That is corroboration from a second title rather than a duplicate, and it is the one of these four whose substance is best supported. traditions/programs-activities.md already carries the Examiner version.] || CORRECTION 2026-12-26: known only from a search extract of a BAnQ page that has not been read; looked for outside BAnQ and not confirmed.",
       "sources": [
         "src_newspapers_com_gazette"
       ],
@@ -25691,7 +25691,7 @@
     },
     {
       "fact_id": "f_1524",
-      "claim": "The 1971 'Noosphere' event at Kanawana was a 'Perspective-Jeunesse' international development education simulation for about 100 Canadian youth aged 16-19, held in summer 1971. Coverage: Le Soleil (July 7, 1971) and Montreal-matin (August 24, 1971).",
+      "claim": "The 1971 'Noosphere' event at Kanawana was a 'Perspective-Jeunesse' international development education simulation for about 100 Canadian youth aged 16-19, held in summer 1971. Coverage: Le Soleil (July 7, 1971) and Montreal-matin (August 24, 1971). || CORRECTION 2026-12-26: \"about 100\" was the number announced beforehand; about 45 took part (f_1780, f_5425). Neither newspaper page has been read.",
       "sources": [
         "src_banq_lesoleil_1971",
         "src_banq_montreal_matin_1971_08_24"
@@ -25710,7 +25710,7 @@
     },
     {
       "fact_id": "f_1525",
-      "claim": "The 1976 Lovell's Directory lists the Kamp Kanawana office at 1441 Drummond, Montreal (H3G 1WS, tel. 849-5331), with a second location in Chateauguay (tel. 692-2801).",
+      "claim": "The 1976 Lovell's Directory lists the Kamp Kanawana office at 1441 Drummond, Montreal (H3G 1WS, tel. 849-5331), with a second location in Chateauguay (tel. 692-2801). || CORRECTION 2026-12-26: the postal code is H3G 1W5, not 1WS: see f_1331. The Chateauguay listing is not confirmed.",
       "sources": [
         "src_banq_lovells_1976"
       ],
@@ -25727,7 +25727,7 @@
     },
     {
       "fact_id": "f_1526",
-      "claim": "The Sherbrooke Record (July 21, 1972) reported a three-day counsellor leader training program at Camp Kanawana.",
+      "claim": "The Sherbrooke Record (July 21, 1972) reported a three-day counsellor leader training program at Camp Kanawana. || CORRECTION 2026-12-26: known only from a search extract of a BAnQ page that has not been read; looked for outside BAnQ and not confirmed.",
       "sources": [
         "src_banq_sherbrooke_1972"
       ],
@@ -25760,7 +25760,7 @@
     },
     {
       "fact_id": "f_1528",
-      "claim": "Le Droit (Ottawa), June 25, 1937, reported a first aid instructor going to Camp Kanawana on July 1.",
+      "claim": "Le Droit (Ottawa), June 25, 1937, reported a first aid instructor going to Camp Kanawana on July 1. || CORRECTION 2026-12-26: known only from a search extract of a BAnQ page that has not been read; looked for outside BAnQ and not confirmed.",
       "sources": [
         "src_banq_ledroit_1937"
       ],
@@ -25776,7 +25776,7 @@
     },
     {
       "fact_id": "f_1529",
-      "claim": "The Westmount Examiner (November 16, 1962) reported citizenship training planned at Kamp Kanawana.",
+      "claim": "The Westmount Examiner (November 16, 1962) reported citizenship training planned at Kamp Kanawana. || CORRECTION 2026-12-26: known only from a search extract of a BAnQ page that has not been read; looked for outside BAnQ and not confirmed.",
       "sources": [
         "src_banq_westmount_examiner"
       ],
@@ -113859,6 +113859,96 @@
         "Westmount YMCA"
       ],
       "date_ref": "1950-05-26",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6361",
+      "claim": "The Westmount Examiner, 29 March 1935, p. 1, \"'Y' Staff Chosen for Kanawana\": W. J. G. Macdiarmid, Director for 1935, announces the staff. Howard Langille, Associate Secretary of the Central Branch Boys' Division, \"who has been for the past two seasons the popular Director of the Juvenile Section at Kanawana, will this year be in charge of the senior section.\" Ernie Taylor, Boys' Work Secretary of the Westmount Branch, directs the juniors for the first half of camp and Wilf. Buckley, Boys' Secretary of the Southwestern Branch, for the latter half; Taylor had served five years in Amoy, China, where he organized and directed boys' camps; Buckley has \"had many years experience in camping, both at Kanawana and at other camps in Canada and the United States.\" Lorne Hamilton, Associate Secretary of the Mount Royal Branch, has the juveniles. John Kidd, Associate Secretary of the Notre Dame de Grace Branch, \"will again be Business Manager, which position he filled so admirably last year.\" Chef Watson has charge of the commissariat \"for the tenth successive year, ... with responsibility for providing 'three squares a day'.\" The counsellors train at the Westmount Branch.",
+      "sources": [
+        "src_banq_westmount_examiner_1935_03_29"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "W. J. G. Macdiarmid",
+        "Howard Langille",
+        "Ernie Taylor",
+        "Wilf Buckley",
+        "Lorne Hamilton",
+        "John P. Kidd",
+        "William Watson"
+      ],
+      "date_ref": "1935-03-29",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6362",
+      "claim": "Advertisement in the Westmount Examiner, 26 June 1941, p. 4: \"Hi There, Fellows! Come on up to Kamp Kanawana For a Grand Vacation in the Laurentians! PARENTS! Your boy will have the time of his life! Three beautiful lakes to explore! Swimming, Woodcraft, Boating and Canoeing! All Camp activities under the supervision and direction of trained Y.M.C.A. counsellors. Doctor and Nurse in Residence. JUNE 28th to AUGUST 23rd. $12.50 PER WEEK. Full Season of 8 Weeks $95.00. Enquire at Your Local Y.M.C.A. Branch or Phone MArquette 8331.\"",
+      "sources": [
+        "src_westmount_examiner_1941_06_26"
+      ],
+      "confidence": "stated",
+      "category": "fees",
+      "entities": [
+        "Kamp Kanawana"
+      ],
+      "date_ref": "1941-06-26",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6363",
+      "claim": "Advertisement in the Westmount Examiner, 26 June 1941, p. 5: \"CAMP OOLAHWAN Offers all girls a vacation of fun and happiness in the Laurentians. 'EVERY GIRL A CAMPING GIRL'. Season, June 30th to August 30th.\" Inquiries to the Young Women's Christian Association, 1124 Dorchester St. W., Montreal.",
+      "sources": [
+        "src_westmount_examiner_1941_06_26"
+      ],
+      "confidence": "stated",
+      "category": "related_camps",
+      "entities": [
+        "Camp Oolahwan"
+      ],
+      "date_ref": "1941-06-26",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6364",
+      "claim": "Camp Perrot annual reports thank Roy D. Locke by office: \"Roy D. Locke, executive secretary of Boys' Camp\" (1951, signed A. Ross Seaman) and \"Roy D. Locke, Executive Secretary of Boys' Camps\" (1953, signed Donald Cochrane, Director). An office title; the reports do not say who directed Kanawana on site. The 1953 report is at https://archive.org/details/1953-camp-perrot-annual-report.",
+      "sources": [
+        "src_ymf_1951_camp_perrot_annual_report",
+        "src_ymf_1953_camp_perrot_annual_report"
+      ],
+      "confidence": "stated",
+      "category": "directors",
+      "entities": [
+        "Roy D. Locke"
+      ],
+      "date_ref": "1951-1953",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6365",
+      "claim": "The Gazette (Montreal), 30 June 1951, p. 7, \"190 Will Leave Today For Laurentian Camp\": a group of boys leaves \"today for Kamp Kanawana, the Y.M.C.A. camp in the Laurentians, to open the 57th season of the 'Y' 600-acre camp.\" For boys \"eight to 17 years of age, ranging from swimming, life saving tests and weekly canoe trips to crafts and games.\" \"The director for the fifth consecutive year, is Roy D. Locke, boys' work secretary of the Montreal YMCA. Mr. Locke works with a staff of 50 counsellors and maintenance men who include Herbert Jackson, assistant physical director of Central Y.M.C.A., Don Cameron, graduate of the McGill School of Physical Education, and intermediate and junior directors. A board of business and professional men, many of them old Kanawanians, direct the policies and operation of the camp under the chairmanship of Dr. Preston Robb.\" The headline gives 190 boys; the figure in the text is blurred.",
+      "sources": [
+        "src_gazette_1951_06_30"
+      ],
+      "confidence": "stated",
+      "category": "directors",
+      "entities": [
+        "Roy D. Locke",
+        "Herbert Jackson",
+        "Don Cameron",
+        "Dr. Preston Robb"
+      ],
+      "date_ref": "1951-06-30",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "ralph_loop"

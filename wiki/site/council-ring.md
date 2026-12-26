@@ -18,7 +18,7 @@ It caught on. By 1922 Kanawana was a chartered tribe of the League, and its broc
 By then they had somewhere to do it. Senior campers built a council ring in 1922, between the cabins and the chapel.[^3] The next summer the Senior Camp fixed up the trail to it, and the camp diary noted "Real Indian dancing at Council Ring," without saying who danced. On the last night a record of the summer was "buried with appropriate ceremony," and the leaders went off to a feast.[^4]
 
 ![Map of Kamp Kanawana, 1928](../../assets/images/maps/kanawana-map-1928.jpg)
-*The camp map of 1928. The Council Ring is at the top, just to the right of the chapel. YMCA of Montreal fonds, Concordia University Archives, reproduced in McMorris, 2023.*
+*The camp map dated 1928. The Council Ring is at the top, just to the right of the chapel. YMCA of Montreal fonds, Concordia University Archives, reproduced in McMorris, 2023.*
 
 ## "One of the finest in Canada"
 

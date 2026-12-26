@@ -1,7 +1,7 @@
 # The Postwar Years (1947-1969)
 
-*Status: draft | Sources: 14*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 15*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -22,41 +22,41 @@ What made it work, the writer thought, was "the companionship of an older counse
 
 [[people/nelson-mcewen|Nelson McEwen]], who had directed Kanawana in 1930 and 1931 and had then been the YMCA's National Boys' Work Secretary, went to Saint John, New Brunswick, in 1947 to run the YMCA there.[^2]
 
-"Mr. Roy Locke became Camp Chief during the summer of '47," says a history of the camp that was presented to staff in training in June 1951. It went on to list what had changed since. There was a new main wharf, a new cabin for the director of the senior section, and an automatic system for chlorinated water. The camp had been wired for electricity, and the food was kept in electric refrigerators.[^3] [[people/roy-locke|Roy D. Locke]] had charge of the Montreal YMCA's boys' work and camping until September 1, 1954.
+"Mr. Roy Locke became Camp Chief during the summer of '47," says a history of the camp that was presented to staff in training in June 1951. It went on to list what had changed since. There was a new main wharf, a new cabin for the director of the senior section, and an automatic system for chlorinated water. The camp had been wired for electricity, and the food was kept in electric refrigerators.[^3] [[people/roy-locke|Roy D. Locke]] was still director in 1951, "for the fifth consecutive year," and had charge of the Montreal YMCA's boys' work and camping until September 1, 1954.[^4]
 
-[[people/murray-shantz|Murray B. Shantz]] came from the Cornwall YMCA that same month. The agenda of a meeting in April 1956 calls him "Director of Kamp Kanawana," and the YMCA's *Year Books* list him in the post in 1957 and 1958.[^4] He left in 1959 for the YMCA's National Council.
+[[people/murray-shantz|Murray B. Shantz]] came from the Cornwall YMCA that same month. The agenda of a meeting in April 1956 calls him "Director of Kamp Kanawana," and the YMCA's *Year Books* list him in the post in 1957 and 1958.[^5] He left in 1959 for the YMCA's National Council.
 
-Others who would matter to Kanawana were at different camps in those years. [[people/ross-bannerman|Ross Bannerman]], who came into YMCA work through McEwen, directed Camp Pascobac in New Brunswick in 1951 and later Camp Stephens in Manitoba, and in 1969 wrote a report on Kanawana.[^5] [[people/a-ross-seaman|Ross Seaman]] had been director of [[site/camp-perrot|Camp Perrot]], where he had planted trees himself "about 1950."[^6]
+Others who would matter to Kanawana were at different camps in those years. [[people/ross-bannerman|Ross Bannerman]], who came into YMCA work through McEwen, directed Camp Pascobac in New Brunswick in 1951 and later Camp Stephens in Manitoba, and in 1969 wrote a report on Kanawana.[^6] [[people/a-ross-seaman|Ross Seaman]] had been director of [[site/camp-perrot|Camp Perrot]], where he had planted trees himself "about 1950."[^7]
 
 ## Long letters about canoes
 
-One of the best glimpses of the camp in the 1950s comes from a book that is not about camp at all. Judy Abrams was born in Budapest in 1937 and came to Montreal in 1949. In a memoir of surviving the Holocaust, Abrams remembers a summer at a private camp called Escobar, and a boy who had gone to Kanawana instead. "He wrote me long letters," the memoir says, "describing in detail his canoe trips in the wilds of the Laurentians."[^7]
+One of the best glimpses of the camp in the 1950s comes from a book that is not about camp at all. Judy Abrams was born in Budapest in 1937 and came to Montreal in 1949. In a memoir of surviving the Holocaust, Abrams remembers a summer at a private camp called Escobar, and a boy who had gone to Kanawana instead. "He wrote me long letters," the memoir says, "describing in detail his canoe trips in the wilds of the Laurentians."[^8]
 
 We are not told his name. But his letters were good enough to be remembered sixty years later.
 
 ![Montreal to New York paddle](../../assets/images/plaques/montreal-new-york-1946-to-1954.jpg)
 *A painted paddle in the dining hall: "Montreal to New York, 1946," with the years to 1954 added one by one. Copyright All rights reserved by Kanawana.*
 
-The YMCA's other camp in the Laurentians took in another young survivor. Arthur Ney was born in Warsaw in 1930 and reached Canada in 1948. A photograph in Ney's memoir, *W Hour*, is captioned "Summer vacation with friends at ymca Camp Otoreke in the Laurentians. Arthur is in front, centre."[^8] [[site/camp-otoreke|Camp Otoreke]] was on Lake Saint-Joseph.
+The YMCA's other camp in the Laurentians took in another young survivor. Arthur Ney was born in Warsaw in 1930 and reached Canada in 1948. A photograph in Ney's memoir, *W Hour*, is captioned "Summer vacation with friends at ymca Camp Otoreke in the Laurentians. Arthur is in front, centre."[^9] [[site/camp-otoreke|Camp Otoreke]] was on Lake Saint-Joseph.
 
 ## The Seaman years
 
-Ross Seaman took over in 1959 and stayed until 1968.[^9] That first year the sections of the camp were given new names. Canoe trips to La Vérendrye had begun with exploratory trips in 1958, and by the early 1960s they had grown into [[site/les-voyageurs-de-la-verendrye|a camp of their own]], with a lease on Lac Landron.[^10]
+Ross Seaman took over in 1959 and stayed until 1968.[^10] That first year the sections of the camp were given new names. Canoe trips to La Vérendrye had begun with exploratory trips in 1958, and by the early 1960s they had grown into [[site/les-voyageurs-de-la-verendrye|a camp of their own]], with a lease on Lac Landron.[^11]
 
 ![La Vérendrye plaque, 1959](../../assets/images/plaques/la-verendrye-1959.jpg)
 *A moose antler signed by a La Vérendrye crew of 1959, in the dining hall. Copyright All rights reserved by Kanawana.*
 
-Seaman described the way the camp was run as a "participatory democracy," in which campers helped to plan their own activities.[^11] In 1967 Kanawana took part in [[history/centennial-1967|Canada's centennial]].
+Seaman described the way the camp was run as a "participatory democracy," in which campers helped to plan their own activities.[^12] In 1967 Kanawana took part in [[history/centennial-1967|Canada's centennial]].
 
 ## What makes a good counsellor?
 
-The university had come to camp first. In 1960 and 1961 [[people/hedley-dimock|Hedley Dimock]], who trained staff for the Montreal YMCA and lectured at Sir George Williams, used Kanawana to study counsellors. One paper asked how their attitudes changed. Another asked whether you could predict who would be good at it. A third, on choosing and training camp leaders, followed in 1970.[^12]
+The university had come to camp first. In 1960 and 1961 [[people/hedley-dimock|Hedley Dimock]], who trained staff for the Montreal YMCA and lectured at Sir George Williams, used Kanawana to study counsellors. One paper asked how their attitudes changed. Another asked whether you could predict who would be good at it. A third, on choosing and training camp leaders, followed in 1970.[^13]
 
-In 1963 Dimock became the first chairman of the university's Department of Applied Social Science and the first director of its Centre for Human Relations and Community Studies. The centre grew, it later said, "directly out of Sir George Williams University's roots in the community, specifically through the YMCA of Montreal." Seaman was teaching there part-time that same year.[^13] The longer story is in [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]].
+In 1963 Dimock became the first chairman of the university's Department of Applied Social Science and the first director of its Centre for Human Relations and Community Studies. The centre grew, it later said, "directly out of Sir George Williams University's roots in the community, specifically through the YMCA of Montreal." Seaman was teaching there part-time that same year.[^14] The longer story is in [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]].
 
 ## A death at camp
 
-In the summer of 1969 a camper drowned. The camp's annual report for that year said:[^14]
+In the summer of 1969 a camper drowned. The camp's annual report for that year said:[^15]
 
 > "The tragic drowing of one of our campers this Summer has forced us to look at our standards in the whole area of camping. We are convinced that, especially in terms of aquatics, hiking and tripping, both our training and standards are of the highest possible quality."
 
@@ -79,14 +79,15 @@ The report does not give the camper's name, or say when or where it happened. No
 [^1]: "Camping," *The News Bulletin* Vol. 21 No. 4, June 1946, credited to *Y.M.C.A. News*, Montreal. Internet Archive. <!-- f_5254 src_ia_ymca_montreal_news_bulletin_21_04 -->
 [^2]: Grace McMorris, *An Experience That Lasts a Lifetime: Building Modernity, Man, and Nation at the YMCA of Montreal's Kamp Kanawana, 1894-1967*, MA thesis, Concordia University, 2023, for the two summers; YMCA of Montreal, annual report for the year ending 31 March 1938, for the national post, in which he is still listed in 1945-46; Camp Stephens Alumni Blog, 2013, for the move of 1947. The blog has him leaving Montreal and does not mention the national post. <!-- f_0040 f_5751 f_5357 f_1362 src_mcmorris_thesis src_ymf_sgw_ymca_annual_report_1938 src_dbs_biennial_survey_education src_camp_stephens_alumni_blog -->
 [^3]: "Kamp Kanawana History," presented at a training course, 6 June 1951; YMCA of Montreal, annual reports, 1950 and 1954. <!-- src_ia_kanawana_history_1951 src_ia_ymca_montreal_annual_reports_collection -->
-[^4]: YMCA of Montreal, annual reports, 1955 and 1959; *YMCA Year Books*, 1957 and 1958. Nothing found so far names the director for the summers of 1951, 1953, 1954 or 1955. Locke and Shantz are taken to have carried on through them. <!-- f_5265 src_ia_ymca_montreal_annual_reports_collection -->
-[^5]: Camp Stephens Alumni Blog, 2013; Camp Pascobac, history, camppascobac.ca. <!-- f_1384 f_2023 src_camp_stephens_alumni_blog src_camp_pascobac_history -->
-[^6]: Camp Perrot annual report, 1952, which thanks Seaman as "Past Director of Camp Perrot"; "A Fresh Look at Camp Perrot," 1959. <!-- src_ia_camp_perrot_collection src_camp_perrot_1959_fresh_look -->
-[^7]: Judy Abrams, *Retenue par un fil / Une question de chance*, Azrieli Foundation, 2013, the French edition of *Tenuous Threads*. Translated here from the French: "Il m'a écrit de longues lettres décrivant de manière détaillée ses voyages en canoë dans la nature sauvage des Laurentides." The memoir gives no year in this passage; the early or middle 1950s fits Abrams's age. <!-- f_4937 src_abrams_retenue_par_un_fil -->
-[^8]: Arthur Ney, *W Hour*, Azrieli Foundation, 2014; the Azrieli Foundation's page for the book. The year of the photograph is not certain. <!-- f_5198 f_5232 src_ney_w_hour_2014 src_azrieli_w_hour_page_2026 -->
-[^9]: McMorris, *An Experience That Lasts a Lifetime*, ends his directorship in 1967. The YMCA's own lists carry him through 1968. <!-- src_mcmorris_thesis -->
-[^10]: La Vérendrye canoe trip records, 1958-1982, YMCA of Montreal fonds, Concordia University Archives, P0145/12K. <!-- src_concordia_fonds -->
-[^11]: YMCA of Montreal, annual report, 1966-67, Internet Archive. <!-- f_1775 src_ia_ymca_annual_report_1966_67 -->
-[^12]: Department of Human Sciences fonds, Centre for Human Relations and Community Studies fonds, and YMCA of Montreal fonds, P145/12B05, Concordia University Archives. The three studies were not published. <!-- src_concordia_chrcs_fonds -->
-[^13]: Concordia University Archives, descriptions of YMCA of Montreal fonds P145/12B05, the Centre for Human Relations and Community Studies fonds, and the Seaman papers. <!-- f_0598 f_0658 f_0633 src_concordia_atom_12B05 src_concordia_chrcs_fonds src_concordia_seaman_fund -->
-[^14]: *Kamp Kanawana Annual Report 1969*. The misspelling is in the original. <!-- src_ia_kanawana_report_1969 -->
+[^4]: "190 Will Leave Today For Laurentian Camp," *The Gazette* (Montreal), 30 June 1951, p. 7. <!-- f_6365 src_gazette_1951_06_30 -->
+[^5]: YMCA of Montreal, annual reports, 1955 and 1959; *YMCA Year Books*, 1957 and 1958. Nothing found so far names the director for the summers of 1953, 1954 or 1955. Locke and Shantz are taken to have carried on through them. <!-- f_5265 src_ia_ymca_montreal_annual_reports_collection -->
+[^6]: Camp Stephens Alumni Blog, 2013; Camp Pascobac, history, camppascobac.ca. <!-- f_1384 f_2023 src_camp_stephens_alumni_blog src_camp_pascobac_history -->
+[^7]: Camp Perrot annual report, 1952, which thanks Seaman as "Past Director of Camp Perrot"; "A Fresh Look at Camp Perrot," 1959. <!-- src_ia_camp_perrot_collection src_camp_perrot_1959_fresh_look -->
+[^8]: Judy Abrams, *Retenue par un fil / Une question de chance*, Azrieli Foundation, 2013, the French edition of *Tenuous Threads*. Translated here from the French: "Il m'a écrit de longues lettres décrivant de manière détaillée ses voyages en canoë dans la nature sauvage des Laurentides." The memoir gives no year in this passage; the early or middle 1950s fits Abrams's age. <!-- f_4937 src_abrams_retenue_par_un_fil -->
+[^9]: Arthur Ney, *W Hour*, Azrieli Foundation, 2014; the Azrieli Foundation's page for the book. The year of the photograph is not certain. <!-- f_5198 f_5232 src_ney_w_hour_2014 src_azrieli_w_hour_page_2026 -->
+[^10]: McMorris, *An Experience That Lasts a Lifetime*, ends his directorship in 1967. The YMCA's own lists carry him through 1968. <!-- src_mcmorris_thesis -->
+[^11]: La Vérendrye canoe trip records, 1958-1982, YMCA of Montreal fonds, Concordia University Archives, P0145/12K. <!-- src_concordia_fonds -->
+[^12]: YMCA of Montreal, annual report, 1966-67, Internet Archive. <!-- f_1775 src_ia_ymca_annual_report_1966_67 -->
+[^13]: Department of Human Sciences fonds, Centre for Human Relations and Community Studies fonds, and YMCA of Montreal fonds, P145/12B05, Concordia University Archives. The three studies were not published. <!-- src_concordia_chrcs_fonds -->
+[^14]: Concordia University Archives, descriptions of YMCA of Montreal fonds P145/12B05, the Centre for Human Relations and Community Studies fonds, and the Seaman papers. <!-- f_0598 f_0658 f_0633 src_concordia_atom_12B05 src_concordia_chrcs_fonds src_concordia_seaman_fund -->
+[^15]: *Kamp Kanawana Annual Report 1969*. The misspelling is in the original. <!-- src_ia_kanawana_report_1969 -->

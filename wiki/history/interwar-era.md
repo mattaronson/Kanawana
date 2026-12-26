@@ -54,7 +54,7 @@ In 1928 the ring was rebuilt to seat 325.[^18]
 *"Building a log cabin," 1927. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4819, CC BY-NC-ND 4.0.*
 
 ![Map of Kamp Kanawana, 1928](../../assets/images/maps/kanawana-map-1928.jpg)
-*The camp in 1928, drawn with a sense of humour. The Council Ring and chapel are at the top, near the ball field, and the golfer is at work below the lake. YMCA of Montreal fonds, Concordia University Archives, reproduced in McMorris, 2023.*
+*The camp on a map dated 1928, though it may be some years younger, drawn with a sense of humour. The Council Ring and chapel are at the top, near the ball field, and the golfer is at work below the lake. YMCA of Montreal fonds, Concordia University Archives, reproduced in McMorris, 2023.*
 
 ![Charlton Lodge](../../assets/images/historical/charlton-lodge-seniors-log-club-house.jpg)
 *"Charlton Lodge, Kamp Kanawana. Seniors' Log Club-House." A print from the 1920s. Private collection.*

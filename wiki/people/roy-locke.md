@@ -1,6 +1,6 @@
 # Roy D. Locke
 
-*Status: draft | Sources: 20*
+*Status: draft | Sources: 21*
 *Last Updated: 2026-12-26*
 
 ## Overview
@@ -22,6 +22,11 @@ Finding the campers was another. In May 1950 the Westmount YMCA took a large adv
 ![Advertisement for Kamp Kanawana for Boys, with a drawing of two boys fishing from a boat](../../assets/images/newspapers/1950-westmount-examiner-kamp-kanawana.png)
 *Advertisement in the Westmount Examiner, 26 May 1950. The rod is having a hard day.*
 
+On the last day of June 1951 the *Gazette* reported that 190 boys were off to open Kanawana's 57th season, and that "the director for the fifth consecutive year, is Roy D. Locke." He had a staff of fifty that summer, counting the maintenance men. Among them were Herbert Jackson, assistant physical director at the Central Y, and Don Cameron, a graduate of McGill's School of Physical Education.[^10]
+
+![Clipping from the Gazette headed 190 Will Leave Today For Laurentian Camp](../../assets/images/newspapers/1951-gazette-190-will-leave-today.png)
+*The Gazette, 30 June 1951.*
+
 ![A postcard of boys diving at the waterfront](../../assets/images/historical/concordia-1940-1960-srwaterfront2.jpg)
 *The senior waterfront, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
 
@@ -31,27 +36,27 @@ Nobody taught people to run camps. Locke said so in the magazine *Canadian Campi
 
 Kanawana's had menus for hikes and canoe trips, and the tests a camper had to pass in canoeing, rowing, sailing and swimming. It had the duties of everybody on the staff, the arrangements for the train, and what to do in an emergency. An expert forester had been brought in to report on 360 acres of woods. For newcomers there were seven pages headed "Things a new staff member needs to know about Kanawana." Locke thought well of those. "This is very valuable," he wrote. "It eases the orientation period." He ended with a cheerful order to his readers: "Try it for your camp!"
 
-A visitor who called on him in Montreal that year found him still at it, with a book that would cover [[site/camp-perrot|Camp Perrot]] too, and told the magazine's readers that it was "of interest to all camp people in Canada."[^10] No copy is known to survive. [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]] has more of the advice that directors traded in those years.
+A visitor who called on him in Montreal that year found him still at it, with a book that would cover [[site/camp-perrot|Camp Perrot]] too, and told the magazine's readers that it was "of interest to all camp people in Canada."[^11] No copy is known to survive. [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]] has more of the advice that directors traded in those years.
 
 ## Among the camp directors
 
-Other camps knew him well. He was vice-president of the Quebec Camping Association in 1949, and by early 1951 he was its president, still in the chair in the spring of 1952.[^11] In 1953, as past president, he "gave an impressive speech entitled 'Dividends of Camping.'"[^12] [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]] tells what that group was trying to do.
+Other camps knew him well. He was vice-president of the Quebec Camping Association in 1949, and by early 1951 he was its president, still in the chair in the spring of 1952.[^12] In 1953, as past president, he "gave an impressive speech entitled 'Dividends of Camping.'"[^13] [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]] tells what that group was trying to do.
 
-He is named as the person running Kanawana in 1947, 1948, 1949, 1950 and 1952, and the camp was his responsibility until the end of the summer of 1954.[^13] On 1 September he moved to the Y's Westmount Branch. A few weeks later [[people/murray-shantz|Murray Shantz]] arrived in Montreal, and before long Shantz was the director.
+Roy Locke is named as the person running Kanawana in 1950 and in every other summer from 1947 through 1952, and the camp was his responsibility until the end of the summer of 1954.[^14] On 1 September he moved to the Y's Westmount Branch. A few weeks later [[people/murray-shantz|Murray Shantz]] arrived in Montreal, and before long Shantz was the director.
 
 ## Away, and back again
 
-Locke stayed at Westmount for about a year and then left the YMCA "in order to enter business."[^14] He did not leave Kanawana altogether. In 1960 he was on the camp committee, and in the summer of 1964 he came up to visit for two days with Don Dewar.[^15]
+Locke stayed at Westmount for about a year and then left the YMCA "in order to enter business."[^15] He did not leave Kanawana altogether. In 1960 he was on the camp committee, and in the summer of 1964 he came up to visit for two days with Don Dewar.[^16]
 
-In 1968-69 Locke went back to work for the Y, as Assistant to its General Secretary.[^16] For the summer of 1971 he was head of the Camping Branch, which had charge of all the association's camps, and [[people/james-h-turner|James H. Turner]] was director at Kanawana.[^17] So the Chief of 1947 had the camp in his care again, twenty-four years on. After that he raised money for the YMCA, and he was still doing it in 1986.[^18]
+In 1968-69 Locke went back to work for the Y, as Assistant to its General Secretary.[^17] For the summer of 1971 he was head of the Camping Branch, which had charge of all the association's camps, and [[people/james-h-turner|James H. Turner]] was director at Kanawana.[^18] So the Chief of 1947 had the camp in his care again, twenty-four years on. After that he raised money for the YMCA, and he was still doing it in 1986.[^19]
 
 ## The mayor's water meters
 
 Locke lived in Montreal West, a small town at the edge of the city. He joined its town commission in 1973, looked after recreation, and was then mayor for twelve years, until 1989. He was "particularly proud of his work in developing parks and protecting green spaces."[^2]
 
-In 1978 Kanawana needed to borrow some water meters. The director's report for that year thanks the people who lent them: "the Town of Montreal West and Mayor Roy Locke."[^19]
+In 1978 Kanawana needed to borrow some water meters. The director's report for that year thanks the people who lent them: "the Town of Montreal West and Mayor Roy Locke."[^20]
 
-He died on 19 September 1991, aged 71.[^2] The next spring the YMCA's foundation gave him its Gabrielle and Maurice A. Massé Award, for a man who had "devoted 54 years of his life to the YMCA."[^20]
+He died on 19 September 1991, aged 71.[^2] The next spring the YMCA's foundation gave him its Gabrielle and Maurice A. Massé Award, for a man who had "devoted 54 years of his life to the YMCA."[^21]
 
 ## Related Articles
 
@@ -79,14 +84,15 @@ He died on 19 September 1991, aged 71.[^2] The next spring the YMCA's foundation
 [^7]: *The McGill Daily*, 20 May 1948, p. 8. <!-- f_5413 src_mcgill_daily_1948_05_20 -->
 [^8]: *The McGill Daily*, 25 May 1949, p. 8. <!-- f_5414 src_mcgill_daily_1949_05_25 -->
 [^9]: *Westmount Examiner*, 26 May 1950, p. 5. <!-- f_6360 src_westmount_examiner_1950_05_26 -->
-[^10]: *Canadian Camping*, December 1953. The article itself was still listed in the magazine's index ten years later, and Kanawana's report for 1965 describes a manual much like it. <!-- src_ia_canadian_camping_1953_12 src_cache_canadiancampingmagazine_vol16_no1_1963dec src_ia_kanawana_report_1965 -->
-[^11]: *Canadian Camping*, June 1949, February 1951 and April 1952. <!-- src_ia_canadian_camping_1949_06 src_cache_canadiancampingmagazine_vol3no1_1951feb src_ia_canadian_camping_1952_04 -->
-[^12]: *Canadian Camping*, June 1953. <!-- src_ia_canadian_camping_1953_06 -->
-[^13]: YMCA of Montreal, annual report for 1954, and the sources above. For 1950 there are the *Westmount Examiner* of 26 May and Locke's own report, cited in Grace McMorris, "An Experience That Lasts a Lifetime," MA thesis, Concordia University, 2023. Whether he ran the camp in person in 1953 and 1954 is not certain. In April 1954 *Canadian Camping* still called him Boys' Work Secretary for the whole city. <!-- f_6255 src_ymf_sgw_ymca_annual_report_1954 src_westmount_examiner_1950_05_26 src_mcmorris_thesis src_cache_canadiancampingmagazine_vol6_no2_1954april -->
-[^14]: YMCA of Montreal, annual report for 1955. <!-- f_6253 src_ymf_sgw_ymca_annual_report_1955 -->
-[^15]: "The Adventures of the Voyageurs of Verendrye," brochure, 1960, and *Kamp Kanawana Report 1964*. <!-- src_ymf_1960_the_adventures_of_the_voyageurs_of_verendrye_brochure src_ia_kanawana_report_1964 -->
-[^16]: YMCA of Montreal, annual report for the year ending 31 May 1969. <!-- f_6251 src_ymf_sgw_ymca_annual_report_1968 -->
-[^17]: YMCA of Montreal, annual reports for the years ending 31 May 1971 and 31 May 1972. <!-- src_ymf_sgw_ymca_annual_report_1970_1971 src_cache_sgw_ymca_annual_report_1971_1972 -->
-[^18]: YMCA of Montreal, annual reports for 1974-75 and 1986. <!-- src_ymf_sgw_ymca_annual_report_1974_1975 src_ymf_sgw_ymca_annual_report_1986 -->
-[^19]: *Kamp Kanawana Director's Report 1978*. <!-- src_ia_kanawana_report_1978 -->
-[^20]: YMCA of Montreal, annual report for 1992. The award was made in April 1992. <!-- f_6260 src_ymf_sgw_ymca_annual_report_1992 -->
+[^10]: "190 Will Leave Today For Laurentian Camp," *The Gazette* (Montreal), 30 June 1951, p. 7. <!-- f_6365 src_gazette_1951_06_30 -->
+[^11]: *Canadian Camping*, December 1953. The article itself was still listed in the magazine's index ten years later, and Kanawana's report for 1965 describes a manual much like it. <!-- src_ia_canadian_camping_1953_12 src_cache_canadiancampingmagazine_vol16_no1_1963dec src_ia_kanawana_report_1965 -->
+[^12]: *Canadian Camping*, June 1949, February 1951 and April 1952. <!-- src_ia_canadian_camping_1949_06 src_cache_canadiancampingmagazine_vol3no1_1951feb src_ia_canadian_camping_1952_04 -->
+[^13]: *Canadian Camping*, June 1953. <!-- src_ia_canadian_camping_1953_06 -->
+[^14]: YMCA of Montreal, annual report for 1954, and the sources above. For 1950 there are the *Westmount Examiner* of 26 May and Locke's own report, cited in Grace McMorris, "An Experience That Lasts a Lifetime," MA thesis, Concordia University, 2023. Whether he ran the camp in person in 1953 and 1954 is not certain. In April 1954 *Canadian Camping* still called him Boys' Work Secretary for the whole city. <!-- f_6255 src_ymf_sgw_ymca_annual_report_1954 src_westmount_examiner_1950_05_26 src_mcmorris_thesis src_cache_canadiancampingmagazine_vol6_no2_1954april -->
+[^15]: YMCA of Montreal, annual report for 1955. <!-- f_6253 src_ymf_sgw_ymca_annual_report_1955 -->
+[^16]: "The Adventures of the Voyageurs of Verendrye," brochure, 1960, and *Kamp Kanawana Report 1964*. <!-- src_ymf_1960_the_adventures_of_the_voyageurs_of_verendrye_brochure src_ia_kanawana_report_1964 -->
+[^17]: YMCA of Montreal, annual report for the year ending 31 May 1969. <!-- f_6251 src_ymf_sgw_ymca_annual_report_1968 -->
+[^18]: YMCA of Montreal, annual reports for the years ending 31 May 1971 and 31 May 1972. <!-- src_ymf_sgw_ymca_annual_report_1970_1971 src_cache_sgw_ymca_annual_report_1971_1972 -->
+[^19]: YMCA of Montreal, annual reports for 1974-75 and 1986. <!-- src_ymf_sgw_ymca_annual_report_1974_1975 src_ymf_sgw_ymca_annual_report_1986 -->
+[^20]: *Kamp Kanawana Director's Report 1978*. <!-- src_ia_kanawana_report_1978 -->
+[^21]: YMCA of Montreal, annual report for 1992. The award was made in April 1992. <!-- f_6260 src_ymf_sgw_ymca_annual_report_1992 -->

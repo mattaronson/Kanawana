@@ -846,6 +846,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -890,7 +896,8 @@
         "f_0949",
         "f_2231",
         "f_5520",
-        "f_5644"
+        "f_5644",
+        "f_6362"
       ],
       "sources_cited": [
         "src_cfcf_1941",
@@ -901,6 +908,7 @@
         "src_ia_ymca_montreal_annual_reports_collection",
         "src_mcmorris_thesis",
         "src_trent_oca_finding_aid_pdf",
+        "src_westmount_examiner_1941_06_26",
         "src_ymf_sgw_ymca_annual_report_1943",
         "src_ymf_sgw_ymca_annual_report_1947",
         "src_ymf_the_green_triangle_1940_07_21",
@@ -923,7 +931,7 @@
         "site/les-voyageurs-de-la-verendrye"
       ],
       "file_id": "1FzPFWuQ3jBYZdPOSVC_xjANKsWr7RjSK",
-      "word_count": 1471,
+      "word_count": 1569,
       "tags": {
         "era": [
           "1910s",
@@ -2163,7 +2171,9 @@
         "f_1735",
         "f_1759",
         "f_6333",
-        "f_6335"
+        "f_6335",
+        "f_6364",
+        "f_6365"
       ],
       "sources_cited": [
         "src_brochure_1921",
@@ -2174,6 +2184,7 @@
         "src_concordia_12L",
         "src_gas_bag_1923",
         "src_gazette_1897",
+        "src_gazette_1951_06_30",
         "src_green_triangle_1938",
         "src_ia_kanawana_directors_report_1976",
         "src_ia_kanawana_history_1951",
@@ -2204,6 +2215,7 @@
         "src_ymf_1900_11_30_report_of_the_junior_camp_committee",
         "src_ymf_1928_come_to_kanawana_brochure",
         "src_ymf_1929_come_to_kanawana_brochure",
+        "src_ymf_1951_camp_perrot_annual_report",
         "src_ymf_sgw_ymca_annual_report_1899",
         "src_ymf_sgw_ymca_annual_report_1904_men_of_montreal",
         "src_ymf_sgw_ymca_annual_report_1906",
@@ -2271,7 +2283,7 @@
         "site/les-voyageurs-de-la-verendrye"
       ],
       "file_id": null,
-      "word_count": 2708,
+      "word_count": 2772,
       "notes": "v4.75: Peter Goddard confirmed (Peter Gilling Goddard 1953-2016, obituary condolence). Nelson McEwen tenure extended c.1927-1947. Derek Walsh exhausted. Gap periods updated. | 2026-07-07: applied operator's standing conflict-resolution policy (documented sources take precedence over oral history) to resolve c_004, c_015, c_016, c_017 -- Gary White's Kanawana tenure narrowed to FY2001-2002, Sean Day's start corrected to 2008, Nicolas Garcia's spelling/end-date corrected to March 2014, Rossy Foundation corrected to Tyndale St-Georges. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- standardized header, moved dated correction narrative from table cells into a new visible Revision History section, corrected open_questions count (was stale at 7, actual count is and remains 14). No facts, citations, or open questions dropped; status unchanged. | 2026-07-11: Added wiki-links to Howie Langille and Ross Bannerman table rows and Related Articles, pointing to their new standalone Workstream C1 articles. | 2026-07-11: Added wiki-links to Bruce Netherwood (Camp Directors table, Pip Award table, Related Articles) pointing to the new standalone article. | 2026-07-11: Added wiki-links to Gary White, David Leduc, Kate Taylor, Marie-Pierre Lacasse table rows and Related Articles, pointing to new standalone institutional-role-director articles. | 2026-07-11: Added wiki-links to Greig Macdiarmid, Francois Dauphin, Nicolas Garcia, Morgan Carter, Arleen Boyer, Justin Caldwell (Two-Tier Era + Staff by Era tables) and Matt/Dan Aronson (Related Articles), per the operator's revised C5 policy.",
       "tags": {
         "era": [
@@ -2655,6 +2667,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 3,
@@ -2724,7 +2742,7 @@
         "site/otoreke-ski-lodge"
       ],
       "file_id": null,
-      "word_count": 1900,
+      "word_count": 1912,
       "notes": "E1 REVIEW (2026-02-19): Added inline ^1-^5 citations throughout body text. Standardized all name mentions to 'Harold C. Cross'. Added Related Articles section. Added priority tags to Open Questions. Advanced R3-verified → E1-reviewed. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header. No facts, citations, or open questions dropped; status unchanged. | 2026-09-06: two lending-restricted items read through Open Library search-inside -- Henry F. Hall's The Georgian Spirit (1966 preface) names Cross 'historian of the Montreal YMCA'; the American Rose Annual 1970 lead is recorded and deliberately NOT identified.",
       "tags": {
         "era": [
@@ -7075,7 +7093,8 @@
         "f_2726",
         "f_5009",
         "f_5821",
-        "f_6348"
+        "f_6348",
+        "f_6363"
       ],
       "sources_cited": [
         "src_cache_canadiancampingmagazine_vol18no1_1965dec",
@@ -7085,7 +7104,8 @@
         "src_ia_margaret_eaton_album_168_1928",
         "src_ia_the_lookout_1993",
         "src_newspapers_gazette_1918b",
-        "src_trent_mary_edgar_finding_aid"
+        "src_trent_mary_edgar_finding_aid",
+        "src_westmount_examiner_1941_06_26"
       ],
       "open_questions": 2,
       "cross_links": [
@@ -7100,7 +7120,7 @@
         "traditions/swimming-at-kanawana"
       ],
       "file_id": null,
-      "word_count": 1832,
+      "word_count": 1898,
       "notes": "2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- removed duplicate old-style HTML-comment header, moved the c_018 and c_002 editorial-resolution narratives out of prose into a new visible Revision History section, trimmed the header's dated parenthetical. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -8564,7 +8584,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1151,
+      "word_count": 1148,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header, softened two dated bold-label markers in prose ('Resolved 2026-07-09', 'Important disambiguation (2026-07-09)') into plain encyclopedic prose since they weren't corrections requiring a Revision History move. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -10141,6 +10161,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -10153,9 +10179,11 @@
         "f_6292",
         "f_6293",
         "f_5502",
-        "f_5747"
+        "f_5747",
+        "f_6361"
       ],
       "sources_cited": [
+        "src_banq_westmount_examiner_1935_03_29",
         "src_cache_sgw_ymca_annual_report_1937",
         "src_cfcf_1941",
         "src_history_1935",
@@ -10182,7 +10210,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1157,
+      "word_count": 1196,
       "notes": "2026-07-11: Workstream C1 spawn. Synthesizes existing facts from directors-index.md and wartime-kanawana.md prior RESEARCH passes -- no new research conducted.",
       "tags": {
         "era": [
@@ -11649,7 +11677,7 @@
         "traditions/music-between-the-wars"
       ],
       "file_id": null,
-      "word_count": 1724,
+      "word_count": 1734,
       "notes": "2026-07-11: Workstream C4 spawn (1 of 4). Connective-narrative synthesis, no new research conducted. | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -11692,6 +11720,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -11710,7 +11744,8 @@
         "f_1775",
         "f_2023",
         "f_5357",
-        "f_5751"
+        "f_5751",
+        "f_6365"
       ],
       "sources_cited": [
         "src_abrams_retenue_par_un_fil",
@@ -11723,6 +11758,7 @@
         "src_concordia_fonds",
         "src_concordia_seaman_fund",
         "src_dbs_biennial_survey_education",
+        "src_gazette_1951_06_30",
         "src_ia_camp_perrot_collection",
         "src_ia_kanawana_history_1951",
         "src_ia_kanawana_report_1969",
@@ -11754,7 +11790,7 @@
         "traditions/cit-lit-program"
       ],
       "file_id": null,
-      "word_count": 1518,
+      "word_count": 1548,
       "notes": "2026-07-11: Workstream C4 spawn (2 of 4). Connective-narrative synthesis, no new research conducted. Directly addresses CLAUDE.md-named \"1947-2003 director gap\" for its earliest, thinnest span. | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -12827,13 +12863,15 @@
         "f_6254",
         "f_6255",
         "f_6260",
-        "f_6360"
+        "f_6360",
+        "f_6365"
       ],
       "sources_cited": [
         "src_cache_canadiancampingmagazine_vol16_no1_1963dec",
         "src_cache_canadiancampingmagazine_vol3no1_1951feb",
         "src_cache_canadiancampingmagazine_vol6_no2_1954april",
         "src_cache_sgw_ymca_annual_report_1971_1972",
+        "src_gazette_1951_06_30",
         "src_ia_canadian_camping_1949_06",
         "src_ia_canadian_camping_1952_04",
         "src_ia_canadian_camping_1953_06",
@@ -12875,7 +12913,7 @@
         "site/kanawana-buildings"
       ],
       "file_id": null,
-      "word_count": 1552,
+      "word_count": 1662,
       "notes": "Verified claim by claim 2026-12-23 (p_287)."
     },
     {
@@ -15273,6 +15311,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 0,
@@ -15297,7 +15341,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 1229,
+      "word_count": 1241,
       "tags": [
         "spinout"
       ],
@@ -15377,6 +15421,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -15393,9 +15443,11 @@
         "f_5593",
         "f_5599",
         "f_5747",
-        "f_5751"
+        "f_5751",
+        "f_6361"
       ],
       "sources_cited": [
+        "src_banq_westmount_examiner_1935_03_29",
         "src_georgian_spirit_1967",
         "src_ia_canadian_camping_1950_06",
         "src_ia_canadian_camping_collection",
@@ -15425,7 +15477,7 @@
         "traditions/circus-and-cuckoo-day"
       ],
       "file_id": null,
-      "word_count": 1343,
+      "word_count": 1362,
       "notes": "Created 2026-09-07. The two Kidds were on Kanawana's staff six years apart and were brothers; the material had accumulated inside traditions-and-culture.md's 1940 circus passage, which does not fit two biographies. Filed under notable-alumni on the hub-and-spoke test: J. Roby Kidd would warrant an article if Kanawana had never existed. One article rather than two, on the cushing-family and page-family precedent, because the Kanawana story is one story.",
       "tags": {
         "era": [
@@ -16668,6 +16720,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -16677,7 +16735,9 @@
         "f_5779",
         "f_5794",
         "f_2055",
-        "f_2065"
+        "f_2065",
+        "f_2384",
+        "f_6365"
       ],
       "sources_cited": [
         "src_cache_sgw_ymca_annual_report_1967",
@@ -16688,6 +16748,8 @@
         "src_cache_sgw_ymca_annual_report_1991",
         "src_cache_sgw_ymca_annual_report_1994",
         "src_cache_sgw_ymca_annual_report_1996",
+        "src_gazette_1951_06_30",
+        "src_ia_green_triangle_collection",
         "src_ia_kanawana_directors_report_1976",
         "src_ia_kanawana_report_1977",
         "src_ia_kanawana_report_1978",
@@ -16722,7 +16784,7 @@
         "people/ralph-dawson"
       ],
       "file_id": null,
-      "word_count": 640,
+      "word_count": 714,
       "tags": [
         "people"
       ],
@@ -16839,6 +16901,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -16858,11 +16926,13 @@
         "f_5817",
         "f_5826",
         "f_6056",
-        "f_0581"
+        "f_0581",
+        "f_6365"
       ],
       "sources_cited": [
         "src_canadian_summer_job_directory_2006_2008",
         "src_concordia_12B03",
+        "src_gazette_1951_06_30",
         "src_ia_kanawana_history_1951",
         "src_ia_kanawana_place_to_grow_1988",
         "src_ia_kanawana_report_1964",
@@ -16899,7 +16969,7 @@
         "site/the-lookout"
       ],
       "file_id": null,
-      "word_count": 1669,
+      "word_count": 1708,
       "tags": [
         "site"
       ],
@@ -17895,6 +17965,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -17921,13 +17997,18 @@
         "f_1719",
         "f_5896",
         "f_2401",
-        "f_5821"
+        "f_5821",
+        "f_2377",
+        "f_6287",
+        "f_6361"
       ],
       "sources_cited": [
+        "src_banq_westmount_examiner_1935_03_29",
         "src_cfcf_1941",
         "src_flickr_kanawana_plaque_album",
         "src_history_1935",
-        "src_ia_kanawana_report_1977"
+        "src_ia_kanawana_report_1977",
+        "src_ymf_the_green_triangle_1935_07_27"
       ],
       "open_questions": 0,
       "cross_links": [
@@ -17942,7 +18023,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 849,
+      "word_count": 1001,
       "tags": [
         "people"
       ],
@@ -17959,6 +18040,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -17969,9 +18056,11 @@
         "f_5028",
         "f_5029",
         "f_2641",
-        "f_3039"
+        "f_3039",
+        "f_6361"
       ],
       "sources_cited": [
+        "src_banq_westmount_examiner_1935_03_29",
         "src_brochure_1921",
         "src_brochure_1922",
         "src_brochure_1923",
@@ -17996,7 +18085,7 @@
         "traditions/badges-and-honours"
       ],
       "file_id": null,
-      "word_count": 1039,
+      "word_count": 1087,
       "tags": [
         "people"
       ],
