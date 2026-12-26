@@ -147,3 +147,5 @@ In 1957, Mickey Stein was staying in the old Pagé family farmhouse when he obse
 - The Gas Bag prints "Page's". That the 1937 letter was made up by the staff is an inference, and now reads as one.
 - Ids added to five bare notes. The Saint-Sauveur local history sources are not cached and were taken from the KB.
 - Open conflict: f_1285 makes Magloire Page the first baker in 1897; f_1228 and f_1233 say Camille Gauvreau. The article keeps Gauvreau.
+
+- 2026-12-25: footnote on the first baker now gives both accounts (c_082).

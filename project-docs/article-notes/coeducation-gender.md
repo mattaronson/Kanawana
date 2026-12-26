@@ -538,3 +538,5 @@ coming to Kamp Kanawana each summer."
 - The last sentence said that only the youngest still have sections of their own. The 13-16s do too [f_5612]. Rewritten.
 - The Mountaineers note cited f_0453, which does not carry the quotation. Now f_0830. The director of 1970 is named.
 - Not checked: the Montreal Families article, which is not cached.
+
+- 2026-12-25: Pathfinders "14 and 15" in 1965 had no traceable source, and McMorris gives 13 to 16 from 1959. Now "the section for the older boys".
