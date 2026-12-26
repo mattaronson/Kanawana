@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 6316,
+  "fact_count": 6319,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -113756,6 +113756,57 @@
         "YMCA of Montreal"
       ],
       "date_ref": "1874",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6355",
+      "claim": "Database summary of the South China Morning Post, 16 September 1918, p. 2, \"Local and General\": \"Mr F. C. Lawes is present in Hongkong. He is taking serial cinema films of Y.M.C.A. activities in China, India and other parts of the east. He will proceed to Mesopotamia and Egypt to take cinema films of Army activities for the authorities.\" That F. C. Lawes is the Frank Lawes who visited Kanawana in July 1918 (f_0439) is an inference.",
+      "sources": [
+        "src_lingnan_film_db_scmp_1918_09_16"
+      ],
+      "confidence": "stated",
+      "category": "history",
+      "entities": [
+        "F. C. Lawes",
+        "Frank Lawes"
+      ],
+      "date_ref": "1918-09-16",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6356",
+      "claim": "The Postgrad, May 1959, lists those who attended a breakfast at the Central YMCA in February 1959, during the annual meeting of the National Council of YMCAs, with \"where they are now\": among them Murray Shantz, Toronto; Ross Seaman, Montreal; Ross Bannerman, Montreal; G. Lloyd Welton, Montreal; John Kidd, Ottawa.",
+      "sources": [
+        "src_ia_postgrad_1959_may"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Murray Shantz",
+        "Ross Seaman",
+        "Ross Bannerman"
+      ],
+      "date_ref": "1959-05",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6357",
+      "claim": "Spectrum 1950 (Stanstead College) lists old pupils at Sir George Williams, among them \"Don Cooke (who drove the truck at Y.M.C.A. camp Kanawana last summer)\", that is the summer of 1949.",
+      "sources": [
+        "src_ia_spectrum_1950"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Don Cooke"
+      ],
+      "date_ref": "1949",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "ralph_loop"

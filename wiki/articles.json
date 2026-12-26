@@ -8928,7 +8928,8 @@
         "f_0607",
         "f_0851",
         "f_1472",
-        "f_6349"
+        "f_6349",
+        "f_6355"
       ],
       "sources_cited": [
         "src_booknode_jane_fox",
@@ -8944,6 +8945,7 @@
         "src_history_1935",
         "src_ia_cutv_ymca_youth_summit_2013",
         "src_ia_kanawana_directors_report_1976",
+        "src_lingnan_film_db_scmp_1918_09_16",
         "src_mcgill_daily_1989_02_20",
         "src_mclean_vinyl_cafe_notebooks_2010",
         "src_mcmann_aam_spring_exhibitions_1988",
@@ -8976,7 +8978,7 @@
         "traditions/groups-at-kanawana"
       ],
       "file_id": null,
-      "word_count": 2017,
+      "word_count": 2099,
       "tags": {
         "era": [
           "1960s",
@@ -9269,6 +9271,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -9302,11 +9310,13 @@
         "f_5399",
         "f_5400",
         "f_5403",
-        "f_5443"
+        "f_5443",
+        "f_6357"
       ],
       "sources_cited": [
         "src_concordia_magazine_1988_01",
         "src_ia_georgian_1962_02_20",
+        "src_ia_spectrum_1950",
         "src_sgw_calendar_1941_42",
         "src_sgw_postgrad_1957_10",
         "src_sgw_yearbook_1942",
@@ -9327,7 +9337,7 @@
         "site/otoreke-ski-lodge"
       ],
       "file_id": null,
-      "word_count": 1572,
+      "word_count": 1617,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- removed a duplicate old-style HTML-comment header, corrected the Sources count in the header (was 8, actual is 9). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -12889,6 +12899,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -12899,9 +12915,11 @@
         "f_5400",
         "f_5402",
         "f_6257",
-        "f_6258"
+        "f_6258",
+        "f_6356"
       ],
       "sources_cited": [
+        "src_ia_postgrad_1959_may",
         "src_ia_the_lookout_1993",
         "src_sgw_yearbook_1942",
         "src_sgw_yearbook_1943",
@@ -12929,7 +12947,7 @@
         "traditions/values-for-living"
       ],
       "file_id": null,
-      "word_count": 961,
+      "word_count": 1011,
       "notes": "Verified claim by claim 2026-12-23 (p_287)."
     },
     {

@@ -1,7 +1,7 @@
 # Murray B. Shantz
 
-*Status: draft | Sources: 13*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 14*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -34,9 +34,9 @@ Shantz was also on the committee that watched over [[site/camp-perrot|Camp Perro
 
 ## The National Council
 
-In 1959 Shantz left Montreal to join the staff of the YMCA's National Council in Toronto, and [[people/a-ross-seaman|A. Ross Seaman]] followed him as director of Kanawana.[^11] He came back at least once on business, in 1962.[^12]
+In 1959 Shantz left Montreal to join the staff of the YMCA's National Council in Toronto, and [[people/a-ross-seaman|A. Ross Seaman]] followed him as director of Kanawana.[^11] That February the two sat down to the same breakfast at the Central YMCA, with other old Sir George Williams men in town for the National Council's annual meeting. By May the alumni magazine had Shantz living in Toronto.[^12] He came back at least once on business, in 1962.[^13]
 
-In 1993 the camp's new alumni newsletter printed its thanks to several dozen people who had joined or helped. Among them, thirty-five years after his last summer, was "Murry Shantz."[^13]
+In 1993 the camp's new alumni newsletter printed its thanks to several dozen people who had joined or helped. Among them, thirty-five years after his last summer, was "Murry Shantz."[^14]
 
 ## Related Articles
 
@@ -62,5 +62,6 @@ In 1993 the camp's new alumni newsletter printed its thanks to several dozen peo
 [^9]: YMCA of Montreal, annual report for 1957. <!-- src_ymf_sgw_ymca_annual_report_1957 -->
 [^10]: *Camp Perrot Annual Report 1958*. <!-- src_ymf_1958_camp_perrot_annual_report -->
 [^11]: YMCA of Montreal, annual report for 1959, which prints his name as "Murray G. Shantz." The *YMCA Year Book* for 1959 has him in Toronto. <!-- src_ymf_sgw_ymca_annual_report_1959 src_umedia_ymca_yearbook_series -->
-[^12]: YMCA of Montreal, annual report for 1962. <!-- src_ymf_sgw_ymca_annual_report_1962 -->
-[^13]: *The Lookout*, autumn 1993. The list gives only the name, and it is very likely the same man. <!-- src_ia_the_lookout_1993 -->
+[^12]: *The Postgrad*, May 1959, p. 11. <!-- f_6356 src_ia_postgrad_1959_may -->
+[^13]: YMCA of Montreal, annual report for 1962. <!-- src_ymf_sgw_ymca_annual_report_1962 -->
+[^14]: *The Lookout*, autumn 1993. The list gives only the name, and it is very likely the same man. <!-- src_ia_the_lookout_1993 -->
