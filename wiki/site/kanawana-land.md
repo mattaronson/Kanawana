@@ -1,7 +1,7 @@
 # How Kanawana Got Its Land
 
-*Status: draft | Sources: 23*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 24*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -43,29 +43,29 @@ In 1964 the YMCA also bought 120 acres south of Lake Wilson, which joined the ca
 
 ## How big is it?
 
-It depends on who you asked. In 1936 a radio broadcast said 150 acres. The YMCA's annual reports said 600 in 1949, sixty in 1952, 1953 and 1957, and 600 again in 1958.[^13] From 1964 the camp called it 1,000 acres. In 1974 the *Gazette* said 1,200, and Kanawana was still promising student counsellors "1200 acres of land and three private lakes" in February 1989.[^14]
+It depends on who you asked. In 1936 a radio broadcast said 150 acres. The YMCA's annual reports said 600 in 1949, sixty in 1952, 1953 and 1957, and 600 again in 1958.[^13] When boys left for Kanawana to open its 57th season in 1951, the *Gazette* called it a "600-acre camp."[^14] From 1964 the camp called it 1,000 acres. In 1974 the *Gazette* said 1,200, and Kanawana was still promising student counsellors "1200 acres of land and three private lakes" in February 1989.[^15]
 
-The task force that studied the camp in 1988 looked into it and reported, a little helplessly:[^15]
+The task force that studied the camp in 1988 looked into it and reported, a little helplessly:[^16]
 
 > "There was no record found that showed the Kanawana site has ever been surveyed."
 
-The best answer it could offer came from the real estate company Royal LePage. That was 455 acres of land, plus 60 acres of Lake Kanawana, 17 of Lake Wilson and 5 of Round Lake, for a total of 537.[^16] The YMCA now says 550.[^17]
+The best answer it could offer came from the real estate company Royal LePage. That was 455 acres of land, plus 60 acres of Lake Kanawana, 17 of Lake Wilson and 5 of Round Lake, for a total of 537.[^17] The YMCA now says 550.[^18]
 
 ## The camp that was nearly rebuilt
 
-The 1970s were full of plans. One of 1973, the Forest Village Proposal, would have put a year-round centre for 200 people between the two big lakes.[^18] In the summer of 1977 the director, [[people/derek-walsh|Derek Walsh]], opened his report with the sound of engines:[^19]
+The 1970s were full of plans. One of 1973, the Forest Village Proposal, would have put a year-round centre for 200 people between the two big lakes.[^19] In the summer of 1977 the director, [[people/derek-walsh|Derek Walsh]], opened his report with the sound of engines:[^20]
 
 > "This year is a turning point for dear old Kanawana. The bulldozers have started work for the new year round site. As this is the last year of K.K. as we've known it, this report will mention some of the highlights..."
 
-There were to be two camps. The old site would have 98 senior campers. A new one, "at the west end of Lake Kanawana beyond Farewell Rock," would have 98 juniors and stay open all year, with a big hall for meals and recreation. It would cost about $850,000. A party from the camp had gone to see three year-round YMCA camps in the United States, and three more maintenance people were hired.[^20]
+There were to be two camps. The old site would have 98 senior campers. A new one, "at the west end of Lake Kanawana beyond Farewell Rock," would have 98 juniors and stay open all year, with a big hall for meals and recreation. It would cost about $850,000. A party from the camp had gone to see three year-round YMCA camps in the United States, and three more maintenance people were hired.[^21]
 
-The bulldozers did not get far. On December 1, 1977, Walsh's newsletter to the staff had news of a different kind.[^21] "At this point, we have not started construction of the new site. So here we go again with another 'last' summer." The next summer the camp did get a new recreation hall, the [[site/kanawana-buildings|Katimavik]]. The YMCA also worked for a time with [[connections/related-camps/camp-weredale|Camp Weredale]], and signed a lease there in 1979, but the camp beyond Farewell Rock was never opened.
+The bulldozers did not get far. On December 1, 1977, Walsh's newsletter to the staff had news of a different kind.[^22] "At this point, we have not started construction of the new site. So here we go again with another 'last' summer." The next summer the camp did get a new recreation hall, the [[site/kanawana-buildings|Katimavik]]. The YMCA also worked for a time with [[connections/related-camps/camp-weredale|Camp Weredale]], and signed a lease there in 1979, but the camp beyond Farewell Rock was never opened.
 
 ## For sale?
 
-In 1988 the task force went further. Its members loved the place. They called Kanawana "one of the most value laden, powerful and needed operations of the Montreal YMCA." They also thought its buildings were worn out and that the city was coming too close. They recommended that the YMCA consider selling the site and buying another one, of 1,000 to 1,500 acres, still in the Laurentians.[^22]
+In 1988 the task force went further. Its members loved the place. They called Kanawana "one of the most value laden, powerful and needed operations of the Montreal YMCA." They also thought its buildings were worn out and that the city was coming too close. They recommended that the YMCA consider selling the site and buying another one, of 1,000 to 1,500 acres, still in the Laurentians.[^23]
 
-It never happened. The land on Lac Becsies had been sold in 1986 and [[site/camp-otoreke|Otoreke]] was sold in 1987.[^23] Kanawana stayed on the lake that Charlton's committee found after the storm.
+It never happened. The land on Lac Becsies had been sold in 1986 and [[site/camp-otoreke|Otoreke]] was sold in 1987.[^24] Kanawana stayed on the lake that Charlton's committee found after the storm.
 
 ## Related Articles
 
@@ -94,13 +94,14 @@ It never happened. The land on Lac Becsies had been sold in 1986 and [[site/camp
 [^11]: *Kanawana... A Place to Grow*, 1988, which dates the purchase of the farm to 1964. The camp's own report of 1960 and an archive file of 1960-61 are closer to the event. <!-- f_2252 src_ia_kanawana_place_to_grow_1988 src_concordia_12B03 -->
 [^12]: *Kanawana... A Place to Grow*, 1988; YMCA of Montreal, 112th annual report, for the year ended 31 May 1964. <!-- f_2252 f_5093 src_ia_kanawana_place_to_grow_1988 src_ymf_sgw_ymca_annual_report_1963 -->
 [^13]: CFCF broadcast script, 1936; YMCA of Montreal, annual reports, 1949 to 1958. The sixty looks like a slip for six hundred that was copied from one year to the next. <!-- f_2127 f_5082 f_5083 f_5086 src_ymf_sgw_ymca_annual_report_1952 src_ymf_sgw_ymca_annual_report_1953 src_ymf_sgw_ymca_annual_report_1957 src_ymf_sgw_ymca_annual_report_1958 -->
-[^14]: *Kamp Kanawana Annual Report*, 1964; Montreal *Gazette*, 18 April 1974; advertisement, *The McGill Daily*, 20 February 1989. <!-- f_5429 src_ia_kanawana_report_1964 src_mcgill_daily_1989_02_20 -->
-[^15]: *Kanawana... A Place to Grow*, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->
-[^16]: *Kanawana... A Place to Grow*. The figures are credited to a Royal LePage report of 1989, so this copy must have been finished after the date it carries. <!-- src_ia_kanawana_place_to_grow_1988 -->
-[^17]: YMCA of Quebec, Camp YMCA Kanawana, "Facilities," ymcaquebec.org, read September 2026. A summer job directory printed 500 acres in its 2006 edition and 550 in 2008. <!-- f_0581 f_4947 src_ymcaq_kanawana_facilities_2026 src_canadian_summer_job_directory_2006_2008 -->
-[^18]: *Kanawana... A Place to Grow*, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->
-[^19]: *Kamp Kanawana Director's Report*, 1977. <!-- src_ia_kanawana_report_1977 -->
-[^20]: *Kamp Kanawana Director's Report*, 1977. <!-- f_5817 f_5826 src_ia_kanawana_report_1977 -->
-[^21]: *Ca-News*, 1 December 1977. <!-- f_5227 src_ymf_ka_news_1977_12_01 -->
-[^22]: *Kanawana... A Place to Grow*, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->
+[^14]: "190 Will Leave Today For Laurentian Camp," *The Gazette* (Montreal), 30 June 1951, p. 7. <!-- f_6365 src_gazette_1951_06_30 -->
+[^15]: *Kamp Kanawana Annual Report*, 1964; Montreal *Gazette*, 18 April 1974; advertisement, *The McGill Daily*, 20 February 1989. <!-- f_5429 src_ia_kanawana_report_1964 src_mcgill_daily_1989_02_20 -->
+[^16]: *Kanawana... A Place to Grow*, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->
+[^17]: *Kanawana... A Place to Grow*. The figures are credited to a Royal LePage report of 1989, so this copy must have been finished after the date it carries. <!-- src_ia_kanawana_place_to_grow_1988 -->
+[^18]: YMCA of Quebec, Camp YMCA Kanawana, "Facilities," ymcaquebec.org, read September 2026. A summer job directory printed 500 acres in its 2006 edition and 550 in 2008. <!-- f_0581 f_4947 src_ymcaq_kanawana_facilities_2026 src_canadian_summer_job_directory_2006_2008 -->
+[^19]: *Kanawana... A Place to Grow*, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->
+[^20]: *Kamp Kanawana Director's Report*, 1977. <!-- src_ia_kanawana_report_1977 -->
+[^21]: *Kamp Kanawana Director's Report*, 1977. <!-- f_5817 f_5826 src_ia_kanawana_report_1977 -->
+[^22]: *Ca-News*, 1 December 1977. <!-- f_5227 src_ymf_ka_news_1977_12_01 -->
 [^23]: *Kanawana... A Place to Grow*, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->
+[^24]: *Kanawana... A Place to Grow*, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->

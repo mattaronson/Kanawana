@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 6326,
+  "fact_count": 6327,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -113930,6 +113930,25 @@
         "Roy D. Locke"
       ],
       "date_ref": "1951-1953",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6365",
+      "claim": "The Gazette (Montreal), 30 June 1951, p. 7, \"190 Will Leave Today For Laurentian Camp\": a group of boys leaves \"today for Kamp Kanawana, the Y.M.C.A. camp in the Laurentians, to open the 57th season of the 'Y' 600-acre camp.\" For boys \"eight to 17 years of age, ranging from swimming, life saving tests and weekly canoe trips to crafts and games.\" \"The director for the fifth consecutive year, is Roy D. Locke, boys' work secretary of the Montreal YMCA. Mr. Locke works with a staff of 50 counsellors and maintenance men who include Herbert Jackson, assistant physical director of Central Y.M.C.A., Don Cameron, graduate of the McGill School of Physical Education, and intermediate and junior directors. A board of business and professional men, many of them old Kanawanians, direct the policies and operation of the camp under the chairmanship of Dr. Preston Robb.\" The headline gives 190 boys; the figure in the text is blurred.",
+      "sources": [
+        "src_gazette_1951_06_30"
+      ],
+      "confidence": "stated",
+      "category": "directors",
+      "entities": [
+        "Roy D. Locke",
+        "Herbert Jackson",
+        "Don Cameron",
+        "Dr. Preston Robb"
+      ],
+      "date_ref": "1951-06-30",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "ralph_loop"

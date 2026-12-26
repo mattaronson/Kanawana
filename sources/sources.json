@@ -30607,6 +30607,24 @@
       "notes": "PDF of the issue downloaded from BAnQ and supplied by Matt Aronson, 2026-12-26. All 6 pages looked at as images; the Kanawana advertisement on p. 4 was missed by machine text.",
       "read_state": "extracted",
       "read_state_basis": "read 2026-12-26: 6 pages viewed as images"
+    },
+    {
+      "source_id": "src_gazette_1951_06_30",
+      "type": "periodical",
+      "title": "\"190 Will Leave Today For Laurentian Camp,\" The Gazette (Montreal), 30 June 1951, p. 7",
+      "date": "1951-06-30",
+      "date_precision": "exact",
+      "origin": "web",
+      "origin_url": "https://news.google.com/newspapers?nid=Fr8DH2VBP9sC&dat=19510630&printsec=frontpage&hl=en",
+      "cache_path": null,
+      "char_count": 0,
+      "ingested_at": "2026-12-26T16:20:00Z",
+      "extracted": false,
+      "extraction_version": null,
+      "reliability": "primary",
+      "notes": "Google News Archive page image; masthead, page number and article read on the image, 2026-12-26.",
+      "read_state": "extracted",
+      "read_state_basis": "read 2026-12-26: article read on the page image"
     }
   ],
   "source_count": 1671

@@ -6139,6 +6139,27 @@
       "status": "acquired",
       "priority": null,
       "acquisition_batch": "gazette-2026-12-26"
+    },
+    {
+      "id": "img_gazette_1951",
+      "title": "\"190 Will Leave Today For Laurentian Camp,\" The Gazette, 30 June 1951",
+      "date": "1951-06-30",
+      "date_precision": "exact",
+      "source": "The Gazette (Montreal), 30 June 1951, p. 7",
+      "source_ref": "Google News Archive",
+      "source_url": "https://news.google.com/newspapers?nid=Fr8DH2VBP9sC&dat=19510630&printsec=frontpage&hl=en",
+      "rights": "Unsigned newspaper article published 1951; believed to be in the public domain in Canada.",
+      "linked_facts": [
+        "f_6365"
+      ],
+      "suggested_articles": [
+        "roy-locke"
+      ],
+      "target_filename": "1951-gazette-190-will-leave-today.png",
+      "filename": "1951-gazette-190-will-leave-today.png",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "gazette-2026-12-26"
     }
   ],
   "moving_images": [

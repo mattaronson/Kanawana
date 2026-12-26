@@ -2172,7 +2172,8 @@
         "f_1759",
         "f_6333",
         "f_6335",
-        "f_6364"
+        "f_6364",
+        "f_6365"
       ],
       "sources_cited": [
         "src_brochure_1921",
@@ -2183,6 +2184,7 @@
         "src_concordia_12L",
         "src_gas_bag_1923",
         "src_gazette_1897",
+        "src_gazette_1951_06_30",
         "src_green_triangle_1938",
         "src_ia_kanawana_directors_report_1976",
         "src_ia_kanawana_history_1951",
@@ -2281,7 +2283,7 @@
         "site/les-voyageurs-de-la-verendrye"
       ],
       "file_id": null,
-      "word_count": 2752,
+      "word_count": 2772,
       "notes": "v4.75: Peter Goddard confirmed (Peter Gilling Goddard 1953-2016, obituary condolence). Nelson McEwen tenure extended c.1927-1947. Derek Walsh exhausted. Gap periods updated. | 2026-07-07: applied operator's standing conflict-resolution policy (documented sources take precedence over oral history) to resolve c_004, c_015, c_016, c_017 -- Gary White's Kanawana tenure narrowed to FY2001-2002, Sean Day's start corrected to 2008, Nicolas Garcia's spelling/end-date corrected to March 2014, Rossy Foundation corrected to Tyndale St-Georges. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- standardized header, moved dated correction narrative from table cells into a new visible Revision History section, corrected open_questions count (was stale at 7, actual count is and remains 14). No facts, citations, or open questions dropped; status unchanged. | 2026-07-11: Added wiki-links to Howie Langille and Ross Bannerman table rows and Related Articles, pointing to their new standalone Workstream C1 articles. | 2026-07-11: Added wiki-links to Bruce Netherwood (Camp Directors table, Pip Award table, Related Articles) pointing to the new standalone article. | 2026-07-11: Added wiki-links to Gary White, David Leduc, Kate Taylor, Marie-Pierre Lacasse table rows and Related Articles, pointing to new standalone institutional-role-director articles. | 2026-07-11: Added wiki-links to Greig Macdiarmid, Francois Dauphin, Nicolas Garcia, Morgan Carter, Arleen Boyer, Justin Caldwell (Two-Tier Era + Staff by Era tables) and Matt/Dan Aronson (Related Articles), per the operator's revised C5 policy.",
       "tags": {
         "era": [
@@ -11718,6 +11720,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -11736,7 +11744,8 @@
         "f_1775",
         "f_2023",
         "f_5357",
-        "f_5751"
+        "f_5751",
+        "f_6365"
       ],
       "sources_cited": [
         "src_abrams_retenue_par_un_fil",
@@ -11749,6 +11758,7 @@
         "src_concordia_fonds",
         "src_concordia_seaman_fund",
         "src_dbs_biennial_survey_education",
+        "src_gazette_1951_06_30",
         "src_ia_camp_perrot_collection",
         "src_ia_kanawana_history_1951",
         "src_ia_kanawana_report_1969",
@@ -11780,7 +11790,7 @@
         "traditions/cit-lit-program"
       ],
       "file_id": null,
-      "word_count": 1518,
+      "word_count": 1548,
       "notes": "2026-07-11: Workstream C4 spawn (2 of 4). Connective-narrative synthesis, no new research conducted. Directly addresses CLAUDE.md-named \"1947-2003 director gap\" for its earliest, thinnest span. | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -12853,13 +12863,15 @@
         "f_6254",
         "f_6255",
         "f_6260",
-        "f_6360"
+        "f_6360",
+        "f_6365"
       ],
       "sources_cited": [
         "src_cache_canadiancampingmagazine_vol16_no1_1963dec",
         "src_cache_canadiancampingmagazine_vol3no1_1951feb",
         "src_cache_canadiancampingmagazine_vol6_no2_1954april",
         "src_cache_sgw_ymca_annual_report_1971_1972",
+        "src_gazette_1951_06_30",
         "src_ia_canadian_camping_1949_06",
         "src_ia_canadian_camping_1952_04",
         "src_ia_canadian_camping_1953_06",
@@ -12901,7 +12913,7 @@
         "site/kanawana-buildings"
       ],
       "file_id": null,
-      "word_count": 1552,
+      "word_count": 1662,
       "notes": "Verified claim by claim 2026-12-23 (p_287)."
     },
     {
@@ -16708,6 +16720,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -16717,7 +16735,9 @@
         "f_5779",
         "f_5794",
         "f_2055",
-        "f_2065"
+        "f_2065",
+        "f_2384",
+        "f_6365"
       ],
       "sources_cited": [
         "src_cache_sgw_ymca_annual_report_1967",
@@ -16728,6 +16748,8 @@
         "src_cache_sgw_ymca_annual_report_1991",
         "src_cache_sgw_ymca_annual_report_1994",
         "src_cache_sgw_ymca_annual_report_1996",
+        "src_gazette_1951_06_30",
+        "src_ia_green_triangle_collection",
         "src_ia_kanawana_directors_report_1976",
         "src_ia_kanawana_report_1977",
         "src_ia_kanawana_report_1978",
@@ -16762,7 +16784,7 @@
         "people/ralph-dawson"
       ],
       "file_id": null,
-      "word_count": 640,
+      "word_count": 714,
       "tags": [
         "people"
       ],
@@ -16879,6 +16901,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -16898,11 +16926,13 @@
         "f_5817",
         "f_5826",
         "f_6056",
-        "f_0581"
+        "f_0581",
+        "f_6365"
       ],
       "sources_cited": [
         "src_canadian_summer_job_directory_2006_2008",
         "src_concordia_12B03",
+        "src_gazette_1951_06_30",
         "src_ia_kanawana_history_1951",
         "src_ia_kanawana_place_to_grow_1988",
         "src_ia_kanawana_report_1964",
@@ -16939,7 +16969,7 @@
         "site/the-lookout"
       ],
       "file_id": null,
-      "word_count": 1669,
+      "word_count": 1708,
       "tags": [
         "site"
       ],
