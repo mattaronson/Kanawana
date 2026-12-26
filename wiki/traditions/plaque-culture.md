@@ -5,12 +5,12 @@
 
 ## Overview
 
-The walls and rafters of the Kanawana dining hall are covered in painted boards. Sections, cabins, canoe trips and kitchen crews have been leaving them there for generations, with a list of who was present. Most people look for their own name first.
+The walls and rafters of the Kanawana dining hall are covered in painted plaques. Sections, cabins, canoe trips and kitchen crews have been leaving them there for generations, with a list of who was present. Most people look for their own name first.
 
-But there is a good deal more on those boards than names. There are jokes, song titles, a line of poetry, a dog, and the slang of a summer long gone. This article is about the rest of what they say.
+But there is a good deal more on those plaques than names. There are jokes, song titles, a line of poetry, a dog, and the slang of a summer long gone. This article is about the rest of what they say.
 
 ![Sailing staff, 1985](../../assets/images/plaques/sailing-staff-1985.jpg)
-*The sailing staff of 1985, on a board shaped like a rudder and tiller. Copyright All rights reserved by Kanawana.*
+*The sailing staff of 1985, on a plaque shaped like a rudder and tiller. Copyright All rights reserved by Kanawana.*
 
 ## Poets
 
@@ -18,20 +18,20 @@ The counsellors-in-training of 1984 painted a canoe on dark water, and above it,
 
 > "We have promises to keep / and miles to go before we sleep"
 
-It is signed "R.F.," for Robert Frost. He wrote it a little differently, in "Stopping by Woods on a Snowy Evening": "But I have promises to keep, / And miles to go before I sleep." On the board every "I" has become a "we."
+It is signed "R.F.," for Robert Frost. He wrote it a little differently, in "Stopping by Woods on a Snowy Evening": "But I have promises to keep, / And miles to go before I sleep." On the plaque every "I" has become a "we."
 
-The sailing staff of the next summer had a poet of their own. Their board carries a version of "Row, Row, Row Your Boat" for the highly educated: "Propel, propel, propel your craft, gently down liquid solution." It is credited to Fred Rogers, and beside it stands Gumby, the green clay man from television. He gave his name to the first sailor on the list. The others were Mau-Mau, Mr. R, Bambi, S. Beauty, Opie and the Conductor.[^2]
+The sailing staff of the next summer had a poet of their own. Their plaque carries a version of "Row, Row, Row Your Boat" for the highly educated: "Propel, propel, propel your craft, gently down liquid solution." It is credited to Fred Rogers, and beside it stands Gumby, the green clay man from television. He gave his name to the first sailor on the list. The others were Mau-Mau, Mr. R, Bambi, S. Beauty, Opie and the Conductor.[^2]
 
 ## The summer of 1985, in thirteen phrases
 
-The counsellors-in-training of 1985 cut their board in the shape of an 85. Down the middle, where a motto might go, they painted what seem to have been the sayings of the summer:[^3]
+The counsellors-in-training of 1985 cut their plaque in the shape of an 85. Down the middle, where a motto might go, they painted what seem to have been the sayings of the summer:[^3]
 
 > "Bronze 1. Somethin' fierce! Hey ho hip hop. Freak of evolution. Negatory. Psyche. Woah Bess! Mom Lindsay. C.I.T. Trips '85. Aces! CIT Project? Where do you find us? Under 'C'. Dude Monger."
 
 ![Counsellors-in-training, 1985](../../assets/images/plaques/cit-1985.jpg)
-*The CIT board of 1985, with the sayings in the middle. Copyright All rights reserved by Kanawana.*
+*The CIT plaque of 1985, with the sayings in the middle. Copyright All rights reserved by Kanawana.*
 
-Other groups had a phrase of their own. "Why Can't We Be Friends?" asks the CIT board of 1975, around a grinning face. It was the title of a hit by the band War that summer. In 2007 the Roadhouse tent gave everyone a middle name made from what they said most, including "i'm sorry," "i can't do it" and "keeps talking."[^4]
+Other groups had a phrase of their own. "Why Can't We Be Friends?" asks the CIT plaque of 1975, around a grinning face. It was the title of a hit by the band War that summer. In 2007 the Roadhouse tent gave everyone a middle name made from what they said most, including "i'm sorry," "i can't do it" and "keeps talking."[^4]
 
 The Senior Girls of 2006 left a list of songs in red paint that has nearly worn away. "Tainted Love" and "Proud Mary" can still be read.[^5]
 
@@ -48,7 +48,7 @@ The drum is real. In 2009 somebody took a drum head, still in its hoop, and wrot
 
 ## Cowboys, Vikings and Dorothy
 
-Some boards are trophies. A red-bordered shield went to the Cowboys, winners of Western Day in 1968. A long arrow with a Viking ship and a horned helmet declares Sweden the winner of Viking Day in 1972. A third is so weathered that it has to be read almost by touch. It seems to say that Dorothy won Wizard of Oz Day in 1980.[^10]
+Some plaques are trophies. A red-bordered shield went to the Cowboys, winners of Western Day in 1968. A long arrow with a Viking ship and a horned helmet declares Sweden the winner of Viking Day in 1972. A third is so weathered that it has to be read almost by touch. It seems to say that Dorothy won Wizard of Oz Day in 1980.[^10]
 
 ![Western Day trophy, 1968](../../assets/images/plaques/western-day-1968.jpg)
 *The Western Day trophy of 1968. Copyright All rights reserved by Kanawana.*
@@ -61,25 +61,25 @@ Not every big day worked. In 1987 the whole camp played "Sir Kay, or Arthur's Lo
 
 ## "We saved Raku"
 
-One board, from the third session of 1995, says "We saved Raku, and the red-day tuck!" It would make very little sense if it were not cut in the shape of a bone, with a paw print painted at one end.[^14]
+One plaque, from the third session of 1995, says "We saved Raku, and the red-day tuck!" It would make very little sense if it were not cut in the shape of a bone, with a paw print painted at one end.[^14]
 
-![All-Kamp board, 1995](../../assets/images/plaques/all-kamp-1995.jpg)
-*The board from the all-camp game, third session of 1995. Copyright All rights reserved by Kanawana.*
+![All-Kamp plaque, 1995](../../assets/images/plaques/all-kamp-1995.jpg)
+*The plaque from the all-camp game, third session of 1995. Copyright All rights reserved by Kanawana.*
 
-Raku was a dog, and belonged to [[people/joanna-hoad|Joanna Hoad]].[^15] Hoad had been appointed director that March, the first woman to hold the post in the camp's history.[^16] So in her first summer the whole camp played a game about rescuing the new director's dog. The next summer the all-camp game was Treasure Island, and its board is a ship.[^17]
+Raku was a dog, and belonged to [[people/joanna-hoad|Joanna Hoad]].[^15] Hoad had been appointed director that March, the first woman to hold the post in the camp's history.[^16] So in her first summer the whole camp played a game about rescuing the new director's dog. The next summer the all-camp game was Treasure Island, and its plaque is a ship.[^17]
 
 ## Naming a cabin
 
-A bright blue board from 2000 is headed "Zodiac," with a sun, a moon and stars. "This cabin was named 1st Session 2000 by," it says, and eight people signed underneath. How most of Kanawana's buildings got their names is forgotten, but not this one.[^18]
+A bright blue plaque from 2000 is headed "Zodiac," with a sun, a moon and stars. "This cabin was named 1st Session 2000 by," it says, and eight people signed underneath. How most of Kanawana's buildings got their names is forgotten, but not this one.[^18]
 
 ## Whose pictures
 
-Some of the boards borrow from Indigenous art. In 1982 the Senior Girls staff put a thunderbird on a slice of log, painted in the style of the peoples of the Northwest Coast, some four thousand kilometres from the Laurentians. A paddle that records the canoe trips from Montreal to New York, from 1946 to 1954, has a man's head in profile with braids, feathers and painted cheeks. In 1959 a group on the La Vérendrye trips painted their names on a moose antler and called themselves the Cawasachouanes.[^19]
+Some of the plaques borrow from Indigenous art. In 1982 the Senior Girls staff put a thunderbird on a slice of log, painted in the style of the peoples of the Northwest Coast, some four thousand kilometres from the Laurentians. A paddle that records the canoe trips from Montreal to New York, from 1946 to 1954, has a man's head in profile with braids, feathers and painted cheeks. In 1959 a group on the La Vérendrye trips painted their names on a moose antler and called themselves the Cawasachouanes.[^19]
 
 ![Senior Girls staff, 1982](../../assets/images/plaques/senior-girls-staff-1982.jpg)
-*The Senior Girls staff board of 1982. Copyright All rights reserved by Kanawana.*
+*The Senior Girls staff plaque of 1982. Copyright All rights reserved by Kanawana.*
 
-They were painted with care, by people who admired what they were copying. But the thunderbird is a sacred figure to the nations it comes from, and nothing on the boards says whose it is. They belong to a long habit of borrowing at summer camps, which [[site/council-ring|The Council Ring]] and [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" at Canadian Camps]] look at more closely.
+They were painted with care, by people who admired what they were copying. But the thunderbird is a sacred figure to the nations it comes from, and nothing on the plaques says whose it is. They belong to a long habit of borrowing at summer camps, which [[site/council-ring|The Council Ring]] and [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" at Canadian Camps]] look at more closely.
 
 Others took their patterns from elsewhere. One old shield has nothing on it but carved rosettes and scrolls, like European folk art. The Senior Girls staff of 1983 filled a triangle with smaller triangles, and those with smaller ones still, in pink and blue.[^20]
 
@@ -98,7 +98,7 @@ Others took their patterns from elsewhere. One old shield has nothing on it but 
 ## Sources
 
 [^1]: Dining-hall plaque, CITs, 1984. <!-- src_flickr_kanawana_plaque_album -->
-[^2]: Dining-hall plaque, sailing staff, 1985. The board spells it "Conducter." <!-- src_flickr_kanawana_plaque_album -->
+[^2]: Dining-hall plaque, sailing staff, 1985. The plaque spells it "Conducter." <!-- src_flickr_kanawana_plaque_album -->
 [^3]: Dining-hall plaque, CITs, 1985. <!-- src_flickr_kanawana_plaque_album -->
 [^4]: Dining-hall plaques, CITs, 1975, and Roadhouse, 2007. <!-- src_flickr_kanawana_plaque_album -->
 [^5]: Dining-hall plaque, Senior Girls, 2006. Two more titles are there. One is probably "Step by Step." <!-- src_flickr_kanawana_plaque_album -->
@@ -106,7 +106,7 @@ Others took their patterns from elsewhere. One old shield has nothing on it but 
 [^7]: *Kamp Kanawana Director's Report 1987*. <!-- f_2457 src_ia_kanawana_report_1987 -->
 [^8]: Dining-hall plaque. The last figure of the year is worn and could be a 5. <!-- src_flickr_kanawana_plaque_album -->
 [^9]: Dining-hall plaques, Kanawoodstock, 2000 and 2009. <!-- src_flickr_kanawana_plaque_album -->
-[^10]: Dining-hall plaques. On the Wizard of Oz board the year and the name are the likeliest reading, and not certain. <!-- f_5897 src_flickr_kanawana_plaque_album -->
+[^10]: Dining-hall plaques. On the Wizard of Oz plaque the year and the name are the likeliest reading, and not certain. <!-- f_5897 src_flickr_kanawana_plaque_album -->
 [^11]: *Kamp Kanawana Director's Annual Report 1978*. Kanawana Day at the stadium was on 10 September. <!-- f_5798 src_ia_kanawana_report_1978 -->
 [^12]: *Kamp Kanawana Director's Report 1977*. <!-- f_5805 src_ia_kanawana_report_1977 -->
 [^13]: *Kamp Kanawana Director's Report 1987*. <!-- src_ia_kanawana_report_1987 -->

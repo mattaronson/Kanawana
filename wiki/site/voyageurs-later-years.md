@@ -7,7 +7,7 @@
 
 For ten years, [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]] had been a camp apart, with a base in the northern bush and its own way of doing things. In 1970 somebody suggested bringing it home to Kanawana. The director of the Voyageurs was "personally violently opposed."
 
-The next dozen years were a long argument about that, carried on in the reports that one director after another wrote at the end of the summer. They lost the base. They kept the trips. In 1988 Voyageurs were still coming back from the woods and hanging a painted board in the dining hall.
+The next dozen years were a long argument about that, carried on in the reports that one director after another wrote at the end of the summer. They lost the base. They kept the trips. In 1988 Voyageurs were still coming back from the woods and hanging a painted plaque in the dining hall.
 
 ## "Is this no longer important?"
 
@@ -126,7 +126,7 @@ held in full in `kb/facts.json` (f_6239) and in the cached source.*
 The Voyageurs did become a part of Kanawana. An American camp guide of 1983, and the same guide in 1987, listed "The Voyageurs Program" as one of Kanawana's features, with fourteen-day wilderness canoe trips for teenagers from 13 to 18.[^12]
 
 ![Voyageurs plaque, 1988](../../assets/images/plaques/voyageurs-1988.jpg)
-*The Voyageurs' board of 1988, with nine names and a flaming paddle. Copyright All rights reserved by Kanawana.*
+*The Voyageurs' plaque of 1988, with nine names and a flaming paddle. Copyright All rights reserved by Kanawana.*
 
 What the directors had feared did not quite come to pass. The base camp was gone, but the name was not. In the 2000s Voyageurs paddled the Missinaibi and the Ashuapmushuan, and in 2026 three of Kanawana's canoe programs still had the name. That story goes on in [[traditions/canoe-trips|Canoe Trips at Kanawana]].
 

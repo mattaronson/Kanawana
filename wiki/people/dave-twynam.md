@@ -17,7 +17,7 @@ It had rained on seven days of the first session. All the same, 441 campers came
 
 Twynam was generous with thanks. Of Julien Tassé, who kept the place running, the report says: "Julian is a man with a problem who comes to you with solutions." There is more about him in [[people/julien-tasse|his own article]]. Olga Hall, in the camp office, got "Thanks beautiful lady."[^4] Among the suggestions for next year was this one: "How about a glass bottom rowboat?"
 
-![Thank-you board to the staff of 1979](../../assets/images/plaques/staff-1979.jpg)
+![Thank-you plaque to the staff of 1979](../../assets/images/plaques/staff-1979.jpg)
 *"To the Staff of '79, thank you verra large much!" Dave Twynam's name is near the bottom, in the first column. Copyright All rights reserved by Kanawana.*
 
 The report ends with a poem by Joan Dalrymple, "God's Back Yard," and before that with the director's own summing up:[^5]

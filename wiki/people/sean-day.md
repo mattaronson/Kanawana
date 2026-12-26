@@ -55,10 +55,10 @@ In 2022 the campers came back faster than the counsellors did. "I'm usually full
 
 Day left in the spring of 2023, and [[people/marie-pierre-lacasse|Marie-Pierre Lacasse]] became director.[^20] He was not quite finished with camp songs. That May the provincial association added eighteen English songs to the repertoire it keeps for Quebec camps, sung by Day and by Alyssia Morin of Camp Amy Molson.[^21]
 
-The same year his name went up on the board of the Pip Award, given to former campers and staff.[^22] [[traditions/pip-alumni-award|The Pip Award]] has the rest of the names.
+The same year his name went up on the plaque of the Pip Award, given to former campers and staff.[^22] [[traditions/pip-alumni-award|The Pip Award]] has the rest of the names.
 
-![The Pip Award board at Camp Kanawana](../../assets/images/plaques/pip-award-2026.jpg)
-*The board of the Pip Award, with Sean Day's name for 2023. Photographed at Camp Kanawana, 2026.*
+![The Pip Award plaque at Camp Kanawana](../../assets/images/plaques/pip-award-2026.jpg)
+*The plaque of the Pip Award, with Sean Day's name for 2023. Photographed at Camp Kanawana, 2026.*
 
 ## Related Articles
 
@@ -98,4 +98,4 @@ The same year his name went up on the board of the Pip Award, given to former ca
 [^19]: "Quebec summer camps face staff shortages," CBC News, May 2022. <!-- f_0859 src_cbc_camp_staffing_2022 -->
 [^20]: Oral history, Matt Aronson, who puts the departure at about April. The Association des camps du Québec was already calling Day a "former director" on 14 March 2023. <!-- f_2216 -->
 [^21]: Association des camps du Québec, 14 March 2023. <!-- f_2216 -->
-[^22]: Board of the Pip Award, Camp YMCA Kanawana. <!-- src_photo_pip_award_plaque_2026 -->
+[^22]: Plaque of the Pip Award, Camp YMCA Kanawana. <!-- src_photo_pip_award_plaque_2026 -->

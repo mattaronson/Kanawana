@@ -394,7 +394,7 @@ not carry. The camp uses more than one vocabulary for its own sections in the sa
 #### Images
 
 ![“Kanawana's First All Female Canoe Trip,” 1972](../../assets/images/plaques/kanawanas-first-all-female-trip-1972.jpg)
-*A flower-shaped canoe-trip board reading “Kanawana's First All Female Canoe Trip 1972,” naming nine participants, with the motto “Power to the Women!” (f_1564). Copyright All rights reserved by Kanawana.*
+*A flower-shaped canoe-trip plaque reading “Kanawana's First All Female Canoe Trip 1972,” naming nine participants, with the motto “Power to the Women!” (f_1564). Copyright All rights reserved by Kanawana.*
 
 ![Junior Girls section plaque, 1992](../../assets/images/plaques/junior-girls-1992.jpg)
 *A Junior Girls section plaque, 1992. Copyright All rights reserved by Kanawana.*

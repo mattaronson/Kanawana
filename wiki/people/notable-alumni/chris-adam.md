@@ -9,9 +9,9 @@ In the summer of 1987 a bullfrog named Jaws and a catfish named Lee lived in Kan
 
 ## The nature program
 
-Adam was on the camp's staff in 1979. His is the first name on the board that thanks them.[^2]
+Adam was on the camp's staff in 1979. His is the first name on the plaque that thanks them.[^2]
 
-![A green board with red and yellow lettering thanking the staff of 1979](../../../assets/images/plaques/staff-1979.jpg)
+![A green plaque with red and yellow lettering thanking the staff of 1979](../../../assets/images/plaques/staff-1979.jpg)
 *"To the staff of '79, thank you verra large much!" Chris Adam's name is at the top left. Copyright All rights reserved by Kanawana.*
 
 The next spring, in 1980, the camp's newsletter announced something new. "Chris Adams is going to help set up a nature awareness program," it said, and would visit on days off from technology courses at Vanier College. There would be a nature trail, and new ways of teaching orienteering.[^3]
@@ -22,7 +22,7 @@ On visitors' days the nature room was the first place that children took their p
 
 He was practical about it, too. That summer Adam closed off paths that had turned into gullies in the rain, and piled rocks on them to catch the soil so that the ground could heal.[^1] [[traditions/environmental-history|Nature and the Environment at Kanawana]] follows what came of it all.
 
-He stayed close to the camp after that. In 1989 he sat on [[people/kanawana-committee|the committee that looked after Kanawana]],[^4] and when the staff of 1990 put up their board, alphabetical order set his name at the top.[^5]
+He stayed close to the camp after that. In 1989 he sat on [[people/kanawana-committee|the committee that looked after Kanawana]],[^4] and when the staff of 1990 put up their plaque, alphabetical order set his name at the top.[^5]
 
 ## Nature as mentor
 

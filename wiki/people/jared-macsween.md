@@ -11,9 +11,9 @@ Jared MacSween spent ten summers at Kanawana, five as a camper and five on staff
 
 He was a camper from 1982 to 1986 and on staff from 1987 to 1991.[^1] Peter Goddard directed the camp through his years as a camper. When he joined the staff the director was [[people/bruce-netherwood|Jay Netherwood]], and from 1989 it was Jay's brother Bruce.
 
-His name is still in the dining hall. It is painted on the big board headed "The Staff of 1990," in the third column of names.[^2] The board does not say what anybody's job was, so what he did at camp that summer is not known. Bruce Netherwood is on it too, one column over. So is James Caddell, who was at Kanawana from 1983 to 1991.[^3]
+His name is still in the dining hall. It is painted on the big plaque headed "The Staff of 1990," in the third column of names.[^2] The plaque does not say what anybody's job was, so what he did at camp that summer is not known. Bruce Netherwood is on it too, one column over. So is James Caddell, who was at Kanawana from 1983 to 1991.[^3]
 
-![The Staff of 1990 board](../../assets/images/plaques/staff-1990.jpg)
+![The Staff of 1990 plaque](../../assets/images/plaques/staff-1990.jpg)
 *The staff of 1990. Jared MacSween's name is near the foot of the third column, and James Caddell's is in the first. Copyright All rights reserved by Kanawana.*
 
 ## Work with young people
@@ -32,10 +32,10 @@ Andrew Caddell, who sponsors it, explained the choice for 2026. "The 'Pip' Commi
 
 > "The purpose of this award is to recognize people who have taken the values they learned at Kanawana and applied them to the larger world."
 
-MacSween was given the award at camp on 31 July 2026. It was to be presented a second time on 12 September, at the yearly alumni weekend.[^7] His name is the last one on the award's board, with room below it for those who come next.
+MacSween was given the award at camp on 31 July 2026. It was to be presented a second time on 12 September, at the yearly alumni weekend.[^7] His name is the last one on the award's plaque, with room below it for those who come next.
 
-![The Pip Award board at Camp Kanawana](../../assets/images/plaques/pip-award-2026.jpg)
-*The Pip Award board, with Jared MacSween's name on the strip for 2026. Copyright All rights reserved by Kanawana.*
+![The Pip Award plaque at Camp Kanawana](../../assets/images/plaques/pip-award-2026.jpg)
+*The Pip Award plaque, with Jared MacSween's name on the strip for 2026. Copyright All rights reserved by Kanawana.*
 
 ## Related Articles
 
@@ -48,8 +48,8 @@ MacSween was given the award at camp on 31 July 2026. It was to be presented a s
 ## Sources
 
 [^1]: YMCAs of Québec, "Jared MacSween Receives Camp YMCA Kanawana 'Pip' Award," news release, 31 August 2026. <!-- f_4806 src_ymca_quebec_pip_macsween_2026 -->
-[^2]: "The Staff of 1990," board in the Kanawana dining hall. <!-- f_5881 src_flickr_kanawana_plaque_album -->
-[^3]: "The Staff of 1990," board; the years are from the Pip Award board and the news release of 31 August 2026. <!-- src_flickr_kanawana_plaque_album src_ymca_quebec_pip_macsween_2026 -->
+[^2]: "The Staff of 1990," plaque in the Kanawana dining hall. <!-- f_5881 src_flickr_kanawana_plaque_album -->
+[^3]: "The Staff of 1990," plaque; the years are from the Pip Award plaque and the news release of 31 August 2026. <!-- src_flickr_kanawana_plaque_album src_ymca_quebec_pip_macsween_2026 -->
 [^4]: YMCAs of Québec, news release, 31 August 2026. <!-- f_4806 src_ymca_quebec_pip_macsween_2026 -->
 [^5]: YMCAs of Québec, news release, 31 August 2026. <!-- f_4806 src_ymca_quebec_pip_macsween_2026 -->
 [^6]: YMCAs of Québec, news release, 31 August 2026. <!-- f_4810 src_ymca_quebec_pip_macsween_2026 -->

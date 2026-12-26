@@ -90,5 +90,5 @@ as a camper.
 
 - The overview said "summer camps"; the obituary has day camps. Corrected.
 - The work with young Palestinians was cited to a 1965 release that only names him as a volunteer. Wikipedia (f_1127) is now cited too.
-- The 2008 Pip date now cites the award board (f_5830).
+- The 2008 Pip date now cites the award plaque (f_5830).
 - Not checked at first hand: the obituary and Wikipedia (KB facts).

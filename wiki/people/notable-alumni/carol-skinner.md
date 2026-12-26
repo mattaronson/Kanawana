@@ -9,9 +9,9 @@ Carol Skinner looked after campers at Kanawana in the early 1990s, and she went 
 
 ## Carol Sharman of the staff
 
-At camp she was Carol Sharman. She was a counsellor and then a section director at Kanawana from 1990 to 1995,[^1] and her name is on the board that the staff of 1990 left in the dining hall.[^2] Those years took in [[history/centennial-1994|the centennial summer of 1994]], when the camp turned a hundred.
+At camp she was Carol Sharman. She was a counsellor and then a section director at Kanawana from 1990 to 1995,[^1] and her name is on the plaque that the staff of 1990 left in the dining hall.[^2] Those years took in [[history/centennial-1994|the centennial summer of 1994]], when the camp turned a hundred.
 
-![A painted board listing the Kanawana staff of 1990](../../../assets/images/plaques/staff-1990.jpg)
+![A painted plaque listing the Kanawana staff of 1990](../../../assets/images/plaques/staff-1990.jpg)
 *The staff of 1990. Carol Skinner is on it under her earlier name, Carol Sharman. Copyright All rights reserved by Kanawana.*
 
 She took camping with her when she left. She went to work on Cape Cod, in Massachusetts, and rose to be director of the YMCA's Camp Hayward there.[^1] Kanawana people have a habit of turning up at other camps, and [[connections/related-camps/points-of-contact|Points of Contact]] collects some of their stories.

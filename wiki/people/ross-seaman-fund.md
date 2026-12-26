@@ -28,7 +28,7 @@ The last Cup on record is the sixteenth, in 2003. From 2004 each community gave 
 Kanawana had its own seat on the fund's committee, filled in 2007 by [[people/sean-day|Sean Day]]. Among its award winners were Matthew Busbridge in 2001 and Justin Desforges in 2002.[^9]
 
 ![Staff plaque, 2000](../../assets/images/plaques/staff-2000.jpg)
-*The Kanawana staff of 2000. Matthew Busbridge and Guzzo Desforges, winners in the next two years, are both on the board. Copyright All rights reserved by Kanawana.*
+*The Kanawana staff of 2000. Matthew Busbridge and Guzzo Desforges, winners in the next two years, are both on the plaque. Copyright All rights reserved by Kanawana.*
 
 In May 2007 Concordia published a booklet with a few lines about every winner from 1989 to 2006. It mentions Kanawana more than two dozen times. The camp's winners had been campers, CITs, counsellors, nature specialists and section directors. Barbara Jack, a Concordia winner in 2001, had "caught the 'leadership bug' early in her professional career as a camp nurse, under the mentorship of Ross Seaman."[^10]
 
@@ -75,4 +75,4 @@ The booklet also says a little about the winners' studies and their lives away f
 [^10]: *A History of Bursary Award Winners 1989-2006*. The surname and the year are in *Concordia's Thursday Report*, 12 April 2001. Concordia's calendars from 1995-96 also list the scholarship. <!-- src_concordia_seaman_award_history_2007 src_concordia_thursday_report_2001_04_12 src_concordia_undergraduate_calendars_1995_2007 -->
 [^11]: *A History of Bursary Award Winners 1989-2006*. <!-- f_6308 src_concordia_seaman_award_history_2007 -->
 [^12]: *A History of Bursary Award Winners 1989-2006*. The scan has only the first name, Matthew. The entry is with those of 2001, the year Busbridge won. <!-- src_concordia_seaman_award_history_2007 src_concordia_thursday_report_2001_04_12 -->
-[^13]: *A History of Bursary Award Winners 1989-2006*, where the surname can't be read. That this is the Avra Morein of a dining hall board of 2000 to 2006 comes from Matt Aronson. <!-- f_6308 src_concordia_seaman_award_history_2007 src_oral_aronson -->
+[^13]: *A History of Bursary Award Winners 1989-2006*, where the surname can't be read. That this is the Avra Morein of a dining hall plaque of 2000 to 2006 comes from Matt Aronson. <!-- f_6308 src_concordia_seaman_award_history_2007 src_oral_aronson -->

@@ -115,7 +115,7 @@ first map to carry the name.
 | **1976** | Director's report^11 | "repairing and replacing **balconies** on the chief's cabin, **lookout** and grand portage" |
 | **1980–2001** | Site map^12 | **"LOOKOUT"**, above the Beach & Swimming Waterfront |
 | **1994** | Camp orienteering map, catalogued as 1974 but signed "J.G. '94" [f_6276]^10 | **"Lookout"** among the numbered features |
-| **2007–2010** | Dining-hall plaques | **"Lookout"** as the senior girls' section name; a 2008 board reads "To the women that filled the lookout with love and friendship" |
+| **2007–2010** | Dining-hall plaques | **"Lookout"** as the senior girls' section name; a 2008 plaque reads "To the women that filled the lookout with love and friendship" |
 | **2025** | Camp facilities list^13 | **F18, Lookout**, marked as restricted access |
 
 Two things are worth drawing out. **The 1932 use is navigational**: a hiking party gets its *course* from the

@@ -21,7 +21,7 @@ The wording has hardly changed since. In 1988 the camp said that it went to "the
 
 ## One trip, four names
 
-In the summer of 1982 a party of senior boys went on a canoe trip by way of Lac des Sept Frères, Lac Montjoie, Lac Saint-Denis and other lakes. They painted a map of the route for the dining hall and called it "The #1 Trip of '82." Nine names are on the board. Four of them are also on the list of the Order of Owens.
+In the summer of 1982 a party of senior boys went on a canoe trip by way of Lac des Sept Frères, Lac Montjoie, Lac Saint-Denis and other lakes. They painted a map of the route for the dining hall and called it "The #1 Trip of '82." Nine names are on the plaque. Four of them are also on the list of the Order of Owens.
 
 Graham Scammells, on staff for the trip, had won it in 1978. Jean Perron, the trip's [[traditions/cit-lit-program|Counsellor in Training]], won it that same summer. Two of the campers, Eyal Artzy and Mike Zeltzer, grew up to win it in 1986 and 1987.[^5]
 

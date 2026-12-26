@@ -4,7 +4,7 @@
 
 1. [Partially resolved 2026-09-06] What years specifically did Lazarus attend Kanawana as a camper and staff member? **The camper years start in 1986** — "practically every summer since he was eight", on a 3 March 1978 birth.^7 The staff years are still open: the CIT year is undated in his mother's account and came after he left school rather than at sixteen, and the number of counsellor summers after it is given only as "another".
 2. [Nice-to-have] What was the nature of Lazarus's volunteer placement in Kumasi, Ghana — which orphanage, and under what organization's auspices?
-3. [Nice-to-have, new 2026-09-06] Is the "Sam L" on the 2003 Junior Boys counsellors plaque Sam Lazarus? The dates fit and the initial is all the board gives. A photograph, a staff list, or anyone who was on Junior Boys staff that summer would settle it.
+3. [Nice-to-have, new 2026-09-06] Is the "Sam L" on the 2003 Junior Boys counsellors plaque Sam Lazarus? The dates fit and the initial is all the plaque gives. A photograph, a staff list, or anyone who was on Junior Boys staff that summer would settle it.
 
 ## Needs a decision
 
@@ -37,7 +37,7 @@ The way he came onto staff is less tidy than a CIT track. Torge writes that his 
 
 He returned for at least one further summer as a counsellor, and he meant to return again — "to spend the summer again as a counselor at Kamp Kanawana, but he continued making arrangements to leave" — the summer he instead went to Ghana.^7 And of the funeral in January 2004, his mother wrote the sentence that says what the camp was to him more economically than anything else in this article: "**Counselors and kids from Kamp Kanawana are everywhere, many at their first funeral.**"^7
 
-*A lead, and not an identification.* The camp's **2003 Junior Boys counsellors plaque carries a "Sam L" and a "Sam W"** — two Sams distinguished by initial, which is why neither has a surname on the board. On the account above, 2003 would have been his last summer. It fits. It is also one initial, and one initial is not a name, so it is recorded here as a lead and deliberately not folded into the [[people/multi-year-index|plaque index]].
+*A lead, and not an identification.* The camp's **2003 Junior Boys counsellors plaque carries a "Sam L" and a "Sam W"** — two Sams distinguished by initial, which is why neither has a surname on the plaque. On the account above, 2003 would have been his last summer. It fits. It is also one initial, and one initial is not a name, so it is recorded here as a lead and deliberately not folded into the [[people/multi-year-index|plaque index]].
 
 #### An award in his name, and what the association wrote
 
@@ -98,7 +98,7 @@ not. The French edition is the clean print.
 
 1. [Partially resolved 2026-09-06] What years specifically did Lazarus attend Kanawana as a camper and staff member? **The camper years start in 1986** — "practically every summer since he was eight", on a 3 March 1978 birth.^7 The staff years are still open: the CIT year is undated in his mother's account and came after he left school rather than at sixteen, and the number of counsellor summers after it is given only as "another".
 2. [Nice-to-have] What was the nature of Lazarus's volunteer placement in Kumasi, Ghana — which orphanage, and under what organization's auspices?
-3. [Nice-to-have, new 2026-09-06] Is the "Sam L" on the 2003 Junior Boys counsellors plaque Sam Lazarus? The dates fit and the initial is all the board gives. A photograph, a staff list, or anyone who was on Junior Boys staff that summer would settle it.
+3. [Nice-to-have, new 2026-09-06] Is the "Sam L" on the 2003 Junior Boys counsellors plaque Sam Lazarus? The dates fit and the initial is all the plaque gives. A photograph, a staff list, or anyone who was on Junior Boys staff that summer would settle it.
 
 #### Related Articles
 

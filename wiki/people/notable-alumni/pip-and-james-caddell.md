@@ -21,9 +21,9 @@ Pip Caddell died in Ottawa on 24 July 2004, at 91.[^6]
 
 ## James
 
-James Caddell was born in Montreal on 16 March 1973.[^7] His name is on the dining hall wall at Kanawana. He was one of the nine Voyageurs of 1988, a canoe-tripping group, whose board has a red paddle in front of the camp's two Ks.[^8]
+James Caddell was born in Montreal on 16 March 1973.[^7] His name is on the dining hall wall at Kanawana. He was one of the nine Voyageurs of 1988, a canoe-tripping group, whose plaque has a red paddle in front of the camp's two Ks.[^8]
 
-![The Voyageurs board of 1988](../../../assets/images/plaques/voyageurs-1988.jpg)
+![The Voyageurs plaque of 1988](../../../assets/images/plaques/voyageurs-1988.jpg)
 *The Voyageurs of 1988, with James Caddell second on the left. Copyright All rights reserved by Kanawana.*
 
 He studied political science and history at McGill, and took a year off in 1995 to go to Bosnia as a United Nations peacekeeper. He drove an armoured vehicle called a Cougar.[^9] After a master's degree in war studies at the Royal Military College he went to work for the federal government in Ottawa.[^10]

@@ -7,11 +7,11 @@
 
 ## Overview
 
-*A dining hall in the Laurentians, out of season. The camera pans slowly along a wall of painted boards. There are a great many painted boards.*
+*A dining hall in the Laurentians, out of season. The camera pans slowly along a wall of painted plaques. There are a great many of them.*
 
 North of Montreal, near Saint-Sauveur, there is a lake, and beside the lake there is a summer camp, and in the summer camp there is a dining hall, and on the walls of the dining hall there are names.
 
-They are painted on planks, mostly. There's a set on a moose antler. There's a board cut in the shape of a bone, from 1995, which was Joanna Hoad's first summer as director. Hoad was the first woman to have the job.[^1] She also had a dog.
+They are painted on planks, mostly. There's a set on a moose antler. There's a plaque cut in the shape of a bone, from 1995, which was Joanna Hoad's first summer as director. Hoad was the first woman to have the job.[^1] She also had a dog.
 
 Officially the room is called Salle Julien Tassé, after the caretaker, who looked after the place for more than thirty years and outlasted at least eight directors.[^2] Everybody calls it the dining hall.
 
@@ -75,7 +75,7 @@ Then you have children. At a reunion in 1936 the camp paper put it this way: "So
 
 In 2020 nobody came. The next summer nobody came again.
 
-The lake was there. The boards were there, with all the names on them, and no one underneath to say pass the milk.
+The lake was there. The plaques were there, with all the names on them, and no one underneath to say pass the milk.
 
 In 2022 the bus came back up the road.[^27]
 
@@ -86,9 +86,9 @@ There's an old green pennant with the camp's crest on it, and under the crest ar
 ![Felt pennant with the camp crest](../../assets/images/artifacts/ymca-pennant-crest.jpg)
 *The pennant, its date uncertain. The motto runs under the shield. Copyright All rights reserved by Kanawana.*
 
-*The camera has stopped on one board.*
+*The camera has stopped on one plaque.*
 
-The counsellors-in-training of 1984 painted this one. It has their names, and a canoe, and across the top, in red, two lines from Robert Frost. There's somebody alone in the woods, and it's snowing, and they'd like to stay, but, they say, "I have promises to keep." The board has it a little differently. Maybe they were working from memory. Maybe they talked it over. They changed one small word, both times it came up, and then they signed it with Frost's initials, as if he'd been there too. "We have promises to keep," it says, "and miles to go before we sleep."[^31] And it hangs there still, *non nobis solum*, over the heads of whoever is having lunch. We.
+The counsellors-in-training of 1984 painted this one. It has their names, and a canoe, and across the top, in red, two lines from Robert Frost. There's somebody alone in the woods, and it's snowing, and they'd like to stay, but, they say, "I have promises to keep." The plaque has it a little differently. Maybe they were working from memory. Maybe they talked it over. They changed one small word, both times it came up, and then they signed it with Frost's initials, as if he'd been there too. "We have promises to keep," it says, "and miles to go before we sleep."[^31] And it hangs there still, *non nobis solum*, over the heads of whoever is having lunch. We.
 
 ## Related Articles
 
@@ -106,7 +106,7 @@ The counsellors-in-training of 1984 painted this one. It has their names, and a 
 
 Written with a tip of the hat to Stuart McLean. The scenes and people in the camera directions are imagined.
 
-[^1]: YMCA of Montreal, annual report, 1995. <!-- f_5717 src_ymf_sgw_ymca_annual_report_1995 --> The board reads "We saved Raku and the red-day tuck!" Raku was the dog: oral history, Matt Aronson. <!-- f_2353 src_oral_aronson_sanctum_suez_raku src_flickr_kanawana_plaque_album -->
+[^1]: YMCA of Montreal, annual report, 1995. <!-- f_5717 src_ymf_sgw_ymca_annual_report_1995 --> The plaque reads "We saved Raku and the red-day tuck!" Raku was the dog: oral history, Matt Aronson. <!-- f_2353 src_oral_aronson_sanctum_suez_raku src_flickr_kanawana_plaque_album -->
 [^2]: See [[people/julien-tasse|Julien Tassé]]. <!-- src_flickr_kanawana_plaque_album -->
 [^3]: "C.I.T.'s of '93" plaque, Kanawana dining hall. <!-- f_1568 src_flickr_kanawana_plaque_album -->
 [^4]: *Camp Kanawana Preparation Guide, Summer 2026*, ymcaquebec.org. The 550 acres are from the camp's pages on the same site. <!-- src_kk_prep_guide_2026 src_ymcaq_kanawana_facilities_2026 -->

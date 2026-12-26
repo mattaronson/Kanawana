@@ -29,12 +29,12 @@ Carol Skinner, who had been a counsellor and section director from 1990 to 1995,
 
 > Never has Non Nobis Solum (Not For Ourselves Alone) meant so much to me. Kamp Kanawana staff and campers have never failed to stand by me as I live with this devastating illness.[^5]
 
-## The board
+## The plaque
 
-The names are engraved on a wooden board at camp, one brass strip for each. The dedication is in both languages, and the French has a word for the people it honours that you will not find in many dictionaries: "Kanawanien(ne)s."[^6]
+The names are engraved on a wooden plaque at camp, one brass strip for each. The dedication is in both languages, and the French has a word for the people it honours that you will not find in many dictionaries: "Kanawanien(ne)s."[^6]
 
-![The Pip Award board, 2026](../../assets/images/plaques/pip-award-2026.jpg)
-*The board in September 2026, with seventeen names. Photograph supplied by Matt Aronson.*
+![The Pip Award plaque, 2026](../../assets/images/plaques/pip-award-2026.jpg)
+*The plaque in September 2026, with seventeen names. Photograph supplied by Matt Aronson.*
 
 | Year | Recipient | At Kanawana | Afterwards |
 |---|---|---|---|
@@ -62,9 +62,9 @@ The award of 2013 was given in memory of Sam Lazarus, who died in Ghana at the a
 
 ## From Ranger to recipient
 
-You can follow one name on the list around the dining hall. Alexandra Olshefsky was one of the eight Rangers of 2002, and in the same summer was made one of the [[traditions/knights-of-kanawana|Knights of Kanawana]]. Olshefsky received the Pip in 2025, and is the only person on both the Pip board and the Knights' roll in the dining hall.[^9]
+You can follow one name on the list around the dining hall. Alexandra Olshefsky was one of the eight Rangers of 2002, and in the same summer was made one of the [[traditions/knights-of-kanawana|Knights of Kanawana]]. Olshefsky received the Pip in 2025, and is the only person on both the Pip plaque and the Knights' roll in the dining hall.[^9]
 
-![The Rangers board of 2002](../../assets/images/plaques/rangers-2002.jpg)
+![The Rangers plaque of 2002](../../assets/images/plaques/rangers-2002.jpg)
 *The Rangers of 2002. Alexandra Olshefsky's name is above the yellow triangle. Copyright All rights reserved by Kanawana.*
 
 Jared MacSween, the seventeenth and most recent recipient, was a camper for five summers and on the staff for five more. MacSween received the award at camp on 31 July 2026.[^10]
@@ -85,8 +85,8 @@ Jared MacSween, the seventeenth and most recent recipient, was a camper for five
 [^3]: YMCA Quebec news releases, 2015, 2024 and 2026. <!-- src_ymca_pip_mosher src_ymca_quebec_pip_orbinski_2024 src_ymca_quebec_pip_macsween_2026 -->
 [^4]: YMCA Quebec, "Terry 'Aislin' Mosher Receives YMCA Kanawana 'Pip' Alumni Award," 3 August 2015. <!-- src_ymca_pip_mosher -->
 [^5]: YMCA Quebec, "Carol Skinner Receives Camp YMCA Kanawana Pip Alumni Award," 2016. <!-- src_ymca_pip_skinner -->
-[^6]: Pip Award board, Camp Kanawana, photographed in September 2026. <!-- f_5833 src_photo_pip_award_plaque_2026 -->
-[^7]: The names and years are from the board, and the descriptions from YMCA Quebec's news releases of 2015 to 2026 and the articles on each person. The board has "Cernovitch" and the release of 2026 has "Cernovich." Amy Ornstein's year and work at camp were confirmed by a member of the award committee. <!-- f_5830 f_5832 f_4803 f_4807 src_photo_pip_award_plaque_2026 src_ymca_quebec_pip_macsween_2026 src_oral_aronson src_ymca_pip_adam src_ymca_pip_sharpe -->
-[^8]: Pip Award board, 2026. <!-- f_5831 src_photo_pip_award_plaque_2026 -->
+[^6]: Pip Award plaque, Camp Kanawana, photographed in September 2026. <!-- f_5833 src_photo_pip_award_plaque_2026 -->
+[^7]: The names and years are from the plaque, and the descriptions from YMCA Quebec's news releases of 2015 to 2026 and the articles on each person. The plaque has "Cernovitch" and the release of 2026 has "Cernovich." Amy Ornstein's year and work at camp were confirmed by a member of the award committee. <!-- f_5830 f_5832 f_4803 f_4807 src_photo_pip_award_plaque_2026 src_ymca_quebec_pip_macsween_2026 src_oral_aronson src_ymca_pip_adam src_ymca_pip_sharpe -->
+[^8]: Pip Award plaque, 2026. <!-- f_5831 src_photo_pip_award_plaque_2026 -->
 [^9]: Plaques in the Kanawana dining hall, "Rangers 2002" and the roll of the Knights of Kanawana. The roll runs only to 2009. <!-- f_4815 f_4818 src_flickr_kanawana_plaque_album src_ymca_quebec_pip_macsween_2026 -->
 [^10]: YMCA Quebec news release, 31 August 2026. <!-- f_4805 f_4806 src_ymca_quebec_pip_macsween_2026 -->

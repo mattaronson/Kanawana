@@ -15,9 +15,9 @@ On 26 June 1941 the camp went on the radio. Howie Langille, who had the title of
 
 > Our youngest group to receive leadership training are known as Counsellors in Training, and are selected from our most experienced campers. Of course it is the hope and ambition of each of these to become a counsellor after several years of experience and training.[^1]
 
-So the idea was nearly twenty years old, at least, when the boards in the dining hall take up the story. The earliest CIT board we have a picture of is from 1960. It has ten names on it, and Ron McCallum is painted at the bottom as director.[^2]
+So the idea was nearly twenty years old, at least, when the plaques in the dining hall take up the story. The earliest CIT plaque we have a picture of is from 1960. It has ten names on it, and Ron McCallum is painted at the bottom as director.[^2]
 
-![The CIT board of 1960](../../assets/images/plaques/cit-1960.jpg)
+![The CIT plaque of 1960](../../assets/images/plaques/cit-1960.jpg)
 *The CITs of 1960 and their director, Ron McCallum. Copyright All rights reserved by Kanawana.*
 
 ## No more waiting on tables
@@ -30,8 +30,8 @@ The next directors kept trying. In 1971 the camp gave up the separate titles: "B
 
 By 1975 there was a CIT group again, seventeen strong, with Lynne Robinson as its "Directress." There were fifteen the next year and thirteen the year after.[^7]
 
-![The Counsellors in Training board of 1975](../../assets/images/plaques/cit-1975.jpg)
-*The board of 1975 asks, "Why Can't We Be Friends?" Copyright All rights reserved by Kanawana.*
+![The Counsellors in Training plaque of 1975](../../assets/images/plaques/cit-1975.jpg)
+*The plaque of 1975 asks, "Why Can't We Be Friends?" Copyright All rights reserved by Kanawana.*
 
 ## Itche's summer
 
@@ -51,14 +51,14 @@ The magazine printed a full training outline in 1980 that began with the camp's 
 
 ## Miles to go
 
-In the 1980s and 1990s the CIT director lived in Grand Portage, one of the cabins described in [[site/places-and-locations|Places and Names at Kanawana]].[^14] The CITs left a board behind them most years. The class of 1984, under [[people/bruce-netherwood|Bruce Netherwood]], painted a canoe on theirs and borrowed two lines from Robert Frost, changing "I" to "we."[^15]
+In the 1980s and 1990s the CIT director lived in Grand Portage, one of the cabins described in [[site/places-and-locations|Places and Names at Kanawana]].[^14] The CITs left a plaque behind them most years. The class of 1984, under [[people/bruce-netherwood|Bruce Netherwood]], painted a canoe on theirs and borrowed two lines from Robert Frost, changing "I" to "we."[^15]
 
-![The CIT board of 1984](../../assets/images/plaques/cit-1984.jpg)
+![The CIT plaque of 1984](../../assets/images/plaques/cit-1984.jpg)
 *The CITs of 1984: "We have promises to keep / and miles to go before we sleep." Copyright All rights reserved by Kanawana.*
 
-The boards also show who came back. There were twenty-nine CITs in 1995. Two summers later twelve of them were on the staff. Seven of the twenty-four Leaders in Training of 2008 were Junior Counsellors together the very next year.[^16]
+The plaques also show who came back. There were twenty-nine CITs in 1995. Two summers later twelve of them were on the staff. Seven of the twenty-four Leaders in Training of 2008 were Junior Counsellors together the very next year.[^16]
 
-![The Leaders in Training board of 2008](../../assets/images/plaques/lit-2008.jpg)
+![The Leaders in Training plaque of 2008](../../assets/images/plaques/lit-2008.jpg)
 *The Leaders in Training of 2008, with a cheeseburger and other jokes of the summer. Copyright All rights reserved by Kanawana.*
 
 Leigh Evans climbed the whole ladder in six summers, with one as a camper, one as an LIT and four on staff. In 2012 Evans was Capitaine of the Voyageurs in [[traditions/lv-games|the L&V Games]].[^17]

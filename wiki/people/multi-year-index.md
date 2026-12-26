@@ -5,38 +5,38 @@
 
 ## Overview
 
-Nearly everyone who looks up at the boards in the [[site/dining-hall|Kanawana dining hall]] is looking for one name. Read all the boards together, though, and something else appears. The same names keep turning up, a few summers later, on a different board and often in a different job. A camper has become a counsellor. A trainee is running the training.
+Nearly everyone who looks up at the plaques in the [[site/dining-hall|Kanawana dining hall]] is looking for one name. Read all the plaques together, though, and something else appears. The same names keep turning up, a few summers later, on a different plaque and often in a different job. A camper has become a counsellor. A trainee is running the training.
 
-About 150 of these painted boards are known, the oldest list of names from 1955 and most from the 1980s to 2010. On them are **1,510 distinct named individuals, of whom 196 appear in more than one year.**[^1] The table below lists those 196. And **86 people can be traced from a junior position to a staff job** on a later board.
+About 150 of these painted plaques are known, the oldest list of names from 1955 and most from the 1980s to 2010. On them are **1,510 distinct named individuals, of whom 196 appear in more than one year.**[^1] The table below lists those 196. And **86 people can be traced from a junior position to a staff job** on a later plaque.
 
 ## Up the ladder
 
-Phil Kaufman is on the board of the Counsellors in Training, the CITs, for 1992. Ten years later Kaufman is on the staff board of 2002.
+Phil Kaufman is on the plaque of the Counsellors in Training, the CITs, for 1992. Ten years later Kaufman is on the staff plaque of 2002.
 
-Reiko Webster was a CIT in 1986, on staff in 1990 and directing the CITs by 1992. Andrea Pahl did much the same, from the CIT board of 1993 to the head of the CIT program in 2001.[^2] Sophie Caisse and Paula Cussen are both on the staff of 1990. Caisse went on to direct the CITs in 1993 and Cussen in 1995.[^3] Simon Heller was on that same staff, and directed the CITs in both years.[^4]
+Reiko Webster was a CIT in 1986, on staff in 1990 and directing the CITs by 1992. Andrea Pahl did much the same, from the CIT plaque of 1993 to the head of the CIT program in 2001.[^2] Sophie Caisse and Paula Cussen are both on the staff of 1990. Caisse went on to direct the CITs in 1993 and Cussen in 1995.[^3] Simon Heller was on that same staff, and directed the CITs in both years.[^4]
 
 [[people/section-directors|The Section Directors]] has more of these careers, and [[traditions/cit-lit-program|Counsellors in Training]] tells what the program was like.
 
 ## All together
 
-Sometimes a whole group comes back. There were 29 CITs in the summer of 1995, and at least twelve of them were on the staff together two years later.[^5] Seven of the Leaders in Training of 2008 were junior counsellors in 2009. And every one of the eight campers who painted the board of the "We Shower Tent" in 2000 turns up again on a later one.[^6]
+Sometimes a whole group comes back. There were 29 CITs in the summer of 1995, and at least twelve of them were on the staff together two years later.[^5] Seven of the Leaders in Training of 2008 were junior counsellors in 2009. And every one of the eight campers who painted the plaque of the "We Shower Tent" in 2000 turns up again on a later one.[^6]
 
-![The CIT board of 1995](../../assets/images/plaques/cit-1995.jpg)
+![The CIT plaque of 1995](../../assets/images/plaques/cit-1995.jpg)
 *The CITs of 1995, with their directors, Simon Heller and Paula Cussen. Copyright All rights reserved by Kanawana.*
 
 ## The man who never left
 
-The longest run belongs to [[people/julien-tasse|Julien Tassé]], who is on boards from 1963 to 1990. That is twenty-seven years. He was the camp's caretaker, and he looked after the place for more than thirty.[^7] His son Yves is on the boards with him from 1986.[^8] After his death the dining hall was named the Salle Julien Tassé. The name never caught on, but all these boards hang in it.[^9]
+The longest run belongs to [[people/julien-tasse|Julien Tassé]], who is on plaques from 1963 to 1990. That is twenty-seven years. He was the camp's caretaker, and he looked after the place for more than thirty.[^7] His son Yves is on the plaques with him from 1986.[^8] After his death the dining hall was named the Salle Julien Tassé. The name never caught on, but all these plaques hang in it.[^9]
 
-## The boards don't know everything
+## The plaques don't know everything
 
-A board shows one summer, and only if somebody painted it and it has survived. So the years in the table are the least a person can have spent at camp. Ben Hannan is the best example. He is on two boards, for 1955 and 1956. The camp's own report for 1964 says that he had been on the staff for fifteen years.[^10]
+A plaque shows one summer, and only if somebody painted it and it has survived. So the years in the table are the least a person can have spent at camp. Ben Hannan is the best example. He is on two plaques, for 1955 and 1956. The camp's own report for 1964 says that he had been on the staff for fifteen years.[^10]
 
 ## Reading the table
 
-Each line gives a name as it was painted, nickname and all, then the first and last years it appears and the number of years between them. The last column lists the boards. A star (★) marks somebody who is on one board in a junior position and on another as staff.
+Each line gives a name as it was painted, nickname and all, then the first and last years it appears and the number of years between them. The last column lists the plaques. A star (★) marks somebody who is on one plaque in a junior position and on another as staff.
 
-Some words need care. "Member" and "Voyageur" only mean that a person was with that group, and staff are painted on those boards beside their campers. So a star can mislead now and then. Bruce Netherwood has one, but he was already leading the CITs of 1984 when his name was first painted, and he later directed the camp.
+Some words need care. "Member" and "Voyageur" only mean that a person was with that group, and staff are painted on those plaques beside their campers. So a star can mislead now and then. Bruce Netherwood has one, but he was already leading the CITs of 1984 when his name was first painted, and he later directed the camp.
 
 People who signed with only a first name and an initial are left out. Two people may share a name, and one person may be hiding under two spellings. [[meta/plaque-audit|Reading the Plaques]] explains how the names were made out.
 
@@ -253,12 +253,12 @@ People who signed with only a first name and an initial are left out. Two people
 
 ## Sources
 
-[^1]: Painted boards of the Kanawana dining hall, photographed in the camp's Flickr album "Plaque" and compared with one another. The table is drawn from the same boards. <!-- src_flickr_kanawana_plaque_album -->
-[^2]: CIT boards, 1986, 1992, 1993 and 2001, and "The Staff of 1990." <!-- f_2338 src_flickr_kanawana_plaque_album -->
-[^3]: "The Staff of 1990," and CIT boards, 1993 and 1995. <!-- f_2337 src_flickr_kanawana_plaque_album -->
-[^4]: "The Staff of 1990," and CIT boards, 1993 and 1995. <!-- f_5890 src_flickr_kanawana_plaque_album -->
+[^1]: Painted plaques of the Kanawana dining hall, photographed in the camp's Flickr album "Plaque" and compared with one another. The table is drawn from the same plaques. <!-- src_flickr_kanawana_plaque_album -->
+[^2]: CIT plaques, 1986, 1992, 1993 and 2001, and "The Staff of 1990." <!-- f_2338 src_flickr_kanawana_plaque_album -->
+[^3]: "The Staff of 1990," and CIT plaques, 1993 and 1995. <!-- f_2337 src_flickr_kanawana_plaque_album -->
+[^4]: "The Staff of 1990," and CIT plaques, 1993 and 1995. <!-- f_5890 src_flickr_kanawana_plaque_album -->
 [^5]: "CITS 95" and "Kanawana Staff 97." <!-- f_2339 src_flickr_kanawana_plaque_album -->
-[^6]: Boards of the We Shower Tent, 2000, the LITs of 2008 and the junior counsellors of 2009. <!-- f_2340 src_flickr_kanawana_plaque_album -->
+[^6]: Plaques of the We Shower Tent, 2000, the LITs of 2008 and the junior counsellors of 2009. <!-- f_2340 src_flickr_kanawana_plaque_album -->
 [^7]: Recollection of Matt Aronson, 28 August 2026. <!-- f_2357 src_oral_aronson_julien_tasse_caretaker -->
 [^8]: Recollection of Matt Aronson, 28 August 2026. <!-- f_2356 src_oral_aronson_tasse_family -->
 [^9]: Recollection of Matt Aronson, 28 August 2026. <!-- f_2358 src_oral_aronson_julien_tasse_caretaker -->

@@ -8069,7 +8069,7 @@
     {
       "source_id": "src_flickr_kanawana_plaque_album",
       "type": "web",
-      "title": "Kanawana Flickr 'Plaque' album (151 photos of dining-hall/cabin commemorative plaques and canoe boards)",
+      "title": "Kanawana Flickr 'Plaque' album (151 photos of dining-hall/cabin commemorative plaques and canoe plaques)",
       "date": "c.2010",
       "date_precision": "approximate",
       "origin": "web",
@@ -8080,7 +8080,7 @@
       "extracted": true,
       "extraction_version": "v4.9x",
       "reliability": "primary",
-      "notes": "All 151 photos delivered via photodownloads/ (2026-06-29) and filed to assets/images/plaques/; see credits.json. Photographed c.2010 (modern), depicting hand-painted/carved plaques and canoe boards naming sections, trips, and years with member/director/counsellor names back to 1933. Full visual-mining pass completed 2026-07-05 (8 parallel review agents): all 151 images transcribed, ~140 boards yielded usable facts (f_1569 onward). A handful of boards (dsc-0544, staff-2000 name columns, voyageurs-1998-3) remain substantially illegible and would need higher-resolution re-photography to recover further names. || URL CHECKED 2026-09-07 under p_488, and NOT repaired, for a reason worth recording. This record points at the album INDEX, flickr.com/photos/kanawana/albums, not at the \"Plaque\" album itself. The index was fetched on 2026-09-07 and lists TWENTY-FOUR albums -- session albums for 2009 through 2013, plus Advance Guard 2010, L & V 2012, Open House Day 2012 and 2013, Staff Hockey Cards 2012, Staff Pics 2011 and Kanawana 2013 Group Photos -- AND NEITHER THIS ALBUM NOR ITS SIBLING IS AMONG THEM. The 151 images were delivered by the operator through photodownloads/ in June 2026, not fetched from a public listing, so the album is unlisted, private, or gone. The index URL is therefore a pointer to the ACCOUNT and is left as the honest one; an album URL invented to look tidier would resolve to nothing.",
+      "notes": "All 151 photos delivered via photodownloads/ (2026-06-29) and filed to assets/images/plaques/; see credits.json. Photographed c.2010 (modern), depicting hand-painted/carved plaques and canoe boards naming sections, trips, and years with member/director/counsellor names back to 1933. Full visual-mining pass completed 2026-07-05 (8 parallel review agents): all 151 images transcribed, ~140 boards yielded usable facts (f_1569 onward). A handful of plaques (dsc-0544, staff-2000 name columns, voyageurs-1998-3) remain substantially illegible and would need higher-resolution re-photography to recover further names. || URL CHECKED 2026-09-07 under p_488, and NOT repaired, for a reason worth recording. This record points at the album INDEX, flickr.com/photos/kanawana/albums, not at the \"Plaque\" album itself. The index was fetched on 2026-09-07 and lists TWENTY-FOUR albums -- session albums for 2009 through 2013, plus Advance Guard 2010, L & V 2012, Open House Day 2012 and 2013, Staff Hockey Cards 2012, Staff Pics 2011 and Kanawana 2013 Group Photos -- AND NEITHER THIS ALBUM NOR ITS SIBLING IS AMONG THEM. The 151 images were delivered by the operator through photodownloads/ in June 2026, not fetched from a public listing, so the album is unlisted, private, or gone. The index URL is therefore a pointer to the ACCOUNT and is left as the honest one; an album URL invented to look tidier would resolve to nothing.",
       "read_state": "extracted",
       "read_state_basis": "derived:cited-by-fact"
     },
@@ -29618,9 +29618,9 @@
       "extracted": true,
       "extraction_version": "v11.80",
       "reliability": "primary",
-      "notes": "The award's own board, photographed at camp and supplied by the operator on 2026-09-15. Bilingual header plate over two columns of engraved year strips, seventeen of them, 2007 through 2026. The camp's own record of its alumni award, and the only complete recipient list this project holds.",
+      "notes": "The award's own plaque, photographed at camp and supplied by the operator on 2026-09-15. Bilingual header plate over two columns of engraved year strips, seventeen of them, 2007 through 2026. The camp's own record of its alumni award, and the only complete recipient list this project holds.",
       "read_state": "extracted",
-      "read_state_basis": "2026-09-15: the photograph was read in full -- both header plates transcribed and all seventeen year strips transcribed in column order. Nothing on the board is left unread. It settles p-level questions the Pip article had open: Sean Day at 2023 (the fourteenth recipient, previously unaccounted for), Karl Cernovitch at 2022, and the absence of any entry for 2010, 2020 and 2021."
+      "read_state_basis": "2026-09-15: the photograph was read in full -- both header plates transcribed and all seventeen year strips transcribed in column order. Nothing on the plaque is left unread. It settles p-level questions the Pip article had open: Sean Day at 2023 (the fourteenth recipient, previously unaccounted for), Karl Cernovitch at 2022, and the absence of any entry for 2010, 2020 and 2021."
     },
     {
       "source_id": "src_oral_aronson_green_triangle_orientation",

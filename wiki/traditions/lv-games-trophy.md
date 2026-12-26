@@ -5,7 +5,7 @@
 
 ## Overview
 
-A paddle and an axe, crossed on a red board, hang at Kanawana above rows of little shields. Every shield gives a few years and the teams that won them. This is the trophy of [[traditions/lv-games|the L&V Games]], and it goes back to the first one, in 1947.[^1]
+A paddle and an axe, crossed on a red plaque, hang at Kanawana above rows of little shields. Every shield gives a few years and the teams that won them. This is the trophy of [[traditions/lv-games|the L&V Games]], and it goes back to the first one, in 1947.[^1]
 
 After 79 Games the score is Lumbermen 41, Voyageurs 38.[^2] It has been closer than that for most of the way. The two teams have been dead level thirteen times.
 
@@ -63,7 +63,7 @@ In other years the trophy and the paper agree. The reports for 1977 and 1978 bot
 ![The Voyageurs' plaque, 2000](../../assets/images/plaques/voyageurs-2000.jpg)
 *"The Year 2000 Was the Year of the Voyageurs," with "Victory" across the bottom. Copyright All rights reserved by Kanawana.*
 
-In 2000 the winning team put up a plaque of its own as well. The Voyageurs, under their Capitaine, Lorna McNeish, covered a board with a red and white spiral, their names and a motto: "You can take our lives but you'll never take our paddles!"[^9]
+In 2000 the winning team put up a plaque of its own as well. The Voyageurs, under their Capitaine, Lorna McNeish, covered it with a red and white spiral, their names and a motto: "You can take our lives but you'll never take our paddles!"[^9]
 
 ## The summer without a shield
 

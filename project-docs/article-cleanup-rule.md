@@ -58,3 +58,5 @@ An article is for a reader who knows nothing about how it was researched. Workin
 `# Research notes: <title>`, then only the sections needed: `## Open Questions` (copied unchanged),
 `## Needs a decision`, `## Corrections and superseded readings`, `## Search and source notes`,
 `## Revision history`. Move the old wording across largely as it was, with its ids.
+
+**Wording: "plaque", never "board".** The painted or engraved pieces that carry names at camp are plaques (operator directive, 2026-12-25). "Board" is only for committees, school boards, diving boards and the like.

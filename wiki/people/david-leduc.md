@@ -9,12 +9,12 @@ David Leduc, called Dave at camp, directed Kanawana in the summer of 2004. Two y
 
 ## The leaders of 2002
 
-In 2002 Leduc and Avigail Aronoff were the directors of the Leaders in Training, a group of nineteen. Their names are in the corner of the board that the group painted that summer, across from those of the two trippers, Helena Longpré and Jon Mee.[^1]
+In 2002 Leduc and Avigail Aronoff were the directors of the Leaders in Training, a group of nineteen. Their names are in the corner of the plaque that the group painted that summer, across from those of the two trippers, Helena Longpré and Jon Mee.[^1]
 
 ![The LIT plaque of 2002](../../assets/images/plaques/lit-2002.jpg)
 *The Leaders in Training of 2002. The directors are at the lower right. Copyright All rights reserved by Kanawana.*
 
-One of those nineteen was Matt Hamerman, who went on to direct a section, as [[people/section-directors|The Section Directors]] tells. "Dave Leduc" is on the big staff board of 2002 as well.[^2]
+One of those nineteen was Matt Hamerman, who went on to direct a section, as [[people/section-directors|The Section Directors]] tells. "Dave Leduc" is on the big staff plaque of 2002 as well.[^2]
 
 ## The summer of 2004
 
