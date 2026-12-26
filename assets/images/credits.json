@@ -6118,6 +6118,27 @@
       "status": "acquired",
       "priority": null,
       "acquisition_batch": "gazette-2026-12-26"
+    },
+    {
+      "id": "img_westmount_examiner_1941",
+      "title": "\"Hi There, Fellows!\" advertisement, Westmount Examiner, 26 June 1941",
+      "date": "1941-06-26",
+      "date_precision": "exact",
+      "source": "The Westmount Examiner, 26 June 1941, p. 4",
+      "source_ref": "BAnQ numerique, PDF supplied by Matt Aronson",
+      "source_url": "https://numerique.banq.qc.ca/patrimoine/details/52327/4821750",
+      "rights": "Unsigned advertisement published 1941; believed to be in the public domain in Canada.",
+      "linked_facts": [
+        "f_6362"
+      ],
+      "suggested_articles": [
+        "wartime-kanawana"
+      ],
+      "target_filename": "1941-westmount-examiner-hi-there-fellows.png",
+      "filename": "1941-westmount-examiner-hi-there-fellows.png",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "gazette-2026-12-26"
     }
   ],
   "moving_images": [

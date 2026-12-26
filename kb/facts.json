@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 6323,
+  "fact_count": 6326,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -113881,6 +113881,55 @@
         "William Watson"
       ],
       "date_ref": "1935-03-29",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6362",
+      "claim": "Advertisement in the Westmount Examiner, 26 June 1941, p. 4: \"Hi There, Fellows! Come on up to Kamp Kanawana For a Grand Vacation in the Laurentians! PARENTS! Your boy will have the time of his life! Three beautiful lakes to explore! Swimming, Woodcraft, Boating and Canoeing! All Camp activities under the supervision and direction of trained Y.M.C.A. counsellors. Doctor and Nurse in Residence. JUNE 28th to AUGUST 23rd. $12.50 PER WEEK. Full Season of 8 Weeks $95.00. Enquire at Your Local Y.M.C.A. Branch or Phone MArquette 8331.\"",
+      "sources": [
+        "src_westmount_examiner_1941_06_26"
+      ],
+      "confidence": "stated",
+      "category": "fees",
+      "entities": [
+        "Kamp Kanawana"
+      ],
+      "date_ref": "1941-06-26",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6363",
+      "claim": "Advertisement in the Westmount Examiner, 26 June 1941, p. 5: \"CAMP OOLAHWAN Offers all girls a vacation of fun and happiness in the Laurentians. 'EVERY GIRL A CAMPING GIRL'. Season, June 30th to August 30th.\" Inquiries to the Young Women's Christian Association, 1124 Dorchester St. W., Montreal.",
+      "sources": [
+        "src_westmount_examiner_1941_06_26"
+      ],
+      "confidence": "stated",
+      "category": "related_camps",
+      "entities": [
+        "Camp Oolahwan"
+      ],
+      "date_ref": "1941-06-26",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6364",
+      "claim": "Camp Perrot annual reports thank Roy D. Locke by office: \"Roy D. Locke, executive secretary of Boys' Camp\" (1951, signed A. Ross Seaman) and \"Roy D. Locke, Executive Secretary of Boys' Camps\" (1953, signed Donald Cochrane, Director). An office title; the reports do not say who directed Kanawana on site. The 1953 report is at https://archive.org/details/1953-camp-perrot-annual-report.",
+      "sources": [
+        "src_ymf_1951_camp_perrot_annual_report",
+        "src_ymf_1953_camp_perrot_annual_report"
+      ],
+      "confidence": "stated",
+      "category": "directors",
+      "entities": [
+        "Roy D. Locke"
+      ],
+      "date_ref": "1951-1953",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "ralph_loop"

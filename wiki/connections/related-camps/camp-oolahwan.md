@@ -1,6 +1,6 @@
 # Camp Oolahwan
 
-*Status: draft | Sources: 27*
+*Status: draft | Sources: 28*
 *Last Updated: 2026-12-26*
 
 ## Overview
@@ -51,29 +51,31 @@ One is remembered for a welcome that makes hard reading now. On 17 July 1946 a f
 ![The Kanawana gate](../../../assets/images/historical/concordia-1940-1960-frontgate.jpg)
 *The Kanawana gate, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
 
+The two camps shared their newspapers as well. On 26 June 1941 the *Westmount Examiner* had an advertisement for each of them, a page apart. Oolahwan's promised "all girls a vacation of fun and happiness in the Laurentians," from 30 June to 30 August, under the motto "Every girl a camping girl."[^13]
+
 The Oolahwan girls were not the only ones to call. [[connections/related-camps/camp-lighthall|Camp Lighthall]], the Junior League's camp, was closer still, and [[history/girls-at-a-boys-camp|Girls at a Boys' Camp]] has more about the visitors.
 
-In 1977 the contact was of another kind. Kanawana's thirteen C.I.T.s spent eight weeks at camp that summer, and their program included a "C.I.T. exchange with the YWCA's Camp Oolahwan and the Lac Marois Association."[^13] By then Kanawana had girls of its own.
+In 1977 the contact was of another kind. Kanawana's thirteen C.I.T.s spent eight weeks at camp that summer, and their program included a "C.I.T. exchange with the YWCA's Camp Oolahwan and the Lac Marois Association."[^14] By then Kanawana had girls of its own.
 
 ## The women who ran it
 
-Ferna Halliday, a graduate of Queen's University, was the Montreal YWCA's secretary from 1918 to 1921 and looked after the girls at Oolahwan.[^14] It was Halliday's first real taste of camp, and it "whetted her appetite for camping."[^15] In 1922 Halliday and Jamieson opened [[connections/related-camps/camp-ouareau|Camp Ouareau]], which is still going. Ouareau's later director, Dorothy Percival, learned the work at Oolahwan too, running it for the YWCA for about two years from 1922.[^16]
+Ferna Halliday, a graduate of Queen's University, was the Montreal YWCA's secretary from 1918 to 1921 and looked after the girls at Oolahwan.[^15] It was Halliday's first real taste of camp, and it "whetted her appetite for camping."[^16] In 1922 Halliday and Jamieson opened [[connections/related-camps/camp-ouareau|Camp Ouareau]], which is still going. Ouareau's later director, Dorothy Percival, learned the work at Oolahwan too, running it for the YWCA for about two years from 1922.[^17]
 
-May Brown went back to Montreal in 1945 to study at McGill, and worked at Oolahwan as program director and then as director. In the spring of 1947 the YWCA sent her to Ottawa, to one of the first meetings about a national association for camps. There she met Mary Edgar for the first time.[^17] Brown later became president of the Canadian Camping Association.[^18]
+May Brown went back to Montreal in 1945 to study at McGill, and worked at Oolahwan as program director and then as director. In the spring of 1947 the YWCA sent her to Ottawa, to one of the first meetings about a national association for camps. There she met Mary Edgar for the first time.[^18] Brown later became president of the Canadian Camping Association.[^19]
 
-Marjorie Booth, from Toronto by way of the YWCA in Saint John, had her first summer as director in 1977, the camp's sixtieth. About six campers in ten were French-speaking by then, she recalled, and announcements were made in both languages.[^19] In late 1979 she left to become the first executive director of the Canadian Camping Association.[^20]
+Marjorie Booth, from Toronto by way of the YWCA in Saint John, had her first summer as director in 1977, the camp's sixtieth. About six campers in ten were French-speaking by then, she recalled, and announcements were made in both languages.[^20] In late 1979 she left to become the first executive director of the Canadian Camping Association.[^21]
 
-[[people/maureen-mcbride|Maureen McBride]] belonged to both camps. McBride was a director at Oolahwan and also sat on Kanawana's camp committee. When McBride died in 1993, Kanawana's alumni newsletter remembered "the Johnny Appleseed of singing."[^21]
+[[people/maureen-mcbride|Maureen McBride]] belonged to both camps. McBride was a director at Oolahwan and also sat on Kanawana's camp committee. When McBride died in 1993, Kanawana's alumni newsletter remembered "the Johnny Appleseed of singing."[^22]
 
 ## The last summer
 
-The last campers went home at the end of the summer of 2004. A former camper blamed "rising costs and changing times."[^22] The property was sold for $1.47 million, and part of it became a development of vacation cottages.[^23]
+The last campers went home at the end of the summer of 2004. A former camper blamed "rising costs and changing times."[^23] The property was sold for $1.47 million, and part of it became a development of vacation cottages.[^24]
 
-In place of the camp the YWCA opened Summer Space, a day camp in the city for girls of 10 to 13, with dance, circus, theatre and music. It ran until about 2020.[^24]
+In place of the camp the YWCA opened Summer Space, a day camp in the city for girls of 10 to 13, with dance, circus, theatre and music. It ran until about 2020.[^25]
 
-In September 2017 former campers and counsellors held a hundredth-birthday reunion. They had no camp of their own to go back to, so they met at Camp Ouareau.[^25]
+In September 2017 former campers and counsellors held a hundredth-birthday reunion. They had no camp of their own to go back to, so they met at Camp Ouareau.[^26]
 
-Something of Oolahwan is still there. The original building of 1917 has become a sugar shack, and has been making maple syrup since 2019.[^26] And the owl that was the camp's emblem is now the emblem of the people who live around Lake Walfred. They took it in memory of the camp.[^27]
+Something of Oolahwan is still there. The original building of 1917 has become a sugar shack, and has been making maple syrup since 2019.[^27] And the owl that was the camp's emblem is now the emblem of the people who live around Lake Walfred. They took it in memory of the camp.[^28]
 
 ## Related Articles
 
@@ -100,18 +102,19 @@ Something of Oolahwan is still there. The original building of 1917 has become a
 [^10]: Grace McMorris, "An Experience That Lasts a Lifetime," MA thesis, Concordia University, 2023.
 [^11]: Intermediate Section Log, 17 July 1946, quoted in McMorris, 2023.
 [^12]: Photograph from the Y des femmes de Montréal, reproduced in McMorris, 2023, figure 2.9.
-[^13]: *Kamp Kanawana Director's Report 1977*. <!-- f_5821 src_ia_kanawana_report_1977 -->
-[^14]: Camp Oconto and Camp Ouareau, camp histories.
-[^15]: June Labbett, "Ferna Graham Halliday," *Canadian Camping*, vol. 23, no. 3, Spring 1971.
-[^16]: Helen MacKey Hall-Wood, profile of Dorothy Percival, *Canadian Camping*, June 1956. <!-- f_2726 src_ia_canadian_camping_collection -->
-[^17]: "Interview: May Brown," recorded 25 November 1976, *Canadian Camping*, vol. 34, no. 2, Summer 1982; "Personality Profile: Lorne Brown," *Canadian Camping Magazine*, vol. 39, no. 3, Winter 1988. <!-- src_ia_canadian_camping_collection -->
-[^18]: *Canadian Camping*, December 1965 and December 1966. <!-- src_cache_canadiancampingmagazine_vol18no1_1965dec src_cache_canadiancampingmagazine_vol19no1_1966dec -->
-[^19]: "Interview: Marjorie Booth," recorded 20 November 1982, *Canadian Camping*, vol. 34, no. 4, Winter 1983. The surviving copy is hard to read, and the proportion is given as nearly as it can be made out. <!-- src_ia_canadian_camping_collection -->
-[^20]: "Executive Director," *Canadian Camping*, vol. 31, no. 6, December 1979. <!-- src_ia_canadian_camping_collection -->
-[^21]: *The Lookout*, vol. 1, no. 3, Kanawana Alumni Committee, autumn 1993. It does not say when McBride directed Oolahwan. <!-- f_5009 src_ia_the_lookout_1993 -->
-[^22]: "Day is Done, Gone the Sun," Blue Skies Today blog, May 2007. The YWCA gives 2005 as the closing year, which was the year of the sale.
-[^23]: Blue Skies Today, May 2007; Association du Lac Walfred, associationlacwalfred.com. The blog puts the property at 345 acres. Marjorie Booth remembered 160.
-[^24]: YWCA Montreal, "Camp Oolahwan"; *Montreal Families*, on Summer Space Day Camp.
-[^25]: YWCA Montreal, "Centennial of Camp Oolahwan," which gives 8 to 10 September 2017. The West Island Blog announced it for 25 to 27 August.
-[^26]: *Journal Accès*, "Une érablière à Ste-Marguerite pour se sucrer le bec."
-[^27]: Association du Lac Walfred, associationlacwalfred.com.
+[^13]: *Westmount Examiner*, 26 June 1941, pp. 4 and 5. <!-- f_6363 src_westmount_examiner_1941_06_26 -->
+[^14]: *Kamp Kanawana Director's Report 1977*. <!-- f_5821 src_ia_kanawana_report_1977 -->
+[^15]: Camp Oconto and Camp Ouareau, camp histories.
+[^16]: June Labbett, "Ferna Graham Halliday," *Canadian Camping*, vol. 23, no. 3, Spring 1971.
+[^17]: Helen MacKey Hall-Wood, profile of Dorothy Percival, *Canadian Camping*, June 1956. <!-- f_2726 src_ia_canadian_camping_collection -->
+[^18]: "Interview: May Brown," recorded 25 November 1976, *Canadian Camping*, vol. 34, no. 2, Summer 1982; "Personality Profile: Lorne Brown," *Canadian Camping Magazine*, vol. 39, no. 3, Winter 1988. <!-- src_ia_canadian_camping_collection -->
+[^19]: *Canadian Camping*, December 1965 and December 1966. <!-- src_cache_canadiancampingmagazine_vol18no1_1965dec src_cache_canadiancampingmagazine_vol19no1_1966dec -->
+[^20]: "Interview: Marjorie Booth," recorded 20 November 1982, *Canadian Camping*, vol. 34, no. 4, Winter 1983. The surviving copy is hard to read, and the proportion is given as nearly as it can be made out. <!-- src_ia_canadian_camping_collection -->
+[^21]: "Executive Director," *Canadian Camping*, vol. 31, no. 6, December 1979. <!-- src_ia_canadian_camping_collection -->
+[^22]: *The Lookout*, vol. 1, no. 3, Kanawana Alumni Committee, autumn 1993. It does not say when McBride directed Oolahwan. <!-- f_5009 src_ia_the_lookout_1993 -->
+[^23]: "Day is Done, Gone the Sun," Blue Skies Today blog, May 2007. The YWCA gives 2005 as the closing year, which was the year of the sale.
+[^24]: Blue Skies Today, May 2007; Association du Lac Walfred, associationlacwalfred.com. The blog puts the property at 345 acres. Marjorie Booth remembered 160.
+[^25]: YWCA Montreal, "Camp Oolahwan"; *Montreal Families*, on Summer Space Day Camp.
+[^26]: YWCA Montreal, "Centennial of Camp Oolahwan," which gives 8 to 10 September 2017. The West Island Blog announced it for 25 to 27 August.
+[^27]: *Journal Accès*, "Une érablière à Ste-Marguerite pour se sucrer le bec."
+[^28]: Association du Lac Walfred, associationlacwalfred.com.

@@ -1,7 +1,7 @@
 # Kanawana in Wartime (1939-1946)
 
-*Status: draft | Sources: 13*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 14*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -46,7 +46,12 @@ By the end of that summer campers had earned ninety lifesaving awards. Of 103 bo
 
 [[people/howie-langille|Howie Langille]] had run the senior section in 1935. By 1941 Langille was chief. On the evening of June 26, two days before camp opened, the chief went on CFCF to talk to parents.[^5]
 
-It was the 48th season, and it was Kanawana's privilege that year, Langille said, "to have thirty or more evacuees in camp; boys from England, Scotland and European countries."[^4] Thousands of British children had been sent to Canada after France fell in June 1940. The British government's own scheme brought 1,532 of them before it was stopped that September, when the ship *City of Benares* was torpedoed. Perhaps 6,000 more came by private arrangement.[^6] Over the war years the camp had boys from England, France, Scotland and Poland.[^7]
+The boys got their own message the same day. "Hi There, Fellows!" shouted an advertisement in the *Westmount Examiner*. "Come on up to Kamp Kanawana for a Grand Vacation in the Laurentians!" There were three lakes to explore, and for the parents there was a doctor and nurse in residence. A week cost $12.50, and the whole season of eight weeks was $95.[^6]
+
+![Advertisement headed Hi There, Fellows, with a drawing of a boy shouting through his hands](../../assets/images/newspapers/1941-westmount-examiner-hi-there-fellows.png)
+*Advertisement in the Westmount Examiner, 26 June 1941.*
+
+It was the 48th season, and it was Kanawana's privilege that year, Langille said, "to have thirty or more evacuees in camp; boys from England, Scotland and European countries."[^4] Thousands of British children had been sent to Canada after France fell in June 1940. The British government's own scheme brought 1,532 of them before it was stopped that September, when the ship *City of Benares* was torpedoed. Perhaps 6,000 more came by private arrangement.[^7] Over the war years the camp had boys from England, France, Scotland and Poland.[^8]
 
 The staff that summer numbered sixty-eight. Fifty-eight people had trained as counsellors, and a committee chose forty-five of them. The committee's chairman, J. W. Perks, was Assistant Superintendent of the Protestant School Board. Registrations were running thirty per cent ahead of the year before.[^4]
 
@@ -57,22 +62,22 @@ Langille also spoke of fathers who came to camp and talked of "the good old days
 
 ## The forces, and the other camps
 
-The YMCA's other places in the country went partly to war work. In 1943 the association reported that "Camp Otoreke at Lake St. Joseph, our Lakeshore Club at Dorval, and the Y.M.C.A. Ski Lodge at Ste. Adele were continuously used, in their seasons, by men of the Forces."[^8] The Lakeshore Club was new. Central Branch had leased it in 1941, and its story is told in [[site/camp-dorval|Camp Dorval]].
+The YMCA's other places in the country went partly to war work. In 1943 the association reported that "Camp Otoreke at Lake St. Joseph, our Lakeshore Club at Dorval, and the Y.M.C.A. Ski Lodge at Ste. Adele were continuously used, in their seasons, by men of the Forces."[^9] The Lakeshore Club was new. Central Branch had leased it in 1941, and its story is told in [[site/camp-dorval|Camp Dorval]].
 
 Kanawana is not on the list. The other three were places for grown-ups. [[site/camp-otoreke|Otoreke]] had been taking young men and women since 1935. Kanawana went on being a camp for boys.
 
-By 1942 the director was [[people/rh-hanagan|R. H. Hanagan]], whose detailed reports tell us much of what we know about the middle of the decade.[^9]
+By 1942 the director was [[people/rh-hanagan|R. H. Hanagan]], whose detailed reports tell us much of what we know about the middle of the decade.[^10]
 
 ## Scarlet fever, mumps and polio
 
-In the summer of 1940 one camper came down with a mild case of scarlet fever, two others followed, and the whole camp was quarantined for about four weeks.[^10] It was a full season, too, with thirty-six counsellors on the staff.
+In the summer of 1940 one camper came down with a mild case of scarlet fever, two others followed, and the whole camp was quarantined for about four weeks.[^11] It was a full season, too, with thirty-six counsellors on the staff.
 
 ![The camp infirmary](../../assets/images/historical/concordia-1940-1960-triage.jpg)
 *Lining up at the camp hospital, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
 
-Mumps came in the sixth and seventh weeks of 1944.[^11]
+Mumps came in the sixth and seventh weeks of 1944.[^12]
 
-The worst was 1946. Polio was in Montreal that summer, and six campers caught it.[^12] A pediatrician, [[people/cushing-family|Dr. Cushing]], came up to look at the camp and approved of keeping it open. Canoe trips, hikes and visits were cancelled.[^12] Most doctors, the YMCA reported, told parents that "conditions at camp were more favorable for children than were those in the city."[^13] Even so, attendance dropped for the second half of the season. By the end of the summer three of the six boys were out of hospital.[^12]
+The worst was 1946. Polio was in Montreal that summer, and six campers caught it.[^13] A pediatrician, [[people/cushing-family|Dr. Cushing]], came up to look at the camp and approved of keeping it open. Canoe trips, hikes and visits were cancelled.[^13] Most doctors, the YMCA reported, told parents that "conditions at camp were more favorable for children than were those in the city."[^14] Even so, attendance dropped for the second half of the season. By the end of the summer three of the six boys were out of hospital.[^13]
 
 The next year brought a new chief. That story is in [[history/postwar-gap|The Postwar Years]].
 
@@ -95,11 +100,12 @@ The next year brought a new chief. That story is in [[history/postwar-gap|The Po
 [^3]: *The Green Triangle*, 21 and 29 July 1940. <!-- src_ymf_the_green_triangle_1940_07_21 src_ymf_the_green_triangle_1940_07_29 -->
 [^4]: YMCA Kamp Kanawana broadcast script, station CFCF, 26 June 1941, [Internet Archive](https://archive.org/details/1941-06-26-ymca-kamp-kanawana-broadcast-station-cfcf). <!-- src_cfcf_1941 -->
 [^5]: CFCF broadcast script, 26 June 1941; "History of Kamp Kanawana, 1935," [Internet Archive](https://archive.org/details/a-history-of-kamp-kanawana-1935). <!-- src_cfcf_1941 src_history_1935 -->
-[^6]: The government scheme was the Children's Overseas Reception Board. Figures from Wikipedia, the National Archives (UK) and Ingenium Canada. How the boys at Kanawana had come to Canada is not recorded.
-[^7]: Grace McMorris, *An Experience That Lasts a Lifetime: Building Modernity, Man, and Nation at the YMCA of Montreal's Kamp Kanawana, 1894-1967*, MA thesis, Concordia University, 2023, chapter 1, [Spectrum](https://spectrum.library.concordia.ca/id/eprint/992763/). <!-- src_mcmorris_thesis -->
-[^8]: YMCA of Montreal, annual report for the year ending 31 March 1943. <!-- f_5644 src_ymf_sgw_ymca_annual_report_1943 -->
-[^9]: McMorris, *An Experience That Lasts a Lifetime*. Hanagan's director's report for 1946 is in the YMCA of Montreal fonds, Concordia University Archives. <!-- src_mcmorris_thesis src_concordia_fonds -->
-[^10]: YMCA of Montreal, annual report, 1941, Internet Archive. The report covers the year ending 31 March 1941, so the summer it describes is that of 1940. McMorris, citing the same report, gives 1941. <!-- src_ia_ymca_montreal_annual_reports_collection -->
-[^11]: McMorris, *An Experience That Lasts a Lifetime*, chapter 1. <!-- src_mcmorris_thesis -->
-[^12]: McMorris, *An Experience That Lasts a Lifetime*, chapter 1. The YMCA's own report for the season mentions the epidemic but not the cases at camp. <!-- src_mcmorris_thesis src_ymf_sgw_ymca_annual_report_1947 -->
-[^13]: YMCA of Montreal, annual report, 1947, Internet Archive. <!-- src_ia_ymca_montreal_annual_reports_collection -->
+[^6]: *Westmount Examiner*, 26 June 1941, p. 4. <!-- f_6362 src_westmount_examiner_1941_06_26 -->
+[^7]: The government scheme was the Children's Overseas Reception Board. Figures from Wikipedia, the National Archives (UK) and Ingenium Canada. How the boys at Kanawana had come to Canada is not recorded.
+[^8]: Grace McMorris, *An Experience That Lasts a Lifetime: Building Modernity, Man, and Nation at the YMCA of Montreal's Kamp Kanawana, 1894-1967*, MA thesis, Concordia University, 2023, chapter 1, [Spectrum](https://spectrum.library.concordia.ca/id/eprint/992763/). <!-- src_mcmorris_thesis -->
+[^9]: YMCA of Montreal, annual report for the year ending 31 March 1943. <!-- f_5644 src_ymf_sgw_ymca_annual_report_1943 -->
+[^10]: McMorris, *An Experience That Lasts a Lifetime*. Hanagan's director's report for 1946 is in the YMCA of Montreal fonds, Concordia University Archives. <!-- src_mcmorris_thesis src_concordia_fonds -->
+[^11]: YMCA of Montreal, annual report, 1941, Internet Archive. The report covers the year ending 31 March 1941, so the summer it describes is that of 1940. McMorris, citing the same report, gives 1941. <!-- src_ia_ymca_montreal_annual_reports_collection -->
+[^12]: McMorris, *An Experience That Lasts a Lifetime*, chapter 1. <!-- src_mcmorris_thesis -->
+[^13]: McMorris, *An Experience That Lasts a Lifetime*, chapter 1. The YMCA's own report for the season mentions the epidemic but not the cases at camp. <!-- src_mcmorris_thesis src_ymf_sgw_ymca_annual_report_1947 -->
+[^14]: YMCA of Montreal, annual report, 1947, Internet Archive. <!-- src_ia_ymca_montreal_annual_reports_collection -->

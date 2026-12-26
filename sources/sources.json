@@ -30589,6 +30589,24 @@
       "notes": "PDF of the issue downloaded from BAnQ and supplied by Matt Aronson, 2026-12-26. All 16 pages searched in machine text; p. 5 read as an image.",
       "read_state": "extracted",
       "read_state_basis": "read 2026-12-26: 16 pages searched, p. 5 read as an image"
+    },
+    {
+      "source_id": "src_westmount_examiner_1941_06_26",
+      "type": "periodical",
+      "title": "The Westmount Examiner, 26 June 1941",
+      "date": "1941-06-26",
+      "date_precision": "exact",
+      "origin": "user_provided",
+      "origin_url": "https://numerique.banq.qc.ca/patrimoine/details/52327/4821750",
+      "cache_path": null,
+      "char_count": 0,
+      "ingested_at": "2026-12-26T00:00:00Z",
+      "extracted": true,
+      "extraction_version": "12.21",
+      "reliability": "secondary",
+      "notes": "PDF of the issue downloaded from BAnQ and supplied by Matt Aronson, 2026-12-26. All 6 pages looked at as images; the Kanawana advertisement on p. 4 was missed by machine text.",
+      "read_state": "extracted",
+      "read_state_basis": "read 2026-12-26: 6 pages viewed as images"
     }
   ],
   "source_count": 1671
