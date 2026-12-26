@@ -29,7 +29,7 @@ A fourth lake, Lac des Becs-Scie, touches the camp's story without being one of 
 
 A planning report of 1988 put the layout in one sentence. The land was "mostly hilly, rolling terrain," and the camp's facilities were "all located on a thin strip of land north of Lac Kanawana."[^8]
 
-Along that strip, going in from the road, you meet the Farmhouse and the Blockhouse first. Then come the beach, with [[site/the-lookout|the Lookout]] on the slope above it, and the Lodge and the craft shop. The dining hall stands above the boating docks. Farther along are the Katimavik, the tents of the older sections, the chapel and [[site/council-ring|the Council Ring]].
+Along that strip, going in from the road, you meet the Farmhouse and the Blockhouse first. Then come the beach, with [[site/the-lookout|the Lookout]] on the slope above it, the Beach Lodge, which used to be the craft shop, and the Lodge, where arts and crafts are now. The dining hall stands above the boating docks. Farther along are the Katimavik, the tents of the older sections, the chapel and [[site/council-ring|the Council Ring]].
 
 ![Kamp Kanawana site map](../../assets/images/maps/concordia-1980-2001-site-map.jpg)
 *The strip as it was drawn some time between 1980 and 2001, with the road from Saint-Sauveur coming in at the right. Copyright All rights reserved by Kanawana.*

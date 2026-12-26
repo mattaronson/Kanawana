@@ -37,7 +37,7 @@ The best teaching aid was at the edge of the water. Kanawana had two diving boar
 The lessons went on. In the summer of 1955, 72 boys learned to swim, and 323 passed their Intermediate tests.[^8]
 
 ![A dive beside the Long House](../../assets/images/historical/p0145-02-4829-diving-by-the-long-house.jpg)
-*A dive beside the Long House, which stood on the shore from 1952 to 1978. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4829, CC BY-NC-ND 4.0.*
+*A dive beside the Long House, which stood on the shore from 1952 to 1978. The picture is reversed, like a mirror image. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4829, CC BY-NC-ND 4.0.*
 
 ![The senior waterfront](../../assets/images/historical/concordia-1940-1960-srwaterfront.jpg)
 *The senior waterfront, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*

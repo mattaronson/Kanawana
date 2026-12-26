@@ -4208,7 +4208,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 1650,
+      "word_count": 1662,
       "notes": "E1 REVIEW (2026-02-19): Added ^4 citation for 1921 brochure (railway route). Fixed 'gorgeous views' promotional language. Standardized 'Harold C. Cross'. Added camp-otoreke cross-link. Removed KB fact IDs from Sources section. All claims cited, tone neutral. 2026-06-20: Added Indigenous territory context (f_1315) and Mille-Isles regional history (f_1314). 2026-06-21: Added 1976 Lovell's directory listing (f_1331) and 2023 superintendent's house fire (f_1333). | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- fixed a malformed header (the 'Sources:' field was listing raw source IDs instead of a count), moved the embedded 'Correction (2026-07-10)' paragraph about the Weredale lease into a new Research Notes > Revision History section (this article previously had no Research Notes section at all). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -16452,7 +16452,7 @@
         "traditions/acid-rain"
       ],
       "file_id": null,
-      "word_count": 1202,
+      "word_count": 1211,
       "tags": [
         "history"
       ],
@@ -16739,7 +16739,9 @@
         "f_5647",
         "f_5649",
         "f_5824",
-        "f_6280"
+        "f_6280",
+        "f_5615",
+        "f_6319"
       ],
       "sources_cited": [
         "src_brochure_1922",
@@ -16766,6 +16768,7 @@
         "src_oral_aronson_sanctum_suez_raku",
         "src_photo_trudeau_letter_1978",
         "src_ymca_website",
+        "src_ymcaq_kanawana_lodging_rental_2026",
         "src_ymf_1936_kamp_kanawana_broadcast_station_cfcf",
         "src_ymf_sgw_ymca_annual_report_1919_montreal_men",
         "src_ymf_sgw_ymca_annual_report_1933",
@@ -16793,7 +16796,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 2143,
+      "word_count": 2195,
       "tags": [
         "site"
       ],
@@ -17024,7 +17027,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1086,
+      "word_count": 1094,
       "tags": [
         "traditions"
       ],

@@ -52,10 +52,10 @@ The lower pavilion was replaced in the fall of 1951.[^12] The next summer the ca
 
 It was opened and dedicated in the middle of July. There was a large stone fireplace and a stage. In winter it held the camp's whole fleet of 50 boats and canoes. The waterfront directors lived in it, and there were dances.[^14]
 
-A new craft shop came in 1953, "similar to the Long House" and overlooking the lake.[^15] In 1960 it was dedicated as the Millen Memorial Craft Shop.[^16]
+A new craft shop came in 1953, "similar to the Long House" and overlooking the lake.[^15] In 1960 it was dedicated as the Millen Memorial Craft Shop. Arts and crafts stayed there until the mid-2010s. Then they moved into the Lodge, between the centre of camp and the Junior Boys, and the old craft shop became the Beach Lodge.[^16]
 
-![A building in the style of the Long House](../../assets/images/historical/p0145-02-4697-craft-shop-c1952.jpg)
-*"Kamp Kanawana Lodge," about 1952. With its slanting roof and its place above the lake, this is probably the new craft shop. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4697, CC BY-NC-ND 4.0.*
+![The craft shop, now the Beach Lodge](../../assets/images/historical/p0145-02-4697-craft-shop-c1952.jpg)
+*The craft shop above the lake, now the Beach Lodge. The archive dates the picture to about 1952. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4697, CC BY-NC-ND 4.0.*
 
 ![Woodworking](../../assets/images/historical/concordia-kanawana-2.jpg)
 *Woodworking above the lake, about 1955. Copyright All rights reserved by Kanawana.*
@@ -132,7 +132,7 @@ There was one loss. Early in the morning of May 16, 2023, the superintendent's h
 [^13]: YMCA of Montreal, annual report, 1952. <!-- src_ymf_sgw_ymca_annual_report_1952 -->
 [^14]: YMCA of Montreal, annual report, 1952; oral history, Matt Aronson, who adds that the Boating Director was at one time called "the Admiral." <!-- src_ymf_sgw_ymca_annual_report_1952 src_oral_aronson -->
 [^15]: YMCA of Montreal, annual report, 1953. <!-- src_ymf_sgw_ymca_annual_report_1953 -->
-[^16]: Concordia University Archives, YMCA of Montreal fonds, P145/12B03, a dedication record of 1960. It does not say which Millen. J. Ernest Millen and his family had paid for a handicraft workshop at [[site/camp-perrot|Camp Perrot]] in 1951. <!-- f_1788 src_concordia_12B03 -->
+[^16]: Concordia University Archives, YMCA of Montreal fonds, P145/12B03, a dedication record of 1960. It does not say which Millen. J. Ernest Millen and his family had paid for a handicraft workshop at [[site/camp-perrot|Camp Perrot]] in 1951. The later moves are from Matt Aronson, December 2026. The camp's rental page lists both an "A&C Lodge" and a "Beach Lodge." <!-- f_1788 f_6319 f_5615 src_concordia_12B03 src_oral_aronson src_ymcaq_kanawana_lodging_rental_2026 -->
 [^17]: YMCA of Montreal, annual reports, 1954 to 1958. <!-- f_5640 src_ymf_sgw_ymca_annual_report_1954 src_ymf_sgw_ymca_annual_report_1955 src_ymf_sgw_ymca_annual_report_1956 src_ymf_sgw_ymca_annual_report_1958 -->
 [^18]: *Montreal Men*, annual report of the YMCA of Montreal for the year ending 30 April 1919. <!-- f_5178 src_ymf_sgw_ymca_annual_report_1919_montreal_men -->
 [^19]: Kamp Kanawana brochure, 1922. <!-- src_brochure_1922 -->
