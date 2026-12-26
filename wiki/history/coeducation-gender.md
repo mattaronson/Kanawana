@@ -13,7 +13,7 @@ Women and girls had been around Kanawana long before 1968, as visitors and staff
 
 ## "Boys and girls should be together"
 
-In 1965 the Pathfinders, then a section for boys of 14 and 15, put out a summer newsletter called *The Chestnut*. They interviewed nearly everyone on staff, and one subject kept coming up: should Kanawana take girls?
+In 1965 the Pathfinders, then the section for the older boys, put out a summer newsletter called *The Chestnut*. They interviewed nearly everyone on staff, and one subject kept coming up: should Kanawana take girls?
 
 The Chief was for it. Asked what he would change about the camp, [[people/a-ross-seaman|A. Ross Seaman]] named "a good staff lounge and a co-educational camp." Pressed further, he "said boys and girls should be together and it would be good for the morale."[^1]
 

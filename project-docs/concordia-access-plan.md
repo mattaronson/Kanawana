@@ -162,8 +162,10 @@ Faubourg Building FG A112, 1250 Guy.
 >   early 1960s — about three per cent of the camp, shrinking each year until it ended after 1964.
 >   Nothing else I have found records that section's existence at all, and this log book predates my
 >   earliest figure by three years. It is the one document likely to say what the Rangers were.
-> - **"Lumbermen-Voyageurs week," 1958.** The L&V Games are the camp's central tradition and are still
->   run; my earliest account of them from inside the camp is a retrospective written in 1988.
+> - **"Lumbermen-Voyageurs week," 1958,** and in it the "Program and Rules for the Week," 1958. The L&V
+>   Games are the camp's central tradition and are still run. I know this program only from one paragraph
+>   in Grace McMorris's 2023 Concordia thesis, which gives the outline of the week but not the rules, the
+>   scoring, the full list of events or the yells. I would like a scan of the whole program.
 > - **"KK pageant scripts," 1931-1932, and "Firelighting ceremony," 1936.** The Council Ring ceremony
 >   scripts I have are dated about 1925-27 and reach me at second hand.
 > - **"Horseback riding program," 1971** — a programme the annual reports of those years argue about

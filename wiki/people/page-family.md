@@ -85,6 +85,6 @@ The name is still on the map of Saint-Sauveur. There is a neighbourhood called D
 [^8]: *Kamp Kanawana Annual Report*, 1960, quoted in Grace McMorris, *An Experience That Lasts a Lifetime*, 2023; YMCA of Montreal fonds, Concordia University Archives, file "KK land purchase-Pagé farm," 1960-1961. A YMCA report of 1988, *Kanawana... A Place to Grow*, dates the purchase to 1964. The report of 1960 and the file were made at the time, so their date is used here. <!-- src_mcmorris_thesis src_concordia_12B03 -->
 [^9]: *Kamp Kanawana Annual Report*, 1969. <!-- src_ia_kanawana_report_1969 -->
 [^10]: Société d'histoire et de généalogie des Pays-d'en-Haut, "Édouard Pagé, boulanger à Saint-Sauveur." <!-- f_1228 f_1229 src_shgph_edouard_page -->
-[^11]: Répertoire du patrimoine culturel du Québec, "Ancienne boulangerie Gauvreau." The date is sometimes given as 1903. <!-- f_1233 src_patrimoine_culturel_boulangerie_gauvreau -->
+[^11]: Répertoire du patrimoine culturel du Québec, "Ancienne boulangerie Gauvreau." The date is sometimes given as 1903. A history of the village's pioneer families says instead that a Magloire Pagé became its first baker in that same year, 1897. <!-- f_1233 f_1285 src_vss_familles_pionnieres src_patrimoine_culturel_boulangerie_gauvreau -->
 [^12]: Histoires de chez nous, "Mont Habitant"; Laurentian Ski Museum. <!-- f_1231 src_histoiresdecheznous_mont_habitant -->
 [^13]: Commission de toponymie du Québec, "1re rue du Domaine-Pagé." The commission has no record of how the name was chosen. <!-- f_1232 src_toponymie_gouv_domaine_page -->

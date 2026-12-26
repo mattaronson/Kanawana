@@ -1276,6 +1276,23 @@
       "status": "open",
       "notes": "The newspaper may be using 'owned' loosely for leased land. Stated in a footnote of history/founding-1894. Not settled.",
       "created_at": "2026-12-25"
+    },
+    {
+      "conflict_id": "c_082",
+      "description": "First baker of Saint-Sauveur, 1897: Magloire Pagé (Saint-Sauveur's pioneer-families page) or Camille Gauvreau (Quebec's heritage register).",
+      "fact_ids": [
+        "f_1285",
+        "f_1233"
+      ],
+      "entity": "Saint-Sauveur bakery",
+      "attribute": "first baker",
+      "values": [
+        "Magloire Pagé, 1897",
+        "Camille Gauvreau, 1897"
+      ],
+      "status": "open",
+      "notes": "The two sources agree on the year and disagree on the man. people/page-family follows the heritage register and gives the other in a footnote.",
+      "created_at": "2026-12-25"
     }
   ]
 }
