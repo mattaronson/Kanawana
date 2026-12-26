@@ -1,6 +1,6 @@
 # Values for Living: The Tent Group in the 1950s
 
-*Status: draft | Sources: 11*
+*Status: draft | Sources: 12*
 *Last Updated: 2026-12-26*
 
 ## Overview
@@ -36,19 +36,19 @@ Nothing was exempt. "All program including camp traditions were appraised," the 
 
 ## Operation P.G.D.
 
-The counsellors had to learn a new job. In 1959 the camp's committee approved a way of training them called Planned Group Development, or "Operation P.G.D." Counsellors were taught to notice when something ordinary at camp was teaching a boy something, and to spot a boy who was having trouble.[^6]
+The counsellors had to learn a new job. In 1959 the camp's committee approved a way of training them called Planned Group Development, or "Operation P.G.D." Counsellors were taught to notice when something ordinary at camp was teaching a boy something, and to spot a boy who was having trouble.[^6] The *Westmount Examiner* pictured two 17-year-olds in training that July, Ron Parker and Grant Purvis. They were studying a National Film Board film on "handling shyness and other problems with individual campers," and Kanawana's water-front director, Bill Vandertogt, led the discussion.[^7]
 
-The YMCA was delighted with the results. "Most important of all, the results encouraged branches to implement the new-type leader training sessions in their fall schedules." Then it allowed itself a flourish: "The new hypothesis of the decade had been proven."[^7]
+The YMCA was delighted with the results. "Most important of all, the results encouraged branches to implement the new-type leader training sessions in their fall schedules." Then it allowed itself a flourish: "The new hypothesis of the decade had been proven."[^8]
 
-For the next two summers the campers' own days ran on the same lines. The idea was to use "the relationships between small groups of campers as educational tools for the benefit of each camper."[^8] Staff training grew longer. It began in May with three meetings in the city and practice in a branch swimming pool, and ended with six days at camp in 1960 and seven in 1961.[^9]
+For the next two summers the campers' own days ran on the same lines. The idea was to use "the relationships between small groups of campers as educational tools for the benefit of each camper."[^9] Staff training grew longer. It began in May with three meetings in the city and practice in a branch swimming pool, and ended with six days at camp in 1960 and seven in 1961.[^10]
 
 ## Did it work?
 
-Somebody thought to check. In the summer of 1960 [[people/hedley-dimock|Hedley G. Dimock]], who trained staff for the Montreal Y, began a study of Kanawana's counsellors. It was paid for with a $1,200 grant from the Zeller Family Foundation.[^10] The YMCA's report for that year said that "the change of attitudes and temperament in selected camp counsellors has been successfully measured." It did not say what the change was, and the next year's report only repeated the sentence.
+Somebody thought to check. In the summer of 1960 [[people/hedley-dimock|Hedley G. Dimock]], who trained staff for the Montreal Y, began a study of Kanawana's counsellors. It was paid for with a $1,200 grant from the Zeller Family Foundation.[^11] The YMCA's report for that year said that "the change of attitudes and temperament in selected camp counsellors has been successfully measured." It did not say what the change was, and the next year's report only repeated the sentence.
 
 ## Still seven
 
-The language of the 1950s faded. The number did not. When the YMCA announced Kanawana's season of 1969, a year after the first girls arrived, it promised "one counsellor for every seven campers."[^11]
+The language of the 1950s faded. The number did not. When the YMCA announced Kanawana's season of 1969, a year after the first girls arrived, it promised "one counsellor for every seven campers."[^12]
 
 ## Related Articles
 
@@ -66,8 +66,9 @@ The language of the 1950s faded. The number did not. When the YMCA announced Kan
 [^4]: YMCA of Montreal, annual report for 1957. <!-- f_5084 src_ymf_sgw_ymca_annual_report_1957 -->
 [^5]: YMCA of Montreal, annual report for 1958. The next two paragraphs are from the same report. <!-- f_5084 src_ymf_sgw_ymca_annual_report_1958 -->
 [^6]: YMCA of Montreal, annual report for 1959, short version. <!-- f_5256 src_ia_sgw_ymca_annual_report_1959_short -->
-[^7]: YMCA of Montreal, annual report for 1959, short version. Kanawana was one of several places where the YMCA tried out new methods in the 1950s. Others were a branch in the northeast of the city and one in Notre-Dame-de-Grâce. <!-- src_ia_sgw_ymca_annual_report_1959_short -->
-[^8]: YMCA of Montreal, annual report for 1961. <!-- f_5088 src_ymf_sgw_ymca_annual_report_1961 -->
-[^9]: YMCA of Montreal, annual reports for 1960 and 1961. <!-- f_5088 src_ymf_sgw_ymca_annual_report_1960 src_ymf_sgw_ymca_annual_report_1961 -->
-[^10]: YMCA of Montreal, annual reports for 1960 and 1961. The reports do not say that Dimock designed Planned Group Development. <!-- f_5087 src_ymf_sgw_ymca_annual_report_1960 src_ymf_sgw_ymca_annual_report_1961 -->
-[^11]: Montreal YMCA news release, 13 May 1969. <!-- f_5100 src_ymf_news_release_1969_05_13_202501 -->
+[^7]: "YMCA Summer Camp Councellors in Training," picture caption, *Westmount Examiner*, 17 July 1959, p. 15. The caption does not say which camp the two were to work at. <!-- f_6358 src_westmount_examiner_1959_07_17 -->
+[^8]: YMCA of Montreal, annual report for 1959, short version. Kanawana was one of several places where the YMCA tried out new methods in the 1950s. Others were a branch in the northeast of the city and one in Notre-Dame-de-Grâce. <!-- src_ia_sgw_ymca_annual_report_1959_short -->
+[^9]: YMCA of Montreal, annual report for 1961. <!-- f_5088 src_ymf_sgw_ymca_annual_report_1961 -->
+[^10]: YMCA of Montreal, annual reports for 1960 and 1961. <!-- f_5088 src_ymf_sgw_ymca_annual_report_1960 src_ymf_sgw_ymca_annual_report_1961 -->
+[^11]: YMCA of Montreal, annual reports for 1960 and 1961. The reports do not say that Dimock designed Planned Group Development. <!-- f_5087 src_ymf_sgw_ymca_annual_report_1960 src_ymf_sgw_ymca_annual_report_1961 -->
+[^12]: Montreal YMCA news release, 13 May 1969. <!-- f_5100 src_ymf_news_release_1969_05_13_202501 -->

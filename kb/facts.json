@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 6319,
+  "fact_count": 6320,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -113807,6 +113807,24 @@
         "Don Cooke"
       ],
       "date_ref": "1949",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6358",
+      "claim": "The Westmount Examiner, 17 July 1959, p. 15, picture caption: \"YMCA SUMMER CAMP COUNCELLORS IN TRAINING: Ron Parker, 17, and Grant Purvis, 17, both of Westmount, use a National Film Board training film to study various methods for handling shyness and other problems with individual campers. Acting as trainer and discussion leader is Bill Vandertogt, water-front director for Kamp Kanawana, and of the physical education department of the Montreal Protestant School Board. Mr. Vandertogt, 42, was a member of the Dutch Olympic Swimming Team in 1936 and has maintained an active interest in swimming events in Canada.\" The caption does not name the camp the two counsellors were bound for. A Ron Parker is on the Rangers 62 and Advance Guard 63 and 64 plaques; whether it is the same person is not established.",
+      "sources": [
+        "src_westmount_examiner_1959_07_17"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Bill Vandertogt",
+        "Ron Parker",
+        "Grant Purvis"
+      ],
+      "date_ref": "1959-07-17",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "ralph_loop"
