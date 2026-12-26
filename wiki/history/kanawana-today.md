@@ -39,7 +39,7 @@ Alumni can still work at camp. Under the camp's Volunteer Recognition Guidelines
 
 For parents, camp begins and ends in a parking lot. In 2025 it was the one at École secondaire Pierre-Laporte in the Town of Mount Royal. The 2026 guide announced a change "due to circumstances beyond our control": the bus would now leave from Westmount High School, at 4350 Sainte-Catherine Street.[^4]
 
-The circumstances were renovations. Late in the spring Pierre-Laporte told the camp that its lot would be closed that summer. The Executive Director, [[people/marie-pierre-lacasse|Marie-Pierre Lacasse]], asked [[people/matt-aronson|Matt Aronson]], a former Program Director and by then a Westmount city councillor, about using the Westmount Library's lot. Aronson thought it far too small for a whole session of campers arriving at once, and suggested calling Chris Manitt, a CIT of 1995 who now chaired the high school's governing board. Manitt got the principal's permission, and Westmount Public Safety helped to keep the streets clear.[^5]
+The circumstances were renovations. Late in the spring Pierre-Laporte told the camp that its lot would be closed that summer. The Executive Director at the time, [[people/marie-pierre-lacasse|Marie-Pierre Lacasse]], asked [[people/matt-aronson|Matt Aronson]], a former Program Director and by then a Westmount city councillor, about using the Westmount Library's lot. Aronson thought it far too small for a whole session of campers arriving at once, and suggested calling Chris Manitt, a CIT of 1995 who now chaired the high school's governing board. Manitt got the principal's permission, and Westmount Public Safety helped to keep the streets clear.[^5]
 
 ## Related Articles
 

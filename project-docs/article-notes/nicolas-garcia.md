@@ -53,3 +53,5 @@ Matt Aronson, who recalls Garcia directing at camp from 2005, confirmed the summ
 ## Review, 2026-12-25
 
 No factual errors found. The 2009 parent guide and the contact pages are not cached; checked against f_1734, f_1752 and f_1753 only.
+
+- 2026-12-26: Garcia now begins as director at camp in about 2008 (Matt Aronson, f_6335), not 2005. OPEN: who directed at camp in 2005, 2006 and 2007? The 2007 report lists François Dauphin as "Directeur YMCA Kanawana" (f_1759).

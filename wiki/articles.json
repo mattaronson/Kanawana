@@ -797,7 +797,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": "1EmzjwZxmQKJhFrNsbFGn1HbdseFBM9E7",
-      "word_count": 1489,
+      "word_count": 1476,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed header (Status casing 'E1 Reviewed' -> 'E1-reviewed', Sources field was free-text descriptions instead of a count), moved the 'Correction, 2026-07-09' paragraph into a new Research Notes > Revision History section, folded the orphaned 'R3 Verification Notes' H3 (no parent heading) into Research Notes. No facts, citations, or open questions dropped; status unchanged. | 2026-07-11: Added wiki-link to Camp Pine Crest (now a standalone article) in prose and Related Articles. | 2026-08-14: NEW Annual Trophy section from operator photographs -- the L&V perpetual trophy (winners shields 1947-2025) documented for the first time; no winners table published as the shields are not reliably legible in the current images. NOTE: this article is E1-reviewed and has received substantive new content; warrants a re-REVIEW pass. | 2026-08-14 (2nd pass): winners roll TRANSCRIBED from the trophy photos -- 74 of 79 seasons legible; 1949/1958/1961 obscured, 1952 team illegible, no 2021 shield found. Surfaced conflict c_021 (trophy 2020 shield vs Owens skipping both 2020-21 vs Day's documented two-season closure vs YMCA's '78th edition'). New lead: 'Kanawana Stampede 1976 Champions' plaque, undocumented anywhere. | 2026-08-14 (3rd pass): c_021 RESOLVED -- the 2020 Games were played remotely, 2021 not held. Corrected the body's standing inference that the skipped season was 'most likely 2020' to the now-documented 2021. | 2026-08-14 (4th pass): winners roll now 78 of 79 contested seasons -- 1949/1952/1958 supplied, 2026 (Lumbermen) added. Only 1961 unknown. Standings L41 V37. | 2026-08-14 (5th pass): added a Balance of the Series analysis (running lead 1947-2026, Lumbermen peak +7 in 1978, Voyageur recovery 1979-95). 1961 kept UNKNOWN -- operator recalls Voyageurs but the reasoning is abductive and cannot confirm the run it would create. | 2026-08-14 (6th pass): CORRECTED the balance section -- running totals had omitted the unknown 1961 rather than treating it as displacing all later totals, making the published 'Voyageurs led only in the first two seasons' claim false under either reading. Now given both ways. Added a levelling analysis: earliest possible tie 2029 (if 1961=V) or 2031 (if 1961=L).",
       "tags": {
         "era": [
@@ -998,7 +998,8 @@
         "f_5545",
         "f_5689",
         "f_5690",
-        "f_2107"
+        "f_2107",
+        "f_6336"
       ],
       "sources_cited": [
         "src_concordia_seaman_award_history_2007",
@@ -1013,6 +1014,7 @@
         "src_ia_ymca_montreal_annual_reports_collection",
         "src_mcmorris_thesis",
         "src_oral_aronson",
+        "src_oral_aronson_checklist_2026_12",
         "src_oral_aronson_rangers_wolf_lineage",
         "src_ymca_website",
         "src_ymcaq_kanawana_programs_2026"
@@ -1030,7 +1032,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": "1vObPDCKcgzCi8HVCEMuBzQCMPd0jk2ua",
-      "word_count": 1353,
+      "word_count": 1396,
       "tags": {
         "era": [
           "1920s",
@@ -1173,7 +1175,8 @@
         "f_5679",
         "f_5685",
         "f_5761",
-        "f_0830"
+        "f_0830",
+        "f_6336"
       ],
       "sources_cited": [
         "src_cache_sgw_ymca_annual_report_1967",
@@ -1184,6 +1187,7 @@
         "src_ia_kanawana_report_1969",
         "src_ia_kanawana_report_1970",
         "src_newspapers_gazette_1974",
+        "src_oral_aronson_checklist_2026_12",
         "src_ymcaq_kanawana_programs_2026",
         "src_ymcaq_kanawana_session_pages_2026",
         "src_ymf_1965_the_chestnut",
@@ -1211,7 +1215,7 @@
         "traditions/section-names"
       ],
       "file_id": "1KW2yhoZ-wr_71sTPbLJ3v81KW4ZEJ_p-",
-      "word_count": 2097,
+      "word_count": 2109,
       "notes": "E1 REVIEW (2026-02-19): Fixed source header (src_ymca_facts→src_kanawana_facts), added Spectrum URL for McMorris thesis, added IA URLs for Facts sheet and Gas Bag. All claims cited, dates consistent, names cross-checked, tone encyclopedic. Advanced R3-verified → E1-reviewed. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, moved the c_001 editorial-resolution narrative into a new Research Notes > Revision History section, folded the orphaned 'R3 Verification Notes' H2 into Research Notes. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -2127,7 +2131,11 @@
         "f_5717",
         "f_5719",
         "f_5753",
-        "f_6046"
+        "f_6046",
+        "f_1735",
+        "f_1759",
+        "f_6333",
+        "f_6335"
       ],
       "sources_cited": [
         "src_brochure_1921",
@@ -2159,9 +2167,12 @@
         "src_ka_news_1980",
         "src_mcmorris_thesis",
         "src_oral_aronson",
+        "src_oral_aronson_checklist_2026_12",
         "src_umedia_ymca_yearbook_series",
         "src_wayback_ymcakanawana_contactpage_2010_2014",
         "src_ymca_kanawana_team_2025",
+        "src_ymcakanawana_com_wayback_2005_2007",
+        "src_ymcaquebec_annualreport_2007",
         "src_ymf_1900_11_30_report_of_the_junior_camp_committee",
         "src_ymf_1928_come_to_kanawana_brochure",
         "src_ymf_1929_come_to_kanawana_brochure",
@@ -2232,7 +2243,7 @@
         "site/les-voyageurs-de-la-verendrye"
       ],
       "file_id": null,
-      "word_count": 2636,
+      "word_count": 2695,
       "notes": "v4.75: Peter Goddard confirmed (Peter Gilling Goddard 1953-2016, obituary condolence). Nelson McEwen tenure extended c.1927-1947. Derek Walsh exhausted. Gap periods updated. | 2026-07-07: applied operator's standing conflict-resolution policy (documented sources take precedence over oral history) to resolve c_004, c_015, c_016, c_017 -- Gary White's Kanawana tenure narrowed to FY2001-2002, Sean Day's start corrected to 2008, Nicolas Garcia's spelling/end-date corrected to March 2014, Rossy Foundation corrected to Tyndale St-Georges. | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- standardized header, moved dated correction narrative from table cells into a new visible Revision History section, corrected open_questions count (was stale at 7, actual count is and remains 14). No facts, citations, or open questions dropped; status unchanged. | 2026-07-11: Added wiki-links to Howie Langille and Ross Bannerman table rows and Related Articles, pointing to their new standalone Workstream C1 articles. | 2026-07-11: Added wiki-links to Bruce Netherwood (Camp Directors table, Pip Award table, Related Articles) pointing to the new standalone article. | 2026-07-11: Added wiki-links to Gary White, David Leduc, Kate Taylor, Marie-Pierre Lacasse table rows and Related Articles, pointing to new standalone institutional-role-director articles. | 2026-07-11: Added wiki-links to Greig Macdiarmid, Francois Dauphin, Nicolas Garcia, Morgan Carter, Arleen Boyer, Justin Caldwell (Two-Tier Era + Staff by Era tables) and Matt/Dan Aronson (Related Articles), per the operator's revised C5 policy.",
       "tags": {
         "era": [
@@ -4165,7 +4176,9 @@
         "f_5615",
         "f_5662",
         "f_5704",
-        "f_1122"
+        "f_1122",
+        "f_6331",
+        "f_6332"
       ],
       "sources_cited": [
         "src_brochure_1921",
@@ -4182,6 +4195,8 @@
         "src_ia_kanawana_report_1970",
         "src_ia_kanawana_report_1977",
         "src_ia_kanawana_report_1978",
+        "src_journal_acces_fire_2023",
+        "src_oral_aronson_checklist_2026_12",
         "src_vss_plan_urbanisme_2024",
         "src_ymcaq_kanawana_lodging_rental_2026",
         "src_ymf_1936_kamp_kanawana_broadcast_station_cfcf",
@@ -4208,7 +4223,7 @@
         "traditions/winter-programming"
       ],
       "file_id": null,
-      "word_count": 1712,
+      "word_count": 1754,
       "notes": "E1 REVIEW (2026-02-19): Added ^4 citation for 1921 brochure (railway route). Fixed 'gorgeous views' promotional language. Standardized 'Harold C. Cross'. Added camp-otoreke cross-link. Removed KB fact IDs from Sources section. All claims cited, tone neutral. 2026-06-20: Added Indigenous territory context (f_1315) and Mille-Isles regional history (f_1314). 2026-06-21: Added 1976 Lovell's directory listing (f_1331) and 2023 superintendent's house fire (f_1333). | 2026-07-11: Workstream A Wave 1 prose-sediment REVIEW pass -- fixed a malformed header (the 'Sources:' field was listing raw source IDs instead of a count), moved the embedded 'Correction (2026-07-10)' paragraph about the Weredale lease into a new Research Notes > Revision History section (this article previously had no Research Notes section at all). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -5715,7 +5730,8 @@
         "f_6280",
         "f_6302",
         "f_2124",
-        "f_6320"
+        "f_6320",
+        "f_6329"
       ],
       "sources_cited": [
         "src_brochure_1922",
@@ -5730,6 +5746,7 @@
         "src_kk_prep_guide_2025",
         "src_mcmorris_thesis",
         "src_oral_aronson",
+        "src_oral_aronson_checklist_2026_12",
         "src_ymf_kanawana_orienteering_map_1974",
         "src_ymf_sgw_ymca_annual_report_1926",
         "src_ymf_the_green_triangle_1935_06_30",
@@ -5756,7 +5773,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1725,
+      "word_count": 1773,
       "notes": "Stub created 2026-02-27. Comprehensive inventory of named places, buildings, structures (current and historical). Includes Grand Portage and Longhouse from oral tradition (no written documentation found). Superintendent's house fire May 2023. Infirmary (5 beds), 30ft climbing wall, workshop pavilion added from web research. 13 open questions.",
       "tags": {
         "era": [
@@ -9329,7 +9346,9 @@
         "f_5101",
         "f_5104",
         "f_5117",
-        "f_5550"
+        "f_5550",
+        "f_6331",
+        "f_6332"
       ],
       "sources_cited": [
         "src_buxton_guernsey_montreal_inside_out_1976",
@@ -9341,10 +9360,12 @@
         "src_ia_ymca_annual_1971_72",
         "src_ia_ymca_annual_1972_73",
         "src_ia_ymca_annual_1996",
+        "src_journal_acces_fire_2023",
         "src_kanawana_facts",
         "src_linkedin_leduc",
         "src_mediaterre_kanawana_2009",
         "src_oral_aronson",
+        "src_oral_aronson_checklist_2026_12",
         "src_veillette_pistes_ski_fond_quebec_1977",
         "src_ymca_bulletin_1970_02_13",
         "src_ymca_kanawana_groups_rentals",
@@ -9377,7 +9398,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 2092,
+      "word_count": 2132,
       "tags": {
         "era": [
           "1970s",
@@ -9753,7 +9774,8 @@
         "f_5937",
         "f_6265",
         "f_6305",
-        "f_0663"
+        "f_0663",
+        "f_6333"
       ],
       "sources_cited": [
         "src_brochure_1922",
@@ -9787,6 +9809,7 @@
         "src_mcmorris_thesis",
         "src_newspapers_gazette_1918",
         "src_oral_aronson",
+        "src_oral_aronson_checklist_2026_12",
         "src_photo_knights_charter_challenges",
         "src_photo_pip_award_plaque_2026",
         "src_po_dept_annual_report_1911",
@@ -9871,7 +9894,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 2189,
+      "word_count": 2217,
       "notes": "2026-07-11: Workstream B hub page. Synthesizes existing wiki articles into a decade-by-decade navigation hub per the approved wiki-expansion plan; adds no new facts or sources of its own (kb_facts_used/sources_cited intentionally empty -- every claim is already cited in the linked articles). Status left at 'draft' rather than following the normal RESEARCH+RALPH draft bar, since this is explicitly a hub/navigation page, not a primary-content article. | 2026-07-11: Linked all four new Workstream C4 era articles into the Decades-at-a-Glance table and decade prose sections, replacing \"no dedicated article yet\" placeholders. This delivers the hub-splitting stretch goal flagged in Open Question 2 (now resolved and removed). | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -10266,7 +10289,6 @@
         "src_cache_sgw_ymca_annual_report_1996",
         "src_canadian_encyclopedia_cleghorn",
         "src_flickr_kanawana_plaque_album",
-        "src_oral_aronson",
         "src_photo_pip_award_plaque_2026",
         "src_wikipedia_john_cleghorn",
         "src_ymca_quebec_pip_skinner",
@@ -10282,7 +10304,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 687,
+      "word_count": 663,
       "notes": "2026-07-11: Workstream C1 spawn, split from notable-alumni.md. Combines oral history (src_oral_aronson) with documented sources (Wikipedia, Canadian Encyclopedia); no conflict exists between them so no resolution needed. Corrected dangling source_id reference (src_cleghorn_wikipedia -> src_wikipedia_john_cleghorn) in kb/facts.json while preparing this article.",
       "tags": {
         "era": [
@@ -10891,12 +10913,15 @@
         "f_1738",
         "f_1743",
         "f_1805",
-        "f_5611"
+        "f_5611",
+        "f_6333",
+        "f_6334"
       ],
       "sources_cited": [
         "src_latribune_lacasse_2018",
         "src_nouvelles_laurentides_2024",
         "src_oral_aronson",
+        "src_oral_aronson_checklist_2026_12",
         "src_ymcaq_kanawana_our_team_2026",
         "src_ymcaquebec_kanawana_adventure_2024"
       ],
@@ -10911,7 +10936,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 462,
+      "word_count": 508,
       "notes": "2026-07-11: Workstream C (institutional-role director) spawn, split from directors-index.md Two-Tier Era Executive Directors table. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -11732,7 +11757,7 @@
         "site/les-voyageurs-de-la-verendrye"
       ],
       "file_id": null,
-      "word_count": 1546,
+      "word_count": 1561,
       "notes": "2026-07-11: Workstream C4 spawn (3 of 4). Connective-narrative synthesis, no new research conducted. | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit. | 2026-08-14 p_225 research: deep web research resolved three long-standing questions against PRIMARY sources (YMCA of Montreal news release 1970 + annual reports 1977-79 on Internet Archive; Camp Pascobac's own history page; broadcasting-history.ca).",
       "tags": {
         "era": [
@@ -11829,7 +11854,10 @@
         "f_0588",
         "f_0923",
         "f_1472",
-        "f_1510"
+        "f_1510",
+        "f_1753",
+        "f_6333",
+        "f_6335"
       ],
       "sources_cited": [
         "src_canadian_summer_job_directory_2006_2008",
@@ -11841,8 +11869,10 @@
         "src_mediaterre_kanawana_2009",
         "src_mtl_families_gender",
         "src_oral_aronson",
+        "src_oral_aronson_checklist_2026_12",
         "src_oral_aronson_lv_2020_remote",
         "src_telus_kanawana",
+        "src_wayback_ymcakanawana_contactpage_2010_2014",
         "src_wayback_ymcamontreal_annualreport_2001_2002",
         "src_ymcaquebec_annualreport_2007",
         "src_ymcaquebec_annualreport_2008",
@@ -11883,7 +11913,7 @@
         "traditions/lv-games"
       ],
       "file_id": null,
-      "word_count": 1602,
+      "word_count": 1645,
       "notes": "2026-07-11: Workstream C4 spawn (4 of 4, final). Connective-narrative synthesis, no new research conducted. Ties together this session's institutional-role-director spawns into continuous narrative history. This completes Workstream C4 and the full operator-approved plan. | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -12173,7 +12203,6 @@
         "f_1734"
       ],
       "sources_cited": [
-        "src_oral_aronson",
         "src_ymcakanawana_com_wayback_2005_2007",
         "src_ymcaquebec_annualreport_2007",
         "src_ymcaquebec_annualreport_2008"
@@ -12187,7 +12216,7 @@
         "people/sean-day"
       ],
       "file_id": null,
-      "word_count": 278,
+      "word_count": 255,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy. Genuinely thin -- single-year annual-report title only. No new research conducted.",
       "tags": {
         "era": [
@@ -12234,10 +12263,13 @@
       "kb_facts_used": [
         "f_1734",
         "f_1752",
-        "f_1753"
+        "f_1753",
+        "f_1735",
+        "f_6335"
       ],
       "sources_cited": [
         "src_oral_aronson",
+        "src_oral_aronson_checklist_2026_12",
         "src_wayback_ymcakanawana_contactpage_2010_2014",
         "src_wayback_ymcakanawana_parentguide_2009"
       ],
@@ -12252,7 +12284,7 @@
         "people/sean-day"
       ],
       "file_id": null,
-      "word_count": 304,
+      "word_count": 288,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -12306,11 +12338,13 @@
         "f_1765",
         "f_5581",
         "f_5763",
-        "f_5768"
+        "f_5768",
+        "f_6330"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
         "src_oral_aronson",
+        "src_oral_aronson_checklist_2026_12",
         "src_wayback_ymcamontreal_annualreport_2002_2003",
         "src_ymcaquebec_annualreport_2011",
         "src_ymf_sgw_ymca_community_report_2014",
@@ -12324,10 +12358,11 @@
         "people/directors-index",
         "people/gary-white",
         "people/joanna-hoad",
-        "people/local-advisory-committee"
+        "people/local-advisory-committee",
+        "site/named-places-and-camp-vocabulary"
       ],
       "file_id": null,
-      "word_count": 493,
+      "word_count": 557,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -12378,10 +12413,12 @@
         "f_1731",
         "f_1751",
         "f_1758",
-        "f_1827"
+        "f_1827",
+        "f_6333"
       ],
       "sources_cited": [
         "src_oral_aronson",
+        "src_oral_aronson_checklist_2026_12",
         "src_wayback_ymcamontreal_annualreport_2003_2004"
       ],
       "open_questions": 2,
@@ -12395,7 +12432,7 @@
         "people/local-advisory-committee"
       ],
       "file_id": null,
-      "word_count": 264,
+      "word_count": 276,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -12446,12 +12483,14 @@
         "f_1741",
         "f_1742",
         "f_1744",
-        "f_1805"
+        "f_1805",
+        "f_6333"
       ],
       "sources_cited": [
         "src_fb_kanawana_tripper_caldwell_2018",
         "src_kk_prep_guide_2025",
         "src_oral_aronson",
+        "src_oral_aronson_checklist_2026_12",
         "src_ymca_kanawana_team_2025"
       ],
       "open_questions": 1,
@@ -12464,7 +12503,7 @@
         "traditions/canoe-trips"
       ],
       "file_id": null,
-      "word_count": 401,
+      "word_count": 425,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
@@ -13565,7 +13604,8 @@
         "f_2385",
         "f_2388",
         "f_2454",
-        "f_5598"
+        "f_5598",
+        "f_6330"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
@@ -13574,6 +13614,7 @@
         "src_ia_kanawana_report_1987",
         "src_kk_prep_guide_2025",
         "src_mcmorris_thesis",
+        "src_oral_aronson_checklist_2026_12",
         "src_oral_aronson_rangers_wolf_lineage",
         "src_oral_aronson_sanctum_suez_raku",
         "src_oral_aronson_wolf_rank",
@@ -13585,6 +13626,7 @@
       ],
       "open_questions": 1,
       "cross_links": [
+        "people/morgan-carter",
         "site/kanawana-buildings",
         "site/lake-wilson",
         "site/places-and-locations",
@@ -13598,7 +13640,7 @@
         "traditions/swimming-at-kanawana"
       ],
       "file_id": null,
-      "word_count": 1318
+      "word_count": 1363
     },
     {
       "article_id": "plaque-culture",
@@ -15753,7 +15795,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 796,
+      "word_count": 799,
       "tags": [
         "history"
       ],
@@ -16627,7 +16669,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 2359,
+      "word_count": 2346,
       "tags": [
         "history"
       ],
@@ -16745,7 +16787,9 @@
         "f_5824",
         "f_6280",
         "f_5615",
-        "f_6319"
+        "f_6319",
+        "f_6331",
+        "f_6332"
       ],
       "sources_cited": [
         "src_brochure_1922",
@@ -16769,6 +16813,7 @@
         "src_mcconnell_foundation_ymca",
         "src_mcmorris_thesis",
         "src_oral_aronson",
+        "src_oral_aronson_checklist_2026_12",
         "src_oral_aronson_sanctum_suez_raku",
         "src_photo_trudeau_letter_1978",
         "src_ymca_website",
@@ -16800,7 +16845,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 2195,
+      "word_count": 2235,
       "tags": [
         "site"
       ],
@@ -18036,7 +18081,8 @@
       "kb_facts_used": [
         "f_1996",
         "f_2000",
-        "f_2001"
+        "f_2001",
+        "f_6337"
       ],
       "sources_cited": [
         "src_ia_kanawana_annual_report_1966",
@@ -18044,8 +18090,8 @@
         "src_ia_kanawana_report_1977",
         "src_ia_kanawana_report_1978",
         "src_ia_the_lookout_1993",
+        "src_oral_aronson_checklist_2026_12",
         "src_oral_aronson_lv_2020_remote",
-        "src_oral_aronson_lv_balance_recollection",
         "src_oral_aronson_lv_trophy_gaps_2026",
         "src_photo_lv_annual_trophy"
       ],
@@ -18057,7 +18103,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 1232,
+      "word_count": 1119,
       "tags": [
         "traditions"
       ],
@@ -18280,11 +18326,13 @@
         "f_5854",
         "f_5855",
         "f_5856",
-        "f_1578"
+        "f_1578",
+        "f_6338"
       ],
       "sources_cited": [
         "src_ia_kanawana_report_1978",
         "src_kanawana_physical_archive_scans_2026",
+        "src_oral_aronson_checklist_2026_12",
         "src_oral_aronson_merch_design_2026",
         "src_photo_kanawana_mug_2019",
         "src_photo_staff_shirts_2022_2023"
@@ -18301,7 +18349,7 @@
         "traditions/motto-and-spelling"
       ],
       "file_id": null,
-      "word_count": 972,
+      "word_count": 977,
       "tags": [
         "documents"
       ],

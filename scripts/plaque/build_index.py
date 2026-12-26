@@ -33,7 +33,7 @@ ROLE_KEYS = {
  'masters':'Master','capitaine':'Capitaine','counsellor':'Counsellor',
  'counsellors':'Counsellor','cit':'CIT','cits':'CIT','lit':'LIT','lits':'LIT',
  'jc':'JC','jcs':'JC','jcgs':'JC','tripper':'Tripper','trippers':'Tripper',
- 'wolf':'Wolf programme','therapist':'Therapist(joke)','guest':'Guest','crew':'Maintenance',
+ 'wolf':'WOLF programme','therapist':'Therapist(joke)','guest':'Guest','crew':'Maintenance',
  'staff':'Staff','swimmers':'Swimmer','recipients':'Award recipient',
  'namers':'Cabin namer','signatories':'Signatory','signed':'Signatory',
  'participants':'Participant','members':'Member','campers':'Camper',

@@ -1,6 +1,6 @@
 # The Modern Era (1995-Present)
 
-*Status: draft | Sources: 24*
+*Status: draft | Sources: 25*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -23,7 +23,7 @@ Three parts of the story have articles of their own: [[history/camperships|how t
 ![Staff plaque, 2002](../../assets/images/plaques/staff-2002.jpg)
 *The staff of 2002. Copyright All rights reserved by Kanawana.*
 
-Then came the long stretch under [[people/sean-day|Sean Day]], who was Executive Director from about 2005 until the spring of 2023. [[people/nicolas-garcia|Nicolas Garcia]] and then [[people/kate-taylor|Kate Taylor]] ran the camp for most of that time.[^4] The full list, year by year, is in [[people/directors-index|Directors and Staff of Camp Kanawana]].
+Then came the long stretch under [[people/sean-day|Sean Day]], who was Executive Director from about 2005 until the spring of 2023. From about 2008 [[people/nicolas-garcia|Nicolas Garcia]] and then [[people/kate-taylor|Kate Taylor]] ran the camp itself.[^4] The full list, year by year, is in [[people/directors-index|Directors and Staff of Camp Kanawana]].
 
 ## The green shift
 
@@ -74,11 +74,11 @@ Girls had first come to Kanawana in 1968, and the camp had been divided into boy
 
 ## Changing hands
 
-In the spring of 2023 [[people/marie-pierre-lacasse|Marie-Pierre Lacasse]] took over from Day. Lacasse had run the camp's expeditions from 2007 to 2010 and came back after thirteen years away. Kevin Slezak, the Assistant Director, ran the camp for the fourth session of that summer and for all of the next. [[people/justin-caldwell|Justin Caldwell]] has been the on-site Director since 2025.[^21]
+In the spring of 2023 [[people/marie-pierre-lacasse|Marie-Pierre Lacasse]] took over from Day. Lacasse had run the camp's expeditions from 2007 to 2010 and came back after thirteen years away. Kevin Slezak, the Assistant Director, ran the camp for the fourth session of that summer and for all of the next. [[people/justin-caldwell|Justin Caldwell]] became the on-site Director in 2025.[^21] In September 2026 Lacasse left the Y, and the system of two directors, which had lasted since 1995, came to an end. Caldwell stayed on as the only director.[^22]
 
-In 2024, the camp's 130th anniversary, it tried something it had never done and let campers go home at night. "Aventure à Kanawana," an English-immersion program for ages 5 to 12, was its first day camp.[^22]
+In 2024, the camp's 130th anniversary, it tried something it had never done and let campers go home at night. "Aventure à Kanawana," an English-immersion program for ages 5 to 12, was its first day camp.[^23]
 
-The YMCA itself had a hard 2025. It lost a major source of income early in the year, closed its International Language School, ended the city day camps it had run for forty years, and finished $9.4 million short.[^23] Kanawana carried on, and that year gifts paid for a natural playground, an outdoor library and a fishing area.[^24]
+The YMCA itself had a hard 2025. It lost a major source of income early in the year, closed its International Language School, ended the city day camps it had run for forty years, and finished $9.4 million short.[^24] Kanawana carried on, and that year gifts paid for a natural playground, an outdoor library and a fishing area.[^25]
 
 ## Related Articles
 
@@ -96,7 +96,7 @@ The YMCA itself had a hard 2025. It lost a major source of income early in the y
 [^1]: Oral history, Matt Aronson. The dates given here for Boyer, Carter and Leduc come from the same source. <!-- src_oral_aronson -->
 [^2]: YMCA of Montreal, annual report, 1995. <!-- f_5717 src_ymf_sgw_ymca_annual_report_1995 -->
 [^3]: YMCA of Montreal, annual reports, 2000-01 and 2001-02. The reports do not always say which of the two jobs a "Director" held. <!-- f_5719 src_ymf_sgw_ymca_annual_report_2000_2001 src_wayback_ymcamontreal_annualreport_2001_2002 -->
-[^4]: Garcia ran the summers to 2014 and Taylor followed. Kristen Whitelaw is recorded on the contact page in Garcia's place by April 2015. Oral history, Matt Aronson; camp "Contact Us" pages, 2010-2014. <!-- src_oral_aronson -->
+[^4]: Garcia ran the summers from about 2008 to 2014 and Taylor followed. Kristen Whitelaw is recorded on the contact page in Garcia's place by April 2015. Oral history, Matt Aronson; camp "Contact Us" pages, 2010-2014. <!-- f_1753 f_6335 src_wayback_ymcakanawana_contactpage_2010_2014 src_oral_aronson src_oral_aronson_checklist_2026_12 -->
 [^5]: Les YMCA du Québec, annual report, 2007. <!-- src_ymcaquebec_annualreport_2007 -->
 [^6]: Clivus Multrum, project documentation; Médiaterre, "Le camp Y Kanawana poursuit sa revitalisation et son virage vert," 3 March 2009; oral history, Matt Aronson, for the Grand Portage. <!-- src_clivus_multrum_projects src_mediaterre_kanawana_2009 -->
 [^7]: Les YMCA du Québec, annual report, 2008. <!-- src_ymcaquebec_annualreport_2008 -->
@@ -114,6 +114,7 @@ The YMCA itself had a hard 2025. It lost a major source of income early in the y
 [^19]: YMCAs of Québec, impact report, 2025. The French edition says "862 jeunes," young people, and neither says whether the figure includes the day camp. <!-- f_6156 src_ymf_ymca_impact_report_2025 -->
 [^20]: Montreal Families, "Kanawana breaks down gender barriers with third sleeping option," 2022; the ages are from oral history, Matt Aronson. <!-- f_0588 src_mtl_families_gender src_oral_aronson -->
 [^21]: Oral history, Matt Aronson. <!-- src_oral_aronson -->
-[^22]: YMCAs of Québec, impact report, 2024. <!-- src_ymf_ymca_impact_report_2024 -->
-[^23]: YMCAs of Québec, impact report, 2025. The exact shortfall was $9,355,680, before amortization, interest and financing costs. <!-- f_6161 f_6162 f_6163 f_6164 src_ymf_ymca_impact_report_2025 -->
-[^24]: YMCAs of Québec, impact report, 2025. <!-- f_6158 -->
+[^22]: Matt Aronson, December 2026. <!-- f_6333 src_oral_aronson_checklist_2026_12 -->
+[^23]: YMCAs of Québec, impact report, 2024. <!-- src_ymf_ymca_impact_report_2024 -->
+[^24]: YMCAs of Québec, impact report, 2025. The exact shortfall was $9,355,680, before amortization, interest and financing costs. <!-- f_6161 f_6162 f_6163 f_6164 src_ymf_ymca_impact_report_2025 -->
+[^25]: YMCAs of Québec, impact report, 2025. <!-- f_6158 -->

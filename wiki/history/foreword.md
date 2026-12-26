@@ -123,7 +123,7 @@ Written with a tip of the hat to Stuart McLean. The scenes and people in the cam
 [^15]: See [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]] Some early seasons between 1894 and 2019 are known only from slight evidence, but no record of a missed one has been found. <!-- f_4751 -->
 [^16]: *The Green Triangle*, July 1935. <!-- f_5509 src_ymf_the_green_triangle_1935_07_13 -->
 [^17]: *The Green Triangle*, 6 August 1938. <!-- f_5524 src_ymf_the_green_triangle_1938_08_06 -->
-[^18]: Kanawana Annual Trophy for the Lumbermen Voyageur Games. The Games of 2020 were played at a distance, and those of 2021 were not held. The count to 2026 is Lumbermen 41, Voyageurs 38. It gives 1961 to the Voyageurs, though that shield has not been read. See [[traditions/lv-games-trophy|the trophy]]. <!-- f_1996 src_photo_lv_annual_trophy -->
+[^18]: Kanawana Annual Trophy for the Lumbermen Voyageur Games. The Games of 2020 were played at a distance, and those of 2021 were not held. The count to 2026 is Lumbermen 41, Voyageurs 38. See [[traditions/lv-games-trophy|the trophy]]. <!-- f_1996 src_photo_lv_annual_trophy -->
 [^19]: Oral history, Matt Aronson. The title was retired in the early 2020s. See [[site/council-ring|The Council Ring]]. <!-- f_1728 src_oral_aronson -->
 [^20]: Kamp Kanawana brochure, 1922. <!-- f_0300 src_brochure_1922 -->
 [^21]: *Camp Kanawana Preparation Guide, Summer 2026*. <!-- src_kk_prep_guide_2026 -->

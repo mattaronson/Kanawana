@@ -1,6 +1,6 @@
 # Winter at Kanawana
 
-*Status: draft | Sources: 26*
+*Status: draft | Sources: 27*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -83,7 +83,7 @@ The boys of 1946 and the campers of White Kanawana might have had something to s
 
 The great rebuilding that began in 2006 gave Kanawana the all-season purpose that Anderson had asked for, or most of it. The new cabins and the outdoor classroom were made for spring, summer and fall. In 2009 the camp said that it could now welcome four times as many young people as before.[^24] [[history/green-camp|Quebec's First Green Camp]] has the story, and [[traditions/groups-at-kanawana|Visiting Groups at Kanawana]] tells who came.
 
-Winter is still for small parties. The Farmhouse and the Blockhouse, near the gate, are the buildings that can be heated and lived in through the cold months.[^25] In the winter of 2026 the camp offered groups a day in the snow from early January to early March. They could go out on snowshoes, with a snack over a campfire, and then come in for a dinner of raclette and fondue.[^26]
+Winter is still for small parties. For years the Farmhouse and the Blockhouse, near the gate, were the buildings that could be heated and lived in through the cold months.[^25] The Farmhouse burned down in May 2023, and by 2026 the Blockhouse had been condemned.[^26] In the winter of 2026 the camp offered groups a day in the snow from early January to early March. They could go out on snowshoes, with a snack over a campfire, and then come in for a dinner of raclette and fondue.[^27]
 
 More than half a century after the West Island families, it is still partly about the food.
 
@@ -127,4 +127,5 @@ More than half a century after the West Island families, it is still partly abou
 [^23]: YMCA of Montreal, annual report, 2001-2002. <!-- src_ymf_sgw_ymca_annual_report_2001_2002 -->
 [^24]: Médiaterre, "Camp Y Kanawana poursuit sa revitalisation," March 2009. <!-- f_1510 src_mediaterre_kanawana_2009 -->
 [^25]: Camp Kanawana facilities information; oral history, Matt Aronson. <!-- f_0029 f_0451 src_oral_aronson -->
-[^26]: YMCAs of Quebec, Camp YMCA Kanawana, groups and rentals, 2026. <!-- f_1111 src_ymca_kanawana_groups_rentals -->
+[^26]: *Journal Accès*, 16 May 2023, which calls the Farmhouse the superintendent's house; Matt Aronson, December 2026. <!-- f_6331 f_6332 src_journal_acces_fire_2023 src_oral_aronson_checklist_2026_12 -->
+[^27]: YMCAs of Quebec, Camp YMCA Kanawana, groups and rentals, 2026. <!-- f_1111 src_ymca_kanawana_groups_rentals -->

@@ -881,3 +881,5 @@ Every row was checked against its source and the linked article. No factual erro
 - Notes added or completed for the Chief of 1940 (The Green Triangle, 29 July 1940) and for John Roy.
 - f_5519 quotes a "Chief Kolah" in the same 1940 issue. It may be a camp name for Langille, but nothing checked says so.
 - The rows from 2001 on rest partly on Matt Aronson's recollection, as the notes say. The Year Books for 1957-1968 are not cached.
+
+- 2026-12-26: 2005 to 2007 at camp is "Not certain" again (f_6335). OPEN: who directed at camp in those three summers? The two-director system ended in September 2026 (f_6333).

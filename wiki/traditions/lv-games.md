@@ -84,7 +84,7 @@ The Games last three days now instead of a week.[^16] The axe and the paddle are
 
 ## Sources
 
-[^1]: Kanawana Annual Trophy for Lumbermen Voyageur Games. The count gives the Voyageurs 1961, though that shield has not been read. <!-- src_photo_lv_annual_trophy src_oral_aronson_lv_trophy_gaps_2026 -->
+[^1]: Kanawana Annual Trophy for Lumbermen Voyageur Games. <!-- src_photo_lv_annual_trophy src_oral_aronson_lv_trophy_gaps_2026 -->
 [^2]: YMCA of Greater Toronto, "Celebrating Tradition with the Pine Crest Games." YMCA Quebec's own history says that Pine Crest inspired the Games at Kanawana. <!-- src_ymcagta_pinecrest_games -->
 [^3]: W. E. (Ted) Yard, "Memorable Experiences Leading Towards Spiritual Growth," reprinted in *Canadian Camping*, Spring 1983. Yard directed Pine Crest in the 1950s and early 1960s. Nothing shows that Kanawana ever held this ceremony. <!-- src_ia_canadian_camping_collection -->
 [^4]: *Kanawana... A Place to Grow*, YMCA of Montreal, 1988, "Programme Highlights." <!-- src_ia_kanawana_place_to_grow_1988 -->

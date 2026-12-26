@@ -5,7 +5,7 @@
 
 ## Overview
 
-Kanawana's shirts have almost always been drawn by somebody who worked there.[^1] Many of the original drawings have been kept. There are bilingual jokes, beavers, masks and campfires, and notes to the printer in the margins.
+Since the 1970s, Kanawana's shirts have almost always been drawn by somebody who worked there.[^1] Many of the original drawings have been kept. There are bilingual jokes, beavers, masks and campfires, and notes to the printer in the margins.
 
 ## A Kamp far, far away
 
@@ -64,7 +64,7 @@ Both say PERSONNEL and then STAFF on the back, the French above the English and 
 
 ## Sources
 
-[^1]: Recollection of Matt Aronson, former camper, counsellor and programme director, 2026. There have been a few exceptions. <!-- f_5848 src_oral_aronson_merch_design_2026 -->
+[^1]: Recollection of Matt Aronson, former camper, counsellor and programme director, 2026. There have been a few exceptions. <!-- f_5848 f_6338 src_oral_aronson_checklist_2026_12 src_oral_aronson_merch_design_2026 -->
 [^2]: Kamp Kanawana, director's report, 1978. <!-- src_ia_kanawana_report_1978 -->
 [^3]: Two drawings, about the 1980s, Camp Kanawana archives. <!-- f_1580 src_kanawana_physical_archive_scans_2026 -->
 [^4]: Staff t-shirt art, 1988 and 1991, Camp Kanawana archives. <!-- f_1580 src_kanawana_physical_archive_scans_2026 -->
