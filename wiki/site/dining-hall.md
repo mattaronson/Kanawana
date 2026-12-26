@@ -1,7 +1,7 @@
 # The Dining Hall
 
-*Status: draft | Sources: 17*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 18*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -54,14 +54,19 @@ There was a price for keeping the wind out:
 
 > "We have to spend some time brightening up the dining hall. It's quite dark on even the sunniest days."
 
+In the summer of 2026 there was light again. A photograph taken that July shows windows and screens down both sides, clear plastic curtains tied back between the log posts, and the trees green behind them. The benches were red and dark green, and one said "DO NOT PAINT." Red wagon wheels hung from the roof with light bulbs around their rims. Everywhere else overhead there were plaques.[^16]
+
+![The empty dining hall with rows of tables, red and green benches, and plaques covering the rafters](../../assets/images/site/dining-hall-interior-2026-07-10.jpg)
+*The dining hall on 10 July 2026, between meals. Photograph by Matt Aronson.*
+
 ## Julien's hall
 
-[[people/julien-tasse|Julien Tassé]] kept Kanawana standing for more than thirty years. After he died, in the early 1990s, the camp named the dining hall for him.[^16] The name was a good thought, and it did not take. People went on saying "the dining hall," as they had since 1920.
+[[people/julien-tasse|Julien Tassé]] kept Kanawana standing for more than thirty years. After he died, in the early 1990s, the camp named the dining hall for him.[^17] The name was a good thought, and it did not take. People went on saying "the dining hall," as they had since 1920.
 
 ![The kitchen in 1974](../../assets/images/historical/p0145-02-4615-kitchen-1974.jpg)
 *The kitchen in 1974, with the bowls set out. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4615, CC BY-NC-ND 4.0.*
 
-He is there anyway. The [[traditions/plaque-culture|plaques]] that campers and staff have painted over the years hang on the walls that finally went up, 151 of them at the last count, and his name is on several.[^17]
+He is there anyway. The [[traditions/plaque-culture|plaques]] that campers and staff have painted over the years hang on the walls that finally went up, 151 of them at the last count, and his name is on several.[^18]
 
 ## Related Articles
 
@@ -89,5 +94,6 @@ He is there anyway. The [[traditions/plaque-culture|plaques]] that campers and s
 [^13]: *Canadian Camping* Vol. 5 No. 3, June 1953. No source uses both the initials and the first name, so the match is likely but not proven. <!-- f_5625 src_ia_canadian_camping_1953_06 -->
 [^14]: *Kamp Kanawana Director's Report*, 1977. <!-- src_ia_kanawana_report_1977 -->
 [^15]: Kamp Kanawana director's report, 1979, also for the quotation that follows. <!-- f_5650 src_ia_kanawana_report_1979 -->
-[^16]: Oral history, Matt Aronson, 28 August 2026. He puts Tassé's death between about 1992 and 1995. <!-- f_2357 f_2358 src_oral_aronson_julien_tasse_caretaker -->
-[^17]: Kanawana plaque album, Flickr. <!-- src_flickr_kanawana_plaque_album -->
+[^16]: Photograph by Matt Aronson, 10 July 2026. <!-- f_6366 src_photo_dining_hall_2026_07_10 -->
+[^17]: Oral history, Matt Aronson, 28 August 2026. He puts Tassé's death between about 1992 and 1995. <!-- f_2357 f_2358 src_oral_aronson_julien_tasse_caretaker -->
+[^18]: Kanawana plaque album, Flickr. <!-- src_flickr_kanawana_plaque_album -->

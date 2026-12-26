@@ -13838,6 +13838,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -13862,7 +13868,8 @@
         "f_5717",
         "f_5798",
         "f_5805",
-        "f_5897"
+        "f_5897",
+        "f_6366"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
@@ -13870,6 +13877,7 @@
         "src_ia_kanawana_report_1978",
         "src_ia_kanawana_report_1987",
         "src_oral_aronson_sanctum_suez_raku",
+        "src_photo_dining_hall_2026_07_10",
         "src_ymf_sgw_ymca_annual_report_1995"
       ],
       "open_questions": 3,
@@ -13887,7 +13895,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1540
+      "word_count": 1618
     },
     {
       "article_id": "julien-tasse",
@@ -17085,6 +17093,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -17100,7 +17114,8 @@
         "f_5625",
         "f_5634",
         "f_5640",
-        "f_5650"
+        "f_5650",
+        "f_6366"
       ],
       "sources_cited": [
         "src_cca_ross_macdonald_kanawana",
@@ -17115,6 +17130,7 @@
         "src_mcmorris_thesis",
         "src_oral_aronson",
         "src_oral_aronson_julien_tasse_caretaker",
+        "src_photo_dining_hall_2026_07_10",
         "src_ymca_website",
         "src_ymf_1936_kamp_kanawana_broadcast_station_cfcf",
         "src_ymf_sgw_ymca_annual_report_1913",
@@ -17135,7 +17151,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 1113,
+      "word_count": 1223,
       "tags": [
         "site"
       ],

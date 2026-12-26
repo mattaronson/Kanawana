@@ -30625,6 +30625,24 @@
       "notes": "Google News Archive page image; masthead, page number and article read on the image, 2026-12-26.",
       "read_state": "extracted",
       "read_state_basis": "read 2026-12-26: article read on the page image"
+    },
+    {
+      "source_id": "src_photo_dining_hall_2026_07_10",
+      "type": "web",
+      "title": "Photograph: inside the Kanawana dining hall, 10 July 2026",
+      "date": "2026-07-10",
+      "date_precision": "exact",
+      "origin": "user_provided",
+      "origin_url": null,
+      "cache_path": null,
+      "char_count": 0,
+      "ingested_at": "2026-12-26T21:00:00Z",
+      "extracted": true,
+      "extraction_version": "12.21",
+      "reliability": "primary",
+      "notes": "Taken and supplied by Matt Aronson, who gave the date and approved its use on 2026-12-26. The hall is empty of people. Filed at assets/images/site/dining-hall-interior-2026-07-10.jpg.",
+      "read_state": "extracted",
+      "read_state_basis": "derived:cited-by-fact"
     }
   ],
   "source_count": 1671

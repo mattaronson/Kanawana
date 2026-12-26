@@ -6160,6 +6160,28 @@
       "status": "acquired",
       "priority": null,
       "acquisition_batch": "gazette-2026-12-26"
+    },
+    {
+      "id": "img_dining_hall_2026",
+      "title": "Inside the dining hall, 10 July 2026",
+      "date": "2026-07-10",
+      "date_precision": "exact",
+      "source": "Matt Aronson",
+      "source_ref": "Supplied by the photographer",
+      "source_url": null,
+      "rights": "Photograph by Matt Aronson, used with permission.",
+      "linked_facts": [
+        "f_6366"
+      ],
+      "suggested_articles": [
+        "dining-hall",
+        "plaque-culture"
+      ],
+      "target_filename": "dining-hall-interior-2026-07-10.jpg",
+      "filename": "dining-hall-interior-2026-07-10.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "operator-2026-12-26"
     }
   ],
   "moving_images": [
