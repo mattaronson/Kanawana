@@ -1,8 +1,8 @@
 {
-  "version": "12.18",
-  "kb_version": "12.18",
+  "version": "12.19",
+  "kb_version": "12.19",
   "migrated_from": "3.3",
-  "fact_count": 6280,
+  "fact_count": 6281,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -113018,7 +113018,7 @@
     },
     {
       "fact_id": "f_6313",
-      "claim": "A photograph of the Long House: P0145-02-4701, titled \"Kamp Kanawana Lodge - July 6, 1952\", shows a long timber hall with a slanting roof on the shore, a deck full of people, a stone chimney at the back and canoes and rowing boats along the front. The archive does not call it the Long House. The identification rests on the 1952 annual report, which says a \"spacious waterfront recreation hall\" with a \"large stone fireplace\" and room for the boats was dedicated in mid-July 1952 (f_2116). P0145-02-4829, undated, shows the same building from the side with a diving board beside it. || CONFIRMED 2026-12-25: Matt Aronson recognized the building in P0145-02-4701 as the Long House.",
+      "claim": "A photograph of the Long House: P0145-02-4701, titled \"Kamp Kanawana Lodge - July 6, 1952\", shows a long timber hall with a slanting roof on the shore, a deck full of people, a stone chimney at the back and canoes and rowing boats along the front. The archive does not call it the Long House. The identification rests on the 1952 annual report, which says a \"spacious waterfront recreation hall\" with a \"large stone fireplace\" and room for the boats was dedicated in mid-July 1952 (f_2116). P0145-02-4829, undated, shows the same building from the side with a diving board beside it. || CONFIRMED 2026-12-25: Matt Aronson recognized the building in P0145-02-4701 as the Long House. || CONFIRMED 2026-12-25 by Matt Aronson: P0145-02-4829 is the same building, but the picture is reversed. Photograph 4701 agrees: seen from the lake, the small windowed end is on the left, so in a correct print of 4829 the deck would be on the other side.",
       "sources": [
         "src_ia_p0145_camp_photographs_2026",
         "src_oral_aronson"
@@ -113035,9 +113035,10 @@
     },
     {
       "fact_id": "f_6314",
-      "claim": "P0145-02-4697, titled \"Kamp Kanawana Lodge [1952]\", shows a smaller building above the lake with the slanting roof and diagonal boards of the Long House, and work tables visible through its windows. The YMCA report of 1953 describes a new craft shop \"similar to the Long House\" and overlooking the lake, so this is probably that craft shop. The archive's date is in brackets, meaning a guess. Not proven.",
+      "claim": "P0145-02-4697, titled \"Kamp Kanawana Lodge [1952]\", shows a smaller building above the lake with the slanting roof and diagonal boards of the Long House, and work tables visible through its windows. The YMCA report of 1953 describes a new craft shop \"similar to the Long House\" and overlooking the lake, so this is probably that craft shop. The archive's date is in brackets, meaning a guess. Not proven. || CONFIRMED 2026-12-25 by Matt Aronson: the building was Arts & Crafts until the mid-2010s and is now the Beach Lodge (f_6319).",
       "sources": [
-        "src_ia_p0145_camp_photographs_2026"
+        "src_ia_p0145_camp_photographs_2026",
+        "src_oral_aronson"
       ],
       "confidence": "inferred",
       "category": "site",
@@ -113100,9 +113101,10 @@
     },
     {
       "fact_id": "f_6318",
-      "claim": "Three photographs in the Concordia set are filed as camp views and should not be used as Kanawana without more proof. P0145-02-4687 (\"Kamp Kanawana [195-]\") shows a wide, flat shoreline that is not Lake Kanawana. P0145-02-4916 (\"The New Lodge, Kamp Kanawana\") shows a two-storey white-railed building on the water that fits the new lodge described on the Camp Otoreke postcard of August 1944, with the party room upstairs and changing rooms below (f_2206). P0145-02-4713 (\"YCMA Camp 1915\") shows a building between two lakes and does not name the camp.",
+      "claim": "Three photographs in the Concordia set are filed as camp views and should not be used as Kanawana without more proof. P0145-02-4687 (\"Kamp Kanawana [195-]\") shows a wide, flat shoreline that is not Lake Kanawana. P0145-02-4916 (\"The New Lodge, Kamp Kanawana\") shows a two-storey white-railed building on the water that fits the new lodge described on the Camp Otoreke postcard of August 1944, with the party room upstairs and changing rooms below (f_2206). P0145-02-4713 (\"YCMA Camp 1915\") shows a building between two lakes and does not name the camp. || CONFIRMED 2026-12-25 by Matt Aronson: P0145-02-4916 is not Kanawana. That it is Camp Otoreke remains a likelihood, not a finding.",
       "sources": [
-        "src_ia_p0145_camp_photographs_2026"
+        "src_ia_p0145_camp_photographs_2026",
+        "src_oral_aronson"
       ],
       "confidence": "inferred",
       "category": "site",
@@ -113113,6 +113115,24 @@
       "conflicts_with": [],
       "added_version": "v12.18",
       "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6319",
+      "claim": "The building in P0145-02-4697 housed Arts & Crafts until the mid-2010s, when it was renamed the Beach Lodge. Arts & Crafts moved to what had been the Lodge, between Center Camp and the Junior Boys Section. (Matt Aronson, 25 December 2026.) The camp's rental page independently lists an 'A&C Lodge' and a 'Beach Lodge' (f_5615).",
+      "sources": [
+        "src_oral_aronson"
+      ],
+      "confidence": "user_knowledge",
+      "category": "site",
+      "entities": [
+        "Beach Lodge",
+        "Arts & Crafts",
+        "the Lodge"
+      ],
+      "date_ref": "mid-2010s",
+      "conflicts_with": [],
+      "added_version": "v12.19",
+      "added_by": "manual"
     }
   ]
 }
