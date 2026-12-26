@@ -16,6 +16,9 @@ In the 1920s the camp gave its own awards in dozens of subjects, on strips of co
 
 In the summer of 1921, 20 boys earned a badge for beginners' swimming and 30 for life saving.[^2] The camp's top award in the water was the KLS, for Kanawana Life Saver. By 1923 it was one of the camp's 42 badges, and it was based on the Award of Merit of the Royal Life Saving Society.[^3]
 
+![Seven of the staff with a Kamp Kanawana life ring](../../assets/images/historical/p0145-02-4791-lifeguards-kls.jpg)
+*Kanawana staff, undated. The second man from the right wears the letters KLS. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4791, CC BY-NC-ND 4.0.*
+
 ## Mr. Ross comes to camp
 
 The Society itself had already been to Kanawana. In 1921 it examined the boys in camp. Seven won the Award of Merit, 23 the proficiency medal and 15 the bronze medallion, and two received badges as honorary instructors.[^4]
@@ -32,6 +35,9 @@ By 1936 each of the camp's three sections had a swimming wharf. Beginners were t
 The best teaching aid was at the edge of the water. Kanawana had two diving boards and a long chute that ran down the hill into the lake, and only the good swimmers tried them. So "all non-swimmers are keen to pass out of the beginners' class and take their turn."
 
 The lessons went on. In the summer of 1955, 72 boys learned to swim, and 323 passed their Intermediate tests.[^8]
+
+![A dive beside the Long House](../../assets/images/historical/p0145-02-4829-diving-by-the-long-house.jpg)
+*A dive beside the Long House, which stood on the shore from 1952 to 1978. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4829, CC BY-NC-ND 4.0.*
 
 ![The senior waterfront](../../assets/images/historical/concordia-1940-1960-srwaterfront.jpg)
 *The senior waterfront, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*

@@ -5406,6 +5406,312 @@
       "status": "acquired",
       "priority": null,
       "acquisition_batch": "article-restyle-2026-12-25"
+    },
+    {
+      "id": "img_p0145_02_4701",
+      "title": "The Long House, July 1952",
+      "date": "1952-07-06",
+      "date_precision": "exact",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-4701, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-4701",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "kanawana-buildings"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-4701-long-house-1952.jpg",
+      "filename": "assets/images/historical/p0145-02-4701-long-house-1952.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_4697",
+      "title": "A building in the style of the Long House",
+      "date": "c.1952",
+      "date_precision": "approximate",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-4697, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-4697",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "kanawana-buildings"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-4697-craft-shop-c1952.jpg",
+      "filename": "assets/images/historical/p0145-02-4697-craft-shop-c1952.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_4791",
+      "title": "Seven of the staff with a Kamp Kanawana life ring",
+      "date": "n.d.",
+      "date_precision": "unknown",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-4791, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-4791",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "swimming-at-kanawana"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-4791-lifeguards-kls.jpg",
+      "filename": "assets/images/historical/p0145-02-4791-lifeguards-kls.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_4829",
+      "title": "A dive beside the Long House",
+      "date": "1952-1978",
+      "date_precision": "approximate",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-4829, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-4829",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "swimming-at-kanawana"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-4829-diving-by-the-long-house.jpg",
+      "filename": "assets/images/historical/p0145-02-4829-diving-by-the-long-house.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_4819",
+      "title": "Boys building a log cabin, 1927",
+      "date": "1927",
+      "date_precision": "year",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-4819, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-4819",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "interwar-era"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-4819-building-a-log-cabin-1927.jpg",
+      "filename": "assets/images/historical/p0145-02-4819-building-a-log-cabin-1927.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_5065",
+      "title": "Basket weaving on a log porch",
+      "date": "n.d.",
+      "date_precision": "unknown",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-5065, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-5065",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "programs-activities"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-5065-basket-weaving.jpg",
+      "filename": "assets/images/historical/p0145-02-5065-basket-weaving.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_5084",
+      "title": "A canoe under sail",
+      "date": "n.d.",
+      "date_precision": "unknown",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-5084, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-5084",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "programs-activities"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-5084-sailing-canoe.jpg",
+      "filename": "assets/images/historical/p0145-02-5084-sailing-canoe.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_5150",
+      "title": "A row of canoes",
+      "date": "n.d.",
+      "date_precision": "unknown",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-5150, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-5150",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "canoe-trips"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-5150-canoes-at-the-dock.jpg",
+      "filename": "assets/images/historical/p0145-02-5150-canoes-at-the-dock.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_4891",
+      "title": "Two guitars and a pair of drumsticks",
+      "date": "n.d.",
+      "date_precision": "unknown",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-4891, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-4891",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "camp-songs-cheers"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-4891-guitars-on-the-tent-steps.jpg",
+      "filename": "assets/images/historical/p0145-02-4891-guitars-on-the-tent-steps.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_4994",
+      "title": "Boys roasting marshmallows",
+      "date": "n.d.",
+      "date_precision": "unknown",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-4994, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-4994",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "a-day-at-camp"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-4994-marshmallow-roast.jpg",
+      "filename": "assets/images/historical/p0145-02-4994-marshmallow-roast.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_5063",
+      "title": "Leaders sitting on logs by the lake",
+      "date": "n.d.",
+      "date_precision": "unknown",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-5063, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-5063",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "cit-lit-program"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-5063-leaders-meeting.jpg",
+      "filename": "assets/images/historical/p0145-02-5063-leaders-meeting.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_4799",
+      "title": "The staff of 1976",
+      "date": "1976",
+      "date_precision": "year",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-4799, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-4799",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "between-centennials"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-4799-staff-1976.jpg",
+      "filename": "assets/images/historical/p0145-02-4799-staff-1976.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_5106",
+      "title": "Paddling, 1974",
+      "date": "1974",
+      "date_precision": "year",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-5106, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-5106",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "between-centennials"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-5106-canoe-1974.jpg",
+      "filename": "assets/images/historical/p0145-02-5106-canoe-1974.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_4615",
+      "title": "The kitchen in 1974",
+      "date": "1974",
+      "date_precision": "year",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-4615, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-4615",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "dining-hall"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-4615-kitchen-1974.jpg",
+      "filename": "assets/images/historical/p0145-02-4615-kitchen-1974.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_0056",
+      "title": "The Lodge in the 1980s",
+      "date": "1980s",
+      "date_precision": "decade",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-0056, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-0056",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "kanawana-in-the-1980s"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-0056-lodge-1980s.jpg",
+      "filename": "assets/images/historical/p0145-02-0056-lodge-1980s.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_0052",
+      "title": "The Hike & Trip Office",
+      "date": "1980s",
+      "date_precision": "decade",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-0052, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-0052",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "places-and-locations"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-0052-hike-and-trip-office-1980s.jpg",
+      "filename": "assets/images/historical/p0145-02-0052-hike-and-trip-office-1980s.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_4832",
+      "title": "Hills on the way to Lake Wilson, 1913",
+      "date": "1913",
+      "date_precision": "year",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-4832, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-4832",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "lake-wilson"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-4832-to-lake-wilson-1913.jpg",
+      "filename": "assets/images/historical/p0145-02-4832-to-lake-wilson-1913.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
     }
   ],
   "moving_images": [

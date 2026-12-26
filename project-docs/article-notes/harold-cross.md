@@ -209,3 +209,5 @@ Checked against the annual reports of 1914 to 1953, the 1928 brochure, McMorris 
 - Camp councils: the belief is McMorris's reading of a report on 1925, which was Paterson's summer. Now attributed.
 - The Green Triangle quotation is marked as cut short.
 - Not cached: the Year Books, the ICRE yearbooks and the archive listings.
+
+- 2026-12-26: Charlottetown to late 1915, from Canadian Manhood (f_6317).

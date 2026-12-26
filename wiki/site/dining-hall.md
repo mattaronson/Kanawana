@@ -58,6 +58,9 @@ There was a price for keeping the wind out:
 
 [[people/julien-tasse|Julien Tassé]] kept Kanawana standing for more than thirty years. After he died, in the early 1990s, the camp named the dining hall for him.[^16] The name was a good thought, and it did not take. People went on saying "the dining hall," as they had since 1920.
 
+![The kitchen in 1974](../../assets/images/historical/p0145-02-4615-kitchen-1974.jpg)
+*The kitchen in 1974, with the bowls set out. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4615, CC BY-NC-ND 4.0.*
+
 He is there anyway. The [[traditions/plaque-culture|plaques]] that campers and staff have painted over the years hang on the walls that finally went up, 151 of them at the last count, and his name is on several.[^17]
 
 ## Related Articles

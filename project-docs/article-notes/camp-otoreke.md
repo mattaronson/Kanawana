@@ -1526,3 +1526,5 @@ centre. It is the same kind of use, twenty years earlier, that
 ##### Revision History
 
 - **2026-07-10** — Conflict c_008 (two vs. three islands) resolved editorially: "three islands" retained as the total, with BaladoDiscovery's "two islands acquired in 1897" read as a specific later transaction rather than a competing total-count claim. An editorial reconciliation, not new evidence.
+
+- 2026-12-26: P0145-02-4916, filed as Kanawana, looks like the new Otoreke lodge of 1944; not used (f_6318).

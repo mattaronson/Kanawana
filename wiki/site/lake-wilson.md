@@ -26,6 +26,9 @@ It is not the only one. Quebec has several other lakes called Wilson, including 
 
 At the bottom of the lake the water goes over a waterfall, and near the falls there was once an empty house. Campers walked out there for picnics and ghosts, as [[traditions/myths-and-legends|Kanawana Myths and Legends]] tells.
 
+![Hills on the way to Lake Wilson, 1913](../../assets/images/historical/p0145-02-4832-to-lake-wilson-1913.jpg)
+*"To Lake Wilson," 1913, from an album. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4832, CC BY-NC-ND 4.0.*
+
 A dam held up the water for the summer. In 1935, on the last week of camp, the whole camp went out to cook its supper at the Haunted House, and that same afternoon the dam "which had kept the water in Lakes Kanawana and Wilson at a desirable height was let out before the eyes of the assembled campers."[^6] People at camp remember the letting-out of the water as one of the ways a summer ended.[^7] The beavers had other plans. In 1978 the director's report listed "weekly battles with the beavers and their dams at Lake Wilson."[^8]
 
 ## Balsam boughs

@@ -69,6 +69,9 @@ At some point the cabins in the middle of camp began to be named for the winds a
 
 The same map of 1994 has the Sanctum, Grand Portage, La Cache, Trippers' Inn, the Washum and the Car Wash. **The Cave** is where the trippers keep their gear. In 1987 it was emptied, scrubbed and painted, and a packer named Peter Lopata built new steps up to it. "The cave has never looked so good, or run so smoothly," said the director's report.[^16]
 
+![The Hike & Trip Office](../../assets/images/historical/p0145-02-0052-hike-and-trip-office-1980s.jpg)
+*The Hike & Trip Office and a totem pole, 1980s. The archive titles it only "Camp"; the sign by the door gives the name. Concordia University Archives, YMCA of Montreal fonds, P0145-02-0052, CC BY-NC-ND 4.0.*
+
 ![Kamp Kanawana site map](../../assets/images/maps/concordia-1980-2001-site-map.jpg)
 *The centre of camp, drawn some time between 1980 and 2001. "B.O." is the Business Office and "P.O." the Program Office. Copyright All rights reserved by Kanawana.*
 

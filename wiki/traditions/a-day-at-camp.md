@@ -43,6 +43,9 @@ After supper there were quiet games, or more boating. "When darkness falls the c
 
 Ten years earlier the YMCA's annual report had listed what filled "evenings, rainy days and open periods." There were ping-pong, checkers and quoits, marshmallow roasts, mock trials, treasure hunts and storytelling. There were camp elections as well, a "real entertainment, with the 'King,' election speeches, etc."[^3]
 
+![Boys roasting marshmallows](../../assets/images/historical/p0145-02-4994-marshmallow-roast.jpg)
+*"The fortnightly sneak out and marshmallow roast," undated. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4994, CC BY-NC-ND 4.0.*
+
 Sunday had a pattern of its own. In 1926 there was church in the outdoor chapel in the morning, and in the evening a song service "either around the camp fire or on the lake with the boats and canoes grouped for the sing."[^4]
 
 The same report had a name for what held it all together. It was the "Kanawana spirit" of other years, "the something which actually decided the degree of success of our Camp season." In 1926 it was already something handed down.[^5]

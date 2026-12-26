@@ -18,6 +18,9 @@ There were awards for canoeing at Kanawana by 1920,[^1] but trips came a little 
 
 It did not take much to outfit one. Herbert Bell, a trip leader from another camp, made a list in 1926 of what two people needed for ten days in Algonquin Park, down to the six candles and the four loaves of bread. With $8 to rent the canoe, it came to $25.78.[^3]
 
+![A row of canoes](../../assets/images/historical/p0145-02-5150-canoes-at-the-dock.jpg)
+*Canoes at Kanawana, undated. Concordia University Archives, YMCA of Montreal fonds, P0145-02-5150, CC BY-NC-ND 4.0.*
+
 By 1935 Kanawana's campers were making a four-day trip to [[site/camp-otoreke|Otoreke]].[^4] The next year the first trips went to Lake Archambault, up beyond St. Donat, and in 1937 there were eight of them.[^2]
 
 ## Up north with Jack Cameron
