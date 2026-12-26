@@ -1,7 +1,7 @@
 # Programs and Activities at Kanawana
 
-*Status: draft | Sources: 31*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 32*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -37,21 +37,28 @@ In 1926 the camp did something it rarely did, and wrote down who its boys were. 
 
 They came from farther and farther away. In 1929 there were boys from Toronto, New York City and White Plains.[^10] In 1937 the camp was so full that it had to turn boys away for part of July, and its list of home towns ended with Winnipeg and Berlin, Germany.[^11]
 
-Some came because somebody else paid. The Fossils Club, "a young men's club in the Westmount Branch," gave 14 boys two weeks each in 1927, "chosen on the basis of their leadership possibilities." Westmount businessmen and residents of the Y sent 15 boys from the Protestant Orphanage and two from the School for the Blind.[^12] The Fossils kept at it into the Depression. In 1932 the proceeds of the Fossils Show sent 35 boys to Kanawana.[^13] [[history/camperships|Camperships]] tells how families have been helped in more recent times.
+Some came because somebody else paid. The Fossils Club, "a young men's club in the Westmount Branch," gave 14 boys two weeks each in 1927, "chosen on the basis of their leadership possibilities." Westmount businessmen and residents of the Y sent 15 boys from the Protestant Orphanage and two from the School for the Blind.[^12] The Fossils kept at it into the Depression. In 1932 the proceeds of the Fossils Show sent 35 boys to Kanawana.[^13]
+
+The show was an annual revue, and in February 1933 the eighth one, "Frolics of 1933," filled two nights at Victoria Hall in Westmount. There was a glee club, a band, and "The Battle of a Century" between Nertz University and Woofwoof College. The profits went to the Fossils' Camp Scholarship Fund.[^14]
+
+![Headlines and first paragraph of a newspaper story on the Fossils' Revue](../../assets/images/newspapers/1933-gazette-fossils-revue.png)
+*"Music and Comedy in Fossils' Revue," The Gazette, 24 February 1933. Public domain.*
+
+[[history/camperships|Camperships]] tells how families have been helped in more recent times.
 
 ## Cabins, tutors and long trips
 
-The camp of 1936 was proud of three new features. The youngest boys had seven sleeping cabins, "which resulted in a marked improvement in the health of the younger boys." There were longer canoe trips, "to the north country beyond Lake Archambault." And there was a summer school. Thirty-seven boys, better than one camper in ten, signed up for coaching in their school subjects.[^14]
+The camp of 1936 was proud of three new features. The youngest boys had seven sleeping cabins, "which resulted in a marked improvement in the health of the younger boys." There were longer canoe trips, "to the north country beyond Lake Archambault." And there was a summer school. Thirty-seven boys, better than one camper in ten, signed up for coaching in their school subjects.[^15]
 
-For boys who could not go away at all, the Montreal Central Y ran "indoor camps" in the city every summer. That April a conference of camp leaders in Toronto heard them described.[^15]
+For boys who could not go away at all, the Montreal Central Y ran "indoor camps" in the city every summer. That April a conference of camp leaders in Toronto heard them described.[^16]
 
-Three summers later the camp paper took the staff to task. In July 1939 *The Green Triangle* reported a scandal:[^16]
+Three summers later the camp paper took the staff to task. In July 1939 *The Green Triangle* reported a scandal:[^17]
 
 > "Several leaders and staff members have been caught working. They are traitors to an old and established tradition."
 
 The point behind the joke was that a leader who does the campers' work robs them of the chance to learn it. "It is twice as hard to sit by and watch someone else do it badly. But this is the cross the leader must bear."
 
-The same issue introduced Ken Westervelt, a graduate of Colgate University, who had come to run nature craft. Westervelt planned a labelled nature trail, bird walks at dawn, and a museum. "We already have a fine collection of rocks and shells as a nucleus."[^17]
+The same issue introduced Ken Westervelt, a graduate of Colgate University, who had come to run nature craft. Westervelt planned a labelled nature trail, bird walks at dawn, and a museum. "We already have a fine collection of rocks and shells as a nucleus."[^18]
 
 ![A canoe under sail](../../assets/images/historical/p0145-02-5084-sailing-canoe.jpg)
 *A canoe under sail "at the Y Laurentian Camp," undated. Concordia University Archives, YMCA of Montreal fonds, P0145-02-5084, CC BY-NC-ND 4.0.*
@@ -63,41 +70,41 @@ The same issue introduced Ken Westervelt, a graduate of Colgate University, who 
 
 In the 1950s the camp was rebuilt around its smallest unit, the tent. Each group of seven boys planned its own days with its counsellor. Montreal's city branches later took up what Kanawana had learned about training leaders. [[traditions/values-for-living|Values for Living]] tells that story.
 
-Older campers were getting programs of their own. In 1959 thirty of the older boys had a base of their own at [[site/lake-wilson|Lake Wilson]], and went out from it on six long canoe trips.[^18] [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]] grew from there. In the 1960s came the Counsellor-in-Training program, whose story is in [[traditions/cit-lit-program|The CIT and LIT Program]]. The Lumbermen and Voyageurs games had begun in 1947, and [[traditions/lv-games|they have an article too]].
+Older campers were getting programs of their own. In 1959 thirty of the older boys had a base of their own at [[site/lake-wilson|Lake Wilson]], and went out from it on six long canoe trips.[^19] [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]] grew from there. In the 1960s came the Counsellor-in-Training program, whose story is in [[traditions/cit-lit-program|The CIT and LIT Program]]. The Lumbermen and Voyageurs games had begun in 1947, and [[traditions/lv-games|they have an article too]].
 
 ## Girls, horses and jazz ballet
 
-"In 1968 it was girls and horses," the YMCA told the newspapers. [[history/coeducation-gender|The girls stayed.]] [[traditions/horses-and-farm-animals|The horses did not.]] The list of activities for 1969 also had sailing, skin diving and riflery on it.[^19]
+"In 1968 it was girls and horses," the YMCA told the newspapers. [[history/coeducation-gender|The girls stayed.]] [[traditions/horses-and-farm-animals|The horses did not.]] The list of activities for 1969 also had sailing, skin diving and riflery on it.[^20]
 
-In 1974 and 1975 the campers were asked what they liked best. Canoeing won the first year. The second year it was arts and crafts, with dances fifth and jazz ballet sixth. Canoe trips slipped from third place to eleventh.[^20]
+In 1974 and 1975 the campers were asked what they liked best. Canoeing won the first year. The second year it was arts and crafts, with dances fifth and jazz ballet sixth. Canoe trips slipped from third place to eleventh.[^21]
 
 ![Western Day trophy, 1968](../../assets/images/plaques/western-day-1968.jpg)
 *The Western Day trophy of 1968. The Cowboys won. Copyright All rights reserved by Kanawana.*
 
-The special days had names to match. In 1978 there were Pyjama Breakfasts, Postcard Suppers, a Viking Day with a funeral, a Shave, Shower & Shampoo Day, and a Klondyke Chuck Wagon Rally.[^21]
+The special days had names to match. In 1978 there were Pyjama Breakfasts, Postcard Suppers, a Viking Day with a funeral, a Shave, Shower & Shampoo Day, and a Klondyke Chuck Wagon Rally.[^22]
 
 In 1973 thirteen boys stayed on after the season to learn to live in the woods. [[traditions/wilderness-camp-1973|Wilderness Camp, 1973]] describes their eight days, menus included.
 
 ## Making room
 
-In 1970 seven children with cystic fibrosis came to camp, three girls and four boys. It was the camp's first experience of the kind. A staff member, John Harries, and the camp nurse explained to everyone what the illness was. Three of the children stayed the whole month "and cried because they had to go home."[^22] The director, [[people/james-h-turner|James H. Turner]], asked that the partnership with the Cystic Fibrosis Association go on the next year.[^23]
+In 1970 seven children with cystic fibrosis came to camp, three girls and four boys. It was the camp's first experience of the kind. A staff member, John Harries, and the camp nurse explained to everyone what the illness was. Three of the children stayed the whole month "and cried because they had to go home."[^23] The director, [[people/james-h-turner|James H. Turner]], asked that the partnership with the Cystic Fibrosis Association go on the next year.[^24]
 
-Children with diabetes came to Kanawana too. Michael Kutz, a Holocaust survivor who settled in Montreal, wrote about the charity work of a fraternal order there. Every December they gave a party for the young patients of the Montreal Children's Hospital "as well as for diabetic children from Camp Kanawana."[^24]
+Children with diabetes came to Kanawana too. Michael Kutz, a Holocaust survivor who settled in Montreal, wrote about the charity work of a fraternal order there. Every December they gave a party for the young patients of the Montreal Children's Hospital "as well as for diabetic children from Camp Kanawana."[^25]
 
-More recently the camp has advertised for a Companion, who spends the whole session with one camper who needs extra support, and sleeps in the same cabin or tent.[^25]
+More recently the camp has advertised for a Companion, who spends the whole session with one camper who needs extra support, and sleeps in the same cabin or tent.[^26]
 
 ## New names on the list
 
-In the 1990s the camp stretched at both ends. Kanawana-Be, launched in 1997, was "especially designed for children between the ages of 6 and 8."[^26] The next year brought short "camp initiation stays" for younger children, and, for older ones, a canoe trip a month long called the Adventurer.[^27] The camp also began to open its gates to other people's groups, as [[traditions/groups-at-kanawana|Visiting Groups at Kanawana]] describes.
+In the 1990s the camp stretched at both ends. Kanawana-Be, launched in 1997, was "especially designed for children between the ages of 6 and 8."[^27] The next year brought short "camp initiation stays" for younger children, and, for older ones, a canoe trip a month long called the Adventurer.[^28] The camp also began to open its gates to other people's groups, as [[traditions/groups-at-kanawana|Visiting Groups at Kanawana]] describes.
 
-By 2011 a Montreal guidebook could list a water trampoline, dance, theatre and an *école du rock*. It also announced a brand new program, *Aventurier Extrême*, with whitewater rafting, kayaking and climbing for ages 13 to 16.[^28] The rock school had company: the camp's own music festival, Kanawoodstock, was already running in 1978.[^29]
+By 2011 a Montreal guidebook could list a water trampoline, dance, theatre and an *école du rock*. It also announced a brand new program, *Aventurier Extrême*, with whitewater rafting, kayaking and climbing for ages 13 to 16.[^29] The rock school had company: the camp's own music festival, Kanawoodstock, was already running in 1978.[^30]
 
 ![Kanawoodstock plaque, 2000](../../assets/images/plaques/kanawoodstock-2000.jpg)
 *Kanawoodstock, 2000: "I want to rock & roll all nite." Copyright All rights reserved by Kanawana.*
 
-In 2026 campers can try paddle boarding, axe throwing, rope courses, rock climbing and woodworking.[^30] They still choose their own "interest groups," as boys did in 1936.
+In 2026 campers can try paddle boarding, axe throwing, rope courses, rock climbing and woodworking.[^31] They still choose their own "interest groups," as boys did in 1936.
 
-And some of the best things are on no list. "Creatives" are activities that counsellors make up from scratch: a pirate overnight with buried treasure, a mud fight, a makeover for the counsellors, a surprise birthday party. One former camper, Leigh Evans, remembers them as the favourite of every session.[^31] The boys of 1927, who liked their own projects best, would have understood.
+And some of the best things are on no list. "Creatives" are activities that counsellors make up from scratch: a pirate overnight with buried treasure, a mud fight, a makeover for the counsellors, a surprise birthday party. One former camper, Leigh Evans, remembers them as the favourite of every session.[^32] The boys of 1927, who liked their own projects best, would have understood.
 
 ## Related Articles
 
@@ -135,21 +142,22 @@ And some of the best things are on no list. "Creatives" are activities that coun
 [^11]: YMCA of Montreal, annual report for the year ending 31 March 1938. <!-- f_5073 src_ymf_sgw_ymca_annual_report_1938 -->
 [^12]: YMCA of Montreal, annual report for the year ending 31 March 1928. The club paid for 15 boys in 1929, and for 24 of the boys whom Westmount sent to camp in 1931. <!-- f_5064 f_5218 f_5179 src_ymf_sgw_ymca_annual_report_1928 src_cache_sgw_ymca_annual_report_1930 src_ymf_sgw_ymca_annual_report_1932 -->
 [^13]: YMCA of Montreal, annual report for the year ending 31 March 1933. By then the club was listed under the Central Branch as "The Fossils and Grads. Club." <!-- f_5180 src_ymf_sgw_ymca_annual_report_1933 -->
-[^14]: YMCA of Montreal, annual report for the year ending 31 March 1937. There were 310 campers in 1936. <!-- f_5072 src_cache_sgw_ymca_annual_report_1937 -->
-[^15]: "Institute for Camp Leaders," *The News Bulletin*, YMCA of Montreal, Vol. 12 No. 3, May 1936. <!-- src_ia_ymca_montreal_news_bulletin_12_03 -->
-[^16]: *The Green Triangle*, 22 July 1939. <!-- f_5596 src_ymf_the_green_triangle_1939_07_22 -->
-[^17]: *The Green Triangle*, 22 July 1939. It says that Westervelt had worked at Camp Kiamesha, "in northern Pennsylvania." Kiamesha was a Newark YMCA camp across the river in New Jersey. <!-- f_5597 f_5610 src_ymf_the_green_triangle_1939_07_22 src_njskylands_ymca_camps -->
-[^18]: "Report of Older Boys Camp, Summer 1959"; McMorris, *An Experience That Lasts a Lifetime*. <!-- f_0243 f_5018 src_ymf_1959_report_of_older_boys_camps_summer src_mcmorris_thesis -->
-[^19]: Montreal YMCA news release, 13 May 1969. <!-- f_5100 src_ymf_news_release_1969_05_13_202501 -->
-[^20]: "Results of Kamper Questionnaire," *Kamp Kanawana Director's Report 1975*. The list of choices was longer in 1975 than in 1974. <!-- f_5814 src_ia_kanawana_report_1975 -->
-[^21]: *Kamp Kanawana Director's Annual Report 1978*. <!-- src_ia_kanawana_report_1978 -->
-[^22]: *Kamp Kanawana Annual Report 1970*, "Cystic Fibrosis." <!-- f_5676 src_ia_kanawana_report_1970 -->
-[^23]: *Kamp Kanawana Annual Report 1970*, recommendations, signed James H. Turner. It does not say whether the children came back. <!-- f_5683 src_ia_kanawana_report_1970 -->
-[^24]: Michael Kutz, *If, By Miracle*, Azrieli Foundation, 2013, p. 87. The passage gives no dates, and does not say how the children came to be at camp. <!-- f_4938 src_kutz_if_by_miracle -->
-[^25]: "Companion," Camp YMCA Kanawana job posting, Indeed, undated. <!-- f_1820 src_indeed_companion_job -->
-[^26]: Montreal YMCA, annual report, 1997. An undated camp fact sheet says the program was for children of 5 and 6. <!-- f_5194 src_ymf_sgw_ymca_annual_report_1997 -->
-[^27]: Montreal YMCA, annual report, 1998, for the initiation stays; "YMCA Kamp Kanawana Facts," undated, for the Adventurer trip, introduced in 1998. <!-- f_5767 src_ymf_sgw_ymca_annual_report_1998 -->
-[^28]: *Guide Petit Futé: City Guide Montréal*, 2011-2012 edition, p. 236. <!-- f_4957 src_petit_fute_montreal_2011_2012 -->
-[^29]: *Kamp Kanawana Director's Annual Report 1978*. <!-- f_5798 src_ia_kanawana_report_1978 -->
-[^30]: *Camp Kanawana Preparation Guide, Summer 2026*; Ursula Leonowicz, "Rewilding childhood: How one summer camp is tackling nature-deficit disorder among Montreal youth," Postmedia Content Works for the YMCAs of Québec, 4 March 2026. <!-- f_5603 src_kk_prep_guide_2026 src_postmedia_nature_deficit_2026 -->
-[^31]: Leigh Evans, "Camp," undated blog post, https://leighcevans.wordpress.com/about/camp/. <!-- f_1499 src_leigh_evans_blog -->
+[^14]: "Music and Comedy in Fossils' Revue," *The Gazette* (Montreal), 24 February 1933, p. 15. <!-- f_6350 src_newspapers_gazette_1933 -->
+[^15]: YMCA of Montreal, annual report for the year ending 31 March 1937. There were 310 campers in 1936. <!-- f_5072 src_cache_sgw_ymca_annual_report_1937 -->
+[^16]: "Institute for Camp Leaders," *The News Bulletin*, YMCA of Montreal, Vol. 12 No. 3, May 1936. <!-- src_ia_ymca_montreal_news_bulletin_12_03 -->
+[^17]: *The Green Triangle*, 22 July 1939. <!-- f_5596 src_ymf_the_green_triangle_1939_07_22 -->
+[^18]: *The Green Triangle*, 22 July 1939. It says that Westervelt had worked at Camp Kiamesha, "in northern Pennsylvania." Kiamesha was a Newark YMCA camp across the river in New Jersey. <!-- f_5597 f_5610 src_ymf_the_green_triangle_1939_07_22 src_njskylands_ymca_camps -->
+[^19]: "Report of Older Boys Camp, Summer 1959"; McMorris, *An Experience That Lasts a Lifetime*. <!-- f_0243 f_5018 src_ymf_1959_report_of_older_boys_camps_summer src_mcmorris_thesis -->
+[^20]: Montreal YMCA news release, 13 May 1969. <!-- f_5100 src_ymf_news_release_1969_05_13_202501 -->
+[^21]: "Results of Kamper Questionnaire," *Kamp Kanawana Director's Report 1975*. The list of choices was longer in 1975 than in 1974. <!-- f_5814 src_ia_kanawana_report_1975 -->
+[^22]: *Kamp Kanawana Director's Annual Report 1978*. <!-- src_ia_kanawana_report_1978 -->
+[^23]: *Kamp Kanawana Annual Report 1970*, "Cystic Fibrosis." <!-- f_5676 src_ia_kanawana_report_1970 -->
+[^24]: *Kamp Kanawana Annual Report 1970*, recommendations, signed James H. Turner. It does not say whether the children came back. <!-- f_5683 src_ia_kanawana_report_1970 -->
+[^25]: Michael Kutz, *If, By Miracle*, Azrieli Foundation, 2013, p. 87. The passage gives no dates, and does not say how the children came to be at camp. <!-- f_4938 src_kutz_if_by_miracle -->
+[^26]: "Companion," Camp YMCA Kanawana job posting, Indeed, undated. <!-- f_1820 src_indeed_companion_job -->
+[^27]: Montreal YMCA, annual report, 1997. An undated camp fact sheet says the program was for children of 5 and 6. <!-- f_5194 src_ymf_sgw_ymca_annual_report_1997 -->
+[^28]: Montreal YMCA, annual report, 1998, for the initiation stays; "YMCA Kamp Kanawana Facts," undated, for the Adventurer trip, introduced in 1998. <!-- f_5767 src_ymf_sgw_ymca_annual_report_1998 -->
+[^29]: *Guide Petit Futé: City Guide Montréal*, 2011-2012 edition, p. 236. <!-- f_4957 src_petit_fute_montreal_2011_2012 -->
+[^30]: *Kamp Kanawana Director's Annual Report 1978*. <!-- f_5798 src_ia_kanawana_report_1978 -->
+[^31]: *Camp Kanawana Preparation Guide, Summer 2026*; Ursula Leonowicz, "Rewilding childhood: How one summer camp is tackling nature-deficit disorder among Montreal youth," Postmedia Content Works for the YMCAs of Québec, 4 March 2026. <!-- f_5603 src_kk_prep_guide_2026 src_postmedia_nature_deficit_2026 -->
+[^32]: Leigh Evans, "Camp," undated blog post, https://leighcevans.wordpress.com/about/camp/. <!-- f_1499 src_leigh_evans_blog -->

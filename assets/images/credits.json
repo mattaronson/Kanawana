@@ -5992,6 +5992,90 @@
       "status": "acquired",
       "priority": null,
       "acquisition_batch": "concordia-ia-2026-12-26"
+    },
+    {
+      "id": "img_gazette_1913",
+      "title": "\"Kamp Kanawana\", Montreal Gazette, 1913-07-07",
+      "date": "1913-07-07",
+      "date_precision": "exact",
+      "source": "The Gazette (Montreal), 1913-07-07, p. 3",
+      "source_ref": "Google News Archive",
+      "source_url": "https://news.google.com/newspapers?nid=Fr8DH2VBP9sC&dat=19130705&hl=en",
+      "rights": "Unsigned newspaper item published 1913 -- public domain in Canada.",
+      "linked_facts": [
+        "f_6351"
+      ],
+      "suggested_articles": [
+        "motto-and-spelling"
+      ],
+      "target_filename": "1913-gazette-kamp-kanawana.png",
+      "filename": "1913-gazette-kamp-kanawana.png",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "gazette-2026-12-26"
+    },
+    {
+      "id": "img_gazette_1918a",
+      "title": "\"At Camp Kanawana\", Montreal Gazette, 1918-07-11",
+      "date": "1918-07-11",
+      "date_precision": "exact",
+      "source": "The Gazette (Montreal), 1918-07-11, p. 9",
+      "source_ref": "Google News Archive",
+      "source_url": "https://news.google.com/newspapers?nid=Fr8DH2VBP9sC&dat=19180710&hl=en",
+      "rights": "Unsigned newspaper item published 1918 -- public domain in Canada.",
+      "linked_facts": [
+        "f_6352"
+      ],
+      "suggested_articles": [
+        "kanawana-in-media"
+      ],
+      "target_filename": "1918-gazette-at-camp-kanawana.png",
+      "filename": "1918-gazette-at-camp-kanawana.png",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "gazette-2026-12-26"
+    },
+    {
+      "id": "img_gazette_1918b",
+      "title": "\"Youngsters Have Gay Time at Camp\", Montreal Gazette, 1918-07-27",
+      "date": "1918-07-27",
+      "date_precision": "exact",
+      "source": "The Gazette (Montreal), 1918-07-27, p. 3",
+      "source_ref": "Google News Archive",
+      "source_url": "https://news.google.com/newspapers?nid=Fr8DH2VBP9sC&dat=19180727&hl=en",
+      "rights": "Unsigned newspaper item published 1918 -- public domain in Canada.",
+      "linked_facts": [
+        "f_6348"
+      ],
+      "suggested_articles": [
+        "interwar-era"
+      ],
+      "target_filename": "1918-gazette-youngsters-have-gay-time.png",
+      "filename": "1918-gazette-youngsters-have-gay-time.png",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "gazette-2026-12-26"
+    },
+    {
+      "id": "img_gazette_1933",
+      "title": "\"Music and Comedy in Fossils' Revue\", Montreal Gazette, 1933-02-24",
+      "date": "1933-02-24",
+      "date_precision": "exact",
+      "source": "The Gazette (Montreal), 1933-02-24, p. 15",
+      "source_ref": "Google News Archive",
+      "source_url": "https://news.google.com/newspapers?nid=Fr8DH2VBP9sC&dat=19330224&hl=en",
+      "rights": "Unsigned newspaper item published 1933 -- public domain in Canada.",
+      "linked_facts": [
+        "f_6350"
+      ],
+      "suggested_articles": [
+        "programs-activities"
+      ],
+      "target_filename": "1933-gazette-fossils-revue.png",
+      "filename": "1933-gazette-fossils-revue.png",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "gazette-2026-12-26"
     }
   ],
   "moving_images": [

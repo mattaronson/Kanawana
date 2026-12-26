@@ -7373,3 +7373,19 @@ rule on naming living people (CLAUDE.md, Phase 2 section 7).
 - Looked at the 432 photographs in the P0145 series that were not camp photographs by title. Eight were used: six portraits, "Fishing at Lac Saint-Joseph" and the "Coon Hunter's Lodge" (f_6325 to f_6327).
 - Four colour photographs of 1981 filed as "Day Camp Activity" (P0145-02-3032, 3093, 3094, 3100) show a hilly lake that is not named. Matt Aronson recognized it as Lake Kanawana (f_6328); two are used, and the close view of children is not.
 - Bob Irwin: not in the KB before today.
+
+## 2026-12-26: The Gazette on Google News Archive, and the director gaps
+
+- The Google News Archive carries page images of The Gazette (nid Fr8DH2VBP9sC). Found and read: 7 July 1913 p. 3; 11 July 1918 p. 9; 27 July 1918 p. 3; 24 February 1933 p. 15; 18 April 1974 p. 27 (f_6348 to f_6352). Page 34 of the 1974 issue continues the camp list.
+- One file can hold several days: 5 July 1913 holds the 7th, and 10 July 1918 holds the 11th, filmed sideways and mirrored.
+- Machine search found nothing on Kanawana in 26 June and 3 July 1911, 2 July 1912, 8 July 1913 and 2 September 1947. The machine text is poor, so this does not prove absence. 4 and 5 July 1910, 5 August 1942 and 4 June 1994 are not in the archive.
+- LEAD, not verified: a search engine extract of the South China Morning Post, 16 September 1918, has a "Mr F. C. Lawes" in Hong Kong filming YMCA work in the East, bound for Mesopotamia and Egypt. This may be the Frank Lawes who filmed Kanawana that July. Settled the same day: Matt Aronson supplied the database record (f_6355). The newspaper page itself needs a Lingnan login and was not seen.
+- Directors: no document read names who ran the camp on site in 1968, 1972, 2005, 2006 or 2007. For 1972 Leo Robitaille is likely ("the three years I was involved", report on 1973), but that is an inference. For 1968 the Year Book lists Ross Seaman, who was also Director of Camping; no document places Seaman at the lake that summer.
+
+## 2026-12-26: student and school papers on the Internet Archive
+
+- 2,514 items searched in machine text with a tolerant spelling pattern: McGill News, Macdonald College, Selwyn House, Bishop's College School, Stanstead, The Study and others. New: f_6356, f_6357. No new director, no origin for the Lumbermen and Voyageurs games.
+- Counsellor advertisements not held before: The Link, 29 Mar 1988, 28 Feb and 9 Mar 1989, 6 and 27 Mar 1990; McGill Daily, 1 and 22 Mar 1990.
+- The Link, vol. 18 no. 33, announces an A. Ross Seaman Awards Night at Dawson for Thursday, March 12 (1998 by the weekday). Not checked on the page.
+- Not finished: McGill Daily before 1948 with the wider pattern; Springfield College yearbooks; the last batch of Link issues.
+- BAnQ's robots.txt refuses AI tools by name, so its pages must be opened by a person. Leads seen only in search extracts, not to be cited: Westmount Examiner, 17 July 1959 (a waterfront director at Kanawana), 20 May 1960 (two counsellors), 26 May 1950 (registration notice); numerique.banq.qc.ca/patrimoine/details/52327/ 4822746, 4822831, 4822214.
