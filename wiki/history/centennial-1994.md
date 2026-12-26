@@ -16,7 +16,7 @@ Kanawana had not always counted from 1894. Reporting on the summer of 1983, the 
 The older date had its friends too. The camp's advertisement of 1982 began with 1894, and so did a reunion held on 7 April 1989, which promised "95 years of sharing."[^4] By the autumn of 1993 the matter was settled, and the hundredth would be kept in Billy Ball's honour. ([[history/kanawana-birthdays|Kanawana's Two Birthdays]] goes into the arithmetic.)
 
 ![Artwork for the reunion of 7 April 1989](../../assets/images/art/reunion-silkscreen-1989.jpg)
-*Artwork for the 95th-anniversary reunion, photographed upside down: "Kamp Kanawana Reunion, April 7th, 1989." Copyright All rights reserved by Kanawana.*
+*Artwork for the 95th-anniversary reunion: "Kamp Kanawana Reunion, April 7th, 1989." Copyright All rights reserved by Kanawana.*
 
 ## Ashes from Big Cove
 
