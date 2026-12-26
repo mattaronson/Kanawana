@@ -15,6 +15,9 @@ Lemuel Cushing Jr. (1842-1881) came to the association as a young man. In the wi
 
 He was a lawyer, sat in Parliament for Argenteuil, and published a history of his family in 1877.[^1]
 
+![Lemuel Cushing Jr.](../../assets/images/historical/p0145-02-1378-lemuel-cushing.jpg)
+*Lemuel Cushing Jr., president of the Montreal YMCA in 1867-68. Notman portrait. Concordia University Archives, YMCA of Montreal fonds, P0145-02-1378, CC BY-NC-ND 4.0.*
+
 His brother Charles, a notary born in 1848, stayed with the YMCA much longer. Charles Cushing spoke for Quebec on the YMCA's International Committee for years on either side of the first camp,[^6] and he sat on the Montreal board and was its recording secretary.[^7] In 1899, when the camp at Lake Saint-Joseph had a Permanent Camp Committee to look after it, he was the chairman. W. E. Cushing was a member.[^8]
 
 ## Percy Cushing and the first camp
@@ -43,6 +46,9 @@ This cannot be the former president, who had died in 1881. It may be his nephew 
 ## W. E. Cushing
 
 W. E. Cushing was on the boys' work committee by 1887-88.[^19] In the fall of 1892 he was one of the five people appointed to look into a camp in the Laurentians, with J. W. Ross, W. W. Wilson, [[people/t-duncan-patton|T. Duncan Patton]] and [[people/billy-ball|Billy Ball]].[^20] He chaired the Junior Department's executive in 1896,[^21] was on the camp committees of 1899 and 1908, and was second vice-president of the association in 1928.[^22]
+
+![W. E. Cushing](../../assets/images/historical/p0145-02-1398-w-e-cushing.jpg)
+*W. E. Cushing, photographed by Notman. The archive's label spells the name "Crushing." Undated. Concordia University Archives, YMCA of Montreal fonds, P0145-02-1398, CC BY-NC-ND 4.0.*
 
 He also wrote about it. The archives list "Historical sketches, Lake St. Joseph" and "Early Days at Lake St. Joseph" under his name, which may be two short pieces or one piece listed twice.[^23] If the author is the man of 1892, this is one of the few accounts of the first camp by someone who was in on the planning.
 

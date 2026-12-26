@@ -13,6 +13,9 @@ The story starts where [[history/between-centennials|Between Centennials]] leave
 
 [[people/dave-twynam|Dave Twynam]] had taken over as director in 1979 and stayed until 1982.[^1] In 1980 the YMCA had reports drawn up on three camps side by side: Kanawana, [[site/camp-otoreke|Camp Otoreke]] and [[connections/related-camps/camp-weredale|Camp Weredale]].[^2]
 
+![The swimming dock, 1981](../../assets/images/historical/p0145-02-3093-swimming-dock-1981.jpg)
+*The swimming dock on Lake Kanawana in 1981. Concordia University Archives, YMCA of Montreal fonds, P0145-02-3093, CC BY-NC-ND 4.0.*
+
 Teenagers could still go off into the wilderness with [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]] on canoe trips of 125 miles over twelve days.[^3] An American camp guide told parents that Kanawana's trips ran "from 2 mile hikes to 100 mile wilderness canoe trips through northern Quebec according to age and ability of campers."[^4]
 
 ![Advertisement for Les Voyageurs de la Vérendrye, about 1981](../../assets/images/art/voyageurs-ad-1981.jpg)

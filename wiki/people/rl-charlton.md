@@ -11,6 +11,9 @@ R. L. Charlton is the man who thought of the name Kanawana. He was a marine surv
 
 In the winter of 1888-89 Charlton chaired the Montreal YMCA's Reception committee.[^1] By 1891 R. L. Charlton was chairman of the Junior Department, which looked after the boys, and he still was in 1892-93.[^2] The secretary beside him was P. H. Cushing.
 
+![R. L. Charlton](../../assets/images/historical/p0145-02-1397-r-l-charlton.jpg)
+*R. L. Charlton, photographed by Notman. Undated. Concordia University Archives, YMCA of Montreal fonds, P0145-02-1397, CC BY-NC-ND 4.0.*
+
 He was in that chair in the year ending April 1894, just before the YMCA's first official summer camp.[^3] When the camp committee was named, there were three men on it: John W. Ross as chairman, E. J. Coyle, and Charlton.[^4]
 
 ![A page of the YMCA of Montreal's annual report for 1894-95, describing the first Summer Camp](../../assets/images/documents/1895-annual-report-first-summer-camp.jpg)

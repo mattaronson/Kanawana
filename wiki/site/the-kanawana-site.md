@@ -16,6 +16,9 @@ This article is about the lay of the land and how people get there. Others take 
 
 **Lake Kanawana** is the one everybody knows, with the beach, the docks and the canoes. It covers about 24 hectares and goes down 12.4 metres at its deepest.[^2] It was called Lake St. Louis until the camp arrived and gave it a new name.[^3]
 
+![Sailing on Lake Kanawana, 1981](../../assets/images/historical/p0145-02-3032-sailing-on-lake-kanawana-1981.jpg)
+*Lake Kanawana, 1981. Concordia University Archives, YMCA of Montreal fonds, P0145-02-3032, CC BY-NC-ND 4.0.*
+
 [[site/lake-wilson|Lake Wilson]] lies to the south, through a narrow channel that campers call the Suez. A dam there holds the water at the right height for the summer. Letting it out used to be part of the end of the season. It was done in the last week of the summer of 1935 "before the eyes of the assembled campers."[^4] This is where campers go for an overnight, or for the sunset.
 
 **Round Lake** is the small one. On Quebec's official maps it is Lac Rond, a name registered in 1970.[^5] A stream runs from it down into Lake Wilson.
