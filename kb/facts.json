@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 6301,
+  "fact_count": 6306,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -113472,6 +113472,104 @@
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6340",
+      "claim": "Geoff Merrill, 'then LCC's headmaster, was also a Nominingue fixture', and in the 1970s 'there was a great deal of crossover, among both staff and students, between Camp Nominingue and LCC' (LCC Lion, Spring/Summer 2011). Camp Nominingue's alumni list Geoff Merrill among the 'Pillars of Nominingue' for 2010.",
+      "sources": [
+        "src_lcc_lion_2011_spring",
+        "src_nominingue_pillars"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Geoff Merrill",
+        "Lower Canada College",
+        "Camp Nominingue"
+      ],
+      "date_ref": "1970s",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6341",
+      "claim": "In 1967 the board of Lower Canada College agreed to offer the headmastership to Geoffrey Merrill, Junior School director, on the retirement of D. S. Penton; Dave Wood took over the Junior School (LCC Lion, Spring 2017). The Fall/Winter 2016 issue gives Merrill as headmaster '1968 - 1984', in an obituary of the headmasters' secretary, who retired in March 1984, so 1984 may be the secretary's end date and not Merrill's.",
+      "sources": [
+        "src_lcc_lion_2017_spring",
+        "src_lcc_lion_2016_fall"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Geoff Merrill",
+        "D. S. Penton",
+        "Dave Wood",
+        "Lower Canada College"
+      ],
+      "date_ref": "1967",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6342",
+      "claim": "Victor Badian, LCC class of 1961, was taught in Grades 6 and 7 by Geoffrey Merrill, who later encouraged him to apply to teach at LCC, where he was hired in 1967 (LCC Lion, Spring 2018). The Canadian Camping Association directory of January 1975 lists 'Badian, Mr. Victor' under Camp Nominingue Inc. The camp's alumni made both men Pillars of Nominingue in 2010.",
+      "sources": [
+        "src_lcc_lion_2018_spring",
+        "src_ia_canadian_camping_collection",
+        "src_nominingue_pillars"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Victor Badian",
+        "Geoff Merrill",
+        "Camp Nominingue"
+      ],
+      "date_ref": "1975",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6343",
+      "claim": "Stuart McLean was in the class of 1965 at Lower Canada College. In the 1990s English head Brian Moore heard him on Morningside say he had been cut from the Junior School hockey team, and the school gave him a jersey and made him an honorary Peewee player. He returned in 2001 and 2009, and received the school's Non Nobis Solum Award in September 2015 (LCC Lion, Spring 2017, p. 23).",
+      "sources": [
+        "src_lcc_lion_2017_spring"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Stuart McLean",
+        "Lower Canada College",
+        "Brian Moore"
+      ],
+      "date_ref": "2015",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6344",
+      "claim": "G. H. Merrill, Director of Camp Nominingue in Canadian Camping, February 1963, is taken to be Geoff Merrill, headmaster of Lower Canada College from 1968. The identity was proposed by Matt Aronson and rests on the same surname and initial, the same camp, and the school's own description of its headmaster as a Nominingue fixture. No source found prints the initials H. for the headmaster. No link between Merrill and Kanawana was found.",
+      "sources": [
+        "src_ia_canadian_camping_collection",
+        "src_lcc_lion_2011_spring",
+        "src_nominingue_pillars",
+        "src_oral_aronson"
+      ],
+      "confidence": "inferred",
+      "category": "people",
+      "entities": [
+        "Geoff Merrill",
+        "Camp Nominingue",
+        "Lower Canada College"
+      ],
+      "date_ref": "1963",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
     }
   ]
 }

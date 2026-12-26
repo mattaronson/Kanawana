@@ -1,7 +1,7 @@
 # Hay Finlay
 
-*Status: draft | Sources: 11*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 16*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -40,11 +40,19 @@ At McGill, Finlay coached gymnastics and soccer. Many of the university's studen
 
 Camp Nominingue was still at work, and still being written about in the national camping magazine, forty years after the two friends began it. [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours]] has more about it.
 
+## The director who was a headmaster
+
+Merrill had another job for the rest of the year. Geoff Merrill taught at Lower Canada College in Montreal, was director of its Junior School by 1967, and became headmaster in 1968.[^11] The school's magazine remembers a "legendarily extroverted" headmaster who was also "a Nominingue fixture." In the 1970s, it says, there was "a great deal of crossover, among both staff and students," between the school and the camp.[^12]
+
+Victor Badian was part of that. Merrill had taught Badian in Grades 6 and 7, and later encouraged him to apply for a job at the school.[^13] By January 1975 Badian was also on the national camping association's list for Camp Nominingue.[^14] In 2010 the camp's alumni named them both "Pillars of Nominingue."[^15]
+
+Kanawana had ties of its own to the school, and the two have the same motto, as [[traditions/motto-and-spelling|Non Nobis Solum and the K in Kamp]] tells. [[people/notable-alumni/stuart-mclean|Stuart McLean]] went from Lower Canada College to Kanawana's staff. [[people/joanna-hoad|Joanna Hoad]] went the other way, from directing the camp to a job at the school. Nothing shows that Merrill ever worked at Kanawana.
+
 ## The national association
 
 Van Wagner became the public face of camping in Quebec. In 1937 he organized the Quebec Camping Association and was its first president, and from 1958 to 1961 he was president of the national one. Those stories are in [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]].
 
-Finlay took on the desk work. The first issues of *Canadian Camping*, in February, April and June 1949, all give the same name for the Secretary-Treasurer of the Canadian Camping Association: Hay Finlay, 475 Pine Avenue West, Montreal.[^11] The person who had once looked after the Seniors at Kanawana was now answering the mail for camps across the country.
+Finlay took on the desk work. The first issues of *Canadian Camping*, in February, April and June 1949, all give the same name for the Secretary-Treasurer of the Canadian Camping Association: Hay Finlay, 475 Pine Avenue West, Montreal.[^16] The person who had once looked after the Seniors at Kanawana was now answering the mail for camps across the country.
 
 ## Related Articles
 
@@ -68,4 +76,9 @@ Finlay took on the desk work. The first issues of *Canadian Camping*, in Februar
 [^8]: Merrill gives Van Wagner's years with the Y's camp as 1920 to 1924. Kanawana's own brochures name other directors for those summers, so the job may have been a different one. <!-- src_ia_canadian_camping_collection -->
 [^9]: Anne Vail, profile of F. M. Van Wagner, *Canadian Camping*, 1954. Vail calls Van Wagner "co-founder of this Camp with Hay Finlay in 1925." <!-- f_2641 src_ia_canadian_camping_collection -->
 [^10]: *The McGill You Knew: An Anthology of Memories, 1920-1960* (Don Mills: Longman Canada, 1975). <!-- f_4959 src_mcgill_you_knew_1975 -->
-[^11]: *Canadian Camping*, February, April and June 1949. <!-- f_2476 src_ia_canadian_camping_collection -->
+[^11]: *LCC Lion*, Spring 2017, p. 13, on the choice of Merrill in 1967, and Fall/Winter 2016, for the year 1968. The article of 1963 is signed "G. H. Merrill." The school's magazine calls its headmaster Geoff or Geoffrey, and gives no middle initial. <!-- f_6340 f_6341 src_lcc_lion_2017_spring src_lcc_lion_2016_fall src_ia_canadian_camping_collection -->
+[^12]: *LCC Lion*, Spring/Summer 2011. <!-- f_6340 src_lcc_lion_2011_spring -->
+[^13]: *LCC Lion*, Spring 2018, p. 14. <!-- f_6342 src_lcc_lion_2018_spring -->
+[^14]: Canadian Camping Association Directory, *Canadian Camping*, vol. 27, no. 2, January 1975. <!-- f_6342 src_ia_canadian_camping_collection -->
+[^15]: "Pillars of Nominingue," Camp Nominingue, https://nominingue.com/alumni/pillars-nominingue/ <!-- f_6340 f_6342 src_nominingue_pillars -->
+[^16]: *Canadian Camping*, February, April and June 1949. <!-- f_2476 src_ia_canadian_camping_collection -->

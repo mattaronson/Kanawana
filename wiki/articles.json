@@ -2297,6 +2297,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 0,
@@ -2308,12 +2314,20 @@
         "f_4959",
         "f_4965",
         "f_5121",
-        "f_5621"
+        "f_5621",
+        "f_6340",
+        "f_6341",
+        "f_6342"
       ],
       "sources_cited": [
         "src_brochure_1922",
         "src_ia_canadian_camping_collection",
+        "src_lcc_lion_2011_spring",
+        "src_lcc_lion_2016_fall",
+        "src_lcc_lion_2017_spring",
+        "src_lcc_lion_2018_spring",
         "src_mcgill_you_knew_1975",
+        "src_nominingue_pillars",
         "src_ymca_year_book_official_rosters_1921",
         "src_ymca_yearbook_1922",
         "src_ymf_sgw_ymca_annual_report_1916",
@@ -2326,10 +2340,13 @@
         "connections/related-camps/quebec-camp-landscape",
         "history/interwar-era",
         "people/directors-index",
-        "people/staff-1920s"
+        "people/joanna-hoad",
+        "people/notable-alumni/stuart-mclean",
+        "people/staff-1920s",
+        "traditions/motto-and-spelling"
       ],
       "file_id": null,
-      "word_count": 1012,
+      "word_count": 1301,
       "open_questions": 4
     },
     {
@@ -4558,6 +4575,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -4624,7 +4647,8 @@
         "f_4941",
         "f_4949",
         "f_5457",
-        "f_5830"
+        "f_5830",
+        "f_6343"
       ],
       "sources_cited": [
         "src_canadian_encyclopedia_mclean",
@@ -4635,6 +4659,7 @@
         "src_dlb_362_canadian_literary_humorists_2011",
         "src_ia_kanawana_report_1974",
         "src_ia_kanawana_report_1975",
+        "src_lcc_lion_2017_spring",
         "src_mclean_letter_from_camp",
         "src_mclean_vinyl_cafe_notebooks_2010",
         "src_mcmaster_mclean",
@@ -4658,10 +4683,11 @@
         "people/notable-alumni/notable-alumni",
         "people/ross-seaman-fund",
         "people/sean-day",
+        "traditions/motto-and-spelling",
         "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 1588,
+      "word_count": 1703,
       "notes": "E1 REVIEW (2026-02-19): Fixed header source IDs. All 7 checklist items PASS. RALPH R1: 26 new facts, 10 new sources. Pip Award year resolved (2009). Full biography: 1400 words, 13 sources, 9 sections. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header again (had drifted back to raw IDs since the 2026-02-19 fix). No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
