@@ -113018,9 +113018,10 @@
     },
     {
       "fact_id": "f_6313",
-      "claim": "A photograph of the Long House: P0145-02-4701, titled \"Kamp Kanawana Lodge - July 6, 1952\", shows a long timber hall with a slanting roof on the shore, a deck full of people, a stone chimney at the back and canoes and rowing boats along the front. The archive does not call it the Long House. The identification rests on the 1952 annual report, which says a \"spacious waterfront recreation hall\" with a \"large stone fireplace\" and room for the boats was dedicated in mid-July 1952 (f_2116). P0145-02-4829, undated, shows the same building from the side with a diving board beside it.",
+      "claim": "A photograph of the Long House: P0145-02-4701, titled \"Kamp Kanawana Lodge - July 6, 1952\", shows a long timber hall with a slanting roof on the shore, a deck full of people, a stone chimney at the back and canoes and rowing boats along the front. The archive does not call it the Long House. The identification rests on the 1952 annual report, which says a \"spacious waterfront recreation hall\" with a \"large stone fireplace\" and room for the boats was dedicated in mid-July 1952 (f_2116). P0145-02-4829, undated, shows the same building from the side with a diving board beside it. || CONFIRMED 2026-12-25: Matt Aronson recognized the building in P0145-02-4701 as the Long House.",
       "sources": [
-        "src_ia_p0145_camp_photographs_2026"
+        "src_ia_p0145_camp_photographs_2026",
+        "src_oral_aronson"
       ],
       "confidence": "inferred",
       "category": "site",
