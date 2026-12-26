@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 6322,
+  "fact_count": 6323,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -22250,7 +22250,7 @@
     },
     {
       "fact_id": "f_1328",
-      "claim": "A 'Mr. Buckley' had 'many years experience in camping, both at Kanawana and at other camps in Canada and the United States,' as reported in The Westmount Examiner, March 29, 1935. || CORRECTION 2026-12-26: the person is Wilf (W. A.) Buckley, Boys' Work Secretary at Westmount from 1926-27 (f_6287), moved to the Southwestern Branch by the annual report for the year ending 31 March 1935, who took over the Junior section in the last week of July 1935 (The Green Triangle, 27 July 1935; f_2377). The Examiner page itself has not been read.",
+      "claim": "A 'Mr. Buckley' had 'many years experience in camping, both at Kanawana and at other camps in Canada and the United States,' as reported in The Westmount Examiner, March 29, 1935. || CORRECTION 2026-12-26: the person is Wilf (W. A.) Buckley, Boys' Work Secretary at Westmount from 1926-27 (f_6287), moved to the Southwestern Branch by the annual report for the year ending 31 March 1935, who took over the Junior section in the last week of July 1935 (The Green Triangle, 27 July 1935; f_2377). The Examiner page itself has not been read. || CONFIRMED 2026-12-26: the page has now been read (f_6361).",
       "sources": [
         "src_banq_westmount_examiner_1935_03_29"
       ],
@@ -113859,6 +113859,28 @@
         "Westmount YMCA"
       ],
       "date_ref": "1950-05-26",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6361",
+      "claim": "The Westmount Examiner, 29 March 1935, p. 1, \"'Y' Staff Chosen for Kanawana\": W. J. G. Macdiarmid, Director for 1935, announces the staff. Howard Langille, Associate Secretary of the Central Branch Boys' Division, \"who has been for the past two seasons the popular Director of the Juvenile Section at Kanawana, will this year be in charge of the senior section.\" Ernie Taylor, Boys' Work Secretary of the Westmount Branch, directs the juniors for the first half of camp and Wilf. Buckley, Boys' Secretary of the Southwestern Branch, for the latter half; Taylor had served five years in Amoy, China, where he organized and directed boys' camps; Buckley has \"had many years experience in camping, both at Kanawana and at other camps in Canada and the United States.\" Lorne Hamilton, Associate Secretary of the Mount Royal Branch, has the juveniles. John Kidd, Associate Secretary of the Notre Dame de Grace Branch, \"will again be Business Manager, which position he filled so admirably last year.\" Chef Watson has charge of the commissariat \"for the tenth successive year, ... with responsibility for providing 'three squares a day'.\" The counsellors train at the Westmount Branch.",
+      "sources": [
+        "src_banq_westmount_examiner_1935_03_29"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "W. J. G. Macdiarmid",
+        "Howard Langille",
+        "Ernie Taylor",
+        "Wilf Buckley",
+        "Lorne Hamilton",
+        "John P. Kidd",
+        "William Watson"
+      ],
+      "date_ref": "1935-03-29",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "ralph_loop"

@@ -1,7 +1,7 @@
 # On Staff in the 1920s
 
-*Status: draft | Sources: 11*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 12*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -45,9 +45,9 @@ Two doctors, B. Munn and H. S. Mitchell, took a month each. Jim Cowan taught bas
 
 George Porteous was Chief Director in 1929, and Reg Cowan, who had held the job "for several years," was welcomed back as business manager, with Sinclair McIntosh to help. H. C. Brennan, who directed physical education in the Outremont schools, had the Seniors. Fred Hudson, who "last year piloted a record Juvenile Camp," moved up to the Juniors. A. W. "Wally" Kemball, "an experienced Y.M.C.A. Secretary and camp organizer, now enrolled at McGill," took the ten- and eleven-year-olds.
 
-Scott Kneeland ran the workshop and Verne Estano ran the camp museum. Charlie Payton helped with the model airplane classes. William Watson was back in the kitchen for a fourth summer, and Jim Cowan and Harry Griffiths returned as well.
+Scott Kneeland ran the workshop and Verne Estano ran the camp museum. Charlie Payton helped with the model airplane classes. William Watson was back in the kitchen for a fourth summer, with many more to come. In 1935 "Chef Watson" was there "for the tenth successive year," in charge of "three squares a day."[^11] In 1929 Jim Cowan and Harry Griffiths returned as well.
 
-The tent leaders were Henri Denis, Douglas Scott, John Large, Jim Brophy, Bob Brophy, Osborne Rutherford, Fred Chase, Alan Barnes, Norman Thom, Edward Baylis, Bob Goodier and Tom Baird.[^11]
+The tent leaders were Henri Denis, Douglas Scott, John Large, Jim Brophy, Bob Brophy, Osborne Rutherford, Fred Chase, Alan Barnes, Norman Thom, Edward Baylis, Bob Goodier and Tom Baird.[^12]
 
 ## Related Articles
 
@@ -71,4 +71,5 @@ The tent leaders were Henri Denis, Douglas Scott, John Large, Jim Brophy, Bob Br
 [^8]: Kamp Kanawana brochure, 1922. <!-- src_brochure_1922 -->
 [^9]: Kamp Kanawana brochure filed under 1923, probably for 1924. <!-- src_brochure_1923 -->
 [^10]: "Come to Kanawana," 1928. <!-- f_5028 src_ymf_1928_come_to_kanawana_brochure -->
-[^11]: "Come to Kanawana," 1929. <!-- f_5029 src_ymf_1929_come_to_kanawana_brochure -->
+[^11]: "'Y' Staff Chosen for Kanawana," *Westmount Examiner*, 29 March 1935, p. 1. <!-- f_6361 src_banq_westmount_examiner_1935_03_29 -->
+[^12]: "Come to Kanawana," 1929. <!-- f_5029 src_ymf_1929_come_to_kanawana_brochure -->

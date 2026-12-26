@@ -10147,6 +10147,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -10159,9 +10165,11 @@
         "f_6292",
         "f_6293",
         "f_5502",
-        "f_5747"
+        "f_5747",
+        "f_6361"
       ],
       "sources_cited": [
+        "src_banq_westmount_examiner_1935_03_29",
         "src_cache_sgw_ymca_annual_report_1937",
         "src_cfcf_1941",
         "src_history_1935",
@@ -10188,7 +10196,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1157,
+      "word_count": 1196,
       "notes": "2026-07-11: Workstream C1 spawn. Synthesizes existing facts from directors-index.md and wartime-kanawana.md prior RESEARCH passes -- no new research conducted.",
       "tags": {
         "era": [
@@ -15389,6 +15397,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -15405,9 +15419,11 @@
         "f_5593",
         "f_5599",
         "f_5747",
-        "f_5751"
+        "f_5751",
+        "f_6361"
       ],
       "sources_cited": [
+        "src_banq_westmount_examiner_1935_03_29",
         "src_georgian_spirit_1967",
         "src_ia_canadian_camping_1950_06",
         "src_ia_canadian_camping_collection",
@@ -15437,7 +15453,7 @@
         "traditions/circus-and-cuckoo-day"
       ],
       "file_id": null,
-      "word_count": 1343,
+      "word_count": 1362,
       "notes": "Created 2026-09-07. The two Kidds were on Kanawana's staff six years apart and were brothers; the material had accumulated inside traditions-and-culture.md's 1940 circus passage, which does not fit two biographies. Filed under notable-alumni on the hub-and-spoke test: J. Roby Kidd would warrant an article if Kanawana had never existed. One article rather than two, on the cushing-family and page-family precedent, because the Kanawana story is one story.",
       "tags": {
         "era": [
@@ -17941,9 +17957,11 @@
         "f_2401",
         "f_5821",
         "f_2377",
-        "f_6287"
+        "f_6287",
+        "f_6361"
       ],
       "sources_cited": [
+        "src_banq_westmount_examiner_1935_03_29",
         "src_cfcf_1941",
         "src_flickr_kanawana_plaque_album",
         "src_history_1935",
@@ -17963,7 +17981,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 933,
+      "word_count": 1001,
       "tags": [
         "people"
       ],
@@ -17996,9 +18014,11 @@
         "f_5028",
         "f_5029",
         "f_2641",
-        "f_3039"
+        "f_3039",
+        "f_6361"
       ],
       "sources_cited": [
+        "src_banq_westmount_examiner_1935_03_29",
         "src_brochure_1921",
         "src_brochure_1922",
         "src_brochure_1923",
@@ -18023,7 +18043,7 @@
         "traditions/badges-and-honours"
       ],
       "file_id": null,
-      "word_count": 1046,
+      "word_count": 1087,
       "tags": [
         "people"
       ],

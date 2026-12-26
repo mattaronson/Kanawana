@@ -1,7 +1,7 @@
 # The Kidd Brothers
 
 *Status: draft | Sources: 14*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -13,7 +13,7 @@ There were two Kidds at Kanawana before the war, John and his younger brother Ro
 
 John P. Kidd was a leader at camp in 1934,[^1] and by the next summer he was a camp character. In June 1935 the camp paper, the *Green Triangle*, reported that he and [[people/w-h-spearman|the Chief]] had "experienced some rather remarkable luck in defeating all comers" on the nine-hole golf course across the lake. In the same issue it ran "The True Story" of a match that they won because the Chief's ball knocked over a barn.[^2] In August it wondered why John Kidd could "never be found in Camp on Saturday evenings."[^3]
 
-He seems to have been the camp's business manager in those years.[^4] The paper once called him "Capt. Kidd, the piratical British Columbian Canadian business major-domo." He was in the first truckload of staff sent up to open camp in 1936, along with a Scot, an Italian, an American and a Chinese storyteller, "a group forming almost a League of Nation nationalities."[^5]
+He was the camp's business manager in 1934 and 1935, a position that he filled "so admirably," said the *Westmount Examiner*, that he was asked back.[^4] The paper once called him "Capt. Kidd, the piratical British Columbian Canadian business major-domo." He was in the first truckload of staff sent up to open camp in 1936, along with a Scot, an Italian, an American and a Chinese storyteller, "a group forming almost a League of Nation nationalities."[^5]
 
 He was not much of a runner. The *Green Triangle* told the story of the track meet that summer in verse. "John the Kidd, that hairy man, stepped up to his mark" for a race of three laps, and gave out after two:[^6]
 
@@ -73,7 +73,7 @@ John died in the early 1960s.[^14] Roby lived until 1982. A long book was writte
 [^1]: John P. Kidd, "Campers Are Citizens," *Canadian Camping*, June 1950. The magazine printed "Kanavana." <!-- f_2288 f_2523 src_ia_canadian_camping_1950_06 src_ia_canadian_camping_collection -->
 [^2]: *The Green Triangle*, 30 June 1935. <!-- src_ymf_the_green_triangle_1935_06_30 -->
 [^3]: *The Green Triangle*, 17 August 1935. <!-- f_5593 src_ymf_the_green_triangle_1935_08_17 -->
-[^4]: No staff list says so. The golf story of June 1935 is about "the Chief & John Kidd," and then calls the pair "a very tired Chief and an incapacitated business manager." <!-- src_ymf_the_green_triangle_1935_06_30 -->
+[^4]: "'Y' Staff Chosen for Kanawana," *Westmount Examiner*, 29 March 1935, p. 1. The *Green Triangle* of 30 June 1935 called "the Chief & John Kidd" together "a very tired Chief and an incapacitated business manager." <!-- f_6361 src_banq_westmount_examiner_1935_03_29 src_ymf_the_green_triangle_1935_06_30 -->
 [^5]: *The Green Triangle*, 30 March 1937. <!-- f_5589 f_5593 src_ymf_the_green_triangle_1937_03_30 -->
 [^6]: *The Green Triangle*, 1 August 1936. <!-- src_ymf_the_green_triangle_1936_08_01 -->
 [^7]: *The Green Triangle*, 17 October 1936; Henry F. Hall, *The Georgian Spirit: The Story of Sir George Williams University* (1967). <!-- f_5571 src_georgian_spirit_1967 src_ymf_the_green_triangle_1936_10_17 -->

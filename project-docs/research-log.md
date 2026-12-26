@@ -7393,3 +7393,4 @@ rule on naming living people (CLAUDE.md, Phase 2 section 7).
 - Westmount Examiner, 20 May 1960: done (f_6359). The two counsellors are not named. Lead: later issues of summer 1960 may name them.
 - Westmount Examiner, 26 May 1950: done (f_6360). Roy D. Locke named as camp director.
 - Audit of facts taken from BAnQ search extracts (f_1327-f_1332, f_1334, f_1369, f_1370, f_1470, f_1524-f_1529): only Project Noosphere relied on any, in one footnote, now labelled. Buckley identified; Lovell's postal code corrected; Noosphere numbers corrected; the rest looked for outside BAnQ and still unconfirmed. Google News Archive returned 404 for Le Devoir on 15 January, 6 July and 24 October 1994, and for the Gazette of 5 August 1942.
+- Westmount Examiner, 29 March 1935: done (f_6361). Confirms the Buckley extract, Kidd as business manager in 1934 and 1935, and Langille over the Juveniles in 1933 and 1934.

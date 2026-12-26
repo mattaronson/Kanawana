@@ -6038,17 +6038,17 @@
       "title": "The Westmount Examiner, March 29, 1935 — 'Mr. Buckley' Kanawana reference",
       "date": "1935-03-29",
       "date_precision": "exact",
-      "origin": "web",
+      "origin": "user_provided",
       "origin_url": "https://numerique.banq.qc.ca/patrimoine/details/52327/4821420",
       "cache_path": null,
       "char_count": 0,
       "ingested_at": "2026-06-21T13:06:17Z",
-      "extracted": false,
+      "extracted": true,
       "extraction_version": null,
       "reliability": "primary",
-      "notes": "BAnQ digitized. Mr. Buckley described as having 'many years experience in camping, both at Kanawana and at other camps in Canada and the United States.' Full article text blocked by 403.",
+      "notes": "BAnQ digitized. Mr. Buckley described as having 'many years experience in camping, both at Kanawana and at other camps in Canada and the United States.' Full article text blocked by 403. || READ 2026-12-26: PDF of the issue downloaded from BAnQ and supplied by Matt Aronson; p. 1 read as an image. Until then known only from a search extract.",
       "read_state": "extracted",
-      "read_state_basis": "derived:cited-by-fact"
+      "read_state_basis": "read 2026-12-26: 8 pages searched, p. 1 read as an image"
     },
     {
       "source_id": "src_banq_le_droit_1937_06_25",
