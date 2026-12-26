@@ -39,7 +39,7 @@ The names are engraved on a wooden board at camp, one brass strip for each. The 
 | Year | Recipient | At Kanawana | Afterwards |
 |---|---|---|---|
 | 2007 | Richard "Itche" Kerr | CIT director in 1977; wrote the camp song | Volunteer with people with physical disabilities |
-| 2008 | [[people/notable-alumni/richard-patten\|Richard Patten]] | Worked at YMCA day camps as a student | Ontario cabinet minister |
+| 2008 | [[people/notable-alumni/richard-patten\|Richard Patten]] | Pathfinder staff in 1965; YMCA day camps as a student | Ontario cabinet minister |
 | 2009 | [[people/notable-alumni/stuart-mclean\|Stuart McLean]] | Counsellor and assistant director | Writer and host of CBC Radio's *Vinyl Cafe* |
 | 2011 | [[people/bruce-netherwood\|Bruce Netherwood]] | Camp director | Ran camps for a YMCA in Massachusetts |
 | 2012 | [[people/notable-alumni/john-cleghorn\|John Cleghorn]] | Camper and counsellor | Chairman and chief executive of the Royal Bank |

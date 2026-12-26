@@ -21,7 +21,7 @@ He had not been playing long. The *Link*, Concordia's student paper, reported th
 
 ## Director
 
-By the end of 2005 the camp's website was naming Day as its director, and it was in 2005, as Matt Aronson remembers it, that he took over from [[people/gary-white|Gary White]].[^5] He looked after the YMCA's other Quebec camps too, as regional director, and for a time its ski school.[^6] With a whole region to mind, he shared the work at the lake with on-site directors, among them [[people/nicolas-garcia|Nicolas Garcia]] and [[people/kate-taylor|Kate Taylor]].
+By the end of 2005 the camp's website was naming Day as its director, and it was in 2005, as Matt Aronson remembers it, that he took over the job that [[people/gary-white|Gary White]] had held until 2002 or 2003.[^5] He looked after the YMCA's other Quebec camps too, as regional director, and for a time its ski school.[^6] With a whole region to mind, he shared the work at the lake with on-site directors, among them [[people/nicolas-garcia|Nicolas Garcia]] and [[people/kate-taylor|Kate Taylor]].
 
 The first big job was the buildings. From 2006 whatever was built or repaired at Kanawana was meant to use less energy and to teach campers something, and by 2009 there were plans for composting toilets, heat exchangers and a man-made marsh to clean the waste water.[^7] [[history/green-camp|Quebec's First Green Camp]] tells how it went.
 

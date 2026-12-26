@@ -5,18 +5,18 @@
 
 ## Overview
 
-Richard Patten sat in the Ontario legislature for fifteen years and held two posts in the Ontario cabinet. Before that he had a whole other career in the YMCA. It began at summer day camps in Montreal, and it took him to refugee camps in the Middle East, to Guyana, and to an office in Ottawa from which he looked after the international work of every YMCA in Canada.
+Richard Patten sat in the Ontario legislature for fifteen years and held two posts in the Ontario cabinet. Before that he had a whole other career in the YMCA. It began at Kanawana and at summer day camps in Montreal, and it took him to refugee camps in the Middle East, to Guyana, and to an office in Ottawa from which he looked after the international work of every YMCA in Canada.
 
 ## Ric of the Pathfinders
 
 Patten was born in May 1942.[^1] As a student at Sir George Williams, the college that grew out of the YMCA, he spent his summers working at the Montreal YMCA's day camps.[^1]
 
-There was a Patten at Kanawana in those years too. "Rick Patten" is on the plaque of the Advance Guard of 1963.[^2] In 1965 "Ric Patten" was on the staff of the Pathfinders, a canoe-tripping section, and the section's little magazine, *The Chestnut*, interviewed him. He was 22, it said, and he had seven years on camp staff behind him. He had been a counsellor for three of them and a section director for one, and for one year he had been "admiral."[^3]
+He was at Kanawana in those years too. "Rick Patten" is on the plaque of the Advance Guard of 1963.[^2] In 1965, as "Ric Patten," he was on the staff of the Pathfinders, a canoe-tripping section, and the section's little magazine, *The Chestnut*, interviewed him. He was 22, it said, and he had seven years on camp staff behind him. He had been a counsellor for three of them and a section director for one, and for one year he had been "admiral."[^3]
 
 ![A wooden plaque for the Advance Guard of 1963, with Rick Patten among the names](../../../assets/images/plaques/advance-guard-1963.jpg)
 *The Advance Guard of 1963. Rick Patten is one of the names. Copyright All rights reserved by Kanawana.*
 
-Why did he like camp? Because of the campers, he said, and because it was "invaluable experience for his future employment with the Y[M]CA."[^3] The next year Richard Patten was on the YMCA's payroll, as assistant secretary of its Northmount branch.[^4] It is very likely that they are the same man.[^5]
+Why did Ric like camp? Because of the campers, he told *The Chestnut*, and because it was "invaluable experience for his future employment with the Y[M]CA."[^3] The next year he was on the YMCA's payroll, as assistant secretary of its Northmount branch.[^4] The Ric of the Pathfinders and the cabinet minister are the same man.[^5]
 
 The magazine could not let him go without a joke. On its page of make-believe advertisements is this one: "FOR ARA & GEAR AND LOTS OF CHEER see Ric Patten."[^3]
 
@@ -54,7 +54,7 @@ Kanawana remembered him as well. In 2008 he was the second person ever to receiv
 [^2]: Advance Guard plaque, 1963, Kanawana dining hall. <!-- src_flickr_kanawana_plaque_album -->
 [^3]: *The Chestnut*, summer summary of the Pathfinder section, Kamp Kanawana, 1965. <!-- f_5489 src_ymf_1965_the_chestnut -->
 [^4]: YMCA of Montreal, annual report, 1966-67. <!-- f_6295 src_cache_sgw_ymca_annual_report_1966_67 -->
-[^5]: No source says so in as many words. Richard Patten turned 23 in May 1965, a year older than the magazine says. <!-- src_ymf_1965_the_chestnut src_patten_obituary -->
+[^5]: Matt Aronson. No document says so in as many words. Richard Patten turned 23 in May 1965, a year older than the magazine says. <!-- f_2069 src_oral_aronson src_ymf_1965_the_chestnut src_patten_obituary -->
 [^6]: YMCA of Montreal, news release, 1965, which lists "R.A. Patten (Montreal student Sir George Williams University)" among the 1964 volunteers; "Richard Patten," Wikipedia, for the work itself. <!-- f_6250 f_1127 src_cache_news_release_1965 src_wikipedia_richard_patten -->
 [^7]: "Richard Patten," Wikipedia; obituary, Hulse, Playfair & McGarry. <!-- src_wikipedia_richard_patten src_patten_obituary -->
 [^8]: YMCA of Montreal, news release, 28 November 1973. <!-- src_ymf_news_release_1973_11_28 -->

@@ -36,5 +36,5 @@ When the camp turned 120, White was announced as one of the speakers for the reu
 [^3]: YMCA of Montreal, annual report, 2001–2002. <!-- src_wayback_ymcamontreal_annualreport_2001_2002 -->
 [^4]: YMCA of Montreal, annual report, 2002–2003. <!-- f_1750 src_wayback_ymcamontreal_annualreport_2002_2003 -->
 [^5]: YMCAs of Québec, annual report, 2007, and community report, 2013. <!-- f_1760 src_ymcaquebec_annualreport_2007 src_ymf_sgw_ymca_community_report_2013 -->
-[^6]: Matt Aronson remembers White as Executive Director until then, though the YMCA's reports have White at Westmount from 2002–2003. <!-- f_1731 -->
+[^6]: Matt Aronson first remembered White as Executive Director until then. The YMCA's report for 2002–2003 already has White at Westmount, and that date is followed here. <!-- f_1731 -->
 [^7]: YMCAs of Québec, announcement of the 120th anniversary reunion, 2014, read only in a search engine's summary. <!-- f_6246 -->

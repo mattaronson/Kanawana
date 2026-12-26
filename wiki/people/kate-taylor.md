@@ -5,7 +5,7 @@
 
 ## Overview
 
-Kate Taylor, known at camp as "Wawa," directed Kanawana at the lake from 2013 until the summer of 2023.[^1] That is ten years, two of them without any campers. In Taylor's time the camp came back from the pandemic, opened a tent for campers of every gender, and wore shirts that the director had designed.
+Kate Taylor, known at camp as "Wawa," directed Kanawana at the lake from about 2015 until the summer of 2023.[^1] Two of those summers had no campers at all. In Taylor's time the camp came back from the pandemic, opened a tent for campers of every gender, and wore shirts that the director had designed.
 
 ## Two silent summers
 
@@ -38,7 +38,7 @@ Taylor directed through the third session of 2023, and Slezak took over for the 
 
 ## Sources
 
-[^1]: Oral history, Matt Aronson; "Beyond Camp," episode 18, Go Camp Pro. The start of Taylor's time is not certain: the camp's website still listed Nicolas Garcia as coordinator in March 2014, and by April 2015 it named Kristen Whitelaw. <!-- f_1390 src_oral_aronson src_gocamp_pro_kate -->
+[^1]: Oral history, Matt Aronson; "Beyond Camp," episode 18, Go Camp Pro. Aronson first dated the start to 2013, and now has Nicolas Garcia in charge for the summers of 2013 and 2014, which fits the camp's website. By April 2015 the site named Kristen Whitelaw. <!-- f_1390 src_oral_aronson src_gocamp_pro_kate -->
 [^2]: Montreal *Gazette*, 2021. <!-- src_gazette_covid_2021 -->
 [^3]: YMCAs of Québec, notice of a town hall meeting for Kanawana families, 27 January, probably 2022. The notice does not give Slezak's title. <!-- f_1109 f_1737 src_ymca_kanawana_town_hall src_oral_aronson -->
 [^4]: *Montreal Families*, 2022. <!-- src_mtl_families_gender -->

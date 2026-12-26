@@ -1,11 +1,11 @@
 # The L&V Games
 
-*Status: draft | Sources: 16*
+*Status: draft | Sources: 17*
 *Last Updated: 2026-12-25*
 
 ## Overview
 
-At the end of the summer everyone at Kanawana becomes a Lumberman or a Voyageur. Campers and staff alike join one side or the other, and for days the two teams race, paddle and shout for the honour of a line on a trophy. They have done it every summer but one since 1947.
+At the end of the summer everyone at Kanawana becomes a Lumberman or a Voyageur. Campers and staff alike join one side or the other, and for three days the two teams race, paddle and shout for the honour of a line on a trophy. They have done it every summer but one since 1947.
 
 The Lumbermen, or Bûcherons, have an axe for their emblem. The Voyageurs have a paddle. After 79 Games the Lumbermen are ahead, 41 to 38. [[traditions/lv-games-trophy|The L&V Trophy]] has every winner.[^1]
 
@@ -23,7 +23,7 @@ It caught on at once. After the summer of 1949 the YMCA of Montreal reported tha
 
 By 1958 there was a printed program with rules, and the week went like this.[^8]
 
-On Friday the teams were announced, and that evening the captains were picked. The Voyageurs' leader was the Capitaine. The Lumbermen's was the Boss. Over the weekend the Voyageurs made little paddles and the Lumbermen little axes, to wear around their necks. On Saturday night each team went off on its own to "learn yells and plan [the] program for the week."
+On Friday the teams were announced, and that evening the captains were picked. The Voyageurs' leader was the Capitaine. The Lumbermen's was the Boss. The name today is the Bossman.[^17] Over the weekend the Voyageurs made little paddles and the Lumbermen little axes, to wear around their necks. On Saturday night each team went off on its own to "learn yells and plan [the] program for the week."
 
 On Sunday evening came the opening. The Lumbermen built a bonfire that floated on the lake, and the Voyageurs paddled in a circle around it.
 
@@ -52,9 +52,9 @@ By the later 1970s the winner was being announced at the closing banquet. Itche 
 
 In the same newsletter the camp director gave the result "for those of you who still remain true to one team."
 
-## Capitaine
+## Capitaine and Bossman
 
-To be chosen Capitaine is one of the highest honours a staff member can receive. Leigh Evans had been at Kanawana for six summers, as a camper, a Leader-in-Training and four times on staff, when she was named Capitaine of the Voyageurs in 2012. Evans, who became an educator, gave the camp credit for shaping her career.[^13]
+The Voyageurs are led by their Capitaine and the Lumbermen by their Bossman. To be chosen as either one is a huge honour.[^17] Leigh Evans had been at Kanawana for six summers, as a camper, a Leader-in-Training and four times on staff, when she was named Capitaine of the Voyageurs in 2012. Evans, who became an educator, gave the camp credit for shaping her career.[^13]
 
 Justin "Guzzo" Desforges first came to camp in the summer of 1992, and went from camper to counsellor-in-training to senior counsellor. When Concordia University gave Desforges a bursary in memory of [[people/a-ross-seaman|A. Ross Seaman]], the citation mentioned the honour:[^14]
 
@@ -67,7 +67,7 @@ Justin "Guzzo" Desforges first came to camp in the summer of 1992, and went from
 
 When the pandemic closed the camp in 2020, the Games went on without it. Campers and alumni volunteers took up challenges on their own and online, each from inside a socially distanced "bubble," and the Voyageurs won.[^15] The next summer there were no Games. It is the only gap in the line that began in 1947.
 
-The Games are no longer always a week long. Leigh Evans called them "a 3-day event."[^16] The axe and the paddle are the same.
+The Games last three days now instead of a week.[^16] The axe and the paddle are the same.
 
 ## Related Articles
 
@@ -99,4 +99,5 @@ The Games are no longer always a week long. Leigh Evans called them "a 3-day eve
 [^13]: Leigh Evans, "Camp," https://leighcevans.wordpress.com/about/camp/. <!-- f_0625 f_1100 src_leigh_evans_blog -->
 [^14]: Concordia University, *A History of Bursary Award Winners 1989-2006*, A. Ross Seaman Leadership Development Fund, 23 May 2007. <!-- f_5411 f_6308 src_concordia_seaman_award_history_2007 -->
 [^15]: Matt Aronson, recollection, 2026. <!-- src_oral_aronson_lv_2020_remote -->
-[^16]: Evans was Capitaine in 2012. Grace McMorris, writing in 2023, still calls the Games a "week-long competition"; the "3-day event" is from Leigh Evans, "Camp." <!-- f_1101 src_leigh_evans_blog src_mcmorris_thesis -->
+[^16]: Evans was Capitaine in 2012. Grace McMorris, writing in 2023, still calls the Games a "week-long competition"; the "3-day event" is from Leigh Evans, "Camp," and Matt Aronson confirms the three days. <!-- f_1101 f_6312 src_leigh_evans_blog src_mcmorris_thesis src_oral_aronson -->
+[^17]: Matt Aronson, on the Bossman of the Lumbermen and the honour of leading either team. The printed program of 1958 has "Boss." <!-- f_6312 f_0680 src_oral_aronson src_mcmorris_thesis -->

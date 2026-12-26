@@ -96,7 +96,7 @@ The YMCA itself had a hard 2025. It lost a major source of income early in the y
 [^1]: Oral history, Matt Aronson. The dates given here for Boyer, Carter and Leduc come from the same source. <!-- src_oral_aronson -->
 [^2]: YMCA of Montreal, annual report, 1995. <!-- f_5717 src_ymf_sgw_ymca_annual_report_1995 -->
 [^3]: YMCA of Montreal, annual reports, 2000-01 and 2001-02. The reports do not always say which of the two jobs a "Director" held. <!-- f_5719 src_ymf_sgw_ymca_annual_report_2000_2001 src_wayback_ymcamontreal_annualreport_2001_2002 -->
-[^4]: The handover in the middle of the 2010s is unclear. Garcia is recorded from June 2009 to March 2014 and Taylor from 2013, and Kristen Whitelaw is also recorded as having replaced Garcia by April 2015. Oral history, Matt Aronson; camp "Contact Us" pages, 2010-2014. <!-- src_oral_aronson -->
+[^4]: Garcia ran the summers to 2014 and Taylor followed. Kristen Whitelaw is recorded on the contact page in Garcia's place by April 2015. Oral history, Matt Aronson; camp "Contact Us" pages, 2010-2014. <!-- src_oral_aronson -->
 [^5]: Les YMCA du Québec, annual report, 2007. <!-- src_ymcaquebec_annualreport_2007 -->
 [^6]: Clivus Multrum, project documentation; Médiaterre, "Le camp Y Kanawana poursuit sa revitalisation et son virage vert," 3 March 2009; oral history, Matt Aronson, for the Grand Portage. <!-- src_clivus_multrum_projects src_mediaterre_kanawana_2009 -->
 [^7]: Les YMCA du Québec, annual report, 2008. <!-- src_ymcaquebec_annualreport_2008 -->

@@ -40,7 +40,7 @@ And in 2007 he wrote down his week on the Ottawa River, rapids and long evenings
 
 [^1]: "Robert (Rob) Braide," History of Canadian Broadcasting. https://broadcasting-history.ca/personalities/braide-robert-rob/ <!-- src_broadcasting_history_braide src_billboard_ca_braide -->
 [^2]: Rob Braide, "Reportage vécu," Camp YMCA Kanawana, 2007. <!-- src_reportage_vecu_2007 -->
-[^3]: A. Ross Seaman, letter to parents, 1 August 1967, YMCA of Montreal fonds, Concordia University. Seaman counted six boys and two counsellors. Braide remembered seven boys and one counsellor. Either way it makes eight. <!-- src_seaman_letter_parents_1967 src_reportage_vecu_2007 -->
+[^3]: A. Ross Seaman, letter to parents, 1 August 1967, YMCA of Montreal fonds, Concordia University. Seaman counted six boys and two counsellors. Braide remembered seven boys and one counsellor. The YMCA's news release and annual report have seven boys and two counsellors. <!-- src_seaman_letter_parents_1967 src_reportage_vecu_2007 -->
 [^4]: "CJAD-AM," History of Canadian Broadcasting. <!-- src_broadcasting_history_cjad -->
 [^5]: "Rob Braide's Remarkable, Storied Career in Broadcasting," Billboard Canada. https://ca.billboard.com/fyi/rob-braides-remarkable-storied-career-broadcasting <!-- src_billboard_ca_braide src_broadcasting_history_braide -->
 [^6]: "Robert (Rob) Braide," History of Canadian Broadcasting, which gives no year. <!-- src_broadcasting_history_braide -->

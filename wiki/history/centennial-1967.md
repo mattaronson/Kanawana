@@ -5,7 +5,7 @@
 
 ## Overview
 
-In August 1967, with Expo on in Montreal and the whole country celebrating its hundredth birthday, six Kanawana boys and two counsellors got into canoes at Deep River, Ontario, and paddled down the Ottawa River to the capital.[^1] They were one link in a relay of young campers from across the country, crossing Canada by water. On the night they were due to arrive, every camp in the country was asked to light a fire at the same moment.
+In August 1967, with Expo on in Montreal and the whole country celebrating its hundredth birthday, seven Kanawana boys and two counsellors got into canoes at Deep River, Ontario, and paddled down the Ottawa River to the capital.[^1] They were one link in a relay of young campers from across the country, crossing Canada by water. On the night they were due to arrive, every camp in the country was asked to light a fire at the same moment.
 
 It was also the last summer of an old way of doing things. Kanawana had been a camp for boys only since 1894.[^2]
 
@@ -77,7 +77,7 @@ The next summer brought a bigger change than any canoe trip. In 1968 [[history/c
 
 ## Sources
 
-[^1]: Grace McMorris, *An Experience That Lasts a Lifetime: Building Modernity, Man, and Nation at the YMCA of Montreal's Kamp Kanawana, 1894-1967*, MA thesis, Concordia University, 2023, chapter 3, following the director's letter to parents. A YMCA news release of 28 July 1967 and the association's annual report say seven boys and two counsellors. <!-- f_5102 -->
+[^1]: Grace McMorris, *An Experience That Lasts a Lifetime: Building Modernity, Man, and Nation at the YMCA of Montreal's Kamp Kanawana, 1894-1967*, MA thesis, Concordia University, 2023, chapter 3. The seven boys and two counsellors are in a YMCA news release of 28 July 1967 and in the association's annual report. McMorris, following the director's letter to parents, says six boys. <!-- f_5102 -->
 [^2]: McMorris, *An Experience That Lasts a Lifetime*: "From 1894 to 1967, Kanawana was open only to boys." <!-- src_mcmorris_thesis -->
 [^3]: Wikipedia, "Centennial Voyageur Canoe Pageant," https://en.wikipedia.org/wiki/Centennial_Voyageur_Canoe_Pageant
 [^4]: Interview with John Latimer, *Canadian Camping* Vol. 34 No. 3 (Autumn 1982). <!-- src_ia_canadian_camping_collection -->

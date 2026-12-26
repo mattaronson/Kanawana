@@ -62,7 +62,7 @@ This is the short version of the story. Each entry leads to an article that tell
 | Year | What happened |
 |---|---|
 | 1959 | [[people/a-ross-seaman\|Ross Seaman]] begins ten summers as director.[^26] The first canoe crews of [[site/voyageurs-1959\|Les Voyageurs]] set out.[^27] The camp's sections get [[traditions/section-names\|new names]], among them Pathfinders, Pioneers and Coureurs de Bois.[^28] |
-| 1967 | For Canada's hundredth birthday, six boys and two counsellors paddle from Deep River to Ottawa. See [[history/centennial-1967\|Paddling to Ottawa]].[^29] |
+| 1967 | For Canada's hundredth birthday, seven boys and two counsellors paddle from Deep River to Ottawa. See [[history/centennial-1967\|Paddling to Ottawa]].[^29] |
 | 1968 | Girls come to Kanawana as campers for the first time, 66 of them. See [[history/coeducation-gender\|Coeducation and Gender at Kanawana]].[^30] |
 | 1969 | [[people/geoff-anderson\|Geoff Anderson]] is director.[^31] |
 | 1970 | [[people/james-h-turner\|James H. Turner]] begins two summers as director.[^32] |
@@ -145,7 +145,7 @@ What a summer there is like now is in [[history/kanawana-today|Kanawana Today]].
 [^26]: YMCA *Year Book*, 1959 to 1968. <!-- f_5266 src_umedia_ymca_yearbook_series -->
 [^27]: "Report of Older Boys Camp, Summer 1959." <!-- src_ymf_1959_report_of_older_boys_camps_summer -->
 [^28]: McMorris, 2023. <!-- src_mcmorris_thesis -->
-[^29]: McMorris, 2023, following the director's letter to parents. A YMCA news release of 28 July 1967 and the association's annual report say seven boys. <!-- f_5102 src_mcmorris_thesis src_ymf_news_release_1967_07_28_202412 -->
+[^29]: YMCA of Montreal, news release of 28 July 1967, and annual report. McMorris, 2023, following the director's letter to parents, says six boys. <!-- f_5102 src_mcmorris_thesis src_ymf_news_release_1967_07_28_202412 -->
 [^30]: *Kanawana... A Place to Grow*, 1988. <!-- src_ia_kanawana_place_to_grow_1988 -->
 [^31]: Kamp Kanawana annual report, 1969. <!-- src_ia_kanawana_report_1969 -->
 [^32]: Kamp Kanawana annual report, 1970, and director's report, 1971. <!-- src_ia_kanawana_report_1970 src_ia_kanawana_report_1971 -->

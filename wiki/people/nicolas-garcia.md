@@ -13,7 +13,7 @@ Garcia came in with [[people/sean-day|Sean Day]], who took charge of the camp's 
 
 Parents knew Garcia's name from the camp's mail. The French parent guide of June 2009 is signed by three people: Day as "Directeur du Camp," Garcia as "Chef de Camp," and Roxanne Martel as "Coordonnateur administratif."[^3]
 
-The camp's website went on giving Garcia as a person to call, as "Chef de Camp" in 2010 and 2011, and then as "Coordonnateur du camp de vacances," the summer camp's coordinator, until March 2014.[^4] By then, as Matt Aronson remembers it, [[people/kate-taylor|Kate Taylor]] was directing the camp in summer.[^5]
+The camp's website went on giving Garcia as a person to call, as "Chef de Camp" in 2010 and 2011, and then as "Coordonnateur du camp de vacances," the summer camp's coordinator, until March 2014.[^4] Garcia ran the summers of 2013 and 2014 as well, and [[people/kate-taylor|Kate Taylor]] came next.[^5]
 
 ## Related Articles
 
@@ -31,4 +31,4 @@ The camp's website went on giving Garcia as a person to call, as "Chef de Camp" 
 [^2]: Oral history, Matt Aronson. <!-- f_1734 src_oral_aronson -->
 [^3]: Camp YMCA Kanawana, parent guide in French, June 2009. <!-- f_1752 src_wayback_ymcakanawana_parentguide_2009 -->
 [^4]: Camp YMCA Kanawana, "Contact Us" page, June 2010 to March 2014. <!-- f_1753 src_wayback_ymcakanawana_contactpage_2010_2014 -->
-[^5]: Oral history, Matt Aronson, who dates Taylor's start to 2013. By April 2015 the contact page named Kristen Whitelaw in Garcia's place. <!-- src_oral_aronson -->
+[^5]: Oral history, Matt Aronson. By April 2015 the contact page named Kristen Whitelaw in Garcia's place. <!-- src_oral_aronson -->
