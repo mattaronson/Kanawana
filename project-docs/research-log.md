@@ -7390,3 +7390,4 @@ rule on naming living people (CLAUDE.md, Phase 2 section 7).
 - Not finished: McGill Daily before 1948 with the wider pattern; Springfield College yearbooks; the last batch of Link issues.
 - BAnQ's robots.txt refuses AI tools by name, so its pages must be opened by a person. Leads seen only in search extracts, not to be cited: Westmount Examiner, 17 July 1959 (a waterfront director at Kanawana), 20 May 1960 (two counsellors), 26 May 1950 (registration notice); numerique.banq.qc.ca/patrimoine/details/52327/ 4822746, 4822831, 4822214.
 - Westmount Examiner, 17 July 1959: done. Matt Aronson downloaded the issue; Bill Vandertogt named on p. 15 (f_6358). Two web searches for the name on Dutch lists of 1936 found nothing; the 1936 Dutch water polo squad on Wikipedia does not include it, and the swimming team list was not seen.
+- Westmount Examiner, 20 May 1960: done (f_6359). The two counsellors are not named. Lead: later issues of summer 1960 may name them.

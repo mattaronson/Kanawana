@@ -1,7 +1,7 @@
 # Julien Tassé
 
-*Status: draft | Sources: 15*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 17*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -26,34 +26,36 @@ Madame Tassé worked too. She did the camp's laundry in the summer, and for six 
 ![Advance Guard 63 plaque, with Julien Tassé's name between two arrows](../../assets/images/plaques/advance-guard-1963.jpg)
 *The Advance Guard of 1963. Copyright All rights reserved by Kanawana.*
 
-With four children the caretaker's house had become much too small. In 1964 Frank Nobbs drew up a plan for a new kitchen and another bedroom, which with a proper furnace would cost about $3,800. "Julien and his assistant would do the actual construction," the report said.[^5] Whether they ever got the chance is not recorded.
+Two of the names on the plaque of 1964 also turn up at the Westmount YMCA a few years before. Ron Parker, 17, was training there as a summer camp counsellor in July 1959.[^5] Victor Salvaneschi was elected president of the branch's Teen Club in May 1960, when the *Westmount Examiner* reported that two of the club's "fellows" had just been chosen as counsellors at "Kamp Kanawanna."[^6] It did not say which two.
+
+With four children the caretaker's house had become much too small. In 1964 Frank Nobbs drew up a plan for a new kitchen and another bedroom, which with a proper furnace would cost about $3,800. "Julien and his assistant would do the actual construction," the report said.[^7] Whether they ever got the chance is not recorded.
 
 ## Chewing gum, etc.
 
-One director after another praised him in print. In 1970 [[people/james-h-turner|Jim Turner]] wrote that he "once again did a fantastic job holding the camp together with chewing gum, etc."[^6] The report for 1973 marvelled at his good nature:[^7]
+One director after another praised him in print. In 1970 [[people/james-h-turner|Jim Turner]] wrote that he "once again did a fantastic job holding the camp together with chewing gum, etc."[^8] The report for 1973 marvelled at his good nature:[^9]
 
 > "How he ever manages to satisfy them all in addition to the regular work load and still keep smiling will always be a mystery to me."
 
-[[people/derek-walsh|Derek Walsh]] thanked him in 1974 and again in 1975, both times along with Olga Hall, the secretary. "Without these two fine people," said the second report, "we would not have gone as far as we have."[^8]
+[[people/derek-walsh|Derek Walsh]] thanked him in 1974 and again in 1975, both times along with Olga Hall, the secretary. "Without these two fine people," said the second report, "we would not have gone as far as we have."[^10]
 
-By 1976 his title was Maintenance Supervisor, and his son Yves was working with him.[^9] In 1977 they were a crew of five. They put up a new gate, replaced the camp sign, painted the Lodge, and repaired and repainted sixteen rowboats, on top of the ordinary repairs. The bulldozers had come that summer for [[site/kanawana-land|a new camp that was never built]]. Walsh was full of admiration for Julien Tassé in his report for 1977:[^10]
+By 1976 his title was Maintenance Supervisor, and his son Yves was working with him.[^11] In 1977 they were a crew of five. They put up a new gate, replaced the camp sign, painted the Lodge, and repaired and repainted sixteen rowboats, on top of the ordinary repairs. The bulldozers had come that summer for [[site/kanawana-land|a new camp that was never built]]. Walsh was full of admiration for Julien Tassé in his report for 1977:[^12]
 
 > "I'm still overwhelmed at the amount of patching up, transplants, repair work and construction that this man does every summer. Kanawana is truly fortunate to have such a capable caretaker as Julien, particularly during this time of construction and renovation."
 
-On the thank-you plaque that was painted for the staff of 1979, nearly everybody has a first and last name. The caretaker's family are simply "The Tassé's."[^11] The staff list for that summer calls Julien the Site Manager, with Yves and Mario Tassé on maintenance.[^12]
+On the thank-you plaque that was painted for the staff of 1979, nearly everybody has a first and last name. The caretaker's family are simply "The Tassé's."[^13] The staff list for that summer calls Julien the Site Manager, with Yves and Mario Tassé on maintenance.[^14]
 
 ## Father and son
 
-Julien and Yves were together on the Advance Guard's plaque in 1986, painted around a great fist gripping a post.[^13] In those years the camp's big maples were dying, and it fell to the Tassés to cut them down, a story told in [[traditions/acid-rain|The Stranger with the Chainsaw]].
+Julien and Yves were together on the Advance Guard's plaque in 1986, painted around a great fist gripping a post.[^15] In those years the camp's big maples were dying, and it fell to the Tassés to cut them down, a story told in [[traditions/acid-rain|The Stranger with the Chainsaw]].
 
 ![Advance Guard 86 plaque, with a painted fist gripping a post](../../assets/images/plaques/advance-guard-1986.jpg)
 *The Advance Guard of 1986, with Yves Tassé at the top left and Julien at the top right. Copyright All rights reserved by Kanawana.*
 
-Both of them are on the staff plaque of 1990 as well.[^14] It is the last one known with Julien's name.
+Both of them are on the staff plaque of 1990 as well.[^16] It is the last one known with Julien's name.
 
 ## Salle Julien Tassé
 
-He died a few years later, some time between about 1992 and 1995. The camp named [[site/dining-hall|the dining hall]] after him, the Salle Julien Tassé.[^15] The name never caught on, and campers still call it the dining hall. But that is where the plaques are, so he is up on the walls, four times by name and once with his family.
+He died a few years later, some time between about 1992 and 1995. The camp named [[site/dining-hall|the dining hall]] after him, the Salle Julien Tassé.[^17] The name never caught on, and campers still call it the dining hall. But that is where the plaques are, so he is up on the walls, four times by name and once with his family.
 
 ## Related Articles
 
@@ -73,14 +75,16 @@ He died a few years later, some time between about 1992 and 1995. The camp named
 [^2]: *Kamp Kanawana Annual Report 1964*. <!-- f_2387 src_ia_kanawana_report_1964 -->
 [^3]: *Kamp Kanawana Annual Report 1965*. <!-- f_2399 src_ia_kanawana_report_1965 -->
 [^4]: "Advance Guard" plaques of 1963 and 1964, Kanawana dining hall. <!-- f_1588 f_1589 src_flickr_kanawana_plaque_album -->
-[^5]: *Kamp Kanawana Annual Report 1964*, "Caretaker's House." <!-- src_ia_kanawana_report_1964 -->
-[^6]: *Kamp Kanawana Annual Report 1970*. <!-- src_ia_kanawana_report_1970 -->
-[^7]: *Kamp Kanawana Director's Report 1973*. <!-- src_ia_kanawana_report_1973 -->
-[^8]: *Kamp Kanawana Director's Report*, 1974 and 1975. <!-- src_ia_kanawana_report_1974 src_ia_kanawana_report_1975 -->
-[^9]: *Kamp Kanawana Director's Report 1976*, staff list. That Yves was his son is from the recollections of Matt Aronson. <!-- f_2439 src_ia_kanawana_directors_report_1976 src_oral_aronson_tasse_family -->
-[^10]: *Kamp Kanawana Director's Report 1977*. <!-- f_5824 src_ia_kanawana_report_1977 -->
-[^11]: "To the Staff of '79" plaque, Kanawana dining hall. <!-- f_1703 src_flickr_kanawana_plaque_album -->
-[^12]: *Kamp Kanawana Director's Report 1979*, staff list. <!-- f_2451 src_ia_kanawana_report_1979 -->
-[^13]: "Advance Guard '86" plaque, Kanawana dining hall. <!-- f_1590 src_flickr_kanawana_plaque_album -->
-[^14]: "The Staff of 1990" plaque, Kanawana dining hall. <!-- f_1704 src_flickr_kanawana_plaque_album -->
-[^15]: Oral history, Matt Aronson, 28 August 2026. <!-- f_2357 f_2358 src_oral_aronson_julien_tasse_caretaker -->
+[^5]: *Westmount Examiner*, 17 July 1959, p. 15. That the names belong to the same people is likely but not proved. <!-- f_6358 src_westmount_examiner_1959_07_17 -->
+[^6]: "Y Teen Club holds final '60 meeting," *Westmount Examiner*, 20 May 1960, p. 9. <!-- f_6359 src_westmount_examiner_1960_05_20 -->
+[^7]: *Kamp Kanawana Annual Report 1964*, "Caretaker's House." <!-- src_ia_kanawana_report_1964 -->
+[^8]: *Kamp Kanawana Annual Report 1970*. <!-- src_ia_kanawana_report_1970 -->
+[^9]: *Kamp Kanawana Director's Report 1973*. <!-- src_ia_kanawana_report_1973 -->
+[^10]: *Kamp Kanawana Director's Report*, 1974 and 1975. <!-- src_ia_kanawana_report_1974 src_ia_kanawana_report_1975 -->
+[^11]: *Kamp Kanawana Director's Report 1976*, staff list. That Yves was his son is from the recollections of Matt Aronson. <!-- f_2439 src_ia_kanawana_directors_report_1976 src_oral_aronson_tasse_family -->
+[^12]: *Kamp Kanawana Director's Report 1977*. <!-- f_5824 src_ia_kanawana_report_1977 -->
+[^13]: "To the Staff of '79" plaque, Kanawana dining hall. <!-- f_1703 src_flickr_kanawana_plaque_album -->
+[^14]: *Kamp Kanawana Director's Report 1979*, staff list. <!-- f_2451 src_ia_kanawana_report_1979 -->
+[^15]: "Advance Guard '86" plaque, Kanawana dining hall. <!-- f_1590 src_flickr_kanawana_plaque_album -->
+[^16]: "The Staff of 1990" plaque, Kanawana dining hall. <!-- f_1704 src_flickr_kanawana_plaque_album -->
+[^17]: Oral history, Matt Aronson, 28 August 2026. <!-- f_2357 f_2358 src_oral_aronson_julien_tasse_caretaker -->

@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 6320,
+  "fact_count": 6321,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -113825,6 +113825,23 @@
         "Grant Purvis"
       ],
       "date_ref": "1959-07-17",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6359",
+      "claim": "The Westmount Examiner, 20 May 1960, p. 9, \"Y Teen Club holds final '60 meeting\": the Teen Club of the Westmount YMCA, for ages 15 to 19, had \"two fellows chosen for camp counselling positions with Kamp Kanawanna\" (sic), who are not named. The new executive: president Victor Salvaneschi, treasurer Charles McCambridge, dance convenor Eddie Toppin, special events Bill Gordon. A Vic Salvaneschi is on the Advance Guard 64 plaque (f_1589) with a Ron Parker (see f_6358); that these are the same people is an inference from the names.",
+      "sources": [
+        "src_westmount_examiner_1960_05_20"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Victor Salvaneschi",
+        "Westmount YMCA"
+      ],
+      "date_ref": "1960-05-20",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "ralph_loop"

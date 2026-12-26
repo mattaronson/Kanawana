@@ -13866,6 +13866,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-26T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -13882,7 +13888,9 @@
         "f_2439",
         "f_5824",
         "f_2399",
-        "f_2451"
+        "f_2451",
+        "f_6358",
+        "f_6359"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
@@ -13897,6 +13905,8 @@
         "src_ia_kanawana_report_1979",
         "src_oral_aronson_julien_tasse_caretaker",
         "src_oral_aronson_tasse_family",
+        "src_westmount_examiner_1959_07_17",
+        "src_westmount_examiner_1960_05_20",
         "src_ymf_1965_the_chestnut"
       ],
       "open_questions": 5,
@@ -13915,7 +13925,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 1144
+      "word_count": 1261
     },
     {
       "article_id": "derek-walsh",
