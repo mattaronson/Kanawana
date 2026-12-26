@@ -1,7 +1,7 @@
 # Values for Living: The Tent Group in the 1950s
 
-*Status: draft | Sources: 10*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 11*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -16,15 +16,17 @@ It began simply. In 1955 "each tent group of 7 campers planned their own program
 
 ## Nine values
 
-Meanwhile the YMCA was examining itself. In 1953 the Montreal association "set in motion a long-term examination of its goals." It was "five years in the process," and it ended in a document called *Values for Living*. There were nine of them:[^2]
+Meanwhile the YMCA was examining itself. In 1953 the Montreal association "set in motion a long-term examination of its goals." It was "five years in the process," and it ended in a document called *Values for Living*. There were nine values:[^2]
 
 > Healthy and Fit; Intelligent and Reasonable; Emotionally Healthy; Self-Reliant and Responsible; Socially Co-operative; Re-Creative; Motivated by Principle; Spiritually Vital; Aesthetically Appreciative.
 
-Kanawana did not wait for the final version. The report on the summer of 1957 says that it was "the second successive year" the camp had been run within the new framework. It also says that staff were taking an interest in "evaluating the causes of individual behaviour," rather than simply dealing with trouble when it came.[^3]
+Below the nine, *Values for Living* named three settings to practise them in: "In the Family," "In Work or School" and "In the Community."[^3]
+
+Kanawana did not wait for the final version. The report on the summer of 1957 says that it was "the second successive year" the camp had been run within the new framework. It also says that staff were taking an interest in "evaluating the causes of individual behaviour," rather than simply dealing with trouble when it came.[^4]
 
 ## "Program is everything that happens to a boy"
 
-By 1958 the camp could say in plain words what it was trying to do:[^4]
+By 1958 the camp could say in plain words what it was trying to do:[^5]
 
 > "Program is everything that happens to a boy... not just the organized activities. It is the medium for influencing growth toward Values for Living. At Kanawana in 1958 the entire program emphasis centered on the tent group. The counsellor tried to know each of his seven boys well enough that he could help them work out a satisfying set of activities suited to their own interests."
 
@@ -34,19 +36,19 @@ Nothing was exempt. "All program including camp traditions were appraised," the 
 
 ## Operation P.G.D.
 
-The counsellors had to learn a new job. In 1959 the camp's committee approved a way of training them called Planned Group Development, or "Operation P.G.D." Counsellors were taught to notice when something ordinary at camp was teaching a boy something, and to spot a boy who was having trouble.[^5]
+The counsellors had to learn a new job. In 1959 the camp's committee approved a way of training them called Planned Group Development, or "Operation P.G.D." Counsellors were taught to notice when something ordinary at camp was teaching a boy something, and to spot a boy who was having trouble.[^6]
 
-The YMCA was delighted with the results. "Most important of all, the results encouraged branches to implement the new-type leader training sessions in their fall schedules." Then it allowed itself a flourish: "The new hypothesis of the decade had been proven."[^6]
+The YMCA was delighted with the results. "Most important of all, the results encouraged branches to implement the new-type leader training sessions in their fall schedules." Then it allowed itself a flourish: "The new hypothesis of the decade had been proven."[^7]
 
-For the next two summers the campers' own days ran on the same lines. The idea was to use "the relationships between small groups of campers as educational tools for the benefit of each camper."[^7] Staff training grew longer. It began in May with three meetings in the city and practice in a branch swimming pool, and ended with six days at camp in 1960 and seven in 1961.[^8]
+For the next two summers the campers' own days ran on the same lines. The idea was to use "the relationships between small groups of campers as educational tools for the benefit of each camper."[^8] Staff training grew longer. It began in May with three meetings in the city and practice in a branch swimming pool, and ended with six days at camp in 1960 and seven in 1961.[^9]
 
 ## Did it work?
 
-Somebody thought to check. In the summer of 1960 [[people/hedley-dimock|Hedley G. Dimock]], who trained staff for the Montreal Y, began a study of Kanawana's counsellors. It was paid for with a $1,200 grant from the Zeller Family Foundation.[^9] The YMCA's report for that year said that "the change of attitudes and temperament in selected camp counsellors has been successfully measured." It did not say what the change was, and the next year's report only repeated the sentence.
+Somebody thought to check. In the summer of 1960 [[people/hedley-dimock|Hedley G. Dimock]], who trained staff for the Montreal Y, began a study of Kanawana's counsellors. It was paid for with a $1,200 grant from the Zeller Family Foundation.[^10] The YMCA's report for that year said that "the change of attitudes and temperament in selected camp counsellors has been successfully measured." It did not say what the change was, and the next year's report only repeated the sentence.
 
 ## Still seven
 
-The language of the 1950s faded. The number did not. When the YMCA announced Kanawana's season of 1969, a year after the first girls arrived, it promised "one counsellor for every seven campers."[^10]
+The language of the 1950s faded. The number did not. When the YMCA announced Kanawana's season of 1969, a year after the first girls arrived, it promised "one counsellor for every seven campers."[^11]
 
 ## Related Articles
 
@@ -60,11 +62,12 @@ The language of the 1950s faded. The number did not. When the YMCA announced Kan
 
 [^1]: YMCA of Montreal, annual report for 1955. <!-- f_5086 src_ymf_sgw_ymca_annual_report_1955 -->
 [^2]: YMCA of Montreal, annual report for 1959, short version. <!-- f_5256 src_ia_sgw_ymca_annual_report_1959_short -->
-[^3]: YMCA of Montreal, annual report for 1957. <!-- f_5084 src_ymf_sgw_ymca_annual_report_1957 -->
-[^4]: YMCA of Montreal, annual report for 1958. The next two paragraphs are from the same report. <!-- f_5084 src_ymf_sgw_ymca_annual_report_1958 -->
-[^5]: YMCA of Montreal, annual report for 1959, short version. <!-- f_5256 src_ia_sgw_ymca_annual_report_1959_short -->
-[^6]: YMCA of Montreal, annual report for 1959, short version. Kanawana was one of several places where the YMCA tried out new methods in the 1950s. Others were a branch in the northeast of the city and one in Notre-Dame-de-Grâce. <!-- src_ia_sgw_ymca_annual_report_1959_short -->
-[^7]: YMCA of Montreal, annual report for 1961. <!-- f_5088 src_ymf_sgw_ymca_annual_report_1961 -->
-[^8]: YMCA of Montreal, annual reports for 1960 and 1961. <!-- f_5088 src_ymf_sgw_ymca_annual_report_1960 src_ymf_sgw_ymca_annual_report_1961 -->
-[^9]: YMCA of Montreal, annual reports for 1960 and 1961. The reports do not say that Dimock designed Planned Group Development. <!-- f_5087 src_ymf_sgw_ymca_annual_report_1960 src_ymf_sgw_ymca_annual_report_1961 -->
-[^10]: Montreal YMCA news release, 13 May 1969. <!-- f_5100 src_ymf_news_release_1969_05_13_202501 -->
+[^3]: YMCA of Montreal, annual report, 1959, short version. <!-- f_6353 src_ia_sgw_ymca_annual_report_1959_short -->
+[^4]: YMCA of Montreal, annual report for 1957. <!-- f_5084 src_ymf_sgw_ymca_annual_report_1957 -->
+[^5]: YMCA of Montreal, annual report for 1958. The next two paragraphs are from the same report. <!-- f_5084 src_ymf_sgw_ymca_annual_report_1958 -->
+[^6]: YMCA of Montreal, annual report for 1959, short version. <!-- f_5256 src_ia_sgw_ymca_annual_report_1959_short -->
+[^7]: YMCA of Montreal, annual report for 1959, short version. Kanawana was one of several places where the YMCA tried out new methods in the 1950s. Others were a branch in the northeast of the city and one in Notre-Dame-de-Grâce. <!-- src_ia_sgw_ymca_annual_report_1959_short -->
+[^8]: YMCA of Montreal, annual report for 1961. <!-- f_5088 src_ymf_sgw_ymca_annual_report_1961 -->
+[^9]: YMCA of Montreal, annual reports for 1960 and 1961. <!-- f_5088 src_ymf_sgw_ymca_annual_report_1960 src_ymf_sgw_ymca_annual_report_1961 -->
+[^10]: YMCA of Montreal, annual reports for 1960 and 1961. The reports do not say that Dimock designed Planned Group Development. <!-- f_5087 src_ymf_sgw_ymca_annual_report_1960 src_ymf_sgw_ymca_annual_report_1961 -->
+[^11]: Montreal YMCA news release, 13 May 1969. <!-- f_5100 src_ymf_news_release_1969_05_13_202501 -->

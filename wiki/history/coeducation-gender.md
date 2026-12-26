@@ -1,7 +1,7 @@
 # Coeducation and Gender at Kanawana
 
-*Status: draft | Sources: 22*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 23*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -54,40 +54,42 @@ The boys' and girls' sections were physically apart, but they shared campfires, 
 
 At the back of the report the director, [[people/james-h-turner|James H. Turner]], made the case for carrying on, and it was very much a case for 1970. Young people were growing up in a society that had "confused and frustrated" them, with "double standards and taboos," and were deciding for themselves about drugs and sex. If the camp was going to talk with them about it, "I see this done, as it is in the city, in a coed setting." The Y's old single-sex teen clubs had already gone. Kanawana could reach the young through canoe tripping, he added, "a different type of 'trip' to turn them on."[^10]
 
-There was a price. More campers meant more tent platforms squeezed in among the old ones, and with them "a feeling of overcrowding and lack of privacy." Support facilities, "parliaments" and staff quarters among them, had not kept up.[^11] The report also passed on comments from staff and parents about "the 'smell' at camp," and put it down to septic tanks "inadequate for the size and type (coed) of camp we operate."[^12]
+Parents still wondered. In 1974 the *Gazette* put the question to the camp, and the director, [[people/derek-walsh|Derek Walsh]], did his best to calm everyone down. "Many parents believe camp is a great way to get away from a boyfriend or girlfriend," he said. "But there's not much pairing off in this atmosphere and the learning experience seems more natural."[^11]
+
+There was a price. More campers meant more tent platforms squeezed in among the old ones, and with them "a feeling of overcrowding and lack of privacy." Support facilities, "parliaments" and staff quarters among them, had not kept up.[^12] The report also passed on comments from staff and parents about "the 'smell' at camp," and put it down to septic tanks "inadequate for the size and type (coed) of camp we operate."[^13]
 
 ## Power to the women
 
-In 1972 nine paddlers set out on the camp's first all-female canoe trip, and left a plaque to say so.[^13]
+In 1972 nine paddlers set out on the camp's first all-female canoe trip, and left a plaque to say so.[^14]
 
 ![Kanawana's First All Female Canoe Trip, 1972](../../assets/images/plaques/kanawanas-first-all-female-trip-1972.jpg)
 *"Kanawana's First All Female Canoe Trip 1972," with a petal for each paddler and a motto: "Power to the Women!" Copyright All rights reserved by Kanawana.*
 
-By January 1975 a national directory listed Kanawana with places for 90 boys and 90 girls.[^14] Its wilderness program, [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]], was slower to change. The same directory gave it 15 boys and 5 girls.[^15]
+By January 1975 a national directory listed Kanawana with places for 90 boys and 90 girls.[^15] Its wilderness program, [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]], was slower to change. The same directory gave it 15 boys and 5 girls.[^16]
 
 ![Senior Girls plaque, 1973](../../assets/images/plaques/senior-girls-1973.jpg)
 *The Senior Girls of 1973, on the Taureau Reservoir. Copyright All rights reserved by Kanawana.*
 
-By then the camp had settled into four parallel sections, two for girls and two for boys.[^16] In April 1978 its staff bulletin was looking for a Junior Girls Section Director.[^17] By the early 1980s the names were the ones campers know today. Pioneers and Pathfinders were for girls, and Woodsmen and Coureurs des Bois were for boys, although all four had been invented for boys in 1959. [[traditions/section-names|Section Names]] has that history.
+By then the camp had settled into four parallel sections, two for girls and two for boys.[^17] In April 1978 its staff bulletin was looking for a Junior Girls Section Director.[^18] By the early 1980s the names were the ones campers know today. Pioneers and Pathfinders were for girls, and Woodsmen and Coureurs des Bois were for boys, although all four had been invented for boys in 1959. [[traditions/section-names|Section Names]] has that history.
 
 ![Junior Girls plaque, 1992](../../assets/images/plaques/junior-girls-1992.jpg)
 *Junior Girls, 1992. Copyright All rights reserved by Kanawana.*
 
 ## Out of the boys' sight
 
-Even in a coeducational camp, there were reasons to keep some things apart. About 2004 nine girls from the Pathfinders spent several days on the river, through cold and a thunderstorm. Their counsellor later explained, in French, what a canoe trip like that was for:[^18]
+Even in a coeducational camp, there were reasons to keep some things apart. About 2004 nine girls from the Pathfinders spent several days on the river, through cold and a thunderstorm. Their counsellor later explained, in French, what a canoe trip like that was for:[^19]
 
 > "You learn to know yourself, to be genuinely yourself, unadorned and out of the boys' gaze. It is a good moment for making friendships."
 
 ## Beyond boys and girls
 
-In 2022 Kanawana launched the Mountaineers, "an all gender tent to provide a safe and welcoming environment for transgender, non-binary, and gender non-conforming campers."[^19] [[people/kate-taylor|Kate Taylor]], who directed the camp, said that anyone could choose it, though most of the requests came from teenagers. Taylor also pointed out that Kanawana was not the first camp in Quebec to offer such a choice.[^20]
+In 2022 Kanawana launched the Mountaineers, "an all gender tent to provide a safe and welcoming environment for transgender, non-binary, and gender non-conforming campers."[^20] [[people/kate-taylor|Kate Taylor]], who directed the camp, said that anyone could choose it, though most of the requests came from teenagers. Taylor also pointed out that Kanawana was not the first camp in Quebec to offer such a choice.[^21]
 
-The camp has said publicly that it "Stands with Trans Campers." It promised to use campers' pronouns, to arrange safe and fair sleeping quarters whatever sex a camper was assigned at birth, and to train its staff.[^21]
+The camp has said publicly that it "Stands with Trans Campers." It promised to use campers' pronouns, to arrange safe and fair sleeping quarters whatever sex a camper was assigned at birth, and to train its staff.[^22]
 
 ## Today
 
-The program list that the camp published in 2026 gives a gender for every program. Younger campers still go to separate sections, and each of those is also open to non-binary campers. The long trips and the leadership programs are mixed.[^22]
+The program list that the camp published in 2026 gives a gender for every program. Younger campers still go to separate sections, and each of those is also open to non-binary campers. The long trips and the leadership programs are mixed.[^23]
 
 | Program | Ages | Open to |
 |---|---|---|
@@ -128,15 +130,16 @@ In 1968 the camp's cautious first step was to let in some ten-year-old girls. Ne
 [^8]: *Kamp Kanawana Annual Report 1970*, "Coed Camping." <!-- f_5677 src_ia_kanawana_report_1970 -->
 [^9]: *Kamp Kanawana Annual Report 1970*. <!-- src_ia_kanawana_report_1970 -->
 [^10]: *Kamp Kanawana Annual Report 1970*, appendix on coed camping. <!-- f_5678 src_ia_kanawana_report_1970 -->
-[^11]: *Kamp Kanawana Annual Report 1970*, appendix. It recommended keeping boys and girls of 9 to 12 in separate camps and running coed camps for those aged 13 to 17. No record says whether this was done. <!-- f_5679 src_ia_kanawana_report_1970 -->
-[^12]: *Kamp Kanawana Annual Report 1970*, "Health & Safety." <!-- f_5685 src_ia_kanawana_report_1970 -->
-[^13]: Plaque, "Kanawana's First All Female Canoe Trip 1972." An undated camp fact sheet calls it the first all-female Voyageur trip. <!-- f_1564 -->
-[^14]: *Canadian Camping*, directory issue, January 1975. The ages were 8 to 15. <!-- f_2287 src_ia_canadian_camping_collection -->
-[^15]: *Canadian Camping*, January 1975. The ages were 13 to 17. The directory does not say why there were fewer places for girls. <!-- f_3816 src_ia_canadian_camping_collection -->
-[^16]: Matt Aronson, December 2026. <!-- f_6336 src_oral_aronson_checklist_2026_12 -->
-[^17]: *Ka-News '78*, staff bulletin, 28 April 1978. <!-- f_5465 src_ymf_ka_news_1978_04_28 -->
-[^18]: Les YMCA du Québec, annual report, 2007, French edition. Translated from the French: "on apprend à se connaître, à être véritablement soi-même, sans fard et à l'abri du regard des garçons. C'est un moment propice pour nouer des liens d'amitié." <!-- f_5761 src_ymf_sgw_ymca_annual_report_2007_fr -->
-[^19]: YMCAs of Quebec, summer camp pages, https://www.ymcaquebec.org/en/summer-camp-kanawana. <!-- f_0830 src_ymcaq_kanawana_session_pages_2026 -->
-[^20]: Montreal Families, "Gender-Expansive Options at Summer Camp."
-[^21]: "Camp YMCA Kanawana Stands with Trans Campers," official Facebook post, undated. <!-- f_1818 src_facebook_trans_inclusion -->
-[^22]: Camp YMCA Kanawana, "Find a Summer Camp," September 2026, https://www.ymcaquebec.org/en/summer-camp-kanawana/programs. The table leaves out variations on the main sections. The Mountaineers are not on the list, and it is not clear whether the tent is still offered. <!-- f_5612 src_ymcaq_kanawana_programs_2026 -->
+[^11]: "Take time to choose the right camp," *The Gazette* (Montreal), 18 April 1974, p. 27. <!-- f_6349 src_newspapers_gazette_1974 -->
+[^12]: *Kamp Kanawana Annual Report 1970*, appendix. It recommended keeping boys and girls of 9 to 12 in separate camps and running coed camps for those aged 13 to 17. No record says whether this was done. <!-- f_5679 src_ia_kanawana_report_1970 -->
+[^13]: *Kamp Kanawana Annual Report 1970*, "Health & Safety." <!-- f_5685 src_ia_kanawana_report_1970 -->
+[^14]: Plaque, "Kanawana's First All Female Canoe Trip 1972." An undated camp fact sheet calls it the first all-female Voyageur trip. <!-- f_1564 -->
+[^15]: *Canadian Camping*, directory issue, January 1975. The ages were 8 to 15. <!-- f_2287 src_ia_canadian_camping_collection -->
+[^16]: *Canadian Camping*, January 1975. The ages were 13 to 17. The directory does not say why there were fewer places for girls. <!-- f_3816 src_ia_canadian_camping_collection -->
+[^17]: Matt Aronson, December 2026. <!-- f_6336 src_oral_aronson_checklist_2026_12 -->
+[^18]: *Ka-News '78*, staff bulletin, 28 April 1978. <!-- f_5465 src_ymf_ka_news_1978_04_28 -->
+[^19]: Les YMCA du Québec, annual report, 2007, French edition. Translated from the French: "on apprend à se connaître, à être véritablement soi-même, sans fard et à l'abri du regard des garçons. C'est un moment propice pour nouer des liens d'amitié." <!-- f_5761 src_ymf_sgw_ymca_annual_report_2007_fr -->
+[^20]: YMCAs of Quebec, summer camp pages, https://www.ymcaquebec.org/en/summer-camp-kanawana. <!-- f_0830 src_ymcaq_kanawana_session_pages_2026 -->
+[^21]: Montreal Families, "Gender-Expansive Options at Summer Camp."
+[^22]: "Camp YMCA Kanawana Stands with Trans Campers," official Facebook post, undated. <!-- f_1818 src_facebook_trans_inclusion -->
+[^23]: Camp YMCA Kanawana, "Find a Summer Camp," September 2026, https://www.ymcaquebec.org/en/summer-camp-kanawana/programs. The table leaves out variations on the main sections. The Mountaineers are not on the list, and it is not clear whether the tent is still offered. <!-- f_5612 src_ymcaq_kanawana_programs_2026 -->

@@ -46,7 +46,12 @@ Today the camp has a Non Nobis Solum Committee, a group of volunteers who can be
 
 ## Kampers under kanvas
 
-The K goes back almost as far as the camp on Lake Kanawana. *The Gazette* reported in July 1913 that two groups of boys had left for "Kamp Kanawana."[^16] In November of that year the campers held a reunion banquet. The menu is signed "Kross," and its author got carried away:[^17]
+The K goes back almost as far as the camp on Lake Kanawana. *The Gazette* reported in July 1913 that two groups of boys had left for "Kamp Kanawana."[^16]
+
+![A newspaper paragraph headed Kamp Kanawana](../../assets/images/newspapers/1913-gazette-kamp-kanawana.png)
+*"Kamp Kanawana," The Gazette, 7 July 1913. Public domain.*
+
+In November of that year the campers held a reunion banquet. The menu is signed "Kross," and its author got carried away:[^17]
 
 > "Kamp Kanawana Kampers' Kluster to kandidly re-konsider their kapricious kapers and knavery under kanvas."
 

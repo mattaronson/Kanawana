@@ -1,7 +1,7 @@
 # The Council Ring
 
 *Status: draft | Sources: 30*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -94,7 +94,7 @@ The title of "Chief" for the on-site director, a leftover from the days of the p
 
 ## Sources
 
-[^1]: *The Gazette* (Montreal), 11 July 1918. The paper's spelling of the name is garbled; the League's secretary was Philip D. Fagans. <!-- f_0440 f_1404 src_newspapers_gazette_1918 -->
+[^1]: *The Gazette* (Montreal), 11 July 1918. <!-- f_0440 f_1404 src_newspapers_gazette_1918 -->
 [^2]: Kamp Kanawana brochure, 1922. <!-- f_0304 src_brochure_1922 -->
 [^3]: Grace McMorris, "An Experience That Lasts a Lifetime," MA thesis, Concordia University, 2023, citing the camp's season report for 1922. *The Green Triangle* of 13 August 1932 says the ring was "first erected" some twelve or fifteen years earlier, which would be between about 1917 and 1920. <!-- f_0231 f_0232 src_mcmorris_thesis -->
 [^4]: *The Gas Bag*, 1923. <!-- f_0323 f_2119 src_gas_bag_1923 -->

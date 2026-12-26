@@ -1,7 +1,7 @@
 # Kanawana in Film, Print and Art
 
-*Status: draft | Sources: 26*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 27*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -20,35 +20,40 @@ The paper kept coming back. In July 1913 it reported two detachments of boys set
 
 The *Ottawa Journal* was there on 10 August 1967 when paddlers from the camping movement's great centennial canoe relay reached the capital.[^5] Kanawana's part in that is in [[history/centennial-1967|Paddling to Ottawa]].
 
-In more recent years the news has been harder. When the pandemic kept overnight camps shut in 2020 and 2021, [[people/sean-day|Sean Day]] explained to the CBC why Kanawana could not simply open its gates to more than 250 campers at once.[^6] In March 2026 a feature in the Postmedia papers, paid for by the YMCAs of Québec, was called "Rewilding childhood: How one summer camp is tackling nature-deficit disorder among Montreal youth."[^7]
+In April 1974 the *Gazette* gave a full page to choosing a summer camp, and Kanawana was all over it. It was listed first among the camps for both boys and girls. Two weeks cost $170, with a membership in the Y thrown in, and a month cost $330.[^6] The director, [[people/derek-walsh|Derek Walsh]], explained how a modern camp was run.
+
+In more recent years the news has been harder. When the pandemic kept overnight camps shut in 2020 and 2021, [[people/sean-day|Sean Day]] explained to the CBC why Kanawana could not simply open its gates to more than 250 campers at once.[^7] In March 2026 a feature in the Postmedia papers, paid for by the YMCAs of Québec, was called "Rewilding childhood: How one summer camp is tackling nature-deficit disorder among Montreal youth."[^8]
 
 ## Moving pictures
 
-Mr. and Mrs. Frank Lawes of London were travelling the world in 1918, filming the work of the YMCA. They stopped at Kanawana that July, and a reel of the camp was to be added to their collection.[^8] It has not been found.
+Mr. and Mrs. Frank Lawes of London were travelling the world in 1918, filming the work of the YMCA. They stopped at Kanawana that July, and a reel of the camp was to be added to their collection.[^9] It has not been found.
 
-The next cameraman stayed longer. The camp's own history of the summer of 1935 says that "A Mr. Fowle, too, official government photographer, spent some time in camp taking both still and moving pictures." The *Green Triangle* welcomed Fowle as someone "who has done a great deal of work in all parts of Canada," and who would be teaching a class in photography besides. One Friday at noon Fowle gathered the whole camp for a "mass picture," and a print went up in the dining hall.[^9] Those pictures are missing too.
+![A newspaper paragraph headed At Camp Kanawana](../../assets/images/newspapers/1918-gazette-at-camp-kanawana.png)
+*The visit of Mr. and Mrs. Lawes, in The Gazette of 11 July 1918. Public domain.*
 
-The oldest film that can still be watched is from the 1960s. It is in colour and has no sound, and it shows campers swimming and diving. Concordia University, which keeps the YMCA's archives, has [put it online](https://www.youtube.com/watch?v=ZrUuQ1SU7q8).[^10] The same archives hold a silent film called *Camp Kanawana: Boating and Water Sports All Summer Long*, and a pair of public service announcements for the camp, one in English from March 1987 and one in French from December 1988.[^11]
+The next cameraman stayed longer. The camp's own history of the summer of 1935 says that "A Mr. Fowle, too, official government photographer, spent some time in camp taking both still and moving pictures." The *Green Triangle* welcomed Fowle as someone "who has done a great deal of work in all parts of Canada," and who would be teaching a class in photography besides. One Friday at noon Fowle gathered the whole camp for a "mass picture," and a print went up in the dining hall.[^10] Those pictures are missing too.
 
-The best-known film came in 1993. *Kamp Kanawana: The Experience that Lasts a Lifetime* runs nine minutes. Cathy Reeves directed it for Laurentien Productions and the Montreal YMCA, and the music is "On My Way to Kanawana," by Richard "Itch" Kerr.[^12] The title was already a camp slogan. "The experience that lasts a Lifetime!" had closed an advertisement for counsellors in the *McGill Daily* in February 1989.[^13] The song has its own history in [[traditions/camp-songs-cheers|Camp Songs and Cheers]].
+The oldest film that can still be watched is from the 1960s. It is in colour and has no sound, and it shows campers swimming and diving. Concordia University, which keeps the YMCA's archives, has [put it online](https://www.youtube.com/watch?v=ZrUuQ1SU7q8).[^11] The same archives hold a silent film called *Camp Kanawana: Boating and Water Sports All Summer Long*, and a pair of public service announcements for the camp, one in English from March 1987 and one in French from December 1988.[^12]
 
-In 2013 the community station CUTV sent a crew to a five-day youth summit at the camp, and its reporter did the introduction from a canoe on the lake.[^14] The first of those summits, a year earlier, had brought 50 young people to Kanawana at the end of August to talk about getting involved in their communities.[^15]
+The best-known film came in 1993. *Kamp Kanawana: The Experience that Lasts a Lifetime* runs nine minutes. Cathy Reeves directed it for Laurentien Productions and the Montreal YMCA, and the music is "On My Way to Kanawana," by Richard "Itch" Kerr.[^13] The title was already a camp slogan. "The experience that lasts a Lifetime!" had closed an advertisement for counsellors in the *McGill Daily* in February 1989.[^14] The song has its own history in [[traditions/camp-songs-cheers|Camp Songs and Cheers]].
+
+In 2013 the community station CUTV sent a crew to a five-day youth summit at the camp, and its reporter did the introduction from a canoe on the lake.[^15] The first of those summits, a year earlier, had brought 50 young people to Kanawana at the end of August to talk about getting involved in their communities.[^16]
 
 ## Voices on tape
 
-Some of the campers of the early 1960s were recorded. Among the tapes at Concordia is a reel marked "Interview with Woodsman," recorded on 24 August 1962. The Woodsmen were a section of the camp. Another, from 1963, is called "What is God?" and holds interviews with campers and staff. A third is labelled only "Homesick tape."[^16]
+Some of the campers of the early 1960s were recorded. Among the tapes at Concordia is a reel marked "Interview with Woodsman," recorded on 24 August 1962. The Woodsmen were a section of the camp. Another, from 1963, is called "What is God?" and holds interviews with campers and staff. A third is labelled only "Homesick tape."[^17]
 
 ## In other people's books
 
-*Jane, le renard et moi*, by Fanny Britt with pictures by Isabelle Arsenault, came out in Montreal in 2012. Its heroine, Hélène, is unhappy among her classmates, and dreads the class trip to an English immersion camp at Lake Kanawana. On the second-last evening she is sitting on the cabin porch when a fox comes up to her.[^17] The book won the Governor General's award for illustration in French children's books and was one of the *New York Times*'s best illustrated children's books of its year.[^18] It appeared in English in 2013 as *Jane, the Fox and Me*. School groups really do come to the camp, as [[traditions/groups-at-kanawana|Visiting Groups at Kanawana]] tells.
+*Jane, le renard et moi*, by Fanny Britt with pictures by Isabelle Arsenault, came out in Montreal in 2012. Its heroine, Hélène, is unhappy among her classmates, and dreads the class trip to an English immersion camp at Lake Kanawana. On the second-last evening she is sitting on the cabin porch when a fox comes up to her.[^18] The book won the Governor General's award for illustration in French children's books and was one of the *New York Times*'s best illustrated children's books of its year.[^19] It appeared in English in 2013 as *Jane, the Fox and Me*. School groups really do come to the camp, as [[traditions/groups-at-kanawana|Visiting Groups at Kanawana]] tells.
 
 [[people/notable-alumni/stuart-mclean|Stuart McLean]] was a counsellor long before he was a storyteller on the radio, and went back to the camp in *The Vinyl Cafe Notebooks* in 2010:
 
-> Kanawana is where I found my sea legs, where I was able to leave the shaky and uncertain turbulence of my adolescence behind.[^19]
+> Kanawana is where I found my sea legs, where I was able to leave the shaky and uncertain turbulence of my adolescence behind.[^20]
 
-In July 2005 McLean brought *The Vinyl Cafe* itself to camp and recorded a show there.[^20]
+In July 2005 McLean brought *The Vinyl Cafe* itself to camp and recorded a show there.[^21]
 
-Two family books remember the camp as well. In *The Box from Braunau* (2009), Jan Elvin tells the story of a father's war, and begins with a Quebec boyhood in the 1920s that included summers at Kanawana and a last-morning dip without bathing suits, "the camp ritual."[^21] In *Dear Sam* (2007), Janet Torge writes to a son, [[people/sam-lazarus|Sam Lazarus]], who had been a camper nearly every summer from the age of eight and then a counsellor.[^22]
+Two family books remember the camp as well. In *The Box from Braunau* (2009), Jan Elvin tells the story of a father's war, and begins with a Quebec boyhood in the 1920s that included summers at Kanawana and a last-morning dip without bathing suits, "the camp ritual."[^22] In *Dear Sam* (2007), Janet Torge writes to a son, [[people/sam-lazarus|Sam Lazarus]], who had been a camper nearly every summer from the age of eight and then a counsellor.[^23]
 
 ## A camper's poem
 
@@ -62,15 +67,15 @@ The camp has printed its campers' writing too. At the back of the director's rep
 > I think you know the name, of
 > This place, that I love
 > But, just in case you're not quite sure
-> It's Kanawana I'm thinking of.[^23]
+> It's Kanawana I'm thinking of.[^24]
 
 ## Pictures on the wall, and on the shirt
 
-In the spring of 1936 the Art Association of Montreal, now the Museum of Fine Arts, hung a linocut by the Montreal printmaker Doris Robertson. It was number 565 in the show, it was called *Camp Otoreke, Laurentians*, and it could be had for $7.[^24] The subject was Kanawana's older sister camp, [[site/camp-otoreke|Otoreke]]. Where the print is now is not known.
+In the spring of 1936 the Art Association of Montreal, now the Museum of Fine Arts, hung a linocut by the Montreal printmaker Doris Robertson. It was number 565 in the show, it was called *Camp Otoreke, Laurentians*, and it could be had for $7.[^25] The subject was Kanawana's older sister camp, [[site/camp-otoreke|Otoreke]]. Where the print is now is not known.
 
 The camp's own artists have mostly worked on cotton. The shirts have nearly always been drawn by the staff, and [[documents/kanawana-t-shirts-and-camp-art|T-Shirts and Camp Art]] shows some of what they came up with. The brochures, advertisements and birthday cards that brought new campers in are in [[documents/selling-kanawana|How Kanawana Found Its Campers]].
 
-The camp's photographs are easier to see than any of this. Its Flickr page has more than 4,400 of them, with albums for every session from 2010 to 2013.[^25] Concordia has put up two much older ones, from about 1910. One shows the camp truck. The other shows the raising of the flag.[^26]
+The camp's photographs are easier to see than any of this. Its Flickr page has more than 4,400 of them, with albums for every session from 2010 to 2013.[^26] Concordia has put up two much older ones, from about 1910. One shows the camp truck. The other shows the raising of the flag.[^27]
 
 ## Related Articles
 
@@ -91,24 +96,25 @@ The camp's photographs are easier to see than any of this. Its Flickr page has m
 [^3]: "At Camp Kanawana," *The Gazette* (Montreal), 11 July 1918. <!-- f_0437 f_0438 src_newspapers_gazette_1918 -->
 [^4]: *The Gazette* (Montreal), 5 August 1942. <!-- f_0851 src_gazette_1942_parade -->
 [^5]: *Ottawa Journal* coverage of August 1967, reproduced in Grace McMorris, "An Experience That Lasts a Lifetime" (MA thesis, Concordia University, 2023), figure 3.5. <!-- f_0695 src_mcmorris_thesis -->
-[^6]: "Summer sleepaway camps in jeopardy," CBC News, April 2021. <!-- f_1472 src_cbc_pandemic_camps_2021 -->
-[^7]: Ursula Leonowicz, "Rewilding childhood," Postmedia Content Works, 4 March 2026. <!-- src_postmedia_nature_deficit_2026 -->
-[^8]: "At Camp Kanawana," *The Gazette* (Montreal), 11 July 1918. <!-- f_0439 f_0608 src_newspapers_gazette_1918 -->
-[^9]: "A History of Kamp Kanawana," 1935; *The Green Triangle*, 20 and 27 July 1935. <!-- f_5512 f_5628 f_0130 src_history_1935 src_ymf_the_green_triangle_1935_07_20 src_ymf_the_green_triangle_1935_07_27 -->
-[^10]: *Kamp Kanawana*, 16 mm film, 1960s. YMCA of Montreal fonds, Concordia University, P0145-09-0087. <!-- src_concordia_p0145_full_findingaid_pdf -->
-[^11]: YMCA of Montreal fonds, Concordia University, P0145-09-0011, P0145-09-0135 and P0145-09-0134. <!-- f_2274 f_5604 src_concordia_p0145_full_findingaid_pdf -->
-[^12]: *Kamp Kanawana: The Experience that Lasts a Lifetime* (1993). YMCA of Montreal fonds, Concordia University, P0145-09-0034. <!-- f_1258 src_concordia_reeves_film src_concordia_p0145_full_findingaid_pdf -->
-[^13]: Advertisement, *The McGill Daily*, 20 February 1989, p. 14. <!-- f_5428 src_mcgill_daily_1989_02_20 -->
-[^14]: CUTV Montreal, "YMCA Sommet international de l'engagement jeunesse," 2013. <!-- f_5238 src_ia_cutv_ymca_youth_summit_2013 -->
-[^15]: YMCAs of Québec, community report, 2012. The summit ran from 30 August to 3 September. <!-- f_6281 -->
-[^16]: YMCA of Montreal fonds, Concordia University, P0145-11-0192, P0145-11-0196 and P0145-11-0193. The catalogue leaves some doubt whether the 1963 reel is number 0196 or 0197. <!-- f_2272 src_concordia_p0145_full_findingaid_pdf -->
-[^17]: Fanny Britt and Isabelle Arsenault, *Jane, le renard et moi* (Montréal: La Pastèque, 2012); in English, *Jane, the Fox and Me*, translated by Susan Ouriou (Groundwood Books, 2013). <!-- f_1306 src_goodreads_jane_fox_me src_booknode_jane_fox -->
-[^18]: Governor General's Literary Awards; *New York Times* Best Illustrated Children's Books. The book also won Joe Shuster Awards for its writer and its artist. <!-- f_1274 src_goodreads_jane_fox_me -->
-[^19]: Stuart McLean, *The Vinyl Cafe Notebooks* (Toronto: Viking Canada, 2010). <!-- f_4941 src_mclean_vinyl_cafe_notebooks_2010 -->
-[^20]: David C. Greer, "Stuart McLean," in *Dictionary of Literary Biography*, vol. 362: *Canadian Literary Humorists* (Detroit: Gale, 2011). <!-- f_4949 src_dlb_362_canadian_literary_humorists_2011 -->
-[^21]: Jan Elvin, *The Box from Braunau: In Search of My Father's War* (New York: AMACOM, 2009). <!-- f_4952 src_elvin_box_from_braunau_2009 -->
-[^22]: Janet Torge, *Dear Sam: Grieving the Death of My Son* (iUniverse, 2007). <!-- f_4953 src_torge_dear_sam_2007 -->
-[^23]: Kamp Kanawana, director's report, 1976. <!-- f_5661 src_ia_kanawana_directors_report_1976 -->
-[^24]: Evelyn de R. McMann, *Montreal Museum of Fine Arts, formerly Art Association of Montreal: Spring Exhibitions 1880-1970* (University of Toronto Press, 1988). <!-- f_5197 src_mcmann_aam_spring_exhibitions_1988 -->
-[^25]: YMCA Camp Kanawana, flickr.com/photos/kanawana. <!-- f_1545 src_flickr_kanawana -->
-[^26]: Concordia University Records Management and Archives, Flickr. <!-- f_1546 -->
+[^6]: Gerry Sparrow, "Summer camp: Something for every child," *The Gazette* (Montreal), 18 April 1974, p. 27. <!-- f_6349 src_newspapers_gazette_1974 -->
+[^7]: "Summer sleepaway camps in jeopardy," CBC News, April 2021. <!-- f_1472 src_cbc_pandemic_camps_2021 -->
+[^8]: Ursula Leonowicz, "Rewilding childhood," Postmedia Content Works, 4 March 2026. <!-- src_postmedia_nature_deficit_2026 -->
+[^9]: "At Camp Kanawana," *The Gazette* (Montreal), 11 July 1918. <!-- f_0439 f_0608 src_newspapers_gazette_1918 -->
+[^10]: "A History of Kamp Kanawana," 1935; *The Green Triangle*, 20 and 27 July 1935. <!-- f_5512 f_5628 f_0130 src_history_1935 src_ymf_the_green_triangle_1935_07_20 src_ymf_the_green_triangle_1935_07_27 -->
+[^11]: *Kamp Kanawana*, 16 mm film, 1960s. YMCA of Montreal fonds, Concordia University, P0145-09-0087. <!-- src_concordia_p0145_full_findingaid_pdf -->
+[^12]: YMCA of Montreal fonds, Concordia University, P0145-09-0011, P0145-09-0135 and P0145-09-0134. <!-- f_2274 f_5604 src_concordia_p0145_full_findingaid_pdf -->
+[^13]: *Kamp Kanawana: The Experience that Lasts a Lifetime* (1993). YMCA of Montreal fonds, Concordia University, P0145-09-0034. <!-- f_1258 src_concordia_reeves_film src_concordia_p0145_full_findingaid_pdf -->
+[^14]: Advertisement, *The McGill Daily*, 20 February 1989, p. 14. <!-- f_5428 src_mcgill_daily_1989_02_20 -->
+[^15]: CUTV Montreal, "YMCA Sommet international de l'engagement jeunesse," 2013. <!-- f_5238 src_ia_cutv_ymca_youth_summit_2013 -->
+[^16]: YMCAs of Québec, community report, 2012. The summit ran from 30 August to 3 September. <!-- f_6281 -->
+[^17]: YMCA of Montreal fonds, Concordia University, P0145-11-0192, P0145-11-0196 and P0145-11-0193. The catalogue leaves some doubt whether the 1963 reel is number 0196 or 0197. <!-- f_2272 src_concordia_p0145_full_findingaid_pdf -->
+[^18]: Fanny Britt and Isabelle Arsenault, *Jane, le renard et moi* (Montréal: La Pastèque, 2012); in English, *Jane, the Fox and Me*, translated by Susan Ouriou (Groundwood Books, 2013). <!-- f_1306 src_goodreads_jane_fox_me src_booknode_jane_fox -->
+[^19]: Governor General's Literary Awards; *New York Times* Best Illustrated Children's Books. The book also won Joe Shuster Awards for its writer and its artist. <!-- f_1274 src_goodreads_jane_fox_me -->
+[^20]: Stuart McLean, *The Vinyl Cafe Notebooks* (Toronto: Viking Canada, 2010). <!-- f_4941 src_mclean_vinyl_cafe_notebooks_2010 -->
+[^21]: David C. Greer, "Stuart McLean," in *Dictionary of Literary Biography*, vol. 362: *Canadian Literary Humorists* (Detroit: Gale, 2011). <!-- f_4949 src_dlb_362_canadian_literary_humorists_2011 -->
+[^22]: Jan Elvin, *The Box from Braunau: In Search of My Father's War* (New York: AMACOM, 2009). <!-- f_4952 src_elvin_box_from_braunau_2009 -->
+[^23]: Janet Torge, *Dear Sam: Grieving the Death of My Son* (iUniverse, 2007). <!-- f_4953 src_torge_dear_sam_2007 -->
+[^24]: Kamp Kanawana, director's report, 1976. <!-- f_5661 src_ia_kanawana_directors_report_1976 -->
+[^25]: Evelyn de R. McMann, *Montreal Museum of Fine Arts, formerly Art Association of Montreal: Spring Exhibitions 1880-1970* (University of Toronto Press, 1988). <!-- f_5197 src_mcmann_aam_spring_exhibitions_1988 -->
+[^26]: YMCA Camp Kanawana, flickr.com/photos/kanawana. <!-- f_1545 src_flickr_kanawana -->
+[^27]: Concordia University Records Management and Archives, Flickr. <!-- f_1546 -->

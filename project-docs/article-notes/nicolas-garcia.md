@@ -7,7 +7,7 @@
 
 ## Needs a decision
 
-1. Who directed the camp at the lake in the summers of 2009 to 2012? Garcia's directorship is settled for 2005 to 2008. The 2009 guide and the 2010 and 2011 contact pages still call Garcia "Chef de Camp," and from 2012 the title is "Coordonnateur du camp de vacances." No one else is named.
+1. Who directed the camp at the lake in the summers of 2009 to 2012? Garcia began in about 2008, by Matt Aronson's recollection; 2005 to 2007 are not certain. The 2009 guide and the 2010 and 2011 contact pages still call Garcia "Chef de Camp," and from 2012 the title is "Coordonnateur du camp de vacances." No one else is named.
 2. When did Kate Taylor take over? See the notes for [[people/kate-taylor|Kate Taylor]].
 
 ## Longer version

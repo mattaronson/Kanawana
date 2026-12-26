@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 6309,
+  "fact_count": 6316,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -7405,7 +7405,7 @@
     },
     {
       "fact_id": "f_0440",
-      "claim": "In summer 1918, Philip D. Fas-ana, secretary and organiser of the Woodcraft League of New York, visited Camp Kanawana and gave a demonstration of Woodcraft League work to the boys.",
+      "claim": "In summer 1918, Philip D. Fas-ana, secretary and organiser of the Woodcraft League of New York, visited Camp Kanawana and gave a demonstration of Woodcraft League work to the boys. || CORRECTION 2026-12-26: the printed page gives the name correctly as Philip D. Fagans. See f_6352.",
       "sources": [
         "src_newspapers_gazette_1918"
       ],
@@ -12516,7 +12516,7 @@
     },
     {
       "fact_id": "f_0740",
-      "claim": "In February 1933, The Gazette reported on 'Music and Comedy in Fossils' Revue' associated with Kanawana, suggesting an alumni/reunion group called the 'Fossils'",
+      "claim": "In February 1933, The Gazette reported on 'Music and Comedy in Fossils' Revue' associated with Kanawana, suggesting an alumni/reunion group called the 'Fossils' || CORRECTION 2026-12-26: the Fossils were not a Kanawana alumni group. The article, now read, calls them the Fossils Club of Westmount, whose revue paid for boys to go to camp. See f_6350.",
       "sources": [
         "src_newspapers_gazette_1933"
       ],
@@ -13762,7 +13762,7 @@
     },
     {
       "fact_id": "f_0850",
-      "claim": "A Montreal Gazette article from February 24, 1933 titled 'Music and Comedy in Fossils' Revue' reveals an alumni group called 'the Fossils' connected to Camp Kanawana.",
+      "claim": "A Montreal Gazette article from February 24, 1933 titled 'Music and Comedy in Fossils' Revue' reveals an alumni group called 'the Fossils' connected to Camp Kanawana. || CORRECTION 2026-12-26: the Fossils were not a Kanawana alumni group. The article, now read, calls them the Fossils Club of Westmount, whose revue paid for boys to go to camp. See f_6350.",
       "sources": [
         "src_newspapers_gazette_1933"
       ],
@@ -24706,7 +24706,7 @@
     },
     {
       "fact_id": "f_1467",
-      "claim": "In July 1913, detachments of Montreal YMCA boys left the city for Kamp Kanawana, with a programme for boys aged 3 to 17 that included instruction in athletics, educational subjects, and Bible study.\n\n[PROVENANCE CORRECTED 2026-09-07 under p_492. This fact cites src_newspapers_com_gazette, whose ONLY cached artifact is `sources/cache/web-pages/newspapers_gazette_1897.txt` -- 533,742 bytes of which 2,148 are visible text, all of it newspapers.com navigation chrome plus the line 'YMCA Summer Camp Kanawana / Article from 07 Jul 1897 / The Gazette (Montreal, Quebec, Canada)'. The words 1913, 1918, 1942, Furey, Hamilton and detachment do not occur in it. The record's TITLE claims coverage of 1897, 1913, 1918, 1942 and 1962 and its char_count of 533,742 makes it look substantial; the char_count is 99.6 per cent JavaScript. So this fact's CONTENT is not supported by anything on disk. It is NOT deleted and NOT presumed false -- somebody read it somewhere in June 2026 -- but the citation does not carry it. WHAT COVERS IT INSTEAD: f_0607, on src_newspapers_gazette_1913, states the same 7 July 1913 Gazette report of two detachments and 'programme adapted for specific ages'. THE ONE THING THIS FACT ADDS AND f_0607 DOES NOT IS THE AGE RANGE, 'boys aged 3 to 17', AND THAT IS THE PART WITH NO COVER AT ALL. It is almost certainly a mis-scan -- the 1918 Gazette gives 'ages range from 12 to 17' and the 1936 CFCF script's youngest section is 'boys under twelve' -- but almost certainly is not a source. history/founding-1894.md already declined to print the range, writing 'a programme adapted for specific ages' instead, WITHOUT SAYING WHY; that silence is now written into the article. Treat 3 as unverified and do not print it.]",
+      "claim": "In July 1913, detachments of Montreal YMCA boys left the city for Kamp Kanawana, with a programme for boys aged 3 to 17 that included instruction in athletics, educational subjects, and Bible study.\n\n[PROVENANCE CORRECTED 2026-09-07 under p_492. This fact cites src_newspapers_com_gazette, whose ONLY cached artifact is `sources/cache/web-pages/newspapers_gazette_1897.txt` -- 533,742 bytes of which 2,148 are visible text, all of it newspapers.com navigation chrome plus the line 'YMCA Summer Camp Kanawana / Article from 07 Jul 1897 / The Gazette (Montreal, Quebec, Canada)'. The words 1913, 1918, 1942, Furey, Hamilton and detachment do not occur in it. The record's TITLE claims coverage of 1897, 1913, 1918, 1942 and 1962 and its char_count of 533,742 makes it look substantial; the char_count is 99.6 per cent JavaScript. So this fact's CONTENT is not supported by anything on disk. It is NOT deleted and NOT presumed false -- somebody read it somewhere in June 2026 -- but the citation does not carry it. WHAT COVERS IT INSTEAD: f_0607, on src_newspapers_gazette_1913, states the same 7 July 1913 Gazette report of two detachments and 'programme adapted for specific ages'. THE ONE THING THIS FACT ADDS AND f_0607 DOES NOT IS THE AGE RANGE, 'boys aged 3 to 17', AND THAT IS THE PART WITH NO COVER AT ALL. It is almost certainly a mis-scan -- the 1918 Gazette gives 'ages range from 12 to 17' and the 1936 CFCF script's youngest section is 'boys under twelve' -- but almost certainly is not a source. history/founding-1894.md already declined to print the range, writing 'a programme adapted for specific ages' instead, WITHOUT SAYING WHY; that silence is now written into the article. Treat 3 as unverified and do not print it.] || CORRECTION 2026-12-26: the page reads \"between the ages of 12 and 17\", not 3 to 17. See f_6351.",
       "sources": [
         "src_newspapers_com_gazette"
       ],
@@ -93895,7 +93895,7 @@
         "YMCA of Montreal",
         "Concordia University"
       ],
-      "claim": "[CORRECTED AGAIN 2026-09-07, ON THE QUERY THIS TIME: see f_5259. This enumeration used the TEXT QUERY q=\"ymca of montreal\" and reported 942 items. The Internet Archive has a COLLECTION of that name and it holds 1,120. The phrase query misses 181 items -- mostly 1962-63 news releases catalogued by their own headline -- almost all of which were already held here, so nothing was lost but the denominator was wrong. Corrected position: 1,120 in the collection, 653 held, 467 not, of which 435 are images and 32 are texts that were read tonight and found to carry no camp content. USE collection:ymca-montreal-fonds, NOT THE PHRASE.] [CORRECTED 2026-09-07 BY OPENING THE ITEM. I listed among the unread texts 'THE QUARTERLY REPORTER No. 1 (1856), the association's earliest periodical, five years after its founding.' THAT IS WRONG THREE WAYS AND I HAD IT FROM THE CATALOGUE RATHER THAN THE DOCUMENT. (1) THE ITEM IS A JUNE 1944 PERIODICAL, Vol. 18 No. 6, which REPRODUCES the Quarterly Reporter's front page as a historical curiosity; the Internet Archive's date field of 1856 is the date of the thing pictured, not of the thing scanned. (2) THE REPRODUCED TITLE PAGE READS 'JANUARY, 1858. NUMBER ONE', not 1856 -- and the 1944 caption beside it says the Reporter 'was published from 1856 through 1858', so the two do not agree and neither is adopted here. (3) IT IS NOT MONTREAL'S. The masthead reads 'PUBLISHED BY THE CONFEDERATION OF YOUNG MEN'S CHRISTIAN ASSOCIATIONS ... UNDER THE DIRECTION OF THE CENTRAL COMMITTEE AT CINCINNATI, O.' It is the North American confederation's organ. The 1944 caption does establish one useful thing: the Quarterly Reporter 'was succeeded by the Young Men's Christian Journal' and 'is the first of the many ancestors of the National Council Bulletin', which is the lineage of the run read under p_462. THE LESSON IS THE ONE THIS PROJECT ALREADY WROTE DOWN FOR THE YMCA YEAR BOOK: A CATALOGUE YEAR IS WORTHLESS. I repeated the error in the same week the inventory warning against it was written. The original record follows.] [SUPERSEDED 2026-09-07: THE MONTREAL YMCA FONDS ON THE INTERNET ARCHIVE IS FOUR TIMES THE SIZE OF WHAT THIS PROJECT HAS READ FROM IT, AND FORTY-SEVEN OF THE UNREAD ITEMS ARE TEXTS. An enumeration on 2026-09-07 (advancedsearch.php, q=\"ymca of montreal\", rows=1000) returns 942 items. Checked one by one against sources.json, kb/facts.json and the cache filenames: 458 are held or cited somewhere in this project and 484 ARE NOT. Of those 484, 437 are images and 47 are texts. THE FORTY-SEVEN TEXTS ARE THE FIND, and they are whole serial runs this project has never touched: THE QUARTERLY REPORTER No. 1 (1856), the association's earliest periodical, five years after its founding; the ANNUAL REPORT FOR 1874; CANADIAN MANHOOD, six issues 1914-1919; THE NEWS BULLETIN, about twenty issues from 1931 to 1949; the NATIONAL COUNCIL BULLETIN, about ten issues 1950-1968; a short-version annual report for 1959; bulletins of 1970 and 1982; and a French annual report for 2001-2002. Greps confirm the titles: 'Canadian Manhood', 'Quarterly Reporter' and 'National Council Bulletin' occur NOWHERE in this project, and the four hits on 'news bulletin' are a single 1970 bilingual release, a different publication. THE 437 IMAGES ARE NOT DISMISSED: they are city-branch photographs catalogued with generic titles -- Basketball, Norris Building, Gym, Day Camp Activity, Pool -- and because they are NOT catalogued by camp, a Kanawana photograph among them would never surface in a search on the camp's name. A TRAP WORTH THE LINE IT TAKES: the plain-text file in these items is named after the item's TITLE and not its identifier, so the obvious <identifier>_djvu.txt returns HTTP 404 with a 146-byte body. Read the file list from archive.org/metadata/<identifier> and take the name ending _djvu.txt. The full list of the 47 is cached.]",
+      "claim": "[CORRECTED AGAIN 2026-09-07, ON THE QUERY THIS TIME: see f_5259. This enumeration used the TEXT QUERY q=\"ymca of montreal\" and reported 942 items. The Internet Archive has a COLLECTION of that name and it holds 1,120. The phrase query misses 181 items -- mostly 1962-63 news releases catalogued by their own headline -- almost all of which were already held here, so nothing was lost but the denominator was wrong. Corrected position: 1,120 in the collection, 653 held, 467 not, of which 435 are images and 32 are texts that were read tonight and found to carry no camp content. USE collection:ymca-montreal-fonds, NOT THE PHRASE.] [CORRECTED 2026-09-07 BY OPENING THE ITEM. I listed among the unread texts 'THE QUARTERLY REPORTER No. 1 (1856), the association's earliest periodical, five years after its founding.' THAT IS WRONG THREE WAYS AND I HAD IT FROM THE CATALOGUE RATHER THAN THE DOCUMENT. (1) THE ITEM IS A JUNE 1944 PERIODICAL, Vol. 18 No. 6, which REPRODUCES the Quarterly Reporter's front page as a historical curiosity; the Internet Archive's date field of 1856 is the date of the thing pictured, not of the thing scanned. (2) THE REPRODUCED TITLE PAGE READS 'JANUARY, 1858. NUMBER ONE', not 1856 -- and the 1944 caption beside it says the Reporter 'was published from 1856 through 1858', so the two do not agree and neither is adopted here. (3) IT IS NOT MONTREAL'S. The masthead reads 'PUBLISHED BY THE CONFEDERATION OF YOUNG MEN'S CHRISTIAN ASSOCIATIONS ... UNDER THE DIRECTION OF THE CENTRAL COMMITTEE AT CINCINNATI, O.' It is the North American confederation's organ. The 1944 caption does establish one useful thing: the Quarterly Reporter 'was succeeded by the Young Men's Christian Journal' and 'is the first of the many ancestors of the National Council Bulletin', which is the lineage of the run read under p_462. THE LESSON IS THE ONE THIS PROJECT ALREADY WROTE DOWN FOR THE YMCA YEAR BOOK: A CATALOGUE YEAR IS WORTHLESS. I repeated the error in the same week the inventory warning against it was written. The original record follows.] [SUPERSEDED 2026-09-07: THE MONTREAL YMCA FONDS ON THE INTERNET ARCHIVE IS FOUR TIMES THE SIZE OF WHAT THIS PROJECT HAS READ FROM IT, AND FORTY-SEVEN OF THE UNREAD ITEMS ARE TEXTS. An enumeration on 2026-09-07 (advancedsearch.php, q=\"ymca of montreal\", rows=1000) returns 942 items. Checked one by one against sources.json, kb/facts.json and the cache filenames: 458 are held or cited somewhere in this project and 484 ARE NOT. Of those 484, 437 are images and 47 are texts. THE FORTY-SEVEN TEXTS ARE THE FIND, and they are whole serial runs this project has never touched: THE QUARTERLY REPORTER No. 1 (1856), the association's earliest periodical, five years after its founding; the ANNUAL REPORT FOR 1874; CANADIAN MANHOOD, six issues 1914-1919; THE NEWS BULLETIN, about twenty issues from 1931 to 1949; the NATIONAL COUNCIL BULLETIN, about ten issues 1950-1968; a short-version annual report for 1959; bulletins of 1970 and 1982; and a French annual report for 2001-2002. Greps confirm the titles: 'Canadian Manhood', 'Quarterly Reporter' and 'National Council Bulletin' occur NOWHERE in this project, and the four hits on 'news bulletin' are a single 1970 bilingual release, a different publication. THE 437 IMAGES ARE NOT DISMISSED: they are city-branch photographs catalogued with generic titles -- Basketball, Norris Building, Gym, Day Camp Activity, Pool -- and because they are NOT catalogued by camp, a Kanawana photograph among them would never surface in a search on the camp's name. A TRAP WORTH THE LINE IT TAKES: the plain-text file in these items is named after the item's TITLE and not its identifier, so the obvious <identifier>_djvu.txt returns HTTP 404 with a 146-byte body. Read the file list from archive.org/metadata/<identifier> and take the name ending _djvu.txt. The full list of the 47 is cached.] || CORRECTION 2026-12-26: the masthead of the Quarterly Reporter, read as a page image, is dated JANUARY, 1856, NUMBER ONE, and it does have a Montreal entry on p. 8: \"Dec. 9, 1851\", 100 members, James Baylis, Francis E. Grafton.",
       "sources": [
         "src_ia_ymca_montreal_fonds_enumeration_2026"
       ],
@@ -99551,7 +99551,7 @@
         "YMCA of Montreal",
         "Planned Group Development"
       ],
-      "claim": "THE 1959 P.G.D. FINDING, COMPLETED -- AND WHAT THE CAMP'S EXPERIMENT DID TO THE CITY BRANCHES. f_5256 quoted the short 1959 annual report's Project Findings as far as 'volunteer leaders, advisors, etc., given the proper setting and adequate skilled help, can achieve a high degree of competence in leading a...' and recorded explicitly that '(the sentence runs past the read passage)'. IT DOES NOT ANY MORE. The full passage: '...can achieve a high degree of competence in leading a \"VALUE EDUCATION\" PROGRAM. MOST IMPORTANT OF ALL, THE RESULTS ENCOURAGED BRANCHES TO IMPLEMENT THE NEW-TYPE LEADER TRAINING SESSIONS IN THEIR FALL SCHEDULES. These, too, have shown dramatic results on the qualitative uplift of branch programs, and particularly youth club work. THE NEW HYPOTHESIS OF THE DECADE HAD BEEN PROVEN. With clear purposes, a meaningful set of values, and new education methods, an expansion is possible both in quantity and in quality.' WHY THE TAIL MATTERS MORE THAN THE HEAD. The part already held says the experiment worked. The part missing says WHERE IT WENT: out of the camp and into the city. Kanawana's 1959 staff-training experiment is credited by the association itself with changing how the ten branches ran their FALL leader training, and with a 'qualitative uplift' in branch programmes and youth club work. This project has a great deal on what the association's doctrine did to the camp and almost nothing running the other way; this is the association saying, in its own annual report, that the camp was where a method was proved before the city adopted it. THE REPORT ALSO PRINTS THE NINE 'VALUES FOR LIVING' IN FULL, as a list under that heading: Healthy and Fit; Intelligent and Reasonable; Emotionally Healthy; Self-Reliant and Responsible; Socially Co-operative; Re-Creative; Motivated by Principle; Spiritually Vital; Aesthetically Appreciative. AND A METHOD NOTE: this was found by re-fetching a document whose own KB fact said the quotation was cut short. A flagged truncation is a to-do, and this one had sat since the passage was first read.",
+      "claim": "THE 1959 P.G.D. FINDING, COMPLETED -- AND WHAT THE CAMP'S EXPERIMENT DID TO THE CITY BRANCHES. f_5256 quoted the short 1959 annual report's Project Findings as far as 'volunteer leaders, advisors, etc., given the proper setting and adequate skilled help, can achieve a high degree of competence in leading a...' and recorded explicitly that '(the sentence runs past the read passage)'. IT DOES NOT ANY MORE. The full passage: '...can achieve a high degree of competence in leading a \"VALUE EDUCATION\" PROGRAM. MOST IMPORTANT OF ALL, THE RESULTS ENCOURAGED BRANCHES TO IMPLEMENT THE NEW-TYPE LEADER TRAINING SESSIONS IN THEIR FALL SCHEDULES. These, too, have shown dramatic results on the qualitative uplift of branch programs, and particularly youth club work. THE NEW HYPOTHESIS OF THE DECADE HAD BEEN PROVEN. With clear purposes, a meaningful set of values, and new education methods, an expansion is possible both in quantity and in quality.' WHY THE TAIL MATTERS MORE THAN THE HEAD. The part already held says the experiment worked. The part missing says WHERE IT WENT: out of the camp and into the city. Kanawana's 1959 staff-training experiment is credited by the association itself with changing how the ten branches ran their FALL leader training, and with a 'qualitative uplift' in branch programmes and youth club work. This project has a great deal on what the association's doctrine did to the camp and almost nothing running the other way; this is the association saying, in its own annual report, that the camp was where a method was proved before the city adopted it. THE REPORT ALSO PRINTS THE NINE 'VALUES FOR LIVING' IN FULL, as a list under that heading: Healthy and Fit; Intelligent and Reasonable; Emotionally Healthy; Self-Reliant and Responsible; Socially Co-operative; Re-Creative; Motivated by Principle; Spiritually Vital; Aesthetically Appreciative. AND A METHOD NOTE: this was found by re-fetching a document whose own KB fact said the quotation was cut short. A flagged truncation is a to-do, and this one had sat since the passage was first read. || CORRECTION 2026-12-26: the printed list has nine values followed by three settings (family, work or school, community), which this fact leaves out. See f_6353.",
       "sources": [
         "src_ia_sgw_ymca_annual_report_1959_short"
       ],
@@ -113637,6 +113637,125 @@
         "Lower Canada College"
       ],
       "date_ref": "2009-2019",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6348",
+      "claim": "The Gazette (Montreal), 27 July 1918, p. 3, \"Youngsters Have Gay Time at Camp\", read as a page image. Kanawana: \"One twelve-year-old boy is so fascinated with the camp life that he has implored his mother, whom he never left before, to allow him to stay as long as possible.\" It confirms f_2245 and f_2246. YWCA Camp Oolahwan, near St. Margaret's: 76 girls \"having the time of their young lives\", most under canvas, 250 acres, an old barn as dining and recreation room with \"an ancient square piano, a gramophone, two old sofas and a 'cosy corner'\", costumes of middies and bloomers, bathing in a sheltered bay, a swimming instructress.",
+      "sources": [
+        "src_newspapers_gazette_1918b"
+      ],
+      "confidence": "stated",
+      "category": "history",
+      "entities": [
+        "Camp Kanawana",
+        "Camp Oolahwan"
+      ],
+      "date_ref": "1918-07-27",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6349",
+      "claim": "The Gazette (Montreal), 18 April 1974, p. 27, stories by Gerry Sparrow, read as a page image. Kanawana: 90 boys and 90 girls; staff to camper ratio given as \"3 1/2 to one\"; six campers and one counsellor to a cabin group; counsellors from 18 up; ages 8 to 11 in cabins, 13 to 15 in tents; four two-week sessions between June 25 and Aug. 20; two weeks $170 including a Y membership, a month $330; the co-ed quotation is by public relations manager Bill Sher; swimming lessons compulsory until a child has \"mastered a 100-yard sprint\". Director Derek Walsh: \"Many parents believe camp is a great way to get away from a boyfriend or girlfriend. But there's not much pairing off in this atmosphere and the learning experience seems more natural\"; \"We're not policemen any more. We discuss all our rules and activities, using the counsellor as a group animator\"; \"it takes sensitivity and experience. This is why we hit them with intensive instruction in philosophy and group dynamics before camp begins\". No 7 a.m. marched swim and no total silence at quiet hour. A cabin picks its daily schedule from a framework of activities.",
+      "sources": [
+        "src_newspapers_gazette_1974"
+      ],
+      "confidence": "stated",
+      "category": "history",
+      "entities": [
+        "Derek Walsh",
+        "Bill Sher",
+        "Camp Kanawana"
+      ],
+      "date_ref": "1974-04-18",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6350",
+      "claim": "The Gazette (Montreal), 24 February 1933, p. 15, \"Music and Comedy in Fossils' Revue\", read as a page image. \"Frolics of 1933\", the eighth annual revue of the Fossils Club of Westmount, was given on 23 and 24 February at Victoria Hall. Proceeds went to the \"Fossils' Camp Scholarship Fund\" for underprivileged boys. \"Last year the club sent 35 boys to Kamp Kanawana for a period of two weeks each.\" The programme included the Fossils Glee Club, Jack Bulmer and his band, and \"The Battle of a Century,\" Nertz University vs. Woofwoof College. Officers: Hon. president H. G. Beall, president John Davidson, vice-president Fred Miller, secretary Ben Davies, treasurer Ronald Wright.",
+      "sources": [
+        "src_newspapers_gazette_1933"
+      ],
+      "confidence": "stated",
+      "category": "history",
+      "entities": [
+        "Fossils Club",
+        "Camp Kanawana"
+      ],
+      "date_ref": "1933-02-24",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6351",
+      "claim": "The Gazette (Montreal), 7 July 1913, p. 3, read as a page image. The paragraph is headed \"KAMP KANAWANA\" and says the programme is adapted to boys \"between the ages of 12 and 17\", with \"a short period of Bible study\" each day. Two detachments left on Saturday morning.",
+      "sources": [
+        "src_newspapers_gazette_1913"
+      ],
+      "confidence": "stated",
+      "category": "history",
+      "entities": [
+        "Camp Kanawana",
+        "M. F. Furey"
+      ],
+      "date_ref": "1913-07-07",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6352",
+      "claim": "The Gazette (Montreal), 11 July 1918, p. 9, \"At Camp Kanawana\", read as a page image. The paper prints the name of the Woodcraft League's secretary and organizer correctly, as Philip D. Fagans. The misspelling was in the machine text only.",
+      "sources": [
+        "src_newspapers_gazette_1918"
+      ],
+      "confidence": "stated",
+      "category": "history",
+      "entities": [
+        "Philip D. Fagans",
+        "Woodcraft League"
+      ],
+      "date_ref": "1918-07-11",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6353",
+      "claim": "The 1959 short annual report prints the \"Values for Living\" as a list of nine, then a space, then three settings: \"In the Family\", \"In Work or School\", \"In the Community\". The same report says that in May 1959 the total Montreal secretarial staff \"went into retreat in the Laurentians and spent five days hammering out techniques for training leaders\", headed by Dr. Hedley Dimock, and that Kanawana's Planned Group Development project was an outgrowth of that retreat.",
+      "sources": [
+        "src_ia_sgw_ymca_annual_report_1959_short"
+      ],
+      "confidence": "stated",
+      "category": "traditions",
+      "entities": [
+        "Values for Living",
+        "Hedley Dimock"
+      ],
+      "date_ref": "1959",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6354",
+      "claim": "YMCA of Montreal annual report, 1874: total membership 1,360 (20 life, 40 honorary, 550 active, 750 associate; p. 12); reading room attendance \"a little over 60,000 during the year\" (p. 10); it was the first year spent in the new building (p. 14).",
+      "sources": [
+        "src_ia_sgw_ymca_annual_report_1874"
+      ],
+      "confidence": "stated",
+      "category": "history",
+      "entities": [
+        "YMCA of Montreal"
+      ],
+      "date_ref": "1874",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "ralph_loop"
