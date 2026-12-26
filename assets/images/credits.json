@@ -6076,6 +6076,27 @@
       "status": "acquired",
       "priority": null,
       "acquisition_batch": "gazette-2026-12-26"
+    },
+    {
+      "id": "img_westmount_examiner_1950",
+      "title": "Advertisement for Kamp Kanawana, Westmount Examiner, 26 May 1950",
+      "date": "1950-05-26",
+      "date_precision": "exact",
+      "source": "The Westmount Examiner, 26 May 1950, p. 5",
+      "source_ref": "BAnQ numerique, PDF supplied by Matt Aronson",
+      "source_url": "https://numerique.banq.qc.ca/patrimoine/details/52327/4822214",
+      "rights": "Unsigned advertisement published 1950; believed to be in the public domain in Canada.",
+      "linked_facts": [
+        "f_6360"
+      ],
+      "suggested_articles": [
+        "roy-locke"
+      ],
+      "target_filename": "1950-westmount-examiner-kamp-kanawana.png",
+      "filename": "1950-westmount-examiner-kamp-kanawana.png",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "gazette-2026-12-26"
     }
   ],
   "moving_images": [
