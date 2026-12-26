@@ -32,7 +32,7 @@ The boys helped to run the place. They elected camp councils, which planned whol
 The brochure for 1928 told parents that the camp would "again be under the personal direction of Harold C. Cross, Executive Secretary of Westmount Y.M.C.A., a camper of many years experience."[^13] The staff that Cross gathered that year is introduced in [[people/staff-1920s|On Staff in the 1920s]].
 
 ![Map of Kamp Kanawana, 1928](../../assets/images/maps/kanawana-map-1928.jpg)
-*Kamp Kanawana in 1928, Cross's last summer as director. YMCA of Montreal fonds, Concordia University, reproduced from Grace McMorris's thesis.*
+*A map of Kamp Kanawana dated 1928, Cross's last summer as director, though it may have been drawn some years later. YMCA of Montreal fonds, Concordia University, reproduced from Grace McMorris's thesis.*
 
 It was the biggest season the camp had known. There were 397 boys, from as far away as Washington and Havana, and in the busiest week 268 boys and leaders were in camp. After that there was no more room, and applications had to be refused.[^14]
 

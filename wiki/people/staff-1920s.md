@@ -39,7 +39,7 @@ Karl R. Perry taught at Pickering College and had spent "five years on the staff
 Two doctors, B. Munn and H. S. Mitchell, took a month each. Jim Cowan taught basketry. Beau Lewis was in the business office, and Francis Hudson and Harry Griffiths were on staff too. In the kitchen was William Watson, back for a third season, who had been cook at the Diocesan College over the winter.[^10]
 
 ![Map of Kamp Kanawana, 1928](../../assets/images/maps/kanawana-map-1928.jpg)
-*The camp these staff members worked in: a map of Kamp Kanawana from 1928. YMCA of Montreal fonds, Concordia University.*
+*The camp these staff members worked in: a map of Kamp Kanawana dated 1928, though it may be some years younger. YMCA of Montreal fonds, Concordia University.*
 
 ## The staff of 1929
 
