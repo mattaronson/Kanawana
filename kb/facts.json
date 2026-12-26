@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 6290,
+  "fact_count": 6309,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -488,7 +488,7 @@
     },
     {
       "fact_id": "f_0029",
-      "claim": "Front Camp has the Farmhouse and Blockhouse (winterized, full kitchens, electricity)",
+      "claim": "Front Camp has the Farmhouse and Blockhouse (winterized, full kitchens, electricity) || CORRECTION 2026-12-25: Out of date. The Farmhouse burned on 16 May 2023 (f_6331) and the Blockhouse was condemned by 2026 (f_6332).",
       "sources": [
         "src_oral_aronson"
       ],
@@ -2745,7 +2745,7 @@
     },
     {
       "fact_id": "f_0163",
-      "claim": "John Cleghorn took his children on canoe trips at Kanawana every summer",
+      "claim": "John Cleghorn took his children on canoe trips at Kanawana every summer || CORRECTION 2026-12-25: WITHDRAWN. Matt Aronson, credited with this, says \"I don't have this information.\" No other source supports it. That his children were campers is documented (f_5221).",
       "sources": [
         "src_oral_aronson"
       ],
@@ -7595,7 +7595,7 @@
     },
     {
       "fact_id": "f_0451",
-      "claim": "Front Camp houses the Farmhouse and Blockhouse, which are winterized facilities with fully equipped kitchens, living space, bathrooms, showers and electricity. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse.",
+      "claim": "Front Camp houses the Farmhouse and Blockhouse, which are winterized facilities with fully equipped kitchens, living space, bathrooms, showers and electricity. || NOT TRACEABLE TO A PAGE, 2026-09-07 (p_489). This fact cites the site-level record src_ymca_website, which stands for the whole of ymcaquebec.org and whose cached text is the French HOMEPAGE, not the page the claim came from. Every page this project has since cached from that site was searched for this claim's distinctive terms and none carries it. THE LIKELIEST EXPLANATION IS THAT THE PAGE NO LONGER EXISTS IN THAT FORM: the site was rebuilt some time before 2026, and the current alumni page is about volunteer recognition rather than award recipients. RECOVERING THIS MEANS THE WAYBACK MACHINE, not a re-read of the live site. The claim is left standing and the citation is left as the catch-all rather than being pointed at a guessed URL, which would be worse. || CORRECTION 2026-12-25: Out of date. The Farmhouse burned on 16 May 2023 (f_6331) and the Blockhouse was condemned by 2026 (f_6332).",
       "sources": [
         "src_ymca_website"
       ],
@@ -17747,7 +17747,7 @@
     },
     {
       "fact_id": "f_1076",
-      "claim": "Camp Kanawana has winterized facilities (Farmhouse and Blockhouse in Front Camp) with fully equipped kitchens, living space, bathrooms, showers and electricity. The site is available for rent year-round (6-250 persons).",
+      "claim": "Camp Kanawana has winterized facilities (Farmhouse and Blockhouse in Front Camp) with fully equipped kitchens, living space, bathrooms, showers and electricity. The site is available for rent year-round (6-250 persons). || CORRECTION 2026-12-25: Out of date. See f_6331 and f_6332.",
       "sources": [
         "src_mysummercamps_kanawana"
       ],
@@ -20608,7 +20608,7 @@
     },
     {
       "fact_id": "f_1236",
-      "claim": "Stuart McLean attended Lower Canada College for high school before becoming a counsellor at Camp Kanawana in 1969. Both institutions use the motto 'Non Nobis Solum.' McLean is the only documented individual known to have attended both LCC and Kanawana, making him a confirmed personal bridge between the two institutions. However, no documented evidence exists of a deliberate motto adoption pathway from LCC to Kanawana.",
+      "claim": "Stuart McLean attended Lower Canada College for high school before becoming a counsellor at Camp Kanawana in 1969. Both institutions use the motto 'Non Nobis Solum.' McLean is the only documented individual known to have attended both LCC and Kanawana, making him a confirmed personal bridge between the two institutions. However, no documented evidence exists of a deliberate motto adoption pathway from LCC to Kanawana. || CORRECTION 2026-12-26: McLean is not the only one. See f_6345 and f_6346 for nine others, and f_1756 for Joanna Hoad.",
       "sources": [
         "src_ourkids_mclean",
         "src_montrealer_mclean"
@@ -26258,7 +26258,7 @@
     },
     {
       "fact_id": "f_1556",
-      "claim": "The 'Non Nobis Solum' motto shared by Lower Canada College and Camp Kanawana is coincidental: both derive independently from Cicero. LCC adopted it from founder Charles Fosbery's family crest (1909). LCC's current outdoor programs use Camp Minogami (near Shawinigan), not Kanawana.",
+      "claim": "The 'Non Nobis Solum' motto shared by Lower Canada College and Camp Kanawana is coincidental: both derive independently from Cicero. LCC adopted it from founder Charles Fosbery's family crest (1909). LCC's current outdoor programs use Camp Minogami (near Shawinigan), not Kanawana. || CORRECTION 2026-12-26: that the shared motto is coincidental is an inference and not shown by any document; the question is open. At least eleven people link the two places (f_6345, f_6346, f_1236, f_1756).",
       "sources": [
         "src_ia_penton_lcc",
         "src_facebook_ykanawana"
@@ -27383,7 +27383,7 @@
     },
     {
       "fact_id": "f_1615",
-      "claim": "A boat-shaped 'CITs of '96' plaque names Laura Penrose, Tara Ryan, Kirk Shannon, Heidi Shapiro, Marta Tanczarski, Melanie Taylor, Matthew Thomson, Matthew Woodrow, and Sian Slavicki; a companion black plaque reads 'This plaque is dedicated to the CIT of '96 for their hardwork & inspiration.' || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from cit-1996-2.jpg): cits: Laura Penrose, Tara Ryan, Kirk Shannon, Heidi Shapiro, Marta Tarczynski, Melanie Taylor, Matthew Thomson, Matthew Woodrow, Sian Slavicki. The text before this marker is the original record and is preserved unchanged. || NAME CORRECTED: 'Marta Tanczarski' is MARTA TARCZYNSKI. (p_292, 2026-08-28.) || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Laura Penrose' reads Laura Peronace; 'Marta Tarczynski' reads Marta Tarcznski; 'Matthew Woodrow' reads Matthew Woolhouse; 'Sian Slavicki' reads Sian Starke; note corrected: 'the plaque reads TARCZYNSKI' should be: TARCZNSKI, without a y; note corrected: 'all 9 names present and correct' should be: 9 names present, but Peronace, Woolhouse and Starke were misread; note corrected: 'A Viking-longship shape with shields along the gunwale' should be: a flag between two poles above a row of canoes seen end-on, on waves. PROBABLE, NOT CERTAIN: Matthew Woolhouse.",
+      "claim": "A boat-shaped 'CITs of '96' plaque names Laura Penrose, Tara Ryan, Kirk Shannon, Heidi Shapiro, Marta Tanczarski, Melanie Taylor, Matthew Thomson, Matthew Woodrow, and Sian Slavicki; a companion black plaque reads 'This plaque is dedicated to the CIT of '96 for their hardwork & inspiration.' || FULL ROSTER AS TRANSCRIBED FROM THE IMAGE (p_292, 2026-08-28, from cit-1996-2.jpg): cits: Laura Penrose, Tara Ryan, Kirk Shannon, Heidi Shapiro, Marta Tarczynski, Melanie Taylor, Matthew Thomson, Matthew Woodrow, Sian Slavicki. The text before this marker is the original record and is preserved unchanged. || NAME CORRECTED: 'Marta Tanczarski' is MARTA TARCZYNSKI. (p_292, 2026-08-28.) || RE-READ 2026-12-23 FROM ENLARGEMENTS, superseding the readings above where they differ: 'Laura Penrose' reads Laura Peronace; 'Marta Tarczynski' reads Marta Tarcznski; 'Matthew Woodrow' reads Matthew Woolhouse; 'Sian Slavicki' reads Sian Starke; note corrected: 'the plaque reads TARCZYNSKI' should be: TARCZNSKI, without a y; note corrected: 'all 9 names present and correct' should be: 9 names present, but Peronace, Woolhouse and Starke were misread; note corrected: 'A Viking-longship shape with shields along the gunwale' should be: a flag between two poles above a row of canoes seen end-on, on waves. PROBABLE, NOT CERTAIN: Matthew Woolhouse. || CORRECTION 2026-12-26: Matthew Woolhouse is confirmed, by Matt Aronson and by the LCC Lion of Fall 2011, which gives Woolhouse and Kirk Shannon as cousins in the class of 1997. 'Woodrow' was a misreading.",
       "sources": [
         "src_flickr_kanawana_plaque_album"
       ],
@@ -29473,7 +29473,7 @@
     },
     {
       "fact_id": "f_1734",
-      "claim": "Nicolas Garcia (recorded from oral history as \"Nicholas Garcia\" -- corrected to the documented spelling, see f_1752) served as the on-site Director of Kanawana under Executive Director Sean Day. Oral history recalled a 2005-2012 tenure; per the standing policy that documented sources take precedence over oral history in direct conflicts (operator directive, 2026-07-07, resolving conflict c_016), the 2012 end date is superseded by documented evidence (f_1753) that he served continuously through March 2014. The 2005-2008 start is not directly contradicted by any document and remains oral-history-only, unconfirmed. [CONFIRMED 2026-12-25 BY THE OPERATOR: Garcia was the on-site director in the summers of 2005 to 2008. No document covers those summers for the on-site post; the YMCA's 2007 report lists Francois Dauphin as \"Directeur YMCA Kanawana\".]",
+      "claim": "Nicolas Garcia (recorded from oral history as \"Nicholas Garcia\" -- corrected to the documented spelling, see f_1752) served as the on-site Director of Kanawana under Executive Director Sean Day. Oral history recalled a 2005-2012 tenure; per the standing policy that documented sources take precedence over oral history in direct conflicts (operator directive, 2026-07-07, resolving conflict c_016), the 2012 end date is superseded by documented evidence (f_1753) that he served continuously through March 2014. The 2005-2008 start is not directly contradicted by any document and remains oral-history-only, unconfirmed. [CONFIRMED 2026-12-25 BY THE OPERATOR: Garcia was the on-site director in the summers of 2005 to 2008. No document covers those summers for the on-site post; the YMCA's 2007 report lists Francois Dauphin as \"Directeur YMCA Kanawana\".] || CORRECTION 2026-12-25: Superseded as to the start. Aronson now has Garcia beginning in about 2008, not 2005; 2005 to 2007 are open (f_6335).",
       "sources": [
         "src_oral_aronson"
       ],
@@ -29543,7 +29543,7 @@
     },
     {
       "fact_id": "f_1738",
-      "claim": "Marie-Pierre Lacasse became Executive Director of Camp Kanawana in the spring of 2023, succeeding Sean Day. (Refines the previous KB record, which dated her tenure to '2024-'.)",
+      "claim": "Marie-Pierre Lacasse became Executive Director of Camp Kanawana in the spring of 2023, succeeding Sean Day. (Refines the previous KB record, which dated her tenure to '2024-'.) || CORRECTION 2026-12-25: Lacasse held the post until September 2026 (f_6333).",
       "sources": [
         "src_oral_aronson"
       ],
@@ -29560,7 +29560,7 @@
     },
     {
       "fact_id": "f_1739",
-      "claim": "Justin Caldwell has been the on-site Camp Director of Kanawana for the summers of 2025 and 2026, succeeding Kevin Slezak.",
+      "claim": "Justin Caldwell has been the on-site Camp Director of Kanawana for the summers of 2025 and 2026, succeeding Kevin Slezak. || CORRECTION 2026-12-25: Since September 2026 Caldwell has been the sole director (f_6333).",
       "sources": [
         "src_oral_aronson"
       ],
@@ -34179,7 +34179,7 @@
     },
     {
       "fact_id": "f_2010",
-      "claim": "Three L&V Games winners not legible in the trophy photographs were supplied directly: 1949 Lumbermen, 1952 Voyageurs, 1958 Lumbermen. The 1961 winner remains unknown and is to be verified against the trophy itself.",
+      "claim": "Three L&V Games winners not legible in the trophy photographs were supplied directly: 1949 Lumbermen, 1952 Voyageurs, 1958 Lumbermen. The 1961 winner remains unknown and is to be verified against the trophy itself. || CORRECTION 2026-12-25: 1961 is settled as a Voyageurs win by Aronson (f_6337).",
       "sources": [
         "src_oral_aronson_lv_trophy_gaps_2026"
       ],
@@ -34243,7 +34243,7 @@
     },
     {
       "fact_id": "f_2014",
-      "claim": "Operator recollection holds that the 1961 L&V Games went to the Voyageurs, inferred from the Voyageurs being remembered as holding the longest unbroken run. This is UNCONFIRMED and abductive: a Voyageur record run requires five consecutive seasons, which only 1961 can supply, so the reasoning infers the shield from the remembered run rather than recalling the shield itself. It cannot serve as independent confirmation of the run it would create. 1961 remains marked unknown pending a read of the trophy.",
+      "claim": "Operator recollection holds that the 1961 L&V Games went to the Voyageurs, inferred from the Voyageurs being remembered as holding the longest unbroken run. This is UNCONFIRMED and abductive: a Voyageur record run requires five consecutive seasons, which only 1961 can supply, so the reasoning infers the shield from the remembered run rather than recalling the shield itself. It cannot serve as independent confirmation of the run it would create. 1961 remains marked unknown pending a read of the trophy. || CORRECTION 2026-12-25: Confirmed by Aronson (f_6337).",
       "sources": [
         "src_oral_aronson_lv_balance_recollection"
       ],
@@ -37000,7 +37000,7 @@
     },
     {
       "fact_id": "f_2173",
-      "claim": "OPERATOR ATTRIBUTION (2026-08-14), provisional: the 1961 Lumbermen-Voyageurs Games are entered as a VOYAGEUR win -- '61 is Voyageurs until proven wrong'. The 1961 shield has never been read. This is a working value, not a transcription; it is the sole support for the five-season Voyageur run of 1959-1963, and every running margin from 1961 onward moves by one if the shield contradicts it. Standings with it: Lumbermen 41, Voyageurs 38 across 79 seasons; on read shields alone, 41-37.",
+      "claim": "OPERATOR ATTRIBUTION (2026-08-14), provisional: the 1961 Lumbermen-Voyageurs Games are entered as a VOYAGEUR win -- '61 is Voyageurs until proven wrong'. The 1961 shield has never been read. This is a working value, not a transcription; it is the sole support for the five-season Voyageur run of 1959-1963, and every running margin from 1961 onward moves by one if the shield contradicts it. Standings with it: Lumbermen 41, Voyageurs 38 across 79 seasons; on read shields alone, 41-37. || CORRECTION 2026-12-25: No longer provisional: confirmed by Aronson (f_6337).",
       "sources": [
         "src_oral_aronson_lv_balance_recollection"
       ],
@@ -39943,7 +39943,7 @@
     },
     {
       "fact_id": "f_2343",
-      "claim": "THE RANGERS PROGRAMME RAN, LAPSED, WAS REVIVED, WAS RENAMED WOLF, AND LAPSED AGAIN. The operator gives the sequence: the Rangers programme was REVIVED IN 2001, ran under that name, BECAME THE WOLF PROGRAMME later in the 2000s, and then lapsed a second time. The plaque record fits this exactly and could not have been read this way without it -- Rangers plaques run 1955 to 1964 (f_1669-f_1676), the camper-weeks tables show Rangers last carrying campers in 1967 (f_1949 and section-names.md), then NOTHING for thirty-four years, then Rangers plaques again for 2002, 2003, 2004 and 2005 (f_1677-f_1680), and then in 2009 two trip plaques credit a 'WOLF' -- Phil Simon on the Yak Trip (f_1691) and Jeff Ware on Talahassee (f_1711). RANGERS TODAY IS THE ONE-MONTH LIT PROGRAMME, ages 15-16 with DAFA certification from the Conseil quebecois du loisir (f_0465), i.e. the name has returned a second time and now denotes something different again. || CORRECTION 2026-12-25: the Rangers last carried campers in 1964, not 1967 (f_5689). The gap before the revival of 2001 is thirty-seven years.",
+      "claim": "THE RANGERS PROGRAMME RAN, LAPSED, WAS REVIVED, WAS RENAMED WOLF, AND LAPSED AGAIN. The operator gives the sequence: the Rangers programme was REVIVED IN 2001, ran under that name, BECAME THE WOLF PROGRAMME later in the 2000s, and then lapsed a second time. The plaque record fits this exactly and could not have been read this way without it -- Rangers plaques run 1955 to 1964 (f_1669-f_1676), the camper-weeks tables show Rangers last carrying campers in 1967 (f_1949 and section-names.md), then NOTHING for thirty-four years, then Rangers plaques again for 2002, 2003, 2004 and 2005 (f_1677-f_1680), and then in 2009 two trip plaques credit a 'WOLF' -- Phil Simon on the Yak Trip (f_1691) and Jeff Ware on Talahassee (f_1711). RANGERS TODAY IS THE ONE-MONTH LIT PROGRAMME, ages 15-16 with DAFA certification from the Conseil quebecois du loisir (f_0465), i.e. the name has returned a second time and now denotes something different again. || CORRECTION 2026-12-25: the Rangers last carried campers in 1964, not 1967 (f_5689). The gap before the revival of 2001 is thirty-seven years. || CORRECTION 2026-12-25: The name is spelled WOLF (f_6339).",
       "sources": [
         "src_oral_aronson_rangers_wolf_lineage",
         "src_flickr_kanawana_plaque_album"
@@ -40105,7 +40105,7 @@
     },
     {
       "fact_id": "f_2352",
-      "claim": "THE SUEZ BRIDGE CROSSES THE NARROW CHANNEL BETWEEN LAKE KANAWANA AND LAKE WILSON. Named on a 1987 Senior Boys board (f_1687) and otherwise undocumented, it is now located: the operator places it over the narrow canal joining the camp's two main lakes. THAT CHANNEL IS ALREADY IN THIS KB FROM THE OTHER SIDE -- the site article records the two lakes as 'connected by a dam between Lake Kanawana and Lake Wilson that is ceremonially opened at the end of each season', so the bridge, the dam and one of the camp's surviving seasonal rituals all sit at the same point on the property. The 1998 five-kilometre swim ran 'Wilson Falls to Frogs Bog', Lake Wilson to Lake Kanawana (f_1586), which is to say it passed through this channel. The name is a joke on the Suez Canal. Note the Knights of Kanawana charter's fifth challenge asks candidates to contribute 'something of permanence to camp -- a substantial part of a totem pole, or a bridge', so camper-built bridges were an expected thing at Kanawana; whether the Suez Bridge was one is not stated.",
+      "claim": "THE SUEZ BRIDGE CROSSES THE NARROW CHANNEL BETWEEN LAKE KANAWANA AND LAKE WILSON. Named on a 1987 Senior Boys board (f_1687) and otherwise undocumented, it is now located: the operator places it over the narrow canal joining the camp's two main lakes. THAT CHANNEL IS ALREADY IN THIS KB FROM THE OTHER SIDE -- the site article records the two lakes as 'connected by a dam between Lake Kanawana and Lake Wilson that is ceremonially opened at the end of each season', so the bridge, the dam and one of the camp's surviving seasonal rituals all sit at the same point on the property. The 1998 five-kilometre swim ran 'Wilson Falls to Frogs Bog', Lake Wilson to Lake Kanawana (f_1586), which is to say it passed through this channel. The name is a joke on the Suez Canal. Note the Knights of Kanawana charter's fifth challenge asks candidates to contribute 'something of permanence to camp -- a substantial part of a totem pole, or a bridge', so camper-built bridges were an expected thing at Kanawana; whether the Suez Bridge was one is not stated. || CORRECTION 2026-12-25: See f_6330: the bridge was restored about 2025 or 2026.",
       "sources": [
         "src_oral_aronson_sanctum_suez_raku",
         "src_flickr_kanawana_plaque_album"
@@ -105009,7 +105009,7 @@
     },
     {
       "fact_id": "f_5848",
-      "claim": "KANAWANA MERCHANDISE HAS ALMOST ALWAYS BEEN DESIGNED BY CAMP STAFF, AND THE Y MARK ONLY RECENTLY MOVED TO THE FRONT. Camp merchandise has almost always been designed by a member of camp staff, with a few exceptions. The YMCA wordmark moved to a more prominent position on camp merchandise only in the last two or three years before 2026; before that it sat where the 2022 and 2023 staff shirts put it, on the back.",
+      "claim": "KANAWANA MERCHANDISE HAS ALMOST ALWAYS BEEN DESIGNED BY CAMP STAFF, AND THE Y MARK ONLY RECENTLY MOVED TO THE FRONT. Camp merchandise has almost always been designed by a member of camp staff, with a few exceptions. The YMCA wordmark moved to a more prominent position on camp merchandise only in the last two or three years before 2026; before that it sat where the 2022 and 2023 staff shirts put it, on the back. || CORRECTION 2026-12-25: This holds since the 1970s (f_6338).",
       "sources": [
         "src_oral_aronson_merch_design_2026"
       ],
@@ -113136,7 +113136,7 @@
     },
     {
       "fact_id": "f_6320",
-      "claim": "The white, rounded cabin with windows on the beach in P0145-02-4951 (dated 1974 by the archive) was called 'The Geekon'. It was formerly the top of a fire tower. (Matt Aronson, 25 December 2026.) || ADDED 2026-12-25: it was used for storage (Matt Aronson).",
+      "claim": "The white, rounded cabin with windows on the beach in P0145-02-4951 (dated 1974 by the archive) was called 'The Geekon'. It was formerly the top of a fire tower. (Matt Aronson, 25 December 2026.) || ADDED 2026-12-25: it was used for storage (Matt Aronson). || CORRECTION 2026-12-25: See f_6329 for where the Geekon stood and the prank of 1995.",
       "sources": [
         "src_oral_aronson",
         "src_ia_p0145_camp_photographs_2026"
@@ -113292,6 +113292,354 @@
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6329",
+      "claim": "From at least the mid-1970s to the late 1990s the Geekon sat at the Swimming Waterfront. In 1995 it was moved in the dead of night to the lawn of the Dining Hall as a prank, and the CITs of 1995 claimed responsibility. (Matt Aronson, checklist, December 2026.)",
+      "sources": [
+        "src_oral_aronson_checklist_2026_12"
+      ],
+      "confidence": "user_knowledge",
+      "category": "site",
+      "entities": [
+        "The Geekon",
+        "CITs of 1995"
+      ],
+      "date_ref": "1975-1999",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6330",
+      "claim": "The Suez Bridge was restored as part of a \"'Round-the-Lake Trail\" project led by former director Morgan Carter, now an architect and professor. Aronson first wrote 'late 2020s' and then settled on about 2025 or 2026. (Matt Aronson, checklist, December 2026.)",
+      "sources": [
+        "src_oral_aronson_checklist_2026_12"
+      ],
+      "confidence": "user_knowledge",
+      "category": "site",
+      "entities": [
+        "Suez Bridge",
+        "Morgan Carter"
+      ],
+      "date_ref": "2025-2026",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6331",
+      "claim": "The Farmhouse was lost to a fire. Aronson first dated it to 2024, then confirmed that it is the building the newspaper calls the superintendent's house, on Montée Sainte-Elmire, which burned on 16 May 2023; the documented date is followed. (Matt Aronson, checklist, December 2026.)",
+      "sources": [
+        "src_oral_aronson_checklist_2026_12",
+        "src_journal_acces_fire_2023"
+      ],
+      "confidence": "user_knowledge",
+      "category": "site",
+      "entities": [
+        "Farmhouse"
+      ],
+      "date_ref": "2023-05-16",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6332",
+      "claim": "The Blockhouse, near the camp gate, had been condemned by 2026. (Matt Aronson, checklist, December 2026.)",
+      "sources": [
+        "src_oral_aronson_checklist_2026_12"
+      ],
+      "confidence": "user_knowledge",
+      "category": "site",
+      "entities": [
+        "Blockhouse"
+      ],
+      "date_ref": "2026",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6333",
+      "claim": "The two-tier system of directors, begun in 1995, in which the Executive Director came to oversee both Kanawana and all YMCA Quebec day camps, ended in September 2026. Marie-Pierre Lacasse was Executive Director until then. Justin Caldwell remained as sole Director of Kanawana, the first sole director since 1994. (Matt Aronson, checklist, December 2026.)",
+      "sources": [
+        "src_oral_aronson_checklist_2026_12"
+      ],
+      "confidence": "user_knowledge",
+      "category": "people",
+      "entities": [
+        "Marie-Pierre Lacasse",
+        "Justin Caldwell"
+      ],
+      "date_ref": "2026-09",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6334",
+      "claim": "Marie-Pierre Lacasse left the YMCA in September 2026 to run Ski de fond Québec. A web search on 26 December 2026 found no public page confirming the appointment. (Matt Aronson, checklist, December 2026.)",
+      "sources": [
+        "src_oral_aronson_checklist_2026_12"
+      ],
+      "confidence": "user_knowledge",
+      "category": "people",
+      "entities": [
+        "Marie-Pierre Lacasse"
+      ],
+      "date_ref": "2026-09",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6335",
+      "claim": "Nicolas Garcia preceded Kate Taylor as director at camp and began in about 2008. Who directed at camp in 2005, 2006 and 2007 requires further research. (Matt Aronson, checklist, December 2026.)",
+      "sources": [
+        "src_oral_aronson_checklist_2026_12"
+      ],
+      "confidence": "user_knowledge",
+      "category": "people",
+      "entities": [
+        "Nicolas Garcia"
+      ],
+      "date_ref": "2008",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6336",
+      "claim": "By the early 1970s Kanawana's four sections had settled into two for girls and two for boys. The camp's own tables for 1973 to 1978 use only two names, Woodsmen and Pathfinders (f_5690), so the pattern is older than the present set of names. (Matt Aronson, checklist, December 2026.)",
+      "sources": [
+        "src_oral_aronson_checklist_2026_12"
+      ],
+      "confidence": "user_knowledge",
+      "category": "traditions",
+      "entities": [
+        "sections"
+      ],
+      "date_ref": "1970s",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6337",
+      "claim": "The Voyageurs won the L&V Games of 1961, which makes a run of five wins from 1959 to 1963, the longest in the Games. Confirmed by Aronson; the shield itself has not been read in the photographs. (Matt Aronson, checklist, December 2026.)",
+      "sources": [
+        "src_oral_aronson_checklist_2026_12"
+      ],
+      "confidence": "user_knowledge",
+      "category": "traditions",
+      "entities": [
+        "L&V Games"
+      ],
+      "date_ref": "1961",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6338",
+      "claim": "Since the 1970s Kanawana's shirts have almost always been designed by somebody on staff. (Matt Aronson, checklist, December 2026.)",
+      "sources": [
+        "src_oral_aronson_checklist_2026_12"
+      ],
+      "confidence": "user_knowledge",
+      "category": "documents",
+      "entities": [
+        "camp shirts"
+      ],
+      "date_ref": "1970s",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6339",
+      "claim": "The leadership program that followed the Rangers in the 2000s is spelled WOLF, in capitals. (Matt Aronson, checklist, December 2026.)",
+      "sources": [
+        "src_oral_aronson_checklist_2026_12"
+      ],
+      "confidence": "user_knowledge",
+      "category": "traditions",
+      "entities": [
+        "WOLF"
+      ],
+      "date_ref": "2000s",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6340",
+      "claim": "Geoff Merrill, 'then LCC's headmaster, was also a Nominingue fixture', and in the 1970s 'there was a great deal of crossover, among both staff and students, between Camp Nominingue and LCC' (LCC Lion, Spring/Summer 2011). Camp Nominingue's alumni list Geoff Merrill among the 'Pillars of Nominingue' for 2010.",
+      "sources": [
+        "src_lcc_lion_2011_spring",
+        "src_nominingue_pillars"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Geoff Merrill",
+        "Lower Canada College",
+        "Camp Nominingue"
+      ],
+      "date_ref": "1970s",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6341",
+      "claim": "In 1967 the board of Lower Canada College agreed to offer the headmastership to Geoffrey Merrill, Junior School director, on the retirement of D. S. Penton; Dave Wood took over the Junior School (LCC Lion, Spring 2017). The Fall/Winter 2016 issue gives Merrill as headmaster '1968 - 1984', in an obituary of the headmasters' secretary, who retired in March 1984, so 1984 may be the secretary's end date and not Merrill's.",
+      "sources": [
+        "src_lcc_lion_2017_spring",
+        "src_lcc_lion_2016_fall"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Geoff Merrill",
+        "D. S. Penton",
+        "Dave Wood",
+        "Lower Canada College"
+      ],
+      "date_ref": "1967",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6342",
+      "claim": "Victor Badian, LCC class of 1961, was taught in Grades 6 and 7 by Geoffrey Merrill, who later encouraged him to apply to teach at LCC, where he was hired in 1967 (LCC Lion, Spring 2018). The Canadian Camping Association directory of January 1975 lists 'Badian, Mr. Victor' under Camp Nominingue Inc. The camp's alumni made both men Pillars of Nominingue in 2010.",
+      "sources": [
+        "src_lcc_lion_2018_spring",
+        "src_ia_canadian_camping_collection",
+        "src_nominingue_pillars"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Victor Badian",
+        "Geoff Merrill",
+        "Camp Nominingue"
+      ],
+      "date_ref": "1975",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6343",
+      "claim": "Stuart McLean was in the class of 1965 at Lower Canada College. In the 1990s English head Brian Moore heard him on Morningside say he had been cut from the Junior School hockey team, and the school gave him a jersey and made him an honorary Peewee player. He returned in 2001 and 2009, and received the school's Non Nobis Solum Award in September 2015 (LCC Lion, Spring 2017, p. 23).",
+      "sources": [
+        "src_lcc_lion_2017_spring"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Stuart McLean",
+        "Lower Canada College",
+        "Brian Moore"
+      ],
+      "date_ref": "2015",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6344",
+      "claim": "G. H. Merrill, Director of Camp Nominingue in Canadian Camping, February 1963, is taken to be Geoff Merrill, headmaster of Lower Canada College from 1968. The identity was proposed by Matt Aronson and rests on the same surname and initial, the same camp, and the school's own description of its headmaster as a Nominingue fixture. No source found prints the initials H. for the headmaster. No link between Merrill and Kanawana was found.",
+      "sources": [
+        "src_ia_canadian_camping_collection",
+        "src_lcc_lion_2011_spring",
+        "src_nominingue_pillars",
+        "src_oral_aronson"
+      ],
+      "confidence": "inferred",
+      "category": "people",
+      "entities": [
+        "Geoff Merrill",
+        "Camp Nominingue",
+        "Lower Canada College"
+      ],
+      "date_ref": "1963",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6345",
+      "claim": "Eight Kanawana CITs of the 1990s were pupils of Lower Canada College. Class years are from the LCC Lion: Nick Martire '93 and Jackson Wightman '93 (CITs 1992); Toby Lyle '94, Adam Perritt '94 and Matt Aronson '95 (CITs 1993); Dan Aronson '96 (CIT 1995); Matthew Woolhouse '97 and Kirk Shannon '97, cousins (CITs 1996). Matt Aronson confirmed on 2026-12-26 that they are the same people.",
+      "sources": [
+        "src_lcc_lion_2011_fall",
+        "src_lcc_lion_2012_fall",
+        "src_lcc_lion_2018_fall",
+        "src_flickr_kanawana_plaque_album",
+        "src_oral_aronson"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Nick Martire",
+        "Jackson Wightman",
+        "Toby Lyle",
+        "Adam Perritt",
+        "Matt Aronson",
+        "Dan Aronson",
+        "Matthew Woolhouse",
+        "Kirk Shannon",
+        "Lower Canada College"
+      ],
+      "date_ref": "1992-1996",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6346",
+      "claim": "Ka-News, October 1978: 'Dave Scammell is busy studying at LCC.' The 1978 director's report has David Scammells on the staff and the 1979 staff plaque has Dave Scammells. Matt Aronson confirmed on 2026-12-26 that LCC here is Lower Canada College.",
+      "sources": [
+        "src_ymf_ka_news_1978_10",
+        "src_ia_kanawana_report_1978",
+        "src_flickr_kanawana_plaque_album",
+        "src_oral_aronson"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Dave Scammell",
+        "Lower Canada College"
+      ],
+      "date_ref": "1978",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6347",
+      "claim": "The word Kanawana does not occur in 18 Lower Canada College publications searched in December 2026: seventeen issues of the LCC Lion between Fall 2009 and Fall 2019, and the 2008-09 donor report.",
+      "sources": [
+        "src_lcc_lion_2011_spring",
+        "src_lcc_lion_2011_fall",
+        "src_lcc_lion_2012_fall",
+        "src_lcc_lion_2016_fall",
+        "src_lcc_lion_2017_spring",
+        "src_lcc_lion_2018_spring",
+        "src_lcc_lion_2018_fall"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "Lower Canada College"
+      ],
+      "date_ref": "2009-2019",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
     }
   ]
 }

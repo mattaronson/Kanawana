@@ -1,7 +1,7 @@
 # Joanna Hoad
 
 *Status: draft | Sources: 8*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -30,6 +30,7 @@ In 2000 Hoad moved to Lower Canada College, a Montreal school, as its Director o
 
 ## Related Articles
 
+- [[connections/institutional-lineage/lower-canada-college|Lower Canada College and Kanawana]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/arleen-boyer|Arleen Boyer]]
 - [[people/bruce-netherwood|Bruce Netherwood]]

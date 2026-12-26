@@ -15,7 +15,7 @@ Start with [[people/notable-alumni/stuart-mclean|Stuart McLean]], who came to vi
 
 ## The doctor, the minister and the banker
 
-[[people/notable-alumni/james-orbinski|James Orbinski]] was a counsellor who became a doctor, and who accepted the Nobel Peace Prize in 1999 for Médecins Sans Frontières. [[people/notable-alumni/richard-patten|Richard Patten]] worked for the YMCA from Montreal to Guyana before he went into politics and joined the Ontario cabinet. [[people/notable-alumni/john-cleghorn|John Cleghorn]] was a Ranger in 1956. He grew up to run the Royal Bank, and brought his children back to paddle.
+[[people/notable-alumni/james-orbinski|James Orbinski]] was a counsellor who became a doctor, and who accepted the Nobel Peace Prize in 1999 for Médecins Sans Frontières. [[people/notable-alumni/richard-patten|Richard Patten]] worked for the YMCA from Montreal to Guyana before he went into politics and joined the Ontario cabinet. [[people/notable-alumni/john-cleghorn|John Cleghorn]] was a Ranger in 1956. He grew up to run the Royal Bank, and his children went to Kanawana too.
 
 ## The teachers
 

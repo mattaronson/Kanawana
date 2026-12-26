@@ -1,6 +1,6 @@
 # Kanawana Year by Year
 
-*Status: draft | Sources: 58*
+*Status: draft | Sources: 59*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -102,6 +102,7 @@ This is the short version of the story. Each entry leads to an article that tell
 | 2023 | [[people/marie-pierre-lacasse\|Marie-Pierre Lacasse]] becomes Executive Director.[^55] |
 | 2024 | Kanawana is 130. There are 782 campers, and a day camp for the first time.[^56] |
 | 2025 | [[people/justin-caldwell\|Justin Caldwell]] is camp director.[^57] The YMCA counts 862 young people at Kanawana. See [[history/modern-era\|The Modern Era]].[^58] |
+| 2026 | Marie-Pierre Lacasse leaves in September. Justin Caldwell becomes the only director, the first since 1994.[^59] |
 
 What a summer there is like now is in [[history/kanawana-today|Kanawana Today]].
 
@@ -175,3 +176,4 @@ What a summer there is like now is in [[history/kanawana-today|Kanawana Today]].
 [^56]: YMCAs of Québec, impact report, 2024. <!-- f_5586 src_ymf_ymca_impact_report_2024 -->
 [^57]: YMCAs of Québec, Camp YMCA Kanawana team page. <!-- src_ymca_kanawana_team_2025 -->
 [^58]: YMCAs of Québec, impact report, 2025. It does not say whether the figure includes the day camp. <!-- src_ymf_ymca_rapport_impact_2025 -->
+[^59]: Matt Aronson, December 2026. <!-- f_6333 src_oral_aronson_checklist_2026_12 -->

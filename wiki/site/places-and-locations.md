@@ -1,6 +1,6 @@
 # Places and Names at Kanawana
 
-*Status: draft | Sources: 19*
+*Status: draft | Sources: 20*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -63,16 +63,16 @@ And there was the carp. That same summer Ernest Trueman gave the camp a **KoiNob
 ![The Senior waterfront](../../assets/images/historical/concordia-1940-1960-srwaterfront.jpg)
 *The Senior waterfront, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
 
-**The Geekon** needs a photograph to be believed. It was a round white cabin with windows on every side, and in 1974 it was sitting on the beach. It had started life as the top of a fire tower, and the camp used it for storage.[^19]
+**The Geekon** needs a photograph to be believed. It was a round white cabin with windows on every side, and in 1974 it was sitting on the beach. It had started life as the top of a fire tower, and the camp used it for storage.[^15] It stayed at the swimming waterfront until the late 1990s, apart from one outing. In 1995, in the dead of night, somebody moved the Geekon to the lawn of the dining hall. The CITs of that year claimed responsibility.[^16]
 
 ![The Geekon on the beach, 1974](../../assets/images/historical/p0145-02-4951-the-geekon-1974.jpg)
 *The beach in 1974, with the Geekon at the edge of the sand. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4951, CC BY-NC-ND 4.0.*
 
 ## By the compass
 
-At some point the cabins in the middle of camp began to be named for the winds and the sky. A map of 1994 has North Wind, South Wind, Northern Light, Midi du Soleil, the Lighthouse and the Compass.[^15] Some of these go back a good way, since the Lighthouse is on the 1962 map, along with a cabin called "Windward Ho!"
+At some point the cabins in the middle of camp began to be named for the winds and the sky. A map of 1994 has North Wind, South Wind, Northern Light, Midi du Soleil, the Lighthouse and the Compass.[^17] Some of these go back a good way, since the Lighthouse is on the 1962 map, along with a cabin called "Windward Ho!"
 
-The same map of 1994 has the Sanctum, Grand Portage, La Cache, Trippers' Inn, the Washum and the Car Wash. **The Cave** is where the trippers keep their gear. In 1987 it was emptied, scrubbed and painted, and a packer named Peter Lopata built new steps up to it. "The cave has never looked so good, or run so smoothly," said the director's report.[^16]
+The same map of 1994 has the Sanctum, Grand Portage, La Cache, Trippers' Inn, the Washum and the Car Wash. **The Cave** is where the trippers keep their gear. In 1987 it was emptied, scrubbed and painted, and a packer named Peter Lopata built new steps up to it. "The cave has never looked so good, or run so smoothly," said the director's report.[^18]
 
 ![The Hike & Trip Office](../../assets/images/historical/p0145-02-0052-hike-and-trip-office-1980s.jpg)
 *The Hike & Trip Office and a totem pole, 1980s. The archive titles it only "Camp"; the sign by the door gives the name. Concordia University Archives, YMCA of Montreal fonds, P0145-02-0052, CC BY-NC-ND 4.0.*
@@ -85,11 +85,11 @@ The same map of 1994 has the Sanctum, Grand Portage, La Cache, Trippers' Inn, th
 
 ## Malibu and the Burrow
 
-The camp map of 2025 lists more than fifty names. Each part of camp has its own way of choosing them.[^17]
+The camp map of 2025 lists more than fifty names. Each part of camp has its own way of choosing them.[^19]
 
 The Pioneers live among trees: Willow, Spruce, Cedar, Sequoia, Palm and Maple. The Woodsmen have places to curl up in, called Burrow, Den, Web, Dune, Lair and Fortress. The Pathfinders' tents are a tour of the world's beaches, from Malibu, Laguna and Daytona to Bondi, and on to Oka, which is a good deal closer to home.
 
-The Coureurs des Bois have Outpost, I-Bridge, Crossroads, Rock and Backroads, a platform called LegenDeck, and a Newer Deck. They also have **Chopsy's**, named like the ghost of the camp's best-known story. The LITs have Torpedo Junction, Bella, Roadhouse and Zodiac. Zodiac was named in the first session of 2000, by campers who painted a plaque to say so.[^18]
+The Coureurs des Bois have Outpost, I-Bridge, Crossroads, Rock and Backroads, a platform called LegenDeck, and a Newer Deck. They also have **Chopsy's**, named like the ghost of the camp's best-known story. The LITs have Torpedo Junction, Bella, Roadhouse and Zodiac. Zodiac was named in the first session of 2000, by campers who painted a plaque to say so.[^20]
 
 Some of these will be gone in a few summers. The Suez has had its name since at least 1923, and the frog is still in his bay on every map that shows it.
 
@@ -124,8 +124,9 @@ Some of these will be gone in a few summers. The Suez has had its name since at 
 [^12]: *The Green Triangle*, 16 July 1938. <!-- src_ymf_the_green_triangle_1938_07_16 -->
 [^13]: *The Green Triangle*, 6 July 1935. <!-- src_ymf_the_green_triangle_1935_07_06 -->
 [^14]: "A History of Kamp Kanawana," 1935. <!-- src_history_1935 -->
-[^15]: Kanawana map signed "J.G. '94," and the map of 1962. The 1979 director's report also mentions the Lighthouse, Southwind and Northern Wind. <!-- f_6276 src_ymf_kanawana_orienteering_map_1974 src_mcmorris_thesis src_ia_kanawana_report_1979 -->
-[^16]: *Kamp Kanawana Director's Report*, 1987. <!-- src_ia_kanawana_report_1987 -->
-[^17]: Camp map in the *Camp YMCA Kanawana Preparation Guide*, Summer 2025. <!-- f_1798 f_1801 f_1802 f_1803 src_kk_prep_guide_2025 -->
-[^18]: Zodiac plaque, 2000, Kanawana plaque album, Flickr. <!-- src_flickr_kanawana_plaque_album -->
-[^19]: Matt Aronson, December 2026. <!-- f_6320 src_oral_aronson -->
+[^15]: Matt Aronson, December 2026. <!-- f_6320 src_oral_aronson -->
+[^16]: Matt Aronson, December 2026. <!-- f_6329 src_oral_aronson_checklist_2026_12 -->
+[^17]: Kanawana map signed "J.G. '94," and the map of 1962. The 1979 director's report also mentions the Lighthouse, Southwind and Northern Wind. <!-- f_6276 src_ymf_kanawana_orienteering_map_1974 src_mcmorris_thesis src_ia_kanawana_report_1979 -->
+[^18]: *Kamp Kanawana Director's Report*, 1987. <!-- src_ia_kanawana_report_1987 -->
+[^19]: Camp map in the *Camp YMCA Kanawana Preparation Guide*, Summer 2025. <!-- f_1798 f_1801 f_1802 f_1803 src_kk_prep_guide_2025 -->
+[^20]: Zodiac plaque, 2000, Kanawana plaque album, Flickr. <!-- src_flickr_kanawana_plaque_album -->

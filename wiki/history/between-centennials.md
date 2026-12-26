@@ -16,7 +16,7 @@ After three-quarters of a century as a boys' camp, Kanawana took its first girls
 ![Plaque from Kanawana's first all-female canoe trip, 1972](../../assets/images/plaques/kanawanas-first-all-female-trip-1972.jpg)
 *"Kanawana's First All Female Canoe Trip 1972." Copyright All rights reserved by Kanawana.*
 
-By 1975 the camp had places for exactly as many girls as boys, ninety of each. By the early 1980s the sections ran side by side, with Pathfinders and Pioneers for girls and Coureurs des Bois and Woodsmen for boys. [[history/coeducation-gender|Coeducation and Gender at Kanawana]] tells the whole story.
+By 1975 the camp had places for exactly as many girls as boys, ninety of each. The sections ran side by side by then, two for girls and two for boys. By the early 1980s they had the names they have now, Pathfinders and Pioneers for girls and Coureurs des Bois and Woodsmen for boys. [[history/coeducation-gender|Coeducation and Gender at Kanawana]] tells the whole story.
 
 ## Too big?
 

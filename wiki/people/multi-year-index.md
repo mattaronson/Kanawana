@@ -201,7 +201,7 @@ People who signed with only a first name and an initial are left out. Two people
 | Heidi Shapiro | 1996–1997 | 1 | 1996 CIT → 1997 Staff ★ |
 | Jasmine Williams | 2001–2002 | 1 | 2001 CIT → 2002 Staff ★ |
 | Jean Perron | 1982–1983 | 1 | 1982 CIT → 1983 Staff ★ |
-| Jeff Ware | 2008–2009 | 1 | 2008 Voyageur → 2009 Wolf programme |
+| Jeff Ware | 2008–2009 | 1 | 2008 Voyageur → 2009 WOLF programme |
 | Julie Brzezinski | 2001–2002 | 1 | 2001 CIT → 2002 Staff ★ |
 | Justin 'JT' Pulfer | 2008–2009 | 1 | 2008 LIT → 2009 JC |
 | Kayla Patton | 2008–2009 | 1 | 2008 LIT → 2009 JC |

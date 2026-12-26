@@ -1,6 +1,6 @@
 # The Buildings of Kanawana
 
-*Status: draft | Sources: 32*
+*Status: draft | Sources: 33*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -101,7 +101,7 @@ Those washrooms were part of the camp's "green shift." Sixteen composters and 32
 
 In 2018 Desjardins gave the YMCA $1 million for renovations at the camp, with a community pavilion that was to be the "new heart of Kanawana."[^30] The McConnell Foundation gave $700,000 more for the years from 2023 to 2027.[^31]
 
-There was one loss. Early in the morning of May 16, 2023, the superintendent's house on Montée Sainte-Elmire burned down. Twenty-five firefighters came from Saint-Sauveur, Morin-Heights and Sainte-Anne-des-Lacs, but the house could not be saved. Nobody was in it, and camp opened on time that summer.[^32]
+There have been losses, too. Early in the morning of May 16, 2023, the Farmhouse, on Montée Sainte-Elmire, burned down. Twenty-five firefighters came from Saint-Sauveur, Morin-Heights and Sainte-Anne-des-Lacs, but the house could not be saved. Nobody was in it, and camp opened on time that summer.[^32] The Blockhouse, its neighbour near the gate, had been condemned by 2026.[^33]
 
 ## Related Articles
 
@@ -148,4 +148,5 @@ There was one loss. Early in the morning of May 16, 2023, the superintendent's h
 [^29]: Senior Boys plaque, 2007; oral history, Matt Aronson, 28 August 2026. A cabin on the 2025 camp map has the same name. <!-- f_1688 f_2351 src_flickr_kanawana_plaque_album src_oral_aronson_sanctum_suez_raku -->
 [^30]: "Un million pour les YMCA," *La Presse*, 15 May 2018. Whether the pavilion was built as announced has not been confirmed. <!-- src_lapresse_ymca_2018 -->
 [^31]: McConnell Foundation, funding database, "The YMCAs of Quebec." <!-- f_0575 src_mcconnell_foundation_ymca -->
-[^32]: "Un bâtiment du Camp YMCA Kanawana ravagé par les flammes," *Journal Accès*, 16 May 2023. The cause was not determined. <!-- src_journal_acces_fire_2023 -->
+[^32]: "Un bâtiment du Camp YMCA Kanawana ravagé par les flammes," *Journal Accès*, 16 May 2023. The cause was not determined. The paper calls the building the superintendent's house. That it was the Farmhouse comes from Matt Aronson. <!-- f_6331 src_oral_aronson_checklist_2026_12 src_journal_acces_fire_2023 -->
+[^33]: Matt Aronson, December 2026. <!-- f_6332 src_oral_aronson_checklist_2026_12 -->

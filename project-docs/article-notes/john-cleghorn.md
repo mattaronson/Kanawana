@@ -76,3 +76,5 @@ And it records an award this project did not have. At the **Heritage Club's 13th
 - The 2012 date of the Pip Award was cited to a release that does not give it. The award plaque (f_5830) is now cited too.
 - Explained what a Ranger was, and rewrote the last sentence.
 - Not checked at first hand: the *Canadian Encyclopedia* and Wikipedia (f_1093, f_1126). The yearly canoe trips with his children are oral history only.
+
+- 2026-12-26: The claim that Cleghorn took his children on canoe trips every summer was removed: Matt Aronson, credited with it, does not have that information (f_0163 withdrawn).

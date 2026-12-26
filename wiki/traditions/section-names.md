@@ -1,6 +1,6 @@
 # Section Names at Kanawana
 
-*Status: draft | Sources: 18*
+*Status: draft | Sources: 19*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -36,29 +36,29 @@ When girls came to camp in 1968 they were all counted with the Woodsmen. A year 
 ![A tent with a banner reading Coon Hunter's Lodge](../../assets/images/historical/p0145-02-4648-coon-hunters-lodge.jpg)
 *The Coon Hunter's Lodge, 1959 or later. The small letters read "C de B 4," for the fourth tent of the Coureurs de Bois, and "Coon" Bob Irwin. The face on the banner is a raccoon. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4648, CC BY-NC-ND 4.0.*
 
-By 1970 the camp's staff chart had sections called Pathfinder Boys and Pathfinder Girls, Woodsman Boys and Woodsmen Girls.[^6] Then two of the names dropped out. After 1972 the camp's records list no more Pioneers and no more Coureurs de Bois. From 1973 to 1978 everyone was either a Woodsman, which meant a junior, or a Pathfinder, which meant a senior.[^7]
+By the early 1970s the camp had settled into the pattern that campers know now, with four sections, two for girls and two for boys.[^6] It took longer to settle on what to call them. By 1970 the camp's staff chart had sections called Pathfinder Boys and Pathfinder Girls, Woodsman Boys and Woodsmen Girls.[^7] Then two of the names dropped out. After 1972 the camp's records list no more Pioneers and no more Coureurs de Bois. From 1973 to 1978 its tables count everyone, girl or boy, as either a Woodsman, which meant a junior, or a Pathfinder, which meant a senior.[^8]
 
-Both names came back. By the early 1980s the four had settled into the pattern that campers know now, two for girls and two for boys.[^8] [[history/coeducation-gender|Coeducation and Gender at Kanawana]] has more about how that came about.
+Both names came back. By the early 1980s each of the four sections had the name it has today.[^9] [[history/coeducation-gender|Coeducation and Gender at Kanawana]] has more about how that came about.
 
 ## Three kinds of Ranger
 
-The Rangers were there before any of them. The oldest Rangers plaque in the dining hall is from 1955, four years before the other names were changed.[^9]
+The Rangers were there before any of them. The oldest Rangers plaque in the dining hall is from 1955, four years before the other names were changed.[^10]
 
 ![Rangers plaque, 1955](../../assets/images/plaques/rangers-1955.jpg)
 *Rangers, 1955. Copyright All rights reserved by Kanawana.*
 
-They were always a small group, and 1964 was their last summer.[^10] The name then slept for 37 years.
+They were always a small group, and 1964 was their last summer.[^11] The name then slept for 37 years.
 
-It woke up in 2001.[^11] Héléna Longpré and Louis Lessard designed a new outdoor leadership program, made to "challenge 15-year-old campers in the areas of teamwork and cooperation, canoe tripping, outdoor leadership, naturalism, and personal growth." When Longpré won the [[people/ross-seaman-fund|A. Ross Seaman]] scholarship, the camp said it was for "developing and re-introducing the 'Kanawana Rangers' program."[^12]
+It woke up in 2001.[^12] Héléna Longpré and Louis Lessard designed a new outdoor leadership program, made to "challenge 15-year-old campers in the areas of teamwork and cooperation, canoe tripping, outdoor leadership, naturalism, and personal growth." When Longpré won the [[people/ross-seaman-fund|A. Ross Seaman]] scholarship, the camp said it was for "developing and re-introducing the 'Kanawana Rangers' program."[^13]
 
 ![Rangers plaque, 2002](../../assets/images/plaques/rangers-2002.jpg)
 *Rangers, 2002, with Louis Lessard and Héléna Longpré as co-ordinators. Copyright All rights reserved by Kanawana.*
 
-Later in that decade the program was renamed Wolf, and then it lapsed. Today the Rangers are back once more, as a 24-day program for campers of 15 and 16.[^13]
+Later in that decade the program was renamed WOLF, and then it lapsed. Today the Rangers are back once more, as a 24-day program for campers of 15 and 16.[^14]
 
 ## The names today
 
-The camp's list for 2026 has all four of the names from 1959.[^14]
+The camp's list for 2026 has all four of the names from 1959.[^15]
 
 | Section | Ages | Open to |
 |---|---|---|
@@ -67,13 +67,13 @@ The camp's list for 2026 has all four of the names from 1959.[^14]
 | Pathfinders | 13-16 | Girls and non-binary campers |
 | Coureurs des Bois | 13-16 | Boys and non-binary campers |
 
-The younger two live in cabins and the older two in platform tents. Two more words can be added to a name. Explorers are Pioneers and Woodsmen of 11 and 12, and Adventurers are Pathfinders and Coureurs des Bois who go out on a canoe trip.[^15]
+The younger two live in cabins and the older two in platform tents. Two more words can be added to a name. Explorers are Pioneers and Woodsmen of 11 and 12, and Adventurers are Pathfinders and Coureurs des Bois who go out on a canoe trip.[^16]
 
-The Mountaineers were introduced in 2022, as a tent for campers of any gender.[^16]
+The Mountaineers were introduced in 2022, as a tent for campers of any gender.[^17]
 
-The oldest campers train and travel together. Voyageurs go on the long canoe trips. Trailblazers are the Counsellors-in-Training under a newer name, and theirs is a program that goes back to at least 1941. The Foresters, who train as canoe guides, are recent.[^17] [[traditions/cit-lit-program|Counsellors in Training]] tells how it grew.
+The oldest campers train and travel together. Voyageurs go on the long canoe trips. Trailblazers are the Counsellors-in-Training under a newer name, and theirs is a program that goes back to at least 1941. The Foresters, who train as canoe guides, are recent.[^18] [[traditions/cit-lit-program|Counsellors in Training]] tells how it grew.
 
-One name to be careful with is Rover. In the camp's reports of the 1970s a rover is a relief counsellor, not a section.[^18]
+One name to be careful with is Rover. In the camp's reports of the 1970s a rover is a relief counsellor, not a section.[^19]
 
 The people who have led the sections are listed in [[people/directors-index|Who Ran Kanawana]].
 
@@ -94,16 +94,17 @@ The people who have led the sections are listed in [[people/directors-index|Who 
 [^3]: McMorris, *An Experience That Lasts a Lifetime*, chapter 1. <!-- src_mcmorris_thesis -->
 [^4]: McMorris, *An Experience That Lasts a Lifetime*, chapter 3. The camp's own surviving reports never mention the change, but they fit the date: "Bantam" is last used in 1958 and "Pathfinders" first appears in 1959. <!-- src_mcmorris_thesis src_ia_ymca_montreal_annual_reports_collection -->
 [^5]: "Kamp Kanawana Ten Year Summary," in the director's report for 1976. It gives the girls' weeks at camp in brackets: 172 with the Woodsmen in 1968, and in 1969 another 227 with the Woodsmen and 165 with the Coureurs de Bois. <!-- src_ia_kanawana_directors_report_1976 -->
-[^6]: *Kamp Kanawana Annual Report 1970*. The report for 1969 has a chart that divides the sections between boys and girls as well, but it was a suggestion for the following year. <!-- src_ia_kanawana_report_1970 src_ia_kanawana_report_1969 -->
-[^7]: "Kamp Kanawana Ten Year Summary," in the directors' reports for 1976 and 1978. They list only Woodsmen and Pathfinders from 1973 to 1978. <!-- f_5690 src_ia_kanawana_directors_report_1976 src_ia_kanawana_report_1978 -->
-[^8]: Oral history. No record gives the year. <!-- src_oral_aronson -->
-[^9]: Dining-hall plaque, "Rangers '55." <!-- src_flickr_kanawana_plaque_album -->
-[^10]: The ten-year summary in the camp's report for 1970 gives the Rangers 48 camper weeks in 1960 and 28 in 1964, and none after that. A camper week is one camper staying one week. <!-- f_5689 src_ia_kanawana_report_1970 -->
-[^11]: Oral history, Matt Aronson, 28 August 2026. The first plaque of the new Rangers is from 2002. <!-- f_2343 src_oral_aronson_rangers_wolf_lineage -->
-[^12]: Concordia University, *A History of Bursary Award Winners 1989-2006*, A. Ross Seaman Leadership Development Fund, 23 May 2007. <!-- f_5545 src_concordia_seaman_award_history_2007 -->
-[^13]: Oral history, Matt Aronson, 28 August 2026; Camp YMCA Kanawana, "Find a Summer Camp," September 2026. Two trip plaques of 2009 give a "Wolf" among the staff. <!-- f_2343 f_2345 src_oral_aronson_rangers_wolf_lineage -->
-[^14]: Camp YMCA Kanawana, "Find a Summer Camp," September 2026, https://www.ymcaquebec.org/en/summer-camp-kanawana/programs. The camp now writes "Coureurs des Bois." <!-- src_ymcaq_kanawana_programs_2026 -->
-[^15]: Camp YMCA Kanawana, "Find a Summer Camp," September 2026. <!-- src_ymcaq_kanawana_programs_2026 -->
-[^16]: YMCAs of Quebec, summer camp pages. The Mountaineers are not on the list for 2026. <!-- src_ymca_website -->
-[^17]: Oral history, Matt Aronson, 28 August 2026. <!-- f_2344 src_oral_aronson_rangers_wolf_lineage -->
-[^18]: Kamp Kanawana directors' reports, 1977 and 1979. <!-- f_2107 src_ia_kanawana_report_1977 src_ia_kanawana_report_1979 -->
+[^6]: Matt Aronson, December 2026. <!-- f_6336 src_oral_aronson_checklist_2026_12 -->
+[^7]: *Kamp Kanawana Annual Report 1970*. The report for 1969 has a chart that divides the sections between boys and girls as well, but it was a suggestion for the following year. <!-- src_ia_kanawana_report_1970 src_ia_kanawana_report_1969 -->
+[^8]: "Kamp Kanawana Ten Year Summary," in the directors' reports for 1976 and 1978. They list only Woodsmen and Pathfinders from 1973 to 1978. <!-- f_5690 src_ia_kanawana_directors_report_1976 src_ia_kanawana_report_1978 -->
+[^9]: Oral history. No record gives the year. <!-- src_oral_aronson -->
+[^10]: Dining-hall plaque, "Rangers '55." <!-- src_flickr_kanawana_plaque_album -->
+[^11]: The ten-year summary in the camp's report for 1970 gives the Rangers 48 camper weeks in 1960 and 28 in 1964, and none after that. A camper week is one camper staying one week. <!-- f_5689 src_ia_kanawana_report_1970 -->
+[^12]: Oral history, Matt Aronson, 28 August 2026. The first plaque of the new Rangers is from 2002. <!-- f_2343 src_oral_aronson_rangers_wolf_lineage -->
+[^13]: Concordia University, *A History of Bursary Award Winners 1989-2006*, A. Ross Seaman Leadership Development Fund, 23 May 2007. <!-- f_5545 src_concordia_seaman_award_history_2007 -->
+[^14]: Oral history, Matt Aronson, 28 August 2026; Camp YMCA Kanawana, "Find a Summer Camp," September 2026. Two trip plaques of 2009 give a "WOLF" among the staff. <!-- f_2343 f_2345 src_oral_aronson_rangers_wolf_lineage -->
+[^15]: Camp YMCA Kanawana, "Find a Summer Camp," September 2026, https://www.ymcaquebec.org/en/summer-camp-kanawana/programs. The camp now writes "Coureurs des Bois." <!-- src_ymcaq_kanawana_programs_2026 -->
+[^16]: Camp YMCA Kanawana, "Find a Summer Camp," September 2026. <!-- src_ymcaq_kanawana_programs_2026 -->
+[^17]: YMCAs of Quebec, summer camp pages. The Mountaineers are not on the list for 2026. <!-- src_ymca_website -->
+[^18]: Oral history, Matt Aronson, 28 August 2026. <!-- f_2344 src_oral_aronson_rangers_wolf_lineage -->
+[^19]: Kamp Kanawana directors' reports, 1977 and 1979. <!-- f_2107 src_ia_kanawana_report_1977 src_ia_kanawana_report_1979 -->

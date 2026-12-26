@@ -1,7 +1,7 @@
 # Non Nobis Solum and the K in Kamp
 
 *Status: draft | Sources: 20*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -34,7 +34,7 @@ Not for us alone are we born; our country claims a share of our origin, and our 
 
 The camp keeps the first three words. The earliest dated use found so far is in the summer of 1978, when the director, [[people/derek-walsh|Derek Walsh]], ended the annual report with "Non Nobis Solum!" The next year's director, G. David Twynam, signed off the same way.[^7] In May 1981 the words were drawn on the camp crest, on a banner under a canoe, for the oath of the Knights of Kanawana.[^8] The pennant above looks older, but it carries no date.[^9]
 
-Another Montreal institution has exactly the same motto. Charles Sanderson Fosbery took it from his family crest when he founded Lower Canada College in 1909. The school's song, also called "Non Nobis Solum," was first sung in 1936.[^10] Plenty of Montreal boys must have known the words before they were ever connected with the camp. Whether Kanawana got them from the school is not known. [[people/notable-alumni/stuart-mclean|Stuart McLean]], the CBC storyteller, knew both places. He went to Lower Canada College, and then to Kanawana as a counsellor in 1969.[^11]
+Another Montreal institution has exactly the same motto. Charles Sanderson Fosbery took it from his family crest when he founded Lower Canada College in 1909. The school's song, also called "Non Nobis Solum," was first sung in 1936.[^10] Plenty of Montreal boys must have known the words before they were ever connected with the camp. Whether Kanawana got them from the school is not known. [[people/notable-alumni/stuart-mclean|Stuart McLean]], the CBC storyteller, knew both places. He went to Lower Canada College, and then to Kanawana as a counsellor in 1969.[^11] He was not the only one, as [[connections/institutional-lineage/lower-canada-college|Lower Canada College and Kanawana]] shows.
 
 ## Putting it to work
 

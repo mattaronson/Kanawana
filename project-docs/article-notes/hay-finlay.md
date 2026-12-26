@@ -155,3 +155,7 @@ which Van Wagner also founded, in 1937.
 ## Review, 2026-12-25
 
 No factual errors found. "That was the department Kanawana was run from" was an inference and was cut, with the closing "Nothing is known" line. Still not known: when the partnership at Camp Nominingue ended, and what Finlay did after 1949.
+
+## Merrill and Lower Canada College, 2026-12-26
+
+Matt Aronson asked whether G. H. Merrill of Camp Nominingue was the later headmaster of LCC. Yes, on the evidence of the school's magazine and the camp's Pillars page (f_6340 to f_6344). Still open: Merrill's middle name; the years as camp director (Van Wagner still signs as director in December 1960, Merrill by February 1963); the last year as headmaster. Dave Wood, also a Pillar (2009), has the same name as the LCC Junior School director of 1967, and Walter Mingie (Pillar, 2009) the same name as an LCC old boy of 1943; neither match has been proved. A memoir by Alan Gratias in the Montreal Review reportedly calls Merrill the long-serving camp director; seen only in a search summary and not used.

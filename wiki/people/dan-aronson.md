@@ -1,7 +1,7 @@
 # Dan Aronson
 
 *Status: draft | Sources: 3*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-26*
 
 ## Overview
 
@@ -25,6 +25,7 @@ The staff plaque of 2002 is a wavy piece of wood crowded with names in four colu
 
 ## Related Articles
 
+- [[connections/institutional-lineage/lower-canada-college|Lower Canada College and Kanawana]]
 - [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 - [[traditions/plaque-culture|What the Plaques Say]]
 - [[people/multi-year-index|The Names That Come Back]]
