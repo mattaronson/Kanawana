@@ -19,8 +19,8 @@ Finding that staff was one of the Chief's jobs. In May 1948, when McGill was abo
 
 Finding the campers was another. In May 1950 the Westmount YMCA took a large advertisement in the *Westmount Examiner* for "Kamp Kanawana for Boys," ages 8 to 16, from 1 July to 26 August. It promised a "Woodland Camp in the Laurentians," with sailing, canoeing and hiking, and "Canoe Trips for Older Boys." The camp director was Roy D. Locke.[^9]
 
-![Advertisement for Kamp Kanawana for Boys, with a drawing of a boy fishing from a boat](../../assets/images/newspapers/1950-westmount-examiner-kamp-kanawana.png)
-*Advertisement in the Westmount Examiner, 26 May 1950. The fish seems to be winning.*
+![Advertisement for Kamp Kanawana for Boys, with a drawing of two boys fishing from a boat](../../assets/images/newspapers/1950-westmount-examiner-kamp-kanawana.png)
+*Advertisement in the Westmount Examiner, 26 May 1950. The rod is having a hard day.*
 
 ![A postcard of boys diving at the waterfront](../../assets/images/historical/concordia-1940-1960-srwaterfront2.jpg)
 *The senior waterfront, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
