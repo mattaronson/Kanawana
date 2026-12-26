@@ -895,3 +895,5 @@ Kanawana."^40 Whether either was ever held again is not known here.
 - The Gas Bag has "Grand Leaders' Feed of the year"; the quotation was wrong.
 - Elvin: from the late 1920s, since the book does not say when the summers ended.
 - Note added for the Omaha prayer (f_4855), and the 1961 report added for the $400.
+
+- 2026-12-26: CORRECTION from Matt Aronson. The time capsule is buried at the Closing Fire, not burned. Older text above that says "burned" or "burning" is wrong (f_1219).

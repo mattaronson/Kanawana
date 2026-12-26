@@ -20285,7 +20285,7 @@
     },
     {
       "fact_id": "f_1219",
-      "claim": "The Council Ring has a tradition of burning a 'time capsule' containing the summer's record of important people, events, and moments at the Closing Fire, then digging it up to read at the following year's Opening Fire. This tradition is believed to be very old, possibly dating to the 1920s or 1930s.",
+      "claim": "The Council Ring has a tradition of burning a 'time capsule' containing the summer's record of important people, events, and moments at the Closing Fire, then digging it up to read at the following year's Opening Fire. This tradition is believed to be very old, possibly dating to the 1920s or 1930s. || CORRECTION 2026-12-25: \"burning\" is wrong. Matt Aronson, whose account this is, says the records are BURIED at the Closing Fire, not burned. This agrees with the Gas Bag of 1923 and the history of 1935 (f_2119).",
       "sources": [
         "src_oral_aronson"
       ],

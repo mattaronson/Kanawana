@@ -54,7 +54,7 @@ Another kind of fire reached for the whole world. On an August night in 1932 the
 
 ## The end of the summer
 
-The buried record is one of the oldest customs that can still be traced. In 1923 a record of the season's activities was buried at the closing Council Ring, and the leaders then went off to the "Grand Leaders' Feed of the year," with pie, cream puffs and ice cream.[^14] In later years a time capsule of the summer's people, events and moments was burned at the Closing Fire, then dug up and read aloud at the Opening Fire the next year.[^15]
+The buried record is one of the oldest customs that can still be traced. In 1923 a record of the season's activities was buried at the closing Council Ring, and the leaders then went off to the "Grand Leaders' Feed of the year," with pie, cream puffs and ice cream.[^14] In later years a time capsule of the summer's people, events and moments was buried at the Closing Fire, then dug up and read aloud at the Opening Fire the next year.[^15]
 
 Another ending has gone. In the final week of the 1935 season the dam that held up the two lakes was opened "before the eyes of the assembled campers," and the water let out for the winter.[^16] By the middle of the 1980s it was no longer done.[^17]
 
