@@ -1,6 +1,6 @@
 # Lake Wilson
 
-*Status: draft | Sources: 17*
+*Status: draft | Sources: 18*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -48,6 +48,11 @@ The nature study class went that summer too, to visit the pitcher plant, "Kanawa
 
 The lake has been a schoolroom ever since. In 1959 it was the base for a new canoe-tripping camp for older boys, which soon moved off to wilder country and became [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]].[^13] In 1969 the counsellors-in-training built a small camp there "from scratch," with a log shelter to sleep in, another for meals, and a fireplace. The report said that they "did a tremendous job."[^14]
 
+One campsite on the lake is **the Ranger site**. In the mid-1980s it was renamed the CIT site, and in 2002 it became the Ranger site again.[^18]
+
+![A log shelter above the water](../../assets/images/historical/p0145-02-4779-ranger-site-lake-wilson.jpg)
+*Campers at a log shelter, undated. It looks like the Ranger site on Lake Wilson. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4779, CC BY-NC-ND 4.0.*
+
 ## Two hundred cottages
 
 In 1964 the quiet nearly came to an end. The owner of the land at the south end of the lake planned to sell it off for a summer colony of some 200 lots, and to offer the buyers the use of Lake Wilson.
@@ -93,3 +98,4 @@ A camper who comes to Kanawana for two weeks still spends a night on Lake Wilson
 [^15]: *Kamp Kanawana Annual Report*, 1964. Two of the lots had already been sold. <!-- src_ia_kanawana_report_1964 -->
 [^16]: *Kamp Kanawana Annual Report*, 1965. <!-- src_ia_kanawana_report_1965 -->
 [^17]: YMCA of Quebec, "Camp YMCA Kanawana," ymcaquebec.org.
+[^18]: Matt Aronson, December 2026. <!-- f_6321 src_oral_aronson -->

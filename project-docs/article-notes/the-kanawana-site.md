@@ -871,3 +871,5 @@ line on another's is the shape of the decision as it appears in the ledger. See
 - In 1922, 45 miles was the distance from Montreal to the camp, not to Piedmont.
 - The 1970 quotation about time was about visitors joining in boating and swimming, not about meals alone. Reworded.
 - Added source ids for the lake atlas and the lake-monitoring network. Those pages, and the pages behind the treaty and settlement note, are not cached and were checked against KB facts only.
+
+- 2026-12-26: moose photograph added (f_6323).

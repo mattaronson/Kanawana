@@ -1,6 +1,6 @@
 # Places and Names at Kanawana
 
-*Status: draft | Sources: 18*
+*Status: draft | Sources: 19*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -63,6 +63,11 @@ And there was the carp. That same summer Ernest Trueman gave the camp a **KoiNob
 ![The Senior waterfront](../../assets/images/historical/concordia-1940-1960-srwaterfront.jpg)
 *The Senior waterfront, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
 
+**The Geekon** needs a photograph to be believed. It was a round white cabin with windows on every side, and in 1974 it was sitting on the beach. It had started life as the top of a fire tower.[^19]
+
+![The Geekon on the beach, 1974](../../assets/images/historical/p0145-02-4951-the-geekon-1974.jpg)
+*The beach in 1974, with the Geekon at the edge of the sand. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4951, CC BY-NC-ND 4.0.*
+
 ## By the compass
 
 At some point the cabins in the middle of camp began to be named for the winds and the sky. A map of 1994 has North Wind, South Wind, Northern Light, Midi du Soleil, the Lighthouse and the Compass.[^15] Some of these go back a good way, since the Lighthouse is on the 1962 map, along with a cabin called "Windward Ho!"
@@ -71,6 +76,9 @@ The same map of 1994 has the Sanctum, Grand Portage, La Cache, Trippers' Inn, th
 
 ![The Hike & Trip Office](../../assets/images/historical/p0145-02-0052-hike-and-trip-office-1980s.jpg)
 *The Hike & Trip Office and a totem pole, 1980s. The archive titles it only "Camp"; the sign by the door gives the name. Concordia University Archives, YMCA of Montreal fonds, P0145-02-0052, CC BY-NC-ND 4.0.*
+
+![The map painted on the Business Office](../../assets/images/historical/p0145-02-4808-map-wall-business-office.jpg)
+*Two men, not named, in front of the map of the lakes painted on the Business Office. Undated. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4808, CC BY-NC-ND 4.0.*
 
 ![Kamp Kanawana site map](../../assets/images/maps/concordia-1980-2001-site-map.jpg)
 *The centre of camp, drawn some time between 1980 and 2001. "B.O." is the Business Office and "P.O." the Program Office. Copyright All rights reserved by Kanawana.*
@@ -120,3 +128,4 @@ Some of these will be gone in a few summers. The Suez has had its name since at 
 [^16]: *Kamp Kanawana Director's Report*, 1987. <!-- src_ia_kanawana_report_1987 -->
 [^17]: Camp map in the *Camp YMCA Kanawana Preparation Guide*, Summer 2025. <!-- f_1798 f_1801 f_1802 f_1803 src_kk_prep_guide_2025 -->
 [^18]: Zodiac plaque, 2000, Kanawana plaque album, Flickr. <!-- src_flickr_kanawana_plaque_album -->
+[^19]: Matt Aronson, December 2026. <!-- f_6320 src_oral_aronson -->

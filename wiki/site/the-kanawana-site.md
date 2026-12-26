@@ -40,6 +40,9 @@ The slope is steep, and thousands of feet have gone up and down it. By 1988 more
 
 The same report made a list of who else lived there. There were moose, deer, black bear, coyote, fox, otter and beaver, and more than 150 kinds of birds "seen nesting or observed." The frogs and salamanders made up "a variety... that is too long to list."[^10] The province had tested Lake Kanawana two years earlier and found it one of the cleanest lakes in the Laurentians.
 
+![A bull moose at the edge of the trees](../../assets/images/historical/p0145-02-5098-moose.jpg)
+*Look in the middle, by the birches. A bull moose, undated. Concordia University Archives, YMCA of Montreal fonds, P0145-02-5098, CC BY-NC-ND 4.0.*
+
 The beavers had their own ideas about the water level. The director's report for 1978 lists, among the season's maintenance jobs, "weekly battles with the beavers and their dams at Lake Wilson."[^11]
 
 Volunteers and scientists still keep an eye on the lake. Every two weeks from June to October somebody measures how clear the water is, and samples go off to be tested.[^12] In 2024 the City of Saint-Sauveur's draft plan named the camp as a place whose environmental value deserves to be recognized.[^13]

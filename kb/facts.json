@@ -1,8 +1,8 @@
 {
-  "version": "12.19",
-  "kb_version": "12.19",
+  "version": "12.20",
+  "kb_version": "12.20",
   "migrated_from": "3.3",
-  "fact_count": 6281,
+  "fact_count": 6285,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -113101,7 +113101,7 @@
     },
     {
       "fact_id": "f_6318",
-      "claim": "Three photographs in the Concordia set are filed as camp views and should not be used as Kanawana without more proof. P0145-02-4687 (\"Kamp Kanawana [195-]\") shows a wide, flat shoreline that is not Lake Kanawana. P0145-02-4916 (\"The New Lodge, Kamp Kanawana\") shows a two-storey white-railed building on the water that fits the new lodge described on the Camp Otoreke postcard of August 1944, with the party room upstairs and changing rooms below (f_2206). P0145-02-4713 (\"YCMA Camp 1915\") shows a building between two lakes and does not name the camp. || CONFIRMED 2026-12-25 by Matt Aronson: P0145-02-4916 is not Kanawana. That it is Camp Otoreke remains a likelihood, not a finding.",
+      "claim": "Three photographs in the Concordia set are filed as camp views and should not be used as Kanawana without more proof. P0145-02-4687 (\"Kamp Kanawana [195-]\") shows a wide, flat shoreline that is not Lake Kanawana. P0145-02-4916 (\"The New Lodge, Kamp Kanawana\") shows a two-storey white-railed building on the water that fits the new lodge described on the Camp Otoreke postcard of August 1944, with the party room upstairs and changing rooms below (f_2206). P0145-02-4713 (\"YCMA Camp 1915\") shows a building between two lakes and does not name the camp. || CONFIRMED 2026-12-25 by Matt Aronson: P0145-02-4916 is not Kanawana. That it is Camp Otoreke remains a likelihood, not a finding. || CONFIRMED 2026-12-25 by Matt Aronson: P0145-02-4687 is not Kanawana. Matt does not know which camp P0145-02-4713 shows.",
       "sources": [
         "src_ia_p0145_camp_photographs_2026",
         "src_oral_aronson"
@@ -113132,6 +113132,76 @@
       "date_ref": "mid-2010s",
       "conflicts_with": [],
       "added_version": "v12.19",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6320",
+      "claim": "The white, rounded cabin with windows on the beach in P0145-02-4951 (dated 1974 by the archive) was called 'The Geekon'. It was formerly the top of a fire tower. (Matt Aronson, 25 December 2026.)",
+      "sources": [
+        "src_oral_aronson",
+        "src_ia_p0145_camp_photographs_2026"
+      ],
+      "confidence": "user_knowledge",
+      "category": "site",
+      "entities": [
+        "The Geekon"
+      ],
+      "date_ref": "1974",
+      "conflicts_with": [],
+      "added_version": "v12.20",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6321",
+      "claim": "The log shelter in P0145-02-4779 (undated) 'looks like the Ranger site on Lake Wilson', which was renamed the CIT site in the mid-1980s and became the Ranger site again in 2002. (Matt Aronson, 25 December 2026. The answer reads 'refined the Ranger site in 2002', taken here as 'renamed'.)",
+      "sources": [
+        "src_oral_aronson",
+        "src_ia_p0145_camp_photographs_2026"
+      ],
+      "confidence": "user_knowledge",
+      "category": "site",
+      "entities": [
+        "Ranger site",
+        "CIT site",
+        "Lake Wilson"
+      ],
+      "date_ref": "mid-1980s; 2002",
+      "conflicts_with": [],
+      "added_version": "v12.20",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6322",
+      "claim": "The large painted map of the lakes in P0145-02-4808 (undated) was on the Business Office. The two men in front of it are not identified. (Matt Aronson, 25 December 2026.)",
+      "sources": [
+        "src_oral_aronson",
+        "src_ia_p0145_camp_photographs_2026"
+      ],
+      "confidence": "user_knowledge",
+      "category": "site",
+      "entities": [
+        "Business Office"
+      ],
+      "date_ref": null,
+      "conflicts_with": [],
+      "added_version": "v12.20",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6323",
+      "claim": "P0145-02-5098, titled 'Moose' and filed under Kamp Kanawana, undated, shows a bull moose with full antlers in the centre of the picture, near the tree line. Matt Aronson pointed it out on 25 December 2026. The archive does not say exactly where it was taken.",
+      "sources": [
+        "src_oral_aronson",
+        "src_ia_p0145_camp_photographs_2026"
+      ],
+      "confidence": "user_knowledge",
+      "category": "site",
+      "entities": [
+        "moose"
+      ],
+      "date_ref": null,
+      "conflicts_with": [],
+      "added_version": "v12.20",
       "added_by": "manual"
     }
   ]
