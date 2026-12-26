@@ -5712,6 +5712,86 @@
       "status": "acquired",
       "priority": null,
       "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_4951",
+      "title": "The Geekon, 1974",
+      "date": "1974",
+      "date_precision": "year",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-4951, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-4951",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [
+        "f_6320"
+      ],
+      "suggested_articles": [
+        "places-and-locations"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-4951-the-geekon-1974.jpg",
+      "filename": "assets/images/historical/p0145-02-4951-the-geekon-1974.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_4779",
+      "title": "The Ranger site on Lake Wilson",
+      "date": null,
+      "date_precision": null,
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-4779, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-4779",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [
+        "f_6321"
+      ],
+      "suggested_articles": [
+        "lake-wilson"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-4779-ranger-site-lake-wilson.jpg",
+      "filename": "assets/images/historical/p0145-02-4779-ranger-site-lake-wilson.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_4808",
+      "title": "The painted map on the Business Office",
+      "date": null,
+      "date_precision": null,
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-4808, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-4808",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [
+        "f_6322"
+      ],
+      "suggested_articles": [
+        "places-and-locations"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-4808-map-wall-business-office.jpg",
+      "filename": "assets/images/historical/p0145-02-4808-map-wall-business-office.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_5098",
+      "title": "A bull moose",
+      "date": null,
+      "date_precision": null,
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-5098, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-5098",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [
+        "f_6323"
+      ],
+      "suggested_articles": [
+        "the-kanawana-site"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-5098-moose.jpg",
+      "filename": "assets/images/historical/p0145-02-5098-moose.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-10-16"
     }
   ],
   "moving_images": [

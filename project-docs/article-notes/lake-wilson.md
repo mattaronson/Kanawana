@@ -153,3 +153,5 @@ The dam between Lake Kanawana and Lake Wilson is a longstanding camp feature.^3 
 - The footnote said that the camp's Lac Wilson is not in the toponymy register. It is, as file 67247, with the origin undetermined (f_4874, f_4875). The statement above in these notes that the Commission has no entry for it is also wrong.
 - "They lay back" and "one of the leaders read" were not in the source, which says "Comfortably nestled in three canoes" and "Robie read."
 - That letting out the water was a yearly custom rests on oral history (f_2352). Only 1935 is documented.
+
+- 2026-12-26: Ranger site named and pictured (f_6321). Whether it is the camp the CITs built in 1969 is not known.

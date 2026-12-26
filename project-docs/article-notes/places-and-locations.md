@@ -650,3 +650,5 @@ From 1977 to 1980, plans existed for a proposed two-site camping operation using
 - The Council Ring is drawn beside the chapel on the maps of 1928 and 1962, not behind it on a hill.
 - The 1936 memory of the Suez at sunset now cites *The Green Triangle* of 30 March 1937.
 - The Lighthouse on the 1962 map was checked on the map itself. f_1812 leaves it out.
+
+- 2026-12-26: the Geekon (f_6320) and the Business Office map (f_6322) added. When the Geekon came and went is not known, nor who the two men are.
