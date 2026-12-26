@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 6289,
+  "fact_count": 6290,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -113275,6 +113275,23 @@
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6328",
+      "claim": "Four colour photographs of 1981 that the archive titles only \"Day Camp Activity\" (P0145-02-3032 a sailboat, 3093 a swimming dock with a white lifeguard chair, 3094 a dive, 3100 a picnic by the water) show Lake Kanawana. Identified by Matt Aronson, 25 December 2026. The archive does not say what the day camp was doing there.",
+      "sources": [
+        "src_oral_aronson",
+        "src_ia_p0145_camp_photographs_2026"
+      ],
+      "confidence": "user_knowledge",
+      "category": "site",
+      "entities": [
+        "Lake Kanawana"
+      ],
+      "date_ref": "1981",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
     }
   ]
 }

@@ -5952,6 +5952,46 @@
       "status": "acquired",
       "priority": null,
       "acquisition_batch": "concordia-ia-2026-12-26"
+    },
+    {
+      "id": "img_p0145_02_3093",
+      "title": "The swimming dock, 1981",
+      "date": "1981",
+      "date_precision": "year",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-3093, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-3093",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [
+        "f_6328"
+      ],
+      "suggested_articles": [
+        "kanawana-in-the-1980s"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-3093-swimming-dock-1981.jpg",
+      "filename": "assets/images/historical/p0145-02-3093-swimming-dock-1981.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-12-26"
+    },
+    {
+      "id": "img_p0145_02_3032",
+      "title": "Sailing on Lake Kanawana, 1981",
+      "date": "1981",
+      "date_precision": "year",
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-3032, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-3032",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [
+        "f_6328"
+      ],
+      "suggested_articles": [
+        "the-kanawana-site"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-3032-sailing-on-lake-kanawana-1981.jpg",
+      "filename": "assets/images/historical/p0145-02-3032-sailing-on-lake-kanawana-1981.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-12-26"
     }
   ],
   "moving_images": [

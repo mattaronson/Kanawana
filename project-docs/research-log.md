@@ -7371,5 +7371,5 @@ rule on naming living people (CLAUDE.md, Phase 2 section 7).
 
 - Read leaves 14 to 17 of the 1965 annual report as page images (iiif.archive.org). The ten year table is legible throughout; f_6324. p_497 closed.
 - Looked at the 432 photographs in the P0145 series that were not camp photographs by title. Eight were used: six portraits, "Fishing at Lac Saint-Joseph" and the "Coon Hunter's Lodge" (f_6325 to f_6327).
-- Four colour photographs of 1981 filed as "Day Camp Activity" (P0145-02-3032, 3093, 3094, 3100) show a hilly lake that is not named.
+- Four colour photographs of 1981 filed as "Day Camp Activity" (P0145-02-3032, 3093, 3094, 3100) show a hilly lake that is not named. Matt Aronson recognized it as Lake Kanawana (f_6328); two are used, and the close view of children is not.
 - Bob Irwin: not in the KB before today.
