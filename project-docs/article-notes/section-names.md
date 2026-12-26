@@ -168,3 +168,5 @@ Checked against McMorris, the 1970, 1976 and 1978 tables (f_5689, f_5690) and th
 - The sections renamed in 1959 were Bantam, Junior, Intermediate and Senior (McMorris, chapter 3), not Bantam, Juvenile, Junior and Senior. Pathfinders were 13 to 16, not 14 to 15. Both corrected. history/coeducation-gender gives 14 and 15 for 1965.
 - The CIT program goes back to at least 1941, not the 1960s.
 - "Rover" follows f_2107. The line about Rovers at other YMCA camps had no source and was cut.
+
+- 2026-12-26: updated from the 1965 report and the Concordia photographs (f_6324, f_6325).

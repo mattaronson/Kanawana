@@ -26,6 +26,9 @@ The boys were not alone on the lake. The association's grown-up members had thei
 
 A committee of three looked after the summer camp: John W. Ross, E. J. Coyle and [[people/rl-charlton|R. L. Charlton]]. Charlton already sat on the YMCA's provincial committee. Ross later became president of the Montreal association.[^2]
 
+![Ten men in a clearing at Lake Saint-Joseph](../../assets/images/historical/p0145-02-0055-fishing-at-lac-saint-joseph.jpg)
+*"Fishing at Lac Saint-Joseph," undated. There are ten men and eight names: Dr. H. Shaw, J. W. Ross, C. C. Holland, Gerald Birks, Chris Ciasking, George Barnett, Fred Shaw and R. H. Banse. Concordia University Archives, YMCA of Montreal fonds, P0145-02-0055, CC BY-NC-ND 4.0.*
+
 ## Getting there
 
 Getting to camp was part of the adventure. The boys rode the train to Sainte-Agathe and then sat for two hours in a horse-drawn buckboard with no springs. At the end of the road were the lake, a landing place and the islands. Camp was half a dozen sleeping tents, a big dining tent and a few plain boats rented from the local farmers.[^3]

@@ -7366,3 +7366,10 @@ rule on naming living people (CLAUDE.md, Phase 2 section 7).
 - Found 54 camp photographs, most of them uploaded on 16 October 2026. All were looked at, 17 went into articles, and three have doubtful labels (f_6313 to f_6318).
 - Read 26 national YMCA periodicals uploaded on 27 August 2026 (354 pages of machine text). None names Kanawana, Saint-Sauveur or Shawbridge. One line on Harold Cross was used (f_6317).
 - Not checked: YMCA of Montreal photographs whose titles do not mention a camp.
+
+## 2026-12-26: the 1965 ten year table, and the rest of the Concordia photographs
+
+- Read leaves 14 to 17 of the 1965 annual report as page images (iiif.archive.org). The ten year table is legible throughout; f_6324. p_497 closed.
+- Looked at the 432 photographs in the P0145 series that were not camp photographs by title. Eight were used: six portraits, "Fishing at Lac Saint-Joseph" and the "Coon Hunter's Lodge" (f_6325 to f_6327).
+- Four colour photographs of 1981 filed as "Day Camp Activity" (P0145-02-3032, 3093, 3094, 3100) show a hilly lake that is not named.
+- Bob Irwin: not in the KB before today.

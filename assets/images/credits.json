@@ -5792,6 +5792,166 @@
       "status": "acquired",
       "priority": null,
       "acquisition_batch": "concordia-ia-2026-10-16"
+    },
+    {
+      "id": "img_p0145_02_1397",
+      "title": "R. L. Charlton",
+      "date": null,
+      "date_precision": null,
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-1397, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-1397",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [
+        "f_6326"
+      ],
+      "suggested_articles": [
+        "rl-charlton"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-1397-r-l-charlton.jpg",
+      "filename": "assets/images/historical/p0145-02-1397-r-l-charlton.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-12-26"
+    },
+    {
+      "id": "img_p0145_02_1392",
+      "title": "D. A. Budge",
+      "date": null,
+      "date_precision": null,
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-1392, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-1392",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [
+        "f_6326"
+      ],
+      "suggested_articles": [
+        "da-budge"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-1392-d-a-budge.jpg",
+      "filename": "assets/images/historical/p0145-02-1392-d-a-budge.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-12-26"
+    },
+    {
+      "id": "img_p0145_02_1378",
+      "title": "Lemuel Cushing",
+      "date": null,
+      "date_precision": null,
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-1378, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-1378",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [
+        "f_6326"
+      ],
+      "suggested_articles": [
+        "cushing-family"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-1378-lemuel-cushing.jpg",
+      "filename": "assets/images/historical/p0145-02-1378-lemuel-cushing.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-12-26"
+    },
+    {
+      "id": "img_p0145_02_1398",
+      "title": "W. E. Cushing",
+      "date": null,
+      "date_precision": null,
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-1398, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-1398",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [
+        "f_6326"
+      ],
+      "suggested_articles": [
+        "cushing-family"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-1398-w-e-cushing.jpg",
+      "filename": "assets/images/historical/p0145-02-1398-w-e-cushing.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-12-26"
+    },
+    {
+      "id": "img_p0145_02_1387",
+      "title": "John W. Ross",
+      "date": null,
+      "date_precision": null,
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-1387, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-1387",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [
+        "f_6326"
+      ],
+      "suggested_articles": [
+        "before-1894"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-1387-john-w-ross.jpg",
+      "filename": "assets/images/historical/p0145-02-1387-john-w-ross.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-12-26"
+    },
+    {
+      "id": "img_p0145_02_1313",
+      "title": "J. Ernest Millen",
+      "date": null,
+      "date_precision": null,
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-1313, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-1313",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [
+        "f_6326"
+      ],
+      "suggested_articles": [
+        "camp-perrot-summers"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-1313-j-ernest-millen.jpg",
+      "filename": "assets/images/historical/p0145-02-1313-j-ernest-millen.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-12-26"
+    },
+    {
+      "id": "img_p0145_02_0055",
+      "title": "Fishing at Lac Saint-Joseph",
+      "date": null,
+      "date_precision": null,
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-0055, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-0055",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [
+        "f_6327"
+      ],
+      "suggested_articles": [
+        "founding-1894"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-0055-fishing-at-lac-saint-joseph.jpg",
+      "filename": "assets/images/historical/p0145-02-0055-fishing-at-lac-saint-joseph.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-12-26"
+    },
+    {
+      "id": "img_p0145_02_4648",
+      "title": "The Coon Hunter's Lodge",
+      "date": null,
+      "date_precision": null,
+      "source": "Concordia University Archives, YMCA of Montreal fonds, P0145-02-4648, via the Internet Archive",
+      "source_url": "https://archive.org/details/P0145-02-4648",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Shown whole and unaltered, only reduced in size.",
+      "linked_facts": [
+        "f_6325"
+      ],
+      "suggested_articles": [
+        "section-names"
+      ],
+      "target_filename": "assets/images/historical/p0145-02-4648-coon-hunters-lodge.jpg",
+      "filename": "assets/images/historical/p0145-02-4648-coon-hunters-lodge.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "concordia-ia-2026-12-26"
     }
   ],
   "moving_images": [

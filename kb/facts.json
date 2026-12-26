@@ -1,8 +1,8 @@
 {
-  "version": "12.20",
-  "kb_version": "12.20",
+  "version": "12.21",
+  "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 6285,
+  "fact_count": 6289,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -101032,7 +101032,7 @@
     },
     {
       "fact_id": "f_5641",
-      "claim": "THE CAMP'S OWN 1965 REPORT CARRIES A TEN-YEAR STATISTICAL SUMMARY, THE SCAN HAS DESTROYED MOST OF IT, AND TWO NUMBERS SURVIVE WITH TWO CHECKS EACH. Found under p_491 in sources/cache/ymca-montreal-fonds/1965-kamp-kanawana-annual-report.txt, under the heading 'KAMP KANAWANA TEN YEAR SUMMARY'.\n\nWHAT THE TABLE COVERS, which is worth knowing even where the figures are not: AGE OF CAMPERS; STAY IN CAMP by weeks (rows for 1 week, 2, 3, 4, '5 weeks & up', '6 weeks & up', '8 weeks & up'); RELIGIOUS AFFILIATION with the categories PROTESTANT, ROMAN CATHOLIC, JEWISH, BUDDHIST and NOT REPORTED; AGE OF COUNSELLORS in bands 16-18, 19-21, 22-27 and 28+; college attended by counsellors; average counsellor figures; number of administrative staff; junior counsellors in training; and a GEOGRAPHICAL DISTRIBUTION OF CAMPERS by Montreal district and suburb. That religious breakdown is not held anywhere else in this project, and A YMCA CAMP COUNTING BUDDHIST CAMPERS IN THE LATE 1950s IS ITSELF A FACT even before anyone recovers the counts.\n\nWHY MOST OF IT IS NOT TRANSCRIBED HERE: the OCR has separated the column headers from the value blocks and interleaved the row labels, so which figure belongs to which row and year cannot be established from this text. RECONSTRUCTING IT WOULD BE GUESSING, and this project does not. THE TABLE NEEDS PAGE IMAGES; queued as p_497.\n\nTWO FIGURES DO SURVIVE, and each passes two independent tests. The 1957 block reads 382, 399, 393, 392, 130 with a printed total of 1696, and those five sum to exactly 1696. The 1958 block reads 357 (scanned '35f'), 397, 371, 380, 118 with a printed total of 1623, and those sum to exactly 1623 -- which also confirms the '35f' reading, since no other digit works. SECOND TEST: these are far larger than the camp's enrolment, so they are CAMPER-WEEKS, and 1696 over the 558 campers meta/attendance-series.md gives for 1957 is 3.04 weeks, against that article's own note that the 1957 average stay was 'three weeks'. 1623 over 528 campers in 1958 is 3.07. Both land where the independent record says they should.\n\nSO: KANAWANA'S CAMPER-WEEKS WERE 1,696 IN 1957 AND 1,623 IN 1958, two cells the attendance series has carried as blank. What the five components of each are is NOT established -- they could be sessions, age bands or stay lengths, and the scrambled headers do not say.",
+      "claim": "THE CAMP'S OWN 1965 REPORT CARRIES A TEN-YEAR STATISTICAL SUMMARY, THE SCAN HAS DESTROYED MOST OF IT, AND TWO NUMBERS SURVIVE WITH TWO CHECKS EACH. Found under p_491 in sources/cache/ymca-montreal-fonds/1965-kamp-kanawana-annual-report.txt, under the heading 'KAMP KANAWANA TEN YEAR SUMMARY'.\n\nWHAT THE TABLE COVERS, which is worth knowing even where the figures are not: AGE OF CAMPERS; STAY IN CAMP by weeks (rows for 1 week, 2, 3, 4, '5 weeks & up', '6 weeks & up', '8 weeks & up'); RELIGIOUS AFFILIATION with the categories PROTESTANT, ROMAN CATHOLIC, JEWISH, BUDDHIST and NOT REPORTED; AGE OF COUNSELLORS in bands 16-18, 19-21, 22-27 and 28+; college attended by counsellors; average counsellor figures; number of administrative staff; junior counsellors in training; and a GEOGRAPHICAL DISTRIBUTION OF CAMPERS by Montreal district and suburb. That religious breakdown is not held anywhere else in this project, and A YMCA CAMP COUNTING BUDDHIST CAMPERS IN THE LATE 1950s IS ITSELF A FACT even before anyone recovers the counts.\n\nWHY MOST OF IT IS NOT TRANSCRIBED HERE: the OCR has separated the column headers from the value blocks and interleaved the row labels, so which figure belongs to which row and year cannot be established from this text. RECONSTRUCTING IT WOULD BE GUESSING, and this project does not. THE TABLE NEEDS PAGE IMAGES; queued as p_497.\n\nTWO FIGURES DO SURVIVE, and each passes two independent tests. The 1957 block reads 382, 399, 393, 392, 130 with a printed total of 1696, and those five sum to exactly 1696. The 1958 block reads 357 (scanned '35f'), 397, 371, 380, 118 with a printed total of 1623, and those sum to exactly 1623 -- which also confirms the '35f' reading, since no other digit works. SECOND TEST: these are far larger than the camp's enrolment, so they are CAMPER-WEEKS, and 1696 over the 558 campers meta/attendance-series.md gives for 1957 is 3.04 weeks, against that article's own note that the 1957 average stay was 'three weeks'. 1623 over 528 campers in 1958 is 3.07. Both land where the independent record says they should.\n\nSO: KANAWANA'S CAMPER-WEEKS WERE 1,696 IN 1957 AND 1,623 IN 1958, two cells the attendance series has carried as blank. What the five components of each are is NOT established -- they could be sessions, age bands or stay lengths, and the scrambled headers do not say. || CORRECTION 2026-12-26: the table is fully legible on the page images (Internet Archive, leaves 14 to 17) and is transcribed in f_6324.",
       "sources": [
         "src_ia_kanawana_report_1965"
       ],
@@ -101584,7 +101584,7 @@
     },
     {
       "fact_id": "f_5670",
-      "claim": "THE CAMP'S OWN MAP OF WHERE ITS CAMPERS CAME FROM, MID-1960s -- THE LIST SURVIVES, THE NUMBERS DO NOT. The ten year summary's last block is 'GEOGRAPHICAL DISTRIBUTION OF CAMPERS' by Montreal district and suburb. In the 1966 impression THE COUNTS ARE SHREDDED BEYOND RECOVERY -- the column reduces to strings like 'KH wWOoOoUwmdrwn COrN' -- and no figure from it is recorded anywhere. THE TWENTY-FIVE ROW LABELS ARE INTACT, and in the order printed they run: Ile Perrot, Senneville, Baie d'Urfe, Beaurepaire, Beaconsfield, Pointe Claire, Valois, Dorval, Lachine, Ville St. Pierre, St. Laurent, Ahuntsic and Cartierville, 'N.D.G., Montreal West and Hampstead', Cote St. Luc, Westmount, Snowdon, Central, Outremont, North End, Rosemount, T.M.R., Rosemere, Roxboro, Dollard des Ormeaux, Pierrefonds. The order is geographic: west to east along the Lakeshore, then into the city, then north and off-island, with the two newest suburbs appended at the end. WHAT IS ON THE LIST IS THE WEST ISLAND AND ANGLOPHONE CENTRAL MONTREAL. WHAT IS NOT ON IT: Verdun, LaSalle, the South Shore, and the whole east end -- no Hochelaga, no Maisonneuve, no Pointe-Saint-Charles, no Saint-Henri and NO LITTLE BURGUNDY. Rosemount and 'North End' are the easternmost entries. This is a catchment, not a census, and a district's absence could mean the camp drew nobody from it or that the list follows YMCA branch boundaries; the document does not say which. IT IS WORTH SETTING BESIDE WHAT COMES NEXT. Within about five years the association is describing Kanawana as serving inner-city families, and the 1971 'Projet La Petite Bourgogne' ran a French-language camp out of Little Burgundy -- the one neighbourhood whose absence from this list is most conspicuous. || [CORRECTED 2026-09-07, same evening, from the 1969 report's own geographical block.] THE INFERENCE DRAWN ABOVE IS WEAKENED AND SHOULD NOT BE CARRIED FORWARD. The observation itself is accurate AS SCOPED -- the 1966 impression's twenty-five row labels do not include Verdun, LaSalle, the South Shore or the east end. But I set it beside the 1971 Projet La Petite Bourgogne and the association's later language about inner-city families, which invited reading the 1966 list as the camp's catchment shape up to that point. IT IS NOT. THE 1969 IMPRESSION CARRIES THE SAME BLOCK WITH A DIFFERENT AND WIDER LIST, comparing TWO YEARS (1965 and 1969), and it explicitly includes SOUTH SHORE and VERDUN-LASALLE -- the two absences I made most of -- along with Hudson, Laval, Rosemere & Lorraine, Roxboro, Dollard des Ormeaux, Pierrefonds & Ile Bizard, Arvida, St. Jerome, Quebec City, Province of Ontario, Province of Nova Scotia and U.S.A. Several 1966 rows are also consolidated differently (Baie d'Urfe & Senneville; Beaconsfield & Kirkland; Lachine & Chateauguay; N.D.G., Montreal West, Hampstead & Cote St. Luc), and KIRKLAND and CHATEAUGUAY appear where the 1966 list had neither. SO THE CATEGORIES CHANGED BETWEEN IMPRESSIONS, and a district's absence from one year's list is evidence about that list rather than about where campers came from. Two years BEFORE the Petite Bourgogne project the camp was already counting Verdun-LaSalle and the South Shore. WHAT IS NOT RECORDED, DELIBERATELY: the counts. The 1969 block interleaves two year-columns in the scan and several labels sit apart from their values. Individual pairings are visible in the OCR but cannot be assigned to 1965 or 1969 with confidence, and assigning them would repeat exactly the column-shift error that produced the wrong Rangers date earlier tonight. The DISTRICT NAMES are certain; the NUMBERS are not, and page images would settle them. [CORRECTED 2026-12-23 FROM THE PAGE IMAGE: the counts are plain on the pages of the 1966 and 1969 reports, and the 1966 list does include South Shore and Verdun-LaSalle, in a second column of rows the scan had separated. See f_6219.]",
+      "claim": "THE CAMP'S OWN MAP OF WHERE ITS CAMPERS CAME FROM, MID-1960s -- THE LIST SURVIVES, THE NUMBERS DO NOT. The ten year summary's last block is 'GEOGRAPHICAL DISTRIBUTION OF CAMPERS' by Montreal district and suburb. In the 1966 impression THE COUNTS ARE SHREDDED BEYOND RECOVERY -- the column reduces to strings like 'KH wWOoOoUwmdrwn COrN' -- and no figure from it is recorded anywhere. THE TWENTY-FIVE ROW LABELS ARE INTACT, and in the order printed they run: Ile Perrot, Senneville, Baie d'Urfe, Beaurepaire, Beaconsfield, Pointe Claire, Valois, Dorval, Lachine, Ville St. Pierre, St. Laurent, Ahuntsic and Cartierville, 'N.D.G., Montreal West and Hampstead', Cote St. Luc, Westmount, Snowdon, Central, Outremont, North End, Rosemount, T.M.R., Rosemere, Roxboro, Dollard des Ormeaux, Pierrefonds. The order is geographic: west to east along the Lakeshore, then into the city, then north and off-island, with the two newest suburbs appended at the end. WHAT IS ON THE LIST IS THE WEST ISLAND AND ANGLOPHONE CENTRAL MONTREAL. WHAT IS NOT ON IT: Verdun, LaSalle, the South Shore, and the whole east end -- no Hochelaga, no Maisonneuve, no Pointe-Saint-Charles, no Saint-Henri and NO LITTLE BURGUNDY. Rosemount and 'North End' are the easternmost entries. This is a catchment, not a census, and a district's absence could mean the camp drew nobody from it or that the list follows YMCA branch boundaries; the document does not say which. IT IS WORTH SETTING BESIDE WHAT COMES NEXT. Within about five years the association is describing Kanawana as serving inner-city families, and the 1971 'Projet La Petite Bourgogne' ran a French-language camp out of Little Burgundy -- the one neighbourhood whose absence from this list is most conspicuous. || [CORRECTED 2026-09-07, same evening, from the 1969 report's own geographical block.] THE INFERENCE DRAWN ABOVE IS WEAKENED AND SHOULD NOT BE CARRIED FORWARD. The observation itself is accurate AS SCOPED -- the 1966 impression's twenty-five row labels do not include Verdun, LaSalle, the South Shore or the east end. But I set it beside the 1971 Projet La Petite Bourgogne and the association's later language about inner-city families, which invited reading the 1966 list as the camp's catchment shape up to that point. IT IS NOT. THE 1969 IMPRESSION CARRIES THE SAME BLOCK WITH A DIFFERENT AND WIDER LIST, comparing TWO YEARS (1965 and 1969), and it explicitly includes SOUTH SHORE and VERDUN-LASALLE -- the two absences I made most of -- along with Hudson, Laval, Rosemere & Lorraine, Roxboro, Dollard des Ormeaux, Pierrefonds & Ile Bizard, Arvida, St. Jerome, Quebec City, Province of Ontario, Province of Nova Scotia and U.S.A. Several 1966 rows are also consolidated differently (Baie d'Urfe & Senneville; Beaconsfield & Kirkland; Lachine & Chateauguay; N.D.G., Montreal West, Hampstead & Cote St. Luc), and KIRKLAND and CHATEAUGUAY appear where the 1966 list had neither. SO THE CATEGORIES CHANGED BETWEEN IMPRESSIONS, and a district's absence from one year's list is evidence about that list rather than about where campers came from. Two years BEFORE the Petite Bourgogne project the camp was already counting Verdun-LaSalle and the South Shore. WHAT IS NOT RECORDED, DELIBERATELY: the counts. The 1969 block interleaves two year-columns in the scan and several labels sit apart from their values. Individual pairings are visible in the OCR but cannot be assigned to 1965 or 1969 with confidence, and assigning them would repeat exactly the column-shift error that produced the wrong Rangers date earlier tonight. The DISTRICT NAMES are certain; the NUMBERS are not, and page images would settle them. [CORRECTED 2026-12-23 FROM THE PAGE IMAGE: the counts are plain on the pages of the 1966 and 1969 reports, and the 1966 list does include South Shore and Verdun-LaSalle, in a second column of rows the scan had separated. See f_6219.] || CORRECTION 2026-12-26: the 1965 report prints the same kind of list with every count legible. It is transcribed in f_6324 and includes the South Shore, Verdun-LaSalle, Montreal East and Ville d'Anjou.",
       "sources": [
         "src_ia_kanawana_annual_report_1966"
       ],
@@ -113203,6 +113203,78 @@
       "conflicts_with": [],
       "added_version": "v12.20",
       "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6324",
+      "claim": "Kamp Kanawana Ten Year Summary, 1955 to 1965, read from the page images of the 1965 annual report. CAMPER WEEKS BY RELIGION (Protestant / Roman Catholic / Jewish): 1955 975/216/423; 1956 1134/170/320; 1957 1178/222/296; 1958 1203/184/236; 1959 1154/229/184; 1960 1079/258/248; 1961 963/266/280; 1962 1013/311/338 plus Buddhist 8; 1963 963/318/360; 1964 964/312/174 plus Buddhist 4; 1965 705/264/197 plus Buddhist 2 and not reported 24. 1955 sums exactly to the 1,614 total; 1962 is 30 over, 1964 is 64 short and 1965 is 10 over. COUNSELLORS BY AGE, 1955 to 1958 (16-18 / 19-21 / 22-27 / 28 up): 24/6/2/0; 21/7/3/1; 28/5/5/0; 29/8/4/0. 1959: 19 aged 17, 9 aged 18, 5 aged 19, 3 aged 22-27. 1960: 14 aged 17, 7 aged 18, 4 aged 19, 2 aged 20, 2 aged 21. 1961: 5, 12, 6, 3, 3 aged 17 to 21, 2 aged 22. 1962: 5, 14, 7, 2, 2 aged 17 to 21, 1 aged 22, 1 aged 23. 1963: 2, 9, 9, 5, 2 aged 17 to 21, 3 aged 22, 2 aged 23, 1 aged 26. 1964: 2, 11, 4, 5, 4 aged 17 to 21, 2 aged 22, 1 aged 23, 1 aged 24. 1965: 3, 10, 11, 1, 1 aged 17 to 21, 1 aged 22, 1 aged 26. COLLEGE MEN AMONG COUNSELLORS: 1959 8; 1960 11 (37.9%); 1961 10 (33.5%); 1962 10 (31.8%); 1963 20 (60.6%); 1965 42%. AVERAGE COUNSELLOR AGE: 1961 19.4 years, 1962 18.6, 1963 19.6, 1964 19.4, 1965 19. HOMES OF THE 429 CAMPERS OF 1965: Ile Perrot 2, Senneville 1, Baie d'Urfe 9, Beaurepaire 7, Beaconsfield 41, Pointe Claire 28, Valois 5, Dorval 10, Lachine 8, Ville St. Pierre 1, St. Laurent 23, Ahuntsic and Cartierville 5, N.D.G. and Montreal West 75, Cote St. Luc 26, Hampstead 9, Westmount 33, Central 4, Outremont 12, North End 11, Rosemount 3, T.M.R. 20, Rosemere 1, Roxboro 7, Dollard des Ormeaux 5, Pierrefonds 8, South Shore 26, Verdun-LaSalle 4, Hudson 5, Sherbrooke 2, Chomedey 6, Fabreville 2, Montreal East 3, Ville d'Anjou 6, Ontario 5, New Brunswick 1, small towns in Quebec and the U.S.A. 15. These sum exactly to 429; the Campership Fund line, 13, is outside the sum.",
+      "sources": [
+        "src_ia_kanawana_report_1965"
+      ],
+      "confidence": "stated",
+      "category": "statistics",
+      "entities": [
+        "Kanawana"
+      ],
+      "date_ref": "1955-1965",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6325",
+      "claim": "P0145-02-4648, titled \"Coon Hunter's Lodge\", undated and with no camp named by the archive, shows a tent on a platform with a hand-lettered banner: \"COON HUNTER'S LODGE\", a drawing of a raccoon, \"C de B 4\" and \"'COON' BOB IRWIN\". C de B is read here as Coureurs de Bois, a Kanawana section, and 4 as the tent or cabin number. No Bob Irwin is otherwise known in this KB.",
+      "sources": [
+        "src_ia_p0145_camp_photographs_2026"
+      ],
+      "confidence": "inferred",
+      "category": "people",
+      "entities": [
+        "Bob Irwin",
+        "Coureurs de Bois"
+      ],
+      "date_ref": null,
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6326",
+      "claim": "Concordia University Archives has portraits in the YMCA of Montreal fonds of R. L. Charlton (P0145-02-1397), D. A. Budge (1392), Lemuel Cushing, president 1867-68 (1378), W. E. Cushing, labelled \"W. E. Crushing\" (1398), and John W. Ross, president 1905-14 (1387), all credited to William Notman, and of J. Ernest Millen (1313), credited to Notman & Sons.",
+      "sources": [
+        "src_ia_p0145_camp_photographs_2026"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "R. L. Charlton",
+        "D. A. Budge",
+        "Lemuel Cushing Jr.",
+        "W. E. Cushing",
+        "John W. Ross",
+        "J. Ernest Millen"
+      ],
+      "date_ref": null,
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6327",
+      "claim": "P0145-02-0055, undated, is titled \"Fishing at Lac Saint-Joseph\" and names Dr. H Shaw, J.W. Ross, C.C. Holland, Gerald Birks, Chris Ciasking, Geo Barnett, Fred Shaw and R.H. Banse. The picture shows ten men in a clearing, so two are not named.",
+      "sources": [
+        "src_ia_p0145_camp_photographs_2026"
+      ],
+      "confidence": "stated",
+      "category": "people",
+      "entities": [
+        "John W. Ross",
+        "Gerald Birks",
+        "Lake Saint-Joseph"
+      ],
+      "date_ref": null,
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "ralph_loop"
     }
   ]
 }

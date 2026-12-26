@@ -23,6 +23,9 @@ The new dining hall could seat 160 campers and staff. While it was going up, the
 
 On 8 August came the dedication of a little hospital, with four beds and a porch for convalescents. It was a gift of J. Ernest Millen and family. It was named for the late John W. Ross, who had chaired the YMCA's Summer Camp committee in the mid-1890s, when [[history/founding-1894|Kanawana was just beginning]].[^5] Three years later the Millens gave a woodworking shop as well, the Laddie Millen Memorial Craft Shop.[^6]
 
+![J. Ernest Millen](../../assets/images/historical/p0145-02-1313-j-ernest-millen.jpg)
+*J. Ernest Millen, photographed by Notman. Undated. Concordia University Archives, YMCA of Montreal fonds, P0145-02-1313, CC BY-NC-ND 4.0.*
+
 The builder of the hall and the hospital was a local contractor, E. Leduc, who "did additional work, beyond his job, at no extra cost," and made the camp a raft floating on six drums. In 1953 Leduc was still the person Perrot asked for a price when it needed 400 tons of stone.[^7]
 
 ## The Foremen's Club and the barn

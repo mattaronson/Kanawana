@@ -33,6 +33,9 @@ The new names came from the wilderness and the fur trade. The *coureurs de bois*
 
 When girls came to camp in 1968 they were all counted with the Woodsmen. A year later there were girls among the Coureurs de Bois as well. The names had been invented for boys, and they stayed as they were.[^5]
 
+![A tent with a banner reading Coon Hunter's Lodge](../../assets/images/historical/p0145-02-4648-coon-hunters-lodge.jpg)
+*The Coon Hunter's Lodge, 1959 or later. The small letters read "C de B 4," for the fourth tent of the Coureurs de Bois, and "Coon" Bob Irwin. The face on the banner is a raccoon. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4648, CC BY-NC-ND 4.0.*
+
 By 1970 the camp's staff chart had sections called Pathfinder Boys and Pathfinder Girls, Woodsman Boys and Woodsmen Girls.[^6] Then two of the names dropped out. After 1972 the camp's records list no more Pioneers and no more Coureurs de Bois. From 1973 to 1978 everyone was either a Woodsman, which meant a junior, or a Pathfinder, which meant a senior.[^7]
 
 Both names came back. By the early 1980s the four had settled into the pattern that campers know now, two for girls and two for boys.[^8] [[history/coeducation-gender|Coeducation and Gender at Kanawana]] has more about how that came about.

@@ -11,6 +11,9 @@ Daniel Andrew Budge ran the YMCA of Montreal for 39 years. He took the job in 18
 
 Budge was born in Newmarket, Ontario, on 16 April 1851.[^1] That was the year the first YMCA in North America opened, in Montreal, and a tribute to him later made a point of it. He was appointed on 10 March 1874, the first secretary to work in the association's new building.[^2]
 
+![D. A. Budge](../../assets/images/historical/p0145-02-1392-d-a-budge.jpg)
+*D. A. Budge, photographed by Notman. Undated. Concordia University Archives, YMCA of Montreal fonds, P0145-02-1392, CC BY-NC-ND 4.0.*
+
 In those days the secretary did a bit of everything. Budge taught a class in phonography, which is what shorthand was called. He laid on refreshments for the Standard Snowshoe Club when its members came in from a tramp, and he spoke at the boys' Friday meetings.[^2]
 
 In the summer of 1883 he went to camp, though it was a military one. The YMCA put up a tent for the militia who trained at Brockville, 1,500 men under canvas, and Budge took charge of it himself.[^3]

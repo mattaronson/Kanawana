@@ -44,6 +44,9 @@ In the summer of 1892 Budge went fishing. He and a Mr. Ross, one of the associat
 
 That fall the association appointed a committee: J. W. Ross, [[people/cushing-family|W. E. Cushing]], W. W. Wilson, Patton, and [[people/billy-ball|W. H. "Billy" Ball]], the physical director.[^14] The next spring four of the party went up to the Sainte-Agathe district and spent two or three days exploring. They chose a lake, Lac la Croix, and the first group of 1894 set out for it. "It was then discovered," Patton wrote, "that just a little further on there was a better location."[^15] The better location was Lake Saint-Joseph, where the association leased land and the fishing rights from the government.[^16]
 
+![John W. Ross](../../assets/images/historical/p0145-02-1387-john-w-ross.jpg)
+*John W. Ross, who later became president of the association. Notman portrait, undated. Concordia University Archives, YMCA of Montreal fonds, P0145-02-1387, CC BY-NC-ND 4.0.*
+
 Someone may have camped on that lake first. A local history says that Lemuel Cushing took a group of boys there in 1892, two years before the camp opened.[^17]
 
 As late as May 1894, only weeks before the season, the association's Physical Department could not yet say what its summer plans were.[^18] That summer, 23 boys and leaders went to camp.[^19]

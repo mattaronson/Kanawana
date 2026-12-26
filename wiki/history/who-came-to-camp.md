@@ -1,6 +1,6 @@
 # Who Came to Camp, 1955–1979
 
-*Status: draft | Sources: 18*
+*Status: draft | Sources: 20*
 *Last Updated: 2026-12-25*
 
 ## Overview
@@ -42,11 +42,17 @@ The map was getting wider. Verdun and LaSalle sent 5 campers in 1966 and 22 two 
 
 ## Church, synagogue and YMCA
 
-The YMCA had begun as a Protestant young men's association, and in 1956 Protestant boys accounted for 70 per cent of the time campers spent at Kanawana. Jewish boys accounted for 20 per cent and Roman Catholics for 10. By 1963 the Protestant share was 59 per cent and the Catholic share had nearly doubled to 19.[^10] Catholic campers went on to make up more than a third of the camp in 1968. The Jewish share was 22 per cent in 1963 and fell to 6 per cent by 1967. The reports do not say why.[^11]
+The YMCA had begun as a Protestant young men's association, and in 1956 Protestant boys accounted for 70 per cent of the time campers spent at Kanawana. Jewish boys accounted for 20 per cent and Roman Catholics for 10. The Jewish share had been higher still the summer before, 26 per cent.[^19] By 1963 the Protestant share was 59 per cent and the Catholic share had nearly doubled to 19.[^10] Catholic campers went on to make up more than a third of the camp in 1968. The Jewish share was 22 per cent in 1963 and fell to 6 per cent by 1967. The reports do not say why.[^11]
 
 Fewer and fewer of the campers were YMCA members. It was 38 per cent in 1960 and only 14 per cent in 1972.[^12] After that the camp stopped asking, and the question about religion had gone by 1975.
 
 Girls came in 1968, 66 of them that first summer. By 1976 they were 238 of 480 campers, just under half.[^13] [[history/coeducation-gender|Coeducation and Gender at Kanawana]] tells how that happened.
+
+## Not much older than the campers
+
+The same tables counted the counsellors. In 1955 there were 32 of them, and 24 were between 16 and 18. Only two were over 21. In 1959, 19 of the 36 counsellors were seventeen, which made them a year older than the oldest boys in camp.[^20]
+
+They got a little older after that. By 1963 the average age was 19.6, and 20 of the 33 counsellors were in college.[^20]
 
 ## Coming back
 
@@ -91,3 +97,5 @@ For all this counting, nobody was sure how many children the camp could hold. "I
 [^16]: Kamp Kanawana directors' reports, 1976 to 1979. <!-- f_6220 src_ia_kanawana_directors_report_1976 src_ia_kanawana_report_1978 src_ia_kanawana_report_1979 -->
 [^17]: Kamp Kanawana director's report, 1978. <!-- f_5795 src_ia_kanawana_report_1978 -->
 [^18]: Kamp Kanawana annual reports, 1969 and 1970. <!-- src_ia_kanawana_report_1969 src_ia_kanawana_report_1970 -->
+[^19]: Kamp Kanawana annual report, 1965, "Ten Year Summary." In 1955 the boys spent 1,614 weeks at camp: 975 Protestant, 423 Jewish and 216 Roman Catholic. <!-- f_6324 src_ia_kanawana_report_1965 -->
+[^20]: Kamp Kanawana annual report, 1965, "Ten Year Summary." <!-- f_6324 src_ia_kanawana_report_1965 -->
