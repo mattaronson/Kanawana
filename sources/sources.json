@@ -30979,7 +30979,25 @@
       "notes": "Comment on the private site, 27 December 2026.",
       "read_state": "extracted",
       "read_state_basis": "derived:cited-by-fact"
+    },
+    {
+      "source_id": "src_oral_aronson_history_project_2026",
+      "type": "oral_history",
+      "title": "Matt Aronson on the Kanawana History project, December 2026",
+      "date": "2026-12-27",
+      "date_precision": "exact",
+      "origin": "user_provided",
+      "origin_url": null,
+      "cache_path": null,
+      "char_count": 0,
+      "ingested_at": "2026-12-27T06:35:00Z",
+      "extracted": true,
+      "extraction_version": "12.21",
+      "reliability": "primary",
+      "notes": "Comment on the private site, 27 December 2026.",
+      "read_state": "extracted",
+      "read_state_basis": "derived:cited-by-fact"
     }
   ],
-  "source_count": 1725
+  "source_count": 1726
 }

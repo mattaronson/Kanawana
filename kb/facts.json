@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 7765,
+  "fact_count": 7766,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -137997,6 +137997,23 @@
       ],
       "confidence": "user_knowledge",
       "category": "people",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7804",
+      "claim": "MATT ARONSON RESEARCHED AND WROTE THE KANAWANA HISTORY PROJECT, FIRST RELEASED IN 2026. Matt Aronson, in a comment on the private site, 27 December 2026: \"He researched and wrote this Kanawana History project, the first iteration of which was released in 2026.\"",
+      "sources": [
+        "src_oral_aronson_history_project_2026"
+      ],
+      "confidence": "user_knowledge",
+      "category": "people",
+      "entities": [
+        "Matt Aronson",
+        "Kanawana History project"
+      ],
+      "date_ref": "2026",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "manual"

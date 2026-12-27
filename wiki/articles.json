@@ -12136,6 +12136,12 @@
           "at": "2026-12-26T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-27T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -12157,12 +12163,14 @@
         "f_2324",
         "f_2325",
         "f_2329",
-        "f_1495"
+        "f_1495",
+        "f_7804"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
         "src_kk_prep_guide_2026",
         "src_oral_aronson",
+        "src_oral_aronson_history_project_2026",
         "src_oral_aronson_westmount_bus_2026",
         "src_spirit_kanawana_blog",
         "src_ymcaquebec_annualreport_2009"
@@ -12179,7 +12187,7 @@
         "traditions/pip-alumni-award"
       ],
       "file_id": null,
-      "word_count": 479,
+      "word_count": 505,
       "notes": "2026-07-11: Spawned per operator's direct authorization revising the C5 privacy policy (see plan file Status Update). Subject is also this KB's own primary oral-history source -- a novel situation flagged transparently in Research Notes. Per operator's explicit instruction, personal/family detail from f_0566 (wife, daughters, neighborhood) deliberately excluded even though he published it himself; article covers camp history and public/professional role only. No new research conducted. | 2026-08-14 p_223: applied the Two-Tier Era BLOCKING fixes from the p_218 audit (Gary White tier conflation per resolved c_015; Leduc chronology; uncited load-bearing claims; Garcia/Taylor overlap raised as c_022).",
       "tags": {
         "era": [
