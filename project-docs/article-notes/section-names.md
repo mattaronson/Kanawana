@@ -172,3 +172,6 @@ Checked against McMorris, the 1970, 1976 and 1978 tables (f_5689, f_5690) and th
 - 2026-12-26: updated from the 1965 report and the Concordia photographs (f_6324, f_6325).
 
 - 2026-12-26: Four sections, two for girls and two for boys, by the early 1970s (Matt Aronson, f_6336). The camp's tables for 1973 to 1978 have only Woodsmen and Pathfinders, so the article separates the pattern from the names. WOLF is spelled in capitals (f_6339).
+
+
+- 2026-12-27: The 1970 chart has five sections and no Woodsman Boys (f_7420); the text had four. The charts and the camper tables disagree about Pioneers and Coureurs de Bois in 1971 and 1972; both are told. That Seaman brought two names from Perrot is an inference (f_7137).

@@ -270,3 +270,7 @@ work the policy documents of 1975 onward describe was being done, in 1971, in co
 Checked against the 1962 and 1971-73 annual reports and the 1969 releases (13 May read in full, others through f_5103 and f_5553).
 - The 1962 phrase "in the light of changing times in Quebec" was about the increase in campers, not about plans. Corrected, and the committee's new French-speaking members added (f_5622).
 - The language policy papers of 1975-1981 and the 2025 impact report were checked through the KB facts, which quote them, not reread.
+
+## Revision, 2026-12-27
+
+- Kanawana does appear in The Montreal Fact 75-79, in tables 2 and 2A (f_7514 to f_7516); only the prose leaves it out.

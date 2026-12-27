@@ -132,3 +132,8 @@ not. The French edition is the clean print.
 
 - "Tireless ambassador of Kanawana" is the YMCA report's phrase, not that of the people who worked with Sam. Reattributed.
 - Not cached, so checked against KB facts only: CBC 2015, Zeffy, the Legacy obituary, My Jewish Learning.
+
+## Revision, 2026-12-27
+
+- Leonard Lazarus (Heritage Club, f_7714) and Lenny Lazarus (advisory council, 2009 and 2010, f_7730, f_7738): no document states their relationship to Sam. The article claims none.
+- The 2022 sentence is now quoted from the English edition (correction to f_5786).

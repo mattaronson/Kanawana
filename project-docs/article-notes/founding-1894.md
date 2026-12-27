@@ -351,3 +351,12 @@ Two looser figures fit neither count. A news release of 1963 says "In the 68 yea
 - Men of Montreal, June 1904, is captioned as the magazine (Vol. I No. 6). credits.json calls it the 53rd annual report.
 - f_2322 dropped from the 1900 footnote (superseded).
 - Not opened, taken from the KB: Concordia finding aid items (f_0021, f_0814, f_2237).
+
+## Revision, 2026-12-27
+
+- The committee of Ross, Coyle and Charlton is for 1895-96, not the first summer (f_6422, f_6423). The 53 members of 1894 are no longer called grown-ups; the report does not say (f_2141).
+- John Roy is out of the list of people in charge. In 1901 C. S. Paterson and John Brown ran the two boys' camps, and Roy was at the militia camp in Three Rivers for the first week of July (f_6485, f_6486, f_6490).
+- The 1931 report does not say 1898. The typed year looks like 1890 and was altered in ink to 1894 (f_6789).
+- Inferences kept with a hedge: H. Beall is Harold G. Beall; D. McGavin is the bugler; the uncaptioned 1898 picture is Lake Saint-Joseph. C. S. Paterson of the camp and Chas. S. Paterson of Calcutta are treated as one man, with a note.
+- Benedict and Reid are on the 1896-97 camp committee by the corrected reading of f_5983.
+- C. M. Daggett is given as the man in charge in 1904: the 1905 report says "the Secretary was in charge," and Daggett was the secretary then (f_6497, f_5288). The 1904 magazine cover was put back beside that text.

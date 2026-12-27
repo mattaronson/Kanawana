@@ -24,7 +24,7 @@ A dinner with some old campers, and a conversation about camp traditions, led to
 
 ## Helping out
 
-In 2009 Aronson was a member of the volunteer committee that advised the camp, along with [[people/notable-alumni/chris-adam|Chris Adam]] and Don Bennett.[^7] Aronson has also served on the committee for the [[traditions/pip-alumni-award|Pip Award]].[^8]
+In 2009 Aronson was one of the ten members of the committee that advised the camp. Steve Henle was in the chair, and [[people/notable-alumni/chris-adam|Chris Adam]], Don Bennett and Sean Day were there too.[^7] Aronson has also served on the committee for the [[traditions/pip-alumni-award|Pip Award]].[^8]
 
 In the spring of 2026 the camp had to find a new place in Montreal for its buses. Aronson, by then a city councillor in Westmount, helped it to get the use of Westmount High School's parking lot. [[history/kanawana-today|Kanawana Today]] has the story.[^9]
 
@@ -46,6 +46,6 @@ In the spring of 2026 the camp had to find a new place in Montreal for its buses
 [^4]: Oral history, Matt Aronson. The staff plaque of 2002 also has the name. <!-- src_oral_aronson -->
 [^5]: Oral history, Matt Aronson. <!-- src_oral_aronson -->
 [^6]: Matt Aronson, "Spirit of Kanawana," https://kanawana.blogspot.com/ <!-- src_spirit_kanawana_blog -->
-[^7]: Les YMCA du Québec, *Rapport annuel 2009*. <!-- src_ymcaquebec_annualreport_2009 -->
+[^7]: Les YMCA du Québec, *Rapport annuel 2009*. <!-- f_7730 src_ymf_sgw_ymca_annual_report_2009 src_ymcaquebec_annualreport_2009 -->
 [^8]: "Spirit of Kanawana." <!-- src_spirit_kanawana_blog -->
 [^9]: Oral history, Matt Aronson, 28 August 2026; *Camp Kanawana Preparation Guide, Summer 2026*. <!-- src_oral_aronson_westmount_bus_2026 src_kk_prep_guide_2026 -->

@@ -1,7 +1,7 @@
 # The Names That Come Back
 
-*Status: draft | Sources: 10*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 15*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -28,9 +28,15 @@ Sometimes a whole group comes back. There were 29 CITs in the summer of 1995, an
 
 The longest run belongs to [[people/julien-tasse|Julien Tassé]], who is on plaques from 1963 to 1990. That is twenty-seven years. He was the camp's caretaker, and he looked after the place for more than thirty.[^7] His son Yves is on the plaques with him from 1986.[^8] After his death the dining hall was named the Salle Julien Tassé. The name never caught on, but all these plaques hang in it.[^9]
 
+## Off the plaques
+
+Some names come back a long way from the dining hall. In 1993 the camp's alumni newsletter, *The Lookout*, thanked the people who had joined the Kanawana Alumni. Among them were Tom Snabl, a CIT of 1960; Peter Marosi, a Ranger of 1960; Tessa Herbert, a CIT of 1984; and Ben Hannan, whose name was painted on the Rangers' plaque in 1955.[^10] That was thirty-eight years before.
+
+Others turn up again behind a desk at the YMCA. The Westmount branch took on a John Pearson in 1938-39, very likely the one who led the camp's singing in those years.[^11] A Douglas Fairbairn began his YMCA training that same year, and in August 1940 Doug Fairbairn led the general march at the camp's masquerade ball.[^12] Gavin Turley, promotion officer in 1965 and assistant director in 1969, was looking after human resources for the whole Montreal YMCA by 1990.[^13] Katie Sheahan ran Kanawana's Junior Waterfront in 1975 and is on the staff plaque of 1979. In 1992 a Katie Sheahan was directing the YMCA's Downtown branch.[^14]
+
 ## The plaques don't know everything
 
-A plaque shows one summer, and only if somebody painted it and it has survived. So the years in the table are the least a person can have spent at camp. Ben Hannan is the best example. He is on two plaques, for 1955 and 1956. The camp's own report for 1964 says that he had been on the staff for fifteen years.[^10]
+A plaque shows one summer, and only if somebody painted it and it has survived. So the years in the table are the least a person can have spent at camp. Ben Hannan is the best example. He is on two plaques, for 1955 and 1956. The camp's own report for 1964 says that he had been on the staff for fifteen years.[^15]
 
 ## Reading the table
 
@@ -263,4 +269,9 @@ People who signed with only a first name and an initial are left out. Two people
 [^7]: Recollection of Matt Aronson, 28 August 2026. <!-- f_2357 src_oral_aronson_julien_tasse_caretaker -->
 [^8]: Recollection of Matt Aronson, 28 August 2026. <!-- f_2356 src_oral_aronson_tasse_family -->
 [^9]: Recollection of Matt Aronson, 28 August 2026. <!-- f_2358 src_oral_aronson_julien_tasse_caretaker -->
-[^10]: *Kamp Kanawana Annual Report 1964*. <!-- src_ia_kanawana_report_1964 -->
+[^10]: "Grateful Acknowledgements," *The Lookout* Vol. 1 No. 3, autumn 1993, matched by name with the plaques of 1955, 1960 and 1984. [[history/centennial-1994|Kanawana Turns a Hundred]] has the whole list. <!-- f_7658 f_1669 f_1544 f_1672 f_1610 src_ia_the_lookout_1993 src_flickr_kanawana_plaque_album -->
+[^11]: YMCA of Montreal, annual report for the year ending 31 March 1939; script of *The Voice of Youth*, 10 November 1938. <!-- f_6927 f_2112 src_ymf_sgw_ymca_annual_report_1939 src_ymf_kamp_kanawana_radio_broadcast -->
+[^12]: YMCA of Montreal, annual report for the year ending 31 March 1939; *The Green Triangle*, 22 August 1940. <!-- f_6928 f_5528 src_ymf_sgw_ymca_annual_report_1939 src_ymf_the_green_triangle_1940_08_22 -->
+[^13]: Kamp Kanawana annual report, 1965; YMCA of Montreal, annual reports, 1968-69 and 1990, the last of which has him as Director, Human Resources Administration. <!-- f_7689 f_2400 f_6251 src_ia_kanawana_report_1965 src_ymf_sgw_ymca_annual_report_1968 src_cache_sgw_ymca_annual_report_1990 -->
+[^14]: YMCA of Montreal, annual report, 1992; Kamp Kanawana director's report, 1975; staff plaque, 1979. That they are one person is likely from the name. <!-- f_7692 f_2435 f_1703 src_ymf_sgw_ymca_annual_report_1992 src_ia_kanawana_report_1975 src_flickr_kanawana_plaque_album -->
+[^15]: *Kamp Kanawana Annual Report 1964*. <!-- src_ia_kanawana_report_1964 -->

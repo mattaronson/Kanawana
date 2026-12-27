@@ -156,3 +156,9 @@ Day became Director of Fund Development at **Tyndale St-Georges Community Centre
 - "Helping kids to understand their potential" was credited to Samaritanmag; the KB (f_0861) has it from CBC News, 2017. Changed.
 - Source ids added to the notes that had none.
 - The CBC, Samaritanmag, Mediaterre, YouTube and Facebook items are not cached. Those quotations agree with the KB or the earlier version of the article, but could not be compared with the originals.
+
+## Revision, 2026-12-27
+
+- Washrooms, composting toilets and the marsh were in the 2006 plans (f_7722) and in use in 2007 (f_5141), so the article no longer calls them plans of 2009.
+- The 2021 report names only "Sean, our Regional Director of Camps" (f_7765). Read as Sean Day from the title.
+- No report says where the ski school skied.

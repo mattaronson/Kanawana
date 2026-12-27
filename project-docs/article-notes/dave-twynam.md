@@ -159,3 +159,8 @@ cards** because "parents are calling wondering what happened to them."
 - The Ka-News letter of 6 February 1981 mentions Dave Bennet by name, so it is not Bennet's; Twynam is the likelier writer. This answers the question under "Needs a decision".
 - Last summer probably 1981: Peter Goddard's first was 1982.
 - University pages and journal papers are not cached; those claims rest on KB facts. No source seen gives pronouns.
+
+
+## Review, 2026-12-27
+
+"God's Back Yard" closed the 1975 report before it closed the 1979 one; the text now says so. The Dave of the May 1980 letter is taken to be Twynam, as before.

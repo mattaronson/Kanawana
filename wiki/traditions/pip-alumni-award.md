@@ -1,7 +1,7 @@
 # The Pip Award
 
-*Status: draft | Sources: 10*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 11*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -38,7 +38,7 @@ The names are engraved on a wooden plaque at camp, one brass strip for each. The
 
 | Year | Recipient | At Kanawana | Afterwards |
 |---|---|---|---|
-| 2007 | Richard "Itche" Kerr | CIT director in 1977; wrote the camp song | Volunteer with people with physical disabilities |
+| 2007 | Richard "Itche" Kerr | Counsellor for a week in 1975, when the camp was short of staff; CIT director in 1977; wrote the camp song[^7] | Volunteer with people with physical disabilities |
 | 2008 | [[people/notable-alumni/richard-patten\|Richard Patten]] | Pathfinder staff in 1965; YMCA day camps as a student | Ontario cabinet minister |
 | 2009 | [[people/notable-alumni/stuart-mclean\|Stuart McLean]] | Counsellor and assistant director | Writer and host of CBC Radio's *Vinyl Cafe* |
 | 2011 | [[people/bruce-netherwood\|Bruce Netherwood]] | Camp director | Ran camps for a YMCA in Massachusetts |
@@ -56,18 +56,18 @@ The names are engraved on a wooden plaque at camp, one brass strip for each. The
 | 2025 | Alexandra Olshefsky | Camper, Ranger and Knight of Kanawana | Public defender and community volunteer |
 | 2026 | [[people/jared-macsween\|Jared MacSween]] | Camper 1982-86, staff 1987-91 | General manager of the YMCA's Cedar Glen Outdoor Centre |
 
-There is no strip for 2010.[^7] Nor is there one for 2020 or 2021, when the pandemic emptied the camp. [[traditions/order-of-owens|The Order of Owens]], the camp's canoe-tripping award, skipped the same two summers.[^8]
+There is no strip for 2010.[^8] Nor is there one for 2020 or 2021, when the pandemic emptied the camp. [[traditions/order-of-owens|The Order of Owens]], the camp's canoe-tripping award, skipped the same two summers.[^9]
 
 The award of 2013 was given in memory of Sam Lazarus, who died in Ghana at the age of 25. A street hockey tournament held every year in that name still sends children to Kanawana, and is described in [[people/sam-lazarus|Sam Lazarus]].
 
 ## From Ranger to recipient
 
-You can follow one name on the list around the dining hall. Alexandra Olshefsky was one of the eight Rangers of 2002, and in the same summer was made one of the [[traditions/knights-of-kanawana|Knights of Kanawana]]. Olshefsky received the Pip in 2025, and is the only person on both the Pip plaque and the Knights' roll in the dining hall.[^9]
+You can follow one name on the list around the dining hall. Alexandra Olshefsky was one of the eight Rangers of 2002, and in the same summer was made one of the [[traditions/knights-of-kanawana|Knights of Kanawana]]. Olshefsky received the Pip in 2025, and is the only person on both the Pip plaque and the Knights' roll in the dining hall.[^10]
 
 ![The Rangers plaque of 2002](../../assets/images/plaques/rangers-2002.jpg)
 *The Rangers of 2002. Alexandra Olshefsky's name is above the yellow triangle. Copyright All rights reserved by Kanawana.*
 
-Jared MacSween, the seventeenth and most recent recipient, was a camper for five summers and on the staff for five more. MacSween received the award at camp on 31 July 2026.[^10]
+Jared MacSween, the seventeenth and most recent recipient, was a camper for five summers and on the staff for five more. MacSween received the award at camp on 31 July 2026.[^11]
 
 ## Related Articles
 
@@ -86,7 +86,8 @@ Jared MacSween, the seventeenth and most recent recipient, was a camper for five
 [^4]: YMCA Quebec, "Terry 'Aislin' Mosher Receives YMCA Kanawana 'Pip' Alumni Award," 3 August 2015. <!-- src_ymca_pip_mosher -->
 [^5]: YMCA Quebec, "Carol Skinner Receives Camp YMCA Kanawana Pip Alumni Award," 2016. <!-- src_ymca_pip_skinner -->
 [^6]: Pip Award plaque, Camp Kanawana, photographed in September 2026. <!-- f_5833 src_photo_pip_award_plaque_2026 -->
-[^7]: The names and years are from the plaque, and the descriptions from YMCA Quebec's news releases of 2015 to 2026 and the articles on each person. The plaque has "Cernovitch" and the release of 2026 has "Cernovich." Amy Ornstein's year and work at camp were confirmed by a member of the award committee. <!-- f_5830 f_5832 f_4803 f_4807 src_photo_pip_award_plaque_2026 src_ymca_quebec_pip_macsween_2026 src_oral_aronson src_ymca_pip_adam src_ymca_pip_sharpe -->
-[^8]: Pip Award plaque, 2026. <!-- f_5831 src_photo_pip_award_plaque_2026 -->
-[^9]: Plaques in the Kanawana dining hall, "Rangers 2002" and the roll of the Knights of Kanawana. The roll runs only to 2009. <!-- f_4815 f_4818 src_flickr_kanawana_plaque_album src_ymca_quebec_pip_macsween_2026 -->
-[^10]: YMCA Quebec news release, 31 August 2026. <!-- f_4805 f_4806 src_ymca_quebec_pip_macsween_2026 -->
+[^7]: *Kamp Kanawana Director's Report 1975*, which thanks "Richard (Itche) Kerr." The song is in [[traditions/camp-songs-cheers|Camp Songs and Cheers]]. <!-- f_7462 src_ia_kanawana_report_1975 -->
+[^8]: The names and years are from the plaque, and the descriptions from YMCA Quebec's news releases of 2015 to 2026 and the articles on each person. The plaque has "Cernovitch" and the release of 2026 has "Cernovich." Amy Ornstein's year and work at camp were confirmed by a member of the award committee. <!-- f_5830 f_5832 f_4803 f_4807 src_photo_pip_award_plaque_2026 src_ymca_quebec_pip_macsween_2026 src_oral_aronson src_ymca_pip_adam src_ymca_pip_sharpe -->
+[^9]: Pip Award plaque, 2026. <!-- f_5831 src_photo_pip_award_plaque_2026 -->
+[^10]: Plaques in the Kanawana dining hall, "Rangers 2002" and the roll of the Knights of Kanawana. The roll runs only to 2009. <!-- f_4815 f_4818 src_flickr_kanawana_plaque_album src_ymca_quebec_pip_macsween_2026 -->
+[^11]: YMCA Quebec news release, 31 August 2026. <!-- f_4805 f_4806 src_ymca_quebec_pip_macsween_2026 -->

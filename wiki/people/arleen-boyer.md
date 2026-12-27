@@ -1,7 +1,7 @@
 # Arleen Boyer
 
-*Status: draft | Sources: 5*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 6*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -15,7 +15,7 @@ Boyer was the first to do the Montreal half. The director at the lake for all of
 
 ## On the committee
 
-Boyer was one of six volunteers on the camp's [[people/local-advisory-committee|Local Advisory Committee]] in 2003–2004, when Toni Cochand was in the chair, and was still a member the year after.[^5]
+Boyer was one of six volunteers on the camp's [[people/local-advisory-committee|Local Advisory Committee]] in 2003–2004, when Toni Cochand was in the chair, and was still a member the year after.[^5] The name is also on the YMCA's lists of people who gave $100 or more to its campaigns, in 2002-2003 and again in 2005-2006.[^6]
 
 ## Related Articles
 
@@ -33,3 +33,4 @@ Boyer was one of six volunteers on the camp's [[people/local-advisory-committee|
 [^3]: Oral history, Matt Aronson; YMCA of Montreal, annual report, 1995. <!-- f_1730 src_oral_aronson -->
 [^4]: Matt Aronson, December 2026. <!-- f_6333 src_oral_aronson_checklist_2026_12 -->
 [^5]: YMCA of Montreal, annual reports, 2003–2004 and 2004–2005. <!-- f_1751 src_wayback_ymcamontreal_annualreport_2003_2004 -->
+[^6]: YMCA of Greater Montreal, annual reports, 2002-2003 and 2005-2006. <!-- f_7706 src_ymf_sgw_ymca_annual_report_2002_2003 src_ymf_sgw_ymca_annual_report_2005_2006_fr -->

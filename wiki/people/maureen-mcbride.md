@@ -1,7 +1,7 @@
 # Maureen McBride
 
-*Status: draft | Sources: 5*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 6*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -27,11 +27,11 @@ Her work for the YMCA may have begun long before. In 1952 the Montreal YMCA repo
 
 ## At Kanawana's table
 
-By 1989 she was on the committee that advised Kanawana, and she was still there in 1992. In 1990 there were only four of them. In 1991 and 1992 she sat on the board of the whole Montreal YMCA as well.[^4] [[people/kanawana-committee|The Kanawana Committee]] tells who the others were.
+In 1987 the YMCA set up a task force of ten people to plan the camp's future, and McBride was one of them. In 1988 it recommended that the YMCA think about selling the site and buying another in the Laurentians, which never happened.[^4] The same ten names are listed as the camp's committee in 1989, and she was still on it in 1992. In 1990 the committee was down to four. In 1991 and 1992 she sat on the board of the whole Montreal YMCA as well.[^5] [[people/kanawana-committee|The Kanawana Committee]] tells who the others were.
 
 ## The fund
 
-The Maureen McBride Endowment Fund was "to provide camperships for children whose parents could not otherwise afford to send them to camp." Anyone who wanted to give was asked to get in touch with the camp office or with Richard Kerr.[^5] That was "Itche" Kerr, who had written [[traditions/camp-songs-cheers|the camp song]] in 1977. [[history/camperships|Camperships: Helping Families Pay for Camp]] tells of others like it.
+The Maureen McBride Endowment Fund was "to provide camperships for children whose parents could not otherwise afford to send them to camp." Anyone who wanted to give was asked to get in touch with the camp office or with Richard Kerr.[^6] That was "Itche" Kerr, who had written [[traditions/camp-songs-cheers|the camp song]] in 1977. [[history/camperships|Camperships: Helping Families Pay for Camp]] tells of others like it.
 
 ## Related Articles
 
@@ -46,5 +46,6 @@ The Maureen McBride Endowment Fund was "to provide camperships for children whos
 [^1]: "Endowment Fund Created in Memory of a Singing Friend," *The Lookout*, vol. 1, no. 3, Kanawana Alumni Committee, autumn 1993. <!-- f_5009 src_ia_the_lookout_1993 -->
 [^2]: *The Lookout*, autumn 1993. It does not say when McBride directed Oolahwan, or what she taught at Dawson. <!-- src_ia_the_lookout_1993 -->
 [^3]: YMCA of Montreal, annual report, 1952. The name and the employer fit, but nothing proves that this is the same person. <!-- f_6294 src_ymf_sgw_ymca_annual_report_1952 -->
-[^4]: YMCA of Montreal, annual reports, 1988-89 to 1992. <!-- f_5010 src_ymf_annual_report_1989_202301 src_cache_sgw_ymca_annual_report_1990 src_cache_sgw_ymca_annual_report_1991 src_ymf_sgw_ymca_annual_report_1992 -->
-[^5]: *The Lookout*, autumn 1993. <!-- src_ia_the_lookout_1993 -->
+[^4]: *Kanawana... A Place to Grow*, report of the Kanawana Camping Task Force, YMCA of Montreal, 1988. <!-- f_7631 f_5777 src_ia_kanawana_place_to_grow_1988 -->
+[^5]: YMCA of Montreal, annual reports, 1988-89 to 1992. <!-- f_5010 src_ymf_annual_report_1989_202301 src_cache_sgw_ymca_annual_report_1990 src_cache_sgw_ymca_annual_report_1991 src_ymf_sgw_ymca_annual_report_1992 -->
+[^6]: *The Lookout*, autumn 1993. <!-- src_ia_the_lookout_1993 -->

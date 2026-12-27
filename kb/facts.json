@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 7766,
+  "fact_count": 7779,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -36767,7 +36767,7 @@
     },
     {
       "fact_id": "f_2159",
-      "claim": "A new name from the 1931 Annual Report: MR. GNAEDINGER, former President of the Kanawana Committee, who spoke at the camp's twenty-first-anniversary event about \"the days when a camp of thirty-five boys was considered large\". No first name or dates are given.",
+      "claim": "A new name from the 1931 Annual Report: MR. GNAEDINGER, former President of the Kanawana Committee, who spoke at the camp's twenty-first-anniversary event about \"the days when a camp of thirty-five boys was considered large\". No first name or dates are given. || CORRECTION 2026-12-27: Adds the date and the other speaker. The birthday 'was fittingly observed early in July' of the 1930 season, when 'Mr. W. J. Holliday, the first camp director, delivered an inspiring address', and Gnaedinger, 'the former president of the committee', then spoke. Evidence: cached text of sgw-ymca-annual-report-1931, for the year ending 31 March 1931.",
       "sources": [
         "src_ia_ymca_montreal_annual_reports_collection"
       ],
@@ -91599,7 +91599,7 @@
         "Montreal YMCA International Branch",
         "R.S. Wilson"
       ],
-      "claim": "THE 1968 FRENCH DAY CAMP GOT 126 CHILDREN INSTEAD OF 200, RAISED NOTHING FROM TEN APPROACHES, AND SAID SO. 'INTERNATIONAL Y.M.C.A. FRENCH DAY CAMP REPORT 1968', R. Wilson, Director -- the season report answering the proposal of 3 May (f_5113). Read end to end. THE MONEY FAILED COMPLETELY. 'The budget was based on the premise that SUPPORT WOULD BE FOUND FOR THE PROGRAM FROM OUTSIDE SOURCES, however, this proved to be OVERLY OPTIMISTIC, AND NO SUPPORT WAS FOUND. Approaches were made to the following organizations WITHOUT SUCCESS' -- and the report names all ten: the ST-JEAN-BAPTISTE SOCIETY, CLUB RICHELIEU DE MONTREAL, CLUB RICHELIEU DE MAISONNEUVE, the ROTARY CLUB OF MONTREAL, the OPTIMISTS CLUB, the CHEVALIERS DE COLOMB, the CHAMBRE DE COMMERCE DE MONTREAL, the BOARD OF TRADE, the MINISTERE DES AFFAIRES CULTURELLES DU QUEBEC and the INTER-SERVICE CLUBS COUNCIL. Applications ran from early March to late June. THE NUMBERS FELL SHORT AND THE REASON IS STATED. Against a target of 200: 'After a great deal of effort in promotion, THE REGISTRATION FOR THE FIRST PERIOD REACHED 73, giving us an average of 12 CHILDREN PER COUNSELLOR... THE SECOND PERIOD REGISTRATION WAS CONSIDERABLY LOWER (53). THIS WAS EXPECTED because in conversation with first period campers, IT WAS STATED MANY TIMES THAT THEY WANTED TO RETURN FOR THE SECOND PERIOD BUT WOULD NOT BE ABLE TO BECAUSE OF THE COST. While every effort was made through calls to parents of these children, to assure them that IN CASES OF NEED A REDUCED COST WOULD BE ARRIVED AT, many would-be campers did not re-register.' 126 in total. SIX CAMPERS IN THE FIRST PERIOD AND FIFTEEN IN THE SECOND were subsidised, 'varying amounts, from 2 or 3 dollars, TO THE FULL AMOUNT OF $12', plus small subsidies for trips and bus fares. The report's own verdict on that: 'while this subsidizing does permit some of the children who cannot afford it to participate, IT WILL NEVER BE COMPLETELY EFFECTIVE IN REACHING ALL THE PEOPLE WHO ARE UNABLE TO PAY.' THE METHOD, DESCRIBED PRECISELY: 'As in 1967, EACH DAY STARTED WITH APPROXIMATELY ONE HOUR OF FRENCH VOCABULARY WHICH WAS DESIGNED TO BE OF RELEVANCE TO THAT DAY'S ACTIVITIES. Then the children were encouraged to use their newly acquired vocabulary while taking part in the activity. THIS METHOD WAS EXTREMELY SUCCESSFUL in the increasing fluency and comprehension.' AND THE SAME FAILURE AS 1967, ADMITTED AGAIN AND TRACED TO ITS CONSEQUENCE: 'MUCH MORE DIFFICULT WAS THE ENFORCEMENT OF THE FRENCH ONLY RULE, in planning sessions, where the children were trying to plan the following day's program. Also THE TENDENCY OF THE CHILDREN TO ADDRESS EACH OTHER IN ENGLISH (OR SEVERAL OTHER LANGUAGES) was very hard to combat, and ALL THE COUNSELLORS REPORTED EXTREME DIFFICULTY in this area. As a result of these difficulties, it would have to be said that THE AMOUNT OF ACTUAL INVOLVEMENT OF MEMBERS IN PLANNING THEIR OWN PROGRAM WAS MUCH LESS THAN IS DESIRABLE, and while THE RESULTS OF THE FRENCH TESTS WERE EXCELLENT, much more can still be accomplished... IF THE CHILDREN CAN BE MOTIVATED TO KEEP TO THE FRENCH ONLY RULE.' The camp's small-group self-planning method and its French-only rule were pulling against each other, and the director wrote it down. TRAINING: five mornings and one evening in the week before camp, with 'an intensive series of skill sessions, and DISCUSSIONS ON CHILD DEVELOPMENT AND GROUP PROCESS'. WHERE THEY WENT: open-air pools, picnics on Mount Royal, Old Montreal, the Planetarium, Place Ville Marie, GRANBY ZOO, and 'A VISIT FOR EVERY CHILD TO MAN AND HIS WORLD ON PASSPORTS SUPPLIED BY THE CITY WELFARE DEPT.' THE TEST RESULTS THEMSELVES are in a second appendix which I have not transcribed; the report says they were excellent and the appendix is in the cached file for anyone who needs the numbers.",
+      "claim": "THE 1968 FRENCH DAY CAMP GOT 126 CHILDREN INSTEAD OF 200, RAISED NOTHING FROM TEN APPROACHES, AND SAID SO. 'INTERNATIONAL Y.M.C.A. FRENCH DAY CAMP REPORT 1968', R. Wilson, Director -- the season report answering the proposal of 3 May (f_5113). Read end to end. THE MONEY FAILED COMPLETELY. 'The budget was based on the premise that SUPPORT WOULD BE FOUND FOR THE PROGRAM FROM OUTSIDE SOURCES, however, this proved to be OVERLY OPTIMISTIC, AND NO SUPPORT WAS FOUND. Approaches were made to the following organizations WITHOUT SUCCESS' -- and the report names all ten: the ST-JEAN-BAPTISTE SOCIETY, CLUB RICHELIEU DE MONTREAL, CLUB RICHELIEU DE MAISONNEUVE, the ROTARY CLUB OF MONTREAL, the OPTIMISTS CLUB, the CHEVALIERS DE COLOMB, the CHAMBRE DE COMMERCE DE MONTREAL, the BOARD OF TRADE, the MINISTERE DES AFFAIRES CULTURELLES DU QUEBEC and the INTER-SERVICE CLUBS COUNCIL. Applications ran from early March to late June. THE NUMBERS FELL SHORT AND THE REASON IS STATED. Against a target of 200: 'After a great deal of effort in promotion, THE REGISTRATION FOR THE FIRST PERIOD REACHED 73, giving us an average of 12 CHILDREN PER COUNSELLOR... THE SECOND PERIOD REGISTRATION WAS CONSIDERABLY LOWER (53). THIS WAS EXPECTED because in conversation with first period campers, IT WAS STATED MANY TIMES THAT THEY WANTED TO RETURN FOR THE SECOND PERIOD BUT WOULD NOT BE ABLE TO BECAUSE OF THE COST. While every effort was made through calls to parents of these children, to assure them that IN CASES OF NEED A REDUCED COST WOULD BE ARRIVED AT, many would-be campers did not re-register.' 126 in total. SIX CAMPERS IN THE FIRST PERIOD AND FIFTEEN IN THE SECOND were subsidised, 'varying amounts, from 2 or 3 dollars, TO THE FULL AMOUNT OF $12', plus small subsidies for trips and bus fares. The report's own verdict on that: 'while this subsidizing does permit some of the children who cannot afford it to participate, IT WILL NEVER BE COMPLETELY EFFECTIVE IN REACHING ALL THE PEOPLE WHO ARE UNABLE TO PAY.' THE METHOD, DESCRIBED PRECISELY: 'As in 1967, EACH DAY STARTED WITH APPROXIMATELY ONE HOUR OF FRENCH VOCABULARY WHICH WAS DESIGNED TO BE OF RELEVANCE TO THAT DAY'S ACTIVITIES. Then the children were encouraged to use their newly acquired vocabulary while taking part in the activity. THIS METHOD WAS EXTREMELY SUCCESSFUL in the increasing fluency and comprehension.' AND THE SAME FAILURE AS 1967, ADMITTED AGAIN AND TRACED TO ITS CONSEQUENCE: 'MUCH MORE DIFFICULT WAS THE ENFORCEMENT OF THE FRENCH ONLY RULE, in planning sessions, where the children were trying to plan the following day's program. Also THE TENDENCY OF THE CHILDREN TO ADDRESS EACH OTHER IN ENGLISH (OR SEVERAL OTHER LANGUAGES) was very hard to combat, and ALL THE COUNSELLORS REPORTED EXTREME DIFFICULTY in this area. As a result of these difficulties, it would have to be said that THE AMOUNT OF ACTUAL INVOLVEMENT OF MEMBERS IN PLANNING THEIR OWN PROGRAM WAS MUCH LESS THAN IS DESIRABLE, and while THE RESULTS OF THE FRENCH TESTS WERE EXCELLENT, much more can still be accomplished... IF THE CHILDREN CAN BE MOTIVATED TO KEEP TO THE FRENCH ONLY RULE.' The camp's small-group self-planning method and its French-only rule were pulling against each other, and the director wrote it down. TRAINING: five mornings and one evening in the week before camp, with 'an intensive series of skill sessions, and DISCUSSIONS ON CHILD DEVELOPMENT AND GROUP PROCESS'. WHERE THEY WENT: open-air pools, picnics on Mount Royal, Old Montreal, the Planetarium, Place Ville Marie, GRANBY ZOO, and 'A VISIT FOR EVERY CHILD TO MAN AND HIS WORLD ON PASSPORTS SUPPLIED BY THE CITY WELFARE DEPT.' THE TEST RESULTS THEMSELVES are in a second appendix which I have not transcribed; the report says they were excellent and the appendix is in the cached file for anyone who needs the numbers. || CORRECTION 2026-12-27: 126 is a count of registrations, not of different children. It adds the two periods, 73 and 53, and children who came to both are counted twice. Evidence: the report gives the two figures separately and no total, and says 'many would-be campers did not re-register', which implies that some did. (1968-french-day-camp-report)",
       "sources": [
         "src_ymf_1968_french_day_camp_report"
       ],
@@ -91617,7 +91617,7 @@
         "Kerry W. Johnston",
         "Mile End West Project"
       ],
-      "claim": "'FRENCH PROGRAM SUMMER 71': THIRTY CHILDREN IN 1967 BECOMES A PROPOSAL FOR 4,500, AND THE FRAMING IS THE OCTOBER CRISIS. Dated 25 JANUARY 1971, signed KERRY W. JOHNSTON, Director, MILE END WEST PROJECT, Montreal Y.M.C.A. 'KANAWANA' OCCURS ZERO TIMES -- a null for this wiki's subject, recorded as one, on the precedent of f_5043. It is kept because it is the trunk of the thread whose branch reached Kanawana in 1969 (f_5100, f_5103), and because it dates and sizes every earlier stage. THE PROGRAMME'S OWN HISTORY, AS THE SUBMISSION TELLS IT: 'The program was initially developed to help immigrant children overcome the resistance they developed to learning A THIRD LANGUAGE. A language to which they IN NO WAY IDENTIFIED and which was introduced to them via OUTMODED AND STAGNANT TEACHING METHODS... Basically the concept was developed FROM THE TRADITIONAL DAY CAMP OPERATION.' Then the growth: 'In the summer of 1970, THE INTERNATIONAL BRANCH, WHICH HAD INITIATED THE PROGRAM, EXTENDED THE PROGRAM TO INCLUDE SOME 300 CHILDREN. This was done with the financial assistance of the SOCIAL ACTION BRANCH, CITIZENSHIP DEPARTMENT OF THE SECRETARY OF STATE.' So: 30 children in 1967, 126 in 1968 with no funding at all (f_5114), 300 in 1970 on federal money. AND THE AIM CHANGED: 'The program of 1970 DIFFERED FROM THE PREVIOUS YEARS in that it EMPHASIZED EXPOSURE TO THE QUEBEC CULTURE RATHER THAN THE FRENCH LANGUAGE and because attempts were made to INVOLVE PARENTS... THE USE OF UNILINGUAL COUNSELLORS was another innovation which PROVED HIGHLY SUCCESSFUL and created a minimum of difficulties.' That last is the answer to the problem the 1967 and 1968 reports could not solve -- the French-only rule was unenforceable when the counsellors could speak English, so they hired counsellors who could not. THE OCTOBER CRISIS IS THE OPENING SENTENCE, three months after: 'THE RECENT QUEBEC CRISIS HAS HAD THE EFFECT OF FURTHER POLARIZING THIS SOCIETY. This polarization is not limited to the affluent and the poor, but unfortunately, includes POLARIZATION BETWEEN THE TWO LANGUAGE GROUPS... the possibilities for the anglophone minority to gain an understanding of the francophone milieu and culture become fewer and more strained. The Montreal Y.M.C.A. aware that it must define its role in Quebec has acknowledged that AS A BASICALLY ANGLOPHONE INSTITUTION IT HAS A RESPONSIBILITY to promote and encourage understanding and interaction with the Quebecois... as the \"TWO SOLITUDES\" become more and more a reality.' And: 'The widely shared view of THE STEREOTYPE QUEBECOIS, developed in the main from the exposure given to certain elements of the Quebec milieu BY THE MEDIA, makes a rational and empathetic understanding of the situation difficult... gives credibility to the claim of some that THE ANGLOPHONE POPULATION OF MONTREAL EXISTS IN A GHETTO.' THE 1971 PLAN: 'expansion of the program to involve SOME 4,500 CHILDREN... drawn from all parts of the western section of the Island of Montreal, that is FROM ST. LAWRENCE BOULEVARD TO BAIE D'URFE... DECENTRALIZED AND OPERATE FROM SOME TWENTY SITES', schools and social agency buildings, 'SMALL GROUPS OF 12 TO 15 with A UNILINGUAL FRENCH STUDENT AS COUNSELLOR. Each site will have A BILINGUAL SUPERVISOR whose task among others will be TO INTERVENE AND ASSIST WHEN PROBLEMS ARISE WITH COMMUNICATIONS.' One major experience a week -- a day playing with children from francophone communities, or visits to institutions reflecting Quebec culture -- 'the decision as to what experience the group will participate in WILL REMAIN IN THE HANDS OF THE COUNSELLOR AND THE GROUP.' THE BUDGET: $196,000 total. 150 counsellors at $600 each ($90,000), 15 group supervisors at $750, 3 area coordinators at $1,000, 2 coordinators at $3,000, a business manager at $1,750, 2 secretaries at $500, a director at $3,000 -- $116,000 of salaries -- plus travel $30,000, supplies and promotion $25,000, rentals $10,000, training $10,000, service charge $5,000. Against income of '4,000 CHILDREN @ AVG. FEE OF $25' = $100,000, leaving A SUBSIDY REQUEST OF $96,000. NOTE THE ARITHMETIC IS THE DOCUMENT'S OWN AND IT IS NOT INTERNALLY CONSISTENT: the narrative asks for 4,500 children and the income line prices 4,000. I HAVE NOT RECONCILED IT. WHETHER ANY OF THIS HAPPENED IS NOT IN THIS DOCUMENT. f_5043 has the season report for 1971 -- 'Rapport ete 71, Projet La Petite Bourgogne, Camp de langue francaise', signed Jacques Dessureault -- and the two should be read against each other by whoever next works this thread.",
+      "claim": "'FRENCH PROGRAM SUMMER 71': THIRTY CHILDREN IN 1967 BECOMES A PROPOSAL FOR 4,500, AND THE FRAMING IS THE OCTOBER CRISIS. Dated 25 JANUARY 1971, signed KERRY W. JOHNSTON, Director, MILE END WEST PROJECT, Montreal Y.M.C.A. 'KANAWANA' OCCURS ZERO TIMES -- a null for this wiki's subject, recorded as one, on the precedent of f_5043. It is kept because it is the trunk of the thread whose branch reached Kanawana in 1969 (f_5100, f_5103), and because it dates and sizes every earlier stage. THE PROGRAMME'S OWN HISTORY, AS THE SUBMISSION TELLS IT: 'The program was initially developed to help immigrant children overcome the resistance they developed to learning A THIRD LANGUAGE. A language to which they IN NO WAY IDENTIFIED and which was introduced to them via OUTMODED AND STAGNANT TEACHING METHODS... Basically the concept was developed FROM THE TRADITIONAL DAY CAMP OPERATION.' Then the growth: 'In the summer of 1970, THE INTERNATIONAL BRANCH, WHICH HAD INITIATED THE PROGRAM, EXTENDED THE PROGRAM TO INCLUDE SOME 300 CHILDREN. This was done with the financial assistance of the SOCIAL ACTION BRANCH, CITIZENSHIP DEPARTMENT OF THE SECRETARY OF STATE.' So: 30 children in 1967, 126 in 1968 with no funding at all (f_5114), 300 in 1970 on federal money. AND THE AIM CHANGED: 'The program of 1970 DIFFERED FROM THE PREVIOUS YEARS in that it EMPHASIZED EXPOSURE TO THE QUEBEC CULTURE RATHER THAN THE FRENCH LANGUAGE and because attempts were made to INVOLVE PARENTS... THE USE OF UNILINGUAL COUNSELLORS was another innovation which PROVED HIGHLY SUCCESSFUL and created a minimum of difficulties.' That last is the answer to the problem the 1967 and 1968 reports could not solve -- the French-only rule was unenforceable when the counsellors could speak English, so they hired counsellors who could not. THE OCTOBER CRISIS IS THE OPENING SENTENCE, three months after: 'THE RECENT QUEBEC CRISIS HAS HAD THE EFFECT OF FURTHER POLARIZING THIS SOCIETY. This polarization is not limited to the affluent and the poor, but unfortunately, includes POLARIZATION BETWEEN THE TWO LANGUAGE GROUPS... the possibilities for the anglophone minority to gain an understanding of the francophone milieu and culture become fewer and more strained. The Montreal Y.M.C.A. aware that it must define its role in Quebec has acknowledged that AS A BASICALLY ANGLOPHONE INSTITUTION IT HAS A RESPONSIBILITY to promote and encourage understanding and interaction with the Quebecois... as the \"TWO SOLITUDES\" become more and more a reality.' And: 'The widely shared view of THE STEREOTYPE QUEBECOIS, developed in the main from the exposure given to certain elements of the Quebec milieu BY THE MEDIA, makes a rational and empathetic understanding of the situation difficult... gives credibility to the claim of some that THE ANGLOPHONE POPULATION OF MONTREAL EXISTS IN A GHETTO.' THE 1971 PLAN: 'expansion of the program to involve SOME 4,500 CHILDREN... drawn from all parts of the western section of the Island of Montreal, that is FROM ST. LAWRENCE BOULEVARD TO BAIE D'URFE... DECENTRALIZED AND OPERATE FROM SOME TWENTY SITES', schools and social agency buildings, 'SMALL GROUPS OF 12 TO 15 with A UNILINGUAL FRENCH STUDENT AS COUNSELLOR. Each site will have A BILINGUAL SUPERVISOR whose task among others will be TO INTERVENE AND ASSIST WHEN PROBLEMS ARISE WITH COMMUNICATIONS.' One major experience a week -- a day playing with children from francophone communities, or visits to institutions reflecting Quebec culture -- 'the decision as to what experience the group will participate in WILL REMAIN IN THE HANDS OF THE COUNSELLOR AND THE GROUP.' THE BUDGET: $196,000 total. 150 counsellors at $600 each ($90,000), 15 group supervisors at $750, 3 area coordinators at $1,000, 2 coordinators at $3,000, a business manager at $1,750, 2 secretaries at $500, a director at $3,000 -- $116,000 of salaries -- plus travel $30,000, supplies and promotion $25,000, rentals $10,000, training $10,000, service charge $5,000. Against income of '4,000 CHILDREN @ AVG. FEE OF $25' = $100,000, leaving A SUBSIDY REQUEST OF $96,000. NOTE THE ARITHMETIC IS THE DOCUMENT'S OWN AND IT IS NOT INTERNALLY CONSISTENT: the narrative asks for 4,500 children and the income line prices 4,000. I HAVE NOT RECONCILED IT. WHETHER ANY OF THIS HAPPENED IS NOT IN THIS DOCUMENT. f_5043 has the season report for 1971 -- 'Rapport ete 71, Projet La Petite Bourgogne, Camp de langue francaise', signed Jacques Dessureault -- and the two should be read against each other by whoever next works this thread. || CORRECTION 2026-12-27: The '126 in 1968' adds the registrations of two periods, 73 and 53, so children who came to both are counted twice. Evidence: 1968-french-day-camp-report. See f_5114.",
       "sources": [
         "src_ymf_1971_01_25_french_program_summer_71"
       ],
@@ -93975,7 +93975,7 @@
         "Toronto Central YMCA",
         "American Camping Association"
       ],
-      "claim": "A CONTEMPORANEOUS 1936 DOCUMENT SAYS THE CANADIAN CAMPING ASSOCIATION DID NOT YET EXIST IN APRIL 1936, AND NAMES THE COMMITTEE APPOINTED TO PLAN IT. The News Bulletin of the YMCA of Montreal for MAY 1936 reports an Institute for Camp Leaders arranged by the executive of the ONTARIO AND QUEBEC BOYS' WORK SECRETARIES ASSOCIATION: 'some 200 camp leaders assembled at Toronto Central Y.M.C.A. for Saturday and Sunday, APRIL 4 AND 5, 1936', led by Prof. Chas. Hendry of George Williams College Chicago, Dr W. E. Blatz of the University of Toronto, Dr Harold Edwards of Toronto, and Taylor Statten, on programme building, individual adjustment, leadership training and supervision, and health and sanitation. It broke into four groups by long- and short-term boys' and girls' camps; Ernest Majury of the Big Brothers' Movement gave a preliminary report on a study of HOMESICKNESS; and Hendry described the American Camping Association's work on standards. THEN THE PASSAGE THAT MATTERS: 'One of the most interesting outcomes of the Institute was the appointment of a committee which was asked to make contact with camp groups not represented at the Institute, to discover the terms of affiliation with the American Camping Association and TO MAKE PLANS FOR ANOTHER GATHERING AT WHICH ORGANIZATION OF A CANADIAN CAMPING ASSOCIATION MIGHT BE DEFINITELY CONSIDERED.' The committee: Taylor Statten (convenor), Miss M. Donaldson (secretary), Miss Mary Edgar, A. L. Cochrane, Rev. E. R. McLean, Miss E. Law, Miss M. Trotter, Miss E. Tyhurst, Dr Kenneth Rogers, Miss M. Jamieson, Miss Evelyn Craw, Miss M. Collver, Miss Dorothy Kirkpatrick, W. J. G. Macdiarmid, O. VanWagner, George Ross, G. S. Patterson. The Institute's own planning committee is named separately and includes Ed. Archibald, Ernest Chapman, Mildred Collver, Margaret Davison, Mary Edgar, Bessie Hamilton, Cecil H. Irwin, Gordon McKinnon, Ernest Majury, Taylor Statten, George S. Patterson, Eunice Tyhurst, Mrs Edward Turkington and William Turnbull. WHAT THIS ESTABLISHES AND WHAT IT DOES NOT. IT ESTABLISHES that as of 4-5 April 1936 the Canadian Camping Association DID NOT EXIST and its organization was a proposal with a convenor. IT DOES NOT DATE THE FOUNDING. It is nonetheless a different KIND of evidence from everything association-founding-dates.md holds, all of which is 1980s recollection: this is from the year itself, printed three or four weeks after the meeting. IT ALSO NAMES THE CIRCLE Adele Ebbs described as the pre-association supper club -- Edgar, Hamilton, Chapman, Cochrane, Statten are all here -- and it puts QUEBEC in the parent body's own name and O. VanWagner on the organizing committee, a year before F. M. Van Wagner founded the Quebec association in 1937. Whether the two Van Wagners are one man is NOT established here.",
+      "claim": "A CONTEMPORANEOUS 1936 DOCUMENT SAYS THE CANADIAN CAMPING ASSOCIATION DID NOT YET EXIST IN APRIL 1936, AND NAMES THE COMMITTEE APPOINTED TO PLAN IT. The News Bulletin of the YMCA of Montreal for MAY 1936 reports an Institute for Camp Leaders arranged by the executive of the ONTARIO AND QUEBEC BOYS' WORK SECRETARIES ASSOCIATION: 'some 200 camp leaders assembled at Toronto Central Y.M.C.A. for Saturday and Sunday, APRIL 4 AND 5, 1936', led by Prof. Chas. Hendry of George Williams College Chicago, Dr W. E. Blatz of the University of Toronto, Dr Harold Edwards of Toronto, and Taylor Statten, on programme building, individual adjustment, leadership training and supervision, and health and sanitation. It broke into four groups by long- and short-term boys' and girls' camps; Ernest Majury of the Big Brothers' Movement gave a preliminary report on a study of HOMESICKNESS; and Hendry described the American Camping Association's work on standards. THEN THE PASSAGE THAT MATTERS: 'One of the most interesting outcomes of the Institute was the appointment of a committee which was asked to make contact with camp groups not represented at the Institute, to discover the terms of affiliation with the American Camping Association and TO MAKE PLANS FOR ANOTHER GATHERING AT WHICH ORGANIZATION OF A CANADIAN CAMPING ASSOCIATION MIGHT BE DEFINITELY CONSIDERED.' The committee: Taylor Statten (convenor), Miss M. Donaldson (secretary), Miss Mary Edgar, A. L. Cochrane, Rev. E. R. McLean, Miss E. Law, Miss M. Trotter, Miss E. Tyhurst, Dr Kenneth Rogers, Miss M. Jamieson, Miss Evelyn Craw, Miss M. Collver, Miss Dorothy Kirkpatrick, W. J. G. Macdiarmid, O. VanWagner, George Ross, G. S. Patterson. The Institute's own planning committee is named separately and includes Ed. Archibald, Ernest Chapman, Mildred Collver, Margaret Davison, Mary Edgar, Bessie Hamilton, Cecil H. Irwin, Gordon McKinnon, Ernest Majury, Taylor Statten, George S. Patterson, Eunice Tyhurst, Mrs Edward Turkington and William Turnbull. WHAT THIS ESTABLISHES AND WHAT IT DOES NOT. IT ESTABLISHES that as of 4-5 April 1936 the Canadian Camping Association DID NOT EXIST and its organization was a proposal with a convenor. IT DOES NOT DATE THE FOUNDING. It is nonetheless a different KIND of evidence from everything association-founding-dates.md holds, all of which is 1980s recollection: this is from the year itself, printed three or four weeks after the meeting. IT ALSO NAMES THE CIRCLE Adele Ebbs described as the pre-association supper club -- Edgar, Hamilton, Chapman, Cochrane, Statten are all here -- and it puts QUEBEC in the parent body's own name and O. VanWagner on the organizing committee, a year before F. M. Van Wagner founded the Quebec association in 1937. Whether the two Van Wagners are one man is NOT established here. || CORRECTION 2026-12-27: The News Bulletin is a national paper, not one of the YMCA of Montreal. Evidence: the News Bulletin's masthead is that of the National Council of Young Men's Christian Associations of Canada: printed on vol. 21 no. 4 (cached text) and read on the page images of vol. 7 no. 1, vol. 8 no. 2 and vol. 19 no. 3, on both sides of this 1936 issue. The masthead of vol. 12 no. 3 itself was not checked. The report quoted is not affected.",
       "sources": [
         "src_ia_ymca_montreal_news_bulletin_12_03"
       ],
@@ -95699,7 +95699,7 @@
         "YMCA of Montreal",
         "Cameron Gorrie"
       ],
-      "claim": "RONALD HANAGAN'S WHOLE YMCA CAREER, IN FOUR POSTS, FROM THE YEAR BOOK RUN. GALT, ONTARIO: the 1929-30 volume has 'Boys, Ronald Hanagan' in the Galt branch directory and the 1931 volume repeats it -- 'Boys, Ronald Hanagan' under General Secretary Lawrence M. Sommer -- with the alphabetical list giving 'Hanagan, Ronald, Galt, Ont., Boys', 29'. TORONTO CENTRAL BRANCH, 40 COLLEGE ST.: the volumes for 1936, 1937, 1938, 1939 and 1940 all print 'Boys, Ronald Hanagan' in the Central Branch block under the heading 'Toronto, 36 College St., Metro. Bd.', beside Broadview, Danforth, St. Clair, West End and West Toronto branches. MONTREAL CENTRAL BRANCH, 1441 DRUMMOND ST.: the 1941, 1942, 1943 and 1944 volumes have him as its Boys' Secretary, the alphabetical list reading 'Hanagan, R. H., Montreal, Que., Central, Boys, 29'. EASTERN COMMUNITY BRANCH: by the 1945 volume the Central Branch Boys' post has passed to CAMERON GORRIE and Hanagan is 'Executive, Eastern Community Br., 1441 Drummond St.', with the alphabetical list reading 'Montreal, Que., Met. Bd., Eastern Community, 29'; the 1946 volume repeats it. THE 1936 TORONTO POSTING IS THE POINT THAT MATTERS MOST HERE: this project's article on him already carried a 'Ron Hanagan, Toronto Central Y.M.C.A.' from the YMCA of Montreal's News Bulletin of May 1936 and expressly declined to identify him, having only a name and a six-year gap. The Year Book documents the same man in the same branch in five consecutive volumes, and the entry-year figure of 29 runs unchanged from Galt through Toronto to Montreal.",
+      "claim": "RONALD HANAGAN'S WHOLE YMCA CAREER, IN FOUR POSTS, FROM THE YEAR BOOK RUN. GALT, ONTARIO: the 1929-30 volume has 'Boys, Ronald Hanagan' in the Galt branch directory and the 1931 volume repeats it -- 'Boys, Ronald Hanagan' under General Secretary Lawrence M. Sommer -- with the alphabetical list giving 'Hanagan, Ronald, Galt, Ont., Boys', 29'. TORONTO CENTRAL BRANCH, 40 COLLEGE ST.: the volumes for 1936, 1937, 1938, 1939 and 1940 all print 'Boys, Ronald Hanagan' in the Central Branch block under the heading 'Toronto, 36 College St., Metro. Bd.', beside Broadview, Danforth, St. Clair, West End and West Toronto branches. MONTREAL CENTRAL BRANCH, 1441 DRUMMOND ST.: the 1941, 1942, 1943 and 1944 volumes have him as its Boys' Secretary, the alphabetical list reading 'Hanagan, R. H., Montreal, Que., Central, Boys, 29'. EASTERN COMMUNITY BRANCH: by the 1945 volume the Central Branch Boys' post has passed to CAMERON GORRIE and Hanagan is 'Executive, Eastern Community Br., 1441 Drummond St.', with the alphabetical list reading 'Montreal, Que., Met. Bd., Eastern Community, 29'; the 1946 volume repeats it. THE 1936 TORONTO POSTING IS THE POINT THAT MATTERS MOST HERE: this project's article on him already carried a 'Ron Hanagan, Toronto Central Y.M.C.A.' from the YMCA of Montreal's News Bulletin of May 1936 and expressly declined to identify him, having only a name and a six-year gap. The Year Book documents the same man in the same branch in five consecutive volumes, and the entry-year figure of 29 runs unchanged from Galt through Toronto to Montreal. || CORRECTION 2026-12-27: The News Bulletin of May 1936 is a national paper, not the YMCA of Montreal's. Evidence: the News Bulletin's masthead is that of the National Council of Young Men's Christian Associations of Canada: printed on vol. 21 no. 4 (cached text) and read on the page images of vol. 7 no. 1, vol. 8 no. 2 and vol. 19 no. 3, on both sides of this 1936 issue. The masthead of vol. 12 no. 3 itself was not checked. The identification of Hanagan is not affected.",
       "sources": [
         "src_umedia_ymca_yearbook_series"
       ],
@@ -98572,7 +98572,7 @@
         "Douglas Clarke",
         "The Green Triangle"
       ],
-      "claim": "THE KANAWANA CIRCUS, DOCUMENTED IN DETAIL FOR 1933 AND IMPLYING 1932. The Green Triangle of 5 August 1933 on the circus of Thursday the third: 'It turned out to be a fairly profitable business, as the camp pulled in some FIFTY DOLLARS. The Chief, and others who are connected with the treasury, were highly elated as this showed A MARKED IMPROVEMENT OVER LAST YEAR'S PROCEEDS' -- so there was a 1932 circus. 'Only one crate of oranges were given out, as the various RACKETS AND GYP MACHINES were a greater swindle than ever.' HALF THE BOOTHS WERE RIGGED, BY THE CAMPERS. Tent 12 of the Juniors ran 'a large tin on which was painted measly little dots. These dots you had to cover with a coin. Of course that was impossible, but THE CHIEF BIT, as he went out after supper to make a grand cleanup, and the leeches clung to him till his last gasp.' Another Junior tent ran a bowl in a dish and 'JIGGLED THE WHOLE WORKS JUST AS YOU THREW'. DOUG CLARKE had 'some weird contraptions down in the lower pavilion' and was teased 'almost to tears'. THE REV. MR. PRETTIE ran the refreshment stand -- soft drinks and ice cream -- which 'pulled in more cash than any other'. Straight games: bean bag toss, hammering the nail, darts, knife throwing, horseshoes, and Eric Wright's ball-throwing rig. MR. LANGILLE 'received over forty Sun kisses; but rumour has it that he paid just about as many dollars for them'. THIS ARTICLE-LEVEL GAP IS NOW CLOSED: the KB has carried circus facts for 1935 ($55 proceeds) and 1942 (Hanagan and Smee's circus and parade, covered by the Gazette) with NO ARTICLE SAYING SO. The 1942 game list -- darts, nail and hammer, hoop-la, coconut shy -- is recognisably the 1933 list nine years on. || CORRECTION 2026-12-27: The 1932 circus is only implied in the fact. It is reported in full in the issue of 13 August 1932. Evidence: \"the tatal profit was $25.45\" (page index 1, continued on 2 and 3). (the-green-triangle-1932-08-13, page index 1)",
+      "claim": "THE KANAWANA CIRCUS, DOCUMENTED IN DETAIL FOR 1933 AND IMPLYING 1932. The Green Triangle of 5 August 1933 on the circus of Thursday the third: 'It turned out to be a fairly profitable business, as the camp pulled in some FIFTY DOLLARS. The Chief, and others who are connected with the treasury, were highly elated as this showed A MARKED IMPROVEMENT OVER LAST YEAR'S PROCEEDS' -- so there was a 1932 circus. 'Only one crate of oranges were given out, as the various RACKETS AND GYP MACHINES were a greater swindle than ever.' HALF THE BOOTHS WERE RIGGED, BY THE CAMPERS. Tent 12 of the Juniors ran 'a large tin on which was painted measly little dots. These dots you had to cover with a coin. Of course that was impossible, but THE CHIEF BIT, as he went out after supper to make a grand cleanup, and the leeches clung to him till his last gasp.' Another Junior tent ran a bowl in a dish and 'JIGGLED THE WHOLE WORKS JUST AS YOU THREW'. DOUG CLARKE had 'some weird contraptions down in the lower pavilion' and was teased 'almost to tears'. THE REV. MR. PRETTIE ran the refreshment stand -- soft drinks and ice cream -- which 'pulled in more cash than any other'. Straight games: bean bag toss, hammering the nail, darts, knife throwing, horseshoes, and Eric Wright's ball-throwing rig. MR. LANGILLE 'received over forty Sun kisses; but rumour has it that he paid just about as many dollars for them'. THIS ARTICLE-LEVEL GAP IS NOW CLOSED: the KB has carried circus facts for 1935 ($55 proceeds) and 1942 (Hanagan and Smee's circus and parade, covered by the Gazette) with NO ARTICLE SAYING SO. The 1942 game list -- darts, nail and hammer, hoop-la, coconut shy -- is recognisably the 1933 list nine years on. || CORRECTION 2026-12-27: The 1932 circus is only implied in the fact. It is reported in full in the issue of 13 August 1932. Evidence: \"the tatal profit was $25.45\" (page index 1, continued on 2 and 3). (the-green-triangle-1932-08-13, page index 1) || CORRECTION 2026-12-27: The 1935 circus made $35, not $55, as this fact says in passing. Evidence: at full size the page reads 'of which the $35. proceeds were spent buying canoe paddles'; the machine text misread it (a-history-of-kamp-kanawana-1935, page index 0). See f_0131.",
       "sources": [
         "src_ymf_the_green_triangle_1933_08_05"
       ],
@@ -100948,7 +100948,7 @@
     },
     {
       "fact_id": "f_5637",
-      "claim": "BY 1959 OTOREKE WAS A WEEKEND LODGE, AND THE REPORT SAYS WHY IN ITS OWN WORDS. From the YMCA of Montreal annual report for the year ending 31 December 1959, under the heading 'OTOREKE SUMMER LODGE FOR ADULTS' -- not 'camp'.\n\nTHE PAIR: 'Two unique extensions of YMCA adult program facility are THE SUMMER LODGE NEAR ST. ADOLPHE DE HOWARD and THE WINTER SKI LODGE AT CHRISTIEVILLE in the Laurentians. Operated by a SEPARATE OTOREKE CAMP COMMITTEE, these two resident lodges provide a summer and winter Laurentian setting for YOUNG MEN AND WOMEN to come together in an atmosphere of leisurely fellowship. Complete facilities are available for canoeing, sailing, volleyball, fishing, swimming, or just plain lazing in the hot sun.'\n\nTHE DIAGNOSIS, which is the interesting part and is unusually candid for an annual report: 'THERE IS A VERY REAL CHANGE IN THE HOLIDAY HABITS OF OUR PARTICULAR CONSTITUENCY OF YOUNG PEOPLE ... they are TRAVELLING TO FAR PLACES FOR THEIR VACATIONS, but they are also SUPPLEMENTING THEIR FULL SUMMER VACATION TRIPS WITH REGULAR WEEKEND OUTINGS. This appears to be THE NEW ROLE THAT OTOREKE IS FULFILLING and it is likely that AS THE LAURENTIANS BECOME MORE AND MORE A SUBURB OF MONTREAL we can anticipate an increase of short-term guests.' And a second: 'The possibility of A SECOND NEW ROLE for Otoreke seems to be developing with the INCREASED REQUESTS FROM VARIOUS YOUTH ORGANIZATIONS FOR SUMMER CONFERENCE FACILITIES ... such a scheme would go a long way to FILL THE GROWING GAP BETWEEN MID-WEEK AND WEEKEND OCCUPANCY at Otoreke.'\n\nSo the association had watched cheap air travel and Laurentian suburbanisation change what its members did with a summer, and was rewriting a residential camp as a weekend lodge with a midweek conference trade to fill the hole. It names the mechanism -- the Laurentians becoming a suburb -- rather than just the symptom.\n\nCHRISTIEVILLE, AND A CLUB THIS PROJECT DID NOT HOLD: 'This Lodge is THE WINTER CAMP FOR MANY OF THE OTOREKE GUESTS, WHO HAVE FORMED AN OTOREKE SKI CLUB. Its MEMBERSHIP DURING THE YEAR WAS 87 with CLOSE TO 100 GUESTS AND MEMBERS visiting the Lodge during the ski weekends. It is situated in the heart of the ski country with hills and tows ON THE PROPERTY, or easy access to St. Sauveur, Morin Heights, Mont Gabrielle, Ste. Adele, Ste. Marguerite... There is skiing instruction, cross-country and downhill skiing, as well as indoor evening activities of a social nature. On Sunday, A MORNING WORSHIP SERVICE is conducted in the Lodge. Besides the winter use of the Lodge, the Montreal Association uses it for VARIOUS CONFERENCES AND BRANCH MEETINGS. It is also used by THE FRIENDLY HOME FOR ORPHANS AS A SUMMER CAMP FOR CHILDREN.'\n\nChristieville is in camp-otoreke.md only as a finding-aid entry and a site-selection mention; the SKI CLUB, its 87 members, its own hills and tows, the Sunday service and the Friendly Home's summer use are all new here.\n\nWHAT IT DOES NOT SETTLE: camp-otoreke.md leaves open whether the camp continued on the three islands or moved onto the ninety mainland acres bought in 1956. This report says 'the summer lodge NEAR ST. ADOLPHE DE HOWARD', which is the same township as the islands, so it does not choose either. It does show the institution being described as a LODGE rather than a camp by 1959, which is a change in kind and not only in address.\n\n[CORRECTED 2026-09-07, twenty minutes later, by f_5638. Reading the 1950 annual report next showed that neither the ski club nor the conference idea begins in 1959. The club had 150 MEMBERS and 558 GUESTS in 1949-50 against 87 and about 100 in 1959, and SEVEN WEEKEND CONFERENCES were held at Otoreke in June and September 1949 for branch programme planning and leadership training -- exactly the 'second new role' the 1959 report proposes as developing. Nothing above is wrong about what the 1959 report SAYS. What is wrong is the impression it leaves that these were late developments; they are the survivals of something much larger, and 1959's cheerful paragraph is an account of decline.]",
+      "claim": "BY 1959 OTOREKE WAS A WEEKEND LODGE, AND THE REPORT SAYS WHY IN ITS OWN WORDS. From the YMCA of Montreal annual report for the year ending 31 December 1959, under the heading 'OTOREKE SUMMER LODGE FOR ADULTS' -- not 'camp'.\n\nTHE PAIR: 'Two unique extensions of YMCA adult program facility are THE SUMMER LODGE NEAR ST. ADOLPHE DE HOWARD and THE WINTER SKI LODGE AT CHRISTIEVILLE in the Laurentians. Operated by a SEPARATE OTOREKE CAMP COMMITTEE, these two resident lodges provide a summer and winter Laurentian setting for YOUNG MEN AND WOMEN to come together in an atmosphere of leisurely fellowship. Complete facilities are available for canoeing, sailing, volleyball, fishing, swimming, or just plain lazing in the hot sun.'\n\nTHE DIAGNOSIS, which is the interesting part and is unusually candid for an annual report: 'THERE IS A VERY REAL CHANGE IN THE HOLIDAY HABITS OF OUR PARTICULAR CONSTITUENCY OF YOUNG PEOPLE ... they are TRAVELLING TO FAR PLACES FOR THEIR VACATIONS, but they are also SUPPLEMENTING THEIR FULL SUMMER VACATION TRIPS WITH REGULAR WEEKEND OUTINGS. This appears to be THE NEW ROLE THAT OTOREKE IS FULFILLING and it is likely that AS THE LAURENTIANS BECOME MORE AND MORE A SUBURB OF MONTREAL we can anticipate an increase of short-term guests.' And a second: 'The possibility of A SECOND NEW ROLE for Otoreke seems to be developing with the INCREASED REQUESTS FROM VARIOUS YOUTH ORGANIZATIONS FOR SUMMER CONFERENCE FACILITIES ... such a scheme would go a long way to FILL THE GROWING GAP BETWEEN MID-WEEK AND WEEKEND OCCUPANCY at Otoreke.'\n\nSo the association had watched cheap air travel and Laurentian suburbanisation change what its members did with a summer, and was rewriting a residential camp as a weekend lodge with a midweek conference trade to fill the hole. It names the mechanism -- the Laurentians becoming a suburb -- rather than just the symptom.\n\nCHRISTIEVILLE, AND A CLUB THIS PROJECT DID NOT HOLD: 'This Lodge is THE WINTER CAMP FOR MANY OF THE OTOREKE GUESTS, WHO HAVE FORMED AN OTOREKE SKI CLUB. Its MEMBERSHIP DURING THE YEAR WAS 87 with CLOSE TO 100 GUESTS AND MEMBERS visiting the Lodge during the ski weekends. It is situated in the heart of the ski country with hills and tows ON THE PROPERTY, or easy access to St. Sauveur, Morin Heights, Mont Gabrielle, Ste. Adele, Ste. Marguerite... There is skiing instruction, cross-country and downhill skiing, as well as indoor evening activities of a social nature. On Sunday, A MORNING WORSHIP SERVICE is conducted in the Lodge. Besides the winter use of the Lodge, the Montreal Association uses it for VARIOUS CONFERENCES AND BRANCH MEETINGS. It is also used by THE FRIENDLY HOME FOR ORPHANS AS A SUMMER CAMP FOR CHILDREN.'\n\nChristieville is in camp-otoreke.md only as a finding-aid entry and a site-selection mention; the SKI CLUB, its 87 members, its own hills and tows, the Sunday service and the Friendly Home's summer use are all new here.\n\nWHAT IT DOES NOT SETTLE: camp-otoreke.md leaves open whether the camp continued on the three islands or moved onto the ninety mainland acres bought in 1956. This report says 'the summer lodge NEAR ST. ADOLPHE DE HOWARD', which is the same township as the islands, so it does not choose either. It does show the institution being described as a LODGE rather than a camp by 1959, which is a change in kind and not only in address.\n\n[CORRECTED 2026-09-07, twenty minutes later, by f_5638. Reading the 1950 annual report next showed that neither the ski club nor the conference idea begins in 1959. The club had 150 MEMBERS and 558 GUESTS in 1949-50 against 87 and about 100 in 1959, and SEVEN WEEKEND CONFERENCES were held at Otoreke in June and September 1949 for branch programme planning and leadership training -- exactly the 'second new role' the 1959 report proposes as developing. Nothing above is wrong about what the 1959 report SAYS. What is wrong is the impression it leaves that these were late developments; they are the survivals of something much larger, and 1959's cheerful paragraph is an account of decline.] || CORRECTION 2026-12-27: The 1949-50 season had 358 lodge guests, not 558. Evidence: the page image reads 358 (sgw-ymca-annual-report-1950, page index 13). See f_5638.",
       "sources": [
         "src_ymf_sgw_ymca_annual_report_1959"
       ],
@@ -104055,7 +104055,7 @@
     },
     {
       "fact_id": "f_5799",
-      "claim": "THE POEM THAT CLOSES THE 1979 REPORT HAS A TITLE AND A TEXT, AND THIS PROJECT HAD ONLY THE FACT OF IT. people/dave-twynam.md records that his 1979 season report 'closes the report with a poem by Joan Dalrymple' -- the existence, not the work. It is titled 'GOD'S BACK YARD' and runs twenty lines in rhyming couplets, signed 'Joan Dalrymple'. It opens 'Close your eyes and think real hard / Imagine kamp as God's back yard. / The grass so green, the hills so tall / Close your eyes and think of all / The beauty of our life at kamp, / The morning sun on the grass so damp.' It works through images of the site and the season -- 'FLAGS IN A CIRCLE FROM COUNTRIES BRAVE / Close your eyes and see them wave', 'Children together and children apart / Some grown up and some ready to start', 'Can you picture your cabin or a favorite tree?', 'The sounds of night time, dark and still / The laughter from a far away hill' -- and closes 'Remember the good times with friends old and new. / Take all of these memories home with you. / Yes, we've worked together and played so hard, / AT KANAWANA, IN GOD'S BACK YARD.' TWO THINGS WORTH NOTING. The refrain 'Close your eyes' structures it, and the flags in a circle are a fact about the site as well as an image -- an international flag circle is not otherwise documented here for 1979. AND THE FRAME IS RELIGIOUS, in a season report from a camp whose YMCA religious programming this project traces thinning through the century; the title is the only place the camp's own paper calls the site God's. Full text at lines 990-1026 of the cached file; quoted here in part rather than whole, the work being one identified person's. || CORRECTION 2026-12-27: Treats \"God's Back Yard\" as the poem of the 1979 report. Evidence: The same poem, signed Joan Dalrymple, already closes the 1975 report. The wiki line \"The season of 1979 went out on a poem\" needs the earlier date. (1975-kamp-kanawana-directors-report, page index 15)",
+      "claim": "THE POEM THAT CLOSES THE 1979 REPORT HAS A TITLE AND A TEXT, AND THIS PROJECT HAD ONLY THE FACT OF IT. people/dave-twynam.md records that his 1979 season report 'closes the report with a poem by Joan Dalrymple' -- the existence, not the work. It is titled 'GOD'S BACK YARD' and runs twenty lines in rhyming couplets, signed 'Joan Dalrymple'. It opens 'Close your eyes and think real hard / Imagine kamp as God's back yard. / The grass so green, the hills so tall / Close your eyes and think of all / The beauty of our life at kamp, / The morning sun on the grass so damp.' It works through images of the site and the season -- 'FLAGS IN A CIRCLE FROM COUNTRIES BRAVE / Close your eyes and see them wave', 'Children together and children apart / Some grown up and some ready to start', 'Can you picture your cabin or a favorite tree?', 'The sounds of night time, dark and still / The laughter from a far away hill' -- and closes 'Remember the good times with friends old and new. / Take all of these memories home with you. / Yes, we've worked together and played so hard, / AT KANAWANA, IN GOD'S BACK YARD.' TWO THINGS WORTH NOTING. The refrain 'Close your eyes' structures it, and the flags in a circle are a fact about the site as well as an image -- an international flag circle is not otherwise documented here for 1979. AND THE FRAME IS RELIGIOUS, in a season report from a camp whose YMCA religious programming this project traces thinning through the century; the title is the only place the camp's own paper calls the site God's. Full text at lines 990-1026 of the cached file; quoted here in part rather than whole, the work being one identified person's. || CORRECTION 2026-12-27: Treats \"God's Back Yard\" as the poem of the 1979 report. Evidence: The same poem, signed Joan Dalrymple, already closes the 1975 report. The wiki line \"The season of 1979 went out on a poem\" needs the earlier date. (1975-kamp-kanawana-directors-report, page index 15) || CORRECTION 2026-12-27: The poem has eighteen lines, not twenty. Evidence: counted in the cached text of both reports that print it, 1979 (lines 993-1022) and 1975 (lines 882-911).",
       "sources": [
         "src_ia_kanawana_report_1979"
       ],
@@ -110402,7 +110402,9 @@
         "register_id": "r_0012",
         "review_on": "2100-01-01",
         "basis": "record date + 75 (2100); year of birth unknown",
-        "why": "First-name testimonial of a former camper and counsellor in a 2025 impact report."
+        "why": "First-name testimonial of a former camper and counsellor in a 2025 impact report.",
+        "released_on": "2026-12-27",
+        "released_because": "Released by the project owner: the YMCA itself published the first name and the quotation in its 2025 report."
       }
     },
     {
@@ -120551,9 +120553,10 @@
     },
     {
       "fact_id": "f_6761",
-      "claim": "Mrs. R. M. Cushing gave six tables and thirty-eight chairs for the new lodge, all the furniture it needed, and the next year a complete set of curtains for its windows and doors. || QUOTE: Mrs. R. M. Cushing very kindly donated six tables and thirty-eight chairs for the new lodge || NOTE: The document does not say how she was related to W. E. Cushing. || LOCATION: sgw-ymca-annual-report-1928, page index 18; checked against the image. (Decade reading, 2026-12-27.)",
+      "claim": "Mrs. R. M. Cushing gave six tables and thirty-eight chairs for the new lodge, all the furniture it needed, and the next year a complete set of curtains for its windows and doors. || QUOTE: Mrs. R. M. Cushing very kindly donated six tables and thirty-eight chairs for the new lodge || NOTE: The document does not say how she was related to W. E. Cushing. || LOCATION: sgw-ymca-annual-report-1928, page index 18; checked against the image. (Decade reading, 2026-12-27.) || CORRECTION 2026-12-27: The curtains are in the next year's report, not the 1928 one: 'We are greatly indebted to Mrs. R. M. Cushing for a complete set of beautiful curtains for the windows and doors. Mrs. Cushing previously donated the furniture for the building'. Evidence: cached text of sgw-ymca-annual-report-1929, now added to this fact's sources.",
       "sources": [
-        "src_ymf_sgw_ymca_annual_report_1928"
+        "src_ymf_sgw_ymca_annual_report_1928",
+        "src_ymf_sgw_ymca_annual_report_1929"
       ],
       "confidence": "stated",
       "category": "people",
@@ -121753,7 +121756,7 @@
     },
     {
       "fact_id": "f_6834",
-      "claim": "Marois Day in August 1932 ended with a campfire on the Junior campus and a dance in the lodge to the playing of Alf Stanway, with a tag dance as the feature, after which leaders and staff walked the visitors home. || QUOTE: A dance was then begun in the beautifully transformed lodge, with the fellows and their Gracefull partners swinging to the tune of the tinkering from the nimble fingers of Alf Stanway. || NOTE: Extends f_5497, which stops at supper. || LOCATION: the-green-triangle-1932-08-20, page index 1; checked against the image. (Decade reading, 2026-12-27.)",
+      "claim": "Marois Day in August 1932 ended with a campfire on the Junior campus and a dance in the lodge to the playing of Alf Stanway, with a tag dance as the feature, after which leaders and staff walked the visitors home. || QUOTE: A dance was then begun in the beautifully transformed lodge, with the fellows and their Gracefull partners swinging to the tune of the tinkering from the nimble fingers of Alf Stanway. || NOTE: Extends f_5497, which stops at supper. || LOCATION: the-green-triangle-1932-08-20, page index 1; checked against the image. (Decade reading, 2026-12-27.) || CORRECTION 2026-12-27: Adds to the campfire. The page names Eddy Dewitt and Preston Robb for 'solo efforts' there, and says that campers were later found around the lodge 'in hopes of getting some more dirt for the Green Triangle'. Evidence: the names are in the cached text; the last words are garbled there and follow a checker's reading of the page image. (the-green-triangle-1932-08-20, page index 1)",
       "sources": [
         "src_ymf_the_green_triangle_1932_08_20"
       ],
@@ -138014,6 +138017,217 @@
         "Kanawana History project"
       ],
       "date_ref": "2026",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7805",
+      "claim": "Les Voyageurs de la Verendrye ran 46 camper weeks in the summer of 1987, against 22 in 1986. || QUOTE: Les Voyageurs de la Verendrye weeks: 46 - Summer 1987 / Les Voyageurs de la Verendrye weeks: 22 - Summer 1986 || NOTE: The report prints only 'weeks'. That they are camper weeks follows from the 1988 report, which has 23 young people in 1987 and 11 in 1986 on two-week trips (f_7617). The two figures are also in f_4844, inside a longer fact. || LOCATION: 1987-kamp-kanawana-directors-report, cached text lines 806-807; checked against the text. (Decade reading, 2026-12-27.)",
+      "sources": [
+        "src_ia_kanawana_report_1987"
+      ],
+      "confidence": "stated",
+      "category": "statistics",
+      "entities": [
+        "Les Voyageurs de la Verendrye"
+      ],
+      "date_ref": "1986-1987",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "auto_extraction"
+    },
+    {
+      "fact_id": "f_7806",
+      "claim": "THE RANGER SITE ON LAKE WILSON IS THE C.I.T. SITE OF THE 1994 MAP. Matt Aronson confirmed on 27 December 2026 that the site renamed the CIT site in the mid-1980s is the one marked \"C.I.T.\" on the west shore of Lake Wilson on the 1994 camp map.",
+      "sources": [
+        "src_oral_aronson_held_pictures_2026"
+      ],
+      "confidence": "user_knowledge",
+      "category": "geography",
+      "entities": [
+        "Ranger site",
+        "CIT site",
+        "Lake Wilson"
+      ],
+      "date_ref": "1994",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7807",
+      "claim": "JUSTIN DESFORGES THE PHOTOGRAPHER IS GUZZO DESFORGES OF CAMP. Matt Aronson confirmed on 27 December 2026 that the Justin Desforges credited with photographs in the YMCAs of Québec community reports of 2012 to 2018 is Justin \"Guzzo\" Desforges, Capitaine of the Voyageurs.",
+      "sources": [
+        "src_oral_aronson_held_pictures_2026"
+      ],
+      "confidence": "user_knowledge",
+      "category": "people",
+      "entities": [
+        "Justin Desforges"
+      ],
+      "date_ref": "2012-2018",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7808",
+      "claim": "THE LAZARUS FAMILY, 2004. Matt Aronson confirmed on 27 December 2026 that the six people pictured beside the Sam Lazarus Fund text in the YMCA of Greater Montreal annual report for 2003-2004 are the Lazarus family. The page does not name them.",
+      "sources": [
+        "src_oral_aronson_held_pictures_2026"
+      ],
+      "confidence": "user_knowledge",
+      "category": "people",
+      "entities": [
+        "Sam Lazarus",
+        "Lazarus family"
+      ],
+      "date_ref": "2004",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7809",
+      "claim": "THE YOGA PICTURE OF 2011 WAS TAKEN ON THE KANAWANA DOCK. Matt Aronson confirmed the place on 27 December 2026. The report prints the picture without a caption, and nothing ties it to a particular group.",
+      "sources": [
+        "src_oral_aronson_held_pictures_2026"
+      ],
+      "confidence": "user_knowledge",
+      "category": "geography",
+      "entities": [
+        "Kanawana dock"
+      ],
+      "date_ref": "2011",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7810",
+      "claim": "THE 2009 EXPEDITION PICTURE SHOWS STAFF. Matt Aronson said on 27 December 2026 that the people sitting in line on a fallen tree in the YMCA of Greater Montreal annual report for 2009 (page index 15) are Kanawana staff.",
+      "sources": [
+        "src_oral_aronson_held_pictures_2026"
+      ],
+      "confidence": "user_knowledge",
+      "category": "staff",
+      "entities": [
+        "Kanawana staff"
+      ],
+      "date_ref": "2009",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7811",
+      "claim": "1970 STAFF HIRING. The 1970 annual report says many people applied that year because of unemployment across the country, and that group interviews were held twice. || QUOTE: numerous individuals applying this year due to the unemployment situation throughout the country, and twice group interviews were held || LOCATION: sources/cache/ymca-montreal-fonds/1970-kamp-kanawana-annual-report.txt lines 59-63",
+      "sources": [
+        "src_ia_kanawana_report_1970"
+      ],
+      "confidence": "stated",
+      "category": "staff",
+      "entities": [
+        "Kanawana staff"
+      ],
+      "date_ref": "1970",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7812",
+      "claim": "1971 STAFF TRAINING. The 1971 director's report describes a three-day camping session and skit nights in staff training. || QUOTE: a three day camping session ... if we can't be loose and have fun, then how do we expect the campers to enjoy themselves || LOCATION: sources/cache/ymca-montreal-fonds/1971-kamp-kanawana-directors-report.txt lines 227-243",
+      "sources": [
+        "src_ia_kanawana_report_1971"
+      ],
+      "confidence": "stated",
+      "category": "staff",
+      "entities": [
+        "Kanawana staff"
+      ],
+      "date_ref": "1971",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7813",
+      "claim": "1978 STAFF TRAINING FILM. The 1978 director's report recommends showing the film Cipher in the Snow again. || QUOTE: Repeat the film 'Cipher in the Snow' and discussion about 'making a kid feel like a somebody' || LOCATION: sources/cache/ymca-montreal-fonds/1978-kamp-kanawana-directors-report.txt lines 354-355",
+      "sources": [
+        "src_ia_kanawana_report_1978"
+      ],
+      "confidence": "stated",
+      "category": "staff",
+      "entities": [
+        "Kanawana staff"
+      ],
+      "date_ref": "1978",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7814",
+      "claim": "1970 COUNSELLORS' PAY. The 1970 annual report asks that counsellors' salaries be raised. || QUOTE: Several reactions from staff this year about low salaries for counsellors should be heeded and salaries raised || LOCATION: sources/cache/ymca-montreal-fonds/1970-kamp-kanawana-annual-report.txt lines 75-77",
+      "sources": [
+        "src_ia_kanawana_report_1970"
+      ],
+      "confidence": "stated",
+      "category": "staff",
+      "entities": [
+        "Kanawana staff"
+      ],
+      "date_ref": "1970",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7815",
+      "claim": "1979 STAFF INCOME. Ka-News of May 1979 says most staff earned too little to have income tax deducted. || QUOTE: annual income of most K.K. staff is such that they are exempt from having income taxes deducted || LOCATION: sources/cache/ymca-montreal-fonds/ka-news-1979-05.txt lines 57-58",
+      "sources": [
+        "src_ymf_ka_news_1979_05"
+      ],
+      "confidence": "stated",
+      "category": "staff",
+      "entities": [
+        "Kanawana staff"
+      ],
+      "date_ref": "1979-05",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7816",
+      "claim": "THE 1977 STAFF CHRISTMAS PARTY. Ka-News of 1 December 1977 invites staff to a party on 17 December at about eight in the evening at Derek's new place. || QUOTE: staff XMAS party ... 8:00 PMish ... Derek's new place || LOCATION: sources/cache/ymca-montreal-fonds/ka-news-1977-12-01.txt lines 11-19",
+      "sources": [
+        "src_ymf_ka_news_1977_12_01"
+      ],
+      "confidence": "stated",
+      "category": "staff",
+      "entities": [
+        "Kanawana staff"
+      ],
+      "date_ref": "1977-12-17",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7817",
+      "claim": "1979 STAFF REPORTS AND THE LAST CHEQUE. Ka-News of 1 December 1979 asks staff who have not sent in their reports to do so. || QUOTE: you didn't receive that last cheque and I know you could use it for Christmas shopping so how about getting in that report || LOCATION: sources/cache/ymca-montreal-fonds/ka-news-1979-12-01.txt lines 15-18",
+      "sources": [
+        "src_ymf_ka_news_1979_12_01"
+      ],
+      "confidence": "stated",
+      "category": "staff",
+      "entities": [
+        "Kanawana staff"
+      ],
+      "date_ref": "1979-12",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "manual"

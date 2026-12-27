@@ -10615,6 +10615,106 @@
       "status": "acquired",
       "priority": 2,
       "acquisition_batch": "archive-decades-2026-12-27"
+    },
+    {
+      "id": "img_arch_1993_lookout_can_you_identify_these_kanawanians",
+      "title": "Can you identify these Kanawanians?",
+      "date": "n.d.; printed 1993, looks like the 1970s",
+      "date_precision": "approximate",
+      "source": "the-lookout-vol-1-no-3, page index 1",
+      "source_ref": "YMCA of Montreal fonds, Concordia University, on the Internet Archive",
+      "source_url": "https://archive.org/details/the-lookout-vol-1-no-3",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). The printed picture shown whole and unaltered, only reduced in size.",
+      "notes": "Matt Aronson, 27 December 2026: use it for a page on staff in the 1970s.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "staff-1970s"
+      ],
+      "target_filename": "assets/images/archive/1993-lookout-can-you-identify-these-kanawanians.jpg",
+      "filename": "assets/images/archive/1993-lookout-can-you-identify-these-kanawanians.jpg",
+      "status": "acquired",
+      "priority": 1,
+      "acquisition_batch": "archive-decades-2026-12-27"
+    },
+    {
+      "id": "img_arch_2004_lazarus_family_fund",
+      "title": "The Lazarus family",
+      "date": "2004",
+      "date_precision": "year",
+      "source": "sgw-ymca-annual-report-2003-2004, page index 15",
+      "source_ref": "YMCA of Montreal fonds, Concordia University, on the Internet Archive",
+      "source_url": "https://archive.org/details/sgw-ymca-annual-report-2003-2004",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). The printed picture shown whole and unaltered, only reduced in size.",
+      "notes": "Matt Aronson, 27 December 2026: it is the Lazarus family, use it.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "sam-lazarus"
+      ],
+      "target_filename": "assets/images/archive/2004-lazarus-family-fund.jpg",
+      "filename": "assets/images/archive/2004-lazarus-family-fund.jpg",
+      "status": "acquired",
+      "priority": 1,
+      "acquisition_batch": "archive-decades-2026-12-27"
+    },
+    {
+      "id": "img_arch_2005_ayunda_dube_in_canoe",
+      "title": "Ayunda Dube, Kanawana counsellor",
+      "date": "2005",
+      "date_precision": "year",
+      "source": "sgw-ymca-annual-report-2004-2005, page index 7",
+      "source_ref": "YMCA of Montreal fonds, Concordia University, on the Internet Archive",
+      "source_url": "https://archive.org/details/sgw-ymca-annual-report-2004-2005",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). The printed picture shown whole and unaltered, only reduced in size.",
+      "notes": "Matt Aronson, 27 December 2026: use it.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "modern-era"
+      ],
+      "target_filename": "assets/images/archive/2005-ayunda-dube-in-canoe.jpg",
+      "filename": "assets/images/archive/2005-ayunda-dube-in-canoe.jpg",
+      "status": "acquired",
+      "priority": 1,
+      "acquisition_batch": "archive-decades-2026-12-27"
+    },
+    {
+      "id": "img_arch_2011_yoga_on_the_dock",
+      "title": "Yoga on the Kanawana dock",
+      "date": "2011",
+      "date_precision": "year",
+      "source": "sgw-ymca-community-report-2011, page index 18",
+      "source_ref": "YMCA of Montreal fonds, Concordia University, on the Internet Archive",
+      "source_url": "https://archive.org/details/sgw-ymca-community-report-2011",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). The printed picture shown whole and unaltered, only reduced in size.",
+      "notes": "Matt Aronson, 27 December 2026: it is the Kanawana dock, use it.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "groups-at-kanawana"
+      ],
+      "target_filename": "assets/images/archive/2011-yoga-on-the-dock.jpg",
+      "filename": "assets/images/archive/2011-yoga-on-the-dock.jpg",
+      "status": "acquired",
+      "priority": 1,
+      "acquisition_batch": "archive-decades-2026-12-27"
+    },
+    {
+      "id": "img_arch_2009_expedition_camp_y_kanawana",
+      "title": "A Kanawana expedition on a fallen tree",
+      "date": "2009",
+      "date_precision": "year",
+      "source": "sgw-ymca-annual-report-2009, page index 15",
+      "source_ref": "YMCA of Montreal fonds, Concordia University, on the Internet Archive",
+      "source_url": "https://archive.org/details/sgw-ymca-annual-report-2009",
+      "rights": "CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). The printed picture shown whole and unaltered, only reduced in size.",
+      "notes": "Matt Aronson, 27 December 2026: the people are staff, use it.",
+      "linked_facts": [],
+      "suggested_articles": [
+        "modern-era"
+      ],
+      "target_filename": "assets/images/archive/2009-expedition-camp-y-kanawana.jpg",
+      "filename": "assets/images/archive/2009-expedition-camp-y-kanawana.jpg",
+      "status": "acquired",
+      "priority": 1,
+      "acquisition_batch": "archive-decades-2026-12-27"
     }
   ],
   "moving_images": [

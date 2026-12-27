@@ -101,3 +101,6 @@ None of this dates the practice, and the Pathfinder paddle carries no year at al
 ## Review, 2026-12-25
 
 - Cut the statement that the Ashuapmushuan is the farthest place on any plaque, which nothing supports, and a throwaway last line.
+
+
+- 2026-12-27: The Mount Royal is taken as named for the mountain or the hotel, an inference (f_6945). Death Valley is told in places-and-locations.

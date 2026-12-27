@@ -14,3 +14,5 @@ This article was split from `the-kanawana-site` and `places-and-locations` on 25
 - 2026-12-26: craft shop identified as today's Beach Lodge; Arts & Crafts moved to the Lodge in the mid-2010s (f_6319).
 
 - 2026-12-26: The superintendent's house that burned on 16 May 2023 is the Farmhouse (Matt Aronson, f_6331). Blockhouse condemned by 2026 (f_6332), no document yet. OPEN: was it also the old Pagé farmhouse (f_1809)?
+
+- 2026-12-27: 1920s to 1980s building works added from the decade reading. The Long House and Katimavik sections moved to `site/long-house-and-katimavik.md`. OPEN: whether G. A. Ross and R. H. Macdonald of the 1910 committee were the architects (f_6587, likely); which bridge was meant in 1965 (f_7344); whether the painted wall map is from 1976 or later (f_7774).

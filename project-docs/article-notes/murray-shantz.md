@@ -3,7 +3,7 @@
 ## Open Questions
 
 1. [Important] Did he direct the 1955 season, his first summer on the Montreal staff? No Kanawana season report for 1948 to 1963 is in the digitized set, so this needs Concordia's boxes.
-2. [Nice-to-have] What did he do between 1946 and Cornwall, and how long did he stay with the National Council? The employed-officer lists in the *YMCA Year Books* before 1954 and after 1959 should show both.
+2. [Nice-to-have, partly answered 2026-12-27: Niagara Falls from 1946, St. Catharines, then Cornwall from late 1949 (f_7073, f_7109)] When did he move to St. Catharines, and how long did he stay with the National Council? The employed-officer lists in the *YMCA Year Books* before 1954 and after 1959 should show both.
 
 ## Needs a decision
 

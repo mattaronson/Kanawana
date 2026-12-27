@@ -873,3 +873,7 @@ line on another's is the shape of the decision as it appears in the ledger. See
 - Added source ids for the lake atlas and the lake-monitoring network. Those pages, and the pages behind the treaty and settlement note, are not cached and were checked against KB facts only.
 
 - 2026-12-26: moose photograph added (f_6323).
+
+## Review, 2026-12-27
+
+- 1970 layout proposal, 1977 trails grant, 1978 group use and 1988 building counts added. The 1988 report's building dates (f_7643) clash with papers of the time for the infirmary and the Lodge; the text says so.

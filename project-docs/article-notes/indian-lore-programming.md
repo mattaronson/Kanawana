@@ -273,3 +273,7 @@ That is where the movement's internal argument stood in 1987. Kanawana's own scr
 - No factual errors found. The New Brunswick conference of May 1982 confirmed (82 counsellors, 18 camps, Autumn 1982), and the issue added to its footnote.
 - Heading "A fine idea to me" changed. The 1932 *News Bulletin* is not cached and rests on f_5251.
 - Silver Bay, 1910 (f_1563) is an inferred fact.
+
+## Update, 2026-12-27
+
+- News Bulletin note corrected to the National Council. Added Camp Perrot, 1952 and 1954.

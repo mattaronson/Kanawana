@@ -1,7 +1,7 @@
 # Where the History Comes From
 
 *Status: draft | Sources: 16*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -32,7 +32,7 @@ The reports go on year after year from there. They are where most of the numbers
 
 The great collection is at the Concordia University Archives in Montreal. It is called the YMCA of Montreal fonds, and its call number is P145. Concordia grew partly out of the YMCA's own college, Sir George Williams, and it has the association's papers.
 
-The part about camping is the twelfth series, and it has fourteen sections. One is for Kanawana, with its season reports, correspondence, accounts, maps and brochures.[^7] Others are for camps that have gone, such as [[site/camp-becsies|Camp Becsies]] and [[site/camp-dorval|Camp Dorval]], and for [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]. The section for Lake Saint-Joseph has a list of campers from 1893 and letters that John Roy wrote from camp in 1901. The files on staff are closed to the public.
+The part about camping is the twelfth series, and it has fourteen sections. One is for Kanawana, with its season reports, correspondence, accounts, maps and brochures.[^7] Others are for camps that have gone, such as [[site/camp-becsies|Camp Becsies]] and [[site/camp-dorval|Camp Dorval]], and for [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]. The section for Lake Saint-Joseph has a list of campers from 1893 and letters that John Roy wrote in 1901. The files on staff are closed to the public.
 
 There are films and sound recordings too. Among them are an interview with a Woodsman from August 1962, a recording of 1963 in which campers and staff were asked "What is God?", a short film about boating, and a reel labelled only "Homesick tape."[^8]
 

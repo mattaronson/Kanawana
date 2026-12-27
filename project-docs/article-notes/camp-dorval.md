@@ -23,6 +23,10 @@
 - The old article gave a rise in membership from 193 to 248 as the camp's. In the 1927 annual report the sentence is about a branch, 43 of whose boys went to Camp Dorval. Left out.
 - The camp's own report explains the lower attendance of 1928: both branch secretaries were on holiday at the same time.
 
+## Packet review, 2026-12-27
+
+- Cost of the 1928 season corrected from about $500 to about $300 (page image; the report also speaks of "the $300. expenses").
+
 ## Longer version
 
 The article as it stood before it was shortened, with every detail and citation.

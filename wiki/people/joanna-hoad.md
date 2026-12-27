@@ -1,7 +1,7 @@
 # Joanna Hoad
 
 *Status: draft | Sources: 8*
-*Last Updated: 2026-12-26*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -24,7 +24,7 @@ In 1996 the camp was 92 per cent full, with campers from as far away as the Arct
 ![Staff plaque, 1997](../../assets/images/plaques/staff-1997.jpg)
 *The staff of 1997, on a slab of wood with the bark left on. Joanna Hoad's name is in the second column. Copyright All rights reserved by Kanawana.*
 
-She also sat on the camp's [[people/local-advisory-committee|local board]].[^7]
+She also sat on the camp's [[people/local-advisory-committee|local board]], as long as there was one. By 1997 it was gone. The YMCA's annual report that year lists seven local boards and none for Kanawana, though Hoad is there among the senior managers, as "Director; Kamp Kanawana."[^7]
 
 In 2000 Hoad moved to Lower Canada College, a Montreal school, as its Director of Community Programs.[^8] [[people/morgan-carter|Morgan Carter]] was the next director at the lake.
 
@@ -48,5 +48,5 @@ In 2000 Hoad moved to Lower Canada College, a Montreal school, as its Director o
 [^4]: "3rd Session All-Kamp 1995" plaque, Camp Kanawana; oral history, Matt Aronson.
 [^5]: YMCA of Montreal, annual report, 1996. <!-- src_cache_sgw_ymca_annual_report_1996 -->
 [^6]: YMCA of Montreal, annual report, 1999–2000. <!-- src_ymf_sgw_ymca_annual_report_1999_2000 -->
-[^7]: YMCA of Montreal, annual report, 1996. <!-- src_cache_sgw_ymca_annual_report_1996 -->
+[^7]: YMCA of Montreal, annual reports, 1996 and 1997. <!-- f_7665 src_cache_sgw_ymca_annual_report_1996 src_ymf_sgw_ymca_annual_report_1997 -->
 [^8]: Lower Canada College staff directory, April 2001. <!-- f_1756 -->

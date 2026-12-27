@@ -1,7 +1,7 @@
 # Pip and James Caddell
 
-*Status: draft | Sources: 17*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 18*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -44,7 +44,7 @@ James died of altitude sickness in Tupiza, Bolivia, on 16 October 2005. He was 3
 
 Tara Newell set up a foundation in James's memory to help girls in India go to school, and has gone on working in humanitarian aid, for Médecins Sans Frontières and then for CARE Canada.[^15]
 
-At Kanawana there is the award. James had wanted one that would honour the qualities he saw in his grandfather, and his father, Andrew Caddell, made it happen in 2007. "Like many of the greatest generation, my father did not seek the limelight for the things he did," Andrew said. "His grandson, James was very much that sort of person."[^16] Andrew also sat on [[people/kanawana-committee|the Kanawana Committee]], and was in the chair in 1993, the year before the camp's centennial.[^17]
+At Kanawana there is the award. James had wanted one that would honour the qualities he saw in his grandfather, and his father, Andrew Caddell, made it happen in 2007. "Like many of the greatest generation, my father did not seek the limelight for the things he did," Andrew said. "His grandson, James was very much that sort of person."[^16] Andrew also sat on [[people/kanawana-committee|the Kanawana Committee]], and was in the chair in 1993, the year before the camp's centennial.[^17] That year and the next he was on the board of directors of the Montreal YMCA itself.[^18]
 
 ## Related Articles
 
@@ -72,3 +72,4 @@ At Kanawana there is the award. James had wanted one that would honour the quali
 [^15]: CARE Canada, "CARE Canada Welcomes Tara Newell," 29 August 2025. <!-- f_1354 src_care_canada_newell -->
 [^16]: Andrew Caddell, quoted in a YMCA Quebec news release, 2016. <!-- f_1458 src_ymca_pip_skinner -->
 [^17]: YMCA of Montreal, annual report, 1993. <!-- f_1535 src_ia_ymca_annual_1993 -->
+[^18]: YMCA of Montreal, annual reports, 1993 and 1994. <!-- f_7673 src_ia_ymca_annual_1993 src_ia_ymca_annual_1994 -->

@@ -1,7 +1,7 @@
 # The L&V Games
 
 *Status: draft | Sources: 17*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -23,7 +23,7 @@ It caught on at once. After the summer of 1949 the YMCA of Montreal reported tha
 
 By 1958 there was a printed program with rules, and the week went like this.[^8]
 
-On Friday the teams were announced, and that evening the captains were picked. The Voyageurs' leader was the Capitaine. The Lumbermen's was the Boss. The name today is the Bossman.[^17] Over the weekend the Voyageurs made little paddles and the Lumbermen little axes, to wear around their necks. On Saturday night each team went off on its own to "learn yells and plan [the] program for the week."
+On Friday the teams were announced, and that evening the captains were picked. The Voyageurs' leader was the Capitaine. The Lumbermen's was the Boss. The name today is the Bossman.[^9] Over the weekend the Voyageurs made little paddles and the Lumbermen little axes, to wear around their necks. On Saturday night each team went off on its own to "learn yells and plan [the] program for the week."
 
 On Sunday evening came the opening. The Lumbermen built a bonfire that floated on the lake, and the Voyageurs paddled in a circle around it.
 
@@ -34,29 +34,31 @@ Then the contests began: war canoe races, capture the flag, medley relays. Nobod
 
 ## "Some doubts"
 
-In 1976 the camp wondered whether to go on with the Games at all. [[people/derek-walsh|Derek Walsh]], who directed it, wrote at the end of that summer:[^9]
+In 1976 the camp wondered whether to go on with the Games at all. [[people/derek-walsh|Derek Walsh]], who directed it, wrote at the end of that summer:[^10]
 
 > "[I] and some other staff have doubts about the validity of the Lumbermen-Voyageur program. It is a very different style (i.e. ultra competition) of program as compared to the regular Kamp Kanawana programs."
 
 It also got in the way of "the best of the tripping season," the report said, and its future "should be thoroughly discussed and decided this winter."
 
-The doubt was not Kanawana's alone. In 1982 the Canadian Camping Association's magazine argued against competition at any camp: "As soon as a race is organized with ten children where one child wins, you have nine losers."[^10]
+The doubt was not Kanawana's alone. In 1982 the Canadian Camping Association's magazine argued against competition at any camp: "As soon as a race is organized with ten children where one child wins, you have nine losers."[^11]
 
-Whatever was said over the winter, the Games were back in 1977. By the autumn of 1982 the camp's newsletter was looking back on "of course, the Lumbermen-Voyageurs Games," with a capital G.[^11] They had been a Week in 1949 and a Day in 1960, and the old name still turned up for years, but Games is what stuck.
+Whatever was said over the winter, the Games were back in 1977. By the autumn of 1982 the camp's newsletter was looking back on "of course, the Lumbermen-Voyageurs Games," with a capital G.[^12] They had been a Week in 1949 and a Day in 1960, and the old name still turned up for years, but Games is what stuck.
 
 ## The roar at the banquet
 
-By the later 1970s the winner was being announced at the closing banquet. Itche Kerr, who had written [[traditions/camp-songs-cheers|the camp song]] as a young staff member, came back as a guest in 1993:[^12]
+By the later 1970s the winner was being announced at the closing banquet. Itche Kerr, who had written [[traditions/camp-songs-cheers|the camp song]] as a young staff member, came back as a guest in 1993:[^13]
 
 > "I felt a cheer send a chill down my spine. To call it a cheer is inadequate. It was a blast of human energy that would rival the roar of any soccer stadium crowd. The Voyageurs had won the Lumberman-Voyageur competition!"
+
+Children went home from Kamp, Kerr wrote, having "lost their voices from singing and shouting," with eyes "swollen and bloodshot from tearful farewells," and swearing that "it was the best time ever."[^13]
 
 In the same newsletter the camp director gave the result "for those of you who still remain true to one team."
 
 ## Capitaine and Bossman
 
-The Voyageurs are led by their Capitaine and the Lumbermen by their Bossman. To be chosen as either one is a huge honour.[^17] Leigh Evans had been at Kanawana for six summers, as a camper, a Leader-in-Training and four times on staff, when she was named Capitaine of the Voyageurs in 2012. Evans, who became an educator, gave the camp credit for shaping her career.[^13]
+The Voyageurs are led by their Capitaine and the Lumbermen by their Bossman. To be chosen as either one is a huge honour.[^9] Leigh Evans had been at Kanawana for six summers, as a camper, a Leader-in-Training and four times on staff, when she was named Capitaine of the Voyageurs in 2012. Evans, who became an educator, gave the camp credit for shaping her career.[^14]
 
-Justin "Guzzo" Desforges first came to camp in the summer of 1992, and went from camper to counsellor-in-training to senior counsellor. When Concordia University gave Desforges a bursary in memory of [[people/a-ross-seaman|A. Ross Seaman]], the citation mentioned the honour:[^14]
+Justin "Guzzo" Desforges first came to camp in the summer of 1992, and went from camper to counsellor-in-training to senior counsellor. When Concordia University gave Desforges a bursary in memory of [[people/a-ross-seaman|A. Ross Seaman]], the citation mentioned the honour:[^15]
 
 > "As a result of his dedication to his campers and his tireless commitment to Kanawana, he was selected as the 'Capitaine' of the Voyageurs for the annual summer-ending Lumbermen and Voyageurs games."
 
@@ -65,9 +67,9 @@ Justin "Guzzo" Desforges first came to camp in the summer of 1992, and went from
 
 ## Apart, in 2020
 
-When the pandemic closed the camp in 2020, the Games went on without it. Campers and alumni volunteers took up challenges on their own and online, each from inside a socially distanced "bubble," and the Voyageurs won.[^15] The next summer there were no Games. It is the only gap in the line that began in 1947.
+When the pandemic closed the camp in 2020, the Games went on without it. Campers and alumni volunteers took up challenges on their own and online, each from inside a socially distanced "bubble," and the Voyageurs won.[^16] The next summer there were no Games. It is the only gap in the line that began in 1947.
 
-The Games last three days now instead of a week.[^16] The axe and the paddle are the same.
+The Games last three days now instead of a week.[^17] The axe and the paddle are the same.
 
 ## Related Articles
 
@@ -92,12 +94,12 @@ The Games last three days now instead of a week.[^16] The axe and the paddle are
 [^6]: Undated camp report, probably 1947 to 1950, cited in Grace McMorris, *An Experience That Lasts a Lifetime*, MA thesis, Concordia University, 2023, chapter 3. <!-- src_mcmorris_thesis -->
 [^7]: YMCA of Montreal, annual report, 1949-50. <!-- src_ia_ymca_montreal_annual_reports_collection -->
 [^8]: "Program and Rules for the Week," 1958, described in McMorris, *An Experience That Lasts a Lifetime*, chapter 3. <!-- src_mcmorris_thesis -->
-[^9]: *Kamp Kanawana Director's Report 1976*. <!-- src_ia_kanawana_directors_report_1976 -->
-[^10]: "Competition in Camps: Values in Turmoil!", *Canadian Camping*, Spring 1982. <!-- src_ia_canadian_camping_collection -->
-[^11]: *The Green Triangle*, 15 November 1982. The earlier names are from the YMCA of Montreal's annual reports.
-[^12]: Itche Kerr, "A View of the Closing Banquet from the Guest Table," *The Lookout*, vol. 1 no. 3, autumn 1993. The director's words are from the "Summer Report" in the same issue. <!-- src_ia_the_lookout_1993 -->
-[^13]: Leigh Evans, "Camp," https://leighcevans.wordpress.com/about/camp/. <!-- f_0625 f_1100 src_leigh_evans_blog -->
-[^14]: Concordia University, *A History of Bursary Award Winners 1989-2006*, A. Ross Seaman Leadership Development Fund, 23 May 2007. <!-- f_5411 f_6308 src_concordia_seaman_award_history_2007 -->
-[^15]: Matt Aronson, recollection, 2026. <!-- src_oral_aronson_lv_2020_remote -->
-[^16]: Evans was Capitaine in 2012. Grace McMorris, writing in 2023, still calls the Games a "week-long competition"; the "3-day event" is from Leigh Evans, "Camp," and Matt Aronson confirms the three days. <!-- f_1101 f_6312 src_leigh_evans_blog src_mcmorris_thesis src_oral_aronson -->
-[^17]: Matt Aronson, on the Bossman of the Lumbermen and the honour of leading either team. The printed program of 1958 has "Boss." <!-- f_6312 f_0680 src_oral_aronson src_mcmorris_thesis -->
+[^9]: Matt Aronson, on the Bossman of the Lumbermen and the honour of leading either team. The printed program of 1958 has "Boss." <!-- f_6312 f_0680 src_oral_aronson src_mcmorris_thesis -->
+[^10]: *Kamp Kanawana Director's Report 1976*. <!-- src_ia_kanawana_directors_report_1976 -->
+[^11]: "Competition in Camps: Values in Turmoil!", *Canadian Camping*, Spring 1982. <!-- src_ia_canadian_camping_collection -->
+[^12]: *The Green Triangle*, 15 November 1982. The earlier names are from the YMCA of Montreal's annual reports.
+[^13]: Itche Kerr, "A View of the Closing Banquet from the Guest Table," *The Lookout*, vol. 1 no. 3, autumn 1993. The director's words are from the "Summer Report" in the same issue. <!-- f_7659 src_ia_the_lookout_1993 -->
+[^14]: Leigh Evans, "Camp," https://leighcevans.wordpress.com/about/camp/. <!-- f_0625 f_1100 src_leigh_evans_blog -->
+[^15]: Concordia University, *A History of Bursary Award Winners 1989-2006*, A. Ross Seaman Leadership Development Fund, 23 May 2007. <!-- f_5411 f_6308 src_concordia_seaman_award_history_2007 -->
+[^16]: Matt Aronson, recollection, 2026. <!-- src_oral_aronson_lv_2020_remote -->
+[^17]: Evans was Capitaine in 2012. Grace McMorris, writing in 2023, still calls the Games a "week-long competition"; the "3-day event" is from Leigh Evans, "Camp," and Matt Aronson confirms the three days. <!-- f_1101 f_6312 src_leigh_evans_blog src_mcmorris_thesis src_oral_aronson -->

@@ -93,3 +93,7 @@ droits et sa dignité en tant qu'être humain**."
 - Reworded the line about the motto, and "run into him" is now "seen him", as *Ka-News* has it.
 - Not checked at first hand: Wikipedia and the Concordia page (KB facts).
 - No source shows Orbinski as a camper, although f_0423 and f_1006 say so.
+
+## Revision, 2026-12-27
+
+- The 1978 staff list has him as a Junior Boys Counsellor, and the camp's nominee did receive the medal.

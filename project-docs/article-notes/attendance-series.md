@@ -906,3 +906,11 @@ Every row was compared with the annual, directors', community and impact reports
 - 1949: the scan's text reads 557, but f_2161 and f_6224 record 357 from the page image in two places. 357 kept.
 - 2010: note added.
 - 1952: the annual report's scanned text has lost the first digit ("In all, 06 boys"), which fits the 406 in the table.
+
+## Review, 2026-12-27
+
+- 1988: 1,500 camper-weeks (750 two-week places, 10,500 camper-days, f_7611). The annual report's "756 camper weeks" are two-week places, which settles which summer the 99.2 per cent belongs to. Conflict c_067 can be closed.
+- 1951: "About 351" is arithmetic, 528 boys at all the YMCA's camps less 177 at Camp Perrot. The same sum is exact for 1952, 1953, 1956, 1957 and 1959.
+- 1952: camper-weeks are 406 x 3.8. 1986: 532 added. 1987: the report prints 564 and 566.
+- 2016 and 2017: plain 800 and 700. The plus signs were a reading error.
+- Kept out of the table: 1,020 registrations at all residence camps in 1981-82 (f_7575), and the participants series from 1997.

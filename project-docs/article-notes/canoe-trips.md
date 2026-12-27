@@ -388,3 +388,7 @@ mother, and the unit she measures the trip in is a school year. See
 ## Review, 2026-12-25
 
 Checked against McMorris, the annual and director's reports, *Canadian Camping* and the plaque pictures. Corrected the 1945 trips: Intermediates (12-13) up to three days, as far as Lachute; Seniors a week or so to Île Perrot and Grenville, or ten days on the Ottawa. The Brotman trips are documented for 1946-1950 only, and the link with the paddle is now stated as a possibility. Herbert Bell was not a Kanawana leader. Explorers go for four days, not three or four. Added a source for the Chochocouane (1970 Les Voyageurs report). The "Pop Cameron" picture is public domain in credits.json, so its caption was corrected.
+
+## Review, 2026-12-27
+
+Revised with the new documents. 1937: the YMCA's annual report counts seven trips (44 boys), McMorris eight; the text follows the annual report. "Six trips a week by 1950" is McMorris's and is attributed; the annual report on 1949 names only the war canoe trip and three northern trips. The names in the mother's letter of 2010 are marked fictitious in the source and were removed. The hiking material went to the new article traditions/hikes.md.

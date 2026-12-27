@@ -12,3 +12,9 @@ Checked against the brochures of 1921, 1922, "1923," 1928 and 1929, and the Gas 
 - Finlay was Boys' Physical Director. Camp Nominingue now has its own note.
 - The brochure filed under 1923 was probably printed for 1924, so the staff it names are dated loosely.
 - Not cached: The School magazine and the Gazette of 1918.
+
+## Update, 2026-12-27
+
+- Ken Norris of 1928 is very likely Dr. K. E. Norris (f_6749, f_6214, f_7031). No paper says so outright, so the 1944 portrait was not used.
+- Nobody has shown which John F. Lewis signed the map (f_6757).
+- George Tully's sabre titles of 1932-33 (f_6818) belong with the fencing class of 1932, outside this article's decade.

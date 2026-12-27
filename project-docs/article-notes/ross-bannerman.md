@@ -65,3 +65,7 @@ The correction also dissolves an apparent contradiction with [[people/notable-al
 - The workshop of 1957 was led by Ted Yard. Bannerman was one of the local people who helped (*Canadian Camping*, December 1957).
 - "The best moment of their training" became "a high point", which is what the 1973 report says.
 - Source ids added to five notes. The Camp Stephens blog and Camp Pascobac page are not cached. KB facts relied on.
+
+## Revision, 2026-12-27
+
+- Sydney, 1945, is two years before McEwen reached Saint John. If it is the same man, McEwen did not bring him into the YMCA; the article now gives that as the Camp Stephens alumni tell it.

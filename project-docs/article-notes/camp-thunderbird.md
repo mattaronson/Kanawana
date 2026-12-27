@@ -26,6 +26,12 @@
 - The brochure gives 7 to 14 August 1943, the season report 6 to 13 August. The article follows the report and footnotes the brochure.
 - The longer version below names one boy with his medical emergency, and lists the assistant leaders, who were under 15. Neither is in the article. The health detail is embargoed below as r_0016.
 
+## Packet review, 2026-12-27
+
+- Rising time corrected to 7.30 and the bus fare given as 45 cents (page images).
+- Campers: 100 in 1942 and 65 in 1943. The YMCA Lodge of 1938 near Ste. Rose has no stated link with the camp.
+- Five assistant leaders, four with a tent. One of the four was the bugler.
+
 ## Longer version
 
 The article as it stood before it was shortened, with every detail and citation.

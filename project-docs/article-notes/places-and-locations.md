@@ -652,3 +652,8 @@ From 1977 to 1980, plans existed for a proposed two-site camping operation using
 - The Lighthouse on the 1962 map was checked on the map itself. f_1812 leaves it out.
 
 - 2026-12-26: the Geekon (f_6320) and the Business Office map (f_6322) added. When the Geekon came and went is not known, nor who the two men are.
+
+## Review, 2026-12-27
+
+- The map catalogued 1928 is now called the Lewis map and dated to the later 1930s (it shows buildings of 1929 and 1936). This removes the clash with the golf course being built in 1933 (f_6841).
+- OPEN: who John F. Lewis was; the artists of the 1962 and 1975 maps.

@@ -540,3 +540,7 @@ coming to Kamp Kanawana each summer."
 - Not checked: the Montreal Families article, which is not cached.
 
 - 2026-12-25: Pathfinders "14 and 15" in 1965 had no traceable source, and McMorris gives 13 to 16 from 1959. Now "the section for the older boys".
+
+## Revision, 2026-12-27
+
+- Jemaltka corrected to Jemalka. G. Turley of 1979-81 is matched to Gavin Turley by name only. Farquharson's Foundation listings (f_7704, f_7583) left out: same-name match, nothing about camp. The 1970 sketch map stays in site/the-kanawana-site.

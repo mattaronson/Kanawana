@@ -125,3 +125,8 @@ Checked against the Green Triangle, the 1935 history, the 1941 script and the an
 - The golf score: "shot a thirty-five" missed the joke, which is that he then went on to the third hole. Now quoted.
 - Seniors "of 14 to 17": the ages are not in the source. Now "the oldest boys."
 - Last line about oranges cut.
+
+## Revision, 2026-12-27
+
+- The CFCF broadcast of 1941 was at 8.30 p.m., read on the page image. The machine text has 8.50.
+- Langille in Hamilton and Toronto (1944) rests on the same name and the same line of work.

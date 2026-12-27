@@ -28325,7 +28325,7 @@
     {
       "source_id": "src_ia_ymca_montreal_news_bulletin_21_04",
       "type": "periodical",
-      "title": "The News Bulletin, Volume 21, Number 4 (June 1946), YMCA of Montreal",
+      "title": "The News Bulletin, Volume 21, Number 4 (June 1946), National Council of YMCAs of Canada",
       "date": "1946-06",
       "date_precision": "exact",
       "origin": "internet_archive",
@@ -28336,7 +28336,7 @@
       "extracted": true,
       "extraction_version": "8.88",
       "reliability": "primary",
-      "notes": "In the Internet Archive's ymca-montreal-fonds collection. Read 2026-09-07 under p_462 for its camping content; the rest is not read."
+      "notes": "In the Internet Archive's ymca-montreal-fonds collection. Read 2026-09-07 under p_462 for its camping content; the rest is not read. | 2026-12-27: title corrected; it said 'YMCA of Montreal'. The masthead in the cached text reads 'THE NATIONAL COUNCIL OF YOUNG MEN’S CHRISTIAN ASSOCIATIONS OF CANADA'. The source_id keeps the old wording because facts and articles cite it."
     },
     {
       "source_id": "src_ia_ymca_montreal_news_bulletin_24_04",
@@ -30997,7 +30997,25 @@
       "notes": "Comment on the private site, 27 December 2026.",
       "read_state": "extracted",
       "read_state_basis": "derived:cited-by-fact"
+    },
+    {
+      "source_id": "src_oral_aronson_held_pictures_2026",
+      "type": "oral_history",
+      "title": "Matt Aronson on pictures, places and names, December 2026",
+      "date": "2026-12-27",
+      "date_precision": "exact",
+      "origin": "user_provided",
+      "origin_url": null,
+      "cache_path": null,
+      "char_count": 0,
+      "ingested_at": "2026-12-27T07:00:00Z",
+      "extracted": true,
+      "extraction_version": "12.21",
+      "reliability": "primary",
+      "notes": "Answers given on 27 December 2026.",
+      "read_state": "extracted",
+      "read_state_basis": "derived:cited-by-fact"
     }
   ],
-  "source_count": 1726
+  "source_count": 1727
 }

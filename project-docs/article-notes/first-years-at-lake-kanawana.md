@@ -13,3 +13,7 @@ This article was split from `founding-1894` on 25 December 2026. Its open questi
 - Harry the cook is "probably" Harry Smith: 1921 was his ninth year.
 - The 1915 staff photograph keeps its catalogue date, but no longer claims to be the earliest dated one.
 - The $8.00 fee for 1918 rests on f_0708; it was not found in the cached thesis text.
+
+## Review, 2026-12-27
+
+New facts from the annual reports of 1910 to 1920 and the 1988 report. Left out as trivial: f_6635 and f_6636 (camp revenue accounts, a North Branch camp line). Left to other articles: f_6709 (grading scheme), f_6595 (Montreal Boy), f_6600 and f_6630 (Evans, Holliday in uniform).

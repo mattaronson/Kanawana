@@ -16,6 +16,14 @@
 - Karol Perry (*Green Triangle*, 1932) and Karl R. Perry (1928 brochure): treated as probably one person, in a footnote.
 - 1928 or 1929 for the 325-seat rebuild: settled as 1928. The annual report for 1929 describes the summer of 1928.
 
+## Packet review, 2026-12-27
+
+- The council fire photograph is in the brochure of 1921, so it is earlier than the ring of 1922. Where it was taken is not known.
+- The map "dated 1928" shows buildings of 1929 and 1936; captions changed.
+- The Juveniles' "council circle" of July 1940 may or may not be the main Council Ring. Not settled; the text calls it a circle of their own.
+- The boy who received the feather is not named in the article.
+- A "log ring for camp fires" built in 1938 (f_6922) is in the buildings article; whether it is this ring is not known.
+
 ## Longer version
 
 The article as it stood before it was shortened, with every detail and citation.

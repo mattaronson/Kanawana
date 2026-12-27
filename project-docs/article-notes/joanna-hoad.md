@@ -117,3 +117,7 @@ still match `directors-index.md`'s Two-Tier Era table. Advanced R3-verified → 
 
 - Cut "The camp grew busier in Hoad's time": 92% in 1996 against 101% in 1994.
 - The 1996 "first" for outside groups is the YMCA's claim; school groups used the camp in the 1970s. Now attributed.
+
+## Revision, 2026-12-27
+
+- Added that the camp has no local board in the 1997 report.
