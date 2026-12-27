@@ -19525,7 +19525,12 @@
         "f_6345",
         "f_6346",
         "f_6347",
-        "f_7801"
+        "f_7801",
+        "f_1565",
+        "f_1568",
+        "f_1989",
+        "f_7802",
+        "f_7803"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
@@ -19540,6 +19545,7 @@
         "src_montrealer_mclean",
         "src_oral_aronson",
         "src_oral_aronson_dan_aronson_2026",
+        "src_oral_aronson_lcc_classmates_2026",
         "src_wayback_lcc_staffprofile_2001",
         "src_ymf_ka_news_1978_10"
       ],
@@ -19552,10 +19558,12 @@
         "people/matt-aronson",
         "people/notable-alumni/stuart-mclean",
         "traditions/cit-lit-program",
-        "traditions/motto-and-spelling"
+        "traditions/knights-of-kanawana",
+        "traditions/motto-and-spelling",
+        "traditions/order-of-owens"
       ],
       "file_id": null,
-      "word_count": 848,
+      "word_count": 943,
       "tags": [
         "connections"
       ],

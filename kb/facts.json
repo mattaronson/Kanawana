@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 7763,
+  "fact_count": 7765,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -137958,6 +137958,45 @@
         "Dan Aronson"
       ],
       "date_ref": "2002-2005",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7802",
+      "claim": "FOUR MORE CITS OF 1993 WERE IN THE LOWER CANADA COLLEGE CLASS OF 1994: Christopher \"Kippie\" Clarke, Alex Bollhorn, Ryan Harbinson and Rob Starke. Matt Aronson, in a comment on the private site, 27 December 2026: 'Christopher \"Kippie\" Clarke, Alex Ballhorn, Ryan Harbinson, Rob Starke we also LCC class of 1994, and CITS in 1993. Cliff Starke, Alex Aronson and Carl Ashqar were LCC class of 2000 and Junior Boy Counsellors 2001'. All four are on the CIT plaque of 1993 (f_1568), which paints Clarke as \"Kippie Clark\". The comment spells the second name Ballhorn, as that plaque does; the wiki keeps Bollhorn (f_2329).",
+      "entities": [
+        "Christopher Clarke",
+        "Alex Bollhorn",
+        "Ryan Harbinson",
+        "Rob Starke",
+        "Lower Canada College"
+      ],
+      "date_ref": "1993",
+      "sources": [
+        "src_oral_aronson_lcc_classmates_2026"
+      ],
+      "confidence": "user_knowledge",
+      "category": "people",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7803",
+      "claim": "CLIFF STARKE, ALEX ARONSON AND CARL ASHQAR, LOWER CANADA COLLEGE CLASS OF 2000, WERE JUNIOR BOYS COUNSELLORS IN 2001. Matt Aronson, in a comment on the private site, 27 December 2026: 'Christopher \"Kippie\" Clarke, Alex Ballhorn, Ryan Harbinson, Rob Starke we also LCC class of 1994, and CITS in 1993. Cliff Starke, Alex Aronson and Carl Ashqar were LCC class of 2000 and Junior Boy Counsellors 2001'.",
+      "entities": [
+        "Cliff Starke",
+        "Alex Aronson",
+        "Carl Ashqar",
+        "Lower Canada College"
+      ],
+      "date_ref": "2001",
+      "sources": [
+        "src_oral_aronson_lcc_classmates_2026"
+      ],
+      "confidence": "user_knowledge",
+      "category": "people",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "manual"
