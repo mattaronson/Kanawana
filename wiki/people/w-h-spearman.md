@@ -63,12 +63,11 @@ That year Spearman became executive secretary of the Central Branch,[^17] and he
 
 ## Related Articles
 
-- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]]
 - [[documents/green-triangle|The Green Triangle]]
 - [[people/greig-macdiarmid|Greig Macdiarmid]]
 - [[people/harold-cross|Harold C. Cross]]
 - [[people/nelson-mcewen|Nelson McEwen]]
-- [[people/staff-1920s|On Staff in the 1920s]]
 - [[people/directors-index|Who Ran Kanawana]]
 
 ## Sources

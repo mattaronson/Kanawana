@@ -48,6 +48,7 @@ In 2013 the [[traditions/pip-alumni-award|Pip Award]], which honours Kanawanians
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[traditions/pip-alumni-award|The Pip Award]]
 - [[history/camperships|Camperships: Helping Families Pay for Camp]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]

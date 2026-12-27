@@ -1,7 +1,7 @@
 # "Will We Survive?" The National Camping Office
 
 *Status: draft | Sources: 15*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -60,13 +60,13 @@ The association did survive. It is still at work today, without its magazine.[^1
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]]
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[connections/institutional-lineage/association-founding-dates|When Were the Camping Associations Founded?]]
 - [[connections/institutional-lineage/cca-statistics|Counting the Camps of Canada]]
 - [[connections/institutional-lineage/movement-archive-turn|When the Camps Looked Back]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[traditions/acid-rain|The Stranger with the Chainsaw: Acid Rain and Kanawana]]
-- [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
 
 ## Sources
 

@@ -1,7 +1,7 @@
 # French Joins the Canadian Camping Association
 
 *Status: draft | Sources: 15*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -54,6 +54,7 @@ The Montreal YMCA had been working in both languages since 1975, and other YMCAs
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]]
 - [[traditions/french-language-camping|French at Kanawana]]
 - [[connections/institutional-lineage/montreal-french-day-camps|The French Day Camps of Montreal]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]

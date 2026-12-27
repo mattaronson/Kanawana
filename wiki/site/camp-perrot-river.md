@@ -63,6 +63,7 @@ The resident camp closed after the summer of 1959, but children still came to th
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1950s|1950s]]
 - [[site/camp-perrot|Camp Perrot]]
 - [[site/camp-perrot-summers|Summers at Camp Perrot]]
 - [[people/camp-perrot-staff|The Staff of Camp Perrot]]

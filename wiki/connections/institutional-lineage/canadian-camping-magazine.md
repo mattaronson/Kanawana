@@ -1,7 +1,7 @@
 # *Canadian Camping* Magazine
 
 *Status: draft | Sources: 18*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -23,7 +23,7 @@ It was proud of paying its own way. "CANADIAN CAMPING is a 100% Canadian magazin
 
 ## Three narrow escapes
 
-Pride did not cover the printer's bill. The magazine was "financially sliding downhill," and in February 1974 the association's board suspended it. It came back that November with a plan. Every January there would be a directory of the member camps in all the provinces, to bring in new readers and advertisers.[^9] The two directories that followed, in 1975 and 1976, are a snapshot of Canadian camping, and Kanawana is in them, with its numbers, its fees and its activities. [[history/between-centennials|Between Centennials]] uses them.
+Pride did not cover the printer's bill. The magazine was "financially sliding downhill," and in February 1974 the association's board suspended it. It came back that November with a plan. Every January there would be a directory of the member camps in all the provinces, to bring in new readers and advertisers.[^9] The two directories that followed, in 1975 and 1976, are a snapshot of Canadian camping, and Kanawana is in them, with its numbers, its fees and its activities. [[history/kanawana-in-the-1970s|Kanawana in the 1970s]] uses them.
 
 In November 1975 the postal workers were on strike. The editor, Helen Stewart, had no advertisements and not enough to print, so she sent out four pages instead.[^10]
 
@@ -48,6 +48,7 @@ The association's own set, 164 issues in all, went to Trent University in Peterb
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]]
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[connections/institutional-lineage/cca-national-office|"Will We Survive?" The National Camping Office]]
 - [[connections/institutional-lineage/mary-edgar|Mary S. Edgar]]

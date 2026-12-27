@@ -1,7 +1,7 @@
 # The Legend of Chopsy
 
 *Status: draft | Sources: 16*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -88,6 +88,7 @@ Chopsy's is still on the camp map of 2025.[^16] On the plaque of 2006 the sun is
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[traditions/myths-and-legends|Kanawana Myths and Legends]]
 - [[connections/institutional-lineage/camp-storytelling|How Camps Make Their Legends]]
 - [[site/places-and-locations|Places and Names at Kanawana]]

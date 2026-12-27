@@ -36,6 +36,7 @@ The Order of Owens is still given to a canoe tripper every summer that there is 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1970s|1970s]]
 - [[traditions/order-of-owens|The Order of Owens]]
 - [[people/kanawana-committee|The Kanawana Committee]]
 - [[site/camp-perrot|Camp Perrot]]

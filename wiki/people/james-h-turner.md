@@ -67,6 +67,7 @@ The summer of 1971 was Turner's last as director. More than twenty years later t
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1970s|1970s]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[people/roy-locke|Roy D. Locke]]

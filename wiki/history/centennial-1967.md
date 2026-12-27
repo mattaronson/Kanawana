@@ -70,12 +70,12 @@ The next summer brought a bigger change than any canoe trip. In 1968 [[history/c
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1960s|1960s]]
 - [[connections/institutional-lineage/voyageur-canoe-pageant|Across Canada by Canoe: The Voyageur Pageant of 1967]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[people/notable-alumni/rob-braide|Rob Braide]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
-- [[history/between-centennials|Between Centennials: Kanawana from 1968 to 1979]]
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[history/timeline-overview|Kanawana Year by Year]]
 

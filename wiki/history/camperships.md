@@ -42,7 +42,7 @@ In 2025, 58 families had help with their fees.[^23] Kanawana's share is part of 
 
 Some of the money is raised a little at a time. Kanawana was running its own local campaign by 2002-03, alongside those of the YMCA's centres.[^26] In 2005-06 people in Pointe-Saint-Charles gave enough to their own YMCA to send young people from the neighbourhood to Kanawana for a week.[^27] In 2010 volunteers from the YMCA's ten centres, its residence, its language school and Kanawana raised close to $340,000 in the Strong Kids Campaign. Nearly $50,000 of it came through an online appeal that a hundred or so "volunteer storytellers" helped to spread on Facebook.[^28]
 
-Some is raised on foot. The Bill Lewis Spring Race of 1993 [[history/kanawana-in-the-1980s|sent children to Kanawana and to Quito]], in Ecuador, where the Montreal YMCA had a partner.[^29] In June 2021, with the overnight camp closed by the pandemic, the YMCA asked people to set themselves a challenge for a month. More than 600 did, and they raised $63,000 for its camps. [[people/sean-day|Sean Day]], the Regional Director of Camps, promised to walk 10,000 steps every day and to go "forest bathing."[^30]
+Some is raised on foot. The Bill Lewis Spring Race of 1993 [[history/kanawana-in-the-1990s|sent children to Kanawana and to Quito]], in Ecuador, where the Montreal YMCA had a partner.[^29] In June 2021, with the overnight camp closed by the pandemic, the YMCA asked people to set themselves a challenge for a month. More than 600 did, and they raised $63,000 for its camps. [[people/sean-day|Sean Day]], the Regional Director of Camps, promised to walk 10,000 steps every day and to go "forest bathing."[^30]
 
 Some comes from businesses and foundations. Fednav Limited and the Claude Beaulieu Foundation both gave to help campers in 2013 and again in 2014. The Highwater Foundation and Aaron David Paltiel gave in 2013.[^31]
 
@@ -75,10 +75,9 @@ The Foundation also gives a prize, the Gabrielle and Maurice Massé Award, to pe
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[history/who-came-to-camp|Who Came to Camp]]
-- [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
 - [[history/green-camp|Quebec's First Green Camp]]
-- [[history/modern-era|The Modern Era (1995-Present)]]
 - [[people/maureen-mcbride|Maureen McBride]]
 - [[people/ross-seaman-fund|The A. Ross Seaman Fund and Cup]]
 - [[people/local-advisory-committee|The Local Advisory Committee]]

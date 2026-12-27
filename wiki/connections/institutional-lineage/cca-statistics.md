@@ -1,7 +1,7 @@
 # Counting the Camps of Canada
 
 *Status: draft | Sources: 10*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -52,6 +52,7 @@ As for how many campers Kanawana itself has had, summer by summer, [[meta/attend
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]]
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[connections/institutional-lineage/cca-national-office|"Will We Survive?" The National Camping Office]]
 - [[connections/institutional-lineage/quebec-camp-accreditation|Inspecting a Quebec Camp]]

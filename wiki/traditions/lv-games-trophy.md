@@ -1,7 +1,7 @@
 # The L&V Trophy
 
 *Status: draft | Sources: 10*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -73,6 +73,7 @@ Over the trophy hangs a plaque that reads "Kanawana Stampede 1976 Champions." Wh
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[traditions/lv-games|The L&V Games]]
 - [[traditions/plaque-culture|What the Plaques Say]]
 - [[traditions/order-of-owens|The Order of Owens]]

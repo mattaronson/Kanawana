@@ -72,13 +72,13 @@ So by the time anyone proposed bringing girls to Kanawana, its parent associatio
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1960s|1960s]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[site/camp-perrot|Camp Perrot]]
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]
 - [[connections/related-camps/camp-lighthall|Camp Lighthall]]
 - [[documents/green-triangle|The Green Triangle]]
-- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
 - [[traditions/summer-of-1923|Kickers and Knockers: The Summer of 1923]]
 - [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
 

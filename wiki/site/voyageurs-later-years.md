@@ -142,13 +142,13 @@ What the directors had feared did not quite come to pass. The base camp was gone
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 - [[site/voyageurs-1959|The First Voyageurs (1959)]]
 - [[site/voyageurs-lac-landron|The Voyageurs at Lac Landron (1960-1969)]]
 - [[traditions/what-the-voyageurs-carried|What the Voyageurs Carried]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
-- [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
 - [[people/derek-walsh|Derek Walsh]]
 
 ## Sources

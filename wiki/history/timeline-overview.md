@@ -11,6 +11,8 @@ This is the short version of the story. Each entry leads to an article that tell
 
 ## Islands in a lake, 1873 to 1909
 
+The whole story is in [[history/kanawana-in-the-1890s|the 1890s]] and [[history/kanawana-in-the-1900s|the 1900s]].
+
 | Year | What happened |
 |---|---|
 | 1873 | The YMCA begins its work with boys in Montreal.[^1] |
@@ -24,15 +26,19 @@ This is the short version of the story. Each entry leads to an article that tell
 
 ## A lake of its own, 1910 to 1919
 
+The whole story is in [[history/kanawana-in-the-1910s|the 1910s]].
+
 | Year | What happened |
 |---|---|
-| 1910 | Camp opens on a new lake at Saint-Sauveur, with room for 70 and [[people/w-j-holliday\|W. J. Holliday]] in charge. The lake is renamed Kanawana. See [[history/first-years-at-lake-kanawana\|The First Years at Lake Kanawana]].[^6] |
+| 1910 | Camp opens on a new lake at Saint-Sauveur, with room for 70 and [[people/w-j-holliday\|W. J. Holliday]] in charge. The lake is renamed Kanawana.[^6] |
 | 1910 | On 13 July Kanawana gets its own summer [[site/kanawana-post-office\|post office]], which stays open until about 1956.[^7] |
 | 1912 | [[people/j-w-mcconnell\|J. W. McConnell]] gives the camp the land around the next lake, which is named [[site/lake-wilson\|Lake Wilson]] for his son.[^8] |
 | 1913 | The campers hold a banquet in November. The menu calls it a gathering of "Kamp Kanawana Kampers."[^9] |
 | 1918 | Frank Lawes of London films the camp for a reel about YMCA work around the world.[^10] |
 
 ## Council fires and torches, 1920 to 1938
+
+The whole story is in [[history/kanawana-in-the-1920s|the 1920s]] and [[history/kanawana-in-the-1930s|the 1930s]].
 
 | Year | What happened |
 |---|---|
@@ -43,9 +49,11 @@ This is the short version of the story. Each entry leads to an article that tell
 | 1928 | The ring is rebuilt with seats for 325.[^16] |
 | 1930 | Kanawana turns 21 on its own lake and keeps a "Coming of Age" birthday in July. See [[history/kanawana-birthdays\|Kanawana's Two Birthdays]].[^17] |
 | 1932 | The camp paper, [[documents/green-triangle\|*The Green Triangle*]], brings out its first issue on 23 July.[^18] Ten days later the boys carry torches they have carved themselves to the [[traditions/fires-of-friendship\|Fires of Friendship]].[^19] |
-| 1935 | The season opens with eleven days of rain, "a new record for the Kanawana district." See [[history/interwar-era\|Kanawana Between the Wars]].[^20] |
+| 1935 | The season opens with eleven days of rain, "a new record for the Kanawana district."[^20] |
 
 ## War and after, 1939 to 1958
+
+The whole story is in [[history/kanawana-in-the-1930s|the 1930s]], [[history/kanawana-in-the-1940s|the 1940s]] and [[history/kanawana-in-the-1950s|the 1950s]].
 
 | Year | What happened |
 |---|---|
@@ -54,13 +62,15 @@ This is the short version of the story. Each entry leads to an article that tell
 | 1941 | Under [[people/howie-langille\|Howie Langille]], thirty or more boys evacuated from Britain and Europe come to camp. See [[history/wartime-kanawana\|Kanawana in Wartime]].[^24] |
 | 1943 | The YMCA counts 50 years of organized camping. It says that "probably no other single activity has produced more satisfying results."[^25] |
 | 1947 | [[people/roy-locke\|Roy Locke]] becomes Camp Chief.[^26] Lumbermen and Voyageurs meet in the first [[traditions/lv-games\|L&V Games]].[^27] |
-| 1955 | [[people/murray-shantz\|Murray Shantz]] takes over as director. See [[history/postwar-gap\|The Postwar Years]].[^28] |
+| 1955 | [[people/murray-shantz\|Murray Shantz]] takes over as director.[^28] |
 | 1956 | The camp's staff work to the YMCA's new [[traditions/values-for-living\|Values for Living]]. There are six of them, and later nine.[^29] |
 
 ![The gate at Kanawana](../../assets/images/historical/concordia-1940-1960-frontgate.jpg)
 *The front gate, some time between 1940 and 1960. Copyright All rights reserved by Kanawana.*
 
 ## Everything changes, 1959 to 1979
+
+The whole story is in [[history/kanawana-in-the-1950s|the 1950s]], [[history/kanawana-in-the-1960s|the 1960s]] and [[history/kanawana-in-the-1970s|the 1970s]].
 
 | Year | What happened |
 |---|---|
@@ -74,23 +84,27 @@ This is the short version of the story. Each entry leads to an article that tell
 | 1973 | [[people/leo-robitaille\|Leo Robitaille]] is director.[^40] |
 | 1974 | [[people/derek-walsh\|Derek Walsh]] becomes director, with a young [[people/notable-alumni/stuart-mclean\|Stuart McLean]] as his assistant for two summers.[^41] |
 | 1976 | Doug Peets is the first camper to win the [[traditions/order-of-owens\|Order of Owens]], for the best tripper of the summer.[^42] |
-| 1979 | [[people/dave-twynam\|Dave Twynam]] follows Walsh.[^43] The [[traditions/knights-of-kanawana\|Knights of Kanawana]] are founded about now. See [[history/between-centennials\|Between Centennials]].[^44] |
+| 1979 | [[people/dave-twynam\|Dave Twynam]] follows Walsh.[^43] The [[traditions/knights-of-kanawana\|Knights of Kanawana]] are founded about now.[^44] |
 
 ![Kanawana's First All Female Canoe Trip, 1972](../../assets/images/plaques/kanawanas-first-all-female-trip-1972.jpg)
 *The plaque for the canoe trip of 1972, with a petal for each paddler. Copyright All rights reserved by Kanawana.*
 
 ## Towards a hundred, 1980 to 1994
 
+The whole story is in [[history/kanawana-in-the-1980s|the 1980s]] and [[history/kanawana-in-the-1990s|the 1990s]].
+
 | Year | What happened |
 |---|---|
 | 1982 | Peter Goddard becomes director.[^45] |
 | 1983 | Goddard and his staff mail out 6,500 posters for a revived [[connections/institutional-lineage/national-camping-day\|National Camping Day]], on 14 April.[^46] |
 | 1986 | [[people/bruce-netherwood\|Jay Netherwood]] follows Goddard.[^47] |
-| 1988 | Netherwood warns Quebec's camps about [[traditions/acid-rain\|acid rain]], in French and in English. See [[history/kanawana-in-the-1980s\|Kanawana in the 1980s]].[^48] |
+| 1988 | Netherwood warns Quebec's camps about [[traditions/acid-rain\|acid rain]], in French and in English.[^48] |
 | 1989 | [[people/bruce-netherwood\|Bruce Netherwood]] takes over from his brother.[^49] |
 | 1994 | Kanawana is a hundred. The camp is fuller than full, and more than 200 former campers and staff come back for Labour Day weekend. See [[history/centennial-1994\|Kanawana Turns a Hundred]].[^50] |
 
 ## The green camp years, 1995 to today
+
+The whole story is in [[history/kanawana-in-the-1990s|the 1990s]], [[history/kanawana-in-the-2000s|the 2000s]], [[history/kanawana-in-the-2010s|the 2010s]] and [[history/kanawana-in-the-2020s|the 2020s]].
 
 | Year | What happened |
 |---|---|
@@ -104,13 +118,14 @@ This is the short version of the story. Each entry leads to an article that tell
 | 2022 | The gates open again, and 655 campers come. The Mountaineers begin, a tent for campers of any gender.[^58] |
 | 2023 | [[people/marie-pierre-lacasse\|Marie-Pierre Lacasse]] becomes Executive Director.[^59] |
 | 2024 | Kanawana is 130. There are 782 campers, and a day camp for the first time.[^60] |
-| 2025 | [[people/justin-caldwell\|Justin Caldwell]] is camp director.[^61] The YMCA counts 862 young people at Kanawana. See [[history/modern-era\|The Modern Era]].[^62] |
+| 2025 | [[people/justin-caldwell\|Justin Caldwell]] is camp director.[^61] The YMCA counts 862 young people at Kanawana.[^62] |
 | 2026 | Marie-Pierre Lacasse leaves in September. Justin Caldwell becomes the only director, the first since 1994.[^63] |
 
 What a summer there is like now is in [[history/kanawana-today|Kanawana Today]].
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1890s|1890s]], [[history/kanawana-in-the-1900s|1900s]], [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[meta/attendance-series|How Many Came to Camp]]
 - [[history/kanawana-birthdays|Kanawana's Two Birthdays]]

@@ -60,6 +60,7 @@ The YMCA went on looking. During the war it tried an island in the Rivière des 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1940s|1940s]]
 - [[site/camp-thunderbird|Camp Thunderbird]]
 - [[site/camp-perrot|Camp Perrot]]
 - [[site/camp-becsies|Camp Becsies]]

@@ -105,6 +105,7 @@ More than half a century after the West Island families, it is still partly abou
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[history/green-camp|Quebec's First Green Camp]]
 - [[site/kanawana-land|How Kanawana Got Its Land]]
 - [[site/kanawana-buildings|The Buildings of Kanawana]]

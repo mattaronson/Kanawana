@@ -103,6 +103,7 @@ There has been an award named for [[traditions/motto-and-spelling|the motto]] as
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1960s|1960s]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[traditions/knights-of-kanawana|The Order of the Knights of Kanawana]]
 - [[traditions/order-of-owens|The Order of Owens]]

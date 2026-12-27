@@ -1,7 +1,7 @@
 # Robb Evis
 
 *Status: draft | Sources: 8*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -24,6 +24,7 @@ Sue O'Rorke Evis "began her canoe tripping life as a camper at Taylor Statten Ca
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1990s|1990s]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/jared-macsween|Jared MacSween]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]

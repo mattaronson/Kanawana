@@ -34,7 +34,7 @@ They came, 622 of them.[^8] For the first time there were women on the waterfron
 
 The counsellors in training had the most new to do. There were twelve young men and four young women, the first group to be mixed, and nobody asked them to wait on tables. They went to [[site/lake-wilson|Lake Wilson]] and built a small camp from nothing, with an Adirondack shelter to sleep in, a shelter to eat in, and a fireplace. They "did a tremendous job," Anderson wrote.[^9] [[traditions/cit-lit-program|Counsellors in Training]] has more about them.
 
-It was also the summer in which a camper drowned. The report calls it "tragic" and says that it made the camp look again at its standards. [[history/postwar-gap|The Postwar Years]] tells what is known.
+It was also the summer in which a camper drowned. The report calls it "tragic" and says that it made the camp look again at its standards. [[history/kanawana-in-the-1960s|Kanawana in the 1960s]] tells what is known.
 
 ## A report the size of a book
 
@@ -55,13 +55,13 @@ In 1993 the alumni newsletter was trying to find its old directors. It asked rea
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1960s|1960s]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/james-h-turner|James H. Turner]]
 - [[people/ross-bannerman|Ross Bannerman]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
-- [[history/postwar-gap|The Postwar Years (1947-1969)]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 - [[traditions/french-language-camping|French at Kanawana]]
 - [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 - [[traditions/horses-and-farm-animals|Horses and Farm Animals at Kanawana]]

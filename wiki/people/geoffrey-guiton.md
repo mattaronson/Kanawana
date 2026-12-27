@@ -44,12 +44,11 @@ No source says outright that the priest and the YMCA's Guiton were the same man.
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]]
 - [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]
-- [[people/staff-1920s|On Staff in the 1920s]]
 - [[people/w-j-holliday|W. J. Holliday]]
 - [[site/named-places-and-camp-vocabulary|Kanawana Words]]
 - [[documents/green-triangle|The Green Triangle]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1924)]]
 
 ## Sources
 

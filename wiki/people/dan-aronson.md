@@ -25,6 +25,7 @@ The staff plaque of 2002 is a wavy piece of wood crowded with names in four colu
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]]
 - [[connections/institutional-lineage/lower-canada-college|Lower Canada College and Kanawana]]
 - [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 - [[traditions/plaque-culture|What the Plaques Say]]

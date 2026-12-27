@@ -1,7 +1,7 @@
 # How Canoe Trips Got Safer (1975-1982)
 
 *Status: draft | Sources: 12*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -71,6 +71,7 @@ Today the parents' guide explains what would happen if a child had to be brought
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1970s|1970s]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[site/voyageurs-later-years|The Later Voyageurs (1970-1988)]]
 - [[traditions/environmental-history|Nature and the Environment at Kanawana]]

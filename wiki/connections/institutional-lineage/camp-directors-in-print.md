@@ -1,7 +1,7 @@
 # What Camp Directors Told One Another
 
 *Status: draft | Sources: 9*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -47,6 +47,7 @@ The magazine stopped in 1988, for want of money. [[connections/institutional-lin
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1950s|1950s]]
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[people/roy-locke|Roy D. Locke]]
 - [[people/derek-walsh|Derek Walsh]]

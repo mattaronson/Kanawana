@@ -1,7 +1,7 @@
 # How the Camps Learned to Leave No Trace
 
 *Status: draft | Sources: 10*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -61,6 +61,7 @@ Canadian camps were relearning a good deal about canoe trips in those years, lif
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1970s|1970s]]
 - [[traditions/environmental-history|Nature and the Environment at Kanawana]]
 - [[history/green-camp|Quebec's First Green Camp]]
 - [[traditions/acid-rain|The Stranger with the Chainsaw: Acid Rain and Kanawana]]

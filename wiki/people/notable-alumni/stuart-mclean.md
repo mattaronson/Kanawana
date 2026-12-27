@@ -1,7 +1,7 @@
 # Stuart McLean
 
 *Status: draft | Sources: 22*
-*Last Updated: 2026-12-26*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -67,6 +67,7 @@ His family asked that, instead of flowers, people give to a fund for children wh
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]]
 - [[connections/institutional-lineage/lower-canada-college|Lower Canada College and Kanawana]]
 - [[traditions/pip-alumni-award|The Pip Award]]
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]

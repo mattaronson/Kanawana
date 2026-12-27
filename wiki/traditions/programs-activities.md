@@ -11,7 +11,7 @@ This article follows what campers did, and what the camp thought it was for. [[t
 
 ## A badge for everything
 
-Little is recorded of how the first campers spent their time on the islands of Lake Saint-Joseph. [[history/founding-1894|The Founding of Camp Kanawana]] has what there is. The picture becomes clearer after the move to Lake Kanawana in 1910. In the summer of 1918 the boys were taught first aid, basket-making, camp sanitation, wrestling, tumbling and nature study.[^1]
+Little is recorded of how the first campers spent their time on the islands of Lake Saint-Joseph. [[history/founding-1894|The Founding of Camp Kanawana]] and the pages on [[history/kanawana-in-the-1890s|the 1890s]] and [[history/kanawana-in-the-1900s|the 1900s]] have what there is. The picture becomes clearer after the move to Lake Kanawana in 1910. In the summer of 1918 the boys were taught first aid, basket-making, camp sanitation, wrestling, tumbling and nature study.[^1]
 
 Then came the badges. By 1922 the camp gave awards in 32 subjects, and a year later in 42.[^2] In the summer of 1921 the boys won 812 of them. The YMCA's report gives figures for ten subjects. Hikes came first, with 105, and "camp improvement" second, with 65. Boys were earning badges for looking after the place they were staying in.[^3] The awards for rowing, canoeing and life saving came on yellow ribbons, and [[traditions/swimming-at-kanawana|Swimming at Kanawana]] follows those down to the lake.
 
@@ -121,6 +121,7 @@ And some of the best things are on no list. "Creatives" are activities that coun
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1900s|1900s]], [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[traditions/a-day-at-camp|A Day at Camp]]
 - [[traditions/swimming-at-kanawana|Swimming at Kanawana]]
 - [[traditions/programs-1970s|Jazz Ballet and Viking Funerals: Programs in the 1970s]]

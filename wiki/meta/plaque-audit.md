@@ -1,7 +1,7 @@
 # Reading the Plaques
 
 *Status: draft | Sources: 11*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -66,6 +66,7 @@ Somebody who was on that trip may well remember what it says.
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[traditions/plaques|The Plaques]]
 - [[traditions/plaque-culture|What the Plaques Say]]
 - [[people/multi-year-index|The Names That Come Back]]

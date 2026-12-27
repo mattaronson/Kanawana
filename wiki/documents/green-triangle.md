@@ -138,6 +138,7 @@ And it is still in the marching cheer. "What's the matter with the Green Triangl
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]]
 - [[traditions/cheers-and-yells|Cheers and Yells]]
 - [[traditions/music-between-the-wars|Music at Camp Between the Wars]]
 - [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]
@@ -145,7 +146,6 @@ And it is still in the marching cheer. "What's the matter with the Green Triangl
 - [[traditions/myths-and-legends|Kanawana Myths and Legends]]
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
 - [[documents/selling-kanawana|How Kanawana Found Its Campers]]
-- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
 - [[people/page-family|The Pagé Family of Saint-Sauveur]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[traditions/summer-of-1923|Kickers and Knockers: The Summer of 1923]]

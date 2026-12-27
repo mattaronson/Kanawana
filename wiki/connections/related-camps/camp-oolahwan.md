@@ -79,6 +79,7 @@ Something of Oolahwan is still there. The original building of 1917 has become a
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1990s|1990s]]
 - [[connections/institutional-lineage/mary-edgar|Mary S. Edgar]]
 - [[connections/related-camps/camp-ouareau|Camp Ouareau]]
 - [[connections/related-camps/camp-lighthall|Camp Lighthall]]

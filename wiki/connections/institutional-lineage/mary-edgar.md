@@ -72,6 +72,7 @@ Barbara and John Gilchrist sold Glen Bernard to Jocelyn Palm, who also became pr
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]]
 - [[connections/institutional-lineage/camp-storytelling|How Camps Make Their Legends]]
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]
 - [[connections/related-camps/camp-ouareau|Camp Ouareau]]

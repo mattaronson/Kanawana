@@ -54,6 +54,7 @@ Edgar Smee died in Ottawa on 7 February 2002, aged 89.[^16] His friends met to r
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]]
 - [[people/rh-hanagan|R. H. Hanagan]]
 - [[people/section-directors|The Section Directors]]
 - [[people/directors-index|Who Ran Kanawana]]

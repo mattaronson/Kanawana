@@ -78,6 +78,7 @@ An old paddle from the Pathfinder section has the names of the staff, worn almos
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1900s|1900s]], [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[site/places-and-locations|Places and Names at Kanawana]]
 - [[traditions/section-names|Section Names at Kanawana]]
 - [[traditions/plaque-culture|What the Plaques Say]]

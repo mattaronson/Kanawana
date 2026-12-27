@@ -1,7 +1,7 @@
 # Tony Shorgan
 
 *Status: draft | Sources: 16*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -51,6 +51,7 @@ He was still at it in 1987. Organized camping in Quebec was about to turn fifty,
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1950s|1950s]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
 - [[connections/institutional-lineage/french-language-camping-national|French Joins the Canadian Camping Association]]
 - [[connections/institutional-lineage/quebec-camp-accreditation|Inspecting a Quebec Camp]]

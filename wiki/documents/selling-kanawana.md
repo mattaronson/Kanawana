@@ -88,6 +88,7 @@ One line from those student papers lasted. The *McGill Daily* advertisement of 2
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]]
 - [[documents/kanawana-in-media|Kanawana in Film, Print and Art]]
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
 - [[documents/green-triangle|The Green Triangle]]

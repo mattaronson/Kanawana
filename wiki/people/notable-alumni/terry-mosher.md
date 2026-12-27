@@ -1,7 +1,7 @@
 # Terry Mosher (Aislin)
 
 *Status: draft | Sources: 12*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -48,9 +48,9 @@ So on Saturday, 8 August 2015, he went back to Saint-Sauveur.[^12] He was 72. Th
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-2010s|2010s]]
 - [[traditions/pip-alumni-award|The Pip Award]]
 - [[people/notable-alumni/stuart-mclean|Stuart McLean]]
-- [[history/postwar-gap|The Postwar Years (1947-1969)]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
 - [[people/directors-index|Who Ran Kanawana]]
 

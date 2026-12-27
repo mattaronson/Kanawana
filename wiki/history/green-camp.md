@@ -72,9 +72,9 @@ The summer campers changed as well. In 2004 about four in every hundred had help
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[traditions/environmental-history|Nature and the Environment at Kanawana]]
 - [[site/kanawana-buildings|The Buildings of Kanawana]]
-- [[history/modern-era|The Modern Era (1995-Present)]]
 - [[history/camperships|Camperships: Helping Families Pay for Camp]]
 - [[traditions/groups-at-kanawana|Visiting Groups at Kanawana]]
 - [[traditions/winter-programming|Winter at Kanawana]]

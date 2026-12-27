@@ -42,7 +42,7 @@ By 2026 there were two committees. The Local Advisory Committee meets four times
 
 ## Related Articles
 
-- [[history/modern-era|The Modern Era (1995-Present)]]
+- By decade: [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[history/kanawana-today|Kanawana Today]]
 - [[people/morgan-carter|Morgan Carter]]
 - [[people/directors-index|Who Ran Kanawana]]

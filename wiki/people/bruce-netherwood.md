@@ -53,8 +53,8 @@ At the South Shore YMCA he looked after Camp Burgess and Hayward and the day cam
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2010s|2010s]]
 - [[people/directors-index|Who Ran Kanawana]]
-- [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
 - [[history/centennial-1994|Kanawana Turns a Hundred: The 1994 Centennial]]
 - [[people/kanawana-committee|The Kanawana Committee]]
 - [[people/joanna-hoad|Joanna Hoad]]

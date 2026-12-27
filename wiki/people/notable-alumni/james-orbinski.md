@@ -39,6 +39,7 @@ In the summer of 2024 he became the fifteenth person to receive [[traditions/pip
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[traditions/pip-alumni-award|The Pip Award]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[traditions/motto-and-spelling|Non Nobis Solum and the K in Kamp]]

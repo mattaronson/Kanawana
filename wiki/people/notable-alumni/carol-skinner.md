@@ -1,7 +1,7 @@
 # Carol Skinner
 
 *Status: draft | Sources: 7*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -40,6 +40,7 @@ Carol Skinner died on the last weekend of January 2021.[^7] "Carol," the ALS Soc
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2010s|2010s]]
 - [[traditions/pip-alumni-award|The Pip Award]]
 - [[traditions/motto-and-spelling|Non Nobis Solum and the K in Kamp]]
 - [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and Other Camps]]

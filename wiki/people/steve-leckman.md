@@ -1,7 +1,7 @@
 # Steve Leckman
 
 *Status: draft | Sources: 5*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -23,7 +23,7 @@ Kanawana has had a Coyote Camp of its own. It ran from 21 to 25 August 2017, and
 
 ## Related Articles
 
-- [[history/modern-era|The Modern Era (1995-Present)]]
+- By decade: [[history/kanawana-in-the-2010s|2010s]]
 - [[traditions/environmental-history|Nature and the Environment at Kanawana]]
 - [[traditions/camp-songs-cheers|Camp Songs]]
 - [[people/directors-index|Who Ran Kanawana]]

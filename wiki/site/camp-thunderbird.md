@@ -48,6 +48,7 @@ It was not a new idea. The YMCA had said much the same in the 1920s, when it ren
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1940s|1940s]]
 - [[site/camp-perrot|Camp Perrot]]
 - [[site/camp-dorval|Camp Dorval]]
 - [[site/camp-becsies|Camp Becsies]]

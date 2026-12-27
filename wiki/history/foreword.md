@@ -3,7 +3,7 @@
 *As told by Matt Aronson*
 
 *Status: draft | Sources: 33*
-*Last Updated: 2026-12-26*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -19,9 +19,9 @@ Another signpost was the physical history that Kanawanians documented and left f
 
 > North of Montreal, up near the town of Saint-Sauveur-des-Monts, there is a lake, and on that lake there is a camp, a fine camp, a Kanawanian camp. And in that camp, there is a dining hall, a fine hall, a Kanawanian hall. And on the walls of the hall, there are plaques... fine plaques, Kanawanian plaques. And on those plaques, there are names. Fine names, Kanawanian names. And in the names, there is our story. A fine story. A Kanawanian story...
 
-Officially, the building is called Salle Julien Tassé, after the caretaker who looked after the place for more than three decades and outlasted at least eight directors.[^3] But everyone has always just called it the Dining Hall, even after it was dubbed in Julien's honour. And here, you'll find dozens of colourful chapters of Kanawana's history, recorded on at least 151 plaques from as far back as the 1950s, listing more than 1,400 people who worked and played here over the decades.[^4]
+Officially, the building is called Salle Julien Tassé, after the caretaker who looked after the place for more than three decades and outlasted at least eight directors.[^3] But everyone has always just called it the Dining Hall, even after it was dubbed in Julien's honour. And here, you'll find dozens of colourful chapters of Kanawana's history, recorded on at least 151 plaques from as far back as the [[history/kanawana-in-the-1950s|1950s]], listing more than 1,400 people who worked and played here over the decades.[^4]
 
-If you grew up in Montreal there's a fair chance you know somebody on that wall. You may have married one. It's possible you are one, in which case you may want to jump over to the [[traditions/plaques|Plaques page]] and find yours. I'm up there too, with the C.I.T.s of '93.[^5]
+If you grew up in Montreal there's a fair chance you know somebody on that wall. You may have married one. It's possible you are one, in which case you may want to jump over to the [[traditions/plaques|Plaques page]] and find yours. I'm up there too, with the [[history/kanawana-in-the-1990s|C.I.T.s of '93]].[^5]
 
 ![The dining hall, 1920s](../../assets/images/historical/dining-hall-c1920s.jpg)
 *The dining hall in the 1920s, before it had walls to hang anything on. Copyright All rights reserved by Kanawana.*
@@ -37,7 +37,7 @@ That's ten K's, of which two are legitimate.
 ![1913 reunion menu](../../assets/images/art/reunion-banquet-menu-1913.jpg)
 *The reunion menu of 26 November 1913. The pork was "très tough." Copyright All rights reserved by Kanawana.*
 
-The spelling was officially corrected in the spring of 2005.[^8] People who went there before that have been told.
+The spelling was officially corrected in the spring of [[history/kanawana-in-the-2000s|2005]].[^8] People who went there before that have been told.
 
 There's a saying about Kanawana. "If you have never been, you can not understand it and if you have been, you can not explain it."[^9] Which is an awkward thing to find out at the front of a book that means to explain it.
 
@@ -45,33 +45,33 @@ The explaining starts with ten people in a little room.
 
 The Montreal YMCA was founded in 1851, and it was the first one in North America.[^10] It very nearly didn't last. On a November day in 1862, ten members met in a little room in the Mechanics' Institute to decide whether to shut the whole thing down.[^11] Ten. You could seat them at one table in the dining hall. They decided to keep going. As far as anyone knows, nobody mentioned canoes.
 
-Thirty-two years after that, in the summer of 1894, [[people/billy-ball|Billy Ball]] of the Y led a party of 23 to a different lake, near Sainte-Agathe, and the Y reported that it had been "in every way a decided success."[^12] Which is what you say about a first camp if you're hoping for a second.
+Thirty-two years after that, in the [[history/kanawana-in-the-1890s|summer of 1894]], [[people/billy-ball|Billy Ball]] of the Y led a party of 23 to a different lake, near Sainte-Agathe, and the Y reported that it had been "in every way a decided success."[^12] Which is what you say about a first camp if you're hoping for a second.
 
-By 1900 they had it down to a science. Forty-five boys. Six leaders. It rained on eleven days out of sixteen, "and consequently it was very hard to keep the boys amused and in control." The cook, the committee wrote, "was disgustingly dirty in his work." But they were fair people. They asked for a rain barrel beside the kitchen, "in order that the cook may have no excuse for not washing the dishes properly."[^13]
+By [[history/kanawana-in-the-1900s|1900]] they had it down to a science. Forty-five boys. Six leaders. It rained on eleven days out of sixteen, "and consequently it was very hard to keep the boys amused and in control." The cook, the committee wrote, "was disgustingly dirty in his work." But they were fair people. They asked for a rain barrel beside the kitchen, "in order that the cook may have no excuse for not washing the dishes properly."[^13]
 
 Eleven days of rain, and what they asked for was a barrel.
 
-In 1910 they moved to the lake they're on now, and they've been there ever since, getting older at an unusual rate. Kanawana marked its seventy-fifth anniversary in 1968, by letting in girls.[^14] "It is natural for boys and girls to grow up together," said [[people/a-ross-seaman|Ross Seaman]], the director of camping, and it had only taken seventy-four years. Then Kanawana had another seventy-fifth in 1983. It turned a hundred in 1993. That must have gone well, because it did it again in 1994.[^15]
+In [[history/kanawana-in-the-1910s|1910]] they moved to the lake they're on now, and they've been there ever since, getting older at an unusual rate. Kanawana marked its seventy-fifth anniversary in 1968, by letting in girls.[^14] "It is natural for boys and girls to grow up together," said [[people/a-ross-seaman|Ross Seaman]], the director of camping, and it had only taken seventy-four years. Then Kanawana had another seventy-fifth in 1983. It turned a hundred in 1993. That must have gone well, because it did it again in 1994.[^15]
 
-You'll hear that it's the oldest camp in Canada. In 1982 the camp took out an advertisement saying it had been the first.[^16] Eleven years later it made a film that said second oldest, and you could see where things were heading. What can be said is that it's the oldest residential summer camp in Quebec, and among the oldest in Canada. And from 1894 to 2019, as far as anyone can find, it never missed a summer. That's 126 in a row, and none of the other old Canadian camps checked for this history can match it.[^17]
+You'll hear that it's the oldest camp in Canada. In [[history/kanawana-in-the-1980s|1982]] the camp took out an advertisement saying it had been the first.[^16] Eleven years later it made a film that said second oldest, and you could see where things were heading. What can be said is that it's the oldest residential summer camp in Quebec, and among the oldest in Canada. And from 1894 to 2019, as far as anyone can find, it never missed a summer. That's 126 in a row, and none of the other old Canadian camps checked for this history can match it.[^17]
 
 A place that old collects habits.
 
-There was a night in 1935 when the whole camp, "dressed in pyjamas or less," marched to the post office behind an accordion.[^18] There was Cuckoo Day, when the Chief and the doctor waited on tables, and served the toast done on one side only.[^19] And every summer since 1947, with one year off, the camp has split itself into Lumbermen and Voyageurs and gone at it for the honour of a very small shield on a trophy.[^20] After seventy-nine seasons they are three wins apart.
+There was a night in [[history/kanawana-in-the-1930s|1935]] when the whole camp, "dressed in pyjamas or less," marched to the post office behind an accordion.[^18] There was Cuckoo Day, when the Chief and the doctor waited on tables, and served the toast done on one side only.[^19] And every summer since [[history/kanawana-in-the-1940s|1947]], with one year off, the camp has split itself into Lumbermen and Voyageurs and gone at it for the honour of a very small shield on a trophy.[^20] After seventy-nine seasons they are three wins apart.
 
 Some of the habits weren't the camp's to have. For a long time it played at being Indigenous, with tribes and chiefs and a council fire, the way a great many camps did. It has been putting those things down. The director isn't called Chief any more.[^21]
 
-And what was it all for? In 1922 the motto was "Each for all and all for each."[^22] These days families go over a list of seven promises before the bus leaves, and the last one is to "contribute with my happiness, enthusiasm and humour."[^23] So you can be in breach for sulking.
+And what was it all for? In [[history/kanawana-in-the-1920s|1922]] the motto was "Each for all and all for each."[^22] These days families go over a list of seven promises before the bus leaves, and the last one is to "contribute with my happiness, enthusiasm and humour."[^23] So you can be in breach for sulking.
 
 In 1963 the Y estimated that 40,000 boys had earned the right to call themselves Kanawanians.[^24] By 1984, with girls included, it put the number at more than 34,000.[^25] The other six thousand are presumably still up there, looking for a sock.
 
-In 1965 a camper wrote that in most tents there were "at least three languages."[^26] A lot of Montreal did some of its growing up on that lake. You arrive with a duffel bag that somebody else packed. It gets dark, darker than it ever gets in the city, and there's a loon, or somebody in the next bunk doing a loon. And a week later you're carrying one end of a canoe up a hill, with bugs in your ears, singing, and it hasn't crossed your mind to wonder who that is.
+In [[history/kanawana-in-the-1960s|1965]] a camper wrote that in most tents there were "at least three languages."[^26] A lot of Montreal did some of its growing up on that lake. You arrive with a duffel bag that somebody else packed. It gets dark, darker than it ever gets in the city, and there's a loon, or somebody in the next bunk doing a loon. And a week later you're carrying one end of a canoe up a hill, with bugs in your ears, singing, and it hasn't crossed your mind to wonder who that is.
 
 It happens to the staff too. In the summer of 1969 [[people/notable-alumni/stuart-mclean|Stuart McLean]] went up to visit a friend, and got hired on the spot. McLean stayed five summers. "There were no parents here," he said years afterwards, and "before long I started to trust myself."[^27]
 
 Then you have children. At a reunion in 1936 the camp paper put it this way: "Some of us now sleep in cabins where our dads slept in tents on the bare ground."[^28] That was ninety years ago, and those were the children.
 
-In 2020 nobody came. The next summer nobody came again.
+In [[history/kanawana-in-the-2020s|2020]] nobody came. The next summer nobody came again.
 
 The lake was there. The plaques were there, with all the names on them, and no one underneath to say pass the milk.
 
@@ -79,7 +79,7 @@ In 2022 the bus came back up the road.[^29]
 
 There's a green pennant with the camp's crest on it, and under the crest are three words of Latin. *Non Nobis Solum.* Not for ourselves alone.[^30] They come from Cicero, and no one is sure when the camp took them up. But you can go back and find people acting on them who may never have heard them. There's a committee, fretting about a rain barrel for other people's children. In 2009 one camper in four was there because somebody had helped to pay.[^31] And there were those ten in the little room, who could have gone home.
 
-[[people/notable-alumni/carol-skinner|Carol Skinner]] was a counsellor and a section director in the nineties. By 2016, when the camp gave her its alumni award, she had ALS, and was campaigning on behalf of everyone else who had it. "Never has Non Nobis Solum (Not For Ourselves Alone) meant so much to me," she said. "Kamp Kanawana staff and campers have never failed to stand by me."[^32]
+[[people/notable-alumni/carol-skinner|Carol Skinner]] was a counsellor and a section director in the nineties. By [[history/kanawana-in-the-2010s|2016]], when the camp gave her its alumni award, she had ALS, and was campaigning on behalf of everyone else who had it. "Never has Non Nobis Solum (Not For Ourselves Alone) meant so much to me," she said. "Kamp Kanawana staff and campers have never failed to stand by me."[^32]
 
 ![Felt pennant with the camp crest](../../assets/images/artifacts/ymca-pennant-crest.jpg)
 *The pennant, from about 2003. The motto runs under the shield. Copyright All rights reserved by Kanawana.*
@@ -90,8 +90,9 @@ The counsellors-in-training of 1984 painted this one. It has their names, and a 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1890s|1890s]], [[history/kanawana-in-the-1900s|1900s]], [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[history/before-1894|Before Kanawana: The Road to the First Camp (1873-1893)]]
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 - [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]
 - [[history/kanawana-today|Kanawana Today]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]

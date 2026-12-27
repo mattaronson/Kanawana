@@ -70,14 +70,14 @@ There is one way for both to be right. The YMCA bought its land from [[people/pa
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]]
 - [[people/rl-charlton|R. L. Charlton]]
 - [[site/kanawana-land|How Kanawana Got Its Land]]
 - [[site/kanawana-buildings|The Buildings of Kanawana]]
 - [[site/places-and-locations|Places and Names at Kanawana]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[people/page-family|The Pagé Family of Saint-Sauveur]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1924)]]
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 - [[traditions/section-names|Section Names at Kanawana]]
 - [[traditions/myths-and-legends|Kanawana Myths and Legends]]
 

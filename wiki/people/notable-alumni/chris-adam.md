@@ -36,9 +36,9 @@ In July 2017 Kanawana gave him [[traditions/pip-alumni-award|the Pip Award]], to
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-2010s|2010s]]
 - [[traditions/environmental-history|Nature and the Environment at Kanawana]]
 - [[traditions/pip-alumni-award|The Pip Award]]
-- [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
 - [[history/green-camp|Quebec's First Green Camp]]
 - [[people/kanawana-committee|The Kanawana Committee]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]

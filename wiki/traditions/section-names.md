@@ -90,6 +90,7 @@ The people who have led the sections are listed in [[people/directors-index|Who 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]

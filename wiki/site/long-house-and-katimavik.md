@@ -45,13 +45,13 @@ It has lasted a good deal longer than the Long House did. In 2026 anyone could r
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]]
 - [[site/kanawana-buildings|The Buildings of Kanawana]]
 - [[site/dining-hall|The Dining Hall]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[traditions/circus-and-cuckoo-day|Circus Day and Cuckoo Day]]
 - [[traditions/swimming-at-kanawana|Swimming at Kanawana]]
 - [[people/julien-tasse|Julien Tassé]]
-- [[history/between-centennials|Between the Centennials]]
 
 ## Sources
 

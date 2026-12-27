@@ -119,7 +119,7 @@ Some had started lower still, on the grass. Harold Beall was a tent leader at th
 
 ## The last changes before the war
 
-From the fall of 1926 a Metropolitan Boys' Work Committee, with George Hodge in the chair, watched over all the branches. Hodge sat on the YMCA's board for more than forty years.[^39] In 1928 or 1929 five of the Boys' Work Secretaries went to Toronto together to study programme work under Dr. [[people/hedley-dimock|Hedley Dimock]].[^40]
+From the fall of 1926 a Metropolitan Boys' Work Committee, with George Hodge in the chair, watched over all the branches. Hodge sat on the YMCA's board for more than forty years.[^39] In 1928 or 1929 five of the Boys' Work Secretaries went to Toronto together to study programme work under Dr. [[connections/institutional-lineage/hedley-s-dimock|Hedley Dimock]].[^40]
 
 Nelson McEwen, "one of the most experienced Boys' Work men in the Dominion," came to Central in 1926 and stayed longer than any of the others. He directed Kanawana in 1930 and 1931.[^41] When McEwen was called away to be National Boys' Work Secretary, John P. Kidd filled in. Kidd knew the camp well, having been on its staff in the middle of the 1930s. Then Kidd left for Brantford, Ontario, and Howard Langille was appointed.[^42] By 1944 Kidd was in the YMCA's War Services.[^43]
 
@@ -129,6 +129,7 @@ The war emptied the desks once more. W. A. Buckley, the boys' secretary at the S
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1900s|1900s]], [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/w-j-holliday|W. J. Holliday]]
 - [[people/harold-cross|Harold C. Cross]]

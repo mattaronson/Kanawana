@@ -36,6 +36,7 @@ And in 2007 he wrote down his week on the Ottawa River, rapids and long evenings
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1990s|1990s]]
 - [[history/centennial-1967|Paddling to Ottawa: Kanawana in Canada's Centennial Year (1967)]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]

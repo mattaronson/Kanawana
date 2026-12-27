@@ -43,6 +43,7 @@ Since 1965 the American Camp Association has given a Hedley S. Dimock Award to p
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]]
 - [[people/hedley-dimock|Hedley Dimock and the Kanawana Counsellors]]
 - [[connections/institutional-lineage/taylor-statten|Taylor Statten, the Chief]]
 - [[connections/institutional-lineage/wallace-forgie|Wallace Forgie, the Commodore]]

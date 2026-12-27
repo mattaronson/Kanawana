@@ -58,13 +58,13 @@ French is never far away. The camp asks its summer staff to "speak English and h
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[connections/institutional-lineage/montreal-french-day-camps|The French Day Camps of Montreal]]
 - [[connections/institutional-lineage/french-language-camping-national|French Joins the Canadian Camping Association]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[traditions/groups-at-kanawana|Visiting Groups at Kanawana]]
 - [[site/otoreke-later-years|Otoreke's Later Years (1946-1982)]]
 - [[people/geoff-anderson|Geoff Anderson]]
-- [[history/modern-era|The Modern Era (1995-Present)]]
 
 ## Sources
 

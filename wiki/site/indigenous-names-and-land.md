@@ -75,6 +75,7 @@ The report gives only the name. If it was Manawan, those campers had paddled to 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1910s|1910s]]
 - [[site/council-ring|The Council Ring]]
 - [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" at Canadian Camps]]
 - [[traditions/myths-and-legends|Kanawana Myths and Legends]]

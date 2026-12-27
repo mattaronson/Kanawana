@@ -1,3 +1,5 @@
+*This article was merged on 2026-12-27 into the pages on the 1940s, 1950s and 1960s (wiki/history/kanawana-in-the-XXXXs.md). Its notes are kept here.*
+
 # Research notes: The Postwar Gap (1947–1967)
 
 ## Open Questions

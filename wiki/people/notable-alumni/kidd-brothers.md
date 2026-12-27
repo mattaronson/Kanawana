@@ -61,7 +61,7 @@ John died in the early 1960s.[^23] Roby lived until 1982. A long book was writte
 
 ## Related Articles
 
-- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
+- By decade: [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]]
 - [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
 - [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]
 - [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]

@@ -1,7 +1,7 @@
 # The Order of the Knights of Kanawana
 
 *Status: draft | Sources: 9*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -73,6 +73,7 @@ The last knights on the plaque are Sir Dylan Applebaum and Sir Dylan O'Brien, of
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[traditions/badges-and-honours|Badges, Cups and the Large K]]
 - [[traditions/order-of-owens|The Order of Owens]]
 - [[traditions/pip-alumni-award|The Pip Award]]

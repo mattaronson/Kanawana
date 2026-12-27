@@ -93,6 +93,7 @@ People knew these hills long before 1910. The Laurentians are in the traditional
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1890s|1890s]], [[history/kanawana-in-the-1900s|1900s]], [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[site/kanawana-land|How Kanawana Got Its Land]]
 - [[site/kanawana-buildings|The Buildings of Kanawana]]
 - [[site/dining-hall|The Dining Hall]]
@@ -102,7 +103,6 @@ People knew these hills long before 1910. The Laurentians are in the traditional
 - [[site/council-ring|The Council Ring]]
 - [[site/the-lookout|The Lookout]]
 - [[site/camp-otoreke|Camp Otoreke]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1924)]]
 - [[people/j-w-mcconnell|J. W. McConnell]]
 
 ## Sources

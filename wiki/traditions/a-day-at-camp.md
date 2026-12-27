@@ -117,6 +117,7 @@ Every camper who comes for two weeks also spends one night in a tent on [[site/l
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[traditions/swimming-at-kanawana|Swimming at Kanawana]]
 - [[traditions/summer-of-1923|Kickers and Knockers: The Summer of 1923]]
@@ -124,7 +125,6 @@ Every camper who comes for two weeks also spends one night in a tent on [[site/l
 - [[traditions/camp-songs-cheers|Camp Songs]]
 - [[site/council-ring|The Council Ring]]
 - [[site/dining-hall|The Dining Hall]]
-- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
 - [[history/kanawana-today|Kanawana Today]]
 
 ## Sources

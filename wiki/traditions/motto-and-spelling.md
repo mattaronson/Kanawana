@@ -82,6 +82,7 @@ The C has been official ever since. Not everyone has gone along with it. Skinner
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[documents/kanawana-t-shirts-and-camp-art|T-Shirts and Camp Art]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[traditions/badges-and-honours|Badges, Cups and the Large K]]

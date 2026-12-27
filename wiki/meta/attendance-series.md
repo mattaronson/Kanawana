@@ -187,15 +187,13 @@ Nobody knows how many people have been to Kanawana altogether. In its report for
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1890s|1890s]], [[history/kanawana-in-the-1900s|1900s]], [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[documents/selling-kanawana|How Kanawana Found Its Campers]]
 - [[history/who-came-to-camp|Who Came to Camp]]
 - [[history/timeline-overview|Kanawana Year by Year]]
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 - [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
-- [[history/postwar-gap|The Postwar Years (1947-1969)]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
-- [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
-- [[history/modern-era|The Modern Era (1995-Present)]]
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[connections/institutional-lineage/cca-statistics|Counting the Camps of Canada]]
 

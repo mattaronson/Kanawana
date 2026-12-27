@@ -68,6 +68,7 @@ He died on 1 December 1967. The head of the Child Health Institute in Madras sai
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1900s|1900s]], [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]]
 - [[connections/institutional-lineage/taylor-statten|Taylor Statten, the Chief]]
 - [[connections/institutional-lineage/hedley-s-dimock|Hedley S. Dimock, Who Studied Summer Camp]]
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]

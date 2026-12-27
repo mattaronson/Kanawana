@@ -46,6 +46,7 @@ The best thing they owned stayed behind. In 1979 Woodhouse put together a master
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1970s|1970s]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 - [[site/voyageurs-1959|The First Voyageurs (1959)]]
 - [[site/voyageurs-lac-landron|The Voyageurs at Lac Landron (1960-1969)]]

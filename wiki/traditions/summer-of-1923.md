@@ -46,6 +46,7 @@ At the closing council ring on 30 August an account of the summer was buried "wi
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]]
 - [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[traditions/a-day-at-camp|A Day at Camp]]
 - [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]
@@ -53,7 +54,6 @@ At the closing council ring on 30 August an account of the summer was buried "wi
 - [[traditions/hikes|Hikes at Kanawana]]
 - [[site/council-ring|The Council Ring]]
 - [[history/girls-at-a-boys-camp|Girls at a Boys' Camp]]
-- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
 
 ## Sources
 

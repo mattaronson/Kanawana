@@ -90,6 +90,7 @@ Once they arrive, LITs may not get to share a cabin with the friend they came wi
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[people/section-directors|The Section Directors]]
 - [[traditions/badges-and-honours|Badges, Cups and the Large K]]
 - [[traditions/section-names|Section Names at Kanawana]]

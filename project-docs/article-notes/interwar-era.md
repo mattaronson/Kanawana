@@ -1,3 +1,5 @@
+*This article was merged on 2026-12-27 into the pages on the 1910s, 1920s and 1930s (wiki/history/kanawana-in-the-XXXXs.md). Its notes are kept here.*
+
 # Research notes: The Interwar Era (1920s–1930s)
 
 ## Open Questions

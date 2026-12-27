@@ -63,6 +63,7 @@ There was no time to try it. That August 76 girls came to Perrot, and they were 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1950s|1950s]]
 - [[site/camp-perrot|Camp Perrot]]
 - [[site/camp-perrot-summers|Summers at Camp Perrot]]
 - [[site/camp-perrot-river|The River at Camp Perrot]]

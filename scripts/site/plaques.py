@@ -84,7 +84,14 @@ def wall(root, image):
         r = min(max(w / h, .45), 3.2)
         groups[-1][1].append(f'<figure id="plaques/{ids[-1]}" style="--r:{r:.2f}"><button class="zoom"><img loading="lazy" src="{src}" width="{w}" height="{h}" '
                              f'alt="{esc(p["title"])}, {esc(p["when"])}"></button><figcaption><b>{esc(p["title"])}</b>{date}{note}</figcaption></figure>')
-    page = "".join(f'<section><h2 id="y{y.split()[0]}">{y}</h2><div class="hang">{"".join(f)}</div></section>' for y, f in groups)
+    page, ten = "", None
+    for y, f in groups:
+        d = f"{y[:3]}0s" if y.isdigit() else ""
+        if d != ten:
+            ten = d
+            more = f'<a href="#kanawana-in-the-{d}">Read about Kanawana in the {d}</a>' if d else ""
+            page += f'<div class="ten" id="y{d or "Year"}"><h2>{"The " + d if d else "Year not known"}</h2>{more}</div>'
+        page += f'<section>{f"""<h3 id="y{y}">{y}</h3>""" if d else ""}<div class="hang">{"".join(f)}</div></section>'
     data = [dict(i=i, y=p["year"] or 0, to=p["to"] or p["year"] or 0, w=p["when"], t=p["title"], k=shape(p["title"] + " " + p["note"]))
             for i, p in zip(ids, plaques)]
     return f'<div id="wall">{page}</div>', dict(plaques=data, people=people)
@@ -94,8 +101,12 @@ def main():
     root = Path(__file__).resolve().parents[2]
     path = root / "wiki/traditions/plaques.md"
     plaques, people = load(root)
-    rows = ["| Year | Plaque |", "|---|---|"]
+    rows, ten = ["| Year | Plaque |", "|---|---|"], None
     for p in plaques:
+        d = f"{p['year'] // 10 * 10}s" if p["year"] else "Year not known"
+        if d != ten:
+            ten = d
+            rows.append(f"| **{d}** | [[history/kanawana-in-the-{d}\\|Kanawana in the {d}]] |" if p["year"] else f"| **{d}** | |")
         note = f" {p['note']}" if p["note"] else ""
         rows.append(f"| {p['when']} | [{p['title']}](../../assets/images/plaques/{p['image']}).{note} |".replace("!).", ").") )
     text = path.read_text(encoding="utf-8")

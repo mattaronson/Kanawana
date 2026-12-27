@@ -53,6 +53,7 @@ It was Langille's last summer as Chief. Before the end of March 1942 he had left
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]]
 - [[people/greig-macdiarmid|Greig Macdiarmid]]
 - [[people/rh-hanagan|R. H. Hanagan]]
 - [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]

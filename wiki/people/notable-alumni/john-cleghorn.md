@@ -62,10 +62,10 @@ In 2012 Kanawana gave him an honour of its own, [[traditions/pip-alumni-award|th
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2010s|2010s]]
 - [[traditions/pip-alumni-award|The Pip Award]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[traditions/plaque-culture|What the Plaques Say]]
-- [[history/postwar-gap|The Postwar Years (1947-1969)]]
 - [[people/notable-alumni/james-orbinski|James Orbinski]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
 

@@ -110,6 +110,7 @@ The habit moved to Kanawana with the camp. In the spring of 1981 the campers' re
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]]
 - [[traditions/motto-and-spelling|Non Nobis Solum and the K in Kamp]]
 - [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]
 - [[traditions/fires-of-friendship|Fires of Friendship]]

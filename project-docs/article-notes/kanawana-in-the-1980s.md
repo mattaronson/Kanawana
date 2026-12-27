@@ -2,7 +2,22 @@
 
 ## Open Questions
 
-This article was split from `between-centennials` on 25 December 2026. Its open questions, corrections and longer text are in `project-docs/article-notes/between-centennials.md`.
+1. When exactly did Peter Goddard take over, and when did Goddard leave? Goddard's first summer was 1982. The report for 1986 lists both Goddard and Jay Netherwood as director.
+2. Was 1981 Dave Twynam's last summer?
+3. Who is the "Louis Jean" that an American guide of 1983 names as director?
+4. What prompted the "situation reports" on Kanawana, Otoreke and Weredale in 1980, and what do they say?
+5. Did White Kanawana take place in December 1982, and did anyone come?
+6. Does the director's report for 1986, with its numbered recommendations, survive?
+7. What did the $250,000 of 1985 to 1989 pay for?
+8. Why was nobody knighted between 1983 and 1986?
+
+The article was split from `between-centennials` on 25 December 2026. Longer notes are in `project-docs/article-notes/between-centennials.md`.
+
+## Rewrite as a decade page, 2026-12-27
+
+- The page now ends at 1989. The material on 1990 to 1993 (the building plans of 1990, the staff plaque of 1990, the Bill Lewis race) belongs to the page on the 1990s.
+- The camping centenary of 1989: the annual report, written before the event, says that each of the 29 camps was to burn its own fire for 29 hours. It was not a relay of one hour each.
+- Not used: the picture `kanawana-kids-1989` (children's names) and the reunion silkscreen (photographed mirrored).
 
 ## Review, 2026-12-25
 

@@ -113,6 +113,7 @@ In 2026 most campers go in the water twice a day, at General Swim. The guards on
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1900s|1900s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[traditions/a-day-at-camp|A Day at Camp]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]

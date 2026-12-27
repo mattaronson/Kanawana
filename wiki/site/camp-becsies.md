@@ -73,6 +73,7 @@ Some 240 houses stand around Lac des Becs-Scie today, some of them lived in all 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[site/kanawana-land|How Kanawana Got Its Land]]
 - [[site/lake-wilson|Lake Wilson]]

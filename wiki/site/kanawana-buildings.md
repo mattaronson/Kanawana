@@ -102,7 +102,7 @@ Grand Portage was one of the oldest cabins in camp, just west of the dining hall
 ![A painted map of the camp in green, blue and red, with the lakes, cabins and crest](../../assets/images/archive/2025-painted-wall-map-kamp-kanawana.jpg)
 *The painted map, as pictured in the YMCA's impact report of 2025. The red corner is the report's own design. YMCA of Montreal fonds, Concordia University, CC BY-NC-ND 4.0.*
 
-The washrooms were part of the camp's [[history/green-camp|"green shift."]] Sixteen composters and 32 dry toilets took the place of the old septic system, so that nothing would leak into the lake.[^54] The Senior Boys' cabin, the Sanctum, was demolished in 2007. The boys painted a plaque that says "May the Sanctum R.I.P."[^55] In 2010 twelve new cabins were ready for opening day, as [[history/modern-era|The Modern Era]] tells.
+The washrooms were part of the camp's [[history/green-camp|"green shift."]] Sixteen composters and 32 dry toilets took the place of the old septic system, so that nothing would leak into the lake.[^54] The Senior Boys' cabin, the Sanctum, was demolished in 2007. The boys painted a plaque that says "May the Sanctum R.I.P."[^55] In 2010 twelve new cabins were ready for opening day, as [[history/kanawana-in-the-2010s|Kanawana in the 2010s]] tells.
 
 ![A long building of fresh boards on concrete footings, with snow on the ground](../../assets/images/archive/2006-washroom-building-under-construction.jpg)
 *The new washrooms going up, probably early in 2007. YMCA of Montreal fonds, Concordia University, CC BY-NC-ND 4.0.*
@@ -113,6 +113,7 @@ There have been losses, too. Early in the morning of May 16, 2023, the Farmhouse
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[site/long-house-and-katimavik|The Long House and the Katimavik]]
 - [[history/green-camp|Quebec's First Green Camp]]
 - [[site/the-kanawana-site|The Kanawana Site]]
@@ -122,7 +123,6 @@ There have been losses, too. Early in the morning of May 16, 2023, the Farmhouse
 - [[site/places-and-locations|Places and Names at Kanawana]]
 - [[site/kanawana-land|How Kanawana Got Its Land]]
 - [[people/julien-tasse|Julien Tassé]]
-- [[history/modern-era|The Modern Era (1995-Present)]]
 
 ## Sources
 

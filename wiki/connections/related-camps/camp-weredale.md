@@ -53,8 +53,8 @@ The Weredale Foundation runs the camp for boys and girls. Four groups of about e
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]]
 - [[site/kanawana-land|How Kanawana Got Its Land]]
-- [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[traditions/french-language-camping|French at Kanawana]]
 - [[connections/related-camps/camp-lighthall|Camp Lighthall]]

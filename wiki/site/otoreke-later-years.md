@@ -80,6 +80,7 @@ What became of the islands is not certain. On a blog that former campers started
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]]
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[site/otoreke-between-the-wars|Otoreke Between the Wars (1910-1945)]]
 - [[site/otoreke-ski-lodge|The Otoreke Ski Lodge]]

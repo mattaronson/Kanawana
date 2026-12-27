@@ -72,6 +72,7 @@ Both say PERSONNEL and then STAFF on the back, the French above the English and 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[documents/kanawana-in-media|Kanawana in Film, Print and Art]]
 - [[documents/selling-kanawana|How Kanawana Found Its Campers]]
 - [[people/kate-taylor|Kate Taylor]]

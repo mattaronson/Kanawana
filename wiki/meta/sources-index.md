@@ -72,6 +72,7 @@ Hardly anything is known about who was in charge in many of the early summers, o
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1890s|1890s]], [[history/kanawana-in-the-1900s|1900s]], [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[meta/plaque-audit|Reading the Plaques]]
 - [[meta/attendance-series|How Many Came to Camp]]
 - [[history/timeline-overview|Kanawana Year by Year]]
@@ -79,7 +80,7 @@ Hardly anything is known about who was in charge in many of the early summers, o
 - [[connections/institutional-lineage/movement-archive-turn|When the Camps Looked Back]]
 - [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]
 - [[documents/kanawana-in-media|Kanawana in Film, Print and Art]]
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 - [[people/harold-cross|Harold C. Cross]]
 
 ## Sources

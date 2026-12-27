@@ -73,6 +73,7 @@ The Games last three days now instead of a week.[^17] The axe and the paddle are
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[traditions/lv-games-trophy|The L&V Trophy]]
 - [[traditions/cheers-and-yells|Cheers and Yells]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]

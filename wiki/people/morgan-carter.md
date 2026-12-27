@@ -35,12 +35,12 @@ Carter is now an architect and a professor, and has gone on building at camp. Ab
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/local-advisory-committee|The Local Advisory Committee]]
 - [[people/joanna-hoad|Joanna Hoad]]
 - [[people/gary-white|Gary White]]
 - [[people/david-leduc|David Leduc]]
-- [[history/modern-era|The Modern Era (1995-Present)]]
 
 ## Sources
 

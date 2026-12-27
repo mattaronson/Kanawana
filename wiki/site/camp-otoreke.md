@@ -80,12 +80,13 @@ It had neighbours as well. C. B. Powter, who helped run the YMCA's camp in 1898,
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1890s|1890s]], [[history/kanawana-in-the-1900s|1900s]], [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1980s|1980s]]
 - [[site/otoreke-early-years|The Island Camp on Lake Saint-Joseph (1894-1909)]]
 - [[site/lake-saint-joseph-1900|The Banner Year: Lake Saint-Joseph in 1900]]
 - [[site/otoreke-between-the-wars|Otoreke Between the Wars (1910-1945)]]
 - [[site/otoreke-ski-lodge|The Otoreke Ski Lodge]]
 - [[site/otoreke-later-years|Otoreke's Later Years (1946-1982)]]
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[people/billy-ball|Billy Ball]]
 - [[people/cushing-family|The Cushing Family]]
@@ -122,7 +123,7 @@ It had neighbours as well. C. B. Powter, who helped run the YMCA's camp in 1898,
 [^27]: YMCA of Montreal, annual report, 1976, "125 Colourful Years." <!-- f_7510 src_ymf_annual_report_1976_125_colourful_years -->
 [^28]: *Kanawana... A Place to Grow*, YMCA of Montreal, 1988, in its list of dates. <!-- f_7645 src_ia_kanawana_place_to_grow_1988 -->
 [^29]: *Kanawana... A Place to Grow*, YMCA of Montreal, 1988; Quebec Anglophone Heritage Network, note to its photograph of the camp in 1944, qahn.org. <!-- f_7646 f_2207 src_ia_kanawana_place_to_grow_1988 src_qahn_otoreke_photo_1944 -->
-[^30]: YMCA of Montreal, annual report for the year ending 30 April 1923; "A History of Kamp Kanawana," 1935. *The Gas Bag* of 1923 also lists Otoreke among Kanawana's outposts. <!-- src_ymf_sgw_ymca_annual_report_1922_1923 src_gas_bag_1923 -->
+[^30]: YMCA of Montreal, annual report for the year ending 30 April 1923; "A History of Kamp Kanawana," 1935. *The Gas Bag* of 1923 tells of a hike to the senior camp at Otoreke. <!-- src_ymf_sgw_ymca_annual_report_1922_1923 src_gas_bag_1923 -->
 [^31]: *The Gas Bag*, Re-union Number, 1 September 1923. [[site/otoreke-between-the-wars|Otoreke Between the Wars]] has more of the story. <!-- f_6678 f_6679 src_gas_bag_1923 -->
 [^32]: "Come to Kanawana," brochure for the 1928 season. <!-- f_5031 src_ymf_1928_come_to_kanawana_brochure -->
 [^33]: Paul Larue and Pierre Bélec, *Le Québec en plein air* (Montréal: Québec Amérique, 2016). In English: "still exists: it is now Camp Kanawana." <!-- f_4939 src_larue_belec_quebec_plein_air_2016 -->

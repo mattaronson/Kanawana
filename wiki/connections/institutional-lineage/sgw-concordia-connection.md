@@ -64,6 +64,7 @@ In 2019 the YMCA and Concordia went into the camp business together. Their first
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]]
 - [[people/notable-alumni/harold-potter|Harold H. Potter]]
 - [[people/hedley-dimock|Hedley Dimock and the Kanawana Counsellors]]
 - [[people/a-ross-seaman|A. Ross Seaman]]

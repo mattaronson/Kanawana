@@ -74,7 +74,7 @@ The directors of the canoe-tripping camp at Lac Landron are listed in [[site/les
 
 ## Related Articles
 
-- [[people/staff-1970s|On Staff in the 1970s]]
+- By decade: [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/staff-of-1977|The Staff of 1977]]
 - [[people/multi-year-index|The Names That Come Back]]

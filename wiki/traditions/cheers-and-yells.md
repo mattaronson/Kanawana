@@ -116,6 +116,7 @@ After that come "Alabibo-Alabybo, Alabibo-bybo-boom," a bit of [[traditions/camp
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]]
 - [[traditions/camp-songs-cheers|Camp Songs]]
 - [[traditions/lv-games|The L&V Games]]
 - [[traditions/section-names|Section Names at Kanawana]]

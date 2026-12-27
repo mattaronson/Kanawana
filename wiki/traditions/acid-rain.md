@@ -1,7 +1,7 @@
 # The Stranger with the Chainsaw: Acid Rain and Kanawana
 
 *Status: draft | Sources: 9*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -72,13 +72,13 @@ No later issue of the magazine is known.
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1980s|1980s]]
 - [[traditions/environmental-history|Nature and the Environment at Kanawana]]
 - [[connections/institutional-lineage/no-trace-camping|How the Camps Learned to Leave No Trace]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[site/lake-wilson|Lake Wilson]]
 - [[people/julien-tasse|Julien Tassé]]
 - [[people/bruce-netherwood|Bruce Netherwood]]
-- [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 
 ## Sources

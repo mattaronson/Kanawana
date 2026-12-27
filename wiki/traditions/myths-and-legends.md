@@ -84,10 +84,11 @@ Kanawana's own directors left no such confessions. But it is hard to read the re
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1990s|1990s]]
 - [[traditions/chopsy|The Legend of Chopsy]]
 - [[connections/institutional-lineage/camp-storytelling|How Camps Make Their Legends]]
 - [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 - [[site/places-and-locations|Places and Names at Kanawana]]
 - [[site/indigenous-names-and-land|Indigenous Names and the Land]]
 - [[site/council-ring|The Council Ring]]

@@ -26,8 +26,8 @@ It is not the only Lake Wilson. Quebec has several other lakes called Wilson, in
 
 At the bottom of the lake the water goes over a waterfall, and near the falls there was once an empty house. The camp map of 1975 has them side by side, "Wilson Falls" and "Haunted House."[^7] Campers walked out there for picnics and ghosts, as [[traditions/myths-and-legends|Kanawana Myths and Legends]] tells.
 
-![Hills on the way to Lake Wilson, 1913](../../assets/images/historical/p0145-02-4832-to-lake-wilson-1913.jpg)
-*"To Lake Wilson," 1913, from an album. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4832, CC BY-NC-ND 4.0.*
+![Hills near camp, 1913](../../assets/images/historical/p0145-02-4832-to-lake-wilson-1913.jpg)
+*Hills near camp, looking towards Saint-Sauveur, 1913, from an album. Concordia University Archives, YMCA of Montreal fonds, P0145-02-4832, CC BY-NC-ND 4.0.*
 
 A dam held up the water for the summer. In 1935, on the last week of camp, the whole camp went out to cook its supper at the Haunted House, and that same afternoon the dam "which had kept the water in Lakes Kanawana and Wilson at a desirable height was let out before the eyes of the assembled campers."[^8] People at camp remember the letting-out of the water as one of the ways a summer ended.[^9] The beavers had other plans. In 1978 the director's report listed "weekly battles with the beavers and their dams at Lake Wilson."[^10]
 
@@ -67,6 +67,7 @@ A camper who comes to Kanawana for two weeks still spends a night on Lake Wilson
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[site/places-and-locations|Places and Names at Kanawana]]
 - [[site/kanawana-land|How Kanawana Got Its Land]]
@@ -77,7 +78,7 @@ A camper who comes to Kanawana for two weeks still spends a night on Lake Wilson
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 - [[site/voyageurs-1959|The First Voyageurs (1959)]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 
 ## Sources
 
