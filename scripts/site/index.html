@@ -143,12 +143,17 @@ function home(){
   <section class="wrap signs"><div><h2 class="big">Which way?</h2>${site.drawings.includes('arms')?'<img class="arms" src="img/arms.webp" width="748" height="1078" alt="Arms with a birch torch, red paddle and green axe on a navy and green shield, and the motto Non Nobis Solum">':'<img src="img/k.webp" width="612" height="700" alt="Green felt letter K, a camp award from about 1940">'}</div><ol>${YEARS.filter(y=>A[y[1]]).map(([y,s],i)=>`<li><a href="#${s}" style="--c:${SIGN[i%4]};--r:${TILT[i%4]}"><b>${y}</b><span>${esc(A[s].title)}</span></a></li>`).join('')}</ol></section>
   <section class="band"><div class="wrap"><h2 class="big">Stories to start with</h2><div class="tiles">${STORIES.filter(s=>A[s]?.img).slice(0,5).map(s=>`<a href="#${s}">${pic(site.photos[s]||A[s].img,'loading="lazy"')}<h3>${esc(A[s].title)}</h3></a>`).join('')}</div></div></section></div>`;
 }
+// People are listed by family name. The pages about groups of people come after them.
+const FAMILY={'hedley-dimock':'Dimock Hedley','terry-mosher':'Mosher Terry','cushing-family':'Cushing','kidd-brothers':'Kidd','page-family':'Pagé'};
+const GROUPS=['boys-work-secretaries','staff-1920s','staff-of-1977','section-directors','kanawana-committee','local-advisory-committee','multi-year-index','ross-seaman-fund'];
+const key=a=>{if(a.cat!=='people'||GROUPS.includes(a.id))return a.title;if(FAMILY[a.id])return FAMILY[a.id];const w=a.title.split(' ');return w.pop()+' '+w.join(' ')};
+const groupOf=a=>GROUPS.includes(a.id)?'Groups and lists':a.group;
 function cat(c){
   const n=site.cats.find(x=>x[0]===c)[1],p=site.photos[c],rank=a=>{const i=FIRST.indexOf(a.id);return i<0?99:i};
-  const list=all.filter(a=>a.cat===c).sort((a,b)=>rank(a)-rank(b)||a.title.localeCompare(b.title));
-  const groups=[...new Set(list.map(a=>a.group))].sort();
+  const list=all.filter(a=>a.cat===c).sort((a,b)=>rank(a)-rank(b)||key(a).localeCompare(key(b)));
+  const groups=[...new Set(list.map(groupOf))].sort();
   main.innerHTML=`<div class="wrap"><div class="lead"><div><h1>${n}</h1>${site.drawings.includes(DRAW[c])?`<img class="draw ${DRAW[c]}" src="img/${DRAW[c]}.webp" alt="">`:''}<p style="font-size:20px;line-height:1.5">${BLURB[c]}</p><p class="small">${list.length} articles</p></div><figure style="margin:0">${pic(p)}<figcaption>${esc(p.cap)}</figcaption></figure></div>
-  ${groups.map(g=>`${g?`<h2 class="sec">${g}</h2>`:'<div style="height:24px"></div>'}<div class="list">${list.filter(a=>a.group===g).map(row).join('')}</div>`).join('')}</div>`;
+  ${groups.map(g=>`${g?`<h2 class="sec">${g}</h2>`:'<div style="height:24px"></div>'}<div class="list">${list.filter(a=>groupOf(a)===g).map(row).join('')}</div>`).join('')}</div>`;
 }
 function article(a){
   const n=site.cats.find(x=>x[0]===a.cat)[1],rel=a.links.filter(s=>A[s]),back=all.filter(b=>b.links.includes(a.id)&&!rel.includes(b.id));
