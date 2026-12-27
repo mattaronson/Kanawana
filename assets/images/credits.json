@@ -6203,6 +6203,27 @@
       "status": "acquired",
       "priority": null,
       "acquisition_batch": "archive-2026-12-27"
+    },
+    {
+      "id": "img_ymca_officers_1919",
+      "title": "Officers of the YMCA of Montreal, 1919-20",
+      "date": "1919",
+      "date_precision": "year",
+      "source": "Montreal Men, annual report of the YMCA of Montreal, 1919, p. 8",
+      "source_ref": "YMCA of Montreal fonds, Concordia University, on the Internet Archive",
+      "source_url": "https://archive.org/details/sgw-ymca-annual-report-1919-montreal-men",
+      "rights": "Published 1919; public domain in Canada.",
+      "linked_facts": [
+        "f_6368"
+      ],
+      "suggested_articles": [
+        "dining-hall"
+      ],
+      "target_filename": "1919-montreal-men-officers.jpg",
+      "filename": "1919-montreal-men-officers.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "archive-2026-12-27"
     }
   ],
   "moving_images": [

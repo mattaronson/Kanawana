@@ -17123,7 +17123,9 @@
         "f_5650",
         "f_6366",
         "f_2245",
-        "f_6367"
+        "f_6367",
+        "f_6327",
+        "f_6368"
       ],
       "sources_cited": [
         "src_cca_ross_macdonald_kanawana",
@@ -17152,7 +17154,10 @@
       "cross_links": [
         "history/first-years-at-lake-kanawana",
         "meta/plaque-audit",
+        "people/cushing-family",
+        "people/j-w-mcconnell",
         "people/julien-tasse",
+        "people/rl-charlton",
         "people/roy-locke",
         "site/kanawana-buildings",
         "site/the-kanawana-site",
@@ -17160,7 +17165,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 1416,
+      "word_count": 1548,
       "tags": [
         "site"
       ],
