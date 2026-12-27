@@ -14,7 +14,7 @@ Porteous came to Montreal from Saskatoon in September 1927 to be Boys' Work Secr
 ![Head and shoulders of a dark-haired young man in a bow tie](../../assets/images/archive/1929-portrait-george-porteous.jpg)
 *"George Porteous, B.A., Camp Director," 1929. YMCA of Montreal fonds, Concordia University.*
 
-He had been in the city for less than two years when he was given the camp for the summer of 1929. The brochure told parents that he "has had experience in all phases of organized camp life." It also let slip what he did for fun: "The Camp Director himself is a camera bug so the dark room will be specially featured."[^2] The staff he had that summer are in [[people/staff-1920s|On Staff in the 1920s]].
+He had been in the city for less than two years when he was given the camp for the summer of 1929. The brochure told parents that he "has had experience in all phases of organized camp life." It also let slip what he did for fun: "The Camp Director himself is a camera bug so the dark room will be specially featured."[^2] The staff he had that summer are in [[history/kanawana-in-the-1920s|Kanawana in the 1920s]].
 
 He directed for that one season, and [[people/nelson-mcewen|Nelson McEwen]] had the camp the year after. Porteous stayed at the North Branch and rose to be its Executive Secretary.[^3] In 1933 he and Harold E. Smith "gave up part of their holidays" to keep [[site/otoreke-between-the-wars|Camp Otoreke]] open for six weeks. They did it again the next summer for 75 young men.[^4] On 1 September 1936 he left to run the YMCA in Brantford, Ontario.[^5]
 
@@ -41,8 +41,8 @@ By June 1946 he was back in Saskatoon as Secretary of the Community Chest, raisi
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1940s|1940s]]
 - [[people/directors-index|Who Ran Kanawana]]
-- [[people/staff-1920s|On Staff in the 1920s]]
 - [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]
 - [[site/otoreke-between-the-wars|Otoreke Between the Wars (1910-1945)]]
 - [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]

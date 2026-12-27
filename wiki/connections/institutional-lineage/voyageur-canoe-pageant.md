@@ -1,7 +1,7 @@
 # Across Canada by Canoe: The Voyageur Pageant of 1967
 
 *Status: draft | Sources: 9*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -77,6 +77,7 @@ Kanawana had the Ottawa River. That August a crew of its boys paddled from Deep 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1960s|1960s]]
 - [[history/centennial-1967|Paddling to Ottawa: Kanawana in Canada's Centennial Year (1967)]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]

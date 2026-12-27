@@ -1,7 +1,7 @@
 # Camp Lighthall
 
 *Status: draft | Sources: 17*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -72,6 +72,7 @@ The directory of January 1976 is the last sign of Camp Lighthall. When it closed
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1930s|1930s]]
 - [[history/girls-at-a-boys-camp|Girls at a Boys' Camp (1923-1967)]]
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]
 - [[connections/related-camps/camp-weredale|Camp Weredale]]

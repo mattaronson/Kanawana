@@ -42,10 +42,9 @@ Campers have gone on writing. These days it is [[history/kanawana-today|one lett
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1950s|1950s]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[site/places-and-locations|Places and Names at Kanawana]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1924)]]
-- [[history/postwar-gap|The Postwar Years (1947-1969)]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 
 ## Sources

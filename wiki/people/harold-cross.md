@@ -33,13 +33,13 @@ He did it on top of everything else. "In addition to his duties in the Westmount
 
 ## Three summers as Chief
 
-In 1926 more boys came than in either of the two years before, and the camp's deficit shrank from $642.11 to $274.17.[^11] Badges were played down in favour of learning things. "Care needs to be taken," the report said, "that boys do not undertake activity with the wrong motives."[^12] That summer the camp tried taking boys of ten and eleven, and decided that "a Younger Boys' Section has a permanent place in the Camp."[^12]
+In 1926 the camp's deficit shrank from $642.11 to $274.17.[^11] Badges were played down in favour of learning things. "Care needs to be taken," the report said, "that boys do not undertake activity with the wrong motives."[^12] That summer the camp tried taking boys of ten and eleven, and decided that "a Younger Boys' Section has a permanent place in the Camp."[^12]
 
 The next summer brought 329 boys and a new idea. Campers were encouraged to take on projects of their own, alone or in groups. There was "less attempt to encourage the 'city' type of games, and more to encourage the building of new interests, associated with out-door life." The projects turned out to be the most popular part of the program.[^13] One of them was a totem pole for the Council Ring, which Cross reported proudly. It belonged to the "Indian" lore that camps everywhere were borrowing in those years, though totem poles come from the Pacific coast and had nothing to do with the Laurentians. [[site/council-ring|The Council Ring]] has that story.[^14]
 
 The boys helped to run the place. They elected camp councils, which planned whole evenings of the program. According to the historian Grace McMorris, Cross believed that the system gave them a voice.[^15] There were two parties, the Kickers and the Knockers, who had been fighting elections since at least the summer of 1923.[^16]
 
-The brochure for 1928 told parents that the camp would "again be under the personal direction of Harold C. Cross, Executive Secretary of Westmount Y.M.C.A., a camper of many years experience."[^17] The staff that Cross gathered that year is introduced in [[people/staff-1920s|On Staff in the 1920s]].
+The brochure for 1928 told parents that the camp would "again be under the personal direction of Harold C. Cross, Executive Secretary of Westmount Y.M.C.A., a camper of many years experience."[^17] The staff that Cross gathered that year is introduced in [[history/kanawana-in-the-1920s|Kanawana in the 1920s]].
 
 ![Hand-drawn map of Kamp Kanawana](../../assets/images/maps/kanawana-map-1928.jpg)
 *Kamp Kanawana as John F. Lewis drew it, probably in the later 1930s. The map has been dated 1928, Cross's last summer as director. YMCA of Montreal fonds, Concordia University, reproduced from Grace McMorris's thesis.*
@@ -83,11 +83,10 @@ The Y had not forgotten him in 1984. Its annual report opened the page on work i
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]]
 - [[people/directors-index|Who Ran Kanawana]]
-- [[people/staff-1920s|On Staff in the 1920s]]
 - [[history/wartime-kanawana|Kanawana in Wartime (1939-1946)]]
 - [[people/boys-work-secretaries|Montreal's Boys' Work Secretaries, 1900-1939]]
-- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
 - [[site/council-ring|The Council Ring]]
 - [[site/otoreke-ski-lodge|The Otoreke Ski Lodge]]
 - [[connections/institutional-lineage/ymca-quebec-history|The Montreal YMCA, Kanawana's Parent]]

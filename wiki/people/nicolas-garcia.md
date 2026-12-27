@@ -1,7 +1,7 @@
 # Nicolas Garcia
 
 *Status: draft | Sources: 5*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -17,9 +17,9 @@ The camp's website went on giving Garcia as a person to call, as "Chef de Camp" 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[history/green-camp|Quebec's First Green Camp]]
-- [[history/modern-era|The Modern Era (1995-Present)]]
 - [[people/sean-day|Sean Day]]
 - [[people/francois-dauphin|François Dauphin]]
 - [[people/david-leduc|David Leduc]]

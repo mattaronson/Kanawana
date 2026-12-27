@@ -13,7 +13,7 @@ Nobody had lost count. The camp has two beginnings, and for most of the twentiet
 
 The camp of 1894 did not simply pack up and move. The boys left Lake Saint-Joseph for Saint-Sauveur in 1910, but the original site carried on without them as [[site/camp-otoreke|Camp Otoreke]], for adults, couples and families, until 1982.[^1]
 
-So Kanawana inherited the boys and the program, and Otoreke kept the islands. Count the program and the camp dates from 1894. Count the place and it starts at Saint-Sauveur. The two beginnings have their own articles, [[history/founding-1894|The Founding of Camp Kanawana]] and [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana]].
+So Kanawana inherited the boys and the program, and Otoreke kept the islands. Count the program and the camp dates from 1894. Count the place and it starts at Saint-Sauveur. The two beginnings have their own articles, [[history/founding-1894|The Founding of Camp Kanawana]] and [[history/kanawana-in-the-1910s|Kanawana in the 1910s]].
 
 ## Counting from Saint-Sauveur
 
@@ -70,9 +70,9 @@ The reunions went on by either count. The camp reported in 1988 that alumni who 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1890s|1890s]], [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]]
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1924)]]
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 - [[history/centennial-1994|Kanawana Turns a Hundred: The 1994 Centennial]]
 - [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]
 - [[site/camp-otoreke|Camp Otoreke]]

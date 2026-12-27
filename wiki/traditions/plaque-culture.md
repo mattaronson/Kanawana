@@ -1,7 +1,7 @@
 # What the Plaques Say
 
 *Status: draft | Sources: 21*
-*Last Updated: 2026-12-26*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -90,6 +90,7 @@ Others took their patterns from elsewhere. One old shield has nothing on it but 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[traditions/plaques|The Plaques]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]

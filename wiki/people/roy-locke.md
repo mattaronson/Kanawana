@@ -62,12 +62,12 @@ He died on 19 September 1991, aged 71.[^2] The next spring the YMCA's foundation
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]]
 - [[people/murray-shantz|Murray B. Shantz]]
 - [[people/rh-hanagan|R. H. Hanagan]]
 - [[people/james-h-turner|James H. Turner]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[people/directors-index|Who Ran Kanawana]]
-- [[history/postwar-gap|The Postwar Years (1947-1969)]]
 - [[site/kanawana-buildings|The Buildings of Kanawana]]
 - [[site/camp-perrot|Camp Perrot]]
 - [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]]

@@ -50,6 +50,7 @@ He held the post until 1978, when Kerry W. Johnston followed him.[^16]
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]]
 - [[people/nelson-mcewen|Nelson McEwen]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/a-ross-seaman|A. Ross Seaman]]

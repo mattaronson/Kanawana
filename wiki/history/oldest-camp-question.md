@@ -82,10 +82,11 @@ Even the date of 1894 has not always been the camp's own answer. The association
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1890s|1890s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[connections/related-camps/early-ymca-camps|Canada's Early YMCA Camps]]
 - [[history/kanawana-birthdays|Kanawana's Two Birthdays]]
 - [[history/before-1894|Before Kanawana: The Road to the First Camp (1873-1893)]]
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 - [[history/timeline-overview|Kanawana Year by Year]]
 - [[people/t-duncan-patton|T. Duncan Patton]]
 - [[site/camp-otoreke|Camp Otoreke]]

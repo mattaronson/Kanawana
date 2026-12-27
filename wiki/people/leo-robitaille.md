@@ -58,6 +58,7 @@ There was one more thing to do for the camp. That October the Y announced Kanawa
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1970s|1970s]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[people/james-h-turner|James H. Turner]]

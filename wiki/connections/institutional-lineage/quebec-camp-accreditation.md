@@ -1,7 +1,7 @@
 # Inspecting a Quebec Camp
 
 *Status: draft | Sources: 15*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -65,6 +65,7 @@ Three consultants visited 76 camps in the summer of 1986. The next summer five o
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1970s|1970s]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
 - [[connections/institutional-lineage/cca-director-certification|Certifying the Camp Director]]
 - [[connections/institutional-lineage/cca-statistics|Counting the Camps of Canada]]

@@ -92,6 +92,7 @@ The title of "Chief" for the on-site director, a leftover from the days of the p
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" at Canadian Camps]]
 - [[site/indigenous-names-and-land|Indigenous Names and the Land]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]

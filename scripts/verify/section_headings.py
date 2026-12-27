@@ -92,6 +92,10 @@ def main() -> int:
                 with open(notes, encoding='utf-8') as fh:
                     if re.search('^## Open Questions', fh.read(), re.M):
                         missing = tuple(h for h in missing if h != 'Open Questions')
+            # The decade pages are hubs: "Explore the 1920s" is their Related Articles,
+            # sorted into places, people, events and so on.
+            if re.search(r'^## Explore the \d{4}s$', text, re.M):
+                missing = tuple(h for h in missing if h != 'Related Articles')
             if not missing:
                 continue
             if aid in EXEMPT and set(missing) <= set(EXEMPT[aid]):

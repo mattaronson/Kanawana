@@ -1,7 +1,7 @@
 # Certifying the Camp Director
 
 *Status: draft | Sources: 7*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -60,6 +60,7 @@ No staff manual of Kanawana's from those years has turned up. The camp had been 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1980s|1980s]]
 - [[connections/institutional-lineage/quebec-camp-accreditation|Inspecting a Quebec Camp]]
 - [[connections/institutional-lineage/camp-directors-in-print|What Camp Directors Told One Another]]
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]

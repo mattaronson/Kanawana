@@ -101,10 +101,11 @@ The camp's next chapter is [[site/otoreke-between-the-wars|Otoreke Between the W
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1890s|1890s]], [[history/kanawana-in-the-1900s|1900s]]
 - [[site/lake-saint-joseph-1900|The Banner Year: Lake Saint-Joseph in 1900]]
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[site/otoreke-between-the-wars|Otoreke Between the Wars (1910-1945)]]
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 - [[history/before-1894|Before Kanawana: The Road to the First Camp (1873-1893)]]
 - [[people/billy-ball|Billy Ball]]
 - [[people/ralph-dawson|Ralph Dawson]]

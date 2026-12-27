@@ -1,7 +1,7 @@
 # National Camping Day
 
 *Status: draft | Sources: 7*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -39,8 +39,8 @@ Goddard was soon busy with the association again, as Quebec's member of the grou
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1980s|1980s]]
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
-- [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
 - [[documents/selling-kanawana|How Kanawana Found Its Campers]]
 

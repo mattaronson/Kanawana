@@ -1,7 +1,7 @@
 # Marie-Pierre Lacasse
 
 *Status: draft | Sources: 7*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -27,12 +27,12 @@ Her favourite spot at camp is the boating rock: "It's a beautiful place with vie
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[history/kanawana-today|Kanawana Today]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/sean-day|Sean Day]]
 - [[people/justin-caldwell|Justin Caldwell]]
 - [[people/kate-taylor|Kate Taylor]]
-- [[history/modern-era|The Modern Era (1995-Present)]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 
 ## Sources

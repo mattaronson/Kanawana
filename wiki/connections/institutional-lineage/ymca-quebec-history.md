@@ -102,7 +102,8 @@ The association now counts nine centres and more than 120,000 people a year.[^1]
 
 ## Related Articles
 
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- By decade: [[history/kanawana-in-the-1890s|1890s]], [[history/kanawana-in-the-1900s|1900s]], [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 - [[people/da-budge|D. A. Budge]]
 - [[people/harold-cross|Harold C. Cross]]
 - [[people/kanawana-committee|The Kanawana Committee]]

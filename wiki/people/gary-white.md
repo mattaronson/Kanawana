@@ -1,7 +1,7 @@
 # Gary White
 
 *Status: draft | Sources: 7*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -21,8 +21,8 @@ When the camp turned 120, White was announced as one of the speakers for the reu
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]]
 - [[people/directors-index|Who Ran Kanawana]]
-- [[history/modern-era|The Modern Era (1995-Present)]]
 - [[people/arleen-boyer|Arleen Boyer]]
 - [[people/morgan-carter|Morgan Carter]]
 - [[people/sean-day|Sean Day]]

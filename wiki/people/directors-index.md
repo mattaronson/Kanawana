@@ -91,7 +91,7 @@ R. E. G. Davis had ten weeks in 1923, with nine people on the permanent staff an
 ![Head and shoulders of a man in round glasses, a suit and a tie](../../assets/images/archive/1928-portrait-r-e-g-davis.jpg)
 *R. E. G. Davis, Chief of 1923, in 1928, when he was the Montreal YMCA's Associate General Secretary. YMCA of Montreal fonds, Concordia University.*
 
-In 1926 [[people/harold-cross|Harold Cross]] ran Kanawana, the Westmount Branch and the whole association's boys' work, all at once.[^64] In 1928 the brochure promised parents that camp would "again be under the personal direction of Harold C. Cross," who was "a camper of many years experience."[^65] The cooks, teachers and section leaders who worked for these men are in [[people/staff-1920s|On Staff in the 1920s]].
+In 1926 [[people/harold-cross|Harold Cross]] ran Kanawana, the Westmount Branch and the whole association's boys' work, all at once.[^64] In 1928 the brochure promised parents that camp would "again be under the personal direction of Harold C. Cross," who was "a camper of many years experience."[^65] The cooks, teachers and section leaders who worked for these men are in [[history/kanawana-in-the-1920s|Kanawana in the 1920s]].
 
 George Porteous, "a camera bug" according to the brochure, had the summer of 1929. Twelve years later he went to Hong Kong with the Winnipeg Grenadiers, and spent the rest of the war keeping up the spirits of his fellow prisoners. [[people/george-porteous|His story]] has an article of its own.[^66]
 
@@ -122,8 +122,7 @@ That is Justin Caldwell, who has been part of Kanawana since 2004, as a junior c
 
 ## Related Articles
 
-- [[people/staff-1970s|On Staff in the 1970s]]
-- [[people/staff-1920s|On Staff in the 1920s]]
+- By decade: [[history/kanawana-in-the-1890s|1890s]], [[history/kanawana-in-the-1900s|1900s]], [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[people/george-porteous|George Porteous]]
 - [[people/staff-of-1977|The Staff of 1977]]
 - [[people/section-directors|The Section Directors]]

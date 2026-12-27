@@ -35,6 +35,7 @@ The Maureen McBride Endowment Fund was "to provide camperships for children whos
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]]
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]
 - [[people/kanawana-committee|The Kanawana Committee]]
 - [[traditions/camp-songs-cheers|Camp Songs]]

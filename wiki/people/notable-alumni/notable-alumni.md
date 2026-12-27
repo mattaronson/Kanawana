@@ -54,6 +54,7 @@ There must be many more. Boys, and later girls, have been going to Kanawana sinc
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[traditions/pip-alumni-award|The Pip Award]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]

@@ -1,3 +1,5 @@
+*This article was merged on 2026-12-27 into the pages on the 1920s (wiki/history/kanawana-in-the-XXXXs.md). Its notes are kept here.*
+
 # Research notes: On Staff in the 1920s
 
 ## Open Questions

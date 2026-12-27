@@ -44,6 +44,7 @@ City branches had already been using the grounds three times a week in 1956.[^18
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1950s|1950s]]
 - [[site/camp-perrot|Camp Perrot]]
 - [[site/camp-perrot-summers|Summers at Camp Perrot]]
 - [[site/camp-perrot-river|The River at Camp Perrot]]

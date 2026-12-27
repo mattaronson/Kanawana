@@ -86,6 +86,7 @@ Some camps have since changed or dropped these programs. The historian Grace McM
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1990s|1990s]]
 - [[site/council-ring|The Council Ring]]
 - [[site/indigenous-names-and-land|Indigenous Names and the Land]]
 - [[connections/institutional-lineage/taylor-statten|Taylor Statten, the Chief]]

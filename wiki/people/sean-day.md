@@ -57,7 +57,7 @@ In 2022 the campers came back faster than the counsellors did. "I'm usually full
 
 ## After Kanawana
 
-Day left in the spring of 2023, and [[people/marie-pierre-lacasse|Marie-Pierre Lacasse]] became director.[^27] He was not quite finished with camp songs. That May the provincial association added eighteen English songs to the repertoire it keeps for Quebec camps, sung by Day and by Alyssia Morin of Camp Amy Molson.[^28]
+Day left in the spring of 2023, and [[people/marie-pierre-lacasse|Marie-Pierre Lacasse]] became director.[^27] He was not quite finished with camp songs. In March the provincial association announced that eighteen English songs would join the repertoire it keeps for Quebec camps, sung by Day and by Alyssia Morin of Camp Amy Molson.[^28]
 
 The same year his name went up on the plaque of the Pip Award, given to former campers and staff.[^29] [[traditions/pip-alumni-award|The Pip Award]] has the rest of the names.
 
@@ -66,8 +66,8 @@ The same year his name went up on the plaque of the Pip Award, given to former c
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[people/directors-index|Who Ran Kanawana]]
-- [[history/modern-era|The Modern Era (1995-Present)]]
 - [[history/green-camp|Quebec's First Green Camp]]
 - [[people/notable-alumni/stuart-mclean|Stuart McLean]]
 - [[people/matt-aronson|Matt Aronson]]

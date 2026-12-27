@@ -1,7 +1,7 @@
 # Jared MacSween
 
 *Status: draft | Sources: 7*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -39,6 +39,7 @@ MacSween was given the award at camp on 31 July 2026. It was to be presented a s
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[traditions/pip-alumni-award|The Pip Award]]
 - [[people/bruce-netherwood|Bruce Netherwood]]
 - [[people/notable-alumni/carol-skinner|Carol Skinner]]

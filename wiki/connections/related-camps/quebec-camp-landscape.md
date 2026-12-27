@@ -97,6 +97,7 @@ Closer to home, the camps of the province met through [[connections/institutiona
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1900s|1900s]], [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]]
 - [[connections/related-camps/camp-lighthall|Camp Lighthall]]
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]
 - [[connections/related-camps/camp-ouareau|Camp Ouareau]]

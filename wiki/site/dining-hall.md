@@ -50,7 +50,7 @@ The furniture improved. In 1949-50 the camp bought twelve new dining tables "wit
 
 ## Feeding three hundred
 
-Somebody had to cook all this. In 1918 it was Harry Smith, whose story is in [[history/interwar-era|Kanawana Between the Wars]].[^22] In 1940 it was apparently Mrs. Cameron. "Mrs. Cameron is a real artist in the kitchen," wrote a visitor, Dr. A. J. Brace, in the camp newspaper.[^23] A cook called Mac, who had been at camp for 17 years, got a notice in *The Chestnut* in 1965: "The meals this year have been terrific and so - - orchids are extended to the Chef."[^24]
+Somebody had to cook all this. In 1918 it was Harry Smith, whose story is in [[history/kanawana-in-the-1910s|Kanawana in the 1910s]].[^22] In 1940 it was apparently Mrs. Cameron. "Mrs. Cameron is a real artist in the kitchen," wrote a visitor, Dr. A. J. Brace, in the camp newspaper.[^23] A cook called Mac, who had been at camp for 17 years, got a notice in *The Chestnut* in 1965: "The meals this year have been terrific and so - - orchids are extended to the Chef."[^24]
 
 The help was harder to keep. In 1964 the director reported with some pride that only one kitchen boy had quit all season, "which certainly is a record over the past six years."[^25]
 
@@ -91,13 +91,13 @@ He is there anyway. The [[traditions/plaque-culture|plaques]] that campers and s
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[site/kanawana-buildings|The Buildings of Kanawana]]
 - [[people/julien-tasse|Julien Tassé]]
 - [[traditions/plaques|The Plaques]]
 - [[traditions/plaque-culture|What the Plaques Say]]
 - [[meta/plaque-audit|Reading the Plaques]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1924)]]
 
 ## Sources
 

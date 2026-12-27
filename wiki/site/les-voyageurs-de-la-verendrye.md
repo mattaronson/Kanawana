@@ -89,6 +89,7 @@ Two other things have similar names. The [[connections/institutional-lineage/voy
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]]
 - [[site/voyageurs-1959|The First Voyageurs (1959)]]
 - [[site/voyageurs-lac-landron|The Voyageurs at Lac Landron (1960-1969)]]
 - [[site/voyageurs-later-years|The Later Voyageurs (1970-1988)]]

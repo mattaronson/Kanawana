@@ -70,6 +70,7 @@ He died a few years later, some time between about 1992 and 1995. The camp named
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]]
 - [[site/dining-hall|The Dining Hall]]
 - [[site/kanawana-buildings|The Buildings of Kanawana]]
 - [[site/the-kanawana-site|The Kanawana Site]]

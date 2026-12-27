@@ -84,6 +84,7 @@ Pine Crest has published a book about its first hundred years. Its title is *Lum
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]]
 - [[traditions/lv-games|The L&V Games]]
 - [[traditions/lv-games-trophy|The L&V Trophy]]
 - [[connections/related-camps/early-ymca-camps|Canada's Early YMCA Camps]]

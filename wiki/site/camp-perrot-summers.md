@@ -97,6 +97,7 @@ Perrot did not have fifteen years. The resident camp closed after the summer of 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1950s|1950s]]
 - [[site/camp-perrot|Camp Perrot]]
 - [[site/camp-perrot-river|The River at Camp Perrot]]
 - [[people/camp-perrot-staff|The Staff of Camp Perrot]]

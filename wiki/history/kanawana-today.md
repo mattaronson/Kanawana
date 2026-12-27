@@ -1,11 +1,11 @@
 # Kanawana Today
 
 *Status: draft | Sources: 5*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
-A camper of 1923 dropped into Kanawana in 2026 would know the lake and the canoes. The composting toilets would need explaining. This article describes the camp as it was in the summer of 2026, mostly in its own words: what it says it is for, what it asks of campers and their parents, how alumni can help, and where the bus leaves from. For how it got here, see [[history/modern-era|The Modern Era]].
+A camper of 1923 dropped into Kanawana in 2026 would know the lake and the canoes. The composting toilets would need explaining. This article describes the camp as it was in the summer of 2026, mostly in its own words: what it says it is for, what it asks of campers and their parents, how alumni can help, and where the bus leaves from. For how it got here, see [[history/kanawana-in-the-2020s|Kanawana in the 2020s]].
 
 ![Site map, 2025](../../assets/images/maps/kanawana-site-map-2025.jpg)
 *The official site map, 2025. Copyright YMCA Quebec / Camp YMCA Kanawana.*
@@ -43,8 +43,8 @@ The circumstances were renovations. Late in the spring Pierre-Laporte told the c
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-2020s|2020s]]
 - [[documents/kanawana-t-shirts-and-camp-art|T-Shirts and Camp Art]]
-- [[history/modern-era|The Modern Era (1995-Present)]]
 - [[history/camperships|Camperships: Helping Families Pay for Camp]]
 - [[people/local-advisory-committee|The Local Advisory Committee]]
 - [[traditions/programs-activities|Programs and Activities at Kanawana]]

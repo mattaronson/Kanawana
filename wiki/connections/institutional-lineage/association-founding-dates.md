@@ -56,12 +56,13 @@ Kanawana knows the problem. It has counted its own birthdays from 1894 and from 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1980s|1980s]]
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
 - [[connections/institutional-lineage/taylor-statten|Taylor Statten, the Chief]]
 - [[connections/institutional-lineage/movement-archive-turn|When the Camps Looked Back]]
 - [[people/greig-macdiarmid|Greig Macdiarmid]]
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 - [[history/kanawana-birthdays|Kanawana's Two Birthdays]]
 
 ## Sources

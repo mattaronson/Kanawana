@@ -38,8 +38,8 @@ He had not forgotten Kanawana. When the camp was getting ready for its hundredth
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]]
 - [[traditions/pip-alumni-award|The Pip Award]]
-- [[history/postwar-gap|The Postwar Years (1947-1969)]]
 - [[people/dave-twynam|Dave Twynam]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]

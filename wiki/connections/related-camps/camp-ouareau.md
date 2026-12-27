@@ -1,7 +1,7 @@
 # Camp Ouareau
 
 *Status: draft | Sources: 15*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -75,6 +75,7 @@ In September 2017 the women of Camp Oolahwan, whose own camp had closed, held th
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1970s|1970s]]
 - [[connections/related-camps/camp-oolahwan|Camp Oolahwan]]
 - [[connections/institutional-lineage/quebec-camp-accreditation|Inspecting a Quebec Camp]]
 - [[connections/institutional-lineage/mary-edgar|Mary S. Edgar]]

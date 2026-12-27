@@ -77,6 +77,7 @@ The name is still on the map of Saint-Sauveur. There is a neighbourhood called D
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1960s|1960s]]
 - [[site/kanawana-land|How Kanawana Got Its Land]]
 - [[site/lake-wilson|Lake Wilson]]
 - [[site/kanawana-post-office|The Kanawana Post Office]]

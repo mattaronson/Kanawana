@@ -40,10 +40,10 @@ In 1993 the camp's new alumni newsletter thanked forty-nine people who had joine
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1950s|1950s]]
 - [[people/roy-locke|Roy D. Locke]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[people/directors-index|Who Ran Kanawana]]
-- [[history/postwar-gap|The Postwar Years (1947-1969)]]
 - [[traditions/values-for-living|Values for Living: The Tent Group in the 1950s]]
 - [[site/camp-perrot|Camp Perrot]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]

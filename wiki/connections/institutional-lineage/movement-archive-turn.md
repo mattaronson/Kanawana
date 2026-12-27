@@ -1,7 +1,7 @@
 # When the Camps Looked Back
 
 *Status: draft | Sources: 9*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -56,12 +56,12 @@ The magazine's advice from 1987 still holds. If there is a box in your basement 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1980s|1980s]]
 - [[connections/institutional-lineage/association-founding-dates|When Were the Camping Associations Founded?]]
 - [[connections/institutional-lineage/national-camping-day|National Camping Day]]
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[connections/institutional-lineage/cca-national-office|"Will We Survive?" The National Camping Office]]
 - [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]
-- [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
 - [[traditions/badges-and-honours|Badges, Cups and the Large K]]
 
 ## Sources

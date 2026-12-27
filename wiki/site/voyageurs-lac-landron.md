@@ -140,6 +140,7 @@ In 1970 a new director, Yves St. Pierre, wanted the camp to have a brochure of i
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1960s|1960s]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 - [[site/voyageurs-1959|The First Voyageurs (1959)]]
 - [[site/voyageurs-later-years|The Later Voyageurs (1970-1988)]]

@@ -43,10 +43,10 @@ Homesickness is as old as camp. In 1971 the director thought that parents who ke
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]]
 - [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[people/julien-tasse|Julien Tassé]]
-- [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
 - [[traditions/environmental-history|Nature and the Environment at Kanawana]]
 
 ## Sources

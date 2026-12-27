@@ -1,3 +1,5 @@
+*This article was merged on 2026-12-27 into the pages on the 1990s, 2000s, 2010s and 2020s (wiki/history/kanawana-in-the-XXXXs.md). Its notes are kept here.*
+
 # Research notes: The Modern Era: The Two-Tier Era (1995–Present)
 
 Moved out of `wiki/history/modern-era.md` in the cleanup of 2026-12-24. Old passages are given in their old wording. "This article", "above" and "below" in them refer to the version before the cleanup.

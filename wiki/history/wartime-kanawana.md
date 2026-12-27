@@ -100,13 +100,12 @@ Mumps came in the sixth and seventh weeks of 1944.[^24]
 
 The worst summer was 1946. Polio was in Montreal that summer, and six campers caught it.[^25] A pediatrician, [[people/cushing-family|Dr. Cushing]], came up to look at the camp and approved of keeping it open. Canoe trips, hikes and visits were cancelled.[^25] Most doctors, the YMCA reported, told parents that "conditions at camp were more favorable for children than were those in the city."[^26] Even so, attendance dropped for the second half of the season. By the end of the summer three of the six boys were out of hospital.[^25]
 
-The next year brought a new chief. That story is in [[history/postwar-gap|The Postwar Years]].
+The next year brought a new chief. That story is in [[history/kanawana-in-the-1940s|Kanawana in the 1940s]].
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1940s|1940s]]
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
-- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
-- [[history/postwar-gap|The Postwar Years (1947-1969)]]
 - [[traditions/hikes|Hikes at Kanawana]]
 - [[people/howie-langille|Howie Langille]]
 - [[people/rh-hanagan|R. H. Hanagan]]

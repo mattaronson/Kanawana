@@ -60,7 +60,7 @@ The centennial poster read "Kanawana: 100 years of spirit and leadership." A cop
 
 Forty campers came that summer with help from the YMCA, a tenth more than the year before.[^1] Then, on the Labour Day weekend, the alumni arrived.
 
-At the end of the year Bruce Netherwood left, after six summers as director, and moved to a job with the South Shore YMCA in Massachusetts.[^19] In 2011 the camp gave Netherwood its [[traditions/pip-alumni-award|Pip Award]]. From 1995 Kanawana was run in a new way, by two directors at once. [[history/modern-era|The Modern Era]] picks up the story there.
+At the end of the year Bruce Netherwood left, after six summers as director, and moved to a job with the South Shore YMCA in Massachusetts.[^19] In 2011 the camp gave Netherwood its [[traditions/pip-alumni-award|Pip Award]]. From 1995 Kanawana was run in a new way, by two directors at once. [[history/kanawana-in-the-1990s|Kanawana in the 1990s]] picks up the story there.
 
 ## Later birthdays
 
@@ -68,9 +68,8 @@ The camp has kept counting from 1894. For the 120th anniversary there was a reun
 
 ## Related Articles
 
-- [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
-- [[history/modern-era|The Modern Era (1995-Present)]]
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- By decade: [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2010s|2010s]]
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 - [[people/kanawana-committee|The Kanawana Committee]]
 - [[people/billy-ball|Billy Ball]]
 - [[people/bruce-netherwood|Bruce Netherwood]]

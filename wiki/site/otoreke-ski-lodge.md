@@ -57,6 +57,7 @@ In the winter of 1968-69 the YMCA had a place called the Red Gate Ski Lodge, bet
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1950s|1950s]]
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[site/otoreke-between-the-wars|Otoreke Between the Wars (1910-1945)]]
 - [[site/otoreke-later-years|Otoreke's Later Years (1946-1982)]]

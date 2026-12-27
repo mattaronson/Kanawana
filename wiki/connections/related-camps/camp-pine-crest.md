@@ -1,7 +1,7 @@
 # Camp Pine Crest
 
 *Status: draft | Sources: 10*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -63,6 +63,7 @@ He had learned a new cry over the winter, very like a child calling "mama." Yard
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1940s|1940s]]
 - [[traditions/lv-games|The L&V Games]]
 - [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and Other Camps]]
 - [[people/greig-macdiarmid|Greig Macdiarmid]]

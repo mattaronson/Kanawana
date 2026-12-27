@@ -60,6 +60,7 @@ He retired from Concordia in 1980 and moved his work to Puslinch, Ontario, near 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1960s|1960s]]
 - [[connections/institutional-lineage/hedley-s-dimock|Hedley S. Dimock, Who Studied Summer Camp]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[people/directors-index|Who Ran Kanawana]]

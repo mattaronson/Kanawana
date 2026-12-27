@@ -1,7 +1,7 @@
 # Justin Caldwell
 
 *Status: draft | Sources: 8*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -23,6 +23,7 @@ The motto to go with it is "Money can't buy you happiness, but it can buy you a 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[history/kanawana-today|Kanawana Today]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/marie-pierre-lacasse|Marie-Pierre Lacasse]]

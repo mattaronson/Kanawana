@@ -56,6 +56,7 @@ The booklet also says a little about the winners' studies and their lives away f
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
 - [[history/camperships|Camperships: Helping Families Pay for Camp]]
 - [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]]

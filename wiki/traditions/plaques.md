@@ -17,11 +17,14 @@ For the jokes, the poems and the dog, see [[traditions/plaque-culture|What the P
 
 | Year | Plaque |
 |---|---|
+| **1940s** | [[history/kanawana-in-the-1940s\|Kanawana in the 1940s]] |
 | 1946 to 1954 | [Montreal to New York](../../assets/images/plaques/montreal-new-york-1946-to-1954.jpg). A paddle for the canoe trip to New York, with a line for every year to 1954. It has no names. |
+| **1950s** | [[history/kanawana-in-the-1950s\|Kanawana in the 1950s]] |
 | 1955 | [Rangers](../../assets/images/plaques/rangers-1955.jpg). |
 | 1956 | [Rangers](../../assets/images/plaques/rangers-1956.jpg). |
 | 1959 | [La Vérendrye trip](../../assets/images/plaques/la-verendrye-1959.jpg). Painted on a moose antler. |
 | 1959 | [Rangers](../../assets/images/plaques/rangers-1959.jpg). |
+| **1960s** | [[history/kanawana-in-the-1960s\|Kanawana in the 1960s]] |
 | 1960 | [CITs](../../assets/images/plaques/cit-1960.jpg). |
 | 1960 | [Rangers](../../assets/images/plaques/rangers-1960.jpg). |
 | 1961 | [Rangers](../../assets/images/plaques/rangers-1961.jpg). |
@@ -34,6 +37,7 @@ For the jokes, the poems and the dog, see [[traditions/plaque-culture|What the P
 | 1965 | [Junior counsellors](../../assets/images/plaques/jc-1965.jpg). |
 | 1968 | [Councillors Without Portfolio](../../assets/images/plaques/councillors-1968.jpg). |
 | 1968 | [Western Day trophy](../../assets/images/plaques/western-day-1968.jpg). The winners were the Cowboys. It has no names. |
+| **1970s** | [[history/kanawana-in-the-1970s\|Kanawana in the 1970s]] |
 | 1970 | [Training Camp (TC)](../../assets/images/plaques/cit-jc-1970.jpg). TC stood for Training Camp. It was made up of CITs and Junior Counsellors, the JCs. |
 | 1972 | [Kanawana's first all-female canoe trip](../../assets/images/plaques/kanawanas-first-all-female-trip-1972.jpg). |
 | 1972 | [Viking Day](../../assets/images/plaques/viking-day-1972.jpg). The winner was Sweden. It has no names. |
@@ -42,6 +46,7 @@ For the jokes, the poems and the dog, see [[traditions/plaque-culture|What the P
 | 1975 | [Coureurs de Bois, Tent 1 canoe trip](../../assets/images/plaques/senior-boys-1975.jpg). |
 | 1979 | [CITs](../../assets/images/plaques/cit-1979.jpg). Badly faded. Most of the names cannot be read. |
 | 1979 | [Staff](../../assets/images/plaques/staff-1979.jpg). |
+| **1980s** | [[history/kanawana-in-the-1980s\|Kanawana in the 1980s]] |
 | 1980 to 2009 | [The Knights of Kanawana](../../assets/images/plaques/knights-of-kanawana.jpg). A roll of campers knighted between 1980 and 2009. |
 | About 1980 | [Wizard of Oz Day](../../assets/images/plaques/dsc-0544.jpg). The winning team seems to have been Dorothy. The year is hard to read. It has no names. |
 | 1982 | [CITs](../../assets/images/plaques/cit-1982.jpg). |
@@ -62,6 +67,7 @@ For the jokes, the poems and the dog, see [[traditions/plaque-culture|What the P
 | 1987 | [The Suez Bridge, Senior Boys](../../assets/images/plaques/senior-boys-1987.jpg). It has no names. |
 | 1988 | [Voyageurs](../../assets/images/plaques/voyageurs-1988.jpg). |
 | 1989 | [Kathy's Koolest Kanawana Kids](../../assets/images/plaques/kanawana-kids-1989.jpg). |
+| **1990s** | [[history/kanawana-in-the-1990s\|Kanawana in the 1990s]] |
 | 1990 | [Staff](../../assets/images/plaques/staff-1990.jpg). |
 | 1992 | [CITs](../../assets/images/plaques/cit-1992.jpg). |
 | 1992 | [Junior Girls](../../assets/images/plaques/junior-girls-1992.jpg). |
@@ -93,6 +99,7 @@ For the jokes, the poems and the dog, see [[traditions/plaque-culture|What the P
 | 1999 | [CITs, 3rd and 4th sessions](../../assets/images/plaques/cit-1999-2.jpg). |
 | About 1999 | [CITs](../../assets/images/plaques/cit-1999.jpg). Badly faded. Only a few names can be read. |
 | 1999 | [Kamp Kanawana](../../assets/images/plaques/maintenance-1999.jpg). A carving signed by Claude Beaulieu, the caretaker of Kanawana at this time. |
+| **2000s** | [[history/kanawana-in-the-2000s\|Kanawana in the 2000s]] |
 | 2000 | [3 km swim](../../assets/images/plaques/3-km-swim-2000.jpg). |
 | 2000 | [CITs, 1st and 2nd sessions](../../assets/images/plaques/cit-2000.jpg). |
 | 2000 | [CITs, 3rd and 4th sessions](../../assets/images/plaques/cit-2000-2.jpg). |
@@ -158,11 +165,13 @@ For the jokes, the poems and the dog, see [[traditions/plaque-culture|What the P
 | 2009 | [Kanawoodstock: "Anarchy in the KK"](../../assets/images/plaques/kanawoodstock-2009.jpg). A drum head. |
 | 2009 | [Yak Trip, 3rd session](../../assets/images/plaques/senior-boys-trip-2009.jpg). |
 | 2009 | [Talahassee, 2nd session](../../assets/images/plaques/talahassee-2009.jpg). |
+| **2010s** | [[history/kanawana-in-the-2010s\|Kanawana in the 2010s]] |
 | 2010 | [Basin trip, 1st session](../../assets/images/plaques/basin-trip-2010.jpg). |
 | 2010 | [LITs, Road House](../../assets/images/plaques/lit-roadhouse-2010.jpg). |
 | 2010 | ["A bedtime story with Lookout," 4th session](../../assets/images/plaques/lookout-tent-2010.jpg). |
 | 2010 | [Voyageurs, 3rd session](../../assets/images/plaques/voyageurs-2010.jpg). |
 | 2010 | [Voyageurs, "Ashuapmushuan Explosion"](../../assets/images/plaques/voyageurs-trip-2010.jpg). |
+| **Year not known** | |
 | Year not known | [Names on birch bark](../../assets/images/plaques/dsc-0559.jpg). The bark is torn, and some names are incomplete. |
 | Probably the 2000s | [The bus](../../assets/images/plaques/dsc-0587.jpg). Names in the windows and on the wheels. |
 | Year not known | [Kanawana](../../assets/images/plaques/dsc-0684.jpg). The names have worn away. |
@@ -172,6 +181,7 @@ For the jokes, the poems and the dog, see [[traditions/plaque-culture|What the P
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[traditions/plaque-culture|What the Plaques Say]]
 - [[meta/plaque-audit|Reading the Plaques]]
 - [[people/multi-year-index|The Names That Come Back]]

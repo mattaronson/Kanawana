@@ -64,8 +64,9 @@ Budge died in Montreal on 13 February 1933.[^1] The YMCA named its hall for him,
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1890s|1890s]]
 - [[history/before-1894|Before Kanawana: The Road to the First Camp (1873-1893)]]
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 - [[people/t-duncan-patton|T. Duncan Patton]]
 - [[people/billy-ball|Billy Ball]]
 - [[people/w-j-holliday|W. J. Holliday]]

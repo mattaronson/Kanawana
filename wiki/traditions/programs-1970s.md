@@ -61,8 +61,8 @@ Families from Saint-Sauveur came by in 1978 to ask whether there could be a day 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1970s|1970s]]
 - [[traditions/programs-activities|Programs and Activities at Kanawana]]
-- [[history/between-centennials|Between Centennials: Kanawana from 1968 to 1979]]
 - [[people/james-h-turner|James H. Turner]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]

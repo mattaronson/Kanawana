@@ -1,7 +1,7 @@
 # Kate Taylor
 
 *Status: draft | Sources: 10*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -27,12 +27,12 @@ Taylor directed through the third session of 2023, and Slezak took over for the 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/sean-day|Sean Day]]
 - [[people/marie-pierre-lacasse|Marie-Pierre Lacasse]]
 - [[people/nicolas-garcia|Nicolas Garcia]]
 - [[people/justin-caldwell|Justin Caldwell]]
-- [[history/modern-era|The Modern Era (1995-Present)]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
 - [[documents/kanawana-t-shirts-and-camp-art|T-Shirts and Camp Art]]
 

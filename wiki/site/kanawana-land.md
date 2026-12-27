@@ -80,6 +80,7 @@ None of it happened. The land on Lac Becsies had been sold in 1986 and Otoreke w
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[people/page-family|The Pagé Family of Saint-Sauveur]]
 - [[people/j-w-mcconnell|J. W. McConnell]]
@@ -88,7 +89,6 @@ None of it happened. The land on Lac Becsies had been sold in 1986 and Otoreke w
 - [[site/lake-wilson|Lake Wilson]]
 - [[site/camp-becsies|Camp Becsies]]
 - [[connections/related-camps/camp-weredale|Camp Weredale]]
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1924)]]
 
 ## Sources
 

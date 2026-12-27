@@ -112,13 +112,12 @@ Forty years after that summer, in 2017, a David Paltiel was among the major dono
 
 ## Related Articles
 
-- [[people/staff-1970s|On Staff in the 1970s]]
+- By decade: [[history/kanawana-in-the-1970s|1970s]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[people/julien-tasse|Julien Tassé]]
 - [[people/section-directors|The Section Directors]]
 - [[people/multi-year-index|The Names That Come Back]]
-- [[history/between-centennials|Between Centennials: Kanawana from 1968 to 1979]]
 - [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 
 ## Sources

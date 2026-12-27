@@ -30,6 +30,7 @@ In the spring of 2026 the camp had to find a new place in Montreal for its buses
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[connections/institutional-lineage/lower-canada-college|Lower Canada College and Kanawana]]
 - [[people/sean-day|Sean Day]]
 - [[traditions/chopsy|The Legend of Chopsy]]

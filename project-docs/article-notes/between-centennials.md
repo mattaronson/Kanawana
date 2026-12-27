@@ -1,3 +1,5 @@
+*This article was merged on 2026-12-27 into the pages on the 1960s and 1970s (wiki/history/kanawana-in-the-XXXXs.md). Its notes are kept here.*
+
 # Research notes: Between Centennials (1968–1993)
 
 ## Open Questions

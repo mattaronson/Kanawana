@@ -38,7 +38,7 @@ A generation later [[people/nelson-mcewen|Nelson McEwen]] made the trip the othe
 
 One summer, a branch of the Montreal YMCA struck out alone. The Fairmount Avenue Branch had a hundred boys in its Boys' Department, and in July 1909 it ran a camp of its own on Lac Manitou, "one of the most beautiful Laurentian Lakes." Fifty-two went. The fee was $11 for two weeks or $20 for the month, with everything included. The branch thought it "perhaps the most encouraging feature of the season's work," and the camp put $265 into the association's funds.[^13]
 
-The next summer the boys of every branch were invited to one new camp, [[history/first-years-at-lake-kanawana|on Lake Kanawana]]. The Fairmount Branch had already sold off a camp outfit, for $257.37.[^14]
+The next summer the boys of every branch were invited to one new camp, [[history/kanawana-in-the-1910s|on Lake Kanawana]]. The Fairmount Branch had already sold off a camp outfit, for $257.37.[^14]
 
 ## Ottawa's claim
 
@@ -56,6 +56,7 @@ Fannie L. Case took her students from Rochester camping in Algonquin Park in 190
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1890s|1890s]], [[history/kanawana-in-the-1900s|1900s]], [[history/kanawana-in-the-1910s|1910s]]
 - [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]
 - [[connections/related-camps/points-of-contact|Points of Contact: Kanawana and Other Camps]]
 - [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]

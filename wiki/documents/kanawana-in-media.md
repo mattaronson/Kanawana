@@ -86,6 +86,7 @@ The camp's photographs are easier to see than any of this. Its Flickr page has m
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1890s|1890s]], [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
 - [[documents/selling-kanawana|How Kanawana Found Its Campers]]
 - [[documents/kanawana-t-shirts-and-camp-art|T-Shirts and Camp Art]]
@@ -94,7 +95,7 @@ The camp's photographs are easier to see than any of this. Its Flickr page has m
 - [[people/notable-alumni/terry-mosher|Terry Mosher (Aislin)]]
 - [[history/centennial-1967|Paddling to Ottawa: Kanawana in Canada's Centennial Year (1967)]]
 - [[connections/institutional-lineage/voyageur-canoe-pageant|Across Canada by Canoe: The Voyageur Pageant of 1967]]
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 
 ## Sources
 

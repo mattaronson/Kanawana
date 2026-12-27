@@ -1,7 +1,7 @@
 # How Camps Make Their Legends
 
 *Status: draft | Sources: 17*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -85,6 +85,7 @@ And then: "Our present campfire is always aglow with all the campfires we have k
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1960s|1960s]]
 - [[traditions/chopsy|The Legend of Chopsy]]
 - [[traditions/myths-and-legends|Kanawana Myths and Legends]]
 - [[connections/institutional-lineage/indian-lore-programming|"Indian Lore" at Canadian Camps]]

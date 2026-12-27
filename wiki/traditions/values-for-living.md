@@ -62,11 +62,11 @@ The taste for setting out aims in writing lasted too. The director's report for 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]]
 - [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[people/hedley-dimock|Hedley Dimock and the Kanawana Counsellors]]
 - [[traditions/cit-lit-program|Counsellors in Training: The CIT and LIT Programs]]
 - [[people/a-ross-seaman|A. Ross Seaman]]
-- [[history/postwar-gap|The Postwar Years (1947-1969)]]
 
 ## Sources
 

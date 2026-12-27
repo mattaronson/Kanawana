@@ -55,6 +55,7 @@ On 13 August 1982 the association sold its property on Île Perrot for $46,500, 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1960s|1960s]]
 - [[site/camp-perrot|Camp Perrot]]
 - [[site/camp-perrot-summers|Summers at Camp Perrot]]
 - [[site/camp-perrot-river|The River at Camp Perrot]]

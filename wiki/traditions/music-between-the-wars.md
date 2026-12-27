@@ -31,7 +31,7 @@ One verse went after a fellow camper: "Dave Hart thinks he can sing / Oh death, 
 
 That year the whole continent was singing "Yes, We Have No Bananas." At Kanawana it became a protest about dessert: "Yes, no seconds on ice cream / No seconds on ice cream today." There were seconds, the song admitted, on gravy, cocoa and porridge.
 
-The Seniors put on a "Dumbell" revue that summer, with a Spanish dance. There was also what the paper called a "Sing-Sing Service around the Senior raft in the evening." On 24 July a real band came, the brass band of Vickers' Scouts, and gave a concert.[^6]
+The Seniors put on a "Dumbell" revue that summer, with a Spanish dance. There was also what the paper called a "Sing-Song Service around the Senior raft in the evening." On 24 July a real band came, the brass band of Vickers' Scouts, and gave a concert.[^6]
 
 ## Hymns in the open air
 
@@ -79,10 +79,10 @@ The program had a skit and a story too. [[documents/kanawana-on-the-radio|Kanawa
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]]
 - [[traditions/camp-songs-cheers|Camp Songs]]
 - [[traditions/cheers-and-yells|Cheers and Yells]]
 - [[documents/otoreke-songbook|The Otoreke Songbook]]
-- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
 - [[people/notable-alumni/harold-potter|Harold H. Potter]]
 - [[documents/green-triangle|The Green Triangle]]
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]

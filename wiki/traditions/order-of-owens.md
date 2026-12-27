@@ -1,7 +1,7 @@
 # The Order of Owens
 
 *Status: draft | Sources: 11*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -102,6 +102,7 @@ In five summers the award was shared by two people.[^10] Six of the winners are 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[people/norrey-owens|Norrey Owens]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[traditions/pip-alumni-award|The Pip Award]]

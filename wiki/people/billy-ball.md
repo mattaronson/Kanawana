@@ -66,8 +66,9 @@ William Henry Ball died on 17 December 1955.[^34] It was more than sixty years s
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1890s|1890s]]
 - [[history/before-1894|Before Kanawana: The Road to the First Camp (1873-1893)]]
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 - [[people/t-duncan-patton|T. Duncan Patton]]
 - [[people/da-budge|D. A. Budge]]
 - [[people/cushing-family|The Cushing Family]]

@@ -1,3 +1,5 @@
+*This article was merged on 2026-12-27 into the pages on the 1910s and 1920s (wiki/history/kanawana-in-the-XXXXs.md). Its notes are kept here.*
+
 # Research notes: The First Years at Lake Kanawana
 
 ## Open Questions

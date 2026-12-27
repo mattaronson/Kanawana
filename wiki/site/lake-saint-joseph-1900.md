@@ -34,8 +34,9 @@ The letters did some good. The committee called 1901 its most successful year si
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1900s|1900s]]
 - [[site/otoreke-early-years|The Island Camp on Lake Saint-Joseph (1894-1909)]]
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]], with the boys' wet July of 1900
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 - [[site/camp-otoreke|Camp Otoreke]]
 
 ## Sources

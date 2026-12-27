@@ -86,6 +86,7 @@ One of Statten's sons, also Taylor, but known as Dr. Tay, had become director of
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]]
 - [[connections/institutional-lineage/wallace-forgie|Wallace Forgie, the Commodore]]
 - [[connections/institutional-lineage/hedley-s-dimock|Hedley S. Dimock, Who Studied Summer Camp]]
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]

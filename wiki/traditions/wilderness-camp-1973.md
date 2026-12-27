@@ -65,6 +65,7 @@ The list is set apart because it grades boys by name, and most of them are proba
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1970s|1970s]]
 - [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]

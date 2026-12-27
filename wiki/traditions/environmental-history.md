@@ -83,6 +83,7 @@ The rest of the camping world was changing its habits too. [[connections/institu
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[history/green-camp|Quebec's First Green Camp]]
 - [[connections/institutional-lineage/no-trace-camping|How the Camps Learned to Leave No Trace]]
 - [[traditions/acid-rain|The Stranger with the Chainsaw: Acid Rain and Kanawana]]

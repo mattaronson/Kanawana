@@ -1,7 +1,7 @@
 # Hay Finlay
 
 *Status: draft | Sources: 16*
-*Last Updated: 2026-12-26*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -19,7 +19,7 @@ Kanawana did not lose Finlay with the move. Its brochure for the summer of 1922 
 
 > "Hay Finlay, formerly Boys' Physical Director at Central Y.M.C.A. and now on the staff of the Department of Physical Education of McGill University, will be in charge of the Senior Section."
 
-The director that summer was Lemuel P. Ereaux, and Edwin M. Crawford had the Juniors. Finlay had a second job as well. The brochure promised teaching in athletics, baseball, volleyball and basketball, along with group games and scout games, and all of it was to be under Finlay's eye.[^7] [[people/staff-1920s|The Staff of the 1920s]] tells about the others who worked there in those years.
+The director that summer was Lemuel P. Ereaux, and Edwin M. Crawford had the Juniors. Finlay had a second job as well. The brochure promised teaching in athletics, baseball, volleyball and basketball, along with group games and scout games, and all of it was to be under Finlay's eye.[^7] [[history/kanawana-in-the-1920s|Kanawana in the 1920s]] tells about the others who worked there in those years.
 
 ![Raising the tents beside the lake, some time between 1914 and 1940](../../assets/images/historical/concordia-1914-1940-settingup.jpg)
 *Raising the tents beside the lake, some time between 1914 and 1940. Concordia University Archives.*
@@ -56,9 +56,8 @@ Finlay took on the desk work. The first issues of *Canadian Camping*, in Februar
 
 ## Related Articles
 
-- [[people/staff-1920s|On Staff in the 1920s]]
+- By decade: [[history/kanawana-in-the-1920s|1920s]]
 - [[people/directors-index|Who Ran Kanawana]]
-- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]
 - [[connections/institutional-lineage/canadian-camping-movement|Kanawana and the Canadian Camping Movement]]
 - [[connections/related-camps/quebec-camp-landscape|Kanawana's Neighbours: The Camps of Quebec]]

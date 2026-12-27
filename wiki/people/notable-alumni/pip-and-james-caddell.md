@@ -48,6 +48,7 @@ At Kanawana there is the award. James had wanted one that would honour the quali
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]]
 - [[traditions/pip-alumni-award|The Pip Award]]
 - [[people/notable-alumni/notable-alumni|Notable Alumni of Camp Kanawana]]
 - [[people/kanawana-committee|The Kanawana Committee]]

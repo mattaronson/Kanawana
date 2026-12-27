@@ -110,6 +110,7 @@ Some of these will be gone in a few summers. The Suez has had its name since at 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[site/kanawana-buildings|The Buildings of Kanawana]]
 - [[site/named-places-and-camp-vocabulary|Kanawana Words]]

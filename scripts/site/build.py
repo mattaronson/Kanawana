@@ -162,8 +162,9 @@ def pack(out, arts, other):
         part = {u: "data:image/jpeg;base64," + base64.b64encode((out / u).read_bytes()).decode() for u in order if where[u] == n}
         (out / f"pack-{n}.json").write_text(json.dumps(part, separators=(",", ":")) + "\n")
     for a in arts:
-        a["html"] = re.sub(r'src="(img/[^"]+)"', lambda m: f'src="{BLANK}" data-pack="{where[m.group(1)]}" data-img="{m.group(1)}"'
-                           if m.group(1) in where else m.group(0), a["html"])
+        # the size is set outright, or the page would jump when the blank gives way to the picture
+        a["html"] = re.sub(r'src="(img/[^"]+)" width="(\d+)" height="(\d+)"', lambda m: f'src="{BLANK}" data-pack="{where[m[1]]}" data-img="{m[1]}" '
+                           f'width="{m[2]}" height="{m[3]}" style="aspect-ratio:{m[2]}/{m[3]}"' if m[1] in where else m[0], a["html"])
     for u in order:
         (out / u).unlink()
 
@@ -187,7 +188,10 @@ def main():
     for f in [*sorted((HERE / "art").glob("*.webp")), *drawings]:
         shutil.copy(f, a.out / "img" / f.name)
     (a.out / "site.json").write_text("[" + json.dumps(dict(cats=CATS, photos=lead_photos, drawings=[f.stem for f in drawings]), ensure_ascii=False) + "]\n")
-    shutil.copy(HERE / "index.html", a.out / "index.html")
+    page = (HERE / "index.html").read_text()
+    for part in ("voyage.css", "voyage.js"):
+        page = page.replace(f"/* {part} */", (HERE / part).read_text().rstrip())
+    (a.out / "index.html").write_text(page)
     leaks = [x["id"] for x in arts if re.search(rf"<!--|\b{IDS}\b", x["html"] + x["sources"])]
     print(f"{len(arts)} articles, {len(s.images)} pictures, {len(s.missing)} missing pictures {s.missing[:5]}")
     print(f"articles still showing an internal reference code: {len(leaks)}", leaks[:12])

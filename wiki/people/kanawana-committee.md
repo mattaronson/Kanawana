@@ -66,9 +66,9 @@ Khan chaired the group in 1994, the centennial year itself. By then Tom Castle, 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]]
 - [[people/local-advisory-committee|The Local Advisory Committee]]
 - [[history/centennial-1994|Kanawana Turns a Hundred: The 1994 Centennial]]
-- [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
 - [[people/maureen-mcbride|Maureen McBride]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[people/bruce-netherwood|Bruce Netherwood]]

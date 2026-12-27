@@ -74,6 +74,7 @@ The money for the national office gave out soon afterwards, and the magazine sto
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1980s|1980s]]
 - [[connections/institutional-lineage/camp-storytelling|How Camps Make Their Legends]]
 - [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]
 - [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]]

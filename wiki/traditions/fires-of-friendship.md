@@ -35,7 +35,7 @@ The good will came with a little cash. From 1925 to 1936 Kanawana sent something
 
 In 1935 the ceremony came a week into the season. It was held in [[site/council-ring|the Council Ring]] on the last evening of June. Runners were sent off with flaming torches to light the other fires around the camp. While everyone waited for them, "natives of nine different countries then in camp told something of the youth of their own land."[^10]
 
-That was a week for visitors. Ivan Wong, the secretary of the Montreal Chinese YMCA, "swam the length of the Lake in 33 minutes, and wrote all over our shirts in Chinese."[^11] The week after, a Junior camper named Eddie Leithem did the swim in 21½ minutes, the best of the season.[^12] James S. Summers, who worked for the Canadian YMCA in Montevideo, came with his son and talked about South America.[^13]
+That was a week for visitors. Ivan Wong, the secretary of the Montreal Chinese YMCA, "swam the length of the Lake in 23 minutes, and wrote all over our shirts in Chinese."[^11] The week after, a Junior camper named Eddie Leithem did the swim in 21½ minutes, the best of the season.[^12] James S. Summers, who worked for the Canadian YMCA in Montevideo, came with his son and talked about South America.[^13]
 
 There was also a ceremony that second week, at the flagpole on the Junior campus. Ernest Trueman of Montreal presented the camp, "on behalf of the youth of Japan," with a Koi Nobori, a huge streamer in the shape of a carp. It flew over Kanawana for the rest of the day. Boys in Japan had been sending them all over the world as a sign of good will. The camp mailed back "a fitting reply."[^14]
 
@@ -81,10 +81,10 @@ A camper had the last word, in *The Chestnut* of 1965:[^26]
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[site/council-ring|The Council Ring]]
 - [[people/greig-macdiarmid|Greig Macdiarmid]]
-- [[history/interwar-era|Kanawana Between the Wars (1918-1939)]]
 - [[traditions/french-language-camping|French at Kanawana]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[history/girls-at-a-boys-camp|Girls at a Boys' Camp (1923-1967)]]

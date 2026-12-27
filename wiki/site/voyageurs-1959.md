@@ -105,6 +105,7 @@ The next summer the Voyageurs had [[site/voyageurs-lac-landron|a base of their o
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1950s|1950s]]
 - [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]]
 - [[site/voyageurs-lac-landron|The Voyageurs at Lac Landron (1960-1969)]]
 - [[site/voyageurs-later-years|The Later Voyageurs (1970-1988)]]

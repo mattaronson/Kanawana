@@ -115,6 +115,7 @@ A postcard has survived from 3 August 1944. "Betty" wrote it, and the picture on
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]]
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[site/otoreke-early-years|The Island Camp on Lake Saint-Joseph (1894-1909)]]
 - [[site/otoreke-later-years|Otoreke's Later Years (1946-1982)]]

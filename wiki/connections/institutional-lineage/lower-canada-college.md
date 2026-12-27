@@ -51,6 +51,7 @@ Eighteen of the school's publications, from 2009 to 2019, were searched for the 
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]]
 - [[traditions/motto-and-spelling|Non Nobis Solum and the K in Kamp]]
 - [[people/notable-alumni/stuart-mclean|Stuart McLean]]
 - [[people/hay-finlay|Hay Finlay]]

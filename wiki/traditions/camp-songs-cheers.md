@@ -102,6 +102,7 @@ Some paper has survived. Concordia's archives have Kanawana song sheets from 192
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]]
 - [[documents/kanawana-on-the-radio|Kanawana on the Radio]]
 - [[traditions/cheers-and-yells|Cheers and Yells]]
 - [[traditions/music-between-the-wars|Music at Camp Between the Wars]]

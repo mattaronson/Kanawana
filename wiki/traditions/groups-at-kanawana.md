@@ -59,6 +59,7 @@ And once a year the town is invited. The *Journée plein air* is a day at the la
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-1990s|1990s]], [[history/kanawana-in-the-2000s|2000s]], [[history/kanawana-in-the-2010s|2010s]], [[history/kanawana-in-the-2020s|2020s]]
 - [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[traditions/winter-programming|Winter at Kanawana]]
 - [[history/project-noosphere|Project Noosphere: The Summer Kanawana Became the World (1971)]]

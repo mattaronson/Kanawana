@@ -68,7 +68,8 @@ As late as May 1894, only weeks before the season, the association's Physical De
 
 ## Related Articles
 
-- [[history/founding-1894|The Founding of Camp Kanawana (1894-1909)]]
+- By decade: [[history/kanawana-in-the-1890s|1890s]]
+- [[history/founding-1894|The Founding of Camp Kanawana]]
 - [[history/oldest-camp-question|Is Kanawana the Oldest Camp in Canada?]]
 - [[people/t-duncan-patton|T. Duncan Patton]]
 - [[people/da-budge|D. A. Budge]]

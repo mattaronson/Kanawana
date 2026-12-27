@@ -59,6 +59,7 @@ Ross Seaman died on 23 October 1987, at 66. Concordia's magazine called him a "c
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1990s|1990s]]
 - [[people/ross-seaman-fund|The A. Ross Seaman Fund and Cup]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]

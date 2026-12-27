@@ -17,11 +17,11 @@ Kanawana had split the job before. From 1995 it often had one director in the ci
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-2000s|2000s]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/sean-day|Sean Day]]
 - [[people/nicolas-garcia|Nicolas Garcia]]
 - [[history/green-camp|Quebec's First Green Camp]]
-- [[history/modern-era|The Modern Era (1995-Present)]]
 
 ## Sources
 

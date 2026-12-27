@@ -55,6 +55,7 @@ The numbers are the book's own. It skips number 19.[^1]
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1940s|1940s]]
 - [[site/camp-otoreke|Camp Otoreke]]
 - [[site/otoreke-between-the-wars|Otoreke Between the Wars (1910-1945)]]
 - [[traditions/camp-songs-cheers|Camp Songs]]

@@ -1,7 +1,7 @@
 # Project Noosphere: The Summer Kanawana Became the World (1971)
 
 *Status: draft | Sources: 11*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -66,7 +66,7 @@ Zinner thought there was another reason. "They were really bored," Zinner said. 
 
 ## Related Articles
 
-- [[history/between-centennials|Between Centennials: Kanawana from 1968 to 1979]]
+- By decade: [[history/kanawana-in-the-1970s|1970s]]
 - [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[site/the-kanawana-site|The Kanawana Site]]
 - [[traditions/french-language-camping|French at Kanawana]]

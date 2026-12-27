@@ -117,12 +117,10 @@ Most of them wanted to come again. More than 60 per cent of the campers of the l
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1900s|1900s]], [[history/kanawana-in-the-1910s|1910s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1950s|1950s]], [[history/kanawana-in-the-1960s|1960s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]]
 - [[meta/attendance-series|How Many Came to Camp]]
 - [[history/coeducation-gender|Coeducation and Gender at Kanawana]]
-- [[history/postwar-gap|The Postwar Years (1947-1969)]]
-- [[history/between-centennials|Between Centennials: Kanawana from 1968 to 1979]]
 - [[history/camperships|Camperships: Helping Families Pay for Camp]]
-- [[history/kanawana-in-the-1980s|Kanawana in the 1980s]]
 - [[history/girls-at-a-boys-camp|Girls at a Boys' Camp]]
 - [[traditions/section-names|Section Names at Kanawana]]
 

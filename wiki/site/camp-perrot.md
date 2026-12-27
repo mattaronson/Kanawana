@@ -97,6 +97,7 @@ By the next summer the day campers had moved in. [[site/camp-perrot-later-years|
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1950s|1950s]]
 - [[site/camp-perrot-summers|Summers at Camp Perrot]]
 - [[site/camp-perrot-river|The River at Camp Perrot]]
 - [[site/camp-perrot-girls-camp|The Girls' Camp at Perrot]]

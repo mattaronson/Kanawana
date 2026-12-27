@@ -74,6 +74,7 @@ Later still came *The Vinyl Cafe*. In July 2005 [[people/notable-alumni/stuart-m
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-2000s|2000s]]
 - [[documents/kanawana-in-media|Kanawana in Film, Print and Art]]
 - [[documents/selling-kanawana|How Kanawana Found Its Campers]]
 - [[traditions/camp-songs-cheers|Camp Songs]]

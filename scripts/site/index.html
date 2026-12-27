@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kanawana wiki</title>
-<meta name="claude:search" content="A history website for a Quebec summer camp, laid out like an encyclopedia. Readers browse illustrated articles by category, search them, follow links between them and open footnotes and old photographs. Full-screen lake photograph, forest green, navy and red bands on cream, heavy slab-serif titles, trail-sign timeline. Also called a camp wiki or online archive.">
+<meta name="claude:search" content="A history website for a Quebec summer camp, laid out like an encyclopedia. Readers browse illustrated articles by category, search them, follow links between them and open footnotes and old photographs. Full-screen lake photograph, forest green, navy and red bands on cream, heavy slab-serif titles, contour-map timeline drawn as a canoe route. Also called a camp wiki or online archive.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bitter:ital,wght@0,400;0,600;0,700;1,400&family=Kaushan+Script&display=swap" rel="stylesheet">
 <style>
@@ -43,12 +43,6 @@ header input::placeholder{color:#d5dccd;opacity:1}
 .fore p{font-size:clamp(21px,2.3vw,29px);line-height:1.45;max-width:26em;width:66%;margin:0}.fore .small{width:auto;font-size:15px;color:#cfd8c4;margin-top:14px}
 .go{display:inline-block;margin-top:22px;background:var(--yellow);color:#1b2a1f;font:400 19px/1 var(--slab);text-decoration:none;padding:17px 26px;border-radius:4px}.go:hover{background:#ffdd78}
 .big{font-size:clamp(36px,5vw,64px)}
-.signs{padding-block:80px;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:48px;align-items:start}
-.signs>div img{width:min(300px,80%);margin-top:30px;transform:rotate(-7deg);filter:drop-shadow(0 12px 10px #0005)}
-.signs>div .arms{width:min(380px,100%);transform:none;filter:none;mix-blend-mode:multiply}
-.signs ol{list-style:none;margin:0;padding:0}
-.signs a{display:flex;align-items:center;gap:18px;text-decoration:none;color:#fff8e4;background:var(--c);padding:13px 54px 13px 22px;margin-bottom:9px;clip-path:polygon(0 0,calc(100% - 28px) 0,100% 50%,calc(100% - 28px) 100%,0 100%);transform:rotate(var(--r));line-height:1.3}
-.signs a:hover{filter:brightness(1.12)}.signs b{font:400 23px/1.1 var(--slab);flex:0 0 7em}
 .band{background:var(--navy);padding-block:76px}.band .big{color:var(--pale);margin-bottom:30px}
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .tiles a{position:relative;height:340px;overflow:hidden;border-radius:4px;background:var(--green)}.tiles a:first-child{grid-column:1/-1;height:500px}
@@ -72,6 +66,7 @@ figure img{background:#fff}
 .body figure{float:right;clear:right;width:46%;margin:6px 0 22px 34px;background:#fff;padding:11px 11px 14px;box-shadow:0 12px 24px -14px #0008}
 .body figure.tall{width:36%}.body figure.wide{float:none;width:auto;max-width:none;margin:30px 0}
 .body figcaption{margin-top:10px}
+.decades{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 22px}.decades a,.decades a:hover{color:var(--green);line-height:1.3;padding:11px 9px;border:1px solid currentColor;border-radius:4px;text-decoration:none;font-size:15px}.decades a:hover{background:#f0dfb2}.decades a[aria-current]{background:#1d3a2a;color:#fff;border-color:#1d3a2a}
 .zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
 .body .scroll{clear:both;max-width:none;overflow-x:auto;margin:0 0 1.4em}
 table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45}
@@ -99,16 +94,17 @@ article.wide{max-width:1360px}
 #said{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:10px 0 0!important;line-height:1.4}#said:empty{display:none}
 #said button{min-height:44px;padding:0 16px;border:0;border-radius:4px;background:var(--yellow);color:#1b2a1f;font-weight:700}
 #decades{display:flex;flex-wrap:wrap;gap:0 18px;margin:8px 0 0}#decades a{line-height:44px;font-weight:600}
-#wall{max-width:none;display:flex;flex-wrap:wrap;gap:0 40px}#wall section{max-width:100%}#wall h2{margin:1.5em 0 .5em;font-size:34px;scroll-margin-top:130px}
+#wall{max-width:none;display:flex;flex-wrap:wrap;gap:0 40px}#wall section{max-width:100%}#wall h3{margin:1em 0 .5em;font-size:27px;scroll-margin-top:130px}#wall .ten{flex:1 0 100%;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 22px;margin-top:64px;padding-top:14px;border-top:3px solid var(--green);scroll-margin-top:130px}#wall .ten h2{margin:0;font-size:40px}#wall .ten a{font-weight:600}
 .hang{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start}.hang img{width:100%}
 .body .hang figure{float:none;clear:none;margin:0;padding:10px 10px 12px;width:auto;flex:0 1 max(170px,calc(var(--r)*250px + 20px))}
 .hang figcaption{font-size:15px}.hang figcaption b{color:var(--ink)}.hang figcaption span{display:block}
 .hang figure.hit{outline:6px solid var(--red);outline-offset:3px}
-@media(max-width:760px){.fore p{width:100%}.signs,.lead{grid-template-columns:minmax(0,1fr)}.signs{gap:24px;padding-block:60px}.signs>div img{width:150px}.signs>div .arms{width:min(270px,80%);margin-inline:auto}.signs b{flex-basis:5.6em;font-size:19px}.signs a{padding-inline:16px 40px;gap:12px;font-size:16px}
+@media(max-width:760px){.fore p{width:100%}.lead{grid-template-columns:minmax(0,1fr)}
 .tiles a,.tiles a:first-child{grid-column:1/-1;height:280px}.band{padding-block:60px}.lead{padding-top:36px}.list,.rel{columns:1}header form{flex:1 1 100%}nav{gap:0 18px}nav a{font-size:16px}
 .body figure,.body figure.wide{float:none;width:100%;margin:24px 0}.body figure.tall{float:none;width:78%;margin:24px 0}
 .body .hang figure{flex-basis:max(150px,calc(var(--r)*230px + 20px));max-width:100%}#find label{font-size:18px}}
 @media print{header,footer{display:none}}
+/* voyage.css */
 </style>
 </head>
 <body>
@@ -125,8 +121,10 @@ article.wide{max-width:1360px}
 const $=(s,r=document)=>r.querySelector(s),main=$('#main'),q=$('#q'),box=$('#box');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const cut=(s,n)=>s.length>n?s.slice(0,n).replace(/\s+\S*$/,'')+'…':s;
-const YEARS=[['Before 1894','before-1894'],['1894','founding-1894'],['1910','first-years-at-lake-kanawana'],['1920s and 30s','interwar-era'],['1939 to 1945','wartime-kanawana'],['1967','centennial-1967'],['1968','coeducation-gender'],['1980s','kanawana-in-the-1980s'],['1994','centennial-1994'],['Now','kanawana-today']];
-const STORIES=['canoe-trips','swimming-at-kanawana','a-day-at-camp','plaque-culture','dining-hall','kanawana-birthdays','oldest-camp-question','plaques','girls-at-a-boys-camp','before-1894','fires-of-friendship','between-centennials','circus-and-cuckoo-day','les-voyageurs-de-la-verendrye','myths-and-legends','wartime-kanawana'];
+const DECADES=[1890,1900,1910,1920,1930,1940,1950,1960,1970,1980,1990,2000,2010,2020].map(y=>['kanawana-in-the-'+y+'s',y+'s']);
+const isDecade=id=>DECADES.some(d=>d[0]===id);
+const decadeBar=(id,only)=>`<nav class="decades" aria-label="Decades">${DECADES.filter(d=>A[d[0]]&&(!only||only.includes(d[0]))).map(d=>`<a href="#${d[0]}"${d[0]===id?' aria-current="page"':''}>${d[1]}</a>`).join('')}</nav>`;
+const STORIES=['canoe-trips','swimming-at-kanawana','a-day-at-camp','plaque-culture','dining-hall','kanawana-birthdays','oldest-camp-question','plaques','girls-at-a-boys-camp','before-1894','fires-of-friendship','circus-and-cuckoo-day','les-voyageurs-de-la-verendrye','myths-and-legends','wartime-kanawana'];
 const BLURB={history:'The story in order, from the first camp in 1894 to now.',people:'The directors, staff, donors and campers who made the place, and a few who became famous for something else.',site:'The lake, the land, the buildings and the camps that came before and beside it.',traditions:'Songs, games, plaques, canoe trips and what a day at camp was like.',connections:'The YMCA, the camping movement and the other camps.',documents:'Kanawana on film, on air and in its own newspaper.',meta:'Where all this comes from.'};
 const FIRST=['timeline-overview','directors-index','the-kanawana-site','places-and-locations','programs-activities','traditions-and-culture','ymca-quebec-history','canadian-camping-movement','quebec-camp-landscape','kanawana-in-media','sources-index','notable-alumni'];
 let A={},all=[],site,P;
@@ -134,20 +132,21 @@ const pic=(p,extra='')=>p?`<img ${extra} src="${esc(p.src)}" width="${+p.w}" hei
 const row=a=>`<a class="row" href="#${a.id}"><h3>${esc(a.title)}</h3><p>${esc(cut(a.lead,150))}</p></a>`;
 const NAV={traditions:'Traditions',documents:'Media'};
 const DRAW={history:'torch',people:'axe',site:'paddle',traditions:'canoe',connections:'axe',documents:'torch',meta:'paddle'};
-const SIGN=['#a13f23','#2f6b49','#93640c','#23506b'],TILT=['-.7deg','.5deg','-.3deg','.8deg'];
 const links=on=>site.cats.map(([k,n])=>`<a href="#cat-${k}"${k===on?' aria-current="page"':''}>${NAV[k]||n}</a>`).join('');
+/* voyage.js */
 function home(){
   const f=A.foreword;
   main.innerHTML=`<div class="homewrap"><section class="hero">${pic(site.photos.hero)}<div class="title"><div class="wrap"><span class="pen"><img src="img/pennant.webp" width="570" height="1000" alt="Green felt YMCA pennant with the camp crest"></span><i>The history of</i><h1>Kamp Kanawana</h1></div></div></section>
   ${f?`<section class="fore"><div class="wrap"><p>${esc(f.lead)}</p><p class="small">${esc(f.byline)}</p><a class="go" href="#foreword">Read the foreword</a></div></section>`:''}
-  <section class="wrap signs"><div><h2 class="big">Which way?</h2>${site.drawings.includes('arms')?'<img class="arms" src="img/arms.webp" width="748" height="1078" alt="Arms with a birch torch, red paddle and green axe on a navy and green shield, and the motto Non Nobis Solum">':'<img src="img/k.webp" width="612" height="700" alt="Green felt letter K, a camp award from about 1940">'}</div><ol>${YEARS.filter(y=>A[y[1]]).map(([y,s],i)=>`<li><a href="#${s}" style="--c:${SIGN[i%4]};--r:${TILT[i%4]}"><b>${y}</b><span>${esc(A[s].title)}</span></a></li>`).join('')}</ol></section>
+  <section class="wrap voyage"><h2 class="big">Which way?</h2><p>Put in before 1894 and paddle through to today. Every stop is a decade at camp.</p><div id="voyage"></div></section>
   <section class="band"><div class="wrap"><h2 class="big">Stories to start with</h2><div class="tiles">${STORIES.filter(s=>A[s]?.img).slice(0,5).map(s=>`<a href="#${s}">${pic(site.photos[s]||A[s].img,'loading="lazy"')}<h3>${esc(A[s].title)}</h3></a>`).join('')}</div></div></section></div>`;
+  voyage($('#voyage'),A,site.drawings.includes('arms')?'<img src="img/arms.webp" width="748" height="1078" alt="">':'');
 }
 // People are listed by family name. The pages about groups of people come after them.
 const FAMILY={'hedley-dimock':'Dimock Hedley','terry-mosher':'Mosher Terry','cushing-family':'Cushing','kidd-brothers':'Kidd','page-family':'Pagé'};
-const GROUPS=['boys-work-secretaries','staff-1920s','staff-1970s','staff-of-1977','camp-perrot-staff','section-directors','kanawana-committee','local-advisory-committee','multi-year-index','ross-seaman-fund'];
+const GROUPS=['boys-work-secretaries','staff-of-1977','camp-perrot-staff','section-directors','kanawana-committee','local-advisory-committee','multi-year-index','ross-seaman-fund'];
 const key=a=>{if(a.cat!=='people'||GROUPS.includes(a.id))return a.title;if(FAMILY[a.id])return FAMILY[a.id];const w=a.title.split(' ');return w.pop()+' '+w.join(' ')};
-const groupOf=a=>GROUPS.includes(a.id)?'Groups and lists':a.group;
+const groupOf=a=>GROUPS.includes(a.id)?'Groups and lists':isDecade(a.id)?'':a.cat==='history'?'More stories':a.group;
 function cat(c){
   const n=site.cats.find(x=>x[0]===c)[1],p=site.photos[c],rank=a=>{const i=FIRST.indexOf(a.id);return i<0?99:i};
   const list=all.filter(a=>a.cat===c).sort((a,b)=>rank(a)-rank(b)||key(a).localeCompare(key(b)));
@@ -156,15 +155,17 @@ function cat(c){
   ${groups.map(g=>`${g?`<h2 class="sec">${g}</h2>`:'<div style="height:24px"></div>'}<div class="list">${list.filter(a=>groupOf(a)===g).map(row).join('')}</div>`).join('')}</div>`;
 }
 function article(a){
-  const n=site.cats.find(x=>x[0]===a.cat)[1],rel=a.links.filter(s=>A[s]),back=all.filter(b=>b.links.includes(a.id)&&!rel.includes(b.id));
+  const n=site.cats.find(x=>x[0]===a.cat)[1],rel=a.links.filter(s=>A[s]&&(isDecade(a.id)||!isDecade(s))),tens=a.links.filter(isDecade),back=all.filter(b=>b.links.includes(a.id)&&!rel.includes(b.id));
   const li=x=>`<li><a href="#${x.id}">${esc(x.title)}</a></li>`;
   const when=a.updated?new Date(a.updated+'T12:00').toLocaleDateString('en-CA',{year:'numeric',month:'long',day:'numeric'}):'';
   // a.html is built from our own Markdown by build.py
-  main.innerHTML=`<article${a.id==='plaques'?' class="wide"':''}><div class="small"><a href="#home">Home</a> / <a href="#cat-${a.cat}">${n}</a></div><h1>${esc(a.title)}</h1>${a.byline?`<p class="small">${esc(a.byline)}</p>`:''}${a.id==='plaques'?'<div id="find"></div>':''}
+  main.innerHTML=`<article${a.id==='plaques'?' class="wide"':''}><div class="small"><a href="#home">Home</a> / <a href="#cat-${a.cat}">${n}</a></div><h1>${esc(a.title)}</h1>${a.byline?`<p class="small">${esc(a.byline)}</p>`:''}${a.id==='plaques'?'<div id="find"></div>':''}${isDecade(a.id)?decadeBar(a.id):''}
   <div class="body">${a.html}</div>
-  ${rel.length?`<section class="end"><h2>Read next</h2><ul class="rel">${rel.slice(0,12).map(s=>li(A[s])).join('')}</ul></section>`:''}
+  ${!isDecade(a.id)&&tens.length?`<section class="end"><h2>By decade</h2>${decadeBar('',tens)}</section>`:''}
+  ${rel.length&&!isDecade(a.id)?`<section class="end"><h2>Read next</h2><ul class="rel">${rel.slice(0,12).map(s=>li(A[s])).join('')}</ul></section>`:''}
   ${back.length?`<details class="end"><summary>Also mentioned in ${back.length} other article${back.length>1?'s':''}</summary><ul class="rel">${back.map(li).join('')}</ul></details>`:''}
   ${a.sources?`<details class="end" id="src"><summary>Notes and sources</summary><div class="src">${a.sources}</div></details>`:''}
+  ${isDecade(a.id)?`<div class="end">${decadeBar(a.id)}</div>`:''}
   ${when?`<p class="small" style="margin:28px 0 0">Last updated ${when}</p>`:''}</article>`;
   if(a.id==='plaques')finder();
   unpack();
@@ -201,9 +202,9 @@ function close(t){
 const place=h=>{const p=P.plaques[h.i];return `${esc(p.t)}, ${esc(h.y||(p.y?p.w.toLowerCase():'year not known'))}`};
 function finder(){
   const f=$('#find');
-  const tens=[...new Set(P.plaques.map(p=>p.y&&Math.floor(p.y/10)*10))].filter(Boolean),first=d=>P.plaques.find(p=>p.y>=d).y;
+  const tens=[...new Set(P.plaques.map(p=>p.y&&Math.floor(p.y/10)*10))].filter(Boolean);
   f.innerHTML='<label for="who">Find a name or a year</label><input id="who" type="search" autocomplete="off" placeholder="A name, a nickname, 1995, Rangers 1964"><ul id="hits"></ul><p id="said" role="status"></p>';
-  f.insertAdjacentHTML('afterend',`<div id="decades">${tens.map(d=>`<a href="#y${first(d)}">${d}s</a>`).join('')}<a href="#yYear">Year not known</a></div>`);
+  f.insertAdjacentHTML('afterend',`<div id="decades">${tens.map(d=>`<a href="#y${d}s">${d}s</a>`).join('')}<a href="#yYear">Year not known</a></div>`);
   const who=$('#who'),ul=$('#hits'),said=$('#said');let rows=[];
   const go=h=>{
     ul.innerHTML='';history.replaceState(null,'','#plaques/'+P.plaques[h.i].i);
@@ -250,7 +251,7 @@ function route(){
   let h=location.hash.slice(1);
   $('#note')?.remove();
   if(/^fn/.test(h))return;
-  if(/^y(\d{4}|Year)$/.test(h)&&shown==='plaques'){document.getElementById(h)?.scrollIntoView();return}
+  if(/^y(\d{4}s?|Year)$/.test(h)&&shown==='plaques'){document.getElementById(h)?.scrollIntoView();return}
   const spot=h.startsWith('plaques/')&&h.slice(8);if(spot)h='plaques';
   const c=h.startsWith('cat-')&&h.slice(4),a=A[h];
   shown=h;q.value='';

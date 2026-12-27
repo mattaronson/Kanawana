@@ -77,13 +77,12 @@ He had one more turn at Kanawana. In May 1987 the YMCA set up a Kanawana Camping
 
 ## Related Articles
 
-- [[people/staff-1970s|On Staff in the 1970s]]
+- By decade: [[history/kanawana-in-the-1970s|1970s]], [[history/kanawana-in-the-1980s|1980s]], [[history/kanawana-in-the-2010s|2010s]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/leo-robitaille|Leo J. Robitaille]]
 - [[people/dave-twynam|Dave Twynam]]
 - [[people/staff-of-1977|The Staff of 1977]]
 - [[people/notable-alumni/stuart-mclean|Stuart McLean]]
-- [[history/between-centennials|Between Centennials: Kanawana from 1968 to 1979]]
 - [[traditions/wilderness-camp-1973|Wilderness Camp, 1973]]
 - [[documents/selling-kanawana|How Kanawana Found Its Campers]]
 - [[people/kanawana-committee|The Kanawana Committee]]

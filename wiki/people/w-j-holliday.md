@@ -18,7 +18,7 @@ He did it again the next year, from 20 June to 18 July 1908, with 73 boys and 14
 
 ## Opening Kanawana
 
-The boys' camp moved in 1910 to a lake of its own near Shawbridge, and the association put Holliday in charge. The report that announced the move had more news about him: that fall he would leave the Central Branch to run the Fairmount Branch, "preparing the way" for a new building. Central would lose him "with regret."[^5] So he opened a camp and a branch in the same year. The first season is described in [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana]].
+The boys' camp moved in 1910 to a lake of its own near Shawbridge, and the association put Holliday in charge. The report that announced the move had more news about him: that fall he would leave the Central Branch to run the Fairmount Branch, "preparing the way" for a new building. Central would lose him "with regret."[^5] So he opened a camp and a branch in the same year. The first season is described in [[history/kanawana-in-the-1910s|Kanawana in the 1910s]].
 
 ![Camp Kanawana before the First World War](../../assets/images/historical/concordia-1900-1914.jpg)
 *Kanawana in its first years, from an album page headed "Pre-War." Concordia University Archives.*
@@ -59,7 +59,7 @@ He came home to one more job, as Secretary for Christian Emphasis. In the summer
 
 ## Related Articles
 
-- [[history/first-years-at-lake-kanawana|The First Years at Lake Kanawana (1910-1924)]]
+- By decade: [[history/kanawana-in-the-1900s|1900s]], [[history/kanawana-in-the-1910s|1910s]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[site/otoreke-between-the-wars|Otoreke Between the Wars (1910-1945)]]
 - [[people/geoffrey-guiton|Geoffrey Guiton]]

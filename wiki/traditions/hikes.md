@@ -51,6 +51,7 @@ These days every camper who comes for two weeks spends a night in a tent on [[si
 
 ## Related Articles
 
+- By decade: [[history/kanawana-in-the-1920s|1920s]], [[history/kanawana-in-the-1930s|1930s]], [[history/kanawana-in-the-1940s|1940s]], [[history/kanawana-in-the-1990s|1990s]]
 - [[traditions/canoe-trips|Canoe Trips at Kanawana]]
 - [[traditions/programs-activities|Programs and Activities at Kanawana]]
 - [[history/wartime-kanawana|Kanawana in Wartime]]
