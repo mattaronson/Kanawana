@@ -1,7 +1,7 @@
 # Harold H. Potter
 
 *Status: draft | Sources: 12*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -18,7 +18,7 @@ From the age of about fourteen Harold was at the YMCA on Drummond Street, winnin
 On Sunday, 11 August 1935, the camp tried something it had never done before. On the gallery of the Lodge, eight musicians gave a concert, "a musicale." The *Green Triangle*, the camp paper, put Harold Potter first on the list of players and said that they had all "contributed to make it an evening to be long remembered." Some girls visiting from the Junior League camp stayed to listen, and "declared that it was a rare treat."[^2] [[traditions/music-between-the-wars|Music at Camp Between the Wars]] tells more about those evenings.
 
 ![The big log dining hall at Kanawana, with people along the railing](../../../assets/images/historical/concordia-1914-1940-dining-hall.jpg)
-*The Kanawana dining hall, some time between 1914 and 1940. YMCA of Montreal fonds, Concordia University.*
+*The Kanawana dining hall, about 1921. YMCA of Montreal fonds, Concordia University.*
 
 He was back in 1936, and the next spring the paper put "the piano recitals of Hal Potter" on its list of things worth remembering from the season.[^3] By 1939, with his degree in hand, he was still at it. One Sunday evening that July he gave a talk on how music began. There were three kinds of instruments, he explained, the ones you hit, the ones you blow and the ones with strings. Then he and two others, on piano, violin and clarinet, showed the campers how harmony works. The tune they chose, in July, was "Silent Night."[^4]
 

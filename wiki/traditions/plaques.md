@@ -7,7 +7,7 @@
 
 These are the plaques of Kanawana, in order by year, from a paddle that was first lettered in 1946 to the brass strips of the Pip Award. Most of them hang in the [[site/dining-hall|dining hall]]. There are 150 plaques here in 152 photographs, because two of them needed two pictures each.[^1]
 
-Nearly all the photographs were taken in about 2010 and belong to the camp.[^2] The Pip Award was photographed in September 2026.[^3] On the website each picture is cropped to the plaque, and the search box finds a plaque by name or year.
+Nearly all the photographs were taken in about 2010 by Kevin Slezak, and belong to Kanawana.[^2] The Pip Award was photographed in September 2026.[^3] On the website each picture is cropped to the plaque, and the search box finds a plaque by name or year.
 
 The paint is not always kind. Some names have faded, some are hidden behind a paddle, and some were spelled by a friend in a hurry. If a name is missing or wrong, the plaque is right and the list is not.
 
@@ -181,5 +181,5 @@ For the jokes, the poems and the dog, see [[traditions/plaque-culture|What the P
 ## Sources
 
 [^1]: Count of the 152 photographs, 27 December 2026. The CITs of 1996 and the Pink Flamingo birdhouse have two each. <!-- f_6370 src_flickr_kanawana_plaque_album -->
-[^2]: Camp Kanawana, "Plaque" album, Flickr. Copyright All rights reserved by Kanawana. <!-- src_flickr_kanawana_plaque_album -->
+[^2]: Camp Kanawana, "Plaque" album, Flickr. Copyright All rights reserved by Kanawana. The photographer was named by Matt Aronson. <!-- f_7797 src_flickr_kanawana_plaque_album src_oral_aronson_plaque_photographer_2026 -->
 [^3]: Photograph supplied by Matt Aronson. <!-- f_5833 src_photo_pip_award_plaque_2026 -->

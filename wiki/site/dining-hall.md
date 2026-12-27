@@ -1,7 +1,7 @@
 # The Dining Hall
 
 *Status: draft | Sources: 21*
-*Last Updated: 2026-12-26*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -10,7 +10,7 @@ Everybody at Kanawana goes to the dining hall three times a day. It is a long lo
 Officially it is the Salle Julien Tassé. Nobody calls it that.
 
 ![The dining hall from outside](../../assets/images/historical/concordia-1914-1940-dining-hall.jpg)
-*The dining hall, some time between 1914 and 1940. Concordia University Archives.*
+*The dining hall, about 1921. Concordia University Archives.*
 
 ## "Very crowded"
 

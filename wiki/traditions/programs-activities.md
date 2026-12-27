@@ -31,7 +31,7 @@ There was plenty to choose from that summer: rowing, canoeing, bandaging, boxing
 
 ## Who came to camp
 
-In 1926 the camp did something it rarely did, and wrote down who its boys were. The words belong to their time:[^9]
+In 1926 the camp did something it rarely did, and wrote down who its boys were, in words that belong to their time:[^9]
 
 > "We feel that a real step was taken in the long process of building up in our boys new attitudes in the important matter of inter-racial relationships. It is interesting to note that we had in our camp this season the following nationalities:—French, American, German, Dutch, Negro, Greek, Italian, Syrian, besides our British boys."
 

@@ -1,14 +1,14 @@
 # Howie Langille
 
 *Status: draft | Sources: 13*
-*Last Updated: 2026-12-26*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
 One day in the summer of 1933 the Kanawana staff took on the rest of the camp at baseball, and lost, 14 to 11. The camp newspaper picked out one play. "The highlight of the game," it reported, "came from Mr Howard Langille who stopped a fast one with his left headlight."[^1] Langille was a student then, working his way through McGill. Eight summers later he was Chief of the camp, and in the second year of the war he went on the radio to tell Montreal what Kanawana was for.
 
-![The dining hall at Kanawana, some time between 1914 and 1940](../../assets/images/historical/concordia-1914-1940.jpg)
-*The dining hall, some time between 1914 and 1940. Concordia University Archives.*
+![The dining hall at Kanawana, about 1921](../../assets/images/historical/concordia-1914-1940.jpg)
+*The dining hall, about 1921. Concordia University Archives.*
 
 ## A student on the staff
 

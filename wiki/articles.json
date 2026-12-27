@@ -1344,6 +1344,12 @@
           "at": "2026-12-26T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-27T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -1591,7 +1597,7 @@
         "traditions/winter-programming"
       ],
       "file_id": "1oqLoU6_bzWD_9jXwXQgYNm_EqLCEfNjR",
-      "word_count": 2528,
+      "word_count": 2529,
       "notes": "v4.75: Noosphere section expanded — Zinner thesis (McGill 1973), Third World Village model, Montreal-matin article. | 2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass -- fixed the malformed Sources header, renamed the orphaned 'R3 Verification Notes' H2 to the standard 'Research Notes' heading and condensed its bullet list into a single HTML-comment process-log entry. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -9193,6 +9199,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-27T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 2,
@@ -9237,7 +9249,7 @@
         "traditions/music-between-the-wars"
       ],
       "file_id": null,
-      "word_count": 1094,
+      "word_count": 1090,
       "notes": "2026-07-11: Workstream A Wave 2 prose-sediment REVIEW pass (FINAL article of Wave 2) -- removed a duplicate old-style HTML-comment header, softened a dated bold-label marker in prose. No facts, citations, or open questions dropped; status unchanged.",
       "tags": {
         "era": [
@@ -10173,6 +10185,12 @@
           "at": "2026-12-26T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-27T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -10216,7 +10234,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 1196,
+      "word_count": 1188,
       "notes": "2026-07-11: Workstream C1 spawn. Synthesizes existing facts from directors-index.md and wartime-kanawana.md prior RESEARCH passes -- no new research conducted.",
       "tags": {
         "era": [
@@ -11619,6 +11637,12 @@
           "at": "2026-12-26T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-27T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -11683,7 +11707,7 @@
         "traditions/music-between-the-wars"
       ],
       "file_id": null,
-      "word_count": 1734,
+      "word_count": 1730,
       "notes": "2026-07-11: Workstream C4 spawn (1 of 4). Connective-narrative synthesis, no new research conducted. | 2026-08-14 p_222: applied the chronology BLOCKING fixes from the p_218 VERIFY audit.",
       "tags": {
         "era": [
@@ -12273,6 +12297,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-27T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -12320,7 +12350,7 @@
         "traditions/lv-games"
       ],
       "file_id": null,
-      "word_count": 1763,
+      "word_count": 1755,
       "notes": "2026-07-11: Spawned per operator's revised C5 policy -- mis-categorized originally, since he's a substantially-documented 1935-1938 Camp Chief, not a plaque-only name. No new research conducted.",
       "tags": {
         "era": [
@@ -17192,10 +17222,11 @@
         "site/kanawana-buildings",
         "site/the-kanawana-site",
         "traditions/lv-games",
-        "traditions/plaque-culture"
+        "traditions/plaque-culture",
+        "traditions/plaques"
       ],
       "file_id": null,
-      "word_count": 1551,
+      "word_count": 1547,
       "tags": [
         "site"
       ],
@@ -17390,6 +17421,12 @@
           "at": "2026-12-26T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-27T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -17422,7 +17459,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 1029,
+      "word_count": 1034,
       "tags": [
         "traditions"
       ],
@@ -17437,6 +17474,12 @@
         {
           "status": "draft",
           "at": "2026-12-25T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-27T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
         }
@@ -17468,7 +17511,7 @@
         "traditions/programs-activities"
       ],
       "file_id": null,
-      "word_count": 804,
+      "word_count": 809,
       "tags": [
         "traditions"
       ],
@@ -18320,6 +18363,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-27T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -18353,7 +18402,7 @@
         "traditions/cheers-and-yells"
       ],
       "file_id": null,
-      "word_count": 1074,
+      "word_count": 1070,
       "tags": [
         "traditions"
       ],
@@ -19512,10 +19561,12 @@
       "ralph_loops_completed": 1,
       "kb_facts_used": [
         "f_5833",
-        "f_6370"
+        "f_6370",
+        "f_7797"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
+        "src_oral_aronson_plaque_photographer_2026",
         "src_photo_pip_award_plaque_2026"
       ],
       "open_questions": 4,
@@ -19527,7 +19578,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 1731,
+      "word_count": 1742,
       "tags": [
         "traditions"
       ],

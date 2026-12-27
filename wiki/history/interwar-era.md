@@ -1,7 +1,7 @@
 # Kanawana Between the Wars (1918-1939)
 
 *Status: draft | Sources: 25*
-*Last Updated: 2026-12-26*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -32,7 +32,7 @@ He was not the only one who kept coming back. Johnston W. Abraham was the busine
 The men in charge changed more often. G. D. Brandon ran the camp in 1921, Lemuel P. Ereaux in 1922 and R. E. G. Davis in 1923.[^7]
 
 ![The dining hall](../../assets/images/historical/concordia-1914-1940-dining-hall.jpg)
-*The log dining hall, some time between 1914 and 1940. Concordia University Archives.*
+*The log dining hall, about 1921. Concordia University Archives.*
 
 ## The Woodcraft League
 

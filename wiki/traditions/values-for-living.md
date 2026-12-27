@@ -16,7 +16,7 @@ It began simply. In 1955 "each tent group of 7 campers planned their own program
 
 ## Nine values
 
-Meanwhile the YMCA was examining itself. In 1953 the Montreal association "set in motion a long-term examination of its goals." It was "five years in the process," and it ended in a document called *Values for Living*. There were nine values:[^2]
+Meanwhile the YMCA was examining itself. In 1953 the Montreal association "set in motion a long-term examination of its goals." It was "five years in the process," and it ended in a document called *Values for Living*. The association's report for 1959 printed its nine values:[^2]
 
 > Healthy and Fit; Intelligent and Reasonable; Emotionally Healthy; Self-Reliant and Responsible; Socially Co-operative; Re-Creative; Motivated by Principle; Spiritually Vital; Aesthetically Appreciative.
 

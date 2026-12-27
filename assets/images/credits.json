@@ -397,13 +397,15 @@
     },
     {
       "id": "img_concordia_1914_1940_dining_hall",
-      "title": "The dining hall, 1914–1940",
-      "date": "1914–1940",
-      "date_precision": "range",
+      "title": "The dining hall, about 1921",
+      "date": "c. 1921",
+      "date_precision": "approximate",
       "source": "Concordia University Archives (YMCA of Montreal fonds P0145), via the official Kanawana 'University Concordia Archives' Flickr album",
       "source_url": "https://www.flickr.com/photos/kanawana/5132706640/",
       "rights": "Pre-1949 photograph — public domain in Canada.",
-      "linked_facts": [],
+      "linked_facts": [
+        "f_7796"
+      ],
       "suggested_articles": [
         "the-kanawana-site"
       ],
@@ -472,13 +474,15 @@
     },
     {
       "id": "img_concordia_1914_1940",
-      "title": "Camp Kanawana, 1914–1940",
-      "date": "1914–1940",
-      "date_precision": "range",
+      "title": "The dining hall, about 1921",
+      "date": "c. 1921",
+      "date_precision": "approximate",
       "source": "Concordia University Archives (YMCA of Montreal fonds P0145), via the official Kanawana 'University Concordia Archives' Flickr album",
       "source_url": "https://www.flickr.com/photos/kanawana/5132104905/",
       "rights": "Pre-1949 photograph — public domain in Canada.",
-      "linked_facts": [],
+      "linked_facts": [
+        "f_7796"
+      ],
       "suggested_articles": [
         "the-kanawana-site"
       ],

@@ -1,7 +1,7 @@
 # Music at Camp Between the Wars
 
 *Status: draft | Sources: 9*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -35,7 +35,7 @@ On the evening of Sunday, 11 August 1935, the gallery of the Lodge became a conc
 After that there was no stopping it. A radio script of 1936 says that every day after dinner there was a song and music period, when new songs were learned "and campers with musical ability take turns in playing for the rest of the camp."[^6] In 1938 there were regular piano recitals on Sundays. The guest one week was Brock Brace, a boy from the youngest section, who played a piece composed by his mother.[^4]
 
 ![The dining hall](../../assets/images/historical/concordia-1914-1940-dining-hall.jpg)
-*The dining hall, some time between 1914 and 1940. The boys had their sing-songs here as well as around the fire. Public domain.*
+*The dining hall, about 1921. The boys had their sing-songs here as well as around the fire. Public domain.*
 
 ## Sunday in the Lodge
 

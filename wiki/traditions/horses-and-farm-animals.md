@@ -31,7 +31,7 @@ Netherwood would have tried the farm again with someone in charge of it. For the
 
 ## Missing home
 
-Homesickness is as old as camp. In 1971 the director thought that parents who kept telephoning made it worse.[^7] The guide that parents receive today is gentler. It tells them that excitement and nervousness before camp are normal, and passes on advice from Chris Thurber, a psychologist who writes about summer camps. Have a couple of "practice runs" away from home first. Talk through a day at camp together. Say that you will miss them, and that you know they will have a good time.[^8]
+Homesickness is as old as camp. In 1971 the director thought that parents who kept telephoning made it worse.[^7] The guide that parents receive today is gentler. It tells them that excitement and nervousness before camp are normal, and passes on advice from Chris Thurber, a psychologist who writes about summer camps. Thurber's advice is to have a couple of "practice runs" away from home first, talk through a day at camp together, and say that you will miss them and that you know they will have a good time.[^8]
 
 ## Related Articles
 

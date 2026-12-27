@@ -1,14 +1,14 @@
 # Greig Macdiarmid
 
 *Status: draft | Sources: 20*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
 Greig Macdiarmid was the Chief at Kanawana for the last five summers before the war, from 1935 through 1939. The boys knew him as the man with the wake-up call and the chocolate bars. In December 1939 he went overseas with the YMCA's war services, and he never came back to the Montreal Y. He went on to run the YMCA of Toronto and to build up its camps, and when he died in 1962 the country's camping magazine remembered him by his old camp title: "THE CHIEF."[^1]
 
-![The dining hall at Kanawana, some time between 1914 and 1940](../../assets/images/historical/concordia-1914-1940-dining-hall.jpg)
-*The log dining hall, some time between 1914 and 1940. Concordia University Archives.*
+![The dining hall at Kanawana, about 1921](../../assets/images/historical/concordia-1914-1940-dining-hall.jpg)
+*The log dining hall, about 1921. Concordia University Archives.*
 
 ## "Little speed boys, little speed"
 
