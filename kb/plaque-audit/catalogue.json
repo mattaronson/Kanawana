@@ -76,7 +76,7 @@
   {"image": "voyageurs-1998-3.jpg", "year": 1998, "to": null, "when": "1998", "title": "Voyageurs, 300 km", "note": "Badly faded. Only some first names can be read.", "corners": [[2.16, 12.67], [100, 11.99], [98.41, 69.86], [5.0, 71.23]]},
   {"image": "cit-1999-2.jpg", "year": 1999, "to": null, "when": "1999", "title": "CITs, 3rd and 4th sessions", "note": "", "corners": [[2.95, 19.35], [83.07, 8.9], [88.3, 82.36], [3.41, 90.24]]},
   {"image": "cit-1999.jpg", "year": 1999, "to": null, "when": "About 1999", "title": "CITs", "note": "Badly faded. Only a few names can be read.", "corners": [[4.55, 15.97], [76.12, 20.68], [74.2, 87.05], [2.62, 82.34]]},
-  {"image": "maintenance-1999.jpg", "year": 1999, "to": null, "when": "1999", "title": "Kamp Kanawana", "note": "A carving signed by Claude, the caretaker of Kanawana at this time.", "corners": [[11.59, 17.81], [84.89, 16.27], [89.66, 76.37], [8.07, 78.77]]},
+  {"image": "maintenance-1999.jpg", "year": 1999, "to": null, "when": "1999", "title": "Kamp Kanawana", "note": "A carving signed by Claude Beaulieu, the caretaker of Kanawana at this time.", "corners": [[11.59, 17.81], [84.89, 16.27], [89.66, 76.37], [8.07, 78.77]]},
   {"image": "3-km-swim-2000.jpg", "year": 2000, "to": null, "when": "2000", "title": "3 km swim", "note": "", "corners": [[2, 19.2], [60.8, 19.2], [60.8, 100], [2, 100]]},
   {"image": "cit-2000.jpg", "year": 2000, "to": null, "when": "2000", "title": "CITs, 1st and 2nd sessions", "note": "", "corners": [[26, 18.4], [71.6, 16.6], [73.3, 86.3], [25.3, 86]]},
   {"image": "cit-2000-2.jpg", "year": 2000, "to": null, "when": "2000", "title": "CITs, 3rd and 4th sessions", "note": "", "corners": [[16.9, 16.9], [80.2, 18], [81.7, 76], [15.1, 75.5]]},
@@ -170,7 +170,7 @@
   "junior-boys-councellors-2006.jpg": ["Mike S[?]", "Nick Mackenzie", "Matt [?]", "Adam [?]", "Alex [?]"],
   "junior-boys-counsellors-2003.jpg": ["Morgan", "Marc", "Dave", "Matt", "Laurie"],
   "cit-1995.jpg": ["Wendy"],
-  "maintenance-1999.jpg": ["Claude"],
+  "maintenance-1999.jpg": ["Claude Beaulieu"],
   "rock-tent-2008.jpg": ["JJ"],
   "from-coast-to-coast-1982.jpg": ["Greggor"],
   "pip-award-2026.jpg": [["Richard \"Itche\" Kerr", 2007], ["Richard Patten", 2008], ["Stuart McLean", 2009], ["Bruce Netherwood", 2011], ["John Cleghorn", 2012], ["Sam Lazarus", 2013], ["Jeniene Phillips-Birks", 2014], ["Terry \"Aislin\" Mosher", 2015], ["Carol Skinner", 2016], ["Chris Adam", 2017], ["Marina Sharpe", 2018], ["Amy Ornstein", 2019], ["Karl Cernovitch", 2022], ["Sean Day", 2023], ["James Orbinski", 2024], ["Alexandra Olshefsky", 2025], ["Jared MacSween", 2026], ["Philip \"Pip\" Caddell", 2007], ["James Caddell", 2007]]
