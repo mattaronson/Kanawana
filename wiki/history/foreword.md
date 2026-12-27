@@ -21,7 +21,7 @@ Another signpost was the physical history that Kanawanians documented and left f
 
 Officially, the building is called Salle Julien Tassé, after the caretaker who looked after the place for more than three decades and outlasted at least eight directors.[^3] But everyone has always just called it the Dining Hall, even after it was dubbed in Julien's honour. And here, you'll find dozens of colourful chapters of Kanawana's history, recorded on at least 151 plaques from as far back as the 1950s, listing more than 1,400 people who worked and played here over the decades.[^4]
 
-If you grew up in Montreal there's a fair chance you know somebody on that wall. You may have married one. It's possible you are one, in which case you've already turned to the index. I'm up there too, with the C.I.T.s of '93.[^5]
+If you grew up in Montreal there's a fair chance you know somebody on that wall. You may have married one. It's possible you are one, in which case you may want to jump over to the [[traditions/plaque-culture|Plaques page]] and find yours. I'm up there too, with the C.I.T.s of '93.[^5]
 
 ![The dining hall, 1920s](../../assets/images/historical/dining-hall-c1920s.jpg)
 *The dining hall in the 1920s, before it had walls to hang anything on. Copyright All rights reserved by Kanawana.*

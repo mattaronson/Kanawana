@@ -60,7 +60,7 @@ Facts checked, voice left alone.
 
 At Matt Aronson's request this is now the foreword to a book on the camp's history, not a voice-over script. The first three paragraphs are Matt's own words, lightly edited. The camera directions, the invented people on the dock and the mentions of a film are gone, so the notes above on those no longer apply. "We'll wait" is gone too.
 
-First-person lines not from Matt, to be checked: that the finding aid lists nearly eight metres of records with T-shirts, badges, ribbons and film (f_2267), and the paragraph on the Furness steamer (f_1969). "You've already turned to the index" assumes that the book will have one.
+First-person lines not from Matt, to be checked: that the finding aid lists nearly eight metres of records with T-shirts, badges, ribbons and film (f_2267), and the paragraph on the Furness steamer (f_1969).
 
 The pennant is now dated to about 2003, on Matt's word (f_6369), which answers open question 3.
 
