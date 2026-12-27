@@ -108,7 +108,8 @@ def cut(k):
             glare.polygon(spot, fill=0)
         low = np.clip((np.mgrid[0:im.height, 0:im.width][0] - 1000) / 100, 0, 1)  # the light falls off towards the bottom
         t = np.clip((np.asarray(im.convert("L").filter(ImageFilter.MedianFilter(5))).astype(float) - 135 + 25 * low) / (50 - 20 * low), 0, 1)
-        out = Image.new("RGBA", im.size, INK + (0,))
+        t = unroll(t)
+        out = Image.new("RGBA", t.shape[::-1], INK + (0,))
     out.putalpha(Image.fromarray((t * 255).astype("uint8")))
     return out.crop(out.getchannel("A").point(lambda v: 255 if v > 40 else 0).getbbox())
 
@@ -146,6 +147,21 @@ def shirt():
     out = Image.new("RGBA", m.size, (24, 92, 58, 0))
     out.putalpha(m)
     return out.crop(m.getbbox())
+
+
+def unroll(t, far=4.2):
+    """The mug's drawing laid flat. The mug's edges in the photograph give its radius (579) and its lean (2 degrees);
+    far is how far off the camera was, in radiuses, from the curve of the rims."""
+    f, lean = 579 * math.sqrt(far ** 2 - 1), math.radians(2.06)
+    near = f / (far - 1)  # size of one radian in the middle
+    turn, up = np.meshgrid(np.arange(-1.1, 1.1, 1 / near), np.arange(-820 / near, 850 / near, 1 / near))
+    x, y = f * np.sin(turn) / (far - np.cos(turn)), f * up / (far - np.cos(turn))
+    x, y = 500 + x * math.cos(lean) + y * math.sin(lean), 819 - x * math.sin(lean) + y * math.cos(lean)
+    t = np.pad(t, 1)
+    x, y = np.clip(x + 1, 0, t.shape[1] - 1.001), np.clip(y + 1, 0, t.shape[0] - 1.001)
+    c, r = x.astype(int), y.astype(int)
+    x, y = x - c, y - r
+    return (t[r, c] * (1 - x) + t[r, c + 1] * x) * (1 - y) + (t[r + 1, c] * (1 - x) + t[r + 1, c + 1] * x) * y
 
 
 def keep_near_middle(im):
