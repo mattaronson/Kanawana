@@ -10,3 +10,9 @@ This article was split from `the-kanawana-site` and `places-and-locations` on 25
 - "A roof but no walls" changed to "its sides were open to the air": the early exterior photograph shows log half-walls.
 - The footnote's "often said to date from 1911" changed to "one recollection."
 - KB work still to do (not done here): mark f_1198 and f_2358 superseded on the date, and resolve c_049 as drawn 1919, finished 1920.
+
+## The first dining hall, 2026-12-27
+
+- Photograph found on p. 9 of *Montreal Men*, 1919 (f_6367). A board building, not the log hall of 1920.
+- Not known: builder, year, exact place, and what happened to it. A dining room and kitchen were "now provided" by the 1913 report (f_5193). Ross & Macdonald drew "YMCA Boy's Camp" buildings in 1913-1914 (CCA AP013.S1.D37, five drawings); their content is not described in anything held here, so no link to this hall is claimed.
+- The recollection of 1911 for the dining hall may belong to this building.

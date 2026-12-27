@@ -6182,6 +6182,27 @@
       "status": "acquired",
       "priority": null,
       "acquisition_batch": "operator-2026-12-26"
+    },
+    {
+      "id": "img_first_dining_hall_1919",
+      "title": "Kanawana's first dining hall, 1919",
+      "date": "1919",
+      "date_precision": "year",
+      "source": "Montreal Men, annual report of the YMCA of Montreal, 1919, p. 9",
+      "source_ref": "YMCA of Montreal fonds, Concordia University, on the Internet Archive",
+      "source_url": "https://archive.org/details/sgw-ymca-annual-report-1919-montreal-men",
+      "rights": "Published 1919; public domain in Canada.",
+      "linked_facts": [
+        "f_6367"
+      ],
+      "suggested_articles": [
+        "dining-hall"
+      ],
+      "target_filename": "1919-montreal-men-first-dining-hall.jpg",
+      "filename": "1919-montreal-men-first-dining-hall.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "archive-2026-12-27"
     }
   ],
   "moving_images": [
