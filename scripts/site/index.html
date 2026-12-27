@@ -145,7 +145,7 @@ function home(){
 }
 // People are listed by family name. The pages about groups of people come after them.
 const FAMILY={'hedley-dimock':'Dimock Hedley','terry-mosher':'Mosher Terry','cushing-family':'Cushing','kidd-brothers':'Kidd','page-family':'Pagé'};
-const GROUPS=['boys-work-secretaries','staff-1920s','staff-of-1977','section-directors','kanawana-committee','local-advisory-committee','multi-year-index','ross-seaman-fund'];
+const GROUPS=['boys-work-secretaries','staff-1920s','staff-1970s','staff-of-1977','camp-perrot-staff','section-directors','kanawana-committee','local-advisory-committee','multi-year-index','ross-seaman-fund'];
 const key=a=>{if(a.cat!=='people'||GROUPS.includes(a.id))return a.title;if(FAMILY[a.id])return FAMILY[a.id];const w=a.title.split(' ');return w.pop()+' '+w.join(' ')};
 const groupOf=a=>GROUPS.includes(a.id)?'Groups and lists':a.group;
 function cat(c){
