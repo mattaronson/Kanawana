@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 7761,
+  "fact_count": 7762,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -137925,6 +137925,23 @@
         "Claude (caretaker)"
       ],
       "date_ref": "1999",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7800",
+      "claim": "THE 7,000 KM PADDLE WAS GIVEN TO FORMER KANAWANA TRIPPERS IN ABOUT 2004. Matt Aronson, in a comment on the private site, 27 December 2026: \"former Kanawana Trippers, in approximately 2004\". The comment came without a marked place on the page; it was read as being about this paddle, the only undated plaque for a trip. The paddle itself names Jennifer Kaufman and Louis Lessard and has no year (f_1587).",
+      "sources": [
+        "src_oral_aronson_7000km_paddle_2026"
+      ],
+      "confidence": "user_knowledge",
+      "category": "canoe_trips",
+      "entities": [
+        "Jennifer Kaufman",
+        "Louis Lessard"
+      ],
+      "date_ref": "c. 2004",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "manual"

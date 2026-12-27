@@ -118,6 +118,7 @@ For the jokes, the poems and the dog, see [[traditions/plaque-culture|What the P
 | About 2003 | ["We experienced the power of nature"](../../assets/images/plaques/cabin.jpg). Each name is on its own tag. |
 | 2004 | [Co-Jokes!](../../assets/images/plaques/co-jokers-2004.jpg). |
 | 2004 | [Rangers](../../assets/images/plaques/rangers-2004.jpg). |
+| About 2004 | [7,000 km expedition](../../assets/images/plaques/7000-km-expedition.jpg). A paddle given to two former Kanawana Trippers for a very long trip. |
 | 2005 | [Rangers](../../assets/images/plaques/rangers-2005.jpg). |
 | 2005 | [Swazi trip: "It's all protein!"](../../assets/images/plaques/swazi-trip-2005.jpg). |
 | 2006 | [Coureurs de Bois](../../assets/images/plaques/c-de-bs-staff-2006.jpg). |
@@ -162,7 +163,6 @@ For the jokes, the poems and the dog, see [[traditions/plaque-culture|What the P
 | 2010 | ["A bedtime story with Lookout," 4th session](../../assets/images/plaques/lookout-tent-2010.jpg). |
 | 2010 | [Voyageurs, 3rd session](../../assets/images/plaques/voyageurs-2010.jpg). |
 | 2010 | [Voyageurs, "Ashuapmushuan Explosion"](../../assets/images/plaques/voyageurs-trip-2010.jpg). |
-| Year not known | [7,000 km expedition](../../assets/images/plaques/7000-km-expedition.jpg). A paddle given to two campers for a very long trip. |
 | Year not known | [Names on birch bark](../../assets/images/plaques/dsc-0559.jpg). The bark is torn, and some names are incomplete. |
 | Probably the 2000s | [The bus](../../assets/images/plaques/dsc-0587.jpg). Names in the windows and on the wheels. |
 | Year not known | [Kanawana](../../assets/images/plaques/dsc-0684.jpg). The names have worn away. |
