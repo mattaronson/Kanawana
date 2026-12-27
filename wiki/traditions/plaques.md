@@ -34,7 +34,7 @@ For the jokes, the poems and the dog, see [[traditions/plaque-culture|What the P
 | 1965 | [Junior counsellors](../../assets/images/plaques/jc-1965.jpg). |
 | 1968 | [Councillors Without Portfolio](../../assets/images/plaques/councillors-1968.jpg). |
 | 1968 | [Western Day trophy](../../assets/images/plaques/western-day-1968.jpg). The winners were the Cowboys. It has no names. |
-| 1970 | [CITs and junior counsellors](../../assets/images/plaques/cit-jc-1970.jpg). |
+| 1970 | [Training Camp (TC)](../../assets/images/plaques/cit-jc-1970.jpg). TC stood for Training Camp. It was made up of CITs and Junior Counsellors, the JCs. |
 | 1972 | [Kanawana's first all-female canoe trip](../../assets/images/plaques/kanawanas-first-all-female-trip-1972.jpg). |
 | 1972 | [Viking Day](../../assets/images/plaques/viking-day-1972.jpg). The winner was Sweden. It has no names. |
 | 1973 | [Senior Girls, Taureau Reservoir](../../assets/images/plaques/senior-girls-1973.jpg). |

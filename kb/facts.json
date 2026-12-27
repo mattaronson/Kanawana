@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 7759,
+  "fact_count": 7760,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -137893,6 +137893,22 @@
         "Kevin Slezak"
       ],
       "date_ref": "c. 2010",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7798",
+      "claim": "\"TC\" ON THE 1970 PLAQUE STOOD FOR TRAINING CAMP. Matt Aronson, in a comment on the private site, 27 December 2026: '\"TC\" stood for \"Training Camp\", and was made up of CITs and Junior Councillors (\"JCs\")'.",
+      "sources": [
+        "src_oral_aronson_training_camp_2026"
+      ],
+      "confidence": "user_knowledge",
+      "category": "programs",
+      "entities": [
+        "Training Camp"
+      ],
+      "date_ref": "1970",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "manual"
