@@ -390,6 +390,12 @@ def _(p):
     p.text(206, 1556, "C.I.T. Site", 26)
 
 
+@new("ranger-site-2", (95, 1430, 330, 1580), 2000, 2020, "The C.I.T. Site is the Ranger Site again")
+def _(p):
+    tents(p, [(150, 1512), (200, 1524)], .85)
+    p.text(206, 1556, "Ranger Site", 26)
+
+
 @new("washrooms", (2050, 905, 2200, 1010), 2000, 2020, "Washrooms that make compost, where Grand Portage stood")
 def _(p):
     p.house(2094, 960, 58, 28, 16, 13, 5, "dark")
@@ -401,7 +407,7 @@ def _(p):
     p.text(2350, 1291, "Beach Lodge", 26, 0, False)
 
 
-@new("ropes", (2110, 580, 2290, 745), 2020, 2020, "A ropes course")
+@new("ropes", (2110, 580, 2290, 745), 1990, 2020, "A ropes course")
 def _(p):
     a, b = (2150, 600), (2246, 612)
     for x, y in (a, b):
@@ -415,9 +421,84 @@ def _(p):
     p.text(2198, 722, "Ropes Course", 24)
 
 
+# Out on the water. They come and go without a word, so they are never drawn in red
+def sailboat(p, x, y, s, sail, lean=0):
+    f = lambda u, v: (x + (u + v * lean) * s, y + v * s)
+    p.shape([f(2, -6), f(2, -52), f(27, -10)], 1.8, sail)
+    p.shape([f(-3, -8), f(-1, -46), f(-19, -10)], 1.6)
+    p.line([f(0, 0), f(0, -55)], 2.4, 0)
+    p.shape(smooth([f(-25, -4), f(26, -4), f(17, 7), f(-16, 7), f(-25, -4)], 2), 2, (178, 34, 34))
+    p.line([f(-32, 11), f(-12, 12)], 1.2, .3)
+    p.line([f(2, 13), f(30, 11)], 1.2, .3)
+
+
+def kayak(p, x, y, s, hull, flip=1):
+    f = lambda u, v: (x + u * s * flip, y + v * s)
+    p.line([f(-23, -22), f(21, 0)], 2, 0)
+    for a in ((-23, -22), (21, 0)):
+        p.shape(smooth([f(a[0] - 7, a[1] - 4), f(a[0] + 1, a[1] - 4), f(a[0] + 7, a[1] + 3), f(a[0] - 1, a[1] + 3), f(a[0] - 7, a[1] - 4)], 3), 1.2, (246, 201, 79))
+    p.shape(smooth([f(-7, 0), f(-7, -14), f(0, -18), f(7, -13), f(7, 0)], 3) + [f(-7, 0)], 1.6, (178, 34, 34))
+    p.shape(smooth([f(6 * math.cos(i * .7), -24 + 6 * math.sin(i * .7)) for i in range(10)], 2), 1.6)
+    p.line([f(-6, -10), f(-10, -16)], 2, 0)
+    p.line([f(6, -10), f(7, -7)], 2, 0)
+    p.shape(smooth([f(-37, -4), f(-12, -3), f(12, -3), f(37, -4), f(18, 7), f(-18, 7), f(-37, -4)], 4), 2, hull)
+    p.line([f(-34, 12), f(-14, 13)], 1.2, .3)
+    p.line([f(4, 14), f(32, 12)], 1.2, .3)
+
+
+@new("sail-1", (1600, 745, 1690, 835), 1970, 1990, "")
+def _(p):
+    sailboat(p, 1642, 814, 1, (251, 243, 223), .06)
+
+
+@new("sail-2", (2170, 1262, 2260, 1352), 1970, 1990, "")
+def _(p):
+    sailboat(p, 2214, 1330, 1, (246, 201, 79), -.05)
+
+
+@new("sail-3", (2376, 1592, 2470, 1692), 1970, 1990, "")
+def _(p):
+    sailboat(p, 2420, 1670, 1.1, (251, 243, 223), .05)
+
+
+@new("kayak-1", (1597, 760, 1690, 830), 2000, 2020, "")
+def _(p):
+    kayak(p, 1642, 804, 1, (246, 201, 79))
+
+
+@new("kayak-2", (2168, 1280, 2262, 1350), 2000, 2020, "")
+def _(p):
+    kayak(p, 2214, 1326, 1, (92, 150, 84), -1)
+
+
+@new("kayak-3", (2374, 1620, 2468, 1692), 2000, 2010, "")
+def _(p):
+    kayak(p, 2420, 1668, 1.05, (222, 122, 48))
+
+
+@new("fishing", (2346, 1590, 2500, 1700), 2020, 2020, "")
+def _(p):
+    f = lambda u, v: (2412 + u * 1.1, 1670 + v * 1.1)
+    p.line([f(7, -17), f(24, -27), f(46, -52)], 1.8, 0)
+    p.line(smooth([f(46, -52), f(56, -30), f(58, 8)], 5), 1, 0)
+    p.line([f(52, 9), f(64, 9)], 1.2, 0)
+    p.shape(smooth([f(-9, 0), f(-9, -17), f(-1, -23), f(7, -16), f(6, 0)], 3) + [f(-9, 0)], 1.8, (178, 34, 34))
+    p.line([f(-4, -14), f(3, -10), f(8, -17)], 2.4, 0)
+    p.shape(smooth([f(-1 + 7 * math.cos(i * .7), -29 + 7 * math.sin(i * .7)) for i in range(10)], 2), 1.6)
+    p.shape([f(-14, -32), f(13, -32), f(6, -35), f(4, -41), f(-6, -41), f(-8, -35)], 1.6, (246, 201, 79))
+    p.shape(smooth([f(-36, -8), f(-12, -3), f(14, -3), f(36, -9)], 3) + [f(29, 9), f(-29, 9)], 2.2, (166, 120, 74))
+    p.line([f(-33, -1), f(33, -2)], 1.2, .2)
+    p.line([f(10, -1), f(-18, 13)], 2, 0)
+    p.line([f(-46, 15), f(-20, 16)], 1.2, .3)
+    p.line([f(2, 17), f(34, 15)], 1.2, .3)
+
+
+QUIET = ("n-", "sail-", "kayak-", "fishing")
+
+
 SAYS = {"becsies": "A second camp over the hill, on Lac des Becscies", "chapel": "The Chapel", "junior": "The first tents on Lake Kanawana", "waterfront": "The lower pavilion, the wharf and the chute",
         "hospital": "The Hospital", "dining": "The Dining Hall", "chief": "The Chief's Cabin", "wigwam": "The Wigwam", "lodge": "The Lodge", "juvenile": "Cabins for the Juveniles",
-        "craftshop": "A craft shop", "divers": "A diving tower", "golf": "A golf course", "logcabin": "A log cabin", "bridge": "A bridge over the Suez", "gate": "The gate", "lookout": "The Lookout"}
+        "craftshop": "A craft shop", "divers": "High diving boards", "golf": "A golf course", "logcabin": "A log cabin", "bridge": "A bridge over the Suez", "gate": "The gate", "lookout": "The Lookout"}
 GONE = {"long-house": "The Long House", "grand-portage": "Grand Portage", "farm": "The Farmhouse", "waterfront": "The lower pavilion", "golf": "The golf course", "ritz": "The Ritz", "logcabin": "The log cabin", "becsies": "The camp on Lac des Becscies"}
 
 
@@ -499,7 +580,7 @@ def ground(k=1):
         box = tuple(int(v) for v in box)
         p = Pen(box, k)
         p.line(pts, 6, .5)
-        out[f"shore-{i}"] = (p.done(), box, 1890, 2020, "", under)
+        out[f"shore-{i}"] = (p.done(), box, 1880, 2020, "", under)
     for name, (box, a, b, says, f) in NEW.items():
         p = Pen(box, k)
         f(p)
@@ -527,7 +608,7 @@ def main():
     for name, (s, box, a, b, says, under) in pieces.items():
         sheet.paste(s, spots[name])
         out.append({"n": name, "x": round(box[0]), "y": round(box[1]), "w": s.width, "h": s.height, "u": spots[name][0], "v": spots[name][1],
-                    "a": a, "b": b, **({"say": says} if says else {}), **({"under": under} if under else {}), **({"gone": GONE[name]} if name in GONE else {})})
+                    "a": a, "b": b, **({"say": says} if says else {}), **({"under": under} if under else {}), **({"gone": GONE[name]} if name in GONE else {}), **({"still": 1} if name.startswith(QUIET) else {})})
     sheet.save(HERE / "pieces.webp", quality=80, method=6)
     # the same in red, for the decade in which a piece is new
     r, g, b, a = sheet.split()

@@ -10,7 +10,7 @@ import sys
 
 from PIL import Image, ImageDraw, ImageFont
 
-from draw import INK, PAPER, SIZE, ground, smooth, standing
+from draw import INK, PAPER, QUIET, SIZE, ground, smooth, standing
 from ink import HERE
 from logos import LOGOS, fitted
 
@@ -57,7 +57,7 @@ def main():
         im = base.copy()
         for n in standing(pieces, decade) + ([n for n in pieces if n.startswith("sj-")] if first_lake else []):
             s, box, a, *_ = pieces[n]
-            if mark and a == decade and not pieces[n][5]:
+            if mark and a == decade and not pieces[n][5] and not n.startswith(QUIET):
                 r, g, b, al = s.split()
                 s = Image.merge("RGBA", (r.point(lambda v: round(170 + v * .31)), g.point(lambda v: max(0, round(v * 1.09 - 22))), b.point(lambda v: round(v * .9 + 6)), al))
             im.paste(s, (round(box[0] * K), round(box[1] * K)), s)

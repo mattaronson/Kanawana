@@ -183,7 +183,15 @@ def main():
     lead_photos = json.loads((HERE / "photos.json").read_text())
     for v in lead_photos.values():
         v["src"], v["w"], v["h"] = s.image("assets/" + v.pop("file"), a.root, v.pop("crop"))
-    pack(a.out, arts, json.dumps([s.plaques, lead_photos]) + (HERE / "index.html").read_text())
+    # what opens when something on the map is clicked
+    tales = json.loads((HERE / "map/stories.json").read_text())
+    heads = {x["id"]: set(re.findall(r"<h[23]>(.*?)</h[23]>", x["html"])) for x in arts}
+    for t in tales["places"] + tales["events"] + tales["logos"]:
+        if t["article"] not in heads or t.get("heading") and plain(t["heading"]) not in {plain(h) for h in heads[t["article"]]}:
+            sys.exit(f"map/stories.json: {t['title']}: no such place in the wiki: {t['article']} {t.get('heading', '')}")
+        if t.get("photo"):
+            t["pic"] = dict(zip(("src", "w", "h"), s.image(t.pop("photo"), a.root)))
+    pack(a.out, arts, json.dumps([s.plaques, lead_photos, tales]) + (HERE / "index.html").read_text())
     (a.out / "articles.json").write_text("[\n" + ",\n".join(json.dumps(x, ensure_ascii=False) for x in arts) + "\n]\n")
     (a.out / "plaques.json").write_text(json.dumps(s.plaques, ensure_ascii=False, separators=(",", ":")) + "\n")
     drawings = sorted(a.drawings.glob("*.webp")) if a.drawings else []
@@ -193,7 +201,8 @@ def main():
     page = (HERE / "index.html").read_text()
     for part in ("voyage.css", "voyage.js"):
         page = page.replace(f"/* {part} */", (HERE / part).read_text().rstrip())
-    page = page.replace("/* map */", "const MAP=" + (HERE / "map/pieces.json").read_text().strip() + ";\nconst LOGOS=" + json.dumps([x[3] for x in logos.LOGOS], ensure_ascii=False) + ";")
+    page = page.replace("/* map */", "const MAP=" + (HERE / "map/pieces.json").read_text().strip() + ";\nconst LOGOS=" + json.dumps([x[3] for x in logos.LOGOS], ensure_ascii=False)
+                        + ";\nconst TALES=" + json.dumps(tales, ensure_ascii=False) + ";")
     logos.sheet(a.out / "img/map-logos.webp")
     for f in ("base", "pieces", "pieces-new"):
         shutil.copy(HERE / f"map/{f}.webp", a.out / "img" / f"map-{f}.webp")

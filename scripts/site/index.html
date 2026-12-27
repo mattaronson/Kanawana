@@ -139,7 +139,7 @@ function home(){
   const f=A.foreword;
   main.innerHTML=`<div class="homewrap"><section class="hero">${pic(site.photos.hero)}<div class="title"><div class="wrap"><span class="pen"><img src="img/pennant.webp" width="570" height="1000" alt="Green felt YMCA pennant with the camp crest"></span><i>The history of</i><h1>Kamp Kanawana</h1></div></div></section>
   ${f?`<section class="fore"><div class="wrap"><p>${esc(f.lead)}</p><p class="small">${esc(f.byline)}</p><a class="go" href="#foreword">Read the foreword</a></div></section>`:''}
-  <section class="wrap voyage"><h2 class="big">Which way?</h2><p>Put in before 1894 and paddle through to today. Every stop is a decade at camp, and the map changes as you go.</p><div id="voyage"></div></section>
+  <section class="wrap voyage"><h2 class="big">Which way?</h2><p>Put in before 1894 and paddle through to today. Every stop is a decade at camp, and the map changes as you go. Buildings, places and the yellow flags open up when you choose them.</p><div id="voyage"></div></section>
   <section class="band"><div class="wrap"><h2 class="big">Stories to start with</h2><div class="tiles">${STORIES.filter(s=>A[s]?.img).slice(0,5).map(s=>`<a href="#${s}">${pic(site.photos[s]||A[s].img,'loading="lazy"')}<h3>${esc(A[s].title)}</h3></a>`).join('')}</div></div></section></div>`;
   voyage($('#voyage'),A);
 }
@@ -253,6 +253,7 @@ function route(){
   $('#note')?.remove();
   if(/^fn/.test(h))return;
   if(/^y(\d{4}s?|Year)$/.test(h)&&shown==='plaques'){document.getElementById(h)?.scrollIntoView();return}
+  const [page,part]=h.split('@');h=page;
   const spot=h.startsWith('plaques/')&&h.slice(8);if(spot)h='plaques';
   const c=h.startsWith('cat-')&&h.slice(4),a=A[h];
   shown=h;q.value='';
@@ -261,6 +262,7 @@ function route(){
   document.body.classList.toggle('home',!on);$('#nav').innerHTML=links(on);$('#foot').innerHTML=links();if(site.drawings.length)$('#credit').textContent='Artwork: Matt Aronson.';
   document.title=(a?a.title+' - ':'')+'Kanawana wiki';
   scrollTo(0,0);if(spot)point(spot);
+  if(part)[...main.querySelectorAll('.body h2,.body h3')].find(x=>shape(x.textContent).replace(/ /g,'-')===part)?.scrollIntoView();
 }
 document.addEventListener('click',e=>{
   const ref=e.target.closest('.footnote-ref'),back=e.target.closest('.footnote-backref'),z=e.target.closest('.zoom'),old=$('#note');
