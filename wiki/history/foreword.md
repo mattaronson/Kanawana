@@ -15,11 +15,11 @@ A map, it turns out, is a critical tool. Mine was a finding aid from Concordia U
 
 One of those trails went looking for a steamship. The camp's own history says that its name was suggested by a Mr. Charlton, because it was "like the name of a Furness Steamer."[^2] No Furness ship called *Kanawana* has turned up. But looking for it is a fine way to get to know Mr. Charlton, which is how portages work.
 
-So here is where the trail goes.
+Another signpost was the physical history that Kanawanians documented and left for themselves. One of the richest sources of Kanawana's institutional memory is in the heart of Camp itself: the Dining Hall, for you see...
 
-North of Montreal, near Saint-Sauveur, there is a lake, and beside the lake there is a summer camp, and in the summer camp there is a dining hall, and on the walls of the dining hall there are names.
+North of Montreal, up near the town of Saint-Sauveur-des-Monts, there is a lake, and on that lake there is a camp, a fine camp, a Kanawanian camp. And in that camp, there is a dining hall, a fine hall, a Kanawanian hall. And on the walls of the hall, there are plaques... fine plaques, Kanawanian plaques. And on those plaques, there are names. Fine names, Kanawanian names. And in the names, there is our story. A fine story. A Kanawanian story...
 
-They are painted on planks, mostly. There's a set on a moose antler. There's a plaque cut in the shape of a bone, from 1995, which was Joanna Hoad's first summer as director. Hoad was the first woman to have the job.[^3] She also had a dog.
+The plaques are painted on planks, mostly. There's a set on a moose antler. There's a plaque cut in the shape of a bone, from 1995, which was Joanna Hoad's first summer as director. Hoad was the first woman to have the job.[^3] She also had a dog.
 
 Officially the room is called Salle Julien Tassé, after the caretaker, who looked after the place for more than thirty years and outlasted at least eight directors.[^4] Everybody calls it the dining hall.
 

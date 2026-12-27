@@ -63,3 +63,5 @@ At Matt Aronson's request this is now the foreword to a book on the camp's histo
 First-person lines not from Matt, to be checked: that the finding aid lists nearly eight metres of records with T-shirts, badges, ribbons and film (f_2267), and the paragraph on the Furness steamer (f_1969). "You've already turned to the index" assumes that the book will have one.
 
 The pennant is now dated to about 2003, on Matt's word (f_6369), which answers open question 3.
+
+Later the same day the passage from "Another signpost was" to "A Kanawanian story..." was replaced with Matt's own text. Spelling corrected; the word "signpost" was added so that it does not read as another wrong trail.
