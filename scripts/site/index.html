@@ -36,7 +36,8 @@ header input::placeholder{color:#d5dccd;opacity:1}
 .hero .title{position:absolute;inset:auto 0 0;z-index:2}
 .hero i{font:400 clamp(26px,3vw,40px)/1 'Kaushan Script',cursive;color:var(--yellow)}
 .hero h1{font-size:clamp(56px,12.2vw,176px);line-height:.88;margin:8px 0 0 -4px;color:var(--pale)}
-.pen{position:absolute;z-index:3;right:max(2vw,calc(50% - 600px));bottom:-150px;width:clamp(150px,24vw,310px);transform:rotate(14deg);filter:drop-shadow(0 16px 16px #0008)}
+.pen{display:block;position:relative;width:clamp(230px,31vw,420px);aspect-ratio:1014/339;margin:0 0 20px;transform:rotate(-3deg);transform-origin:0 100%;filter:drop-shadow(0 8px 10px #0008)}
+.pen img{position:absolute;left:44.1%;top:36.9%;width:56.2%;transform:translate(-50%,-50%) rotate(65deg)}
 .homewrap{overflow-x:clip}
 .fore{background:var(--green);color:var(--pale);padding-block:44px 84px}
 .fore p{font-size:clamp(21px,2.3vw,29px);line-height:1.45;max-width:26em;width:66%;margin:0}.fore .small{width:auto;font-size:15px;color:#cfd8c4;margin-top:14px}
@@ -88,9 +89,25 @@ footer p{margin:30px 0 0;max-width:60ch;font-size:15px}
 dialog{border:0;padding:0;background:none;max-width:94vw;max-height:94vh;color:var(--pale)}dialog::backdrop{background:#0e1526ee}
 dialog img{max-height:80vh;margin:auto;border:9px solid #fff}dialog p{font-size:15px;line-height:1.5;text-align:center;margin:12px auto;max-width:60ch}
 dialog button{display:block;margin:auto;min-height:44px;padding:0 22px;border-radius:4px;border:1px solid var(--pale);background:none}
-@media(max-width:760px){.fore p{width:100%}.pen{width:110px;bottom:auto;top:215px}.signs,.lead{grid-template-columns:minmax(0,1fr)}.signs{gap:24px;padding-block:60px}.signs>div img{width:150px}.signs>div .arms{width:min(270px,80%);margin-inline:auto}.signs b{flex-basis:5.6em;font-size:19px}.signs a{padding-inline:16px 40px;gap:12px;font-size:16px}
+article.wide{max-width:1360px}
+#find{position:sticky;top:0;z-index:4;max-width:none;background:var(--green);color:var(--pale);padding:16px clamp(14px,2vw,24px);border-radius:4px;margin:26px 0 8px}
+#find label{display:block;font:400 21px/1.2 var(--slab);margin-bottom:10px}
+#find input{width:100%;min-height:50px;padding:8px 16px;font-size:18px;background:var(--pale);color:var(--ink);border:0;border-radius:4px}
+#find ul{list-style:none;margin:10px 0 0;padding:0;max-height:min(44vh,420px);overflow:auto;background:var(--pale);color:var(--ink);border-radius:4px}#find ul:empty{display:none}
+#find li{margin:0;border-bottom:1px solid var(--line)}#find li button{display:block;width:100%;min-height:48px;padding:9px 16px;border:0;background:none;text-align:left;line-height:1.4}
+#find li button:hover,#find li button:focus-visible{background:#f0dfb2}#find li span{color:var(--soft)}#find li p{margin:0;padding:12px 16px;font-size:16px}
+#said{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:10px 0 0!important;line-height:1.4}#said:empty{display:none}
+#said button{min-height:44px;padding:0 16px;border:0;border-radius:4px;background:var(--yellow);color:#1b2a1f;font-weight:700}
+#decades{display:flex;flex-wrap:wrap;gap:0 18px;margin:8px 0 0}#decades a{line-height:44px;font-weight:600}
+#wall{max-width:none;display:flex;flex-wrap:wrap;gap:0 40px}#wall section{max-width:100%}#wall h2{margin:1.5em 0 .5em;font-size:34px;scroll-margin-top:130px}
+.hang{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start}.hang img{width:100%}
+.body .hang figure{float:none;clear:none;margin:0;padding:10px 10px 12px;width:auto;flex:0 1 max(170px,calc(var(--r)*250px + 20px))}
+.hang figcaption{font-size:15px}.hang figcaption b{color:var(--ink)}.hang figcaption span{display:block}
+.hang figure.hit{outline:6px solid var(--red);outline-offset:3px}
+@media(max-width:760px){.fore p{width:100%}.signs,.lead{grid-template-columns:minmax(0,1fr)}.signs{gap:24px;padding-block:60px}.signs>div img{width:150px}.signs>div .arms{width:min(270px,80%);margin-inline:auto}.signs b{flex-basis:5.6em;font-size:19px}.signs a{padding-inline:16px 40px;gap:12px;font-size:16px}
 .tiles a,.tiles a:first-child{grid-column:1/-1;height:280px}.band{padding-block:60px}.lead{padding-top:36px}.list,.rel{columns:1}header form{flex:1 1 100%}nav{gap:0 18px}nav a{font-size:16px}
-.body figure,.body figure.wide{float:none;width:100%;margin:24px 0}.body figure.tall{float:none;width:78%;margin:24px 0}}
+.body figure,.body figure.wide{float:none;width:100%;margin:24px 0}.body figure.tall{float:none;width:78%;margin:24px 0}
+.body .hang figure{flex-basis:max(150px,calc(var(--r)*230px + 20px));max-width:100%}#find label{font-size:18px}}
 @media print{header,footer{display:none}}
 </style>
 </head>
@@ -109,10 +126,10 @@ const $=(s,r=document)=>r.querySelector(s),main=$('#main'),q=$('#q'),box=$('#box
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const cut=(s,n)=>s.length>n?s.slice(0,n).replace(/\s+\S*$/,'')+'…':s;
 const YEARS=[['Before 1894','before-1894'],['1894','founding-1894'],['1910','first-years-at-lake-kanawana'],['1920s and 30s','interwar-era'],['1939 to 1945','wartime-kanawana'],['1967','centennial-1967'],['1968','coeducation-gender'],['1980s','kanawana-in-the-1980s'],['1994','centennial-1994'],['Now','kanawana-today']];
-const STORIES=['canoe-trips','swimming-at-kanawana','a-day-at-camp','plaque-culture','dining-hall','kanawana-birthdays','oldest-camp-question','plaque-culture','girls-at-a-boys-camp','before-1894','fires-of-friendship','between-centennials','circus-and-cuckoo-day','les-voyageurs-de-la-verendrye','myths-and-legends','wartime-kanawana'];
+const STORIES=['canoe-trips','swimming-at-kanawana','a-day-at-camp','plaque-culture','dining-hall','kanawana-birthdays','oldest-camp-question','plaques','girls-at-a-boys-camp','before-1894','fires-of-friendship','between-centennials','circus-and-cuckoo-day','les-voyageurs-de-la-verendrye','myths-and-legends','wartime-kanawana'];
 const BLURB={history:'The story in order, from the first camp in 1894 to now.',people:'The directors, staff, donors and campers who made the place, and a few who became famous for something else.',site:'The lake, the land, the buildings and the camps that came before and beside it.',traditions:'Songs, games, plaques, canoe trips and what a day at camp was like.',connections:'The YMCA, the camping movement and the other camps.',documents:'Kanawana on film, on air and in its own newspaper.',meta:'Where all this comes from.'};
 const FIRST=['timeline-overview','directors-index','the-kanawana-site','places-and-locations','programs-activities','traditions-and-culture','ymca-quebec-history','canadian-camping-movement','quebec-camp-landscape','kanawana-in-media','sources-index','notable-alumni'];
-let A={},all=[],site;
+let A={},all=[],site,P;
 const pic=(p,extra='')=>p?`<img ${extra} src="${esc(p.src)}" width="${+p.w}" height="${+p.h}" alt="${esc(p.alt||p.cap)}">`:'';
 const row=a=>`<a class="row" href="#${a.id}"><h3>${esc(a.title)}</h3><p>${esc(cut(a.lead,150))}</p></a>`;
 const NAV={traditions:'Traditions',documents:'Media'};
@@ -121,7 +138,7 @@ const SIGN=['#a13f23','#2f6b49','#93640c','#23506b'],TILT=['-.7deg','.5deg','-.3
 const links=on=>site.cats.map(([k,n])=>`<a href="#cat-${k}"${k===on?' aria-current="page"':''}>${NAV[k]||n}</a>`).join('');
 function home(){
   const f=A.foreword;
-  main.innerHTML=`<div class="homewrap"><section class="hero">${pic(site.photos.hero)}<img class="pen" src="img/pennant.webp" width="570" height="1000" alt="Green felt YMCA pennant with the camp crest"><div class="title"><div class="wrap"><i>The history of</i><h1>Kamp Kanawana</h1></div></div></section>
+  main.innerHTML=`<div class="homewrap"><section class="hero">${pic(site.photos.hero)}<div class="title"><div class="wrap"><span class="pen"><img src="img/pennant.webp" width="570" height="1000" alt="Green felt YMCA pennant with the camp crest"></span><i>The history of</i><h1>Kamp Kanawana</h1></div></div></section>
   ${f?`<section class="fore"><div class="wrap"><p>${esc(f.lead)}</p><p class="small">${esc(f.byline)}</p><a class="go" href="#foreword">Read the foreword</a></div></section>`:''}
   <section class="wrap signs"><div><h2 class="big">Which way?</h2>${site.drawings.includes('arms')?'<img class="arms" src="img/arms.webp" width="748" height="1078" alt="Arms with a birch torch, red paddle and green axe on a navy and green shield, and the motto Non Nobis Solum">':'<img src="img/k.webp" width="612" height="700" alt="Green felt letter K, a camp award from about 1940">'}</div><ol>${YEARS.filter(y=>A[y[1]]).map(([y,s],i)=>`<li><a href="#${s}" style="--c:${SIGN[i%4]};--r:${TILT[i%4]}"><b>${y}</b><span>${esc(A[s].title)}</span></a></li>`).join('')}</ol></section>
   <section class="band"><div class="wrap"><h2 class="big">Stories to start with</h2><div class="tiles">${STORIES.filter(s=>A[s]?.img).slice(0,5).map(s=>`<a href="#${s}">${pic(site.photos[s]||A[s].img,'loading="lazy"')}<h3>${esc(A[s].title)}</h3></a>`).join('')}</div></div></section></div>`;
@@ -138,33 +155,98 @@ function article(a){
   const li=x=>`<li><a href="#${x.id}">${esc(x.title)}</a></li>`;
   const when=a.updated?new Date(a.updated+'T12:00').toLocaleDateString('en-CA',{year:'numeric',month:'long',day:'numeric'}):'';
   // a.html is built from our own Markdown by build.py
-  main.innerHTML=`<article><div class="small"><a href="#home">Home</a> / <a href="#cat-${a.cat}">${n}</a></div><h1>${esc(a.title)}</h1>${a.byline?`<p class="small">${esc(a.byline)}</p>`:''}
+  main.innerHTML=`<article${a.id==='plaques'?' class="wide"':''}><div class="small"><a href="#home">Home</a> / <a href="#cat-${a.cat}">${n}</a></div><h1>${esc(a.title)}</h1>${a.byline?`<p class="small">${esc(a.byline)}</p>`:''}${a.id==='plaques'?'<div id="find"></div>':''}
   <div class="body">${a.html}</div>
   ${rel.length?`<section class="end"><h2>Read next</h2><ul class="rel">${rel.slice(0,12).map(s=>li(A[s])).join('')}</ul></section>`:''}
   ${back.length?`<details class="end"><summary>Also mentioned in ${back.length} other article${back.length>1?'s':''}</summary><ul class="rel">${back.map(li).join('')}</ul></details>`:''}
   ${a.sources?`<details class="end" id="src"><summary>Notes and sources</summary><div class="src">${a.sources}</div></details>`:''}
   ${when?`<p class="small" style="margin:28px 0 0">Last updated ${when}</p>`:''}</article>`;
+  if(a.id==='plaques')finder();
+}
+// The Plaques page. shape() must stay the same as shape() in plaques.py
+const shape=s=>s.normalize('NFKD').replace(/[^\x00-\x7f]/g,'').toLowerCase().replace(/'/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const near=(a,b)=>{if(Math.abs(a.length-b.length)>2)return 9;let d=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const n=[i];for(let j=1;j<=b.length;j++)n[j]=Math.min(n[j-1]+1,d[j]+1,d[j-1]+(a[i-1]!==b[j-1]));d=n}return d[b.length]};
+// What is typed can mix names and years: "aronson", "Matt 1993", "1995", "'95", "90s", "rangers 1964"
+function look(t){
+  const words=[];let from,to;
+  for(const w of shape(t).split(' ')){const m=w.match(/^(\d{4}|\d{2})(s?)$/);
+    if(m&&!to){let y=+m[1];if(y<100)y+=y<30?2000:1900;from=y;to=m[2]?y+9:y}else if(w)words.push(w)}
+  const inYear=(p,y)=>!to||(y?y>=from&&y<=to:p.y&&p.y<=to&&p.to>=from),has=(k,ws)=>ws.every(w=>(' '+k).includes(' '+w));
+  const out=[];
+  if(words.length){
+    for(const n of P.people){const f=n.k.split(' | ').filter(k=>has(k,words));if(!f.length)continue;
+      const exact=f.some(k=>words.every(w=>k.split(' ').includes(w)))?0:1;
+      n.p.forEach(([i,y,as,low],at)=>inYear(P.plaques[i],y)&&out.push({s:exact,i,n,at,y,as,low}))}
+    P.plaques.forEach((p,i)=>has(p.k,words)&&inYear(p)&&out.push({s:2,i}));
+  }else if(to)P.plaques.forEach((p,i)=>inYear(p)&&out.push({s:p.y>=from&&p.y<=to&&p.y===p.to?0:1,i}));
+  return out.sort((a,b)=>a.s-b.s);
+}
+function close(t){
+  const words=shape(t).split(' ').filter(w=>w.length>3&&!/\d/.test(w)),out=[];
+  if(words.length)for(const n of P.people){const k=n.k.split(/ \| | /);const d=words.map(w=>Math.min(...k.map(x=>near(w,x))));if(d.every(x=>x<=(words.length>1?2:1)))out.push([d.reduce((a,b)=>a+b),n])}
+  return out.sort((a,b)=>a[0]-b[0]).slice(0,8).map(x=>({s:3,i:x[1].p[0][0],n:x[1],at:0,y:x[1].p[0][1],as:x[1].p[0][2],low:x[1].p[0][3]}));
+}
+const place=h=>{const p=P.plaques[h.i];return `${esc(p.t)}, ${esc(h.y||(p.y?p.w.toLowerCase():'year not known'))}`};
+function finder(){
+  const f=$('#find');
+  const tens=[...new Set(P.plaques.map(p=>p.y&&Math.floor(p.y/10)*10))].filter(Boolean),first=d=>P.plaques.find(p=>p.y>=d).y;
+  f.innerHTML='<label for="who">Find a name or a year</label><input id="who" type="search" autocomplete="off" placeholder="A name, a nickname, 1995, Rangers 1964"><ul id="hits"></ul><p id="said" role="status"></p>';
+  f.insertAdjacentHTML('afterend',`<div id="decades">${tens.map(d=>`<a href="#y${first(d)}">${d}s</a>`).join('')}<a href="#yYear">Year not known</a></div>`);
+  const who=$('#who'),ul=$('#hits'),said=$('#said');let rows=[];
+  const go=h=>{
+    ul.innerHTML='';history.replaceState(null,'','#plaques/'+P.plaques[h.i].i);
+    if(h.n){const more=h.n.p.length;who.value=h.n.n;
+      said.innerHTML=`<span><b>${esc(h.as)}</b> is on this plaque: ${place(h)}.${h.low?' The name is hard to read, so this is our best guess.':''}</span>${more>1?`<button type="button">Next plaque (${h.at+1} of ${more})</button>`:''}`;
+      const b=$('button',said);if(b)b.onclick=()=>{const at=(h.at+1)%more,[i,y,as,low]=h.n.p[at];go({i,n:h.n,at,y,as,low})};
+    }else said.textContent=place(h);
+    who.blur();point(P.plaques[h.i].i);
+  };
+  const type=()=>{
+    const t=who.value.trim();said.textContent='';rows=[];
+    if(t.length<2){ul.innerHTML='';return}
+    rows=look(t);let top='';
+    if(!rows.length){rows=close(t);top=`<li><p>Nothing found for “${esc(t)}”.${rows.length?' Names spelled something like it:':' Try a surname alone, or the year.'}</p></li>`}
+    const all=rows.length;rows=rows.slice(0,80);
+    ul.innerHTML=top+rows.map((h,i)=>`<li><button type="button" data-i="${i}">${h.n?`<b>${esc(h.n.n)}</b> <span>${place(h)}</span>`:`<b>${esc(P.plaques[h.i].t)}</b> <span>${esc(P.plaques[h.i].w)}</span>`}</button></li>`).join('')+(all>80?`<li><p>Showing 80 of ${all}. Add a first name or a year.</p></li>`:'');
+    ul.scrollTop=0;
+  };
+  who.oninput=type;who.onfocus=()=>{if(innerWidth<760)f.scrollIntoView();if(who.value&&!said.textContent)type();else who.select()};
+  ul.onclick=e=>{const b=e.target.closest('button');if(b)go(rows[+b.dataset.i])};
+  f.onkeydown=e=>{
+    const b=[...ul.querySelectorAll('button')],at=b.indexOf(document.activeElement);
+    if(e.key==='Enter'&&e.target===who&&rows.length&&b.length){e.preventDefault();go(rows[0])}
+    else if(e.key==='ArrowDown'&&b.length){e.preventDefault();b[Math.min(at+1,b.length-1)].focus()}
+    else if(e.key==='ArrowUp'&&at>=0){e.preventDefault();at?b[at-1].focus():who.focus()}
+    else if(e.key==='Escape'){ul.innerHTML='';who.focus()}
+  };
+}
+function point(id){
+  document.querySelectorAll('.hit').forEach(x=>x.classList.remove('hit'));
+  const g=document.getElementById('plaques/'+id);if(!g)return;
+  g.classList.add('hit');g.style.scrollMarginTop=$('#find').offsetHeight+18+'px';g.scrollIntoView({block:'start'});
 }
 function search(t){
   document.body.classList.remove('home');
-  const w=t.toLowerCase().split(/\s+/).filter(Boolean);
+  const w=t.toLowerCase().split(/\s+/).filter(Boolean),on=A.plaques?look(t).filter(h=>h.n&&h.s<1).slice(0,8):[];
   const hits=all.map(a=>{a.text??=(a.title+' '+a.html.replace(/<[^>]+>/g,' ')).toLowerCase();
     if(!w.every(x=>a.text.includes(x)))return null;
     const T=a.title.toLowerCase();return{a,s:w.reduce((s,x)=>s+(T.includes(x)?60:0)+Math.min(a.text.split(x).length,20),0)}}).filter(Boolean).sort((x,y)=>y.s-x.s);
-  main.innerHTML=`<div class="wrap" style="padding-block:36px 60px"><h1 style="font-size:36px">${hits.length} article${hits.length===1?'':'s'} mention “${esc(t)}”</h1><div style="max-width:760px;margin-top:20px">${hits.slice(0,40).map(h=>row(h.a)).join('')||'<p>Try a surname, a place or a year.</p>'}</div>${hits.length>40?'<p class="small">Showing the 40 closest.</p>':''}</div>`;
+  main.innerHTML=`<div class="wrap" style="padding-block:36px 60px"><h1 style="font-size:36px">${hits.length} article${hits.length===1?'':'s'} mention “${esc(t)}”</h1>${on.length?`<div style="max-width:760px"><h2 class="sec" style="font-size:24px;margin:26px 0 8px">On the plaques</h2>${on.map(h=>`<p style="margin:0"><a href="#plaques/${P.plaques[h.i].i}">${esc(h.n.n)}</a>, ${place(h)}</p>`).join('')}</div>`:''}<div style="max-width:760px;margin-top:20px">${hits.slice(0,40).map(h=>row(h.a)).join('')||'<p>Try a surname, a place or a year.</p>'}</div>${hits.length>40?'<p class="small">Showing the 40 closest.</p>':''}</div>`;
 }
 let shown;
 function route(){
   let h=location.hash.slice(1);
   $('#note')?.remove();
   if(/^fn/.test(h))return;
+  if(/^y(\d{4}|Year)$/.test(h)&&shown==='plaques'){document.getElementById(h)?.scrollIntoView();return}
+  const spot=h.startsWith('plaques/')&&h.slice(8);if(spot)h='plaques';
   const c=h.startsWith('cat-')&&h.slice(4),a=A[h];
   shown=h;q.value='';
   c&&site.cats.some(x=>x[0]===c)?cat(c):a?article(a):home();
   const on=c||a?.cat;
   document.body.classList.toggle('home',!on);$('#nav').innerHTML=links(on);$('#foot').innerHTML=links();if(site.drawings.length)$('#credit').textContent='Artwork: Matt Aronson.';
   document.title=(a?a.title+' - ':'')+'Kanawana wiki';
-  scrollTo(0,0);
+  scrollTo(0,0);if(spot)point(spot);
 }
 document.addEventListener('click',e=>{
   const ref=e.target.closest('.footnote-ref'),back=e.target.closest('.footnote-backref'),z=e.target.closest('.zoom'),old=$('#note');
@@ -185,7 +267,7 @@ $('header form').addEventListener('submit',e=>{e.preventDefault();q.blur()});
 addEventListener('hashchange',route);
 (async()=>{try{
   const get=async u=>{const r=await fetch(u);if(!r.ok)throw Error(r.status);return r.json()};
-  [all,[site]]=await Promise.all([get('articles.json'),get('site.json')]);
+  [all,[site],P]=await Promise.all([get('articles.json'),get('site.json'),get('plaques.json')]);
   A=Object.fromEntries(all.map(a=>[a.id,a]));route();
 }catch(e){$('#load').textContent='The articles could not be loaded. Reload the page to try again.'}})();
 }

@@ -93,6 +93,7 @@ The habit continued. In the spring of 1981 the campers' reunion was set for 2 Ma
 - [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]
 - [[traditions/fires-of-friendship|Fires of Friendship]]
 - [[traditions/badges-and-honours|Badges, Cups and the Large K]]
+- [[traditions/plaques|The Plaques]]
 - [[traditions/plaque-culture|What the Plaques Say]]
 - [[site/council-ring|The Council Ring]]
 - [[traditions/lv-games|The L&V Games]]

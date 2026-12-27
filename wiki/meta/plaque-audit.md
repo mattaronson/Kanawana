@@ -66,6 +66,7 @@ Somebody who was on that trip may well remember what it says.
 
 ## Related Articles
 
+- [[traditions/plaques|The Plaques]]
 - [[traditions/plaque-culture|What the Plaques Say]]
 - [[people/multi-year-index|The Names That Come Back]]
 - [[site/dining-hall|The Dining Hall]]

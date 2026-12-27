@@ -244,6 +244,7 @@ People who signed with only a first name and an initial are left out. Two people
 ## Related Articles
 
 - [[meta/plaque-audit|Reading the Plaques]]
+- [[traditions/plaques|The Plaques]]
 - [[traditions/plaque-culture|What the Plaques Say]]
 - [[people/section-directors|The Section Directors]]
 - [[people/directors-index|Who Ran Kanawana]]

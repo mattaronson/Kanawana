@@ -4032,7 +4032,7 @@
         "traditions/section-names"
       ],
       "file_id": null,
-      "word_count": 2071,
+      "word_count": 2074,
       "notes": "E1 REVIEW (2026-02-19): Fixed non-existent src_concordia_12B04 in header (removed; src_concordia_atom_12B04 already present). Fixed '131-year history' ambiguity to 'more than 130 years'. All claims cited, dates consistent, names cross-checked, tone encyclopedic. | 2026-08-14: cross-linked to the new traditions/order-of-owens.md. | 2026-08-14: NEW prose section on the Order of the Knights of Kanawana, giving the proclamation text and the six challenges for knighthood (previously the KB held the oath and the 1980-2009 roll but not the criteria). NOTE: this article is E1-reviewed and has received substantive new content; warrants a re-REVIEW pass. | 2026-08-14 (2nd pass): charter mined further -- A/B/C skill-grading system across named activities (f_2004), 'Kamp' spelling in challenge 5 corroborating the pre-2005 usage (f_2005), and the birchbark medium/composition (f_2006).",
       "tags": {
         "era": [
@@ -13625,7 +13625,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 3902
+      "word_count": 3905
     },
     {
       "article_id": "plaque-audit",
@@ -13685,7 +13685,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 1105
+      "word_count": 1108
     },
     {
       "article_id": "knights-of-kanawana",
@@ -13856,6 +13856,12 @@
           "at": "2026-12-26T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-27T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -13904,10 +13910,11 @@
         "traditions/circus-and-cuckoo-day",
         "traditions/cit-lit-program",
         "traditions/lv-games",
+        "traditions/plaques",
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1618
+      "word_count": 1635
     },
     {
       "article_id": "julien-tasse",
@@ -16911,10 +16918,11 @@
         "traditions/lv-games-trophy",
         "traditions/motto-and-spelling",
         "traditions/plaque-culture",
+        "traditions/plaques",
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 2607,
+      "word_count": 2610,
       "tags": [
         "history"
       ],
@@ -17187,7 +17195,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 1548,
+      "word_count": 1551,
       "tags": [
         "site"
       ],
@@ -19487,7 +19495,44 @@
         "connections"
       ],
       "notes": "Split from founding-1894 2026-12-26 (project-docs/spinout-rule.md)."
+    },
+    {
+      "article_id": "plaques",
+      "title": "The Plaques",
+      "wiki_folder": "traditions",
+      "status": "draft",
+      "status_history": [
+        {
+          "status": "draft",
+          "at": "2026-12-27T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
+        }
+      ],
+      "ralph_loops_completed": 1,
+      "kb_facts_used": [
+        "f_5833",
+        "f_6370"
+      ],
+      "sources_cited": [
+        "src_flickr_kanawana_plaque_album",
+        "src_photo_pip_award_plaque_2026"
+      ],
+      "open_questions": 4,
+      "cross_links": [
+        "meta/plaque-audit",
+        "people/multi-year-index",
+        "site/dining-hall",
+        "traditions/pip-alumni-award",
+        "traditions/plaque-culture"
+      ],
+      "file_id": null,
+      "word_count": 1731,
+      "tags": [
+        "traditions"
+      ],
+      "notes": "Split from plaque-culture 2026-12-27 (project-docs/spinout-rule.md)."
     }
   ],
-  "article_count": 192
+  "article_count": 193
 }

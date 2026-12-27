@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 6331,
+  "fact_count": 6332,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -114023,6 +114023,26 @@
         "Non Nobis Solum"
       ],
       "date_ref": "c.2003",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_6370",
+      "claim": "The wiki holds 152 photographs of Kanawana plaques: the 151 pictures of the camp's Flickr 'Plaque' album and one of the Pip Award plaque taken in September 2026. They show 150 different plaques, because the CITs of 1996 plaque (dsc-0679.jpg and cit-1996-2.jpg) and the Pink Flamingo birdhouse of 2000 (pink-flamingo-2010.jpg and recto-pink-flamingo-2010.jpg) were each photographed twice. Counted 2026-12-27 while building the Plaques page.",
+      "sources": [
+        "src_flickr_kanawana_plaque_album",
+        "src_photo_pip_award_plaque_2026"
+      ],
+      "confidence": "stated",
+      "category": "traditions",
+      "entities": [
+        "Plaques",
+        "Pip Award",
+        "CITs of 1996",
+        "Pink Flamingo"
+      ],
+      "date_ref": "2026",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "manual"
