@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 7762,
+  "fact_count": 7763,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -137942,6 +137942,22 @@
         "Louis Lessard"
       ],
       "date_ref": "c. 2004",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7801",
+      "claim": "DAN ARONSON WAS ARTS AND CRAFTS DIRECTOR IN 2002, 2003 AND 2005. Matt Aronson, in a comment on the private site, 27 December 2026: \"Dan Aronson was A&C Director in 2002, 2003 and 2005\". The staff plaque of 2002 has the name but no job (f_1707).",
+      "sources": [
+        "src_oral_aronson_dan_aronson_2026"
+      ],
+      "confidence": "user_knowledge",
+      "category": "staff",
+      "entities": [
+        "Dan Aronson"
+      ],
+      "date_ref": "2002-2005",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "manual"

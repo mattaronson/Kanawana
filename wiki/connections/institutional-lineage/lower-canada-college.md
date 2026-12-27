@@ -1,7 +1,7 @@
 # Lower Canada College and Kanawana
 
-*Status: draft | Sources: 14*
-*Last Updated: 2026-12-26*
+*Status: draft | Sources: 15*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -33,17 +33,17 @@ In the 1990s a run of counsellors-in-training came to Kanawana from the school. 
 ![The CIT plaque of 1996](../../../assets/images/plaques/cit-1996-2.jpg)
 *The CITs of 1996, Woolhouse and Shannon among them. Copyright All rights reserved by Kanawana.*
 
-Woolhouse and Shannon are cousins.[^10] They made up two of the nine names on their plaque. Some of the eight came back to work. Shannon was on the staff in 1997, Dan Aronson in 2002, and Matt Aronson was Program Director in 2001 and 2002.[^11]
+Woolhouse and Shannon are cousins.[^10] They made up two of the nine names on their plaque. Some of the eight came back to work. Shannon was on the staff in 1997. Matt Aronson was Program Director in 2001 and 2002.[^11] Dan Aronson was Arts and Crafts Director in 2002, 2003 and 2005.[^12]
 
 ## From the lake to the school
 
-[[people/joanna-hoad|Joanna Hoad]] went in the other direction. Hoad was the director at the lake from 1995 to 2000, the first woman to run the camp, and then moved to Lower Canada College as its Director of Community Programs.[^12]
+[[people/joanna-hoad|Joanna Hoad]] went in the other direction. Hoad was the director at the lake from 1995 to 2000, the first woman to run the camp, and then moved to Lower Canada College as its Director of Community Programs.[^13]
 
 ## The school's other camp
 
-The school as a school looked to Camp Nominingue. G. H. Merrill directed that camp in 1963, and as Geoff Merrill became the school's headmaster in 1968. Victor Badian and Laurie Hart taught at one and worked at the other. In the 1970s there was "a great deal of crossover, among both staff and students."[^13] [[people/hay-finlay|Hay Finlay]], who helped to start Nominingue, had come from Kanawana, and Finlay's article tells more about Merrill.
+The school as a school looked to Camp Nominingue. G. H. Merrill directed that camp in 1963, and as Geoff Merrill became the school's headmaster in 1968. Victor Badian and Laurie Hart taught at one and worked at the other. In the 1970s there was "a great deal of crossover, among both staff and students."[^14] [[people/hay-finlay|Hay Finlay]], who helped to start Nominingue, had come from Kanawana, and Finlay's article tells more about Merrill.
 
-Eighteen of the school's publications, from 2009 to 2019, were searched for the word Kanawana. It is not in any of them.[^14]
+Eighteen of the school's publications, from 2009 to 2019, were searched for the word Kanawana. It is not in any of them.[^15]
 
 ## Related Articles
 
@@ -67,6 +67,7 @@ Eighteen of the school's publications, from 2009 to 2019, were searched for the 
 [^9]: "CITs of '96" plaque; *LCC Lion*, Fall/Winter 2011. <!-- f_6345 src_flickr_kanawana_plaque_album src_lcc_lion_2011_fall src_oral_aronson -->
 [^10]: *LCC Lion*, Fall/Winter 2011. <!-- f_6345 src_lcc_lion_2011_fall -->
 [^11]: Staff plaques of 1997 and 2002, Kanawana dining hall; oral history, Matt Aronson. <!-- f_1705 f_1707 src_flickr_kanawana_plaque_album src_oral_aronson -->
-[^12]: Lower Canada College staff directory, April 2001. <!-- f_1756 src_wayback_lcc_staffprofile_2001 -->
-[^13]: *LCC Lion*, Spring/Summer 2011 and Spring 2018. <!-- f_6340 f_6342 src_lcc_lion_2011_spring src_lcc_lion_2018_spring -->
-[^14]: Seventeen issues of *LCC Lion* and the school's donor report for 2008–2009, searched in December 2026. <!-- f_6347 src_lcc_lion_2011_fall -->
+[^12]: Recollections of Matt Aronson. <!-- f_7801 src_oral_aronson_dan_aronson_2026 -->
+[^13]: Lower Canada College staff directory, April 2001. <!-- f_1756 src_wayback_lcc_staffprofile_2001 -->
+[^14]: *LCC Lion*, Spring/Summer 2011 and Spring 2018. <!-- f_6340 f_6342 src_lcc_lion_2011_spring src_lcc_lion_2018_spring -->
+[^15]: Seventeen issues of *LCC Lion* and the school's donor report for 2008–2009, searched in December 2026. <!-- f_6347 src_lcc_lion_2011_fall -->

@@ -12229,6 +12229,12 @@
           "at": "2026-12-26T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-27T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -12240,10 +12246,12 @@
         "f_2327",
         "f_2328",
         "f_1568",
-        "f_2329"
+        "f_2329",
+        "f_7801"
       ],
       "sources_cited": [
-        "src_flickr_kanawana_plaque_album"
+        "src_flickr_kanawana_plaque_album",
+        "src_oral_aronson_dan_aronson_2026"
       ],
       "open_questions": 3,
       "cross_links": [
@@ -12255,7 +12263,7 @@
         "traditions/plaque-culture"
       ],
       "file_id": null,
-      "word_count": 320,
+      "word_count": 352,
       "notes": "2026-07-11: Spawned per operator's direct authorization revising the C5 privacy policy. Only 2 bare plaque-transcription facts exist; per operator's explicit choice, no invented tenure/roles/biography beyond what the plaques show. No new research conducted.",
       "tags": {
         "era": [
@@ -19497,6 +19505,12 @@
           "at": "2026-12-26T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-27T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -19510,7 +19524,8 @@
         "f_6343",
         "f_6345",
         "f_6346",
-        "f_6347"
+        "f_6347",
+        "f_7801"
       ],
       "sources_cited": [
         "src_flickr_kanawana_plaque_album",
@@ -19524,6 +19539,7 @@
         "src_lcc_lion_2018_spring",
         "src_montrealer_mclean",
         "src_oral_aronson",
+        "src_oral_aronson_dan_aronson_2026",
         "src_wayback_lcc_staffprofile_2001",
         "src_ymf_ka_news_1978_10"
       ],
@@ -19539,7 +19555,7 @@
         "traditions/motto-and-spelling"
       ],
       "file_id": null,
-      "word_count": 832,
+      "word_count": 848,
       "tags": [
         "connections"
       ],
