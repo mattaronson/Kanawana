@@ -35,7 +35,7 @@ In the 1990s a run of counsellors-in-training came to Kanawana from the school. 
 
 Woolhouse and Shannon are cousins.[^10] They made up two of the nine names on their plaque. Some of the twelve came back to work. Shannon was on the staff in 1997. Matt Aronson was Program Director in 2001 and 2002.[^11] Dan Aronson was Arts and Crafts Director in 2002, 2003 and 2005.[^12]
 
-Harbinson had been made a [[traditions/knights-of-kanawana|Knight of Kanawana]] the summer before, and in 1993 won the [[traditions/order-of-owens|Order of Owens]] as well.[^13]
+Harbinson was made a [[traditions/knights-of-kanawana|Knight of Kanawana]] in 1992 and won the [[traditions/order-of-owens|Order of Owens]] in 1993.[^13]
 
 The class of 2000 sent three more. Alex Aronson, Carl Ashqar and Cliff Starke were Junior Boys counsellors together in 2001.[^14]
 
