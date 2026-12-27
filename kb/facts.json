@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 6327,
+  "fact_count": 6328,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -113952,6 +113952,23 @@
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "ralph_loop"
+    },
+    {
+      "fact_id": "f_6366",
+      "claim": "A photograph by Matt Aronson of the empty Kanawana dining hall, 10 July 2026, shows windows and screens along the sides with clear plastic curtains tied back between log posts; red and dark green benches, one marked \"DO NOT PAINT\"; two red wagon-wheel light fixtures; and plaques and objects over the whole underside of the roof, among them a hard hat, a bundle of sticks lashed together, a Rangers sign, an \"I-BRIDGE\" sign, a red Voyageur plaque, a Foresters trip plaque and yellow road signs reading \"RIV. DU\" and \"LIÈVRE.\"",
+      "sources": [
+        "src_photo_dining_hall_2026_07_10"
+      ],
+      "confidence": "stated",
+      "category": "site",
+      "entities": [
+        "Dining Hall",
+        "Matt Aronson"
+      ],
+      "date_ref": "2026-07-10",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
     }
   ]
 }
