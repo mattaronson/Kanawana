@@ -9579,3 +9579,4 @@ THIS COMPLETES THE FULL OPERATOR-APPROVED PLAN (can-you-systematically-work-iter
 [2026-12-27T05:57:11Z] WRITE foreword: index joke replaced with a link to the plaques article (operator comment).
 2026-12-27T06:09:05Z WRITE plaques: new article and website page with all 152 plaque photographs by year, each cropped to the plaque, with a name and year search (kb/plaque-audit/catalogue.json, scripts/site/plaques.py); f_6370 added; Foreword links to it.
 2026-12-27T06:30:00Z INGEST decade reading of the YMCA of Montreal papers, 1890s to 2020s: facts f_6371 to f_7795 added, 298 corrections appended, 12 items embargoed (r_0017 to r_0028), 12 sources registered.
+2026-12-27T07:00:00Z INGEST 212 pictures from the YMCA of Montreal papers added to assets/images/archive with credits; 14 held back for the operator to see first.
