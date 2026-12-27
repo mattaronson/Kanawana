@@ -16859,11 +16859,15 @@
         "f_5780",
         "f_5917",
         "f_1015",
-        "f_5630"
+        "f_5630",
+        "f_1969",
+        "f_2267"
       ],
       "sources_cited": [
         "src_brochure_1922",
+        "src_concordia_p0145_full_findingaid_pdf",
         "src_flickr_kanawana_plaque_album",
+        "src_ia_kanawana_history_1951",
         "src_ia_sgw_annual_report_1894_1895",
         "src_ia_ymca_montreal_annual_reports_collection",
         "src_ia_ymca_montreal_fonds_collection",
@@ -16902,6 +16906,7 @@
         "people/julien-tasse",
         "people/notable-alumni/carol-skinner",
         "people/notable-alumni/stuart-mclean",
+        "people/rl-charlton",
         "site/council-ring",
         "site/kanawana-post-office",
         "traditions/lv-games-trophy",
@@ -16910,7 +16915,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 2345,
+      "word_count": 2544,
       "tags": [
         "history"
       ],
