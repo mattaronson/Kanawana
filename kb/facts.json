@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 7781,
+  "fact_count": 7782,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -138260,6 +138260,22 @@
         "Kamp Kanawana"
       ],
       "date_ref": "1960-1980",
+      "confidence": "stated",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7820",
+      "claim": "The staff group photograph dated 1915 shows letters on six of the ten shirts: a white S on a small dark shield, two V-necked jerseys with a large V, a striped jersey with a 1 (or I) above the word ARTS, a large S, and a large K. None shows the YMCA triangle, a double K or the word Kanawana. || NOTE: Read from an enlargement of concordia-1915-staff-group.jpg (575 x 431 pixels) on 2026-12-27. Small lettering on the V jerseys is too blurred to read. What the letters stand for is not established.",
+      "sources": [
+        "src_flickr_kanawana_concordia_historical_album"
+      ],
+      "category": "culture",
+      "entities": [
+        "Kamp Kanawana"
+      ],
+      "date_ref": "1915",
       "confidence": "stated",
       "conflicts_with": [],
       "added_version": "v12.21",

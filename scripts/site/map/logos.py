@@ -27,11 +27,25 @@ LOGOS = [
     ("archive/1976-kamp-kanawana-report-cover.jpg", (120, 830, 780, 1060), "ink", "The cover of the camp report, 1976"),
     ("art/advertisement-1982.jpg", (530, 240, 2110, 790), "white", "An advertisement, 1982"),
     ("maps/concordia-1980-2001-site-map.jpg", (360, 405, 756, 578), "ink", "The double K, on a camp map of the 1990s"),
-    ("artifacts/ymca-pennant-crest.jpg", (560, 1930, 1480, 2850), "crest", "The crest on a felt pennant, about 2003"),
-    ("archive/2015-camp-kanawana-map-roundel.jpg", (61, 8, 423, 370), "disc", "The YMCA's map, 2015"),
+    ("plaques/c-de-bs-staff-2006.jpg", (238, 70, 356, 133), "stamp", "The double K, stamped on a staff paddle, 2006"),
+    ("artifacts/mug-kanawana-2019.jpg", (340, 400, 1500, 2160), "mug", "The 2019 design, on camp shirts and mugs"),
     ("art/tshirt-staff-2022.jpg", (140, 280, 1750, 1960), "colour", "The staff shirt, 2022"),
     ("art/tshirt-staff-2023-back.jpg", (80, 300, 1860, 1400), "white", "The back of the staff shirt, 2023"),
     ("", (), "lewis", "John F. Lewis's map, probably 1930s"),
+]
+# Bright reflections on the 2019 mug, between the lines of the drawing (on a 1000 x 1517 copy)
+GLARE = [
+    [(0, 0), (1000, 0), (1000, 390), (930, 400), (884, 400), (880, 300), (830, 278), (780, 290), (765, 370), (690, 370), (690, 190), (480, 130), (290, 200), (285, 310), (330, 350), (200, 395), (190, 330), (130, 300), (0, 400)],
+    [(382, 335), (412, 315), (412, 330), (468, 400), (468, 468), (440, 470), (400, 440), (380, 395)],
+    [(345, 418), (362, 418), (395, 480), (430, 502), (482, 510), (490, 540), (415, 610), (408, 585), (350, 535), (400, 522), (398, 510), (350, 490), (340, 455)],
+    [(490, 580), (708, 752), (712, 878), (590, 882), (545, 800), (503, 700), (492, 700), (450, 810), (410, 885), (298, 895), (295, 770)],
+    [(500, 760), (560, 880), (440, 884)],
+    [(395, 130), (404, 186), (392, 196), (416, 250), (398, 280), (330, 220), (380, 180)],
+    [(560, 330), (585, 330), (596, 380), (585, 430), (560, 450), (532, 470), (530, 440)],
+    [(468, 468), (518, 468), (510, 486), (470, 484)],
+    [(470, 502), (515, 502), (515, 520), (493, 542), (470, 540)],
+    [(600, 906), (735, 900), (735, 985), (600, 985)],
+    [(515, 722), (545, 780), (600, 878), (640, 878), (560, 700)],
 ]
 
 
@@ -54,10 +68,7 @@ def cut(k):
     if how == "shirt":
         return shirt()
     im = ImageOps.exif_transpose(Image.open(ART / file)).convert("RGB")
-    if how == "crest":
-        c = ((box[0] + box[2]) / 2, (box[1] + box[3]) / 2)
-        im = im.rotate(-64.8, Image.BICUBIC, center=c).crop(box)
-    elif how == "stack":  # one line of type, set as two
+    if how == "stack":  # one line of type, set as two
         words = [im.crop(b) for b in box]
         im = Image.new("RGB", (max(w.width for w in words), sum(w.height for w in words) + 8), words[0].getpixel((2, 2)))
         for n, w in enumerate(words):
@@ -86,17 +97,18 @@ def cut(k):
             ImageDraw.Draw(keep).polygon([(x - box[0], y - box[1]) for x, y in edge], fill=255)
             t = t * (np.asarray(keep.resize(im.size)) / 255)
         out = Image.new("RGBA", im.size, INK + (0,))
-    elif how == "disc":
-        m = Image.new("L", (im.width * 3, im.height * 3), 0)
-        ImageDraw.Draw(m).ellipse([6, 6, m.width - 7, m.height - 7], fill=255)
-        t = np.asarray(m.resize(im.size, Image.LANCZOS)) / 255
-        out = im.convert("RGBA")
-    else:
-        on = (a[..., 0] > 105) & (a[..., 0] - a[..., 1] > -25)
-        m = Image.fromarray((on * 255).astype("uint8")).filter(ImageFilter.MedianFilter(5))
-        m = biggest(m.filter(ImageFilter.MaxFilter(3)))
-        t = np.asarray(m.filter(ImageFilter.GaussianBlur(1.2))) / 255
-        out = im.convert("RGBA")
+    elif how == "stamp":
+        im = im.resize((im.width * 8, im.height * 8), Image.LANCZOS)
+        t = np.clip((106 - np.asarray(im.convert("L").filter(ImageFilter.GaussianBlur(5))).astype(float)) / 16, 0, 1)
+        out = Image.new("RGBA", im.size, INK + (0,))
+    else:  # white on a shiny black mug, turned round, with the glare painted out
+        im = im.resize((1000, 1517), Image.LANCZOS)
+        glare = ImageDraw.Draw(im)
+        for spot in GLARE:
+            glare.polygon(spot, fill=0)
+        low = np.clip((np.mgrid[0:im.height, 0:im.width][0] - 1000) / 100, 0, 1)  # the light falls off towards the bottom
+        t = np.clip((np.asarray(im.convert("L").filter(ImageFilter.MedianFilter(5))).astype(float) - 135 + 25 * low) / (50 - 20 * low), 0, 1)
+        out = Image.new("RGBA", im.size, INK + (0,))
     out.putalpha(Image.fromarray((t * 255).astype("uint8")))
     return out.crop(out.getchannel("A").point(lambda v: 255 if v > 40 else 0).getbbox())
 
@@ -136,20 +148,6 @@ def shirt():
     return out.crop(m.getbbox())
 
 
-def biggest(m):
-    """The one shape in the middle, with its holes filled."""
-    m = m.point(lambda v: 255 if v > 127 else 0)
-    m = m.filter(ImageFilter.MaxFilter(15)).filter(ImageFilter.MinFilter(15))
-    pad = ImageOps.expand(m, 2, 0)
-    ImageDraw.floodfill(pad, (0, 0), 128)
-    m = pad.crop((2, 2, m.width + 2, m.height + 2)).point(lambda v: 0 if v == 128 else 255)
-    m = m.filter(ImageFilter.MinFilter(9)).filter(ImageFilter.MaxFilter(9))
-    c = (m.width // 2, m.height // 2)
-    spot = min(((x, y) for x in range(0, m.width, 6) for y in range(0, m.height, 6) if m.getpixel((x, y)) == 255), key=lambda p: (p[0] - c[0]) ** 2 + (p[1] - c[1]) ** 2)
-    ImageDraw.floodfill(m, spot, 200)
-    return m.point(lambda v: 255 if v == 200 else 0)
-
-
 def keep_near_middle(im):
     """Drop the trees round the edge of Lewis's title."""
     m = Image.new("L", im.size, 0)
@@ -160,6 +158,8 @@ def keep_near_middle(im):
 
 def fitted(k, size):
     im = cut(k)
+    if LOGOS[k][2] == "stamp":  # two letters on their own look too big at full width
+        size = (size[0] * .6, size[1] * .6)
     s = min(size[0] / im.width, size[1] / im.height)
     return im.resize((max(1, round(im.width * s)), max(1, round(im.height * s))), Image.LANCZOS)
 
