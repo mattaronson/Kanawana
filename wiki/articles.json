@@ -7820,6 +7820,12 @@
           "at": "2026-12-26T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-27T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 3,
@@ -16815,6 +16821,12 @@
           "at": "2026-12-25T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-27T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -16898,7 +16910,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 2346,
+      "word_count": 2345,
       "tags": [
         "history"
       ],
@@ -17554,6 +17566,12 @@
           "at": "2026-12-26T00:00:00Z",
           "by": "auto",
           "task": "WRITE"
+        },
+        {
+          "status": "draft",
+          "at": "2026-12-27T00:00:00Z",
+          "by": "auto",
+          "task": "WRITE"
         }
       ],
       "ralph_loops_completed": 1,
@@ -17565,7 +17583,8 @@
         "f_1751",
         "f_1767",
         "f_1768",
-        "f_1236"
+        "f_1236",
+        "f_6369"
       ],
       "sources_cited": [
         "src_becket_mottos",
@@ -17580,6 +17599,7 @@
         "src_mcmorris_thesis",
         "src_montrealer_mclean",
         "src_newspapers_gazette_1913",
+        "src_oral_aronson_pennant_2026",
         "src_ourkids_mclean",
         "src_wayback_ymcakanawana_homepage_2005_2015",
         "src_wayback_ymcamontreal_annualreport_2003_2004",
@@ -17606,7 +17626,7 @@
         "traditions/traditions-and-culture"
       ],
       "file_id": null,
-      "word_count": 1310,
+      "word_count": 1309,
       "tags": [
         "traditions"
       ],

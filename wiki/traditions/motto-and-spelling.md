@@ -10,7 +10,7 @@ Kanawana's motto is three Latin words, Non Nobis Solum: not for ourselves alone.
 Neither was there at the very beginning, or at least neither can be shown to have been. The camp had an older motto in English, and another that turns up once and vanishes. Nobody seems to have written down when the Latin arrived.
 
 ![Felt pennant with the camp crest](../../assets/images/artifacts/ymca-pennant-crest.jpg)
-*A felt pennant with both on its crest: "Kamp Kanawana" and "Non Nobis Solum." Copyright All rights reserved by Kanawana.*
+*A felt pennant of about 2003 with both on its crest: "Kamp Kanawana" and "Non Nobis Solum." Copyright All rights reserved by Kanawana.*
 
 ## Each for all
 
@@ -32,7 +32,7 @@ The Latin comes from *De Officiis*, "On Duties," which Cicero wrote in 44 BC. He
 
 Not for us alone are we born; our country claims a share of our origin, and our friends a share.
 
-The camp keeps the first three words. The earliest dated use found so far is in the summer of 1978, when the director, [[people/derek-walsh|Derek Walsh]], ended the annual report with "Non Nobis Solum!" The next year's director, G. David Twynam, signed off the same way.[^7] In May 1981 the words were drawn on the camp crest, on a banner under a canoe, for the oath of the Knights of Kanawana.[^8] The pennant above looks older, but it carries no date.[^9]
+The camp keeps the first three words. The earliest dated use found so far is in the summer of 1978, when the director, [[people/derek-walsh|Derek Walsh]], ended the annual report with "Non Nobis Solum!" The next year's director, G. David Twynam, signed off the same way.[^7] In May 1981 the words were drawn on the camp crest, on a banner under a canoe, for the oath of the Knights of Kanawana.[^8] The pennant above came later, in about 2003.[^9]
 
 Another Montreal institution has exactly the same motto. Charles Sanderson Fosbery took it from his family crest when he founded Lower Canada College in 1909. The school's song, also called "Non Nobis Solum," was first sung in 1936.[^10] Plenty of Montreal boys must have known the words before they were ever connected with the camp. Whether Kanawana got them from the school is not known. [[people/notable-alumni/stuart-mclean|Stuart McLean]], the CBC storyteller, knew both places. He went to Lower Canada College, and then to Kanawana as a counsellor in 1969.[^11] He was not the only one, as [[connections/institutional-lineage/lower-canada-college|Lower Canada College and Kanawana]] shows.
 
@@ -89,7 +89,7 @@ The C has been official ever since. Not everyone has gone along with it. Skinner
 [^6]: Cicero, *De Officiis* 1:22; Wikipedia, "Non nobis solum." <!-- src_wikipedia_non_nobis_solum -->
 [^7]: *Kamp Kanawana Director's Report*, 1978 and 1979. <!-- src_ia_kanawana_report_1978 src_ia_kanawana_report_1979 -->
 [^8]: Oath of the Order of the Knights of Kanawana, artwork and lettering by Greg Shevchenko, May 1981. <!-- f_1567 src_kanawana_physical_archive_scans_2026 -->
-[^9]: It has been thought to date from about the 1930s, but nothing on it confirms that. <!-- src_kanawana_physical_archive_scans_2026 -->
+[^9]: Recollection of Matt Aronson, December 2026. The pennant itself carries no date. <!-- f_6369 src_oral_aronson_pennant_2026 src_kanawana_physical_archive_scans_2026 -->
 [^10]: *LCC Lion Magazine*, Fall 2024. <!-- src_lcc_lion_2024 src_lcc_lion_magazine_2024 -->
 [^11]: Our Kids, profile of Stuart McLean; McMorris, 2023. <!-- f_1236 src_ourkids_mclean src_montrealer_mclean src_mcmorris_thesis -->
 [^12]: Montreal YMCA, annual report for the year ended 31 May 2003. <!-- src_ymf_sgw_ymca_annual_report_2002_2003 -->

@@ -79,12 +79,12 @@ The lake was there. The plaques were there, with all the names on them, and no o
 
 In 2022 the bus came back up the road.[^27]
 
-There's an old green pennant with the camp's crest on it, and under the crest are three words of Latin. *Non Nobis Solum.* Not for ourselves alone.[^28] They come from Cicero, and no one is sure when the camp took them up. But you can go back and find people acting on them who may never have heard them. There's a committee, fretting about a rain barrel for other people's children. In 2009 one camper in four was there because somebody had helped to pay.[^29] And there were those ten in the little room, who could have gone home.
+There's a green pennant with the camp's crest on it, and under the crest are three words of Latin. *Non Nobis Solum.* Not for ourselves alone.[^28] They come from Cicero, and no one is sure when the camp took them up. But you can go back and find people acting on them who may never have heard them. There's a committee, fretting about a rain barrel for other people's children. In 2009 one camper in four was there because somebody had helped to pay.[^29] And there were those ten in the little room, who could have gone home.
 
 [[people/notable-alumni/carol-skinner|Carol Skinner]] was a counsellor and a section director in the nineties. By 2016, when the camp gave her its alumni award, she had ALS, and was campaigning on behalf of everyone else who had it. "Never has Non Nobis Solum (Not For Ourselves Alone) meant so much to me," she said. "Kamp Kanawana staff and campers have never failed to stand by me."[^30]
 
 ![Felt pennant with the camp crest](../../assets/images/artifacts/ymca-pennant-crest.jpg)
-*The pennant, its date uncertain. The motto runs under the shield. Copyright All rights reserved by Kanawana.*
+*The pennant, from about 2003. The motto runs under the shield. Copyright All rights reserved by Kanawana.*
 
 *The camera has stopped on one plaque.*
 

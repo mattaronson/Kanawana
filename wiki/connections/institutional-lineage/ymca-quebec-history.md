@@ -44,9 +44,6 @@ In 1912 the association moved to Drummond Street. The new building cost $540,206
 
 The city was growing fast, and so were the branches: Westmount, Park Avenue, Pointe-Saint-Charles, Verdun. In 1928 the association went out to raise $1,500,000.[^8] It explained why. In the previous year 6,118 young men had stayed in the Drummond Street building, which had fewer than 200 rooms. The only place in Montreal where a boy could go to high school in the evening was the YMCA, and that autumn it had turned away 200 applicants.[^6] A tall residence went up beside the old building in the early 1930s, in the worst of the Depression.[^9]
 
-![A YMCA pennant with the Kanawana crest, 1930s](../../../assets/images/artifacts/ymca-pennant-crest.jpg)
-*A felt pennant from about the 1930s, with the YMCA's name and Kanawana's crest. Copyright All rights reserved by Kanawana.*
-
 The evening classes grew into Sir George Williams College, founded in 1926 and named after the man who had started the YMCA in London. It became a university, and in 1974 a part of Concordia. The college and the camp shared a building and a good many people. [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]] is about them.
 
 ## A different city
@@ -58,6 +55,9 @@ Montreal was changing, and in the 1960s and 1970s the YMCA changed with it. Unti
 For its 125th birthday, in 1976, the association set out to raise $9.5 million. Part of that was to make Kanawana into a camp and outdoor centre for all seasons.[^11] [[people/kanawana-committee|The Kanawana Committee]] tells how the association looked after its camp over the years.
 
 By the 150th, in 2001, there were ten centres, 1,700 volunteers and 100,000 people taking part every year. Many refugees spent their first nights in Canada at the YMCA residence downtown.[^10]
+
+![A YMCA pennant with the Kanawana crest, about 2003](../../../assets/images/artifacts/ymca-pennant-crest.jpg)
+*A felt pennant from about 2003, with the YMCA's name and Kanawana's crest. Copyright All rights reserved by Kanawana.*
 
 ## The people in charge
 
