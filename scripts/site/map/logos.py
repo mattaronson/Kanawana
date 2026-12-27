@@ -23,7 +23,7 @@ LOGOS = [
     ("archive/1938-kamp-kanawana-letterhead.jpg", (215, 65, 1085, 305), "pale", "The letterhead, 1938"),
     ("newspapers/1941-westmount-examiner-hi-there-fellows.png", ((55, 126, 405, 212), (468, 126, 1096, 206)), "stack", "An advertisement in the Westmount Examiner, 1941"),
     ("newspapers/1950-westmount-examiner-kamp-kanawana.png", (40, 36, 1085, 232), "ink", "An advertisement in the Westmount Examiner, 1950"),
-    ("", (), "shirt", "The staff T-shirt, about the 1960s, redrawn from a photograph"),
+    ("", (), "shirt", "A camp T-shirt, about the 1960s, redrawn from a photograph"),
     ("archive/1976-kamp-kanawana-report-cover.jpg", (120, 830, 780, 1060), "ink", "The cover of the camp report, 1976"),
     ("art/advertisement-1982.jpg", (530, 240, 2110, 790), "white", "An advertisement, 1982"),
     ("maps/concordia-1980-2001-site-map.jpg", (360, 405, 756, 578), "ink", "The double K, on a camp map of the 1990s"),
@@ -116,11 +116,11 @@ def cut(k):
 
 def shirt():
     """KAMP KANAWANA in an arch over the YMCA triangle, as on the shirts in historical/concordia-1960-1980-staff-photo.jpg.
-    The photograph is too small to cut from, so this is drawn from it."""
+    The photograph is too small to cut from, so this is drawn from it. STAFF, below the triangle on those, is left off."""
     m = Image.new("L", (1200, 1000), 0)
     d = ImageDraw.Draw(m)
     font = ImageFont.truetype(str(HERE / "Anton-Regular.ttf"), 158)
-    word, r, gap = "KAMP KANAWANA", 1050, 11
+    word, r, gap = "KAMP KANAWANA", 1050, 3
     wide = [font.getlength(c) + gap if c != " " else 50 for c in word]
     at = -sum(wide) / 2
     for c, w in zip(word, wide):
@@ -138,12 +138,6 @@ def shirt():
     bar = ImageFont.truetype(str(HERE / "AlfaSlabOne-Regular.ttf"), 96)
     for x, c in zip((388, 530, 672, 812), "YMCA"):
         d.text((x, 554), c, font=bar, fill=0, anchor="ms")
-    strokes = {"S": [(80, 0, 0, 0, 0, 50, 80, 50, 80, 100, 0, 100)], "T": [(-6, 0, 86, 0), (40, 0, 40, 100)],
-               "A": [(0, 108, 0, 0, 80, 0, 80, 108), (0, 56, 80, 56)], "F": [(86, 0, 0, 0, 0, 108), (0, 52, 70, 52)]}
-    for n, c in enumerate("STAFF"):
-        for line in strokes[c]:
-            p = [(332 + n * 114 + x, 836 + y) for x, y in zip(line[::2], line[1::2])]
-            d.line(p, fill=255, width=22, joint="curve")
     out = Image.new("RGBA", m.size, (24, 92, 58, 0))
     out.putalpha(m)
     return out.crop(m.getbbox())
