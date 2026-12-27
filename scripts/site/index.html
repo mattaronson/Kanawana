@@ -167,6 +167,13 @@ function article(a){
   ${a.sources?`<details class="end" id="src"><summary>Notes and sources</summary><div class="src">${a.sources}</div></details>`:''}
   ${when?`<p class="small" style="margin:28px 0 0">Last updated ${when}</p>`:''}</article>`;
   if(a.id==='plaques')finder();
+  unpack();
+}
+// Small pictures are kept together in pack-N.json files (see pack() in build.py)
+const packs={};
+function unpack(){
+  for(const i of main.querySelectorAll('img[data-pack]')){const n=+i.dataset.pack;
+    (packs[n]??=fetch(`pack-${n}.json`).then(r=>r.json())).then(d=>{i.src=d[i.dataset.img]}).catch(()=>{delete packs[n]})}
 }
 // The Plaques page. shape() must stay the same as shape() in plaques.py
 const shape=s=>s.normalize('NFKD').replace(/[^\x00-\x7f]/g,'').toLowerCase().replace(/'/g,'').replace(/[^a-z0-9]+/g,' ').trim();

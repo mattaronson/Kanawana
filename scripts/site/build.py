@@ -9,7 +9,7 @@ out of this public repository; without the folder the site is built without them
 Embargoed blocks, internal sections (Open Questions, Research Notes, Revision History), status lines
 and HTML comments never reach the output. Needs: pip install markdown pillow
 """
-import argparse, html, json, re, shutil, sys
+import argparse, base64, html, json, re, shutil, sys
 from pathlib import Path
 import markdown
 from PIL import Image, ImageOps
@@ -143,6 +143,31 @@ class Site:
                     html=text.strip(), sources=re.sub(r"<hr ?/?>", "", src).strip(), links=links)
 
 
+PACKED, PACK = 120, 14
+BLANK = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+
+
+def pack(out, arts, other):
+    """An artifact may hold 512 files. Put the smallest pictures that are used once into pack-N.json files,
+    which the page fetches only when an article needs them."""
+    leads = {a["img"]["src"] for a in arts if a["img"]}
+    used = [m for a in arts for m in re.findall(r'src="(img/[^"]+)"', a["html"])]
+    once = [u for u in used if used.count(u) == 1 and u not in leads and u not in other]
+    small = set(sorted(once, key=lambda u: ((out / u).stat().st_size, u))[:PACKED])
+    order = [u for u in once if u in small]
+    where = {u: i // PACK for i, u in enumerate(order)}
+    for f in out.glob("pack-*.json"):
+        f.unlink()
+    for n in range((len(order) + PACK - 1) // PACK):
+        part = {u: "data:image/jpeg;base64," + base64.b64encode((out / u).read_bytes()).decode() for u in order if where[u] == n}
+        (out / f"pack-{n}.json").write_text(json.dumps(part, separators=(",", ":")) + "\n")
+    for a in arts:
+        a["html"] = re.sub(r'src="(img/[^"]+)"', lambda m: f'src="{BLANK}" data-pack="{where[m.group(1)]}" data-img="{m.group(1)}"'
+                           if m.group(1) in where else m.group(0), a["html"])
+    for u in order:
+        (out / u).unlink()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("out", type=Path)
@@ -155,6 +180,7 @@ def main():
     lead_photos = json.loads((HERE / "photos.json").read_text())
     for v in lead_photos.values():
         v["src"], v["w"], v["h"] = s.image("assets/" + v.pop("file"), a.root, v.pop("crop"))
+    pack(a.out, arts, json.dumps([s.plaques, lead_photos]) + (HERE / "index.html").read_text())
     (a.out / "articles.json").write_text("[\n" + ",\n".join(json.dumps(x, ensure_ascii=False) for x in arts) + "\n]\n")
     (a.out / "plaques.json").write_text(json.dumps(s.plaques, ensure_ascii=False, separators=(",", ":")) + "\n")
     drawings = sorted(a.drawings.glob("*.webp")) if a.drawings else []
