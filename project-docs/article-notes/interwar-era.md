@@ -116,3 +116,11 @@ Checked against the 1921-1923 brochures, the 1919, 1924, 1925 and 1929 annual re
 - Not cached, checked against KB facts only: the Gazette of 1918, HistClo, Wikipedia, the Birch Bark Roll, the Motherwell obituary.
 
 - 2026-12-26: photograph of a log cabin going up in 1927 added; which building it became is not known (f_6316).
+
+## Revision, 2026-12-27
+
+- New facts from the YMCA of Montreal papers worked in: the 1921 and 1922 brochures, the 1923 camp grading, the season of 1928, gifts abroad, the Depression head count, the summer of 1935 and the senior talks of 1939. The old line saying the accounts are silent on the Depression was removed.
+- Council Ring: McMorris dates it to 1922. The Green Triangle of 13 August 1932 says it was first built "twelve or 15 years ago," so about 1917 to 1920. Text left at 1922, with the disagreement in the note.
+- Log cabin: photograph dated 1927, but the report for the summer of 1928 says it was undertaken that year.
+- Kanawana's yearly receipts and costs (f_6704, f_6706, f_6715, f_6735, f_6764) left out: two sets of books that do not agree, and of no interest to most readers.
+- Checked the same day: the 1924 sunset brochure cover replaces the dining hall, which two other articles use; Dr. Weaver named.

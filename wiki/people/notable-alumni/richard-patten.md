@@ -1,7 +1,7 @@
 # Richard Patten
 
-*Status: draft | Sources: 10*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 11*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -11,18 +11,16 @@ Richard Patten sat in the Ontario legislature for fifteen years and held two pos
 
 Patten was born in May 1942.[^1] As a student at Sir George Williams, the college that grew out of the YMCA, he spent his summers working at the Montreal YMCA's day camps.[^1]
 
-He was at Kanawana in those years too. "Rick Patten" is on the plaque of the Advance Guard of 1963.[^2] In 1965, as "Ric Patten," he was on the staff of the Pathfinders, a canoe-tripping section, and the section's little magazine, *The Chestnut*, interviewed him. He was 22, it said, and he had seven years on camp staff behind him. He had been a counsellor for three of them and a section director for one, and for one year he had been "admiral."[^3]
+He was at Kanawana in those years too. "Rick Patten" is on the plaque of the Advance Guard of 1963.[^2] In 1965, as "Ric Patten," he was on the staff of the Pathfinders, a canoe-tripping section, and the section's little magazine, *The Chestnut*, interviewed him. He was 23, it said, and he had seven years on camp staff behind him. He had been a counsellor for three of them and a section director for one, and for one year he had been "admiral."[^3]
 
 ![A wooden plaque for the Advance Guard of 1963, with Rick Patten among the names](../../../assets/images/plaques/advance-guard-1963.jpg)
 *The Advance Guard of 1963. Rick Patten is one of the names. Copyright All rights reserved by Kanawana.*
 
-Why did Ric like camp? Because of the campers, he told *The Chestnut*, and because it was "invaluable experience for his future employment with the Y[M]CA."[^3] The next year he was on the YMCA's payroll, as assistant secretary of its Northmount branch.[^4] The Ric of the Pathfinders and the cabinet minister are the same man.[^5]
-
-The magazine could not let him go without a joke. On its page of make-believe advertisements is this one: "FOR ARA & GEAR AND LOTS OF CHEER see Ric Patten."[^3]
+Why did Ric like camp? Because of the campers, he told *The Chestnut*, and because it was "invaluable experience for his future employment with the Y[M]CA."[^3] The next year he was on the YMCA's payroll, as assistant secretary of its Northmount branch, and a year after that he was running the branch as its executive secretary.[^4] The Ric of the Pathfinders and the cabinet minister are the same man.[^5]
 
 ## The world
 
-While he was still a student, in 1964, Patten volunteered through the YMCA to work with young Palestinians in the refugee camps of the Middle East.[^6]
+While he was still a student, in 1964, Patten volunteered through the YMCA to work with young Palestinians in the refugee camps of the Middle East.[^6] That is probably what *The Chestnut* was getting at the next summer, when it ran this on its page of make-believe advertisements: "FOR ARAB GEAR AND LOTS OF CHEER see Ric Patten."[^3]
 
 He went to Guyana in 1969 and spent two years training YMCA staff there. Back in Montreal he became the YMCA's director of international programs, and he organized help for the Asian families whom Idi Amin had thrown out of Uganda.[^7] In 1973, when Ottawa asked the YMCAs for ideas about a new immigration policy, he worked on Montreal's answer.[^8]
 
@@ -36,7 +34,7 @@ In 1987 Patten ran for the Liberals in Ottawa Centre and won. David Peterson mad
 
 He also led the foundation of CHEO, the children's hospital in Ottawa, and the Canadian Council for International Cooperation.[^7] Algonquin College named a fund for Indigenous students after him, the Richard Patten Aboriginal Bursary Fund.[^7]
 
-Kanawana remembered him as well. In 2008 he was the second person ever to receive [[traditions/pip-alumni-award|the Pip Award]], the camp's prize for people who take what they learned there and put it to use.[^10] He died on 30 December 2021.[^1]
+He had not forgotten Kanawana. When the camp was getting ready for its hundredth birthday, the alumni newsletter thanked forty-nine people for joining, and "Rick Patten" was one of them.[^10] And Kanawana remembered him. In 2008 he was the second person ever to receive [[traditions/pip-alumni-award|the Pip Award]], the camp's prize for people who take what they learned there and put it to use.[^11] He died on 30 December 2021.[^1]
 
 ## Related Articles
 
@@ -53,10 +51,11 @@ Kanawana remembered him as well. In 2008 he was the second person ever to receiv
 [^1]: Obituary of Richard Andrew Patten, Hulse, Playfair & McGarry, Ottawa. <!-- src_patten_obituary -->
 [^2]: Advance Guard plaque, 1963, Kanawana dining hall. <!-- src_flickr_kanawana_plaque_album -->
 [^3]: *The Chestnut*, summer summary of the Pathfinder section, Kamp Kanawana, 1965. <!-- f_5489 src_ymf_1965_the_chestnut -->
-[^4]: YMCA of Montreal, annual report, 1966-67. <!-- f_6295 src_cache_sgw_ymca_annual_report_1966_67 -->
-[^5]: Matt Aronson. No document says so in as many words. Richard Patten turned 23 in May 1965, a year older than the magazine says. <!-- f_2069 src_oral_aronson src_ymf_1965_the_chestnut src_patten_obituary -->
+[^4]: YMCA of Montreal, annual reports, 1966-67 and 1967-68. <!-- f_6295 f_7413 src_cache_sgw_ymca_annual_report_1966_67 src_cache_sgw_ymca_annual_report_1967 -->
+[^5]: Matt Aronson. No document says so in as many words. Richard Patten turned 23 in May 1965, and the magazine gives that age. <!-- f_2069 src_oral_aronson src_ymf_1965_the_chestnut src_patten_obituary -->
 [^6]: YMCA of Montreal, news release, 1965, which lists "R.A. Patten (Montreal student Sir George Williams University)" among the 1964 volunteers; "Richard Patten," Wikipedia, for the work itself. <!-- f_6250 f_1127 src_cache_news_release_1965 src_wikipedia_richard_patten -->
 [^7]: "Richard Patten," Wikipedia; obituary, Hulse, Playfair & McGarry. <!-- src_wikipedia_richard_patten src_patten_obituary -->
 [^8]: YMCA of Montreal, news release, 28 November 1973. <!-- src_ymf_news_release_1973_11_28 -->
 [^9]: YMCA of Montreal, annual reports, 1977-78 and 1978-79. <!-- src_ia_ymca_annual_report_1977_78 src_ia_ymca_annual_report_1978_79 -->
-[^10]: Pip Award plaque, Camp YMCA Kanawana, photographed in September 2026; YMCAs of Québec, "ALS Advocate Carol Skinner Receives Camp YMCA Kanawana 'Pip' Alumni Award," 15 June 2016, which lists earlier recipients. <!-- f_5830 src_photo_pip_award_plaque_2026 src_ymca_quebec_pip_skinner -->
+[^10]: "Grateful Acknowledgements," *The Lookout* Vol. 1 No. 3, autumn 1993. <!-- f_7658 src_ia_the_lookout_1993 -->
+[^11]: Pip Award plaque, Camp YMCA Kanawana, photographed in September 2026; YMCAs of Québec, "ALS Advocate Carol Skinner Receives Camp YMCA Kanawana 'Pip' Alumni Award," 15 June 2016, which lists earlier recipients. <!-- f_5830 src_photo_pip_award_plaque_2026 src_ymca_quebec_pip_skinner -->

@@ -78,3 +78,8 @@ And it records an award this project did not have. At the **Heritage Club's 13th
 - Not checked at first hand: the *Canadian Encyclopedia* and Wikipedia (f_1093, f_1126). The yearly canoe trips with his children are oral history only.
 
 - 2026-12-26: The claim that Cleghorn took his children on canoe trips every summer was removed: Matt Aronson, credited with it, does not have that information (f_0163 withdrawn).
+
+## Changes, 2026-12-27
+
+- The question of how long the YMCA chairmanship lasted is settled: early 1979 to May 1980, when Cleghorn moved to Vancouver [f_5221, f_7555]. The later chair, from 1988-89, was the Foundation's [f_7649, f_7660].
+- The 1991 report has Coyle as chairman from 1978, the 1987 report from 1977 [f_7655].

@@ -140,3 +140,8 @@ Naming it after him was fitting and, apparently, futile. The failure of the name
 - The new camp signs of 1977 were made by the arts and crafts director. The crew's job was replacing the old one.
 - Added from the 1979 staff list: Julien as Site Manager, with Yves and Mario Tassé on maintenance [f_2451]. How Mario was related is not stated.
 - "No one else is known to have worked at the camp for so long" rests on the oral history and on what this project holds [f_2357].
+
+
+## Review, 2026-12-27
+
+The 1962 map is the earliest dated document found with the name; it gives "Mr Tasse" only. The 1973 Voyageurs report gives "Julien" only.

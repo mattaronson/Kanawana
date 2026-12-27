@@ -102,3 +102,8 @@ Budge also authored a "Memorandum of the Early Beginnings of the YMCA Work Canad
 - "Old Testament Prophet" was said by Rev. Theodore Cuyler about 1899 and repeated by the report on the 1924 anniversary. It was not a tribute of the 1920s.
 - 48 years and 10 months is the YMCA's own count; from March 1874 it comes to about 48 years and 5 months.
 - The McGill catalogue and Naismith pages are not cached and were taken from the KB.
+
+## Revision, 2026-12-27
+
+- Hour of the meeting of 10 March 1899: the annual report of 1899 says 8 a.m., the association's history of 1901 says 6. The text follows the report and the footnote gives the other.
+- John Roy was at the Three Rivers militia camp from 28 June to 6 July 1901, so the text no longer says that his letters to Budge came from the lake. The letters in P145/12L should be checked.

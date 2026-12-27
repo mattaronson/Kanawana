@@ -111,3 +111,7 @@ Four years later Barry Lowes described a similar practice in *Canadian Camping*:
 - The 1976 ski fitness class was called an evening class. The brochure gives no time of day, only two classes a week. Corrected.
 - Heading above the embargoed block changed to 'Advice for the next director'. Nothing inside the block was touched.
 - No source gives a pronoun, so the name is used.
+
+## Revision, 2026-12-27
+
+- Added the branch chairman, the share of returning staff and the 5 August heading.

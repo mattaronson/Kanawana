@@ -5,7 +5,7 @@
 
 ## Overview
 
-The walls and rafters of the Kanawana dining hall are covered in painted plaques. Sections, cabins, canoe trips and kitchen crews have been leaving them there for generations, with a list of who was present. Most people look for their own name first.
+The walls and rafters of the Kanawana dining hall are covered in painted plaques. Sections, cabins, canoe trips and kitchen crews have been leaving them there for generations, with a list of who was present. Most people look for their own name first. You can do that on [[traditions/plaques|The Plaques]], which has a picture of every one.
 
 But there is a good deal more on those plaques than names. There are jokes, song titles, a line of poetry, a dog, and the slang of a summer long gone. This article is about the rest of what they say.
 
@@ -90,6 +90,7 @@ Others took their patterns from elsewhere. One old shield has nothing on it but 
 
 ## Related Articles
 
+- [[traditions/plaques|The Plaques]]
 - [[traditions/traditions-and-culture|Traditions and Culture at Kanawana]]
 - [[traditions/circus-and-cuckoo-day|The Circus and Cuckoo Day]]
 - [[traditions/camp-songs-cheers|Camp Songs]]

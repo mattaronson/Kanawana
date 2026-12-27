@@ -12,3 +12,9 @@ This article was split from `between-centennials` on 25 December 2026. Its open 
 - The 1986 report lists both Goddard and Jay Netherwood as director; the footnote now says so.
 - Goddard on the Youth Year task force, Winter 1984: read only as [f_4390], from a page scanned upside down.
 - Cut: "Fewer records survive" and "No document explains why". The final-issue claim about "The Stranger" rests on the KB and neighbouring articles, not on the issue itself.
+
+## Decade reading, 2026-12-27
+
+- Added fees 1984-1988, the camp's losses, the 1985-1989 repair campaign, the 1982 questionnaire, waiting lists and staff returns, mostly from the 1987 director's report and *A Place to Grow* (1988).
+- The "Camps" line of 1983-84 [f_7579] is for all the YMCA's camps, and the text says so.
+- Not used: the 1989 centenary canoe picture. Its page does not say where it was taken. It should be compared with known views of Lake Kanawana first.

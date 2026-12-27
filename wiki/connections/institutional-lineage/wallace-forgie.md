@@ -1,13 +1,13 @@
 # Wallace Forgie, the Commodore
 
-*Status: draft | Sources: 13*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 14*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
 The young camp leaders of Canada called him the Commodore. The children of the villages near Madras called him Tah-Tah. Wallace Forgie spent more than sixty years in camps, first for the YMCA in Canada and then at a place of his own in India, where children off the city streets came for a few days' holiday under the trees.
 
-He never worked at Kanawana, as far as anyone knows. But an idea of his did. In 1907 Forgie found, in one verse of the Bible, a plan for bringing up boys, and it became the program that YMCA leaders across Canada followed, Montreal's among them.
+He worked for the Montreal YMCA around 1940, training its young secretaries, but never, as far as anyone knows, at Kanawana. An idea of his got there without him. In 1907 Forgie found, in one verse of the Bible, a plan for bringing up boys, and it became the program that YMCA leaders across Canada followed, Montreal's among them.
 
 ## A boy from the Leaders' Corps
 
@@ -56,9 +56,11 @@ What he wanted was a camp of his own, and in the middle of the 1930s he built on
 
 He called it Tonakela. That was Ethel Statten's camp name, from Ojibwe, and he had noticed a word very like it in Tamil. It meant "you first."[^3]
 
-Orphans, blind children and children from the streets of Madras came for a holiday. When the rains failed, the camp shared its well with the villages around it. It began giving hungry children one meal a day in the bad years, and never stopped. Madras was the nearest place to find a doctor, so Forgie gave first aid to anyone who came.[^10] In 1957 the camp had 2,764 campers in 37 groups and served 12,133 of its daily meals.[^2]
+Then he was back in Canada for a while, and Montreal had the use of him. In 1939-40 the YMCA there appointed him part-time "to give supervision to the field work of the Fellowship Secretaries-in-training," the students who worked in its branches while they took their degrees.[^13] Several of them went on to Kanawana, and [[connections/institutional-lineage/sgw-concordia-connection|Sir George Williams, Concordia and Kanawana]] tells who they were.
 
-He took no pay for any of it.[^13] Canadian camps helped by sending the collection from a Sunday service.[^13] Now and then he came back and went from camp to camp, telling "his simple story of a 'North American Camp' at Camp Tonakela in India."[^10] In 1956 he brought N. Perumal Naidu with him. Naidu then became the camp's director, and Forgie "happily handed over this great responsibility."[^2]
+At Tonakela, orphans, blind children and children from the streets of Madras came for a holiday. When the rains failed, the camp shared its well with the villages around it. It began giving hungry children one meal a day in the bad years, and never stopped. Madras was the nearest place to find a doctor, so Forgie gave first aid to anyone who came.[^10] In 1957 the camp had 2,764 campers in 37 groups and served 12,133 of its daily meals.[^2]
+
+He took no pay for any of it.[^14] Canadian camps helped by sending the collection from a Sunday service.[^14] Now and then he came back and went from camp to camp, telling "his simple story of a 'North American Camp' at Camp Tonakela in India."[^10] In 1956 he brought N. Perumal Naidu with him. Naidu then became the camp's director, and Forgie "happily handed over this great responsibility."[^2]
 
 Visitors to Tonakela described what happened when he walked through the villages. Families came out of their huts to greet him "with affection and devotion."[^2]
 
@@ -86,4 +88,5 @@ He died on 1 December 1967. The head of the Child Health Institute in Madras sai
 [^10]: J. Harry Ebbs, "Wallace Forgie, International Camper," *Canadian Camping*, vol. 20, no. 2, Winter 1968, p. 50. <!-- src_cache_canadiancampingmagazine_vol20_no2_1968winter -->
 [^11]: Profile of Adele Ebbs, *Canadian Camping*, vol. 19, no. 3, April 1967. <!-- src_ia_canadian_camping_collection -->
 [^12]: Harry Ebbs (1968) says 1935. Adele Ebbs (1958) counts the camp's birthdays from February 1937. <!-- src_cache_canadiancampingmagazine_vol20_no2_1968winter src_cache_canadiancampingmagazine_vol10_no3_1958april -->
-[^13]: *Canadian Camping*, vol. 4, no. 3, June 1952, p. 32. <!-- src_ia_canadian_camping_collection -->
+[^13]: YMCA of Montreal, annual report for the year ending 31 March 1940. It says that Forgie "returned to Canada after some years with the Association in India." <!-- f_7014 src_ymf_sgw_ymca_annual_report_1940 -->
+[^14]: *Canadian Camping*, vol. 4, no. 3, June 1952, p. 32. <!-- src_ia_canadian_camping_collection -->

@@ -334,3 +334,6 @@ Checked against the 1941 broadcast, camp reports 1969-1978, plaque photographs a
 - The 1980 outline begins with "Camp History," meaning the camp's own, not the history of camping. Corrected.
 - Added source ids for the 1971 and 1973 reports.
 - Not checked at source: Leigh Evans's blog is not cached (relied on f_0624). f_1544 (1960 plaque) is marked disputed; the footnote says why.
+
+
+- 2026-12-27: Training goes back to 1939, with Leaders-in-Training by that name (f_6953). The News Bulletin of 1931 is the National Council's, not Montreal's; corrected in the note.

@@ -32,6 +32,13 @@
 - "Chairlifts that finished it" had no source; the review blames cars. The name "Otoreke Summer Lodge for Adults" is already in the 1958 report. "The Pripstein family" is now Chaim (Charles) Pripstein, 1941 (f_0644, f_1293).
 - The cached QAHN page gives the closing in 1982 but not the sale in 1987 or the Iroquoian meaning. Those rest on f_1243, f_2207, f_0426 and f_0811. The Wikipedia, BaladoDécouverte and Larue sources are not cached and were not re-read.
 
+## Review, 2026-12-27
+
+- Blueberry Island (1946) and Chapel Island (1952) added to the names. The camp was not run by the McGerrigles in 1938: Harold E. Smith had it.
+- "No record says why" it closed is gone. "Countdown to Year 95" (1982, known only from the 1988 report's chronology) recommended the sale. The report itself has not been found and is worth asking Concordia for.
+- The 1982-83 annual report still lists Otoreke and "two residential camps". The closing in 1982 rests on QAHN; the sale in 1987 on QAHN's photo note and the 1988 report.
+- The 1924 annual report ends 30 April 1924, not 31 March; footnote corrected.
+
 ## Longer version
 
 The article as it stood before it was shortened, with every detail and citation.

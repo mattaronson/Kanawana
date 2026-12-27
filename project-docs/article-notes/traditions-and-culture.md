@@ -897,3 +897,6 @@ Kanawana."^40 Whether either was ever held again is not known here.
 - Note added for the Omaha prayer (f_4855), and the 1961 report added for the $400.
 
 - 2026-12-26: CORRECTION from Matt Aronson. The time capsule is buried at the Closing Fire, not burned. Older text above that says "burned" or "burning" is wrong (f_1219).
+
+
+- 2026-12-27: New facts from the decade reading worked in. World Service: the Sunday collections of the 1920s (f_6765, f_6766) replace the statement that nobody knew how the camp raised the money. The 1942 figure was cut to make room.

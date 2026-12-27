@@ -15,6 +15,11 @@
 - The old article put the lake in Mille-Isles. The camp's 1964 report describes the land at its south end as lots in the Parish of Saint-Sauveur. Left out.
 - The three photographs in the old article show the main waterfront on Lake Kanawana, and were dropped.
 
+## Packet review, 2026-12-27
+
+- Names from the maps of 1975 and 1994 added. The C.I.T. site of 1994 is taken to be the Ranger site, from Matt Aronson's account of the renaming.
+- The 1962 map has a log cabin near the Suez, the 1975 map on the west shore of Lake Wilson. Not known whether it is the same one.
+
 ## Longer version
 
 The article as it stood before it was shortened, with every detail and citation.

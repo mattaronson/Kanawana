@@ -289,3 +289,7 @@ Two of these six — the staff-column bug and the honorific bug — were classif
 - All 196 rows compared with the plaque data: spans are right, 86 stars. Nineteen year look-ups did not match by script, mostly from undated Knights plaques and spelling variants; Sybil G-Stock 2006 and Nam Lloyd-Hughes 2007 were not confirmed one by one.
 - The star on Bruce Netherwood is doubtful (Director 1984, Member 1986, Staff 1990). The count was left alone.
 - Reiko Webster's story shortened; section-directors has it in full.
+
+## Revision, 2026-12-27
+
+- New section, "Off the plaques." Pearson, Fairbairn, Turley and Sheahan are matched by name and place only.

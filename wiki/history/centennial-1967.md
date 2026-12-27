@@ -1,7 +1,7 @@
 # Paddling to Ottawa: Kanawana in Canada's Centennial Year (1967)
 
-*Status: draft | Sources: 19*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 21*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -51,13 +51,17 @@ Edgar went on to write two more hymns for the magazine. The last, in 1970, was a
 
 The middle of the evening was left to each camp. The suggested songs give a good idea of what Canadian campers could be counted on to know in 1967: "My Paddles Keen and Bright," "Alouette," "Squid Jigging Ground," "Land of the Silver Birch," "À la Claire Fontaine," "Vive L'Amour." Bobby Gimby's "Canada" was on the list to close with. The night ended with a torchlight procession and "Taps," and there was a recipe idea as well, a birthday cake "fun to bake on a canoe trip or with reflector ovens."
 
-No record says how Kanawana kept the night. The paddlers were due to finish that same day, and the rest of the camp may have lit a fire at home by the lake.
+How Kanawana kept the night is not known. The paddlers were due to finish that same day, and the rest of the camp may have lit a fire at home by the lake.
+
+## Company for Expo
+
+Back at the lake, Kanawana had visitors. That summer it put up 664 people from out of town who had come for Expo, and served them more than 3,000 meals. It was a record for guests and a poor year for campers. Only 421 signed up, down from 488 the summer before.[^18] The YMCA's old camp on Île Perrot went further and became a campground for the fair, called Expo-Y, as [[site/camp-perrot-later-years|Camp Perrot's Second Life]] tells.[^19]
 
 ## What came after
 
-The enthusiasm of that summer lasted. In 1971 it helped to bring about the Canadian Canoeing Association, now Paddle Canada.[^18] A book of the relay, *A Log of Canada's Centenary Journey*, came out the same year.
+The enthusiasm of that summer lasted. In 1971 it helped to bring about the Canadian Canoeing Association, now Paddle Canada.[^20] A book of the relay, *A Log of Canada's Centenary Journey*, came out the same year.
 
-Kanawana had another Centennial project, for family camping, in 1966 and 1967. Its papers are in the archives at Concordia University, along with a plan for the camp's future that was drawn up in 1967.[^19]
+Kanawana had another Centennial project, for family camping, in 1966 and 1967. Its papers are in the archives at Concordia University, along with a plan for the camp's future that was drawn up in 1967.[^21]
 
 The next summer brought a bigger change than any canoe trip. In 1968 [[history/coeducation-gender|the first girls]] came to camp.
 
@@ -94,5 +98,7 @@ The next summer brought a bigger change than any canoe trip. In 1968 [[history/c
 [^15]: Montreal YMCA news release, 28 July 1967. It was written before the trip, and no account says whether the lunch and the tour took place. <!-- src_ymf_news_release_1967_07_28_202412 -->
 [^16]: "Across the Land," *Canadian Camping* Vol. 19 No. 4 (June 1967), pp. 122-123 and 130-133. The quotations in this section are from the printed ceremony. <!-- src_ia_canadian_camping_magazine -->
 [^17]: *Canadian Camping*, Spring 1969 and November 1970. <!-- f_3343 f_3454 src_ia_canadian_camping_collection -->
-[^18]: Paddle Canada, "A Brief History," https://paddlecanada.com/paddle-canada-a-brief-history/ <!-- f_0393 -->
-[^19]: YMCA of Montreal fonds, Concordia University Archives, P145, sub-series 13E, and the camp's own series. <!-- f_0353 src_concordia_fonds -->
+[^18]: YMCA of Montreal, annual report, 1967. <!-- f_5096 src_cache_sgw_ymca_annual_report_1967 -->
+[^19]: *National Council Bulletin*, YMCA of Canada, vol. 40, no. 3, 1967. <!-- f_7370 src_ia_ymca_national_council_bulletin_40_03 -->
+[^20]: Paddle Canada, "A Brief History," https://paddlecanada.com/paddle-canada-a-brief-history/ <!-- f_0393 -->
+[^21]: YMCA of Montreal fonds, Concordia University Archives, P145, sub-series 13E, and the camp's own series. <!-- f_0353 src_concordia_fonds -->

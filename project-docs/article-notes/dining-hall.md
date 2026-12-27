@@ -16,3 +16,10 @@ This article was split from `the-kanawana-site` and `places-and-locations` on 25
 - Photograph found on p. 9 of *Montreal Men*, 1919 (f_6367). A board building, not the log hall of 1920.
 - Not known: builder, year, exact place, and what happened to it. A dining room and kitchen were "now provided" by the 1913 report (f_5193). Ross & Macdonald drew "YMCA Boy's Camp" buildings in 1913-1914 (CCA AP013.S1.D37, five drawings); their content is not described in anything held here, so no link to this hall is claimed.
 - The recollection of 1911 for the dining hall may belong to this building.
+
+## Packet review, 2026-12-27
+
+- New section on the cooks. The picture of the 1919-20 board list, the dinner of about 1945 and the 1940-1960 kitchen came out to make room; the last two are used in other articles.
+- The 1921 brochure picture is taken to be the hall of 1920 (same log cribs, parapet and stair as the held photograph). Inference.
+- John Venters of the Camp Perrot committee (1953) as J. M. Venters the architect: still not proven.
+- The 1976 report says the camp was on its fifth chef; the 1979 report says 1976 was the last year of the camp running its whole kitchen.

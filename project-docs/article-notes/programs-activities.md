@@ -1068,3 +1068,11 @@ report does not say so, and this article does not assume it.
 - 2026 activities: paddle boarding, woodworking and the ropes course are in the 2026 preparation guide, not in the Postmedia article, which was the only source cited.
 - The Fossils' help is documented to 1932, so "into" and not "through" the Depression.
 - Not cached, checked against KB facts only: News Bulletin of May 1936, the Companion posting, Leigh Evans's blog, NJ Skylands.
+
+## Revision, 2026-12-27
+
+- New facts from the YMCA of Montreal papers worked in. The 1970s moved to `traditions/programs-1970s`, and the summer of 1923 to `traditions/summer-of-1923`. The questionnaire of 1974-75 and the special days of 1978 are now in the first of these.
+- **Kickers and Knockers.** Documented in June 1923 (f_6666), earlier than McMorris's 1925 (f_0207).
+- **1923 badge count.** The annual report gives 1,463 against 910 (f_6711); *The Gas Bag* says about ten per cent more than 1922. Both are told.
+- **P0145-02-5065** (basket weaving) is printed in *The Gas Bag Extra* of 1923, so it dates from 1923 or earlier.
+- The Fossils' yearly figures are now only in `history/camperships`.

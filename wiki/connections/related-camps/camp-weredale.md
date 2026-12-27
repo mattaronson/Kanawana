@@ -1,7 +1,7 @@
 # Camp Weredale
 
 *Status: draft | Sources: 16*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -45,7 +45,7 @@ The YMCA had a particular use for the place. "Camp Weredale, on Lake l'Achigan, 
 
 Children from the same network still came to Kanawana as well. In 1979 it took campers from Youth Horizons, and the Rotary Club of Westmount, which had bought Weredale its land forty-five years before, paid for some of the summer's campers.[^15]
 
-Why the arrangement ended is not recorded. Kanawana stayed on its own lake, and the Weredale Foundation runs its own camp again.
+The partnership did not last. Kanawana stayed on its own lake, and the Weredale Foundation runs its own camp again.
 
 ## Today
 

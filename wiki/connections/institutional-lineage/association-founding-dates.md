@@ -1,7 +1,7 @@
 # When Were the Camping Associations Founded?
 
 *Status: draft | Sources: 13*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -25,7 +25,7 @@ Out of those evenings came the Ontario Camping Association, in 1933. John Gilchr
 
 ## The committee of 1936
 
-The one account written at the time comes from the Montreal YMCA. On the weekend of 4 and 5 April 1936 some 200 camp leaders met at the Central YMCA in Toronto, at the invitation of the YMCA's boys' work secretaries of Ontario and Quebec. They talked about programs, health and the training of counsellors, and heard a report on homesickness. Before they went home they did one thing more, as the Montreal YMCA's *News Bulletin* reported in May:[^3]
+The one account written at the time comes from the YMCA's National Council. On the weekend of 4 and 5 April 1936 some 200 camp leaders met at the Central YMCA in Toronto, at the invitation of the YMCA's boys' work secretaries of Ontario and Quebec. They talked about programs, health and the training of counsellors, and heard a report on homesickness. Before they went home they did one thing more, as the Council's *News Bulletin* reported in May:[^3]
 
 > "One of the most interesting outcomes of the Institute was the appointment of a committee which was asked ... to make plans for another gathering at which organization of a Canadian Camping Association might be definitely considered."
 
@@ -68,7 +68,7 @@ Kanawana knows the problem. It has counted its own birthdays from 1894 and from 
 
 [^1]: "Personality Profile: Taylor Statten," interview with Adele Ebbs, *Canadian Camping Magazine*, vol. 38, no. 1, Summer 1986. Ebbs said that she began to take notes some time before her marriage in 1935. <!-- src_ia_canadian_camping_collection -->
 [^2]: "Personality Profile: Mary S. Edgar," interview with Barbara and John Gilchrist, *Canadian Camping Magazine*, vol. 38, no. 3, Winter 1987. <!-- src_ia_canadian_camping_collection -->
-[^3]: "Institute for Camp Leaders," *The News Bulletin*, YMCA of Montreal, vol. 12, no. 3, May 1936. The committee had seventeen members. One of them was an "O. VanWagner," who may or may not be F. M. Van Wagner, the founder of the Quebec association. <!-- f_5247 src_ia_ymca_montreal_news_bulletin_12_03 -->
+[^3]: "Institute for Camp Leaders," *The News Bulletin*, National Council of YMCAs of Canada, vol. 12, no. 3, May 1936. The committee had seventeen members. One of them was an "O. VanWagner," who may or may not be F. M. Van Wagner, the founder of the Quebec association. <!-- f_5247 src_ia_ymca_montreal_news_bulletin_12_03 -->
 [^4]: Canadian Camping Association, "History," ccamping.org.
 [^5]: Jay Haddad, "Interview: Charles Plewman," recorded in 1976, *Canadian Camping*, vol. 33, no. 6, Winter 1982. <!-- src_ia_canadian_camping_collection -->
 [^6]: Jay Haddad, "Interview: May Brown," recorded in 1976, *Canadian Camping*, vol. 34, no. 2, Summer 1982. <!-- src_ia_canadian_camping_collection -->

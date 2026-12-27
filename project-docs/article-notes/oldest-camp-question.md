@@ -738,3 +738,8 @@ the only place this project has found the Y making the provincial claim in a for
 - "No one disputes" that it is Quebec's oldest had no source, and is softened to what research has found.
 - Counsellor quotation now starts in lower case, as in the source. The M. E. Williams cups are explained.
 - Sources with no cached copy were taken from the KB: Big Cove, Camp Stephens, RKY Camp and the CBC reports.
+
+## Revision, 2026-12-27
+
+- The News Bulletin of May 1944 is the National Council's, not the Montreal YMCA's. The article used to treat it as Montreal conceding the point; fixed. The title of src_ia_ymca_montreal_news_bulletin_19_03 still has the error.
+- Added the claims of 1973-74, 2006 and 2016, and the 1925 and 1929 dates for the Lake Saint-Joseph camp (1892, 1891).

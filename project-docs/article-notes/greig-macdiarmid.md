@@ -174,3 +174,7 @@ Checked against the annual reports, the Green Triangle, McMorris, the 1939 scrip
 - Radio: the November 1938 program was on CBM, not CFCF. Both stations now named.
 - The "book" the comic letter mentions may be only the yearly brochure. Said so.
 - Green Triangle notes pointed at the issues instead of the annual reports.
+
+## Review, 2026-12-27
+
+Junior Director in 1932, senior officer overseas from July 1945, the fishing ballad, the chute, Geneva and Windsor added. The bulletin only announces the Geneva delegation, so the article says he was named to it. His marriage, in the News Bulletin of 1 June 1946, is left out as a family matter.

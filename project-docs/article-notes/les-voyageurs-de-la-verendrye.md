@@ -798,3 +798,7 @@ artefact of the brochure's two-column layout, the document does not say.*
 ## Review, 2026-12-25
 
 Corrected: "only nine" boys in 1964 was a scanning error in the cached text. The same report gives 585 boys for Kanawana and the Voyageurs and 535 for Kanawana alone, which leaves 50, and the page drops the digit 4 elsewhere ("196," for 1964, "189." for 1894), so the number is probably 49. The 1965 figure, 45, was added from the next report. f_5094 and f_5097 need the correction. The page image should be looked at.
+
+## Review, 2026-12-27
+
+The move to Lac Landron is now "about 1962" and the forty boys are placed the year after 1961 (see the note in voyageurs-lac-landron.md). The same-man inferences for Jack Organ, Jack Soule and Roger Wilson rest on name, branch and date.

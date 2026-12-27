@@ -89,3 +89,8 @@ The report of May 1900 prints both forms of the name. R. H. Dawson was 2nd Lieut
 
 - The camp report of December 1900: the surname Dawson is clear, but the initials cannot be read, and an A. B. Dawson was active at the YMCA too. The article now says only that it may have been Ralph.
 - Everything else matches the reports of 1900, 1903, 1924, 1927 and 1932. The photograph of 1898 and the 1933 typescript are known only from the archives' lists.
+
+## Update, 2026-12-27
+
+- The 1900 signature is A. B. Dawson, not Ralph (f_6480, f_6481). The question above is closed.
+- R. H. Dawson is Ralph: the 1908 report prints "Mrs. Ralph H. Dawson" while R. H. Dawson is on the Social Committee (f_6505).

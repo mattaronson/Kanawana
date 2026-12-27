@@ -675,3 +675,7 @@ The CCA published *Canadian Camping* magazine from 1949 to 1988; digitized issue
 - Licensing and inspection: "decided against" softened. The January 1983 workshop made recommendations.
 - 1982 request: a list of camps opened before 1900, 1910 and 1920, not only 1900.
 - Camp Nominingue: "two or three years later" is now "in the middle of the 1920s" (planned 1924, first season 1925).
+
+## Update, 2026-12-27
+
+- The News Bulletin is the paper of the National Council of YMCAs of Canada (Toronto), not of Montreal; note corrected. The 1923 Kanawana director was R. E. G. Davis. George Patterson of Japan is probably, not certainly, the association's George S. Patterson. Added Fraser Marshall (1889) and McEwen (1938).

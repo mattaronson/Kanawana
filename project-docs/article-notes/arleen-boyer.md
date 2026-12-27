@@ -50,3 +50,7 @@ Boyer's name was originally recorded in this KB, via oral history, as "Arlene Bo
 ## Review, 2026-12-25
 
 - No factual errors found. The 1995-2000 dates and the Executive Director title are oral history only, as the footnote says.
+
+## Revision, 2026-12-27
+
+- The donor lists (f_7706) are matched to Boyer by name only.

@@ -1,11 +1,11 @@
 # Wilderness Camp, 1973
 
 *Status: draft | Sources: 8*
-*Last Updated: 2026-12-25*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
-Late in August 1973, when the summer's campers had gone home, thirteen boys stayed in the woods around Kanawana for eight days. They came to learn to canoe and to camp properly. [[people/derek-walsh|Derek Walsh]], who directed it, wrote a short report that kept everything: the timetable, the menus, the hardware bill, and the fact that nobody had said what the program was meant to achieve.
+Late in August 1973, when the summer's campers had gone home, thirteen boys stayed in the woods around Kanawana for eight days, from the 21st to the 28th. They came to learn to canoe and to camp properly. [[people/derek-walsh|Derek Walsh]], who directed it, wrote a short report that kept everything: the timetable, the menus, the hardware bill, and the fact that nobody had said what the program was meant to achieve.
 
 ## No instructions
 
@@ -28,6 +28,9 @@ Most of it came from the IGA in Saint-Sauveur, for $100. The Kanawana kitchen su
 ## Borrowed gear
 
 The equipment came from all over. Kanawana's Hike & Trip department lent ten canoes, tarps, packs, maps and axes. [[site/les-voyageurs-de-la-verendrye|Les Voyageurs de la Vérendrye]] sent two nine-man tents, cooking pots, first aid kits and bow saws. A hardware store in the area provided rope, candles, nails and two Kurly Kate pot scrubbers.[^6]
+
+![People launching and paddling canoes from a reedy shore, seen from behind, with a wooded hill across the lake](../../assets/images/archive/1978-ymca-camping-canoes-on-lake.jpg)
+*Canoes at one of the YMCA's camps, 1977 or 1978, when its report said that camping "emphasized the acquiring of wilderness skills." YMCA of Montreal fonds, Concordia University, CC BY-NC-ND 4.0.*
 
 ## Next time
 

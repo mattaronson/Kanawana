@@ -325,3 +325,7 @@ Checked against McMorris chapter 3, the 1949-50, 1960, 1966, 1976-78 and 1988 re
 - "Came close to being dropped" (1976) was too strong: Walsh asked for the future of the Games to be discussed.
 - "Now last three days" rests on a blog from about 2012, and McMorris (2023) says week-long. Softened, with both in the footnote.
 - Not checked at source: Pine Crest's page, the Color War page and Evans's blog are not cached.
+
+## Update, 2026-12-27
+
+- Added Kerr on the end of the 1993 season. Whether the photographer Justin Desforges (f_7751) is the Capitaine is a name match only, so it was left out.

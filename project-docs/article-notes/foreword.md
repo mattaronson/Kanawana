@@ -55,3 +55,13 @@ Facts checked, voice left alone.
 - "Outlasted six directors" corrected to "at least eight". The directors' list has Seaman, Anderson, Turner, Robitaille, Walsh, Twynam, Goddard and Jay Netherwood all leaving between 1968 and 1989, inside Tasse's years at camp (about 1958 to at least 1990).
 - The 550 acres were cited to the 2026 guide, which does not give them. The camp's facilities page does.
 - Quotations from the 1900 report, The Green Triangle, the 1967 report, The Chestnut, the 1913 menu, the 1984 plaque and the pennant were compared with the text or the picture.
+
+## Redraft, 2026-12-27
+
+At Matt Aronson's request this is now the foreword to a book on the camp's history, not a voice-over script. The first three paragraphs are Matt's own words, lightly edited. The camera directions, the invented people on the dock and the mentions of a film are gone, so the notes above on those no longer apply. "We'll wait" is gone too.
+
+First-person lines not from Matt, to be checked: that the finding aid lists nearly eight metres of records with T-shirts, badges, ribbons and film (f_2267), and the paragraph on the Furness steamer (f_1969).
+
+The pennant is now dated to about 2003, on Matt's word (f_6369), which answers open question 3.
+
+Later the same day the passage from "Another signpost was" to "A Kanawanian story..." was replaced with Matt's own text. Spelling corrected; the word "signpost" was added so that it does not read as another wrong trail.

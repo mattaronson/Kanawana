@@ -403,3 +403,7 @@ asserted about the "T." or about birth/death dates, which the memoir does not gi
 Memoir read in full against the article. No quotation errors.
 - "Seven years later" (June 1894 to January 1901) cut, and Patton is no longer implied to be a founder of Camp Stephens.
 - Birth, last years and Ile Jones rest on sources not cached, taken from the KB.
+
+## Revision, 2026-12-27
+
+- Added his line of 1919 that ties the Lake Saint-Joseph camp to the new property. He does not name Kanawana.

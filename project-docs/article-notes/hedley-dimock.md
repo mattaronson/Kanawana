@@ -186,3 +186,8 @@ P. Concordia University Archives, P0145/12B: "Interpretation of scores for couns
 - Knox (1974) describes campers and counsellors planning together in the Junior Section, not seniors planning their own days.
 - The 1963 hiring trial is now told only as a policy. The person hired is the subject of embargoed material (r_0003), so the result of Dimock's test must not be tied to that person outside a marker.
 - *Recreation News* (1963), the 1966 newsletter, the 1969 review and the Concordia pages are not all cached. KB facts relied on.
+
+## Revision, 2026-12-27
+
+- Identifications by name only: H. S. Dimock in *Canadian Manhood*, 1914-15 (f_6607, f_6608), and Dr. H. Dimock of Sir George Williams, 1968 (f_7455).
+- The Voyageurs grouping trial of 1960 (f_7313) has no documented link to Dimock.

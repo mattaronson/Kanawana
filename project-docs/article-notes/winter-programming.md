@@ -272,3 +272,7 @@ Every other claim was checked against its note. Advanced R3-verified -> E1-revie
 - The first name in the 1947 count is misread in the scan ("Hightoon"); taken as eighteen.
 - Not cached: *A Place to Grow* (1988), Médiaterre (2009), the 1996 report, the 2026 rentals page, the Leduc profile. Checked against KB facts where there are any. f_0451 cannot be traced to a page; f_0029 and the 1982 letter support it.
 - "A new year-round site was even begun in 1977" softened: the December 1977 newsletter says that construction had not started (see site/kanawana-land).
+
+## Revision, 2026-12-27
+
+- Day camps in 1985: only Hochelaga-Maisonneuve trained at Kanawana (f_5117 correction). First skiers now the winter of 1939-40 (f_7010). The Wilderness Survival picture does not name a place.

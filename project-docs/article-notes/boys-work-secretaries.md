@@ -401,3 +401,8 @@ Checked against the annual reports of 1900 to 1939 and the Year Book sweep. All 
 - Mooney: the North Branch job was a brief first post after a career in business, not the start of one (annual report for 1936).
 - Kidd: "four seasons there" had no source. The camp paper places Kidd at camp in 1934, 1935 and 1936. Softened.
 - "Côté St. Paul" corrected to "Côte St. Paul".
+
+## Update, 2026-12-27
+
+- The blank of 1914-15 is filled: John Bradford, until 1 December 1915 (f_6085, f_6601).
+- D. J. Evans very probably enlisted in October 1914 (f_6599, f_6078). The report gives only the surname.

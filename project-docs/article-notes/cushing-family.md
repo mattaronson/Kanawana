@@ -210,3 +210,9 @@ The 1888-89 report has Walter E. Cushing and Percy Cushing together on the Junio
 - "Early Days at Lake St. Joseph" and "Historical sketches" may be one manuscript catalogued twice [f_1838]. The article now says so.
 - Not checked, because the sources are not cached: Harold Cushing's hospital career and dates of death (KB facts f_1162, f_1511, f_1512, f_1911 relied on); the archives' description of the 1943 pieces.
 - The McMorris thesis, p. 38, reports the doctor's visit and says that the camp cancelled trips. It does not say the doctor advised it, as note 15 of `history/oldest-camp-question` does.
+
+## Revision, 2026-12-27
+
+- W. E. Cushing is now called Walter Edgar in the text: the 1935 report's obituary names Walter E. Cushing of the Metropolitan Board (f_6861), which agrees with the genealogy supplement (f_1909, died January 1935).
+- L. Cushing in the lists of 1894, 1897-98 and 1901 is read as Lemuel, who signs the Junior report of 1902.
+- Mrs. R. M. Cushing as Charles's daughter-in-law is an inference from the genealogy (f_1172).

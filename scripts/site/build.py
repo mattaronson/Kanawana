@@ -9,10 +9,12 @@ out of this public repository; without the folder the site is built without them
 Embargoed blocks, internal sections (Open Questions, Research Notes, Revision History), status lines
 and HTML comments never reach the output. Needs: pip install markdown pillow
 """
-import argparse, html, json, re, shutil, sys
+import argparse, base64, html, json, re, shutil, sys
 from pathlib import Path
 import markdown
 from PIL import Image, ImageOps
+
+import plaques
 
 HERE = Path(__file__).resolve().parent
 INTERNAL = {"open questions", "research notes", "revision history", "related articles"}
@@ -46,7 +48,7 @@ class Site:
         self.root, self.out, self.images, self.missing = root, out, {}, []
         self.paths = {p.stem: p for p in sorted((root / "wiki").rglob("*.md")) if p.name != "README.md"}
 
-    def image(self, src, base, crop=None):
+    def image(self, src, base, crop=None, quad=None, name=None):
         p = (base / src).resolve()
         if not p.is_file():
             # images live in the checkout even when --root is an exported copy of wiki/
@@ -54,13 +56,15 @@ class Site:
         if not p.is_file():
             self.missing.append(src)
             return None
-        key = (p, tuple(crop or ()))
+        key = (p, tuple(crop or ()), str(quad or ""))
         if key not in self.images:
             im = ImageOps.exif_transpose(Image.open(p)).convert("RGB")
             if crop:  # fractions of the scan, to trim album mounts and margins
                 im = im.crop([round(f * d) for f, d in zip(crop, im.size * 2)])
+            if quad:
+                im = plaques.straighten(im, quad)
             im.thumbnail((1400, 1400))
-            name = re.sub(r"[^a-z0-9-]+", "-", p.stem.lower()) + ("-crop" if crop else "") + ".jpg"
+            name = re.sub(r"[^a-z0-9-]+", "-", Path(name or p).stem.lower()) + ("-crop" if crop else "-cut" if quad else "") + ".jpg"
             im.save(self.out / "img" / name, quality=80, optimize=True, progressive=True)
             self.images[key] = ("img/" + name, *im.size)
         return self.images[key]
@@ -86,6 +90,8 @@ class Site:
                 if s in self.paths and s != slug and s not in links:
                     links.append(s)
             key = (head or "").lower()
+            if slug == "plaques" and f"## {head}" == plaques.HEAD:
+                text = "\n\nPLAQUEWALL\n\n"
             if key in INTERNAL:
                 continue
             text = re.sub(r"(?m)^\[\^[^\]]+\]:.*$", "", text)
@@ -126,12 +132,40 @@ class Site:
         text = re.sub(r"<img (?!loading)[^>]*>", "", text)
         text = text.replace("<table>", '<div class="scroll"><table>').replace("</table>", "</table></div>")
         text = re.sub(r"<p>\s*</p>|<hr ?/?>\s*$", "", text)
+        if slug == "plaques":
+            wall, self.plaques = plaques.wall(self.root, lambda src, quad, name: self.image("assets/images/plaques/" + src, self.root, quad=quad, name=name))
+            text = re.sub(r"<h2>[^<]*</h2>\s*<p>PLAQUEWALL</p>", lambda m: wall, text)
         paras = [plain(p) for p in re.findall(r"<p>(.*?)</p>", text, re.S) if not p.startswith("<em>")]
         folder = path.parent.relative_to(self.root / "wiki").as_posix()
         return dict(id=slug, title=title, cat=folder.split("/")[0], group=GROUPS.get(folder, ""),
                     updated=updated.group(1) if updated else "", byline=byline.group(1) if byline else "",
                     lead=next((p for p in paras if len(p) > 60), ""), img=first,
                     html=text.strip(), sources=re.sub(r"<hr ?/?>", "", src).strip(), links=links)
+
+
+PACKED, PACK = 120, 14
+BLANK = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+
+
+def pack(out, arts, other):
+    """An artifact may hold 512 files. Put the smallest pictures that are used once into pack-N.json files,
+    which the page fetches only when an article needs them."""
+    leads = {a["img"]["src"] for a in arts if a["img"]}
+    used = [m for a in arts for m in re.findall(r'src="(img/[^"]+)"', a["html"])]
+    once = [u for u in used if used.count(u) == 1 and u not in leads and u not in other]
+    small = set(sorted(once, key=lambda u: ((out / u).stat().st_size, u))[:PACKED])
+    order = [u for u in once if u in small]
+    where = {u: i // PACK for i, u in enumerate(order)}
+    for f in out.glob("pack-*.json"):
+        f.unlink()
+    for n in range((len(order) + PACK - 1) // PACK):
+        part = {u: "data:image/jpeg;base64," + base64.b64encode((out / u).read_bytes()).decode() for u in order if where[u] == n}
+        (out / f"pack-{n}.json").write_text(json.dumps(part, separators=(",", ":")) + "\n")
+    for a in arts:
+        a["html"] = re.sub(r'src="(img/[^"]+)"', lambda m: f'src="{BLANK}" data-pack="{where[m.group(1)]}" data-img="{m.group(1)}"'
+                           if m.group(1) in where else m.group(0), a["html"])
+    for u in order:
+        (out / u).unlink()
 
 
 def main():
@@ -146,7 +180,9 @@ def main():
     lead_photos = json.loads((HERE / "photos.json").read_text())
     for v in lead_photos.values():
         v["src"], v["w"], v["h"] = s.image("assets/" + v.pop("file"), a.root, v.pop("crop"))
+    pack(a.out, arts, json.dumps([s.plaques, lead_photos]) + (HERE / "index.html").read_text())
     (a.out / "articles.json").write_text("[\n" + ",\n".join(json.dumps(x, ensure_ascii=False) for x in arts) + "\n]\n")
+    (a.out / "plaques.json").write_text(json.dumps(s.plaques, ensure_ascii=False, separators=(",", ":")) + "\n")
     drawings = sorted(a.drawings.glob("*.webp")) if a.drawings else []
     for f in [*sorted((HERE / "art").glob("*.webp")), *drawings]:
         shutil.copy(f, a.out / "img" / f.name)

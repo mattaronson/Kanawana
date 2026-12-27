@@ -20,6 +20,11 @@
 - Age of the building. The annual report for 1924 lists "a cabin in the Senior Camp" among the improvements of the summer of 1923, and the 1928 brochure says that the Senior Section "has a Log Cabin as a social centre". Neither had been used before. They favour building in 1923 over the camp tradition of a farmhouse older than the camp, but do not rule out a conversion.
 - The old description of the photograph mentions women or girls and a figure in breeches and high boots. They cannot be made out in the scan, and the article does not mention them.
 
+## Packet review, 2026-12-27
+
+- The map "dated 1928" was drawn later (it shows buildings of 1929 and 1936), so it no longer supports a building by 1928. The 1928 brochure still does. Footnote changed.
+- The map of 1975 puts the Lookout among the Junior Girls, so the girls had that part of camp well before the 1990s. The newsletter does not say that the cabin in its masthead is the Lookout.
+
 ## Longer version
 
 The article as it stood before it was shortened, with every detail and citation.

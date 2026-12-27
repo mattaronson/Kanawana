@@ -254,3 +254,9 @@ because the Kanawana story is one story and the brothers are the point of it, fo
 ## Review, 2026-12-25
 
 - No factual errors found and no change made. Every quotation was compared with the cached texts. The biography gives John's death as 1963 in one place and 1962 in another, and the note says so.
+
+## Revision, 2026-12-27
+
+- John's path after Brantford is now known from the YMCA's *News Bulletin*: War Services about 1942, Italy by March 1944, Ottawa in 1945. That he is the John Kidd of Kanawana rests on the name and on Montreal, Brantford and British Columbia all matching.
+- "In the last months of" the war was cut from the opening: the date of the Caserta meeting is not known, only that Kidd was in Italy from March 1944.
+- The 1937 page does type "John Kydd"; it is not a misreading.

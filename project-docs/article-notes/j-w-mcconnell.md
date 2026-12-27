@@ -171,3 +171,7 @@ Conflict c_006 is now substantially resolved: oral history explains the renaming
 - "Fong gives it a single sentence" was cut. Only one passage of the book has been read.
 - Wikipedia says McConnell left the farm for Toronto alone at fourteen. The McConnell Foundation says the family moved. Both are now in the note.
 - Not checked: the grant of $700,000 (f_0575; page not cached) and the "since his youth in Toronto" quotation (f_1504; page not cached).
+
+## Revision, 2026-12-27
+
+- YMCA offices from 1902 to 1951 added from the annual reports. The identification of the committee member of 1902-04 with the philanthropist is by name.

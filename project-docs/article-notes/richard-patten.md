@@ -92,3 +92,7 @@ as a camper.
 - The work with young Palestinians was cited to a 1965 release that only names him as a volunteer. Wikipedia (f_1127) is now cited too.
 - The 2008 Pip date now cites the award plaque (f_5830).
 - Not checked at first hand: the obituary and Wikipedia (KB facts).
+
+## Revision, 2026-12-27
+
+- The page image of *The Chestnut* reads 23 and "ARAB GEAR"; both corrected. The link between the joke and the 1964 trip is an inference.

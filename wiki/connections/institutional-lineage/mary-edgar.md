@@ -1,13 +1,13 @@
 # Mary S. Edgar
 
-*Status: draft | Sources: 11*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 12*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
 Mary Susanna Edgar (1889-1973) learned about camping at a YWCA camp in the Laurentians and spent the next half-century teaching the rest of the country. She directed [[connections/related-camps/camp-oolahwan|Camp Oolahwan]], the girls' camp that would later send visitors to Kanawana. She founded Glen Bernard Camp in Ontario, and she was the first editor of the magazine that became *Canadian Camping*.
 
-Edgar never worked at Kanawana. Its story touches hers all the same: at Oolahwan, in the national association to which its directors belonged, and around the council ring.
+Edgar never worked at Kanawana. Its story touches hers all the same: in chapel, where the boys used her prize-winning hymn, at Oolahwan, in the national association to which its directors belonged, and around the council ring.
 
 ## The storekeeper's daughter
 
@@ -47,17 +47,28 @@ Northway believed that Edgar used Indigenous traditions "with respect." Some of 
 
 Edgar was the first vice-president of the Canadian Camping Association when it was organized in 1936.[^7] In February 1949 she brought out the first printed number of its bulletin, and she edited it until 1953.[^8] The bulletin grew into *Canadian Camping* magazine, which carried news of Kanawana and its directors for years. The contents, by Northway's account, were what Edgar "wrote herself or could inveigle people to produce by inviting them in to tea."[^1]
 
-She also wrote hymns, poems and four books.[^9] "God Who Touchest Earth with Beauty" won a hymn competition of the American Camping Association in 1925.[^7] For the hundredth birthday of Confederation she wrote another, "Canada's Our Country," for the National Campfire of 1967. [[history/centennial-1967|Paddling to Ottawa]] describes that night.
+She also wrote hymns, poems and four books.[^9] "God Who Touchest Earth with Beauty" won a hymn competition of the American Camping Association in 1925.[^7]
+
+That one reached Kanawana. In the first week of camp in 1939 a verse of it was the theme for the week, and the boys had it every day in chapel:[^10]
+
+> God who touchest earth with beauty,
+> Make me lovely too,
+> With thy spirit recreate me,
+> Make my life anew.
+
+*The Green Triangle*, the camp's paper, called it "Mary Edgar's beautiful hymn."
+
+For the hundredth birthday of Confederation she wrote another, "Canada's Our Country," for the National Campfire of 1967. [[history/centennial-1967|Paddling to Ottawa]] describes that night.
 
 ## Later years
 
-John Gilchrist and his wife Barbara took over Glen Bernard in 1955, and ran their first summer there in 1956.[^1] The association made Edgar its Honorary President in April 1960, and she held the title until she died.[^10]
+John Gilchrist and his wife Barbara took over Glen Bernard in 1955, and ran their first summer there in 1956.[^1] The association made Edgar its Honorary President in April 1960, and she held the title until she died.[^11]
 
 She stayed close to Sundridge. In 1967 it made her an honorary reeve, together with the townships around it. As her centennial project she bought a piece of the lakeshore and had it made into a park for the village, "because the cottagers have taken all the lakeshore and the village people have no campsite of their own."[^1]
 
 In her last years she was writing about her childhood. The book was almost complete, with the working title "Turn of the Century for Suzanne Marie," when she died on 17 September 1973. She is buried at Sundridge, near the lake.[^1]
 
-Barbara and John Gilchrist sold Glen Bernard to Jocelyn Palm, who also became president of the Canadian Camping Association, and who made a book of Edgar's poems and program ideas.[^11]
+Barbara and John Gilchrist sold Glen Bernard to Jocelyn Palm, who also became president of the Canadian Camping Association, and who made a book of Edgar's poems and program ideas.[^12]
 
 ## Related Articles
 
@@ -81,5 +92,6 @@ Barbara and John Gilchrist sold Glen Bernard to Jocelyn Palm, who also became pr
 [^7]: Wikipedia, "Mary Susanne Edgar." How the association began is told in [[connections/institutional-lineage/association-founding-dates|When Were the Camping Associations Founded?]] <!-- src_wikipedia_edgar src_ymca_canada_history -->
 [^8]: Northway, *Canadian Camping*, Fall 1973, which says April 1953, though the June issue still names Edgar as editor; Charles F. Plewman, *Canadian Camping*, vol. 24, no. 1, Fall 1971. Plewman also calls Edgar the first editor of an earlier Ontario bulletin. <!-- f_2618 f_2625 f_3566 src_ia_canadian_camping_collection -->
 [^9]: *Wood-fire and Candlelight* (1945), *Under Open Skies* (1955), *The Christmas Wreath of Verse* (1967) and *Once There Was a Camper* (1970). Trent's finding aid dates the second to 1956, but *Canadian Camping* had already reviewed it in December 1955. <!-- f_1854 f_2704 src_trent_mary_edgar_finding_aid src_ia_canadian_camping_collection -->
-[^10]: *Publications 1982-83*, Canadian Camping Association catalogue, with *Canadian Camping*, vol. 34, no. 3, Autumn 1982. <!-- src_ia_canadian_camping_collection -->
-[^11]: *Canadian Camping Magazine*, Winter 1987; *Publications 1982-83*, which announced the book, *Legacy to a Camper*, for the spring of 1983. <!-- src_ia_canadian_camping_collection -->
+[^10]: "Theme for the Week," *The Green Triangle*, 1 July 1939. <!-- f_6959 src_ymf_the_green_triangle_1939_07_01 -->
+[^11]: *Publications 1982-83*, Canadian Camping Association catalogue, with *Canadian Camping*, vol. 34, no. 3, Autumn 1982. <!-- src_ia_canadian_camping_collection -->
+[^12]: *Canadian Camping Magazine*, Winter 1987; *Publications 1982-83*, which announced the book, *Legacy to a Camper*, for the spring of 1983. <!-- src_ia_canadian_camping_collection -->

@@ -1,27 +1,27 @@
 # The Staff of 1977
 
-*Status: draft | Sources: 8*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 14*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
 It takes a lot of people to run a summer camp. For many years only a few of their names survive. The summer of 1977 is an exception, because the director, [[people/derek-walsh|Derek Walsh]], ended the season by printing the name and job of every person on staff. There were 67 of them.
 
-It was the last summer of the camp as everyone had known it. "The bulldozers have started work for the new year round site," Walsh wrote, and the plan was for Kanawana to run from two sites the next summer. The director admitted that the account "may seem overly optimistic," and called it "a report on a super summer."[^1]
+It was supposed to be the last summer of the camp as everyone had known it. "The bulldozers have started work for the new year round site," Walsh wrote, and the plan was for Kanawana to run from two sites the next summer.[^1] By 1 December 1977 construction had still not started, and [[site/kanawana-land|the second site was never built]].[^2] The director admitted that the account "may seem overly optimistic," and called it "a report on a super summer."[^3]
 
 ## Campers grown up
 
-The program staff were young, with an average age of 20.7 years, and 66 per cent of them had been Kanawana campers themselves.[^2]
+The program staff were young, with an average age of 20.7 years, and 66 per cent of them had been Kanawana campers themselves.[^4]
 
-Walsh's thanks went to the whole group. "It was not uncommon to observe staff working above and beyond the call of duty," the report says.[^3]
+Walsh's thanks went to the whole group. "It was not uncommon to observe staff working above and beyond the call of duty," the report says.[^5]
 
 ## Who did what
 
 Kerry Finucan was assistant director and set up a new system of interest groups. Itche Kerr ran the eight-week program for thirteen Counsellors in Training, who went on a six-day canoe trip, trained in lifesaving and traded visits with Camp Oolahwan. Don Southern had the hiking and canoe trips, Al Vaughan and Steve Bauman the two waterfronts, and Stewart Sandmark the arts and crafts. Sandmark also made the camp's new signs.
 
-Two doctors looked after everyone's scrapes, Sharon Levine and Don Smith. Levine had been a section director in 1973. Melanie Moynan was the nurse. Jean-Claude Deglaire was the chef. In the Montreal office was Olga Hall, the camp secretary since 1965.[^4]
+Two doctors looked after everyone's scrapes, Sharon Levine and Don Smith. Levine had been a section director in 1973. Melanie Moynan was the nurse. Jean-Claude Deglaire was the chef. In the Montreal office was Olga Hall, the camp secretary since 1965.[^6]
 
-[[people/julien-tasse|Julien Tassé]] and the maintenance crew replaced the camp sign, put up a new gate, painted the caretaker's house, and repaired and repainted sixteen rowboats.[^5]
+[[people/julien-tasse|Julien Tassé]] and the maintenance crew replaced the camp sign, put up a new gate, painted the caretaker's house, and repaired and repainted sixteen rowboats.[^7]
 
 ## The full list
 
@@ -95,19 +95,24 @@ Two doctors looked after everyone's scrapes, Sharon Levine and Don Smith. Levine
 | Al Vaughan | Senior Waterfront Director |
 | Robert Woodhouse | Les Voyageurs Tripper |
 
-The list was printed at the end of the season under the words "To the staff of 1977, a well deserved thanks."[^6]
+The list was printed at the end of the season under the words "To the staff of 1977, a well deserved thanks."[^8]
 
 ## Who came back
 
-Two summers later the staff plaque of 1979 has several of the same names on it, Sue Armstrong, Kevin Forster, Dave O'Donnell, Bob Woodhouse and "the Tassés" among them.[^7]
+Two summers later the staff plaque of 1979 has several of the same names on it, Sue Armstrong, Kevin Forster, Dave O'Donnell, Bob Woodhouse and "the Tassés" among them.[^9]
 
 ![The staff plaque of 1979](../../assets/images/plaques/staff-1979.jpg)
 *"To the staff of '79, thank you verra large much!" The plaque hangs in the dining hall. Copyright All rights reserved by Kanawana.*
 
-Nancy Sawyer, who had helped with the hikes and trips in 1977, was assistant director of the whole camp by the spring of 1980. The camp newsletter that May found Sawyer interviewing staff and planning a reunion, while Julien and Yves Tassé sanded and painted the canoes. Forster had gone east to be director of Camp Glenburn in New Brunswick. "Good Luck Kev and Happy Kamping," the newsletter said.[^8]
+Nancy Sawyer, who had helped with the hikes and trips in 1977, was assistant director of the whole camp by the spring of 1980. The camp newsletter that May found Sawyer interviewing staff and planning a reunion, while Julien and Yves Tassé sanded and painted the canoes. Forster had gone east to be director of Camp Glenburn in New Brunswick. "Good Luck Kev and Happy Kamping," the newsletter said.[^10] David Paltiel had gone farther, to Victoria, British Columbia, where Walsh was now running Camp Thunderbird and needed a waterfront director.[^11]
+
+In the autumn of 1993 the camp's alumni newsletter, *The Lookout*, thanked forty-nine people who had joined the Kanawana Alumni. Five of them were from the staff of 1977: Bill Flaschner, Itche Kerr, Burke Lawrence, Sharon Levine and Paltiel.[^12] The same issue had a photograph of about thirty people with, by the look of them, the hair and clothes of the 1970s. The newsletter wanted to know who they were. "Can you identify these Kanawanians?" it asked. "If so, please let us know..."[^13]
+
+Forty years after that summer, in 2017, a David Paltiel was among the major donors to the foundation of the YMCAs of Québec.[^14]
 
 ## Related Articles
 
+- [[people/staff-1970s|On Staff in the 1970s]]
 - [[people/directors-index|Who Ran Kanawana]]
 - [[people/derek-walsh|Derek Walsh]]
 - [[people/julien-tasse|Julien Tassé]]
@@ -119,10 +124,16 @@ Nancy Sawyer, who had helped with the hikes and trips in 1977, was assistant dir
 ## Sources
 
 [^1]: Kamp Kanawana director's report, 1977. <!-- src_ia_kanawana_report_1977 -->
-[^2]: Kamp Kanawana director's report, 1977. <!-- f_5819 src_ia_kanawana_report_1977 -->
+[^2]: *Ka-News*, 1 December 1977. <!-- f_5227 src_ymf_ka_news_1977_12_01 -->
 [^3]: Kamp Kanawana director's report, 1977. <!-- src_ia_kanawana_report_1977 -->
-[^4]: Kamp Kanawana directors' reports, 1965, 1973 and 1977. <!-- f_6296 src_ia_kanawana_report_1965 src_ia_kanawana_report_1973 src_ia_kanawana_report_1977 -->
+[^4]: Kamp Kanawana director's report, 1977. <!-- f_5819 src_ia_kanawana_report_1977 -->
 [^5]: Kamp Kanawana director's report, 1977. <!-- src_ia_kanawana_report_1977 -->
-[^6]: Kamp Kanawana director's report, 1977. <!-- f_5818 src_ia_kanawana_report_1977 -->
-[^7]: Staff of 1979 plaque, Kanawana dining hall. <!-- src_flickr_kanawana_plaque_album -->
-[^8]: *Ka-News*, May 1980. <!-- src_ka_news_1980 -->
+[^6]: Kamp Kanawana directors' reports, 1965, 1973 and 1977. <!-- f_6296 src_ia_kanawana_report_1965 src_ia_kanawana_report_1973 src_ia_kanawana_report_1977 -->
+[^7]: Kamp Kanawana director's report, 1977. <!-- src_ia_kanawana_report_1977 -->
+[^8]: Kamp Kanawana director's report, 1977. <!-- f_5818 src_ia_kanawana_report_1977 -->
+[^9]: Staff of 1979 plaque, Kanawana dining hall. <!-- src_flickr_kanawana_plaque_album -->
+[^10]: *Ka-News*, May 1980. <!-- src_ka_news_1980 -->
+[^11]: *Ka-News*, May 1979. <!-- f_5220 src_ymf_ka_news_1979_05 -->
+[^12]: "Grateful Acknowledgements," *The Lookout* Vol. 1 No. 3, autumn 1993. <!-- f_7658 f_5818 src_ia_the_lookout_1993 src_ia_kanawana_report_1977 -->
+[^13]: *The Lookout* Vol. 1 No. 3, autumn 1993. <!-- f_7671 src_ia_the_lookout_1993 -->
+[^14]: YMCAs of Québec, community report, 2017. The donor is matched by name only, and the gift is not said to be for the camp. <!-- f_7760 src_ymf_sgw_ymca_community_report_2017 -->

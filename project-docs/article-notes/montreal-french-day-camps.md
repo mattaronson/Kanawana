@@ -12,3 +12,7 @@ This article was split from `french-language-camping` on 25 December 2026. Its o
 - Old: the Little Burgundy team "helped to open" a children's house. The report says it already existed, half used, under the Company of Young Canadians, and the team ran it in the evenings.
 - "Those who came had a wonderful time" is now given as Wilson's account.
 - Otoreke and Little Burgundy: only the 1969 visit is documented.
+
+## Update, 2026-12-27
+
+- The three subsidy figures of 1968 are printed on the page ($4,140, $3,640, $3,140). Repeated notes to the same report joined.

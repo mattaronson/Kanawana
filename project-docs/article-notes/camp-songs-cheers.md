@@ -561,3 +561,7 @@ The Color War tradition (known at Kanawana as the L&V Games) typically includes 
 ## Review, 2026-12-25
 
 Checked against *The Gas Bag*, *The Green Triangle*, McMorris, *The Lookout* (1993) and the reports of 1977 and 1979. Corrected: Kerr does not say the song was written for a banquet. The "camp fire" quotation was not on the cached YMCA page; it comes from the sponsored Postmedia article of 4 March 2026, whose wording is now used. Kerr's pre-camp visit is no longer dated 1992, because "last summer" in the source is ambiguous. Not cached: the "Live a Lot" video and the oral history.
+
+## Update, 2026-12-27
+
+- "God's Back Yard" is now dated to the 1975 report, reprinted in 1979; it has 18 lines, not 20. Added the quartette of 1935, the trip songs of 1971 and the cover of 30 July 1932.

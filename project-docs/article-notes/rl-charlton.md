@@ -146,3 +146,8 @@ The Concordia Archives also hold undated photographs of "R. H. Dawson" (likely R
 - "Has never been published" and "most of his life" were more than the evidence shows; cut and softened.
 - Added the 1918 annual report, which has him "serving with the French forces in France". The Board of Marine Underwriters says he served Canadian troops. Both are given.
 - The Underwriters' history is not cached and was taken from the KB.
+
+## Update, 2026-12-27
+
+- The Ross, Coyle and Charlton camp committee is headed "Committees for 1895-96" (f_6422), so it is the committee of the second summer. No list for 1894 is known.
+- The Junior Department list for 1894-95 has been corrected from the page image (f_6424 replaces the names in f_4994).

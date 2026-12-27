@@ -15,6 +15,11 @@
 - Who was in the "whole girls' section" of Becsies in August 1935? The Protestant Orphans' Home had free use of the site that summer, so they may have been its girls. The paper does not say.
 - The old article said that Becsies "did not find the site" until 1929. The 1988 report gives a purchase of 12 acres in 1926 and a sale in 1986, and the 1928 brochure already mentions "the new cabin on Lac Beescie". The article uses these.
 
+## Packet review, 2026-12-27
+
+- The map "dated 1928" shows the wharf of 1929; caption changed.
+- "Orphan Camp" was still a name for the site in July 1940. A "Becsies Boy" is in the staff plan of 1969, unexplained.
+
 ## Longer version
 
 The article as it stood before it was shortened, with every detail and citation.

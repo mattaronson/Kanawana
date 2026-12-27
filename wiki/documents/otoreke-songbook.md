@@ -1,25 +1,35 @@
 # The Otoreke Songbook
 
-*Status: draft | Sources: 4*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 5*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
 In about 1941 [[site/camp-otoreke|Camp Otoreke]], the Montreal YMCA's camp for young men and women, had a songbook with 93 songs in it.[^1] Kanawana had song books of its own in those years, but nobody has listed what is in them. Otoreke's can be read from cover to cover, and it is the best guide there is to what a Montreal YMCA camp was singing.
 
+![Cover of the songbook, with a sailboat seen between birches inside a circle and triangle](../../assets/images/archive/1941-camp-otoreke-songs-cover.jpg)
+*The cover, about 1941: a sailboat, birches and the YMCA's triangle, on green paper. YMCA of Montreal fonds, Concordia University.*
+
 It is part parlour, part music hall and part campfire. It begins with the camp's own song and ends with "Vive la Canadienne!"
 
 ## From "Sierra Sue" to the sea shanties
 
-Number 1 is the "Otoreke Camp Song," to the tune of "Sierra Sue." Then the war comes in, with "There'll Always Be an England," "Land of Hope and Glory" and "I Am a Canadian," and after them Kipling's "The Road to Mandalay."[^1]
+Number 1 is the "Otoreke Camp Song," to the tune of "Sierra Sue." It gets in the lake and the wooded channel that campers had called [[site/named-places-and-camp-vocabulary|the Suez]] since at least 1904:[^2]
+
+> "Oh! Lake so blue at Otoreke,
+> And Suez too, so clear and cool,
+> I long for you dear Otoreke
+> Where fun and frolic is the rule."
+
+Then the war comes in, with "There'll Always Be an England," "Land of Hope and Glory" and "I Am a Canadian," and after them Kipling's "The Road to Mandalay."[^1]
 
 The next stretch belongs to the parlour piano: "Drink to Me Only," "Early One Morning," "Santa Lucia," "Love's Old Sweet Song," "Let Me Call You Sweetheart." Scotland and Ireland have a dozen songs between them, from "Annie Laurie" and "Loch Lomond" to "Mother Machree" and "The Rose of Tralee." Seven sea shanties follow, among them "Blow the Man Down!" and "What Shall We Do With a Drunken Sailor?"
 
 ## The camp takes over
 
-Around number 43 the book loosens its collar. "Ich Bin In Musikaut" leads on to "Beer Barrel Polka," "The Little Skunk's Hole," "The Bells of Hell" and "There's a Fly on Baby's Bean." The drunken sailor comes back as "What Shall We Do With a Sleepy Camper?" Two songs from *Snow White*, "Whistle While You Work" and "Heigh-Ho," were only about four years old. The boys of Kanawana had sung "Hi-Ho, Hi-Ho" on the radio in 1938.[^2]
+Around number 43 the book loosens its collar. "Ich Bin In Musikaut" leads on to "Beer Barrel Polka," "The Little Skunk's Hole," "The Bells of Hell" and "There's a Fly on Baby's Bean." The drunken sailor comes back as "What Shall We Do With a Sleepy Camper?" Two songs from *Snow White*, "Whistle While You Work" and "Heigh-Ho," were only about four years old. The boys of Kanawana had sung "Hi-Ho, Hi-Ho" on the radio in 1938.[^3]
 
-Camps like to put themselves into other people's songs, and Otoreke did it with number 56, "You Can't Get to Heaven." One verse is a Montreal joke and the next is about the camp's own boats:[^3]
+Camps like to put themselves into other people's songs, and Otoreke did it with number 56, "You Can't Get to Heaven." One verse is a Montreal joke and the next is about the camp's own boats:[^4]
 
 > "You can't go to heaven on a Bleury street car, 'Cause the gosh-darn thing don't go that far."
 
@@ -29,9 +39,9 @@ Number 73 is the "Battle Hymn of the Republic." Kanawana had words of its own to
 
 ## Songs that are no longer sung
 
-Part of the book is minstrel songs, in stage dialect or about "darkies." They include "The Darky Sunday School," "Swing Dose Gates Ajar," "Old Folks at Home," "My Old Kentucky Home" and "Carry Me Back to Old Virginny."[^4] Two songs, "Oh, Susanna" and "Haul Away Joe," also print the harshest racial slur of the period. "A Gay Caballero" and "Abdul, the Bulbul Ameer" are comic caricatures of other nations.
+Part of the book is minstrel songs, in stage dialect or about "darkies." They include "The Darky Sunday School," "Swing Dose Gates Ajar," "Old Folks at Home," "My Old Kentucky Home" and "Carry Me Back to Old Virginny."[^5] Two songs, "Oh, Susanna" and "Haul Away Joe," also print the harshest racial slur of the period. "A Gay Caballero" and "Abdul, the Bulbul Ameer" are comic caricatures of other nations.
 
-All of this was ordinary community singing in North America in 1941. "My Old Kentucky Home" was a solo at Kanawana too, sung by a twelve-year-old at a Sunday gathering of campers and visitors.[^2] The same pages of the book also hold two spirituals, "Rise and Shine" and "Go Down, Moses."
+All of this was ordinary community singing in North America in 1941. "My Old Kentucky Home" was a solo at Kanawana too, sung by a twelve-year-old at a Sunday gathering of campers and visitors.[^3] The same pages of the book also hold two spirituals, "Rise and Shine" and "Go Down, Moses."
 
 ## Ending in French
 
@@ -54,6 +64,7 @@ The numbers are the book's own. It skips number 19.[^1]
 ## Sources
 
 [^1]: Camp Otoreke songbook, YMCA of Montreal fonds, Concordia University. The book has no date printed in it; 1941 is the archive's. The archive holds Kanawana song books of 1941 to 1945. <!-- f_6234 f_5602 src_ymf_1941_camp_otoreke_songs -->
-[^2]: "The Voice of Youth," script of a CBM radio broadcast, 10 November 1938. <!-- src_ymf_1938_11_10_the_voice_of_youth_no_30 src_ymf_1938_11_10_the_voice_of_youth -->
-[^3]: Camp Otoreke songbook, number 56. <!-- f_6235 src_ymf_1941_camp_otoreke_songs -->
-[^4]: Camp Otoreke songbook, numbers 76, 81, 84, 85 and 87. <!-- f_6234 src_ymf_1941_camp_otoreke_songs -->
+[^2]: Camp Otoreke songbook, number 1; *Men of Montreal*, June 1904. <!-- f_5004 f_6493 src_ymf_1941_camp_otoreke_songs src_ymf_sgw_ymca_annual_report_1904_men_of_montreal -->
+[^3]: "The Voice of Youth," script of a CBM radio broadcast, 10 November 1938. <!-- src_ymf_1938_11_10_the_voice_of_youth_no_30 src_ymf_1938_11_10_the_voice_of_youth -->
+[^4]: Camp Otoreke songbook, number 56. <!-- f_6235 src_ymf_1941_camp_otoreke_songs -->
+[^5]: Camp Otoreke songbook, numbers 76, 81, 84, 85 and 87. <!-- f_6234 src_ymf_1941_camp_otoreke_songs -->

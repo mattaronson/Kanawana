@@ -94,3 +94,7 @@ Smee died peacefully on February 7, 2002, at the Glebe Centre in Ottawa, at age 
 Checked against the Green Triangle of 21 July 1940, McMorris and the annual reports of 1939 and 1942.
 - The guitar was on the bill for the Sunday musicale, not the Thursday program. The order of the Thursday acts is corrected too.
 - Not cached, checked against KB facts only: the Hamilton sources, the death notice and the Gazette of 1942.
+
+## Revision, 2026-12-27
+
+- Winnipeg in 1945 added. The years from about 1946 to 1968 are still open.

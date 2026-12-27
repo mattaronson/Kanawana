@@ -1,7 +1,7 @@
 # "Indian Lore" at Canadian Camps
 
-*Status: draft | Sources: 27*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 29*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -43,20 +43,22 @@ There was a bitter side to all this. In the same years that campers and Girl Gui
 
 By the 1950s there was a manual. Jack Eastaugh of the Taylor Statten Camps wrote a booklet called *Indian Council Ring*, which sold for two dollars.[^14] It covered the fire, the feathers (try a turkey farm), the war paint (use water colour) and a timetable for the hour.
 
-It also recommended "a little subterfuge." A camp might like to have an "Indian Burial Ground," and one could be arranged with "bits of pottery and other evidence."[^15] In 1975 another director listed the burial ground among the regular camp hoaxes, along with the rest of the tricks described in [[connections/institutional-lineage/camp-storytelling|How Camps Make Their Legends]].[^16] Kanawana's old maps show an "Indian Grave" too. It is in [[site/indigenous-names-and-land|Indigenous Names and the Land]].
+The Montreal YMCA's [[site/camp-perrot-summers|Camp Perrot]] could have used the tip. In 1952 its tribes of "papooses", "braves" and "warriors" met every week "in full war dress." Canoe trips coming home were met by the Chiefs and Warriors and given "the tribal blessing." The annual report hoped for "a large quantity of turkey feathers" over the winter, so that the camp could have "authentic headdresses."[^15] Two years later the business manager, Doug Smith, was made blood-brother to Chief Black Bear, who was Bill MacRae of the staff, and came away from the fire as Chief Three Arrows.[^16]
+
+Eastaugh's booklet also recommended "a little subterfuge." A camp might like to have an "Indian Burial Ground," and one could be arranged with "bits of pottery and other evidence."[^17] In 1975 another director listed the burial ground among the regular camp hoaxes, along with the rest of the tricks described in [[connections/institutional-lineage/camp-storytelling|How Camps Make Their Legends]].[^18] Kanawana's old maps show an "Indian Grave" too. It is in [[site/indigenous-names-and-land|Indigenous Names and the Land]].
 
 ![Kanawana lettering filled with animal and human faces](../../../assets/images/art/art-kanawana-masks.jpg)
 *Lettering for Kanawana from about the 1990s. The faces recall the art of the Northwest coast, on the other side of the continent. Copyright All rights reserved by Kanawana.*
 
 ## Second thoughts
 
-The doubts appeared in the camping world's own magazines. "Many camps use council rings and other customs which campers often erroneously accept as being typical of real Indian life," a book reviewer warned in April 1952. Children, the reviewer added, "know that reality is more exciting than fantasy."[^17] Two months later Erma Sutcliffe asked a plainer question:[^18]
+The doubts appeared in the camping world's own magazines. "Many camps use council rings and other customs which campers often erroneously accept as being typical of real Indian life," a book reviewer warned in April 1952. Children, the reviewer added, "know that reality is more exciting than fantasy."[^19] Two months later Erma Sutcliffe asked a plainer question:[^20]
 
 > "Are we going to build totem poles when we are neither British Columbians nor Indians?"
 
-Ted Yard directed the Toronto YMCA's [[connections/related-camps/camp-pine-crest|Camp Pine Crest]] from 1946 to 1963.[^19] Yard loved Seton's books, and campers never forgot him crossing the lake to the council ring, standing up in a canoe. But he kept the fires few. His wife, Shirley, recalled his feeling that "we should not make a big thing out of Indian Lore by imitating them but by celebrating with them." When the Yards had a camp of their own they chose not to give it "an Indian name."
+Ted Yard directed the Toronto YMCA's [[connections/related-camps/camp-pine-crest|Camp Pine Crest]] from 1946 to 1963.[^21] Yard loved Seton's books, and campers never forgot him crossing the lake to the council ring, standing up in a canoe. But he kept the fires few. His wife, Shirley, recalled his feeling that "we should not make a big thing out of Indian Lore by imitating them but by celebrating with them." When the Yards had a camp of their own they chose not to give it "an Indian name."
 
-In 1973 Eastaugh, the author of the booklet, thought it over in print. The ceremony "needs no apology and is still viable today," Eastaugh wrote, and recalled the "spine-tingling sensation" when everyone rose to sing at the end. But camps were "guilty of ignoring cultural facts":[^20]
+In 1973 Eastaugh, the author of the booklet, thought it over in print. The ceremony "needs no apology and is still viable today," Eastaugh wrote, and recalled the "spine-tingling sensation" when everyone rose to sing at the end. But camps were "guilty of ignoring cultural facts":[^22]
 
 > "We have stolen the tepee from the people of the plains, the grotesque and marvellously hideous masks of the Iroquois, the birch bark crafts of the Hurons and the rich and colourful designs of the West Coast Indians."
 
@@ -66,21 +68,21 @@ Eastaugh's answer was to go on, but to tell the campers where everything came fr
 
 One issue of *Canadian Camping*, from the fall of 1972, shows the real thing and the imitation side by side.
 
-In one article Claude Cousineau described watching William Commanda build a birch bark canoe at Maniwaki, the Algonquin community now called Kitigan Zibi, north of Ottawa. The article introduced Commanda as "Traditional Chief of the Algonkin Nation." The canoe was made of birch bark, white cedar and ash. It was sewn with the roots of black spruce, and sealed with gum and animal fat. A few camps had managed to get one that summer. After Cousineau's first few strokes, Commanda paid a compliment: "Claude, I think that you are more Indian than me with the paddle."[^21]
+In one article Claude Cousineau described watching William Commanda build a birch bark canoe at Maniwaki, the Algonquin community now called Kitigan Zibi, north of Ottawa. The article introduced Commanda as "Traditional Chief of the Algonkin Nation." The canoe was made of birch bark, white cedar and ash. It was sewn with the roots of black spruce, and sealed with gum and animal fat. A few camps had managed to get one that summer. After Cousineau's first few strokes, Commanda paid a compliment: "Claude, I think that you are more Indian than me with the paddle."[^23]
 
-In the same issue was "An Indian Version of the Twenty-Third Psalm." A white missionary, the note explained, had put it into "literal English - Indian style."[^22]
+In the same issue was "An Indian Version of the Twenty-Third Psalm." A white missionary, the note explained, had put it into "literal English - Indian style."[^24]
 
-It went on like that for years. In 1983 the magazine gave its editorial to a famous speech by Chief Seattle, most of which had been written by a screenwriter for a film in 1972.[^23] In May 1982 a director from Ontario drove costumes and props to New Brunswick, and held a council ring there for 82 counsellors from 18 camps.[^24] Another manual came out in 1985.[^25]
+It went on like that for years. In 1983 the magazine gave its editorial to a famous speech by Chief Seattle, most of which had been written by a screenwriter for a film in 1972.[^25] In May 1982 a director from Ontario drove costumes and props to New Brunswick, and held a council ring there for 82 counsellors from 18 camps.[^26] Another manual came out in 1985.[^27]
 
 ## "Contemporary people"
 
-In the summer of 1987 Wendell White of Camp Quin-Mo-Lac asked the question that all of this had left out:[^26]
+In the summer of 1987 Wendell White of Camp Quin-Mo-Lac asked the question that all of this had left out:[^28]
 
 > "How do you create a sense of appreciation and understanding of a contemporary people while at the same time be sensitive to the subtle and not too subtle stereotypes?"
 
 White had noticed that "so often native programs begin and end at the traditional level," as if Indigenous people lived only in the past. At White's camp no child was to go home without learning that "native peoples in 1986, do not live in a tipi, nor do they wear a head dress or moccasins every day." White had a practical suggestion for other directors. Invite an Indigenous person to staff training, and listen.
 
-Some camps have since changed or dropped these programs. The historian Grace McMorris, who studied Kanawana, thinks there is more to do. "It is not enough," McMorris wrote in 2023, "to cover up the murals and take the totem poles down."[^27]
+Some camps have since changed or dropped these programs. The historian Grace McMorris, who studied Kanawana, thinks there is more to do. "It is not enough," McMorris wrote in 2023, "to cover up the murals and take the totem poles down."[^29]
 
 ## Related Articles
 
@@ -101,7 +103,7 @@ Some camps have since changed or dropped these programs. The historian Grace McM
 [^4]: "Personality Profile: Taylor Statten," interview with Adele Ebbs, *Canadian Camping*, Summer 1986. <!-- f_4584 src_ia_canadian_camping_collection -->
 [^5]: Interview with Adele Ebbs, *Canadian Camping*, Summer 1986. <!-- f_4585 src_ia_canadian_camping_collection -->
 [^6]: Jack Eastaugh, "Our Friends - The Indians," *Canadian Camping*, vol. 25, no. 3, Spring 1973. Eastaugh dates Seton's ceremony to the years after the First World War, but it was in print by 1912. <!-- f_3708 src_ia_canadian_camping_collection -->
-[^7]: *News Bulletin*, June 1932. <!-- f_5251 -->
+[^7]: "Camp Leaders' Training Course," *The News Bulletin*, National Council of YMCAs of Canada, vol. 8, no. 2, June 1932. <!-- f_5251 src_ia_ymca_montreal_news_bulletin_08_02 -->
 [^8]: Mary L. Northway in *Canadian Camping*, Fall 1987. The Micmacs are now usually called the Mi'kmaq. <!-- src_ia_canadian_camping_collection -->
 [^9]: Mary L. Northway in *Canadian Camping*, Fall 1987. <!-- src_ia_canadian_camping_collection -->
 [^10]: Mary S. Edgar, "Our Indebtedness to Our Indian Friends," *Canadian Camping*, Summer 1972, a talk given at Glen Bernard in August 1971. <!-- f_3647 src_ia_canadian_camping_collection -->
@@ -109,16 +111,18 @@ Some camps have since changed or dropped these programs. The historian Grace McM
 [^12]: McMorris, 2023, citing Sharon Wall. <!-- src_mcmorris_thesis -->
 [^13]: McMorris, 2023, citing Kristine Alexander on the Girl Guides. <!-- src_mcmorris_thesis -->
 [^14]: Notices of *Indian Council Ring* in the camping press, 1958 and 1959. <!-- f_2812 f_2855 src_ia_canadian_camping_collection -->
-[^15]: Eastaugh's booklet, quoted by Sharon Wall and cited in McMorris, 2023. <!-- src_mcmorris_thesis -->
-[^16]: *Canadian Camping*, June 1975. <!-- f_3857 src_ia_canadian_camping_collection -->
-[^17]: Review of Kenneth Kidd's *Canadians of Long Ago*, April 1952. <!-- f_2585 src_ia_canadian_camping_collection -->
-[^18]: Erma Sutcliffe, June 1952. <!-- f_2594 src_ia_canadian_camping_collection -->
-[^19]: "Personality Profile: W. E. (Ted) Yard," interview with Shirley Yard and Ted Yard Jr., *Canadian Camping*, Fall 1986. <!-- f_4603 src_ia_canadian_camping_collection -->
-[^20]: Eastaugh, 1973. <!-- f_3710 f_3711 src_ia_canadian_camping_collection -->
-[^21]: Claude Cousineau, "Have a 'Wigwas Teiman' in Your Camp," *Canadian Camping*, Fall 1972. <!-- f_3666 src_ia_canadian_camping_collection -->
-[^22]: *Canadian Camping*, Fall 1972, p. 14. <!-- f_3667 src_ia_canadian_camping_collection -->
-[^23]: *Canadian Camping*, Summer 1983. The film was *Home*, and the writer was Ted Perry. <!-- f_4363 src_ia_canadian_camping_collection -->
-[^24]: John Jorgenson of Camp Tawingo, at a conference held on 28 to 30 May 1982, reported in *Canadian Camping*, vol. 34, no. 3, Autumn 1982. <!-- f_4306 src_ia_canadian_camping_collection -->
-[^25]: Jack Pearse and Bruce Taylor, *High Above the Thundercloud*, Camp Tawingo Publications, 1985. <!-- f_4550 src_ia_canadian_camping_collection -->
-[^26]: Wendell White, "A Psalm of Praise," *Canadian Camping*, Summer 1987. <!-- src_ia_canadian_camping_collection -->
-[^27]: McMorris, 2023. <!-- src_mcmorris_thesis -->
+[^15]: Camp Perrot, annual report, 1952. <!-- f_7200 src_ymf_1952_camp_perrot_annual_report -->
+[^16]: Camp Perrot, annual report, 1954. <!-- f_7236 src_ymf_1954_camp_perrot_annual_report -->
+[^17]: Eastaugh's booklet, quoted by Sharon Wall and cited in McMorris, 2023. <!-- src_mcmorris_thesis -->
+[^18]: *Canadian Camping*, June 1975. <!-- f_3857 src_ia_canadian_camping_collection -->
+[^19]: Review of Kenneth Kidd's *Canadians of Long Ago*, April 1952. <!-- f_2585 src_ia_canadian_camping_collection -->
+[^20]: Erma Sutcliffe, June 1952. <!-- f_2594 src_ia_canadian_camping_collection -->
+[^21]: "Personality Profile: W. E. (Ted) Yard," interview with Shirley Yard and Ted Yard Jr., *Canadian Camping*, Fall 1986. <!-- f_4603 src_ia_canadian_camping_collection -->
+[^22]: Eastaugh, 1973. <!-- f_3710 f_3711 src_ia_canadian_camping_collection -->
+[^23]: Claude Cousineau, "Have a 'Wigwas Teiman' in Your Camp," *Canadian Camping*, Fall 1972. <!-- f_3666 src_ia_canadian_camping_collection -->
+[^24]: *Canadian Camping*, Fall 1972, p. 14. <!-- f_3667 src_ia_canadian_camping_collection -->
+[^25]: *Canadian Camping*, Summer 1983. The film was *Home*, and the writer was Ted Perry. <!-- f_4363 src_ia_canadian_camping_collection -->
+[^26]: John Jorgenson of Camp Tawingo, at a conference held on 28 to 30 May 1982, reported in *Canadian Camping*, vol. 34, no. 3, Autumn 1982. <!-- f_4306 src_ia_canadian_camping_collection -->
+[^27]: Jack Pearse and Bruce Taylor, *High Above the Thundercloud*, Camp Tawingo Publications, 1985. <!-- f_4550 src_ia_canadian_camping_collection -->
+[^28]: Wendell White, "A Psalm of Praise," *Canadian Camping*, Summer 1987. <!-- src_ia_canadian_camping_collection -->
+[^29]: McMorris, 2023. <!-- src_mcmorris_thesis -->

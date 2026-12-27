@@ -1,7 +1,7 @@
 # The A. Ross Seaman Fund and Cup
 
-*Status: draft | Sources: 13*
-*Last Updated: 2026-12-25*
+*Status: draft | Sources: 14*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -32,9 +32,9 @@ Kanawana had its own seat on the fund's committee, filled in 2007 by [[people/se
 
 In May 2007 Concordia published a booklet with a few lines about every winner from 1989 to 2006. It mentions Kanawana more than two dozen times. The camp's winners had been campers, CITs, counsellors, nature specialists and section directors. Barbara Jack, a Concordia winner in 2001, had "caught the 'leadership bug' early in her professional career as a camp nurse, under the mentorship of Ross Seaman."[^10]
 
-Several of the winners had given Kanawana a good part of their youth. Doug Loerick, a camper and then a member of staff, was "one of the few who have contributed to all aspects of Kamp experience." Patric Levesque directed the senior boys' section and volunteered at the Seaman Cup. Justin "Guzzo" Desforges, who first came in the summer of 1992, rose from camper to senior counsellor. Desforges was picked as "Capitaine" of the Voyageurs for [[traditions/lv-games|the Lumbermen and Voyageurs games]], and would give up a weekend in the off-season to go up and paint cabins.[^11]
+Several of the winners had given Kanawana a good part of their youth. Doug Loerick, a camper and then a member of staff, was "one of the few who have contributed to all aspects of Kamp experience." Patric Levesque directed the senior boys' section and volunteered at the Seaman Cup. Justin "Guzzo" Desforges, who first came in the summer of 1992, rose from camper to senior counsellor. Desforges was picked as "Capitaine" of the Voyageurs for [[traditions/lv-games|the Lumbermen and Voyageurs games]], and would give up a weekend in the off-season to go up and paint cabins.[^11] Desforges later took the photographs for the community reports of the YMCAs of Québec. One of the portraits for 2012 is of a Kanawana camper of seven summers.[^12]
 
-Matthew Busbridge had spent eight summers there, and tried "to make every moment at camp unforgettable for each camper."[^12] Marc Raymond came as a camper, trained as a leader, joined the staff, and gave the camp his skills as a graphic designer. "Marc embodies the camp motto Non Nobis Solum," the booklet says, "which means not for our selves alone." Avra Morein had been part of the camp for twelve years, three of them on staff.[^13] Katrine Sauré, a counsellor, was working on new programs, and Héléna Longpré was honoured for the Rangers, whose story is in [[traditions/section-names|Section and Program Names]].[^11]
+Matthew Busbridge had spent eight summers there, and tried "to make every moment at camp unforgettable for each camper."[^13] Marc Raymond came as a camper, trained as a leader, joined the staff, and gave the camp his skills as a graphic designer. "Marc embodies the camp motto Non Nobis Solum," the booklet says, "which means not for our selves alone." Avra Morein had been part of the camp for twelve years, three of them on staff.[^14] Katrine Sauré, a counsellor, was working on new programs, and Héléna Longpré was honoured for the Rangers, whose story is in [[traditions/section-names|Section and Program Names]].[^11]
 
 Others we know only by their first names, because the surnames were printed in an ornate script that the scan did not catch. Heidi had been "part of the Kanawana community since 1990." Eric came in the summer of 1997 and represented "the true spirit of Kanawana in his respect for others, loyalty and camaraderie." Philippe organized hikes and canoe trips.[^11]
 
@@ -74,5 +74,6 @@ The booklet also says a little about the winners' studies and their lives away f
 [^9]: *Concordia's Thursday Report*, 12 April 2001 and 23 May 2002. <!-- src_concordia_thursday_report_2001_04_12 src_concordia_thursday_report_2002_05_23 -->
 [^10]: *A History of Bursary Award Winners 1989-2006*. The surname and the year are in *Concordia's Thursday Report*, 12 April 2001. Concordia's calendars from 1995-96 also list the scholarship. <!-- src_concordia_seaman_award_history_2007 src_concordia_thursday_report_2001_04_12 src_concordia_undergraduate_calendars_1995_2007 -->
 [^11]: *A History of Bursary Award Winners 1989-2006*. <!-- f_6308 src_concordia_seaman_award_history_2007 -->
-[^12]: *A History of Bursary Award Winners 1989-2006*. The scan has only the first name, Matthew. The entry is with those of 2001, the year Busbridge won. <!-- src_concordia_seaman_award_history_2007 src_concordia_thursday_report_2001_04_12 -->
-[^13]: *A History of Bursary Award Winners 1989-2006*, where the surname can't be read. That this is the Avra Morein of a dining hall plaque of 2000 to 2006 comes from Matt Aronson. <!-- f_6308 src_concordia_seaman_award_history_2007 src_oral_aronson -->
+[^12]: YMCAs of Québec, community report, 2012. Desforges is credited in the reports for 2016 and 2017 as well. <!-- f_7751 f_6308 f_7807 src_ymf_sgw_ymca_community_report_2012 src_ymf_sgw_ymca_community_report_2016 src_ymf_sgw_ymca_community_report_2017 src_oral_aronson_held_pictures_2026 -->
+[^13]: *A History of Bursary Award Winners 1989-2006*. The scan has only the first name, Matthew. The entry is with those of 2001, the year Busbridge won. <!-- src_concordia_seaman_award_history_2007 src_concordia_thursday_report_2001_04_12 -->
+[^14]: *A History of Bursary Award Winners 1989-2006*, where the surname can't be read. That this is the Avra Morein of a dining hall plaque of 2000 to 2006 comes from Matt Aronson. <!-- f_6308 src_concordia_seaman_award_history_2007 src_oral_aronson -->

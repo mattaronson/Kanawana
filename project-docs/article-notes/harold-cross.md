@@ -211,3 +211,7 @@ Checked against the annual reports of 1914 to 1953, the 1928 brochure, McMorris 
 - Not cached: the Year Books, the ICRE yearbooks and the archive listings.
 
 - 2026-12-26: Charlottetown to late 1915, from Canadian Manhood (f_6317).
+
+## Review, 2026-12-27
+
+The deficit for 1926 is now $642.11 to $274.17, both from the camp sections of the reports. The old pair compared a cash statement with a camp account. Left out: f_6623, the mug shot out of the hand of a Capt. Cross in France in 1917. The only Cross on that list for France is H. S. Cross.

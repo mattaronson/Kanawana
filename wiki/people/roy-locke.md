@@ -1,7 +1,7 @@
 # Roy D. Locke
 
-*Status: draft | Sources: 21*
-*Last Updated: 2026-12-26*
+*Status: draft | Sources: 28*
+*Last Updated: 2026-12-27*
 
 ## Overview
 
@@ -42,21 +42,23 @@ A visitor who called on him in Montreal that year found him still at it, with a 
 
 Other camps knew him well. He was vice-president of the Quebec Camping Association in 1949, and by early 1951 he was its president, still in the chair in the spring of 1952.[^12] In 1953, as past president, he "gave an impressive speech entitled 'Dividends of Camping.'"[^13] [[connections/institutional-lineage/quebec-camping-association|The Quebec Camping Association]] tells what that group was trying to do.
 
-Roy Locke is named as the person running Kanawana in 1950 and in every other summer from 1947 through 1952, and the camp was his responsibility until the end of the summer of 1954.[^14] On 1 September he moved to the Y's Westmount Branch. A few weeks later [[people/murray-shantz|Murray Shantz]] arrived in Montreal, and before long Shantz was the director.
+Roy Locke is named as the person running Kanawana in 1950 and in every other summer from 1947 through 1952, and the camp was his responsibility until the end of the summer of 1954.[^14] That year's report on Camp Perrot thanks him and Miss Sheila Dover of the Camp Office "for their help in ensuring another successful season of camping."[^15] On 1 September he moved to the Y's Westmount Branch. A few weeks later [[people/murray-shantz|Murray Shantz]] arrived in Montreal, and before long Shantz was the director.
 
 ## Away, and back again
 
-Locke stayed at Westmount for about a year and then left the YMCA "in order to enter business."[^15] He did not leave Kanawana altogether. In 1960 he was on the camp committee, and in the summer of 1964 he came up to visit for two days with Don Dewar.[^16]
+Locke stayed at Westmount for about a year and then left the YMCA "in order to enter business."[^16] He did not leave Kanawana altogether. In 1960 he was on the camp committee, and in the summer of 1964 he came up to visit for two days with Don Dewar, who had been chairman of Boys' Camping in the fifties.[^17][^18]
 
-In 1968-69 Locke went back to work for the Y, as Assistant to its General Secretary.[^17] For the summer of 1971 he was head of the Camping Branch, which had charge of all the association's camps, and [[people/james-h-turner|James H. Turner]] was director at Kanawana.[^18] So the Chief of 1947 had the camp in his care again, twenty-four years on. After that he raised money for the YMCA, and he was still doing it in 1986.[^19]
+In 1968-69 Locke went back to work for the Y, as Assistant to its General Secretary.[^19] For the summer of 1971 he was head of the Camping Branch, which had charge of all the association's camps, and [[people/james-h-turner|James H. Turner]] was director at Kanawana.[^20] So the Chief of 1947 had the camp in his care again, twenty-four years on. After that he raised money for the YMCA. He was its Director, Financial Development by 1975, and in 1985, when the association had begun a campaign for $13 million, he was still at his desk as Director, Funding Development.[^21][^22]
+
+He gave as well as asked. In 1985 he and [[people/a-ross-seaman|A. Ross Seaman]], another former Kanawana director, were among 23 members of the Heritage Club, for people who had made gifts to the YMCA's endowment fund or promised to leave it something in their wills.[^23] Two years later the YMCA's foundation announced that it would honour a group of "worthy individuals," former directors of the association who had helped the foundation since it was created, and Locke was one of them.[^24] He was on its investment committee in 1988-89, under a chairman named Maurice A. Massé.[^25]
 
 ## The mayor's water meters
 
 Locke lived in Montreal West, a small town at the edge of the city. He joined its town commission in 1973, looked after recreation, and was then mayor for twelve years, until 1989. He was "particularly proud of his work in developing parks and protecting green spaces."[^2]
 
-In 1978 Kanawana needed to borrow some water meters. The director's report for that year thanks the people who lent them: "the Town of Montreal West and Mayor Roy Locke."[^20]
+In 1978 Kanawana needed to borrow some water meters. The director's report for that year thanks the people who lent them: "the Town of Montreal West and Mayor Roy Locke."[^26]
 
-He died on 19 September 1991, aged 71.[^2] The next spring the YMCA's foundation gave him its Gabrielle and Maurice A. Massé Award, for a man who had "devoted 54 years of his life to the YMCA."[^21]
+He died on 19 September 1991, aged 71.[^2] The next spring the YMCA's foundation gave him its Gabrielle and Maurice A. Massé Award, named for his old committee chairman and Gabrielle Massé. The foundation had created it in May 1989 for people who gave the YMCA a great deal of their time.[^25] Locke, it said, had "devoted 54 years of his life to the YMCA," and his wife, Patricia, accepted the award.[^27] In 2005 the Heritage Club still listed them together, "the late Roy Locke & Patricia Locke."[^28]
 
 ## Related Articles
 
@@ -89,10 +91,17 @@ He died on 19 September 1991, aged 71.[^2] The next spring the YMCA's foundation
 [^12]: *Canadian Camping*, June 1949, February 1951 and April 1952. <!-- src_ia_canadian_camping_1949_06 src_cache_canadiancampingmagazine_vol3no1_1951feb src_ia_canadian_camping_1952_04 -->
 [^13]: *Canadian Camping*, June 1953. <!-- src_ia_canadian_camping_1953_06 -->
 [^14]: YMCA of Montreal, annual report for 1954, and the sources above. For 1950 there are the *Westmount Examiner* of 26 May and Locke's own report, cited in Grace McMorris, "An Experience That Lasts a Lifetime," MA thesis, Concordia University, 2023. Whether he ran the camp in person in 1953 and 1954 is not certain. In April 1954 *Canadian Camping* still called him Boys' Work Secretary for the whole city. <!-- f_6255 src_ymf_sgw_ymca_annual_report_1954 src_westmount_examiner_1950_05_26 src_mcmorris_thesis src_cache_canadiancampingmagazine_vol6_no2_1954april -->
-[^15]: YMCA of Montreal, annual report for 1955. <!-- f_6253 src_ymf_sgw_ymca_annual_report_1955 -->
-[^16]: "The Adventures of the Voyageurs of Verendrye," brochure, 1960, and *Kamp Kanawana Report 1964*. <!-- src_ymf_1960_the_adventures_of_the_voyageurs_of_verendrye_brochure src_ia_kanawana_report_1964 -->
-[^17]: YMCA of Montreal, annual report for the year ending 31 May 1969. <!-- f_6251 src_ymf_sgw_ymca_annual_report_1968 -->
-[^18]: YMCA of Montreal, annual reports for the years ending 31 May 1971 and 31 May 1972. <!-- src_ymf_sgw_ymca_annual_report_1970_1971 src_cache_sgw_ymca_annual_report_1971_1972 -->
-[^19]: YMCA of Montreal, annual reports for 1974-75 and 1986. <!-- src_ymf_sgw_ymca_annual_report_1974_1975 src_ymf_sgw_ymca_annual_report_1986 -->
-[^20]: *Kamp Kanawana Director's Report 1978*. <!-- src_ia_kanawana_report_1978 -->
-[^21]: YMCA of Montreal, annual report for 1992. The award was made in April 1992. <!-- f_6260 src_ymf_sgw_ymca_annual_report_1992 -->
+[^15]: *Camp Perrot Annual Report*, 1954. <!-- f_7243 src_ymf_1954_camp_perrot_annual_report -->
+[^16]: YMCA of Montreal, annual report for 1955. <!-- f_6253 src_ymf_sgw_ymca_annual_report_1955 -->
+[^17]: "The Adventures of the Voyageurs of Verendrye," brochure, 1960, and *Kamp Kanawana Report 1964*. <!-- src_ymf_1960_the_adventures_of_the_voyageurs_of_verendrye_brochure src_ia_kanawana_report_1964 -->
+[^18]: YMCA of Montreal, annual report for 1957. <!-- f_7257 f_5080 src_ymf_sgw_ymca_annual_report_1957 -->
+[^19]: YMCA of Montreal, annual report for the year ending 31 May 1969. <!-- f_6251 src_ymf_sgw_ymca_annual_report_1968 -->
+[^20]: YMCA of Montreal, annual reports for the years ending 31 May 1971 and 31 May 1972. <!-- src_ymf_sgw_ymca_annual_report_1970_1971 src_cache_sgw_ymca_annual_report_1971_1972 -->
+[^21]: YMCA of Montreal, annual reports for 1974-75 and 1986. <!-- src_ymf_sgw_ymca_annual_report_1974_1975 src_ymf_sgw_ymca_annual_report_1986 -->
+[^22]: YMCA of Montreal, annual reports for 1979-80 and 1985. <!-- f_7554 f_7585 src_ymf_sgw_ymca_annual_report_1979_1980 src_ymf_sgw_ymca_annual_report_1985 -->
+[^23]: YMCA of Montreal, annual report for 1985. <!-- f_7582 src_ymf_sgw_ymca_annual_report_1985 -->
+[^24]: YMCA of Montreal, annual report for 1987. <!-- f_7609 src_ymf_sgw_ymca_annual_report_1987 -->
+[^25]: YMCA of Montreal, annual report for 1989. <!-- f_7650 f_7651 src_ymf_annual_report_1989_202301 -->
+[^26]: *Kamp Kanawana Director's Report 1978*. <!-- src_ia_kanawana_report_1978 -->
+[^27]: YMCA of Montreal, annual report for 1992. The award was made in April 1992. <!-- f_6260 src_ymf_sgw_ymca_annual_report_1992 -->
+[^28]: YMCA of Montreal, annual report for 2004-2005. <!-- f_7714 src_ymf_sgw_ymca_annual_report_2004_2005 -->

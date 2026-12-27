@@ -199,3 +199,8 @@ The camp's pre-season staff bulletin of **28 April 1978** is the only document i
 ## Review, 2026-12-25
 
 - Checked against the reports of 1973, 1974, 1977 and 1978, *Ka-News*, *Canadian Camping* and the 1989 annual report. No factual errors found. Ids added to two notes.
+
+
+## Review, 2026-12-27
+
+The ten names of the 1989 board are the ten of the Kanawana Camping Task Force (mandate 12 May 1987, revised 8 November 1988).

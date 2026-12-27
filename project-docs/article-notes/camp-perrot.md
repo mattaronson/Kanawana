@@ -18,6 +18,11 @@
 - **Camper-weeks, 1950.** 827 in one place, 828 in others.
 - **First season, 1944.** The YMCA's 1988 report gives 150 boys and 51 girls. No other report has been set beside it, so the article leaves 1944 out of its table.
 
+- **First season, 1944, update 2026-12-27.** The YMCA's report for the year to 31 March 1945 gives 300 (page index 8) and 225 (page index 15). With the 201 of 1988 that makes three figures. The article gives the first two in a footnote and leaves 1944 out of the table.
+- **Campers in 1949.** 223 boys and 100 girls: the 1950, 1951 and 1952 reports agree on the page images. The 229 below is a misreading.
+- **Laddie Millen workshop.** "Handicraft Work Shop" in the camp's 1951 report, "Craft Shop" in the YMCA's.
+- **The closing of the camp** moved to its own article, wiki/site/camp-perrot-closing.md, on 2026-12-27.
+
 ## Facts to add to the knowledge base
 
 - **The resident camp closed after the 1959 season**, because of "the rapid encroachment of summer cottages and year-round housing," and became a day camp site. YMCA annual report, 1959 [src_ymf_sgw_ymca_annual_report_1959]; day camps there in 1960 [src_ymf_sgw_ymca_annual_report_1960]. This answers the question of when and why it closed.

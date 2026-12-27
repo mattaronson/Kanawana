@@ -188,3 +188,8 @@ The association did credit Ball in print, only later. Its 1906 report, describin
 - 1898 men's camp: the reports print "A. Mackellar" and "Archie Mackellar", so "Archibald McKellar" is changed here.
 - Ids added to the note on Ball's identity. Cut "even trade".
 - Springfield College papers are not cached; those claims rest on the KB.
+
+## Revision, 2026-12-27
+
+- "Billy" is in print by December 1949 (f_7107); the footnote that called it modern is corrected.
+- The committee of Ross, Coyle and Charlton was for 1895-96, not the first summer; footnote corrected.

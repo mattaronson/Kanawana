@@ -198,3 +198,7 @@ Checked against the Green Triangle of July 1940, the 1939 and 1941 broadcast scr
 - Source ids added to seven notes. Quotation from the 1943 report tidied: "in their seasons."
 - McMorris dates the scarlet fever to 1941; the article keeps 1940, since the report covers the year to 31 March 1941.
 - Not cached: the figures for evacuee children.
+
+## Review, 2026-12-27
+
+New facts from the Green Triangle of August 1940 and the annual reports of 1942 to 1946: the mock trial, the strike, Dr. Brace, Joe Roberts, the 1942 program and staff, the cabins and beds. Langille is Chief from 1940, following howie-langille.md. The four nationalities now cite the 1943 report, not McMorris. Doc Persaud is taken to be the camp doctor. Stabler and Raaflaub behind the comic names are inferences and are marked "very likely".
