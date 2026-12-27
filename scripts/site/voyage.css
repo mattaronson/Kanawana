@@ -1,26 +1,21 @@
 .voyage{padding-block:72px 84px}.voyage .big{margin-bottom:8px}.voyage>p{font-size:20px;line-height:1.5;max-width:38em;margin:0 0 26px}
-.vmap{position:relative;overflow:hidden;border:10px solid var(--pale);outline:2px solid var(--ink);background:#d3dca6}
-.vmap>svg{display:block;width:100%;height:100%}
-.vzoom{transition:transform .5s cubic-bezier(.3,.1,.2,1);transform-origin:0 0}
-.vmap .line,.vmap .index{stroke:#a9793f;stroke-width:.7;stroke-opacity:.75}.vmap .index{stroke-width:1.5}
-.shore{stroke:#3f7f93;stroke-width:1.3}.deep{fill:none;stroke:#5c9fb0;stroke-width:.7}
-.grid{fill:none;stroke:#46689a;stroke-width:.6;opacity:.35}
-.way,.port,.done{fill:none;stroke:var(--red);stroke-width:2.6;stroke-linecap:round;stroke-dasharray:8 6}.done{stroke-width:4;stroke-dasharray:none}
-.port{stroke:var(--ink);stroke-width:3;stroke-dasharray:.1 7}
-.rapids path{fill:none;stroke:#fff;stroke-width:2.2}
-.sign rect{fill:#6b4423}.sign text{fill:#fff;font:700 15px Bitter,Georgia,serif;text-anchor:middle}
-.boat path{fill:var(--red);stroke:#fff;stroke-width:1.6;stroke-linejoin:round;paint-order:stroke}.boat .crew{fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round}
-.stop{cursor:pointer;text-decoration:none}.hit{fill:transparent}.ring{fill:var(--pale);stroke:var(--navy);stroke-width:2.5}.icon path{fill:none;stroke:var(--navy);stroke-width:1.7;stroke-linejoin:round}
-.stop text{font:400 21px var(--slab);fill:var(--navy);stroke:#f7efd6;stroke-width:5px;paint-order:stroke;stroke-linejoin:round}
-.stop:hover .ring,.stop.on .ring{fill:var(--yellow);stroke:var(--red)}.stop:focus{outline:0}.stop:focus-visible .ring{fill:var(--yellow);stroke:var(--red);stroke-width:4}
-.vcard{position:absolute;z-index:2;width:min(330px,40%);transform:translateY(-50%);background:var(--pale);box-shadow:0 14px 34px #0007;border-radius:4px;overflow:hidden}
-.vcard.show{animation:land .35s .12s both}@keyframes land{from{opacity:0;scale:.9}}
-.vcard img{width:100%;height:168px;object-fit:cover;object-position:center 35%}.vcard div{padding:14px 18px 18px}
-.vcard i{font-size:15px;color:var(--soft)}.vcard h3{font-size:30px;color:var(--red)}.vcard p{margin:8px 0 12px;font-size:16px;line-height:1.45}.vcard a{font-weight:700}
-.vlegend{position:absolute;right:18px;bottom:18px;display:flex;gap:16px;align-items:center;background:var(--pale);border:1.5px solid var(--ink);padding:14px 18px;font-size:14px;line-height:1.5;transition:opacity .25s}
-.vlegend img{width:104px;mix-blend-mode:multiply}.vlegend b{display:block;font:400 19px/1.2 var(--slab);color:var(--green);margin-bottom:5px}.vlegend span{display:block}.vlegend svg{width:26px;height:10px;margin-right:8px;overflow:visible}
-.vmap.in .vlegend{opacity:0;pointer-events:none}
-.vnav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:16px}.vnav p{margin:0;color:var(--soft);text-align:center}
+.vmap{position:relative;overflow:hidden;background:#f4ecd4;box-shadow:0 10px 30px #0004;aspect-ratio:3340/2470}.vmap.tall{aspect-ratio:.86}
+.vmap>svg{display:block;width:100%;height:100%;user-select:none}
+.way,.port,.done{fill:none;stroke:var(--red);stroke-width:calc(3px*var(--k));stroke-linecap:round;stroke-dasharray:calc(9px*var(--k)) calc(7px*var(--k));stroke-opacity:.8}.done{stroke-width:calc(4px*var(--k));stroke-dasharray:none;stroke-opacity:1}
+.port{stroke-dasharray:.1px calc(8px*var(--k));stroke-width:calc(4px*var(--k))}
+.boat{pointer-events:none}.boat path{fill:var(--red);stroke:#fff;stroke-width:1.6;stroke-linejoin:round;paint-order:stroke}.boat .crew{fill:none;stroke:#1b2421;stroke-width:2.4;stroke-linecap:round}
+.new{animation:up .6s both}@keyframes up{from{opacity:0}}
+.stop{cursor:pointer;text-decoration:none}.hit{fill:transparent}.tag{fill:var(--pale);stroke:var(--navy);stroke-width:2}
+.stop text{font:400 16px var(--slab);fill:var(--navy);text-anchor:middle}
+.stop:hover .tag,.stop.on .tag{fill:var(--yellow);stroke:var(--red)}.stop:focus{outline:0}.stop:focus-visible .tag{fill:var(--yellow);stroke:var(--red);stroke-width:4}
+.vyear{position:absolute;left:24px;top:14px;font:400 clamp(30px,5vw,62px)/1 var(--slab);color:var(--red);opacity:0;transition:opacity .3s;pointer-events:none;text-shadow:0 0 6px #f4ecd4,0 0 12px #f4ecd4,0 0 20px #f4ecd4}.vyear.up{opacity:1}
+.vcard{background:var(--pale);border-radius:4px;overflow:hidden;box-shadow:0 14px 34px #0007}
+.vmap .vcard{position:absolute;z-index:2;width:min(300px,34%);bottom:22px}.vmap .vcard.l,.vmap .vcard.w{left:22px}.vmap .vcard.r{right:22px;left:auto}
+.vmap .vcard.w{display:flex;width:min(620px,54%)}.vmap .vcard.w[hidden]{display:none}.vmap .vcard.w img{width:34%;height:auto;min-height:100%}.vmap .vcard.w div{flex:1}
+.vcard.show{animation:land .35s .25s both}@keyframes land{from{opacity:0;transform:translateY(14px)}}
+.vcard img{display:block;width:100%;height:132px;object-fit:cover;object-position:center 35%}.vcard div{padding:12px 16px 16px}
+.vcard i{font-size:15px;color:var(--soft)}.vcard h3{font-size:28px;color:var(--red)}.vcard p{margin:7px 0 10px;font-size:15.5px;line-height:1.42}.vcard .fresh,.vcard .lost{font-size:14.5px}.vcard .fresh b{color:var(--red)}.vcard a{font-weight:700}
+.vnav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:16px}.vnav p{margin:0;color:var(--soft);text-align:center}.vfrom{margin:14px 0 0;font-size:14px;color:var(--soft);max-width:none}
 .vnav button{background:var(--navy);color:var(--pale);border:0;border-radius:4px;padding:12px 20px;min-height:44px;font-weight:700}.vnav button:hover{background:#26365f}.vnav button:disabled{opacity:.35;cursor:default}
-@media(max-width:760px){.voyage{padding-block:56px}.vmap{border-width:6px;margin-inline:-8px}.vcard{left:14px;right:14px;width:auto;transform:none}.vcard img{height:150px}.vlegend{right:10px;bottom:10px;left:10px;padding:10px 12px;font-size:13px}.vlegend img{width:62px}.vlegend div{display:grid;grid-template-columns:1fr 1fr;column-gap:12px;flex:1}.vlegend b{grid-column:1/-1;font-size:17px}.vnav button{padding-inline:14px}.vnav p{font-size:14px}.stop text{font-size:19px}}
-@media(prefers-reduced-motion:reduce){.vzoom,.vlegend{transition:none}.vcard.show{animation:none}}
+@media(max-width:760px){.voyage{padding-block:56px}.vmap{margin-inline:-8px}.vcard{margin-top:14px;box-shadow:0 4px 14px #0004}.vcard img{height:150px}.vnav button{padding-inline:12px;white-space:nowrap}.vnav p{font-size:14px}.vyear{left:14px;top:10px}}
+@media(prefers-reduced-motion:reduce){.vyear{transition:none}.vcard.show,.new{animation:none}}

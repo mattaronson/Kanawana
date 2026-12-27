@@ -191,6 +191,9 @@ def main():
     page = (HERE / "index.html").read_text()
     for part in ("voyage.css", "voyage.js"):
         page = page.replace(f"/* {part} */", (HERE / part).read_text().rstrip())
+    page = page.replace("/* map */", "const MAP=" + (HERE / "map/pieces.json").read_text().strip() + ";")
+    for f in ("base", "pieces", "pieces-new"):
+        shutil.copy(HERE / f"map/{f}.webp", a.out / "img" / f"map-{f}.webp")
     (a.out / "index.html").write_text(page)
     leaks = [x["id"] for x in arts if re.search(rf"<!--|\b{IDS}\b", x["html"] + x["sources"])]
     print(f"{len(arts)} articles, {len(s.images)} pictures, {len(s.missing)} missing pictures {s.missing[:5]}")

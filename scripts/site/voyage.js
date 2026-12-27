@@ -1,146 +1,107 @@
-// The map on the home page: the history of the camp drawn as a canoe route, one stop per decade.
-// build.py puts this file and voyage.css into index.html. The ground is made up, and the map says so.
+// The map on the home page: the history of the camp, paddled one decade at a time across John F. Lewis's old map.
+// scripts/site/map/draw.py makes the pictures and MAP, the list of what stood where and when. build.py puts it all into index.html.
 const LEGS=['Lake Saint-Joseph','A lake of its own','War and after','Everything changes','Towards a hundred','The green camp'];
-// id, name on the map, leg, what happened, what the map shows there
+// id, name on the map, leg, what happened; then where the stop is, and the part of the map to look at: middle x, middle y, width. Last, the side for the card.
 const STOPS=[
-['before-1894','Pre-Kanawana',0,'The put-in. The Montreal YMCA has no camp yet, only boys, a city summer and an idea.'],
-['kanawana-in-the-1890s','1890s',0,'In 1894 a party of 23 goes camping at Lake Saint-Joseph. Four years later the YMCA buys two of the islands.'],
-['kanawana-in-the-1900s','1900s',0,'Tents, a club house, a wharf, and a bridge called the Suez.'],
-['kanawana-in-the-1910s','1910s',1,'Everything is carried to a new lake at Saint-Sauveur, and the lake is given a name: Kanawana.'],
-['kanawana-in-the-1920s','1920s',1,'A new dining hall, a Council Ring, and an election won with pillows.'],
-['kanawana-in-the-1930s','1930s',1,'Lean years, carved torches, a camp newspaper, and eleven days of rain.'],
-['kanawana-in-the-1940s','1940s',2,'The Chief goes to war. Evacuated boys come to camp, and the youngest go on strike.'],
-['kanawana-in-the-1950s','1950s',2,'The Long House opens on the waterfront, and the Voyageurs set out.'],
-['kanawana-in-the-1960s','1960s',3,'Seven boys paddle to Ottawa for the country\u2019s birthday. A year later, girls come to camp.'],
-['kanawana-in-the-1970s','1970s',3,'The first all-female canoe trip, water pistols full of paint, and Stuart McLean on staff.'],
-['kanawana-in-the-1980s','1980s',4,'Two brothers take their turns as director, 6,500 posters go out in the mail, and there is acid rain.'],
-['kanawana-in-the-1990s','1990s',4,'The camp turns a hundred, and then splits its top job in two.'],
-['kanawana-in-the-2000s','2000s',5,'The green shift begins, and the first Pip Award goes to the man who wrote the camp song.'],
-['kanawana-in-the-2010s','2010s',5,'Twelve new cabins, and a 120th birthday.'],
-['kanawana-in-the-2020s','2020s',5,'Two silent summers, and then the gates open again.'],
-['kanawana-today','Now',5,'The take-out. Pull up the canoe and see what a summer is like today.']];
-// x, y, half the width of the water there, and where the name goes. The first set is for wide screens.
-const COURSE={wide:{w:1200,h:760,at:[
-[104,150,16,'b'],[205,118,40,'t'],[345,176,44,'b'],[545,110,20,'t'],[690,168,58,'b'],[850,112,46,'t'],[1035,178,16,'t'],[1105,330,34,'l'],[930,392,30,'b'],[770,322,40,'t'],[600,396,34,'b'],[435,322,22,'t'],[262,392,46,'b'],[92,470,24,'r'],[188,610,16,'t'],[372,648,52,'b']]},
-tall:{w:400,h:1240,at:[
-[86,66,16,'t'],[190,122,26,'t'],[318,170,28,'b'],[205,268,14,'b'],[82,340,36,'b'],[214,400,28,'t'],[332,470,12,'b'],[250,560,22,'l'],[92,590,20,'b'],[96,712,26,'b'],[236,690,24,'t'],[330,780,16,'b'],[232,872,28,'l'],[88,900,16,'t'],[116,1010,12,'r'],[262,1066,34,'t']]}};
-const TINT=[[0,'#a9cfd6'],[14,'#dfe3b4'],[34,'#d3dca6'],[56,'#c6d398'],[80,'#d6d69c'],[106,'#e2d6a2'],[134,'#e6cd98'],[164,'#dfbf88'],[1e9,'#d5ae78']];
+['before-1894','Pre-Kanawana',0,'The put-in. The Montreal YMCA has no camp yet, only boys, a city summer and an idea.',[2640,150],[2800,380,1050],'l'],
+['kanawana-in-the-1890s','1890s',0,'In 1894 a party of 23 goes camping at Lake Saint-Joseph. Four years later the YMCA buys two of the islands.',[2965,165],[2780,400,1050],'l'],
+['kanawana-in-the-1900s','1900s',0,'Tents, a club house, a wharf, and a bridge called the Suez.',[3060,382],[2800,400,1050],'l'],
+['kanawana-in-the-1910s','1910s',1,'Everything is carried to a new lake at Saint-Sauveur, and the lake is given a name: Kanawana.',[2655,1660],[2380,1250,1500],'l'],
+['kanawana-in-the-1920s','1920s',1,'A new dining hall, a Council Ring, and an election won with pillows.',[2300,1410],[2150,1060,1350],'l'],
+['kanawana-in-the-1930s','1930s',1,'Lean years, carved torches, a camp newspaper, and eleven days of rain.',[1880,1010],[2020,1070,1500],'l'],
+['kanawana-in-the-1940s','1940s',2,'The Chief goes to war. Evacuated boys come to camp, and the youngest go on strike.',[1640,860],[1950,960,1500],'l'],
+['kanawana-in-the-1950s','1950s',2,'The Long House opens on the waterfront, and the Voyageurs set out.',[1390,980],[1850,1130,1800],'w'],
+['kanawana-in-the-1960s','1960s',3,'Seven boys paddle to Ottawa for the country\u2019s birthday. A year later, girls come to camp.',[1190,1190],[1980,1130,2050],'w'],
+['kanawana-in-the-1970s','1970s',3,'The first all-female canoe trip, water pistols full of paint, and Stuart McLean on staff.',[960,1470],[1700,1250,2300],'w'],
+['kanawana-in-the-1980s','1980s',4,'Two brothers take their turns as director, 6,500 posters go out in the mail, and there is acid rain.',[385,1690],[1250,1300,2500],'w r'],
+['kanawana-in-the-1990s','1990s',4,'The camp turns a hundred, and then splits its top job in two.',[1470,1270],[1900,1080,1700],'w'],
+['kanawana-in-the-2000s','2000s',5,'The green shift begins, and the first Pip Award goes to the man who wrote the camp song.',[1800,1170],[2080,1020,1400],'w'],
+['kanawana-in-the-2010s','2010s',5,'Twelve new cabins, and a 120th birthday.',[2170,1535],[2330,1120,1500],'l'],
+['kanawana-in-the-2020s','2020s',5,'Two silent summers, and then the gates open again.',[2440,1770],[2420,1300,1700],'l'],
+['kanawana-today','Now',5,'The take-out. Pull up the canoe and see what a summer is like today.',[2660,1900],[2350,1250,1900],'l']];
+// The way between the stops: extra points after each stop, by its number
+const VIA={0:[[2800,130]],1:[[3070,200],[3110,290]],2:[[3040,560],[3010,760],[2985,1150],[2900,1560],[2760,1655]],3:[[2520,1540]],4:[[2130,1210],[1985,1110]],5:[[1790,900]],6:[[1500,890]],7:[[1390,1090],[1280,1150]],
+ 8:[[1130,1235],[1062,1308],[1010,1380]],9:[[820,1690],[600,1720]],10:[[420,1640],[700,1480],[960,1385],[1052,1322],[1140,1238],[1250,1205],[1330,1240]],11:[[1580,1200],[1690,1170]],12:[[1890,1240],[2010,1390]],13:[[2300,1670]],14:[[2560,1870]]};
 
-function hash(x,y){let n=(x*374761393+y*668265263)|0;n=Math.imul(n^(n>>>13),1274126177);return((n^(n>>>16))>>>0)/4294967295}
-function noise(x,y){const i=Math.floor(x),j=Math.floor(y),f=t=>t*t*(3-2*t),u=f(x-i),v=f(y-j);
-  return (hash(i,j)*(1-u)+hash(i+1,j)*u)*(1-v)+(hash(i,j+1)*(1-u)+hash(i+1,j+1)*u)*v}
-// A smooth line through the stops: x, y, half width, and which stop it is near
-function course(at){
-  const out=[],n=24;
-  for(let i=0;i<at.length-1;i++){const a=at[Math.max(i-1,0)],b=at[i],c=at[i+1],d=at[Math.min(i+2,at.length-1)];
-    for(let k=0;k<n;k++){const t=k/n,cr=j=>.5*(2*b[j]+(c[j]-a[j])*t+(2*a[j]-5*b[j]+4*c[j]-d[j])*t*t+(3*b[j]-a[j]-3*c[j]+d[j])*t*t*t);
-      const pinch=1-.55*Math.sin(Math.PI*t);
-      // the portage from Lake Saint-Joseph to Kanawana is dry land
-      const dry=i===2&&t>.3&&t<.68;
-      out.push([cr(0),cr(1),dry?-26:Math.max(17,(b[2]*(1-t)+c[2]*t)*pinch),i+t])}}
-  const e=at[at.length-1];out.push([e[0],e[1],e[2],at.length-1]);return out;
-}
-// Height above the water at every corner of a grid, then one closed shape per contour (marching squares)
-function ground(w,h,line,g=8){
-  const E=6,X=Math.ceil(w/g)+2*E+1,Y=Math.ceil(h/g)+2*E+1,H=new Float32Array(X*Y);
-  for(let y=0;y<Y;y++)for(let x=0;x<X;x++){
-    if(!x||!y||x===X-1||y===Y-1){H[y*X+x]=1e6;continue}
-    const px=(x-E)*g,py=(y-E)*g;let d=1e9;
-    for(const p of line){const q=Math.hypot(px-p[0],py-p[1])-p[2];if(q<d)d=q}
-    const far=Math.min(1,Math.max(0,d+4)/50);
-    H[y*X+x]=d*.72+(noise(px/26,py/26)-.5)*15+far*((noise(px/95+9,py/95+4)-.36)*128+(noise(px/40+3,py/40)-.5)*34);
-  }
-  return L=>{
-    const next=new Map(),pt=new Map(),v=(x,y)=>H[y*X+x]-L;
-    const edge=(x,y,s)=>{ // s 0: top edge of the cell, 1: left edge
-      const k=(y*X+x)*2+s;
-      if(!pt.has(k)){const a=v(x,y),b=s?v(x,y+1):v(x+1,y),t=Math.min(.96,Math.max(.04,a/(a-b)));pt.set(k,s?[(x-E)*g,(y-E+t)*g]:[(x-E+t)*g,(y-E)*g])}
-      return k};
-    for(let y=0;y<Y-1;y++)for(let x=0;x<X-1;x++){
-      const c=(v(x,y)<0)|(v(x+1,y)<0)<<1|(v(x+1,y+1)<0)<<2|(v(x,y+1)<0)<<3;if(!c||c===15)continue;
-      const T=()=>edge(x,y,0),R=()=>edge(x+1,y,1),B=()=>edge(x,y+1,0),W=()=>edge(x,y,1),go=(a,b)=>next.set(a,b);
-      // low ground stays on the same side of every step, so the steps join up into rings
-      ({1:()=>go(W(),T()),2:()=>go(T(),R()),4:()=>go(R(),B()),8:()=>go(B(),W()),3:()=>go(W(),R()),6:()=>go(T(),B()),12:()=>go(R(),W()),9:()=>go(B(),T()),
-        5:()=>{go(W(),T());go(R(),B())},10:()=>{go(T(),R());go(B(),W())},7:()=>go(W(),B()),14:()=>go(T(),W()),13:()=>go(R(),T()),11:()=>go(B(),R())})[c]();
-    }
-    let out='';const f=n=>n.toFixed(1);
-    while(next.size){const s=next.keys().next().value,ring=[];let k=s;
-      while(next.has(k)){ring.push(pt.get(k));const n=next.get(k);next.delete(k);k=n}
-      if(ring.length<5)continue;
-      const m=(a,b)=>[(a[0]+b[0])/2,(a[1]+b[1])/2],z=m(ring[ring.length-1],ring[0]);out+=`M${f(z[0])} ${f(z[1])}`;
-      ring.forEach((p,i)=>{const q=m(p,ring[(i+1)%ring.length]);out+=`Q${f(p[0])} ${f(p[1])} ${f(q[0])} ${f(q[1])}`});out+='Z';
-    }
-    return out;
-  };
-}
-const ICON={tent:'<path d="M-9 7 0-8 9 7ZM0-8-3 7M0-8 4 7"/>',star:'<path d="M0-9 2.6-3 9-2.6 4 1.6 5.6 8 0 4.4-5.6 8-4 1.6-9-2.6-2.6-3Z"/>',flag:'<path d="M-5 9V-9L8-4-5 1"/>'};
+function voyage(box,pages){
+  const [W,H]=MAP.size,still=matchMedia('(prefers-reduced-motion:reduce)').matches,$v=s=>box.querySelector(s);
+  const stops=STOPS.map((s,i)=>({i,id:s[0],name:s[1],leg:LEGS[s[2]],text:s[3],at:s[4],cam:s[5],side:s[6],year:i?Math.min(1880+i*10,2020):1880,page:pages[s[0]]}));
+  // a smooth line through every point: x, y, and which stop it is near
+  const pts=[];stops.forEach(s=>{const v=VIA[s.i]||[];pts.push([...s.at,s.i]);v.forEach((p,k)=>pts.push([...p,s.i+(k+1)/(v.length+1)]))});
+  const line=[];for(let i=0;i<pts.length-1;i++){const a=pts[Math.max(i-1,0)],b=pts[i],c=pts[i+1],d=pts[Math.min(i+2,pts.length-1)];
+    for(let k=0;k<12;k++){const t=k/12,cr=j=>.5*(2*b[j]+(c[j]-a[j])*t+(2*a[j]-5*b[j]+4*c[j]-d[j])*t*t+(3*b[j]-a[j]-3*c[j]+d[j])*t*t*t);line.push([cr(0),cr(1),b[2]+(c[2]-b[2])*t])}}
+  line.push(pts[pts.length-1]);
+  const d=a=>'M'+a.map(p=>p[0].toFixed(0)+' '+p[1].toFixed(0)).join('L'),dry=p=>p[2]>2.17&&p[2]<2.9,portage=line.filter(dry);
+  let on=-1,boat=0,cam=null,raf,timer,settled=0,tall=null,year=0,touch=false;
 
-function voyage(box,pages,arms){
-  let kind='',on=-1,at,line,zoom,timer,moving=0,boat=0,raf;
-  const still=matchMedia('(prefers-reduced-motion:reduce)').matches,$v=s=>box.querySelector(s),stops=STOPS.map((s,i)=>({i,id:s[0],name:s[1],leg:LEGS[s[2]],text:s[3],page:pages[s[0]]}));
+  const here=y=>{const set=new Set(MAP.pieces.filter(p=>p.a<=y&&y<=p.b).map(p=>p.n));return MAP.pieces.filter(p=>set.has(p.n)&&!set.has(p.under))};
+  const whole=()=>tall?[1000,0,H*.86,H]:[0,0,W,H];
+  function view(s){ // the part of the map to show at a stop, never past the edge
+    let [x,y,w]=s.cam;const r=tall?.86:W/H;if(tall){w=Math.max(900,w*.72);x+=(s.at[0]-x)*.25;y+=(s.at[1]-y)*.25}
+    const h=w/r;return[Math.min(Math.max(0,x-w/2),W-w),Math.min(Math.max(0,y-h/2),H-h),w,h]}
   function draw(){
-    const k=box.clientWidth<700?'tall':'wide';if(k===kind)return;kind=k;on=-1;
-    const c=COURSE[k],{w,h}=c;at=c.at;line=course(at);const g=ground(w,h,line),d=a=>'M'+a.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join('L');
-    const port=line.filter(p=>p[3]>=2.24&&p[3]<=2.74),mid=port[port.length>>1],water=TINT[0][1],step=k==='wide'?100:80,grid=[];
-    for(let x=step;x<w;x+=step)grid.push(`M${x} 0V${h}`);for(let y=step;y<h;y+=step)grid.push(`M0 ${y}H${w}`);
-    const land=TINT.slice(1).reverse().map(([L,t])=>`<path d="${L>1e6?`M-60-60H${w+60}V${h+60}H-60Z`:g(L)}" fill="${t}" class="${L===80||L===164?'index':'line'}"/>`).join('');
-    const rapid=j=>{const p=line.filter(q=>q[3]>j+.35&&q[3]<j+.68&&Math.round(q[3]*24)%3===0);return p.map((q,i)=>{const r=line[Math.min(line.indexOf(q)+1,line.length-1)],a=Math.atan2(r[1]-q[1],r[0]-q[0])*180/Math.PI;return`<path d="M-2-7 2 0-2 7" transform="translate(${q[0].toFixed(1)} ${q[1].toFixed(1)}) rotate(${a.toFixed(0)})"/>`}).join('')};
-    box.innerHTML=`<div class="vmap" style="aspect-ratio:${w}/${h}"><svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid slice" role="group" aria-label="A map of the camp's history as a canoe route, with a stop for each decade"><g class="vzoom">
-      <g aria-hidden="true">${land}<path d="${g(0)}" fill="${water}" class="shore"/><path d="${g(-14)}" class="deep"/><path d="${g(-30)}" class="deep"/>
-      <path d="${grid.join('')}" class="grid"/>
-      <g class="rapids">${rapid(5)}${rapid(13)}</g>
-      <path d="${d(line)}" class="way"/><path d="${d(port)}" class="port"/>
-      <g class="sign" transform="translate(${mid[0].toFixed(0)} ${(mid[1]+(k==='wide'?-22:-20)).toFixed(0)})"><rect x="-10" y="-10" width="20" height="20" rx="3"/><text y="5.5">P</text></g>
-      <path d="" class="done"/></g>
+    const t=box.clientWidth<700;if(t===tall)return;tall=t;on=-1;year=0;
+    box.innerHTML=`<div class="vmap${t?' tall':''}"><svg role="group" aria-label="An old map of the camp with a canoe route on it, and a stop for each decade">
+      <image href="img/map-base.webp" width="${W}" height="${H}"/><g class="pieces" aria-hidden="true"></g>
+      <g aria-hidden="true"><path d="${d(line.filter(p=>p[2]<=2.2))}" class="way"/><path d="${d(line.filter(p=>p[2]>=2.88))}" class="way"/><path d="${d(portage)}" class="port"/><path class="done"/></g>
       <g class="boat" aria-hidden="true"><path d="M-21-3Q-19 7-10 7H10Q19 7 21-3Q12 2 0 2T-21-3Z"/><path d="M-7 2-9-7M8 2 6-7M-13-6 1 10" class="crew"/></g>
-      ${stops.map(s=>{const p=at[s.i],o={t:[0,-24,'middle'],b:[0,38,'middle'],l:[-22,6,'end'],r:[22,6,'start']}[p[3]];
-        return`<a href="#${s.id}" class="stop" data-i="${s.i}" aria-label="${s.name}. ${s.text}"><circle cx="${p[0]}" cy="${p[1]}" r="30" class="hit"/><g transform="translate(${p[0]} ${p[1]})"><circle r="14" class="ring"/><g class="icon">${ICON[s.i===0?'star':s.i===15?'flag':'tent']}</g><text x="${o[0]}" y="${o[1]}" text-anchor="${o[2]}">${s.name}</text></g></a>`}).join('')}
-      </g></svg>
-      <div class="vcard" hidden></div>
-      <div class="vlegend">${arms||''}<div><b>Kanawana, 1894 to now</b><span>Scale: one stop to ten years</span><span><svg viewBox="0 0 26 10"><path d="M0 5H26" class="way"/></svg>Canoe route</span><span><svg viewBox="0 0 26 10"><path d="M0 5H26" class="port"/></svg>Portage</span><span>Not to be used for navigation</span></div></div></div>
-      <div class="vnav"><button type="button" data-go="-1">Paddle back</button><p>${k==='wide'?'Point to a stop to land there. Click to read it.':'Tap a stop to land there.'}</p><button type="button" data-go="1">Paddle on</button></div>`;
-    zoom=$v('.vzoom');put(0);boat=0;
+      ${stops.map(s=>`<a href="#${s.id}" class="stop" data-i="${s.i}" aria-label="${s.name}. ${s.text}"><g class="pin"><circle r="26" class="hit"/><rect x="${s.i?-27:-62}" y="-13" width="${s.i?54:124}" height="26" rx="3" class="tag"/><text y="6">${s.name}</text></g></a>`).join('')}
+      </svg><div class="vyear" aria-hidden="true"></div>${t?'':'<div class="vcard" hidden></div>'}</div>
+      <div class="vnav"><button type="button" data-go="-1">Paddle back</button><p>${t?'Or tap a stop.':'Point to a stop to land there. Click to read it.'}</p><button type="button" data-go="1">Paddle on</button></div>
+      ${t?'<div class="vcard" hidden></div>':''}
+      <p class="vfrom">Drawn by John F. Lewis, probably in the 1930s. His map is coloured here, and what came later is added in his style from the camp\u2019s maps of 1962, 1975, 1994 and 2025. Places are approximate.</p>`;
+    look(whole());boat=0;put(0);show(1930,false);
+  }
+  function look(v){cam=v;$v('svg').setAttribute('viewBox',v.map(n=>n.toFixed(1)).join(' '));
+    // names and canoe keep their size on the screen
+    const k=v[2]/$v('.vmap').clientWidth||1;
+    box.querySelectorAll('.pin').forEach((p,i)=>p.setAttribute('transform',`translate(${stops[i].at}) scale(${(k*(tall?(on<0?.7:.9):1)).toFixed(3)})`));
+    box.style.setProperty('--k',k.toFixed(3));put(boat)}
+  function show(y,mark){ // put up what stood in that decade; what is new is in red
+    if(year===y+(mark?.5:0))return;year=y+(mark?.5:0);const g=$v('.pieces');
+    g.innerHTML=here(y).map(p=>`<svg x="${p.x}" y="${p.y}" width="${p.w}" height="${p.h}" viewBox="${p.u} ${p.v} ${p.w} ${p.h}"${mark&&p.a===y&&!p.under?' class="new"':''}><image href="img/map-pieces${mark&&p.a===y&&!p.under?'-new':''}.webp" width="${MAP.sheet[0]}" height="${MAP.sheet[1]}"/></svg>`).join('');
   }
   function put(f){ // the canoe, at a place along the line counted in stops
-    const n=Math.min(line.length-1,Math.max(0,f*24)),i=Math.floor(n),a=line[i],b=line[Math.min(i+1,line.length-1)],t=n-i,x=a[0]+(b[0]-a[0])*t,y=a[1]+(b[1]-a[1])*t;
-    // the canoe rides just ahead of the stop, so that the marker does not hide it
-    let j=i,left=38,q=[x,y];while(left>0&&j<line.length-1){j++;const s=Math.hypot(line[j][0]-q[0],line[j][1]-q[1]);if(s>left)q=[q[0]+(line[j][0]-q[0])*left/s,q[1]+(line[j][1]-q[1])*left/s];else q=line[j];left-=s}
+    let i=0;while(i<line.length-2&&line[i+1][2]<=f)i++;const a=line[i],b=line[i+1],t=Math.min(1,(f-a[2])/((b[2]-a[2])||1)),x=a[0]+(b[0]-a[0])*t,y=a[1]+(b[1]-a[1])*t,k=cam[2]/$v('.vmap').clientWidth||1;
+    // it rides just ahead of the stop, so that the sign does not hide it
+    let j=i,left=(tall?44:52)*k,q=[x,y];while(left>0&&j<line.length-1){j++;const s=Math.hypot(line[j][0]-q[0],line[j][1]-q[1]);if(s>left)q=[q[0]+(line[j][0]-q[0])*left/s,q[1]+(line[j][1]-q[1])*left/s];else q=line[j];left-=s}
     if(left>0)q=[q[0]+left,q[1]];
-    $v('.boat').setAttribute('transform',`translate(${q[0].toFixed(1)} ${(q[1]+2).toFixed(1)}) scale(${q[0]<x?-1:1} 1)`);
-    $v('.done').setAttribute('d',i?'M'+line.slice(0,i+1).map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join('L')+`L${x.toFixed(1)} ${y.toFixed(1)}`:'');
+    $v('.boat').setAttribute('transform',`translate(${q[0].toFixed(1)} ${q[1].toFixed(1)}) scale(${(q[0]<x?-k:k).toFixed(3)} ${k.toFixed(3)})`);
+    $v('.done').setAttribute('d',f>0?d(line.slice(0,i+1))+`L${x.toFixed(0)} ${y.toFixed(0)}`:'');
   }
-  function paddle(to){
-    cancelAnimationFrame(raf);if(still){boat=to;return put(to)}
-    const from=boat,t0=performance.now(),ms=Math.min(1600,450+Math.abs(to-from)*160);
-    (function go(now){const t=Math.min(1,Math.max(0,(now-t0)/ms)),e=t<.5?2*t*t:1-((2-2*t)**2)/2;boat=from+(to-from)*e;put(boat);if(t<1)raf=requestAnimationFrame(go)})(t0);
+  function go(to,v,then){
+    cancelAnimationFrame(raf);if(still){boat=to;look(v);return then&&then()}
+    const from=boat,c=cam,t0=performance.now(),ms=Math.min(1700,700+Math.abs(to-from)*130);settled=t0+ms;
+    (function step(now){const t=Math.min(1,Math.max(0,(now-t0)/ms)),e=t<.5?4*t*t*t:1-(2-2*t)**3/2;boat=from+(to-from)*e;look(c.map((n,i)=>n+(v[i]-n)*e));
+      if(t<1)raf=requestAnimationFrame(step);else then&&then()})(t0);
   }
-  function land(i,after){
-    clearTimeout(timer);if(i===on)return;on=i;const s=stops[i],p=at[i],{w,h}=COURSE[kind],z=kind==='wide'?1.75:1.5;
-    moving=performance.now()+(still?0:520);
-    zoom.style.transform=`translate(${p[0]*(1-z)}px,${p[1]*(1-z)}px) scale(${z})`;
-    box.querySelectorAll('.stop').forEach((a,j)=>a.classList.toggle('on',j===i));$v('.vmap').classList.add('in');paddle(i);
-    const card=$v('.vcard'),a=s.page,im=a?.img;
-    card.innerHTML=`${im?`<img src="${esc(im.src)}" alt="${esc(im.alt)}">`:''}<div><i>${esc(s.leg)}</i><h3>${esc(s.name)}</h3><p>${esc(s.text)}</p><a href="#${s.id}">${i===0?'Read what came before':i===15?'See Kanawana today':'Read about the '+esc(s.name)}</a></div>`;
-    card.hidden=false;
-    if(kind==='wide'){const right=p[0]<w/2;card.style.cssText=(right?`left:${(p[0]+62)/w*100}%`:`right:${(w-p[0]+62)/w*100}%`)+`;top:${Math.min(Math.max(p[1]/h*100,30),66)}%`}
-    else card.style.cssText=p[1]/h<.5?`top:${(p[1]+70)/h*100}%`:`bottom:${(h-p[1]+70)/h*100}%`;
-    card.classList.remove('show');void card.offsetWidth;card.classList.add('show');
+  function land(i){
+    clearTimeout(timer);if(i===on)return;on=i;const s=stops[i],a=s.page,im=a?.img,y=i===15?2020:s.year,mark=i>0&&i<15;
+    box.querySelectorAll('.stop').forEach((b,j)=>b.classList.toggle('on',j===i));
+    const fresh=mark?MAP.pieces.filter(p=>p.a===y&&p.say).map(p=>p.say):[],lost=mark?MAP.pieces.filter(p=>p.gone&&p.b===y-10).map(p=>p.gone):[];
+    const card=$v('.vcard'),yr=$v('.vyear');card.hidden=true;$v('.vmap').classList.add('in');
+    const swap=()=>{show(y,mark);yr.textContent=s.name;yr.classList.add('up')};
+    if(still)swap();else setTimeout(()=>on===i&&swap(),380);
+    card.innerHTML=`${im?`<img src="${esc(im.src)}" alt="${esc(im.alt)}">`:''}<div><i>${esc(s.leg)}</i><h3>${esc(s.name)}</h3><p>${esc(s.text)}</p>${fresh.length?`<p class="fresh"><b>New on the map:</b> ${esc(list(fresh))}.</p>`:''}${lost.length?`<p class="lost"><b>Gone:</b> ${esc(list(lost))}.</p>`:''}<a href="#${s.id}">${i===0?'Read what came before':i===15?'See Kanawana today':'Read about the '+esc(s.name)}</a></div>`;
+    card.className='vcard '+s.side;card.hidden=false;void card.offsetWidth;card.classList.add('show');
+    go(i,view(s));
     box.querySelector('[data-go="-1"]').disabled=i===0;box.querySelector('[data-go="1"]').disabled=i===15;
   }
-  function away(){clearTimeout(timer);on=-1;zoom.style.transform='';$v('.vcard').hidden=true;$v('.vmap').classList.remove('in');box.querySelectorAll('.stop.on').forEach(a=>a.classList.remove('on'));box.querySelectorAll('.vnav button').forEach(b=>b.disabled=false);moving=performance.now()+(still?0:520)}
-  let touch=false;
+  const list=a=>a.map((s,i)=>i?s.replace(/^(The|A|An|Cabins|Five|Six|Washrooms|Twelve) /,m=>m.toLowerCase()):s).join('; ');
+  function away(){clearTimeout(timer);on=-1;$v('.vcard').hidden=true;$v('.vmap').classList.remove('in');$v('.vyear').classList.remove('up');box.querySelectorAll('.stop.on').forEach(a=>a.classList.remove('on'));box.querySelectorAll('.vnav button').forEach(b=>b.disabled=false);go(boat,whole())}
   box.addEventListener('pointerdown',e=>{touch=e.pointerType!=='mouse'},true);
   // Stops slide under the pointer while the map is moving, so wait until it has settled
-  box.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const a=e.target.closest('.stop'),c=e.target.closest('.vcard');
+  box.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const a=e.target.closest('.stop'),c=e.target.closest('.vcard'),wait=settled-performance.now();
     clearTimeout(timer);
-    if(a&&+a.dataset.i!==on){const i=+a.dataset.i;timer=setTimeout(()=>land(i),Math.max(110,moving-performance.now()))}
-    else if(!a&&!c&&on>=0&&e.target.closest('.vmap'))timer=setTimeout(away,Math.max(650,moving-performance.now()))});
-  box.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'&&on>=0){clearTimeout(timer);timer=setTimeout(away,500)}});
+    if(a&&+a.dataset.i!==on){if(wait>0)return;const i=+a.dataset.i;timer=setTimeout(()=>land(i),160)}
+    else if(!a&&!c&&on>=0&&e.target.closest('.vmap'))timer=setTimeout(away,Math.max(1600,wait))});
+  box.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'&&on>=0){clearTimeout(timer);timer=setTimeout(away,900)}});
+  box.addEventListener('pointerover',e=>{if(e.target.closest('.vnav'))clearTimeout(timer)});
   box.addEventListener('focusin',e=>{const a=e.target.closest('.stop');if(a&&!touch&&a.matches(':focus-visible'))land(+a.dataset.i)});
   box.addEventListener('click',e=>{const a=e.target.closest('.stop'),b=e.target.closest('[data-go]');
     if(a&&touch&&+a.dataset.i!==on){e.preventDefault();land(+a.dataset.i)}
     else if(b)land(on<0?(b.dataset.go>0?Math.min(15,Math.round(boat)+(boat?1:0)):Math.max(0,Math.round(boat)-1)):Math.min(15,Math.max(0,on+ +b.dataset.go)));
-    else if(!a&&touch&&on>=0&&!e.target.closest('.vcard'))away()});
+    else if(!a&&touch&&on>=0&&e.target.closest('.vmap'))away()});
   box.addEventListener('keydown',e=>{if(e.key==='Escape'&&on>=0)away()});
-  draw();new ResizeObserver(draw).observe(box);
+  draw();new ResizeObserver(()=>{draw();if(cam)look(on>=0?view(stops[on]):whole())}).observe(box);
 }

@@ -133,14 +133,15 @@ const row=a=>`<a class="row" href="#${a.id}"><h3>${esc(a.title)}</h3><p>${esc(cu
 const NAV={traditions:'Traditions',documents:'Media'};
 const DRAW={history:'torch',people:'axe',site:'paddle',traditions:'canoe',connections:'axe',documents:'torch',meta:'paddle'};
 const links=on=>site.cats.map(([k,n])=>`<a href="#cat-${k}"${k===on?' aria-current="page"':''}>${NAV[k]||n}</a>`).join('');
+/* map */
 /* voyage.js */
 function home(){
   const f=A.foreword;
   main.innerHTML=`<div class="homewrap"><section class="hero">${pic(site.photos.hero)}<div class="title"><div class="wrap"><span class="pen"><img src="img/pennant.webp" width="570" height="1000" alt="Green felt YMCA pennant with the camp crest"></span><i>The history of</i><h1>Kamp Kanawana</h1></div></div></section>
   ${f?`<section class="fore"><div class="wrap"><p>${esc(f.lead)}</p><p class="small">${esc(f.byline)}</p><a class="go" href="#foreword">Read the foreword</a></div></section>`:''}
-  <section class="wrap voyage"><h2 class="big">Which way?</h2><p>Put in before 1894 and paddle through to today. Every stop is a decade at camp.</p><div id="voyage"></div></section>
+  <section class="wrap voyage"><h2 class="big">Which way?</h2><p>Put in before 1894 and paddle through to today. Every stop is a decade at camp, and the map changes as you go.</p><div id="voyage"></div></section>
   <section class="band"><div class="wrap"><h2 class="big">Stories to start with</h2><div class="tiles">${STORIES.filter(s=>A[s]?.img).slice(0,5).map(s=>`<a href="#${s}">${pic(site.photos[s]||A[s].img,'loading="lazy"')}<h3>${esc(A[s].title)}</h3></a>`).join('')}</div></div></section></div>`;
-  voyage($('#voyage'),A,site.drawings.includes('arms')?'<img src="img/arms.webp" width="748" height="1078" alt="">':'');
+  voyage($('#voyage'),A);
 }
 // People are listed by family name. The pages about groups of people come after them.
 const FAMILY={'hedley-dimock':'Dimock Hedley','terry-mosher':'Mosher Terry','cushing-family':'Cushing','kidd-brothers':'Kidd','page-family':'Pagé'};
