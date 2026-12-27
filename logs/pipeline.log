@@ -9590,3 +9590,4 @@ THIS COMPLETES THE FULL OPERATOR-APPROVED PLAN (can-you-systematically-work-iter
 [2026-12-27T16:50:00Z] SITE | 2019 design on the home-page map laid flat: the curve and lean of the mug are taken out in scripts/site/map/logos.py (Matt Aronson's note that it looked warped).
 [2026-12-27T17:05:00Z] SITE | 1960s logo on the home-page map: STAFF taken off, since only the staff shirts carried it (Matt Aronson); clipped ends of the arch fixed.
 [2026-12-27T15:14:02Z] SITE | Home-page map: the whole map at every stop; logo stays in the title place and opens with its source; places, buildings and 16 event flags open with a story and a link (scripts/site/map/stories.json, from the articles); boats by decade; no Suez or camp lettering before the camp; becsies to the 1980s, log cabin from the 1930s, ropes course from the 1990s, Ranger Site again from 2002.
+[2026-12-27T15:28:47Z] SITE | Home-page map: decade signs a quarter smaller, with a thinner outline.

@@ -56,7 +56,7 @@ function voyage(box,pages){
     <image href="img/map-base.webp" width="${W}" height="${H}"/><g class="pieces" aria-hidden="true"></g><g class="spots"></g>
     <g aria-hidden="true"><path d="${d(line.filter(p=>p[2]<=2.2))}" class="way"/><path d="${d(line.filter(p=>p[2]>=2.88))}" class="way"/><path d="${d(portage)}" class="port"/><path class="done"/></g>
     <g class="flags"></g>
-    ${stops.map(s=>`<a href="#${s.id}" class="stop" data-i="${s.i}" aria-label="${s.name}. ${s.text}"><g class="pin"><circle r="${s.i?20:24}" class="hit"/><circle r="6.5" class="dot"/><g class="sign"><rect x="${s.i?-26:-62}" y="-11.5" width="${s.i?52:124}" height="23" rx="3" class="tag"/><text y="5">${s.name}</text></g></g></a>`).join('')}
+    ${stops.map(s=>`<a href="#${s.id}" class="stop" data-i="${s.i}" aria-label="${s.name}. ${s.text}"><g class="pin"><circle r="${s.i?20:24}" class="hit"/><circle r="6.5" class="dot"/><g class="sign"><rect x="${s.i?-19.5:-46}" y="-8.5" width="${s.i?39:92}" height="17" rx="2.5" class="tag"/><text y="3.9">${s.name}</text></g></g></a>`).join('')}
     <g class="boat" aria-hidden="true">${CANOE}</g></svg>
     <button type="button" class="vlogo"><svg width="0" height="0" aria-hidden="true"><filter id="ink"><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 14 -5"/></filter></svg><span><b></b><b></b></span></button><div class="vtip" hidden></div></div>
     <div class="vside"><div class="vnav"><button type="button" data-go="-1">Paddle back</button><button type="button" data-go="1">Paddle on</button></div><div class="vcard" aria-live="polite"></div></div>
@@ -67,10 +67,10 @@ function voyage(box,pages){
     const w=$v('.vmap').clientWidth;if(!w||w===size)return;size=w;k=W/w;small=w<640;box.classList.toggle('small',small);box.style.setProperty('--k',k.toFixed(3));
     box.querySelectorAll('.pin').forEach((p,i)=>p.setAttribute('transform',`translate(${stops[i].at}) scale(${k.toFixed(3)})`));
     // a flag goes at its year on the line, or as near to it as the signs and the other flags allow
-    const set=[],far=small?[13,14]:[36,25];
+    const set=[],far=small?[13,14]:[30,22];
     $v('.flags').innerHTML=events.map(e=>{const n=Math.min(14,Math.floor(e.f));let best=null;
       for(let f=n+.03;f<n+.98;f+=.01){const [x,y]=at(f),gap=Math.abs(f-e.f);if(best&&best.gap<=gap)continue;
-        if(stops.some(s=>Math.abs(s.at[0]-x-7*k*(small?.62:1))<(s.i||small?far[0]:72)*k&&Math.abs(s.at[1]-y+8*k*(small?.62:1))<far[1]*k)||set.some(q=>Math.hypot(q.x-x,q.y-y)<(small?9:17)*k||(q.f>f)))continue;best={x,y,f,gap}}
+        if(stops.some(s=>Math.abs(s.at[0]-x-7*k*(small?.62:1))<(s.i||small?far[0]:57)*k&&Math.abs(s.at[1]-y+8*k*(small?.62:1))<far[1]*k)||set.some(q=>Math.hypot(q.x-x,q.y-y)<(small?9:17)*k||(q.f>f)))continue;best={x,y,f,gap}}
       best??=(([x,y])=>({x,y,f:n+.5}))(at(n+.5));set.push(best);
       return`<g class="flag" role="button" tabindex="0" data-e="${e.i}" aria-label="${esc(e.when+'. '+e.title)}" transform="translate(${best.x.toFixed(0)} ${best.y.toFixed(0)}) scale(${(k*(small?.62:1)).toFixed(3)})"><circle r="13" cy="-6" class="hit"/><path d="M0 2V-19" class="pole"/><path d="M0-19 15-14 0-8Z" class="cloth"/><circle r="3.2" cy="2" class="foot"/></g>`}).join('');
     put(boat);
