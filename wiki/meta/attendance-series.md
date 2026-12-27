@@ -44,7 +44,7 @@ There was a dip in 1965, which the camp put down to the weather, summer school a
 
 The next year the first girls arrived, 66 of them. In 1969 there were 622 campers, the most in any year up to then, and 160 were girls.[^15]
 
-The 1970s were quieter. The number slipped from 572 in 1970 to 414 in 1977, just before the camp was rebuilt.
+The 1970s were quieter. The number slipped from 572 in 1970 to 414 in 1977.
 
 ## Full houses
 
