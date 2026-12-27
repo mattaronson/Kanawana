@@ -1,6 +1,6 @@
 # The Long House and the Katimavik
 
-*Status: draft | Sources: 16*
+*Status: draft | Sources: 17*
 *Last Updated: 2026-12-27*
 
 ## Overview
@@ -29,19 +29,19 @@ It was opened and dedicated in the middle of July. Inside there was a large ston
 
 It had a winter job at least once. In November 1969 the YMCA announced that the Long House would open its doors that winter to disadvantaged families.[^9]
 
-By then the building was wearing out. The report for 1969 wanted its roof fixed or replaced.[^10] In 1976 it was one of the camp's "very major concerns," and the director was counting on plans to rebuild the site that were "soon to become reality."[^11] That big rebuilding never came. In the summer of 1978 [[people/julien-tasse|Julien Tassé]]'s crew took the Long House down, all 32 by 70 feet of it.[^12]
+By then the building was wearing out. The report for 1969 wanted its roof fixed or replaced.[^10] In 1976 it was one of the camp's "very major concerns," and the director was counting on plans to rebuild the site that were "soon to become reality."[^11] That big rebuilding never came. In the summer of 1978 [[people/julien-tasse|Julien Tassé]]'s crew took the Long House down, all 32 by 70 feet of it.[^12] The director's report doesn't say how. In 1994 an older alumnus told [[people/matt-aronson|Matt Aronson]] that it had been a controlled burn.[^13]
 
 ## A letter from the Prime Minister
 
-The same summer the camp opened a recreation hall, a proper gymnasium with a floor for rainy days. It was called the Katimavik, from the Inuktitut for "meeting place." There was an opening ceremony, and a letter came from Ottawa, signed by Pierre Elliott Trudeau:[^13]
+The same summer the camp opened a recreation hall, a proper gymnasium with a floor for rainy days. It was called the Katimavik, from the Inuktitut for "meeting place." There was an opening ceremony, and a letter came from Ottawa, signed by Pierre Elliott Trudeau:[^14]
 
 > "I am happy to send my greetings and congratulations to all campers and staff of Kamp Kanawana as you officially open your new recreational building."
 
 The Prime Minister wrote half of it in French, and wished everybody "de bonnes vacances." The letter was framed, and the camp still has it.
 
-The director's report found the new hall "very functional" but "somewhat more fragile than other kamp buildings."[^14] The next year's report complained of "too much floor hockey and running," and wanted padding on the pillars, the beams and the rails.[^15]
+The director's report found the new hall "very functional" but "somewhat more fragile than other kamp buildings."[^15] The next year's report complained of "too much floor hockey and running," and wanted padding on the pillars, the beams and the rails.[^16]
 
-It has lasted a good deal longer than the Long House did. In 2026 anyone could rent the Katimavik, in spring or fall, for $180.25 a night.[^16]
+It has lasted a good deal longer than the Long House did. In 2026 anyone could rent the Katimavik, in spring or fall, for $180.25 a night.[^17]
 
 ## Related Articles
 
@@ -66,8 +66,9 @@ It has lasted a good deal longer than the Long House did. In 2026 anyone could r
 [^9]: YMCA of Montreal, news release, 28 November 1969. <!-- f_5104 src_ymf_news_release_1969_11_28 -->
 [^10]: *Kamp Kanawana Annual Report*, 1969. <!-- f_7401 src_ia_kanawana_report_1969 -->
 [^11]: *Kamp Kanawana Director's Report*, 1976. <!-- f_7486 src_ia_kanawana_directors_report_1976 -->
-[^12]: *Kamp Kanawana Director's Annual Report*, 1978. Camp memory has it that the building was burned down in a controlled fire. <!-- f_2116 f_1204 src_ia_kanawana_report_1978 src_oral_aronson -->
-[^13]: Letter from Prime Minister Pierre Elliott Trudeau, "Ottawa, 1978," framed original at camp; *Kamp Kanawana Director's Annual Report*, 1978. A list of 1988 gives the gymnasium's date as 1976. The camp spelled it "Katimivik" in 1978. <!-- f_4828 f_4830 f_6280 src_photo_trudeau_letter_1978 src_ia_kanawana_report_1978 -->
-[^14]: *Kamp Kanawana Director's Annual Report*, 1978. <!-- f_4830 src_ia_kanawana_report_1978 -->
-[^15]: Kamp Kanawana director's report, 1979. <!-- src_ia_kanawana_report_1979 -->
-[^16]: Camp YMCA Kanawana, "Lodging & Equipment Rental," ymcaquebec.org, read September 2026. <!-- f_5615 src_ymcaq_kanawana_lodging_rental_2026 -->
+[^12]: *Kamp Kanawana Director's Annual Report*, 1978. <!-- f_2116 src_ia_kanawana_report_1978 -->
+[^13]: Matt Aronson, recalling what an older alumnus said in 1994. <!-- f_1204 src_oral_aronson -->
+[^14]: Letter from Prime Minister Pierre Elliott Trudeau, "Ottawa, 1978," framed original at camp; *Kamp Kanawana Director's Annual Report*, 1978. A list of 1988 gives the gymnasium's date as 1976. The camp spelled it "Katimivik" in 1978. <!-- f_4828 f_4830 f_6280 src_photo_trudeau_letter_1978 src_ia_kanawana_report_1978 -->
+[^15]: *Kamp Kanawana Director's Annual Report*, 1978. <!-- f_4830 src_ia_kanawana_report_1978 -->
+[^16]: Kamp Kanawana director's report, 1979. <!-- src_ia_kanawana_report_1979 -->
+[^17]: Camp YMCA Kanawana, "Lodging & Equipment Rental," ymcaquebec.org, read September 2026. <!-- f_5615 src_ymcaq_kanawana_lodging_rental_2026 -->

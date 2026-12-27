@@ -20010,7 +20010,7 @@
     },
     {
       "fact_id": "f_1204",
-      "claim": "The Longhouse was demolished by controlled fire around 1979 because it was in an irreparable condition.",
+      "claim": "The Longhouse was demolished by controlled fire around 1979 because it was in an irreparable condition. || CORRECTION 2026-12-27: This is a second-hand account. Matt Aronson: \"In 1994, I was told by an older alumni that it was a controlled burn\". The alumnus is not named. The year of the demolition is 1978, from the director's report (f_2116), which does not say how it was done.",
       "sources": [
         "src_oral_aronson"
       ],
