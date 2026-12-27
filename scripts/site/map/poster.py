@@ -107,7 +107,7 @@ def main():
         page.paste(small, (x, yy))
         d.rectangle([x - 4, yy - 4, x + w + 3, yy + h + 3], outline=INK, width=8)
         d.text((x, yy + h + 62), s[1], font=f1, fill=RED)
-        badge = fitted(i + 3, (w - 400, 190))
+        badge = fitted(i, (w - 400, 190))
         page.paste(badge, (x + w - badge.width, yy + h + 20 + (190 - badge.height) // 2), badge)
         for j, t in enumerate(wrap(d, s[3], f2, w)):
             d.text((x, yy + h + 222 + j * 74), t, font=f2, fill=INK)

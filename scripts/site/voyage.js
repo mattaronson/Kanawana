@@ -59,7 +59,7 @@ function voyage(box,pages){
     box.querySelectorAll('.pin').forEach((p,i)=>p.setAttribute('transform',`translate(${stops[i].at}) scale(${(k*(tall?(on<0?.7:.9):1)).toFixed(3)})`));
     box.style.setProperty('--k',k.toFixed(3));put(boat);
     // the logo: at rest it is the title of the map, under way it rides in a corner of the screen
-    const f=$v('.vlogo'),w=$v('.vmap').clientWidth,to=tall?{w:112,y:10}:{w:Math.max(150,w*.185),y:18},left=on>=0&&on<3,x1=left?(tall?10:22):w-to.w-(tall?10:20),y1=left?(tall?$v('.vmap').clientHeight-144:92):to.y,mix=(a,b)=>a+(b-a)*lift;
+    const f=$v('.vlogo'),w=$v('.vmap').clientWidth,to=tall?{w:112,y:10}:{w:Math.max(150,w*.185),y:18},x1=w-to.w-(tall?10:20),y1=to.y,mix=(a,b)=>a+(b-a)*lift;
     f.style.width=mix(545/k,to.w)+'px';f.style.transform=`translate(${mix((1393-272-v[0])/k,x1).toFixed(1)}px,${mix((1972-195-v[1])/k,y1).toFixed(1)}px)`;f.style.setProperty('--up',lift.toFixed(3))}
   function badge(n){ // one logo melts into the next
     if(n===logo)return;const f=$v('.vlogo'),[a,b]=f.querySelectorAll('b'),old=logo;logo=n;
@@ -79,7 +79,7 @@ function voyage(box,pages){
     $v('.done').setAttribute('d',f>0?d(line.slice(0,i+1))+`L${x.toFixed(0)} ${y.toFixed(0)}`:'');
   }
   function go(to,v,then){
-    cancelAnimationFrame(raf);const l0=lift,l1=on>=0?1:0;if(still){boat=to;lift=l1;look(v);return then&&then()}
+    cancelAnimationFrame(raf);const l0=lift,l1=on>2?1:0;if(still){boat=to;lift=l1;look(v);return then&&then()}
     const from=boat,c=cam,t0=performance.now(),ms=Math.min(1700,700+Math.abs(to-from)*130);settled=t0+ms;
     (function step(now){const t=Math.min(1,Math.max(0,(now-t0)/ms)),e=t<.5?4*t*t*t:1-(2-2*t)**3/2;boat=from+(to-from)*e;lift=l0+(l1-l0)*e;look(c.map((n,i)=>n+(v[i]-n)*e));
       if(t<1)raf=requestAnimationFrame(step);else then&&then()})(t0);
@@ -89,7 +89,7 @@ function voyage(box,pages){
     box.querySelectorAll('.stop').forEach((b,j)=>b.classList.toggle('on',j===i));
     const fresh=mark?MAP.pieces.filter(p=>p.a===y&&p.say).map(p=>p.say):[],lost=mark?MAP.pieces.filter(p=>p.gone&&p.b===y-10).map(p=>p.gone):[];
     const card=$v('.vcard'),yr=$v('.vyear');card.hidden=true;$v('.vmap').classList.add('in');
-    const swap=()=>{show(y,mark);badge(i);yr.textContent=s.name;yr.classList.add('up')};
+    const swap=()=>{show(y,mark);badge(i>2?i-3:LOGOS.length-1);yr.textContent=s.name;yr.classList.add('up')};
     if(still)swap();else setTimeout(()=>on===i&&swap(),380);
     card.innerHTML=`${im?`<img src="${esc(im.src)}" alt="${esc(im.alt)}">`:''}<div><i>${esc(s.leg)}</i><h3>${esc(s.name)}</h3><p>${esc(s.text)}</p>${fresh.length?`<p class="fresh"><b>New on the map:</b> ${esc(list(fresh))}.</p>`:''}${lost.length?`<p class="lost"><b>Gone:</b> ${esc(list(lost))}.</p>`:''}<a href="#${s.id}">${i===0?'Read what came before':i===15?'See Kanawana today':'Read about the '+esc(s.name)}</a></div>`;
     card.className='vcard '+s.side;card.hidden=false;void card.offsetWidth;card.classList.add('show');

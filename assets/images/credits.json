@@ -10715,6 +10715,28 @@
       "status": "acquired",
       "priority": 1,
       "acquisition_batch": "archive-decades-2026-12-27"
+    },
+    {
+      "id": "img_high_school_magazine_1916",
+      "title": "Advertisement for Kamp Kanawana, The High School Magazine, 1916",
+      "date": "1916",
+      "date_precision": "year",
+      "source": "The High School Magazine (Montreal), 1916, advertising pages",
+      "source_ref": "Internet Archive item highschoolmagazi00high, page image 69",
+      "source_url": "https://archive.org/details/highschoolmagazi00high",
+      "rights": "Unsigned advertisement published in Montreal in 1916; public domain in Canada.",
+      "linked_facts": [
+        "f_4948",
+        "f_7818"
+      ],
+      "suggested_articles": [
+        "kanawana-in-the-1910s"
+      ],
+      "target_filename": "1916-high-school-magazine-kamp-kanawana.jpg",
+      "filename": "1916-high-school-magazine-kamp-kanawana.jpg",
+      "status": "acquired",
+      "priority": null,
+      "acquisition_batch": "map-logos-2026-12-27"
     }
   ],
   "moving_images": [

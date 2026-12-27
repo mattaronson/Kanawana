@@ -1,6 +1,6 @@
 # Kanawana in the 1910s
 
-*Status: draft | Sources: 56*
+*Status: draft | Sources: 57*
 *Last Updated: 2026-12-27*
 
 ## Overview
@@ -81,6 +81,11 @@ T. Hicks Miller, from Westmount, had the camp for July and John MacKinnon for Au
 ## 1916 and 1917: the simple life amongst the hills
 
 MacKinnon stayed home and ran Kanawana for the next three summers. In 1916 he had 175 boys, from 24 June to 18 August, and "a splendid group of volunteers."[^34] The YMCA was given help in finding a site for a baseball field near the camp, and agreed to buy it.[^34] The board put $250 a year into the place.[^35]
+
+The camp also took half a page in the magazine of the High School of Montreal. "An ideal place for your boy," it said, at $5.00 a week, over a picture of a long wooden building standing on posts at the edge of the water.[^57]
+
+![A 1916 advertisement for Kamp Kanawana, with a waterside building and a wagon full of people](../../assets/images/newspapers/1916-high-school-magazine-kamp-kanawana.jpg)
+*The Kanawana advertisement in the* High School Magazine*, 1916. Internet Archive.*
 
 The association had started to talk about its camps with real affection. The report of May 1917 called the Laurentians "one of the most attractive recreation areas in the world" and the association "the possessor of two beautiful camping locations." Its secretaries came home "profoundly impressed" by what they learned about people in "the informal and delightful intimacies of the simple life there amongst the hills." It finished with advice to parents: "Our friends can do no better thing for their boys than to give them a season at Kanawana."[^36]
 
@@ -235,3 +240,4 @@ The board gave in. It put money in the budget of 1920 to make room for 200, and 
 [^54]: YMCA of Montreal, annual reports, 1918, 1919 and 1920. <!-- f_6637 f_6633 f_6663 src_ymf_sgw_ymca_annual_report_1918 src_ymf_sgw_ymca_annual_report_1919_montreal_men src_ymf_sgw_ymca_annual_report_1920 -->
 [^55]: YMCA of Montreal, annual report for the year ending 30 April 1920. <!-- f_5634 src_ymf_sgw_ymca_annual_report_1920 -->
 [^56]: Canadian Centre for Architecture, Ross & Macdonald fonds, "Dining and Kitchen Pavilion for YMCA Boy's Camp, Saint-Sauveur-des-Monts," six drawings, 1919. <!-- f_1530 src_cca_ross_macdonald_kanawana -->
+[^57]: *The High School Magazine* (Montreal), 1916, [advertising pages](https://archive.org/details/highschoolmagazi00high). It gives the closing date as 12 August. <!-- f_4948 f_7818 src_high_school_magazine_montreal_1916 -->

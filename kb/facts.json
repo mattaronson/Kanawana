@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 7779,
+  "fact_count": 7781,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -138228,6 +138228,39 @@
         "Kanawana staff"
       ],
       "date_ref": "1979-12",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7818",
+      "claim": "The Kamp Kanawana advertisement in the High School Magazine of 1916 prints two photographs: a long wooden building on posts at the water's edge, with boats at a landing below it, and a horse-drawn wagon carrying a load of people along a country road. || QUOTE: AN IDEAL PLACE for YOUR BOY / KAMP Kanawana for BOYS / Open JUNE 24th to AUGUST 12th / The Cost, $5.00 per week || NOTE: Read from the page image on 2026-12-27, which confirms the $5.00 in f_4948. The pictures have no captions; the advertisement does not name the building or the road.",
+      "sources": [
+        "src_high_school_magazine_montreal_1916"
+      ],
+      "category": "site",
+      "entities": [
+        "Kamp Kanawana",
+        "High School of Montreal"
+      ],
+      "date_ref": "1916",
+      "confidence": "stated",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7819",
+      "claim": "Staff photographed between 1960 and 1980 wear white T-shirts printed KAMP KANAWANA in an arch over the YMCA triangle, with the word STAFF below. The kitchen crew in another photograph of the same span wear a smaller version on the chest. || NOTE: Read from concordia-1960-1980-staff-photo.jpg and concordia-1960-1980-kitchen-crew.jpg on 2026-12-27. The dates are the archive's range.",
+      "sources": [
+        "src_flickr_kanawana_concordia_historical_album"
+      ],
+      "category": "culture",
+      "entities": [
+        "Kamp Kanawana"
+      ],
+      "date_ref": "1960-1980",
+      "confidence": "stated",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "manual"
