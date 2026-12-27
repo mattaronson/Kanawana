@@ -15,6 +15,8 @@ import markdown
 from PIL import Image, ImageOps
 
 import plaques
+sys.path.insert(0, str(Path(__file__).resolve().parent / "map"))
+import logos
 
 HERE = Path(__file__).resolve().parent
 INTERNAL = {"open questions", "research notes", "revision history", "related articles"}
@@ -191,7 +193,8 @@ def main():
     page = (HERE / "index.html").read_text()
     for part in ("voyage.css", "voyage.js"):
         page = page.replace(f"/* {part} */", (HERE / part).read_text().rstrip())
-    page = page.replace("/* map */", "const MAP=" + (HERE / "map/pieces.json").read_text().strip() + ";")
+    page = page.replace("/* map */", "const MAP=" + (HERE / "map/pieces.json").read_text().strip() + ";\nconst LOGOS=" + json.dumps([x[3] for x in logos.LOGOS], ensure_ascii=False) + ";")
+    logos.sheet(a.out / "img/map-logos.webp")
     for f in ("base", "pieces", "pieces-new"):
         shutil.copy(HERE / f"map/{f}.webp", a.out / "img" / f"map-{f}.webp")
     (a.out / "index.html").write_text(page)

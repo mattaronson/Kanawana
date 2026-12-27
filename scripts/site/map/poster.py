@@ -12,6 +12,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 from draw import INK, PAPER, SIZE, ground, smooth, standing
 from ink import HERE
+from logos import LOGOS, fitted
 
 W, H, K = 7200, 9000, 2
 RED, NAVY, GREEN = (178, 34, 34), (23, 33, 65), (27, 58, 44)
@@ -67,6 +68,8 @@ def main():
     x0 = (W - SIZE[0] * K) // 2
     # the big map and the route
     big = camp(2020, first_lake=True)
+    title = fitted(len(LOGOS) - 1, (545 * K, 400 * K))
+    big.paste(title, (1393 * K - title.width // 2, 1970 * K - title.height // 2), title)
     b = ImageDraw.Draw(big)
     pts = []
     for i, s in enumerate(stops):
@@ -94,20 +97,22 @@ def main():
         for x in (x0 + 60, W - x0 - 60 - arms.width):
             page.paste(arms, (x, 90), arms)
     # the same shore, twelve times
-    gap, y = 90, top + SIZE[1] * K + 130
+    gap, y = 90, top + SIZE[1] * K + 100
     w = (SIZE[0] * K - 5 * gap) // 6
     h = round(w * (SHORE[3] - SHORE[1]) / (SHORE[2] - SHORE[0]))
     f1, f2 = font("AlfaSlabOne-Regular", 92), font("Bitter-Regular", 56)
     for i, s in enumerate(stops[3:15]):
-        x, yy = x0 + (i % 6) * (w + gap), y + (i // 6) * (h + 560)
+        x, yy = x0 + (i % 6) * (w + gap), y + (i // 6) * (h + 570)
         small = camp(1910 + i * 10, True).crop([v * K for v in SHORE]).resize((w, h), Image.LANCZOS)
         page.paste(small, (x, yy))
         d.rectangle([x - 4, yy - 4, x + w + 3, yy + h + 3], outline=INK, width=8)
-        d.text((x, yy + h + 22), s[1], font=f1, fill=RED)
+        d.text((x, yy + h + 62), s[1], font=f1, fill=RED)
+        badge = fitted(i + 3, (w - 400, 190))
+        page.paste(badge, (x + w - badge.width, yy + h + 20 + (190 - badge.height) // 2), badge)
         for j, t in enumerate(wrap(d, s[3], f2, w)):
-            d.text((x, yy + h + 152 + j * 74), t, font=f2, fill=INK)
-    d.text((W // 2, H - 100), "Drawn by John F. Lewis, probably in the 1930s. Coloured, with later buildings added from the camp\u2019s maps of 1962, 1975, 1994 and 2025. "
-           "In the small maps, what is new is in red. Places are approximate.", font=font("Bitter-Regular", 46), fill=INK, anchor="mm")
+            d.text((x, yy + h + 222 + j * 74), t, font=f2, fill=INK)
+    d.text((W // 2, H - 80), "Drawn by John F. Lewis, probably in the 1930s. Coloured, with later buildings added from the camp\u2019s maps of 1962, 1975, 1994 and 2025. "
+           "In the small maps, what is new is in red, and the lettering or crest is of its decade. Places are approximate.", font=font("Bitter-Regular", 46), fill=INK, anchor="mm")
     page.save(sys.argv[1], dpi=(300, 300), optimize=True)
 
 
