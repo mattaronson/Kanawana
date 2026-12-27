@@ -92,7 +92,7 @@ For the jokes, the poems and the dog, see [[traditions/plaque-culture|What the P
 | 1998 | [Voyageurs, 300 km](../../assets/images/plaques/voyageurs-1998-3.jpg). Badly faded. Only some first names can be read. |
 | 1999 | [CITs, 3rd and 4th sessions](../../assets/images/plaques/cit-1999-2.jpg). |
 | About 1999 | [CITs](../../assets/images/plaques/cit-1999.jpg). Badly faded. Only a few names can be read. |
-| 1999 | [Kamp Kanawana](../../assets/images/plaques/maintenance-1999.jpg). A carving signed "Claude." |
+| 1999 | [Kamp Kanawana](../../assets/images/plaques/maintenance-1999.jpg). A carving signed by Claude, the caretaker of Kanawana at this time. |
 | 2000 | [3 km swim](../../assets/images/plaques/3-km-swim-2000.jpg). |
 | 2000 | [CITs, 1st and 2nd sessions](../../assets/images/plaques/cit-2000.jpg). |
 | 2000 | [CITs, 3rd and 4th sessions](../../assets/images/plaques/cit-2000-2.jpg). |

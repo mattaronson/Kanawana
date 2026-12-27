@@ -2,7 +2,7 @@
   "version": "12.21",
   "kb_version": "12.21",
   "migrated_from": "3.3",
-  "fact_count": 7760,
+  "fact_count": 7761,
   "facts": [
     {
       "fact_id": "f_0001",
@@ -137909,6 +137909,22 @@
         "Training Camp"
       ],
       "date_ref": "1970",
+      "conflicts_with": [],
+      "added_version": "v12.21",
+      "added_by": "manual"
+    },
+    {
+      "fact_id": "f_7799",
+      "claim": "THE CARVING MARKED \"KAMP KANAWANA, 1999\" IS BY CLAUDE, THE CARETAKER. Matt Aronson, in a comment on the private site, 27 December 2026: \"signed by Claude, the caretaker of Kanawana at this time\". No surname was given. A Claude Beaulieu is named on the 1997 maintenance plaque and the 2000 and 2002 staff plaques; that this is the same person is not confirmed.",
+      "sources": [
+        "src_oral_aronson_claude_caretaker_2026"
+      ],
+      "confidence": "user_knowledge",
+      "category": "staff",
+      "entities": [
+        "Claude (caretaker)"
+      ],
+      "date_ref": "1999",
       "conflicts_with": [],
       "added_version": "v12.21",
       "added_by": "manual"
